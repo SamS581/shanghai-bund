@@ -45,3 +45,6 @@ A [clipped 10 m observational height estimate](data/HEIGHTS.md), sourced from CC
 The street study now uses photoscanned bark and leaf-card detail rather than geometric green blobs, plus author-created moving road vehicles and passenger ferries. Instancing reuses plant and car-part geometry, with no mapping or route claim for individual vehicles or trees. The animation provides scale and motion, not a traffic simulation or reconstruction of actual people and vehicles.
 
 A lightweight photoscanned overcast sky provides image-based environmental lighting and a real sky backdrop. `?weather=clear` restores the original procedural sky. Use `?capture=1&quality=high` for a deterministic frame at full quality; this remains a screenshot mode, not an FPS benchmark.
+
+## Prototype 0.8 — adaptive rendering and profiling
+[Performance notes and reproducible benchmark](docs/PERFORMANCE.md): reflection reuse, frustum-cullable vegetation batches, adaptive scaling and local shadow-update pacing. Short low-quality software-renderer frame samples improved from 63.4 ms median to 34.6 ms; this is not a hardware FPS claim. The runtime HUD measures actual elapsed time, not simulation time.

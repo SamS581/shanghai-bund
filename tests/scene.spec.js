@@ -41,3 +41,12 @@ test('height sources prioritize published values, then OSM tags and independent 
  expect(resolvedHeight(get('40779113')).source).toBe('CNBH-10m estimate');
  expect(resolvedHeight(get('40779113')).height).toBeGreaterThan(12);
 });
+test('adaptive quality and reflection policies are bounded',async()=>{
+ const {adaptiveScale,reflectionDue}=await import('../src/quality.js');
+ expect(adaptiveScale(1.0,1.6,20)).toBeCloseTo(.83);
+ expect(adaptiveScale(.75,1.6,5)).toBe(.75);
+ expect(adaptiveScale(.75,1,60)).toBeCloseTo(.83);
+ expect(reflectionDue({framesSince:1,positionDelta:.01,angularDelta:.01,quality:'low'})).toBe(false);
+ expect(reflectionDue({framesSince:3,positionDelta:0,angularDelta:0,quality:'low'})).toBe(true);
+ expect(reflectionDue({framesSince:0,positionDelta:1,angularDelta:0,quality:'low'})).toBe(true);
+});

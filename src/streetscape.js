@@ -5,11 +5,17 @@ import {shoreline} from './geography.js';
 const mat=(color,roughness=.75,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
 let seed=3201;
 function rand(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
-function batch(scene,geo,items,material,shadow=false){
+function batch(scene,geo,items,material,shadow=false,partition=true){
  if(!items.length)return;
+ if(partition&&items.length>180){
+  const buckets=new Map();
+  for(const item of items){const id=Math.floor(item[2]/60);if(!buckets.has(id))buckets.set(id,[]);buckets.get(id).push(item);}
+  for(const group of buckets.values())batch(scene,geo,group,material,shadow,false);
+  return;
+ }
  const mesh=new THREE.InstancedMesh(geo,material,items.length),o=new THREE.Object3D();
  items.forEach(([x,y,z,sx,sy,sz,a=0,rx=0,rz=0],i)=>{o.position.set(x,y,z);o.scale.set(sx,sy,sz);o.rotation.set(rx,a,rz);o.updateMatrix();mesh.setMatrixAt(i,o.matrix)});
- mesh.castShadow=shadow;mesh.receiveShadow=true;scene.add(mesh);return mesh;
+ mesh.computeBoundingSphere();mesh.castShadow=shadow;mesh.receiveShadow=true;scene.add(mesh);return mesh;
 }
 export async function buildStreet(scene){
  const stone=mat(0xb7b8b5),metal=mat(0x3e484a,.55,.55),bark=mat(0xb5b1a8),lamp=mat(0xe0ddc9,.35),mark=mat(0xe5e3d8);
