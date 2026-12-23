@@ -1,0 +1,32 @@
+import * as THREE from 'three';
+import {assetUrl} from './assets.js';
+import {plazaIntervals,promenade,shoreline} from './geography.js';
+import data from '../data/north-deck-layout.json' with {type:'json'};
+export const deckBounds=Object.freeze({minZ:-317,maxZ:-195});
+function intervals(ring,z){const xs=[];for(let i=0;i<ring.length;i++){const [a,b]=ring[i],[c,d]=ring[(i+1)%ring.length];if(Math.min(b,d)<=z&&z<Math.max(b,d))xs.push(a+(c-a)*(z-b)/(d-b));}xs.sort((a,b)=>a-b);const o=[];for(let i=0;i+1<xs.length;i+=2)o.push([xs[i],xs[i+1]]);return o;}
+export function northDeckIntervals(z){let a=plazaIntervals(z).concat(intervals(data.ring,z).map(([x,y])=>[x+.35,y-.35]));for(const p of data.planters){if(Math.abs(z-p.z)>p.length/2+.65)continue;const l=p.x-p.width/2-.75,r=p.x+p.width/2+.75,out=[];for(const [x,y] of a){if(r<=x||l>=y)out.push([x,y]);else{if(l>x)out.push([x,l]);if(r<y)out.push([r,y]);}}a=out;}return a.filter(([x,y])=>y-x>.4);}
+export function northDeckContains(x,z){return northDeckIntervals(z).some(([a,b])=>x>=a&&x<=b);}
+export function walkNorthDeck(p,yaw,f,s,dt,running=false){
+ const speed=(running?5:2.1)*Math.max(0,Math.min(dt,.05))/Math.max(1,Math.hypot(f,s)),x=p.x+(-Math.sin(yaw)*f+Math.cos(yaw)*s)*speed,z=THREE.MathUtils.clamp(p.z+(-Math.cos(yaw)*f-Math.sin(yaw)*s)*speed,deckBounds.minZ,deckBounds.maxZ);
+ if(northDeckContains(x,z))return {x,z};let lo=0,hi=1;for(let i=0;i<12;i++){const t=(lo+hi)/2;if(northDeckContains(THREE.MathUtils.lerp(p.x,x,t),THREE.MathUtils.lerp(p.z,z,t)))lo=t;else hi=t;}return{x:THREE.MathUtils.lerp(p.x,x,lo),z:THREE.MathUtils.lerp(p.z,z,lo)};
+}
+export async function buildNorthDeck(scene,paving){
+ const loader=new THREE.TextureLoader();const [albedo,normal,flowers,leaves]=await Promise.all(['bund-photo-deck.webp','bund-photo-deck-normal.webp','bund-flower-petal-card.webp','tree_leaf_card.webp'].map(n=>loader.loadAsync(assetUrl('materials/'+n))));albedo.colorSpace=flowers.colorSpace=leaves.colorSpace=THREE.SRGBColorSpace;
+ for(const tex of [albedo,normal]){tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.anisotropy=8;}
+ const material=new THREE.MeshStandardMaterial({map:albedo,normalMap:normal,normalScale:new THREE.Vector2(.68,.68),roughness:.82});
+ const shape=new THREE.Shape(data.ring.map(([x,z])=>new THREE.Vector2(x,-z))),geo=new THREE.ShapeGeometry(shape),uv=geo.getAttribute('uv'),pos=geo.getAttribute('position');
+ for(let i=0;i<pos.count;i++){const x=pos.getX(i),z=-pos.getY(i);uv.setXY(i,(x+.14*z)/data.boardTextureMeters[0],(z-.14*x)/data.boardTextureMeters[1]);}
+ const deck=new THREE.Mesh(geo,material);deck.rotation.x=-Math.PI/2;deck.position.y=data.estimatedDeckHeight;deck.receiveShadow=true;scene.add(deck);
+ const stone=paving.clone();stone.color.setHex(0xcec6b8);const border=new THREE.MeshStandardMaterial({color:0x999991,roughness:.92}),soil=new THREE.MeshStandardMaterial({color:0x435836,roughness:1.});
+ const boxGeometry=new THREE.BoxGeometry(1,1,1);
+ function box(x,y,z,w,h,d,m,angle=0){const o=new THREE.Mesh(boxGeometry,m);o.position.set(x,y,z);o.scale.set(w,h,d);o.rotation.y=angle;o.receiveShadow=true;o.castShadow=h>.1;scene.add(o);}
+ for(const z of data.bandsZ){for(const [a,b] of intervals(data.ring,z)){box((a+b)/2,.036,z,b-a-.12,.018,.68,stone);}}
+ let seed=8137;const rand=()=>((seed=(seed*1664525+1013904223)>>>0)/4294967296);const flowerItems=[],leafItems=[];
+ for(const p of data.planters){
+  const a=-.14;box(p.x,.18,p.z,p.width,.31,p.length,border,a);box(p.x,.35,p.z,p.width-.48,.14,p.length-.48,soil,a);
+  for(let i=0;i<520;i++){const x=(rand()-.5)*(p.width-.65),z=(rand()-.5)*(p.length-.65),w=.17+rand()*.26,y=.43+rand()*.37;const item=[p.x+Math.cos(a)*x+Math.sin(a)*z,y,p.z-Math.sin(a)*x+Math.cos(a)*z,w,rand()*6.28,rand()-.5];(p.red&&rand()>.28?flowerItems:leafItems).push(item);}
+ }
+ function cards(items,map,color){if(!items.length)return;const m=new THREE.MeshStandardMaterial({map,color,alphaTest:.42,side:THREE.DoubleSide,roughness:.92});const o=new THREE.Object3D(),g=new THREE.InstancedMesh(new THREE.PlaneGeometry(1,1),m,items.length);items.forEach(([x,y,z,w,a,p],i)=>{o.position.set(x,y,z);o.rotation.set(p,a,(rand()-.5)*1);o.scale.set(w,w,1);o.updateMatrix();g.setMatrixAt(i,o.matrix);});g.computeBoundingSphere();g.castShadow=true;g.receiveShadow=true;scene.add(g);}
+ cards(flowerItems,flowers,0xffffff);cards(leafItems,leaves,0xa4ac8b);
+ return {planters:data.planters.length,bands:data.bandsZ.length,deckLength:120.53,flowerCards:flowerItems.length+leafItems.length};
+}
