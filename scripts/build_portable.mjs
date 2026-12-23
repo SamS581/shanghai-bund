@@ -24,10 +24,17 @@ async function walk(dir){
  const files=[];for(const item of await readdir(dir,{withFileTypes:true})){const p=path.join(dir,item.name);if(item.isDirectory())files.push(...await walk(p));else if(mime[path.extname(p)])files.push(p)}return files;
 }
 const assets={};
-for(const p of await walk('public')){const key=path.relative('public',p).replaceAll(path.sep,'/');if(preview&&(/^(video|neural)\//.test(key)))continue;assets[key]=`data:${mime[path.extname(p)]};base64,${(await readFile(p)).toString('base64')}`;}
+for(const p of await walk('public')){const key=path.relative('public',p).replaceAll(path.sep,'/');if(preview&&(/^(video|neural)\//.test(key)||/^models\/walker-.*-lod1\.glb$/.test(key)))continue;assets[key]=`data:${mime[path.extname(p)]};base64,${(await readFile(p)).toString('base64')}`;}
+// Basis decoder is pinned to the same Three.js version as the loader.
+for(const [name,mime] of [['basis_transcoder.js','text/javascript'],['basis_transcoder.wasm','application/wasm']])assets['decoder/'+name]='data:'+mime+';base64,'+(await readFile('node_modules/three/examples/jsm/libs/basis/'+name)).toString('base64');
 const css=await readFile('src/style.css','utf8');let html=await readFile('index.html','utf8');
+const notices=(await readFile('docs/DECODER_LICENSES.txt','utf8')).replace(/--/g,'- -');
+html=html.replace('</head>',()=>`<!-- Third party decoder notices
+${notices}
+-->
+</head>`);
 // Callback replacements preserve literal dollar-token sequences in minified JS.
-html=html.replace('</head>',()=>`<style>${css}</style></head>`).replace('<script type="module" src="/src/main.js"></script>',()=>`<script>window.__bundAssets=${JSON.stringify(assets)};</script><script type="module">${js}</script>`);
+html=html.replace('</head>',()=>`<style>${css}</style></head>`).replace('<script type="module" src="/src/main.js"></script>',()=>`<script>window.__bundCompact=${preview?'true':'false'};window.__bundAssets=${JSON.stringify(assets)};</script><script type="module">${js}</script>`);
 if(preview){html=html.replace('Waterfront study ·','Compact waterfront preview ·');html=html.replace('<button id="lion-study">HSBC bronze lions study</button>','').replace('<button id="north-deck">North plaza deck</button>','<button id="north-deck">North plaza deck</button><button id="lion-study">HSBC bronze lions close-up</button>');}
 const file=preview?'dist/shanghai-bund-preview.html':'dist/shanghai-bund-portable.html';await mkdir('dist',{recursive:true});await writeFile(file,html);
 console.log('Portable preview created:',path.join(cwd,file),Buffer.byteLength(html),'bytes');

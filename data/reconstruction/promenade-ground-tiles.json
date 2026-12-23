@@ -1,0 +1,172 @@
+{
+  "tiles": [
+    {
+      "file": "ground--1--5.webp",
+      "x": -32,
+      "z": -160,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 12.965277777777775,
+      "sources": [
+        {
+          "sourceIndex": 13,
+          "areaM2": 17.88
+        }
+      ],
+      "sha256": "8cd417cc8a34739a1bc9b78b6f9cbbe9508803a289a846ff601ec8bcc6c5bc39"
+    },
+    {
+      "file": "ground--1--2.webp",
+      "x": -32,
+      "z": -64,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 15.789930555555554,
+      "sources": [
+        {
+          "sourceIndex": 5,
+          "areaM2": 19.06
+        }
+      ],
+      "sha256": "2c3e08782f66004098ac74c4d2a2416e561b55e2273c2941c3d3005bb7290237"
+    },
+    {
+      "file": "ground--1--1.webp",
+      "x": -32,
+      "z": -32,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 42.34027777777777,
+      "sources": [
+        {
+          "sourceIndex": 6,
+          "areaM2": 49.93
+        }
+      ],
+      "sha256": "c99c0c8a27ec03bfaa3ca41cd3da48afbfc28dbe574b8bd1366dace8bb06ef17"
+    },
+    {
+      "file": "ground--1-+1.webp",
+      "x": -32,
+      "z": 32,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 2.2135416666666665,
+      "sources": [
+        {
+          "sourceIndex": 7,
+          "areaM2": 8.44
+        }
+      ],
+      "sha256": "502ba5c632b9b69b642bb383a6a9c5caf18637b047ea58960236674b9e154039"
+    },
+    {
+      "file": "ground-+0--10.webp",
+      "x": 0,
+      "z": -320,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 70.36458333333333,
+      "sources": [
+        {
+          "sourceIndex": 10,
+          "areaM2": 25.58
+        },
+        {
+          "sourceIndex": 11,
+          "areaM2": 67.99
+        }
+      ],
+      "sha256": "09ad1ba62ac38450816a49674e1df6c0d2e5e59d4ddf6fe5a74759a88400be1e"
+    },
+    {
+      "file": "ground-+0--9.webp",
+      "x": 0,
+      "z": -288,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 17.725694444444443,
+      "sources": [
+        {
+          "sourceIndex": 0,
+          "areaM2": 17.93
+        }
+      ],
+      "sha256": "30586765e766dc086be771a3e18bf613d7844170380498448c3ff6e0bbb4c999"
+    },
+    {
+      "file": "ground-+0--8.webp",
+      "x": 0,
+      "z": -256,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 16.208333333333332,
+      "sources": [
+        {
+          "sourceIndex": 0,
+          "areaM2": 22.05
+        }
+      ],
+      "sha256": "39d34c88a63799a790813edccf7c8193c4dd183273b35e09e8f77ad78f9f443a"
+    },
+    {
+      "file": "ground-+0--5.webp",
+      "x": 0,
+      "z": -160,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 38.717013888888886,
+      "sources": [
+        {
+          "sourceIndex": 13,
+          "areaM2": 44.2
+        }
+      ],
+      "sha256": "f9737cfee4061e066d77023569dbfbca13460f0819088bedde09fdb9d7f1f91b"
+    },
+    {
+      "file": "ground-+0--1.webp",
+      "x": 0,
+      "z": -32,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 28.782986111111107,
+      "sources": [
+        {
+          "sourceIndex": 6,
+          "areaM2": 35.23
+        }
+      ],
+      "sha256": "fa1ce2484f4bfd434ababce9fef01774ab53b21277e832fffc890021c9b75d3e"
+    },
+    {
+      "file": "ground-+0-+1.webp",
+      "x": 0,
+      "z": 32,
+      "size": 32,
+      "resolution": 768,
+      "areaM2": 0.6892361111111109,
+      "sources": [
+        {
+          "sourceIndex": 7,
+          "areaM2": 1.98
+        }
+      ],
+      "sha256": "fe9df345f898a68d434b3b9760346167d8c766df7b8e93d83efd2f0d2b63f076"
+    }
+  ],
+  "totalAreaM2": 245.79687499999997,
+  "sourceAreasM2": {
+    "13": 62.07465277777777,
+    "5": 19.0625,
+    "6": 85.15972222222221,
+    "7": 10.414930555555554,
+    "10": 25.583333333333332,
+    "11": 67.98784722222221,
+    "0": 39.97395833333333
+  },
+  "license": "CC BY-SA 4.0",
+  "author": "Soramimi",
+  "capture_date": "2015-09-14",
+  "warning": "Static ground appearance projected using calibrated orientations, approximate map positions and assumed camera height. Bound to OSM promenade polygon, excludes mapped holes. No current-condition or surveyed-geometric accuracy claim."
+}

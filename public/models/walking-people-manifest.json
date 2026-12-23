@@ -1,0 +1,60 @@
+{
+  "source": "Tevy public asset library",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "version": "v1 / 2026-10-26",
+  "models": [
+    {
+      "file": "walker-casual-lod1.glb",
+      "source_page": "https://tevy.dev/models/casual-walker",
+      "original_url": "https://tevy.dev/models/casual-walker/v1/lod1.glb",
+      "sha256": "ed578eebe688843f684391719158a08bf454665fd63f16df6b4745a57cffda9f",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave"
+      ],
+      "changes": "Unmodified source asset; application uses walk clip and controls scene translation."
+    },
+    {
+      "file": "walker-casual-lod2.glb",
+      "source_page": "https://tevy.dev/models/casual-walker",
+      "original_url": "https://tevy.dev/models/casual-walker/v1/lod2.glb",
+      "sha256": "9ae23cac191eb57ca75750b9af94afb0c909ab257b6868843a4de6cf16004734",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave"
+      ],
+      "changes": "Unmodified source asset; application uses walk clip and controls scene translation."
+    },
+    {
+      "file": "walker-hiker-lod1.glb",
+      "source_page": "https://tevy.dev/models/hiker",
+      "original_url": "https://tevy.dev/models/hiker/v1/lod1.glb",
+      "sha256": "bbf5f07bf23991a967cd29ef6c692d852047f1fc0d6860f689108e8e485b2f6e",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave"
+      ],
+      "changes": "Unmodified source asset; application uses walk clip and controls scene translation."
+    },
+    {
+      "file": "walker-hiker-lod2.glb",
+      "source_page": "https://tevy.dev/models/hiker",
+      "original_url": "https://tevy.dev/models/hiker/v1/lod2.glb",
+      "sha256": "faafc8e6a6bb577cf2f945334ce9b8e863d31eac44841fbf046f5ae7e3f33406",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave"
+      ],
+      "changes": "Unmodified source asset; application uses walk clip and controls scene translation."
+    }
+  ]
+}
