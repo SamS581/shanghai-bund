@@ -4,7 +4,7 @@ export const signalTowerId='440730276';
 export async function loadSignalTower(){
  const loader=new THREE.TextureLoader(),maps=await Promise.all(['gutzlaff-brick-upper','gutzlaff-shaft-stone'].map(n=>loader.loadAsync(assetUrl('materials/'+n+'.webp'))));
  for(const t of maps){t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;t.wrapS=t.wrapT=THREE.RepeatWrapping;}
- return maps;
+ maps[0].repeat.set(2,2);maps[1].repeat.set(5,4);return maps;
 }
 // 36.8 m observation tower plus estimated 13 m signal mast. The mapped
 // footprint controls the podium footprint; ornament is photo-informed.

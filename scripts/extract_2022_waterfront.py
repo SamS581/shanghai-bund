@@ -14,8 +14,8 @@ out=[]
 def warp(im,src,name,size):
  w,h=size;M=cv2.getPerspectiveTransform(np.float32(src),np.float32([[0,0],[w-1,0],[w-1,h-1],[0,h-1]]));img=cv2.warpPerspective(im,M,(w,h),flags=cv2.INTER_CUBIC)
  fn=a.dest/(name+'.webp');cv2.imwrite(str(fn),img,[cv2.IMWRITE_WEBP_QUALITY,91]);out.append(dict(file=fn.name,sha256=hashlib.sha256(fn.read_bytes()).hexdigest()))
-warp(tower,[[113,1468],[397,1458],[393,1646],[103,1656]],'gutzlaff-brick-upper',(512,384))
-warp(tower,[[499,551],[615,557],[592,720],[486,715]],'gutzlaff-shaft-stone',(256,512))
+warp(tower,[[327,1470],[390,1468],[387,1631],[320,1634]],'gutzlaff-brick-upper',(512,384))
+warp(tower,[[558,560],[599,560],[579,700],[538,700]],'gutzlaff-shaft-stone',(256,512))
 warp(bench,[[131,283],[497,230],[496,249],[133,308]],'bund-bench-wood-2022',(512,96))
 warp(bench,[[102,335],[281,305],[280,358],[100,394]],'bund-bench-stone-2022',(384,128))
 warp(bench,[[40,155],[554,105],[554,174],[34,236]],'bund-hedge-2022',(512,128))

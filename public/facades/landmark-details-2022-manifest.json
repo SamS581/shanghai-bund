@@ -1,0 +1,43 @@
+{
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HSBC_Building,_Shanghai_1.jpg",
+      "author": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "sha256": "52a7ad0ec9ec5bb87555c9389f43badd79cffc20a8a207c31735abf2272f912b"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_Bund_2.jpg",
+      "author": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "sha256": "6d1a996e52b64d31899b464f0f960d541228280e98d759e26f59afe7bf78a721"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "customs-clock-south-2022.webp",
+      "sha256": "424758384511d1073f579bfb41f5f6c3c3b78faf1690db0ee2d54ddc332bb1a7"
+    },
+    {
+      "file": "customs-clock-east-2022.webp",
+      "sha256": "a9908c4337805d60242e7763a7942644f06164149c3076d3320a658879eea177"
+    },
+    {
+      "file": "customs-shaft-south-2022.webp",
+      "sha256": "7cba8c1f9f86928bf264dd770252566652fde4b70e2af8f3a43899b964addab0"
+    },
+    {
+      "file": "customs-shaft-east-2022.webp",
+      "sha256": "12f07910eef13ed28d6be66c57ae15d401c800a7509a8adee26d58eaaf32547a"
+    },
+    {
+      "file": "hsbc-dome-stone-2022.webp",
+      "sha256": "afb50c8ab3ec27ed50eb9df9ab0a2bbe49d0bbbc20e76ffdda6d8a7c2c9567d6"
+    },
+    {
+      "file": "hsbc-drum-2022.webp",
+      "sha256": "de556ee7255740c6db74472eadb405f0be417aa8ede5486c0328bd435a49d38c"
+    }
+  ],
+  "changes": "Cropped and perspective rectified surface textures; reconstructed authored geometry. Unobserved side materials reused."
+}

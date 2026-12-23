@@ -23,6 +23,8 @@ A browser-playable, lifelike 3D environment along the actual Bund, with a contin
 
 - Six reusable 2022 daylight pictures yielded three registered views, 309 points and 0.180 px mean reprojection error; the geographic fit was rejected due to unphysical elevations. The 2022 sources still improve the authored southern seating, foliage and lamps and the mapped Gutzlaff Tower. No metric surface from the rejected fit is shipped.
 
+- Daylight Customs House now uses actual clock images on circular 5.4 m faces, and the HSBC octagonal drum and dome use real 2022 source materials and a contemporary documented total height. Both remain partially authored geometry.
+
 ## Primary realism blockers
 1. **Continuous source coverage:** adjacent, overlapping high-resolution capture from the pedestrian promenade, in both directions, is not yet available. Street-side video omits much of the walk's near-field view. Single-view depth and sparse internet photographs cannot recover hidden surfaces.
 2. **True multi-view surface representation:** the current calibrated mesh fragments have incomplete occlusion coverage and visible registration conflicts. Simple surfel fusion was tested and rejected for visual quality; depth-checked color blending improves coverage locally but cannot resolve absent geometry.
@@ -35,7 +37,9 @@ A browser-playable, lifelike 3D environment along the actual Bund, with a contin
 - Use calibrated positions for view-dependent radiance/mesh optimization, recover occlusion layers, and align to mapped navigation and collision geometry. Benchmark image accuracy, temporal stability, coverage, and browser performance, then expand along contiguous chunks.
 - Keep the existing offline mapped walkthrough as the fallback while replacing approximate surfaces only when the captured version is visibly and geometrically superior.
 
+A source-discovery lead for the next reconstruction pass is [Globitap's July 2026 walk](https://www.youtube.com/watch?v=gVk2mBVrzqo). Its published description explicitly states CC BY-SA and lists the Bund segment from 28:01 to 29:25. Version and permissible acquisition route are not yet confirmed; the segment has not been retrieved or evaluated, and may be street-side rather than elevated waterfront. No use in the current build.
+
 A genuinely lifelike 490 m scene remains the goal; neither the local photographic study nor the current mapped hybrid should be presented as the completed photorealistic reconstruction. Publicly licensed source imagery and available compute determine how far this can be achieved without a new acquisition.
 
-## End-of-session validation
-The compact ZIP retains the full-resolution local photo plaza and primary mapped modes while excluding the bulky diagnostics. It is under the 20 MiB attachment limit. Actual browser checks validated the day, wet-night north deck and local photographic plaza offline. The direct geometric navigation regression fixed the new railing intersection and passed afterward. Full Playwright suite was not rerun to completion on this final checkpoint; the current targeted renders and direct geometry checks are the verified result.
+## Session validation
+The compact HTML ZIP preserves the mapped 490 m route, north deck, photographic skyline, local photographic plaza and both lions; it excludes the bulky experimental street overlays. It remains below the 20 MiB attachment limit. Dedicated offline render checks cover the new railing, calibrated architecture, stairs, moving pedestrians, central and southern planting, signal tower and day landmarks. Direct navigation checks include 1,500 main-route steps, 1,400 north-deck steps, the seven individual stair rises and eight divider collision checks, plus 3,794 planter clearances and 58 blocked approaches. The compact day, wet night, and full-resolution local plaza regression passed as did the four final daylight landmark comparisons, the direct checked 54.86 m finial and four 5.4 m clock dials. The full Playwright suite was not rerun to completion in this session; targeted visual and geometric checks are the reported evidence.

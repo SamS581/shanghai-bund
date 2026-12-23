@@ -24,6 +24,12 @@ export async function buildPhotoPlanters(scene,night=false){
     // Two clipped hedges at distinct heights behind the photographed seating.
     add(groups.hedge,x-1.35,.48,mid,1.05,.85,len+.025,rot);
     add(groups.hedge,x-2.22,.68,mid,.95,1.26,len+.025,rot);
+    for(let i=0;i<10;i++){
+     const zz=z+(i+.5)*(q-z)/10;const edge=planterEdge(zz);if(edge===null)continue;
+     for(const [dx,y] of [[-1.35,.89],[-2.22,1.29]]){
+      add(groups.tuft,edge+dx+(rand()-.5)*.58,y,zz,.19+rand()*.10,.09+rand()*.07,.18+rand()*.12,rand()*6.28,rand(),rand());
+     }
+    }
     add(groups.bed,x-1.8,.07,mid,2.15,.14,len,rot);
     // Rectangular timber seating over pale granite, with transverse returns.
     if(z-z0<7.6||z-z0>12.3){
