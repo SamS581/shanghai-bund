@@ -192,3 +192,6 @@ Source: Balon Greyjoy, [20191112 HSBC Building Bund walkway-1.jpg](https://commo
 
 ### Connected southern street and geographic controls (v0.48)
 `data/reconstruction/south-video-track.json` and `corrected-street-track.json` are additional derived calibrated camera and point geometry from the same LOVE SHANGHAI March 22, 2026 CC BY 4.0 footage. Source frames were sampled from an approximately source 185–330 s clip; the previous 15 shared frames tie the adjacent reconstruction. Three manually selected static masonry regions were fitted to approximate OpenStreetMap front-wall planes. No original footage is bundled. The merged point cloud removes 15 cm voxel duplicates in overlapping blocks.
+
+### Corrected southern dense surfaces (v0.49)
+`data/reconstruction/south-walk-dense.json`, `public/video/south-walk-*.webp` are derived from the same licensed LOVE SHANGHAI (CC BY 4.0) March 2026 walking footage. The reference video frames were cropped/masked to static masonry and paving, rectified with the calibrated radial camera, and resampled to 1440×810. The depth is from multi-view matching of selected reference/source frames, and geometry is placed using the named façade control correction from v0.48. The eight earlier dense surfaces receive the same correction for this comparison; neither the source movie nor full uncropped frames are bundled.
