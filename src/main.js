@@ -1,11 +1,13 @@
 import * as THREE from 'three';
 import { Sky } from 'three/addons/objects/Sky.js';
+import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { Water } from 'three/addons/objects/Water.js';
 import { walk } from './navigation.js';
 import { shoreline, map, center } from './geography.js';
 import { buildCity } from './city.js';
 import {pbrMaterial} from './materials.js';
 import {buildStreet} from './streetscape.js';
+import {createTraffic} from './traffic.js';
 import {referenceViews,applyReference} from './referenceViews.js';
 import {createPhotoProjection} from './photoProjection.js';
 import './style.css';
@@ -14,7 +16,8 @@ const params=new URLSearchParams(location.search);
 const referenceName=params.get('reference');
 const reference=referenceViews[referenceName];
 const capture=params.has('capture')||!!reference;
-const low=capture||new URLSearchParams(location.search).get('quality')==='low';
+const low=params.get('quality')!=='high'&&(capture||params.get('quality')==='low');
+const overcast=params.get('weather')!=='clear';
 const scene=new THREE.Scene();
 scene.fog=new THREE.FogExp2(reference?0xb9b9bd:0xb9c9cd,reference?.00042:.00042);
 const camera=new THREE.PerspectiveCamera(67,innerWidth/innerHeight,.08,3500);
@@ -26,10 +29,14 @@ renderer.shadowMap.enabled=!low;renderer.shadowMap.type=THREE.PCFShadowMap;
 document.querySelector('#view').append(renderer.domElement);
 const sun=new THREE.Vector3(.66,.67,-.25).normalize();
 const sky=new Sky();sky.scale.setScalar(2900);scene.add(sky);
-if(reference){sky.visible=false;scene.background=new THREE.Color(0xb9bac0);}
+if(overcast){
+ const [hdr,backdrop]=await Promise.all([new HDRLoader().loadAsync(import.meta.env.BASE_URL+'sky/overcast.hdr'),new THREE.TextureLoader().loadAsync(import.meta.env.BASE_URL+'sky/overcast.webp')]);
+ hdr.mapping=THREE.EquirectangularReflectionMapping;backdrop.mapping=THREE.EquirectangularReflectionMapping;backdrop.colorSpace=THREE.SRGBColorSpace;
+ scene.environment=hdr;scene.environmentIntensity=1.35;scene.background=backdrop;scene.backgroundIntensity=.92;sky.visible=false;
+} else if(reference){sky.visible=false;scene.background=new THREE.Color(0xb9bac0);}
 sky.material.uniforms.rayleigh.value=2;sky.material.uniforms.mieCoefficient.value=.014;sky.material.uniforms.mieDirectionalG.value=.8;sky.material.uniforms.sunPosition.value.copy(sun);
-scene.add(new THREE.HemisphereLight(0xd7e8f5,0x8e7f6b,1.55));
-const light=new THREE.DirectionalLight(0xffe7c9,2.7);light.position.copy(sun).multiplyScalar(130);if(reference){light.intensity=1.3;light.color.setHex(0xe2e4ed);}light.castShadow=true;light.shadow.mapSize.set(2048,2048);Object.assign(light.shadow.camera,{left:-75,right:75,top:75,bottom:-75,near:1,far:260});light.shadow.bias=-.0003;scene.add(light,light.target);
+scene.add(new THREE.HemisphereLight(0xd7e8f5,0x8e7f6b,overcast?.85:1.55));
+const light=new THREE.DirectionalLight(0xffe7c9,2.7);light.position.copy(sun).multiplyScalar(130);if(overcast||reference){light.intensity=overcast?.9:1.3;light.color.setHex(0xe2e4ed);}light.castShadow=true;light.shadow.mapSize.set(2048,2048);Object.assign(light.shadow.camera,{left:-75,right:75,top:75,bottom:-75,near:1,far:260});light.shadow.bias=-.0003;scene.add(light,light.target);
 const mat=(color,roughness=.84,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
 const stone=mat(0xb9aa91),sand=mat(0xc8bba7),trim=mat(0xd7c6a9),dark=mat(0x33444e,.45,.2),roof=mat(0x657d73,.55,.15),glass=mat(0x7f9fae,.28,.6),metal=mat(0x46575d,.47,.65),asphalt=mat(0x696f70),ground=mat(0x8a897c);
 const cube=new THREE.BoxGeometry(1,1,1);
@@ -60,7 +67,7 @@ for(let z=-450;z<450;z+=3){
  walls.push([x+.52,-.5,z+1.5,.65,1.2,d+.10,angle]);
 }
 instances(rails,metal);instances(walls,stone);
-const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));buildStreet(scene);
+const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene);const traffic=createTraffic(scene);
 let photoEnabled=params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 async function loadPhotos(){if(!photoProjection)photoProjection=await createPhotoProjection(cityNodes);return photoProjection;}
@@ -81,7 +88,7 @@ document.querySelector('#east').onclick=()=>{camera.rotation.y=-Math.PI/2;camera
 document.querySelector('#west').onclick=()=>{const b=map.west.find(b=>b.id==='178407318'),[x,z]=center(b);camera.rotation.y=Math.atan2(camera.position.x-x,camera.position.z-z);camera.rotation.x=.23;};
 camera.rotation.x=.19;
 if(reference){applyReference(camera,reference);document.body.classList.add('reference');}
-let prev=performance.now(),frames=0,elapsed=0;const status=document.querySelector('#status');
-function frame(now){const realDt=(now-prev)/1000;let dt=Math.min(realDt,.05);prev=now;const f=Number(keys.has('KeyW')||keys.has('ArrowUp'))-Number(keys.has('KeyS')||keys.has('ArrowDown')),s=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));const p=walk(camera.position,camera.rotation.y,f,s,dt,keys.has('ShiftLeft'));if(!reference){camera.position.x=p.x;camera.position.z=p.z;}river.material.uniforms.time.value+=dt;photoProjection?.update(camera,photoEnabled,referenceName);renderer.render(scene,camera);frames++;elapsed+=realDt;if(elapsed>.6||capture){status.textContent=capture?"Walkable 400 m · capture mode · mapped massing":`Walkable 400 m · ${Math.round(frames/elapsed)} FPS (local) · mapped massing`;frames=0;elapsed=0;}if(!capture)requestAnimationFrame(frame);}
+let prev=performance.now(),frames=0,elapsed=0,simulationTime=0;const status=document.querySelector('#status');
+function frame(now){const realDt=(now-prev)/1000;let dt=Math.min(realDt,.05);prev=now;const f=Number(keys.has('KeyW')||keys.has('ArrowUp'))-Number(keys.has('KeyS')||keys.has('ArrowDown')),s=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));const p=walk(camera.position,camera.rotation.y,f,s,dt,keys.has('ShiftLeft'));if(!reference){camera.position.x=p.x;camera.position.z=p.z;}river.material.uniforms.time.value+=dt;simulationTime+=dt;traffic.update(simulationTime);photoProjection?.update(camera,photoEnabled,referenceName);renderer.render(scene,camera);frames++;elapsed+=realDt;if(elapsed>.6||capture){status.textContent=capture?"Walkable 400 m · capture mode · mapped massing":`Walkable 400 m · ${Math.round(frames/elapsed)} FPS (local) · mapped massing`;frames=0;elapsed=0;}if(!capture)requestAnimationFrame(frame);}
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
 window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled};requestAnimationFrame(frame);

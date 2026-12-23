@@ -40,3 +40,8 @@ Enable **Photo detail** or open `?photo=1` to project the two licensed, masked r
 
 ## Prototype 0.6 — independent height refinement
 A [clipped 10 m observational height estimate](data/HEIGHTS.md), sourced from CC BY 4.0 CNBH-10m data and stored independently of the OSM database, replaces 92 prior default heights. Six additional individually verified high-rise heights and distinct tower/podium geometry improve the Pudong context. The raster has a low maximum in this crop (~41 m), so skyscrapers depend on published building-specific heights. Photographic projection remains optional.
+
+## Prototype 0.7 — live street and river
+The street study now uses photoscanned bark and leaf-card detail rather than geometric green blobs, plus author-created moving road vehicles and passenger ferries. Instancing reuses plant and car-part geometry, with no mapping or route claim for individual vehicles or trees. The animation provides scale and motion, not a traffic simulation or reconstruction of actual people and vehicles.
+
+A lightweight photoscanned overcast sky provides image-based environmental lighting and a real sky backdrop. `?weather=clear` restores the original procedural sky. Use `?capture=1&quality=high` for a deterministic frame at full quality; this remains a screenshot mode, not an FPS benchmark.

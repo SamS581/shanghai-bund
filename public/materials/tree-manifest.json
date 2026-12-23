@@ -1,0 +1,33 @@
+[
+  {
+    "file": "tree_leaf_card.webp",
+    "upstream": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_diff_1k.png",
+        "md5": "2c667193084725e8553062ddbdc73c7d",
+        "size": 2338424
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_alpha_1k.png",
+        "md5": "63199ba87a9e8928424bd8c3b8017bd0",
+        "size": 264711
+      }
+    ],
+    "sha256": "030834d81a92b9a5024c701df5352201057c98c6d2d35f7e26e5b54432e0ce79",
+    "bytes": 69812,
+    "modification": "Atlas leaf crop, green-mask cleanup and procedural branch-card composition"
+  },
+  {
+    "file": "tree_bark.webp",
+    "upstream": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_diff_1k.jpg",
+        "md5": "a7287a3f4e7f0d4577cb949b245f5b14",
+        "size": 863246
+      }
+    ],
+    "sha256": "dc6650f243618f0f7a299d245eb43ba5924a79e7941d6a5e5380e97535867952",
+    "bytes": 17934,
+    "modification": "Bark atlas crop and resample"
+  }
+]
