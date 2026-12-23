@@ -21,3 +21,13 @@ v0.8:
 - Navigation steps at most 50 ms internally and catches up for up to 250 ms frame gaps, so slow machines do not slow player movement as severely.
 
 The low or high quality mode can be selected via `?quality=low` or `?quality=high`; default is auto. `?capture=1` disables automatic animation and reports capture, not FPS.
+
+## Context batching experiment (v0.19)
+`node scripts/benchmark_context.mjs BEFORE.html AFTER.html` compares actual portable files, fixed 800 × 450 viewport, low quality, SwiftShader, two fixed orientations, three synchronized warmed samples. v0.18 bank-wide context batches versus the experimental 240 m tile batches:
+
+| Camera | Bank-wide triangles / calls | Tile triangles / calls | Median bank / tile (ms) |
+|---|---:|---:|---:|
+| Pudong | 176,999 / 210 | 171,330 / 283 | 22.4 / 38.3 |
+| Bund | 208,079 / 95 | 205,497 / 120 | 6.6 / 2.2 |
+
+Tiles reduce submitted triangles at the expense of substantially more draw calls, and the timings were sampled while other tests were running. They do not establish a performance improvement. Leave bank-wide batching as default. Enable `?contextTiles=1` to experiment with frustum culling on real hardware. The benchmark defaults to bank batching in newer versions; add `QUERY_AFTER=contextTiles=1` to test the alternate mode.

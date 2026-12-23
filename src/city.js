@@ -73,14 +73,14 @@ function loft(scene,x,z,sections,mat,sides=48,triangular=false){
   sections.forEach(([y,r,rotation],j)=>{for(let i=0;i<=sides;i++){let local=i/sides*Math.PI*2,a=local+rotation;const radius=r*(triangular?.85+.15*Math.cos(3*local):1);pts.push(x+Math.cos(a)*radius,y,z+Math.sin(a)*radius);uv.push(i/sides*24,y/4)}if(j)for(let i=0;i<sides;i++){let k=(j-1)*(sides+1)+i;ind.push(k,k+1,k+sides+2,k,k+sides+2,k+sides+1)}});
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);geo.computeVertexNormals();const o=new THREE.Mesh(geo,mat);scene.add(o);
 }
-export function buildCity(scene,landmarkStone,night=false,facadeMaps=null){
+export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileContext=false){
   const historic=material(0xffffff),modern=material(0xc4d2dc,.48,.12),roof=material(0x8a8c82),bronze=material(0x91a59d,.5,.2),stone=material(0xbbad98),dark=material(0x4e666f,.45,.38);
   historic.map=facadeTexture();modern.map=facadeTexture(true);historic.side=modern.side=THREE.DoubleSide;
   const neonBlue=new THREE.MeshStandardMaterial({color:0x157ccb,emissive:0x37acff,emissiveIntensity:3.4,roughness:.35});
   const neonWarm=new THREE.MeshStandardMaterial({color:0xd1a766,emissive:0xffbc63,emissiveIntensity:2.8,roughness:.55});
   if(night){applyNightWindows(historic,false);applyNightWindows(modern,true);historic.color.setHex(0x9c8a74);modern.color.setHex(0x7e92ab);landmarkStone.emissive.setHex(0x9b7041);landmarkStone.emissiveIntensity=.22;stone.emissive.setHex(0xa87d4c);stone.emissiveIntensity=.23;}
   const batches=new Map();
-  function queue(g){g.updateMatrixWorld(true);g.traverse(o=>{if(!o.isMesh)return;const geom=o.geometry.clone().applyMatrix4(o.matrixWorld);const non=geom.index?geom.toNonIndexed():geom;const list=batches.get(o.material)||[];list.push(non);batches.set(o.material,list);});}
+  function queue(g,target=batches){g.updateMatrixWorld(true);g.traverse(o=>{if(!o.isMesh)return;const geom=o.geometry.clone().applyMatrix4(o.matrixWorld);const non=geom.index?geom.toNonIndexed():geom;const list=target.get(o.material)||[];list.push(non);target.set(o.material,list);});}
   const eastLow=historic.clone(),eastRoof=roof.clone();if(night)applyNightWindows(eastLow,false);
   const glassVariants=[0xa8bcca,0xc0c7cc,0x89a6b1,0x9eb9cb,0xb1b2af].map(c=>{const m=modern.clone();if(!night)m.color.setHex(c);else applyNightWindows(m,true);return m;});
   const curtainWall=b=>glassVariants[Number(b.id)%glassVariants.length];
@@ -185,9 +185,17 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null){
   // cannot select a bank using a cross-river aggregate bounding box.
   const contextMats={west:[historic.clone(),modern.clone(),roof.clone()],east:[eastLow.clone(),modern.clone(),eastRoof.clone()]};
   if(night)for(const bank of Object.values(contextMats)){applyNightWindows(bank[0],false);applyNightWindows(bank[1],true);}
+  const tiles=new Map();
   for(const b of overture.context){
     const {height:h}=resolvedHeight(b),[low,high,top]=contextMats[b.bank];
-    queue(polygonMesh(b.ring,h,h<35?low:high,top));
+    const [x,z]=center(b),key=tileContext?b.bank+':'+Math.floor(x/240)+':'+Math.floor(z/240):b.bank;
+    if(!tiles.has(key))tiles.set(key,new Map());
+    queue(polygonMesh(b.ring,h,h<35?low:high,top),tiles.get(key));
   }
-  for(const [mat,geometries] of batches){const merged=mergeGeometries(geometries,false);if(!merged)throw new Error('City geometry batch failed');scene.add(new THREE.Mesh(merged,mat));for(const g of geometries)g.dispose();}
+  // Batch within spatial tiles, not one huge bank-wide buffer. A tile outside
+  // the camera frustum can be skipped independently by the renderer.
+  for(const group of [batches,...tiles.values()])for(const [mat,geometries] of group){
+    const merged=mergeGeometries(geometries,false);if(!merged)throw new Error('City geometry batch failed');
+    merged.computeBoundingSphere();scene.add(new THREE.Mesh(merged,mat));for(const g of geometries)g.dispose();
+  }
 }

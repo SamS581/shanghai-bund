@@ -103,7 +103,7 @@ if(!night&&params.get('facades')!=='off'){
  for(const tex of [customs,hsbc,hsbcCrown,peace]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
  facadeMaps={customs,hsbc,hsbcCrown,peace};
 }
-const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
+const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1');const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}

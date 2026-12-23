@@ -85,3 +85,6 @@ Choose Sunny daylight to display a separate CC0 photographed sky and lighting en
 The city now has 535 additional building footprint records from Overture's December 2026 release, of which 178 are satellite-derived records. Existing landmark and promenade data take precedence. The source data, overlap filtering and licenses are documented in [geographic data](data/README.md). Heights remain tagged or estimated rather than surveyed.
 
 The offline builder now inserts minified modules with callback replacements (avoiding accidental expansion of JavaScript dollar-token sequences). The expanded build's embedded module was additionally checked for valid ECMAScript syntax before browser verification.
+
+## Prototype 0.19 — spatially culled context meshes
+An optional `?contextTiles=1` mode groups the expanded context buildings into 240 m spatial tiles by material and shore. The measured tradeoff was fewer triangles but increased draw calls; the default bank-wide batches remain in place pending hardware testing. Map data and collision rules are unchanged. See [performance notes](docs/PERFORMANCE.md).
