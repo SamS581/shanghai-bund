@@ -343,3 +343,14 @@ alignment script are checked in; the original images and private
 reconstruction work products stay private. Further dense matching,
 view-dependent appearance and explicit collision geometry are still
 required for a lifelike freely walkable full route.
+
+### Checkpoint 85 — relative spherical camera refinement
+Three overlapping pedestrian-level Mapillary panoramas from November 2026
+now have locally refined relative poses. A robust bundle adjustment used 47
+static architectural tracks, held back 12 tracks completely, and constrained
+GPS offsets and rotations while fixing the first pose. Median worst-view
+angular discrepancy on the held-out features fell from 2.51 to 0.275 pixels
+at the downloaded 2048-pixel panorama width. The maximum camera shift was
+0.60 m; the vertical datum and common geographic orientation remain
+approximate. This independently tests relative pose rather than claiming
+absolute ground-truth calibration.

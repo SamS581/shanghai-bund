@@ -1,0 +1,98 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0",
+  "trainingTracks": 47,
+  "holdoutTracks": 12,
+  "initial": {
+    "medianMaxDeg": 0.44147141614743357,
+    "medianMaxPixels": 2.5114818340831775
+  },
+  "refined": {
+    "medianMaxDeg": 0.04828978707374121,
+    "medianMaxPixels": 0.27471523313061663
+  },
+  "trainingMedianMaxPixels": 0.22415782205720203,
+  "poses": [
+    {
+      "id": "1888609395834269",
+      "cameraLocalM": [
+        7.539905354644937,
+        6.0,
+        9.142133290456211
+      ],
+      "rotationCameraToWorld": [
+        [
+          0.9134399872068996,
+          -0.016744224378661438,
+          0.40662884885533657
+        ],
+        [
+          0.06542279957572657,
+          0.992200159071921,
+          -0.10610702914194173
+        ],
+        [
+          -0.4016805286133912,
+          0.12352520102234846,
+          0.9074107546449155
+        ]
+      ],
+      "positionShiftM": 0.0,
+      "rotationShiftDeg": 0.0
+    },
+    {
+      "id": "1631186428690159",
+      "cameraLocalM": [
+        7.8698925578994565,
+        6.178662416147084,
+        3.149038148490859
+      ],
+      "rotationCameraToWorld": [
+        [
+          0.913510564722634,
+          -0.009730883247735902,
+          0.40669860837154725
+        ],
+        [
+          0.05876236661779674,
+          0.9923859728830184,
+          -0.10824539294815641
+        ],
+        [
+          -0.40254867085808377,
+          0.1227818827687704,
+          0.9071268802401051
+        ]
+      ],
+      "positionShiftM": 0.3902759173751369,
+      "rotationShiftDeg": 0.766705732850056
+    },
+    {
+      "id": "1619003929977744",
+      "cameraLocalM": [
+        8.212742273487969,
+        6.538194137353831,
+        -2.4071873475352623
+      ],
+      "rotationCameraToWorld": [
+        [
+          0.913494417202859,
+          -0.008510957466069733,
+          0.40676223195156597
+        ],
+        [
+          0.05748006615739775,
+          0.9924527935402222,
+          -0.10832125640311992
+        ],
+        [
+          -0.4027703958010692,
+          0.12233158299155629,
+          0.907089296634587
+        ]
+      ],
+      "positionShiftM": 0.6028200845377552,
+      "rotationShiftDeg": 0.691940268467576
+    }
+  ],
+  "limits": "First pose fixed; camera positions and orientation constrained by priors. No surveyed vertical datum. Training and held-out tracks share the same three images; held-out tracks validate relative fit, not absolute accuracy."
+}
