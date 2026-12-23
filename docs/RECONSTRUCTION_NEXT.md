@@ -111,3 +111,23 @@ CHROMIUM_PATH=/path/to/chromium node scripts/verify_skyline_proxy.mjs
 An independent April 2026 night photograph replaces the day appearance in the optional photographic skyline mode. Manual vertical-vanishing-point correction is performed before fitting azimuths to three identifiable towers; the final horizontal-fit residual is documented in `data/reconstruction/pudong-night-proxy.json`. The 18 layers are source-visible masks with approximate geographic distances, not recovered volumetric geometry. The sky color is sampled from open areas of the source. The same proximity-dependent flattening avoids large disocclusion gaps at wide-baseline translations. The actual moving river shader reflects the lit surfaces; no river photograph is composited into the scene. Tested the original and photo night modes at north, center and south walking positions offline, no browser errors or external requests.
 
 Reproduce using `python scripts/prepare_night_skyline.py SOURCE.jpg` with NumPy, Pillow, OpenCV and SciPy. Build and run `scripts/verify_night_skyline.mjs`.
+
+## v0.35 multi-view neural depth and geographic validation
+The Small model ran locally on CPU (five 504 × 504 letterboxed views in 33.0 seconds on the development machine). We use the trained depth head and camera decoder, not ray-pose estimation or a Gaussian head. The six absent ray-head output weights in the official Small checkpoint are unused in this inference; all required parameters matched.
+
+A shared similarity alignment to 27 approximate facade anchors (mapped frontage and estimated heights on Bank of Taiwan, AIA and Chartered Bank) gives 2.49 m RMSE, 1.76 m median residual. The fourth, excluded Palace Hotel, has 19.08 m median mismatch against its approximate mapped anchors. This is a meaningful failure case, not a measured survey. Four selected source-visible depth meshes contain 72,673 triangles. The combined raw views still show registration seams and unreliable hidden surfaces, so the independent study defaults to one selected camera mesh. It supports up to 8 m local translation and compares actual source and nearby viewpoints.
+
+A separate constrained wall representation removes broad learned curvature and tapers/limits the residual displacement (−0.24 to +0.32 m) on three mapped facades; its confidence masks exclude unsupported regions. This avoids treating a meter-scale model estimate as exact architectural relief. Both raw depth and constrained facade modes are optional.
+
+On the earlier Telegraph reconstruction, depth scalar calibration using 70% of same-source COLMAP point observations gives held-out median absolute depth differences of 0.62–0.77 m for the four images (90th percentiles 1.48–1.83 m). This is much less precise than the local plane sweep and is same-source consistency rather than independent metric precision.
+
+Reproduce with the pinned model revision and source repo on PYTHONPATH, original photos named in the script:
+```sh
+python scripts/infer_neural_row.py MODEL_DIR SOURCE_DIR neural-row.npz
+node scripts/export_neural_row_edges.mjs > edges.json
+python scripts/prepare_neural_row.py neural-row.npz edges.json SOURCE_DIR
+python scripts/regularize_neural_fronts.py neural-row.npz edges.json
+npm run portable
+CHROMIUM_PATH=/path/to/chromium node scripts/verify_neural_row.mjs
+CHROMIUM_PATH=/path/to/chromium node scripts/verify_neural_fronts.mjs
+```

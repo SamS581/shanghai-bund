@@ -143,3 +143,6 @@ Derived pier photo SHA256: `7b644e8430ffbf191d79f2534a118f935fbb4aaf6918952b4a8c
 - The generic sedan mesh is authored, not a licensed replica of a specific real car.
 
 Taiwan side original SHA256: `c56f1a5b5d8d3c5cb391d5fa6d5b246a7edb4fd8dba5c2cc573de2aad134368c`; derivative SHA256: `91354be2100ce2a830bad03e9193b279213a85c122d46dbabcb171b8f7ef9493`.
+
+### v0.35 multi-view neural geometry
+Inputs: Suicasmo's CC0 May 1 2025 photographs `The Bund 20250501.jpg`, `Bank of Taiwan Building, Shanghai 20250501.jpg`, `North China Daily News Building 20250501.jpg`, `Chartered Bank Building, Shanghai 20250501.jpg` and `Shanghai Palace Hotel 20250501.jpg`; individual hashes above and in the neural mesh manifest. The four shipped color maps contain downsampled/padded samples of original photographs, not synthesized paintings. Estimated depth from [DA3 Small](https://huggingface.co/depth-anything/DA3-SMALL/tree/e08cab65ca0ec38e7826075418411ab90cab4da3) Apache-2.0 weights, SHA256 `364492e38a3a06d221ac75da7f6621ada3f2361cd24fde11ba79091e9f40efcf`; [upstream code](https://github.com/ByteDance-Seed/Depth-Anything-3) pinned revision `3d835ec1a5802d64a8b8b15f817a1ab54809bfe4`. Weights are not shipped. Output geometry combines learned estimation and mapped alignment; geometry derived from OSM retains source database attribution.

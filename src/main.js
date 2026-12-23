@@ -19,7 +19,7 @@ import {makeWaveNormalData} from './waterNormals.js';
 import './style.css';
 
 const params=new URLSearchParams(location.search);
-if(params.get('panoramaStudy')==='1'){await import('./panoramaStudy.js');}else{
+if(params.get('panoramaStudy')==='1'){await import('./panoramaStudy.js');}else if(params.get('neuralStudy')==='1'){await import('./neuralRowStudy.js');}else{
 
 const referenceName=params.get('reference');
 const reference=referenceViews[referenceName];
@@ -121,7 +121,7 @@ if(!night&&params.get('facades')!=='off'){
  const local=await Promise.all(centralRowKeys.map(k=>loader.loadAsync(assetUrl('facades/'+k+'-facade.webp'))));
  for(const tex of local){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
  const taiwanSouth=await loader.loadAsync(assetUrl('facades/taiwan-south.webp'));taiwanSouth.colorSpace=THREE.SRGBColorSpace;taiwanSouth.anisotropy=8;
- facadeMaps={customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank,taiwanSouth,central:Object.fromEntries(centralRowKeys.map((k,i)=>[k,local[i]]))};
+ facadeMaps={customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank,taiwanSouth,neuralRelief:params.get('neuralRelief')==='1',central:Object.fromEntries(centralRowKeys.map((k,i)=>[k,local[i]]))};
 }else if(night&&params.get('facades')!=='off'){
  const loader=new THREE.TextureLoader(),[telegraphNight,bankNight]=await Promise.all(['telegraph-night.webp','bank-of-china-night.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
  for(const tex of [telegraphNight,bankNight]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
@@ -138,6 +138,8 @@ const weatherButton=document.querySelector('#weather');weatherButton.textContent
 const daylightButton=document.querySelector('#daylight');
 daylightButton.disabled=night;daylightButton.textContent=sunny?'Overcast daylight':'Sunny daylight';
 const skylineButton=document.querySelector('#skyline-capture');skylineButton.textContent=photoSkyline?'Original modeled skyline':'Photographic skyline study';skylineButton.onclick=()=>{const next=new URLSearchParams(location.search);if(photoSkyline)next.delete('skylineCapture');else{next.set('skylineCapture','1');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
+const neuralReliefButton=document.querySelector('#neural-relief');neuralReliefButton.textContent=params.get('neuralRelief')==='1'?'Original facade relief':'Neural facade relief';neuralReliefButton.onclick=()=>{const next=new URLSearchParams(location.search);if(params.get('neuralRelief')==='1')next.delete('neuralRelief');else{next.set('neuralRelief','1');next.set('plaza','1');next.delete('weather');}location.search=next.toString();};
+document.querySelector('#neural-row').onclick=()=>{location.search='?neuralStudy=1'};
 document.querySelector('#panorama-study').onclick=()=>{location.search='?panoramaStudy=1'};
 const plazaButton=document.querySelector('#plaza');plazaButton.textContent=plaza?'River-edge corridor':'Explore plaza and sidewalk';plazaButton.onclick=()=>{const next=new URLSearchParams(location.search);if(plaza)next.delete('plaza');else next.set('plaza','1');location.search=next.toString();};
 document.querySelector('#dense-capture').onclick=()=>{location.search='?weather=night&capturedFacade=1&captureDense=1&captureView=1&plaza=1'};
@@ -222,6 +224,6 @@ function frame(now){
 }
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,photoVisitorCount:()=>visitors.photoCount??0,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
+window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,photoVisitorCount:()=>visitors.photoCount??0,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,neuralRelief:()=>!!facadeMaps?.neuralRelief,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
 
 }

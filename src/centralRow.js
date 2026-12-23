@@ -1,6 +1,7 @@
 // Distinct photo-informed buildings along the central Bund. Dimensions other
 // than the mapped frontage are visual estimates, not surveyed architecture.
 import * as THREE from 'three';
+import neuralRelief from '../data/reconstruction/neural-front-depth.json' with {type:'json'};
 const params={
  '178405872':{key:'communications',body:23.5,total:30.8,floors:6,bays:6,color:0xb9a57e,crown:'step',cols:[.44,.55],columnDepth:.24},
  '178405875':{key:'russo',body:18.5,total:18.5,floors:3,bays:5,color:0xb8aa94,crown:'pediments',cols:[.36,.61],columnDepth:.4},
@@ -59,8 +60,11 @@ export function addCentralRow(scene,b,edge,night,facadeMaps){
   const material=new THREE.MeshStandardMaterial({map:photo,color:0xffffff,roughness:.88,metalness:0,emissive:0xffffff,emissiveMap:photo,emissiveIntensity:.12,alphaTest:.45,side:THREE.FrontSide});
   material.userData.fixedPhoto=true;
   const base=.65,geo=new THREE.PlaneGeometry(w,p.total-base,72,90),pos=geo.attributes.position,uv=geo.attributes.uv;
+  const predicted=facadeMaps?.neuralRelief?neuralRelief.fronts[b.id]:null;
+  const raw=predicted?Uint8Array.from(atob(predicted.depthMM),c=>c.charCodeAt(0)):null;const dv=raw?new DataView(raw.buffer):null;
   for(let i=0;i<pos.count;i++){
    const u=uv.getX(i),v=uv.getY(i);
+   if(dv){pos.setZ(i,dv.getInt16(i*2,true)/1000);continue;}
    // Photo-informed approximate column and floor relief, not neural or
    // measured depth. Keep the photograph registered on a single surface.
    let d=0;const windowBand=THREE.MathUtils.smoothstep(v,.18,.25)*(1-THREE.MathUtils.smoothstep(v,.74,.86));
@@ -68,7 +72,7 @@ export function addCentralRow(scene,b,edge,night,facadeMaps){
    for(let j=1;j<p.floors;j++)d+=.10*Math.exp(-(((v-j/p.floors)/.006)**2));
    pos.setZ(i,d);
   }
-  geo.computeVertexNormals();const mesh=new THREE.Mesh(geo,material);mesh.rotation.y=Math.PI/2;mesh.position.set(.38,(p.total+base)/2,0);g.add(mesh);
+  geo.computeVertexNormals();const mesh=new THREE.Mesh(geo,material);mesh.rotation.y=Math.PI/2;mesh.position.set(predicted?.50:.38,(p.total+base)/2,0);g.add(mesh);
  }
  if(!night&&p.key==='taiwan'&&facadeMaps?.taiwanSouth){
   let e=null;
