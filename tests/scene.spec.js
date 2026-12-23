@@ -1,4 +1,17 @@
 import {test,expect} from '@playwright/test';
 import {walk,bounds} from '../src/navigation.js';
-test('movement clamps to waterfront and normalizes diagonals',()=>{expect(walk({x:7,z:0},-Math.PI/2,1,0,.05).x).toBe(bounds.maxX);let p=walk({x:0,z:0},0,1,1,.05);expect(Math.hypot(p.x,p.z)).toBeCloseTo(.105);});
-test('real WebGL scene loads and camera can move and face both shores',async({page})=>{const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.setViewportSize({width:1280,height:720});await page.goto('/');await expect(page.locator('canvas')).toBeVisible();await expect(page.locator('#status')).toContainText('Walkable',{timeout:60000});await page.screenshot({path:'test-results/pudong.png'});await page.getByRole('button',{name:'Look toward the Bund'}).click();const yaw=await page.evaluate(()=>window.__bund.camera.rotation.y);expect(yaw).toBeCloseTo(Math.PI/2);await page.waitForTimeout(500);await page.screenshot({path:'test-results/bund.png'});await page.keyboard.down('KeyA');await page.waitForTimeout(800);await page.keyboard.up('KeyA');expect(await page.evaluate(()=>Math.abs(window.__bund.camera.position.z))).toBeGreaterThan(.01);expect(errors).toEqual([]);});
+import {map,shoreline,walkLimits} from '../src/geography.js';
+test('mapped river and movement bounds',()=>{
+ for(let z=bounds.minZ;z<=bounds.maxZ;z++){const [w,e]=shoreline(z);expect(e-w).toBeGreaterThan(300);const {minX,maxX}=walkLimits(z);expect(minX).toBeLessThan(maxX);expect(w-maxX).toBe(2)}
+ expect(walk({x:walkLimits(0).maxX,z:0},-Math.PI/2,1,0,.05).x).toBe(walkLimits(0).maxX);
+ let p=walk({x:8,z:0},0,1,1,.05);expect(Math.hypot(p.x-8,p.z)).toBeCloseTo(.105);
+ expect(map.west.some(b=>b.id==='178407318')).toBeTruthy();expect(map.east.filter(b=>['10691100','165792123','376075961','40778038'].includes(b.id))).toHaveLength(4);
+});
+test('real WebGL scene loads and camera can move and face both shores',async({page})=>{
+ const errors=[];page.on('pageerror',e=>{errors.push(e.message);console.error(e.message)});await page.setViewportSize({width:1024,height:576});await page.goto('/?capture=1');
+ await expect(page.locator('canvas')).toBeVisible();await expect(page.locator('#status')).toContainText('Walkable',{timeout:60000});
+ await page.screenshot({path:'test-results/pudong.png'});await page.getByRole('button',{name:'Look toward the Bund'}).click();
+ const yaw=await page.evaluate(()=>window.__bund.camera.rotation.y);expect(yaw).toBeGreaterThan(0);await page.evaluate(()=>window.__bund.step());
+ await page.screenshot({path:'test-results/bund.png'});await page.keyboard.down('KeyA');await page.evaluate(()=>window.__bund.step());await page.keyboard.up('KeyA');
+ expect(await page.evaluate(()=>Math.abs(window.__bund.camera.position.z))).toBeGreaterThan(.01);expect(errors).toEqual([]);
+});

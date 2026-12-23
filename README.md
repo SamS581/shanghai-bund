@@ -25,3 +25,6 @@ Project initialized. No reconstruction assets acquired, renderer implemented or 
 ## Prototype 0.1 — development checkpoint
 \`npm ci\`, then \`npm run dev\`. Open the printed local URL. Click Explore to lock the mouse; WASD/arrow keys move, Shift runs, Esc releases. East/west buttons orient the camera. The 360 m route and rail collision are **illustrative**, not surveyed. This is an authored Three.js/WebGL study, not a photographic reconstruction. 
 \`npm run build\` builds the static application. \`npx playwright install chromium --only-shell\` installs the test browser; \`npm test\` checks navigation and browser rendering. 
+
+## Prototype 0.2 — geospatial massing
+The route now follows the mapped Huangpu shoreline for approximately 400 m. Both banks and 129 building footprints come from OpenStreetMap; the principal Pudong towers have distinct authored silhouettes. Building heights not explicitly provided by the source are estimates, and facade materials, precise elevations and landmark architectural details remain approximations. See [data provenance and license](data/README.md). No third-party photography or scan has been imported.

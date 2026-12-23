@@ -1,8 +1,8 @@
 # Asset register / geographic gate
 
-All geometry and paving/water textures in v0.1 are authored placeholders; no third-party photographs or city meshes are included. Building plan, placement, and promenade dimensions are illustrative. Three named high-rise height references (632, 492 and 420.5 m) are from [CTBUH Shanghai](https://www.skyscrapercenter.com/index.php/city/shanghai); silhouettes remain simplified.
-- [OpenStreetMap](https://www.openstreetmap.org/copyright): ODbL geodata; retain origin and attribution; share derived database as applicable. Initial Overpass retrieval returned HTTP 406. No OSM coordinates imported. Next: obtain a bounded waterfront extract with the correct central Bund longitude near 121.485 E, validate it, then replace placeholder positions with a local metric projection.
-- [Poly Haven Shanghai Bund](https://polyhaven.com/a/shanghai_bund): CC0 nighttime equirectangular HDR photo, not daylight, not a translational 3D scene. Candidate for a separately labeled night comparison. Not imported.
-- UrbanScene3D and any third-party scans: excluded until redistribution rights and exact coverage are established.
+- [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL 1.0: local river boundary, west/east building footprints, height/level tags from the bounded XML API extracts. Transformed database included with [provenance, reproducibility and licensing](../data/README.md) and visible attribution. OSM data is not a precision survey.
+- Original procedural architecture and textures: landmark outline approximations, facade materials, railings, paving, sky and water. Heights from source tags where available; floor-based or default estimates are labeled. No third-party imagery.
+- [Poly Haven Shanghai Bund](https://polyhaven.com/a/shanghai_bund): CC0 nighttime equirectangular HDR photo, not daylight, not a translational 3D scene. Candidate for reference/lighting in a separately labeled night comparison. Not imported.
+- UrbanScene3D and other scans: excluded until exact coverage and redistribution rights are established.
 
-Next visual gate: replace west-bank shoreline and landmark footprints with source-verified geometry; implement individual landmark facades from cleared references; compare eye-level renders to real matched viewpoints. Never label the current scene photorealistic.
+Next visual gate: reconstruct landmark-specific facade proportions and detailed physical materials, verify actual pedestrian elevation and geometry, and align eye-level images with legally cleared matched viewpoints. Current scene is mapped massing, not photorealistic.
