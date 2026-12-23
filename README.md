@@ -105,3 +105,6 @@ The China Merchants Steam Navigation Company, Great Northern Telegraph and Bank 
 
 ## Checkpoint 0.25 — first real photograph-derived building surface
 A CPU COLMAP reconstruction of four CC BY 4.0 night photographs recovered 4,631 3D points and registered all four cameras. Approximate geographic alignment and sparse filtered triangulation produce an actual 5,821-triangle textured facade patch. Select **Captured night facade** to inspect this explicitly experimental partial reconstruction from the walkable path. The ordinary authored day/night view remains available. See [method and limitations](docs/RECONSTRUCTION_NEXT.md).
+
+## Checkpoint 0.26 — regularized captured relief
+A 32,046-triangle coherent facade relief interpolates measured depth from the sparse reconstruction and uses a planar fallback where capture support is weak. The same actual registered night photograph is mapped to the reconstructed surface. This reduces gaps while making estimated areas explicit in the documented confidence layer. Use `captureRaw=1` to see the prior incomplete sparse patch.

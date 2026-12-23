@@ -145,3 +145,14 @@ test('captured facade is valid sparse geometry tied to the local Bund frame',asy
   expect(d.positions[i+2]).toBeGreaterThan(270);expect(d.positions[i+2]).toBeLessThan(306);
  }
 });
+
+test('regularized facade records measured support and packed geometry arrays',async()=>{
+ const {default:g}=await import('../data/reconstruction/telegraph-capture-relief.json',{with:{type:'json'}});
+ const n=g.nx*g.ny;
+ expect(n).toBe(g.stats.vertices);
+ expect(2*(g.nx-1)*(g.ny-1)).toBe(g.stats.triangles);
+ expect(Buffer.from(g.depthMillimetersLE,'base64').length).toBe(n*2);
+ expect(Buffer.from(g.uv16LE,'base64').length).toBe(n*4);
+ expect(Buffer.from(g.confidence8,'base64').length).toBe(n);
+ expect(g.stats.confidence_over_0_3_fraction).toBeCloseTo(.731,3);
+});

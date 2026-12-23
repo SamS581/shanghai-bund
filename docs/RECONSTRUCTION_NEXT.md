@@ -65,3 +65,12 @@ CHROMIUM_PATH=/path/to/chromium node scripts/verify_captured_facade.mjs
 ```
 
 In the viewer select **Captured night facade** or use `?weather=night&capturedFacade=1&captureView=1`. Optional `capturePoints=1` draws a diagnostic through-depth point overlay. All derived capture data/texture is CC BY 4.0, attributed to Chainwit. in the app and here. No raw photographs are shipped. The offline test rendered original, surface and point overlay through WebGL without external requests or page errors.
+
+## v0.26 — coherent photo-derived relief surface
+Raw sparse triangulation has visible gaps and discontinuities. A separate repeatable 2.5D regularization fits a low-frequency robust plane to the captured points, interpolates nearby residual depth on a ~20 cm grid, and fades unsupported regions to that estimated plane. It then projects the same registered frame 02 into the pre-detrended reconstructed surface to obtain UVs. The output is 16,280 grid vertices, 32,046 triangles; 73.1% of grid samples have heuristic evidence confidence greater than 0.3. Displayed residual depth range −0.630 to +0.452 m. This confidence is a neighbor support heuristic, not a calibrated probability or accuracy guarantee. The other 26.9% of samples have weaker support or planar fallback. The front geometry is largely captured-informed relief over a planar proxy, not a dense surface scan or Gaussian splat.
+
+Reproduce after the sparse alignment using:
+```sh
+python scripts/build_telegraph_relief.py OUTPUT_DIR/sparse/0 data/reconstruction
+```
+The grid stores quantized residual depths, projected UVs and confidence as compact little-endian base64 arrays. In the experimental captured night mode it is now the default surface. `captureRaw=1` restores the original sparse triangles; `capturePoints=1` shows the diagnostic points. The test renders authored baseline, raw surface, regularized surface and points from the same walkable camera.
