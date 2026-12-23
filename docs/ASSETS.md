@@ -186,3 +186,6 @@ Source: [Aerial View of Shanghai Bund Skyline](https://www.pexels.com/video/aeri
 
 ### Aerial canopy observations (v0.46)
 `data/reconstruction/aerial-canopies.json` derives approximate vegetation canopy centers, extents and local-relative height estimates from the calibrated changen chan Pexels aerial stereo asset (see v0.45). The green mask and spatial density peaks are observational estimates, not an individual-tree survey. The actual rendered broadleaf cards and bark remain the previously licensed foliage assets; the new tree geometry is authored around the measured canopy estimates.
+
+### Historic lower promenade floral wall (v0.47)
+Source: Balon Greyjoy, [20191112 HSBC Building Bund walkway-1.jpg](https://commons.wikimedia.org/wiki/File:20191112_HSBC_Building_Bund_walkway-1.jpg), CC0 1.0 as verified in Wikimedia file metadata. Source was cropped and perspective-rectified to form `public/materials/bund-flower-wall-2019.webp` and `bund-lower-paving-2019.webp`; flower-petal color mask creates `bund-flower-petal-card.webp`. Texture used as a repeating historical appearance sample on modeled approximate wall and small 3D relief. No visitors or faces included in crops. Actual plants and seasonal patterns today may differ. Existing leaf texture is reused under its earlier license.
