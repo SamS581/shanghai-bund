@@ -544,3 +544,21 @@ accuracy. Vertical origin and individual surfaces still require validation.
 The original-resolution frames and provider cluster/mesh binaries remain
 outside Git; this commit includes reproducible validation scripts, aggregate
 metrics, and image checksums. No token is stored in the repository or build.
+
+### Checkpoint 95 — seam pilot and entire held-out image positions
+A 35.3 m segment of the November 2026 panorama route crosses the validated
+boundary between WS85oqDfABQcTmxRhGF0uv and aQPvSjIhoViJLgMOdcxnEp. Thirteen
+original camera positions are selected; ten train and three are reserved
+entirely for appearance evaluation (z approximately -31.1, -40.7, -52.8 m).
+The frozen official computed camera poses are a shared prior; the provider
+could have used the entire survey to estimate them, so this is not an
+independently calibrated ground-truth pose benchmark. The original image
+capture is 7680 x 3840, processed textures are 3840 x 1920. SegFormer b0
+Cityscapes masks are generated from ten overlapping rectified perspectives
+per camera. Dynamic-object classes are excluded conservatively; segmentation
+misses remain possible. Candidate terrain labels alone do not establish
+ground geometry (water or sky can be mislabeled; downward direction, matching,
+and support checks are required). The withheld image colors, depth and
+features must not enter the fitted reconstruction. The two-source depth
+sweep and shared-pavement fitter run on the training split only. This is
+preparation for the actual reconstruction; no visual realism claim yet.
