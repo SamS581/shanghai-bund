@@ -168,3 +168,6 @@ The three public/video/customs-walk-{29,41,49}.webp textures contain only manual
 
 ### v0.40 west sidewalk materials
 The new public/materials/bund-sidewalk-cobbles.webp and bund-sidewalk-tactile.webp are perspective-corrected crops from frame 029 of the previously attributed March 2026 LOVE SHANGHAI video, CC BY 4.0. They contain no people, text overlays or watermarks, and are repeated along the nearby illustrative west-side sidewalk. The public/facades/customs-sidewalk.webp sample is reused on broad paving.
+
+### v0.41 HSBC roaring lion
+The multi-view masked photographic atlas, vertex colors and silhouette/depth evidence derive from LOVE SHANGHAI's already attributed March 2026 video (CC BY 4.0); the 12 extracted frames show the north roaring-lion replica at the former HSBC entrance. No unmasked original frames are shipped in this asset; the model is a newly reconstructed approximate geometry and color sampling. Source date and license are recorded in v0.38. [HSBC history exhibition](https://history.hsbc.com/exhibitions/roaring-to-life) describes the original 1923 sculptures. The captured object is the modern replica shown in the video, not the original museum sculpture. The new plinth material is a stone face crop from source frame 012, perspective-rectified and reused on modeled pedestal surfaces. Statue scale and modeled placement are estimates.

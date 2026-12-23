@@ -6,7 +6,7 @@ import path from 'node:path';
 const cwd=process.cwd();
 const result=await build({entryPoints:['src/main.js'],bundle:true,write:false,format:'esm',target:'es2022',minify:true,platform:'browser',loader:{'.css':'empty','.json':'json'},define:{'import.meta.env.BASE_URL':'"./"'}});
 const js=result.outputFiles[0].text.replace(/<\/script/gi,'<\\/script');
-const mime={'.webp':'image/webp','.hdr':'application/octet-stream','.glb':'model/gltf-binary'};
+const mime={'.webp':'image/webp','.hdr':'application/octet-stream','.glb':'model/gltf-binary','.gz':'application/octet-stream'};
 async function walk(dir){
  const files=[];for(const item of await readdir(dir,{withFileTypes:true})){const p=path.join(dir,item.name);if(item.isDirectory())files.push(...await walk(p));else if(mime[path.extname(p)])files.push(p)}return files;
 }

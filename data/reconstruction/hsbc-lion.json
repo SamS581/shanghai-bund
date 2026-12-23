@@ -1,0 +1,61 @@
+{
+  "registered": 12,
+  "points": 8573,
+  "reprojectionPx": 0.4422531202160373,
+  "mask_views": [
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30
+  ],
+  "silhouette_voxels": 244149,
+  "depth_carved_voxels": 74627,
+  "stereo": [
+    {
+      "frame": 18,
+      "support_pixels": 46531,
+      "support_fraction": 0.9460212255519863,
+      "same_source_sparse_count": 2020,
+      "median_relative_difference": 0.007750697678573672
+    },
+    {
+      "frame": 26,
+      "support_pixels": 44726,
+      "support_fraction": 0.9465018834384391,
+      "same_source_sparse_count": 1534,
+      "median_relative_difference": 0.004757690455644811
+    }
+  ],
+  "hull_vertices": 32524,
+  "hull_triangles": 65020,
+  "estimated_dimensions_m": [
+    2.1500000953674316,
+    1.3565783500671387,
+    0.9499253034591675
+  ],
+  "observed_vertex_fraction": 0.435893494035174,
+  "photo_textured_face_fraction": 0.3559366348815749,
+  "texture_atlas_size": [
+    2880,
+    1620
+  ],
+  "raw_bounds": [
+    [
+      -3.9275877820033136,
+      -3.522503461676937,
+      7.207561406925919
+    ],
+    [
+      6.5977286928460535,
+      3.219133770050992,
+      12.063694714635377
+    ]
+  ],
+  "scale_assumed_length_m": 2.15,
+  "limitations": "Visual hull constrained by silhouettes and carved by supported calibrated stereo depths, not full surface scan. Back and concavities not measured; scale assumed. Actual source photo colors where visible."
+}

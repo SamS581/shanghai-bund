@@ -5,7 +5,7 @@ const mat=(c,r=.7,m=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,meta
 const trim=mat(0xbeb9ab), recess=mat(0x303a3d,.52,.09), frame=mat(0x555c57,.7,.1), copper=mat(0x436660,.46,.25), roof=mat(0x9a9c93), cream=mat(0xe8e0c6), hand=mat(0x303638), darkStone=mat(0x96978d);
 function box(g,x,y,z,w,h,d,m){const o=new THREE.Mesh(cube,m);o.position.set(x,y,z);o.scale.set(w,h,d);g.add(o);return o}
 function cylinder(g,x,y,z,r1,r2,h,m,s=16){const o=new THREE.Mesh(new THREE.CylinderGeometry(r1,r2,h,s),m);o.position.set(x,y,z);g.add(o);return o}
-function frontEdge(ring){
+export function frontEdge(ring){
  let best;
  for(let i=0;i<ring.length;i++){
   let a=ring[i],b=ring[(i+1)%ring.length];if(a[1]>b[1])[a,b]=[b,a];
@@ -218,7 +218,8 @@ export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
   if(!photo&&(!hsbc||i<5||i>11))box(g,.37,(height+base)/2,-w/2+i*spacing,.47,height-base-.6,.42,trim);
  }
  const portico=customs&&facadeMaps?.customsPortico;
- if(!portico){cornice(g,base-1,w);box(g,.35,1.1,0,.7,2.2,w,trim);}
+ if(!portico&&!(hsbc&&photo)){cornice(g,base-1,w);box(g,.35,1.1,0,.7,2.2,w,trim);}
+ else if(hsbc&&photo){box(g,.24,.33,0,.48,.66,w,new THREE.MeshStandardMaterial({color:0x8b8174,roughness:.94}));}
  else{
   // The original full-width base obstructs the actual Custom House gates.
   const side=(w-12)/2;

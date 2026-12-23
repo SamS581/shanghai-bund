@@ -188,3 +188,20 @@ Here WALK_VIDEO_DIR contains frames/ and the generated alignment.json. The rende
 
 ## v0.40 hybrid mapped context
 Captured video surfaces are now optionally rendered alongside the mapped buildings and street, selecting the nearest source patch. Vertex-alpha edge feathering softens the transition to authored context; it does not solve occluded geometry or inconsistent texture placement. The diagnostic still exhibits visible ghosting and is disabled by default. The original isolated stereo inspection remains available. The local sidewalk boundaries extend from z=108 to z=145 with conservative clearance from the modeled building frontage and road. The street-side location is separate from the default shoreline navigation. Actual photographed granite, cobbles and tactile paving improve the modeled context in the central-west frontage. The repeated tile pattern and exact placement of these strips are estimates. Test three geographically anchored video cameras with and without the experimental context via scripts/verify_video_context.mjs.
+
+## v0.41 close-range object reconstruction
+The March video contains a camera pass around the northern roaring lion replica. Twelve registered images produced 8,573 COLMAP points and 0.442 px mean reprojection error. Nine manually bounded and GrabCut-refined silhouettes are used for volumetric carving. The robust object-point search bounds exclude the wall behind it. Two calibrated 101-plane depth sweeps of the actual bronze surface have approximately 94.6% heuristic support, with same-source sparse-depth relative median disagreements of 0.775% and 0.476%; these metrics are internal consistency, not independent surveyed accuracy. The supported depth observations carve 74,627 voxels from the initial silhouette hull. Smoothed voxel isosurfacing yields 65,020 triangles, a multi-view photo atlas on 23,143 faces and observed photo colors on about 43.6% of vertices and approximate color on hidden surfaces. The object is closed for inspection but backside volume and concavities remain inferred. Absolute length is assumed at 2.15 m because a reliable measured size was not located. The north-entrance placement and stone pedestal are approximate.
+ 
+Reproduce using the March video segment around 1:55–2:10. The local segment copied near second 89 begins at its previous keyframe; cut the lion pass starting 30 seconds into that segment and sample at 3 fps. Use 010,012,...032 in the COLMAP sequential input. The reconstruction scripts are:
+```sh
+python scripts/sfm_walk_video.py lion-sfm-input lion-sfm
+python scripts/lion_masks.py WALK_VIDEO_DIR
+python scripts/lion_object_points.py WALK_VIDEO_DIR lion-sfm/sparse/0
+python scripts/lion_stereo.py WALK_VIDEO_DIR lion-sfm/sparse/0
+python scripts/reconstruct_lion_hull.py WALK_VIDEO_DIR lion-sfm/sparse/0 output
+gzip -n -9 -c output/hsbc-lion.glb > public/models/hsbc-lion.glb.gz
+cp output/hsbc-lion.json data/reconstruction/
+npm run portable
+CHROMIUM_PATH=/path/to/chromium node scripts/verify_lion.mjs
+```
+Requires CPU OpenCV, PyCOLMAP, SciPy, NumPy and scikit-image. A trained Gaussian splat is not claimed; this is a calibrated silhouette volume refined by measured-from-images stereo depths and actual photo colors.
