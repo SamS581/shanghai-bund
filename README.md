@@ -65,3 +65,6 @@ Three west-bank landmark photo studies use rectified, licensed CC BY-SA facade i
 
 ## Prototype 0.12 — mapped promenade and roadway
 The actual OpenStreetMap pedestrian multipolygon replaces the constant-width walkway assumption. The modeled plaza now widens and narrows according to its mapped outline, and the 400 m walkable band follows the river-facing intervals after subtracting mapped inner rings. The boulevard, curbs, vegetation, lights, traffic and railing-edge visitors follow separate mapped road/promenade lines rather than offsets from a fictional straight roadway. Exact elevation and fixture positions remain approximations. Walking at corridor narrowings stops at the boundary rather than snapping the user sideways.
+
+## Prototype 0.13 — independent skyline validation
+A new July 2026 comparison camera is fitted using three tower tips, then evaluated against two excluded sphere centers (10.81 px RMSE at 960 × 720). It is not a whole-image metric. See [reference method](docs/REFERENCE_VIEWS.md) and [captured reconstruction plan and source audit](docs/RECONSTRUCTION_NEXT.md). Try `?reference=july2026` to inspect this camera in the browser without the optional photograph projection.
