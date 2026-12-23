@@ -33,3 +33,11 @@ test('experimental photo projection compiles on real geometry',async({page})=>{
  }
  expect(errors).toEqual([]);
 });
+test('height sources prioritize published values, then OSM tags and independent raster estimates',async()=>{
+ const {resolvedHeight}=await import('../src/heights.js');
+ const get=id=>[...map.west,...map.east].find(b=>b.id===id);
+ expect(resolvedHeight(get('520990197')).height).toBe(252);
+ expect(resolvedHeight(get('165792123')).height).toBe(632);
+ expect(resolvedHeight(get('40779113')).source).toBe('CNBH-10m estimate');
+ expect(resolvedHeight(get('40779113')).height).toBeGreaterThan(12);
+});

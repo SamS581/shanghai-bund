@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {map,center,towerCenter} from './geography.js';
 import {addLandmark} from './landmarks.js';
+import {resolvedHeight} from './heights.js';
 
 const cube=new THREE.BoxGeometry(1,1,1);
 const material=(color,roughness=.83,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
@@ -56,11 +57,28 @@ export function buildCity(scene,landmarkStone){
     // Untagged structure crosses the promenade and obscures the verified camera photograph.
     // Retain its source footprint in the database; omit above-grade mass until its elevation is resolved.
     if(b.id==='160033736')continue;
-    const h=b.height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
+    const h=resolvedHeight(b).height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
     if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone);if(landmark){queue(landmark);landmark.removeFromParent()}}
   }
   for(const b of map.east){
-    if(!special.has(b.id)){queue(polygonMesh(b.ring,b.height,b.height<35?eastLow:modern,eastRoof));continue}
+    if(!special.has(b.id)){
+      const {height:h,source}=resolvedHeight(b);
+      if(source.startsWith('CVU')){
+        const [x,z]=center(b),base=Math.min(24,h*.12);
+        queue(polygonMesh(b.ring,base,eastLow,eastRoof));
+        if(b.id==='164971470'){
+          // The OSM polygon is the shared complex; model two approximate shafts.
+          for(const [ox,oz] of [[-17,-20],[18,18]]){
+            const ring=[[-17,-21],[17,-21],[17,21],[-17,21]].map(([dx,dz])=>[x+ox+dx,z+oz+dz]);
+            const g=polygonMesh(ring,h-base,modern,eastRoof);g.position.y=base;queue(g);
+          }
+        }else{
+          const ring=b.ring.map(([a,c])=>[x+(a-x)*.68,z+(c-z)*.68]);
+          const g=polygonMesh(ring,h-base,modern,eastRoof);g.position.y=base;queue(g);
+        }
+      }else queue(polygonMesh(b.ring,h,h<35?eastLow:modern,eastRoof));
+      continue
+    }
     const [x,z]=towerCenter(b);
     if(b.id==='165792123'){
       const sections=Array.from({length:100},(_,i)=>{const t=i/99;return [632*t,54*(1-.43*t),t*2.1]});

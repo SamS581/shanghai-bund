@@ -37,3 +37,6 @@ The [reference-camera protocol](docs/REFERENCE_VIEWS.md) adds two CC0 photo comp
 
 ## Prototype 0.5 — experimental photo-assisted surfaces
 Enable **Photo detail** or open `?photo=1` to project the two licensed, masked reference photographs onto the actual 3D mesh surfaces. This does not replace the scene with a flat photo; camera movement and depth remain three-dimensional. The projection fades away as the player moves beyond 145 m from each capture position. For direct comparison, open `?reference=pudong&photo=1` or `?reference=bund&photo=1`. It is deliberately optional: baked lighting, inaccurate silhouettes and occlusions can produce texture misalignment. The standard PBR scene remains available.
+
+## Prototype 0.6 — independent height refinement
+A [clipped 10 m observational height estimate](data/HEIGHTS.md), sourced from CC BY 4.0 CNBH-10m data and stored independently of the OSM database, replaces 92 prior default heights. Six additional individually verified high-rise heights and distinct tower/podium geometry improve the Pudong context. The raster has a low maximum in this crop (~41 m), so skyscrapers depend on published building-specific heights. Photographic projection remains optional.

@@ -18,3 +18,5 @@ Next visual gate: reconstruct landmark-specific facade proportions and detailed 
 - `public/photos/pudong.webp` SHA-256 `89954bee2b83d0dcdb9b8fda8087e2586d20c581c56bdadb6be650c61c893eef`.
 - `public/photos/bund.webp` SHA-256 `83cbc66bcb1ece091a982a2a97e41fd8d720b976098e2b91811749fdc90bb877`.
 - Projected pixels are view-dependent textures on the 3D meshes. Inaccurate geometry, occlusions, lighting baked into the photos, and two different image dates limit fidelity. These images cannot support a true Gaussian-splat reconstruction without many overlapping camera views.
+
+v0.6: separate [CNBH height grid source and license](../data/HEIGHTS.md); CC BY 4.0. Six individual architectural-height facts verified from Skyscraper Center building pages. No new imagery or commercial 3D asset imported.
