@@ -6,10 +6,11 @@ import { Water } from 'three/addons/objects/Water.js';
 import { walk,walkPlaza,walkCustoms,walkLion,bounds } from './navigation.js';
 import { shoreline, map, center, promenade, promenadeData, plazaContains } from './geography.js';
 import { buildCity } from './city.js';
+import {loadBundCenterTexture} from './bundCenter.js';
 import {centralRowKeys} from './centralRow.js';
 import {buildTerraces,addRailContactShadows} from './terraces.js';
 import {buildFlowerWalk,flowerLimits,walkFlower} from './flowerWalk.js';
-import {buildNorthDeck,northDeckIntervals,walkNorthDeck} from './northDeck.js';
+import {buildNorthDeck,northDeckIntervals,walkNorthDeck,northDeckElevation,northSteps} from './northDeck.js';
 import {walkCaptured,capturedPathStats} from './capturedStreetWalk.js';
 import {pbrMaterial} from './materials.js';
 import {buildStreet} from './streetscape.js';
@@ -43,6 +44,7 @@ const denseCapture=capturedFacade&&params.get('captureDense')==='1';
 const correctedOverlay=params.get('correctedOverlay')==='1'&&!night;
 const northDeckClose=params.get('northDeck')==='1';
 const northDeckSurface=params.get('northDeckSurface')!=='off';
+const raisedNorthDeck=realism&&northDeckSurface&&params.get('flatDeck')!=='1';
 let correctedOverlayVisible=params.get('overlay')!=='off';
 const flowerClose=params.get('flowerClose')==='1'&&!night&&!correctedOverlay;
 const plaza=params.get('plaza')==='1'&&!flowerClose;
@@ -69,7 +71,7 @@ if(night){
 }else if(sunny){
  const [hdr,bg]=await Promise.all([new HDRLoader().loadAsync(assetUrl('sky/sunny.hdr')),new THREE.TextureLoader().loadAsync(assetUrl(julySkyline?'panorama/pudong-july-sky.webp':'sky/sunny.webp'))]);hdr.mapping=THREE.EquirectangularReflectionMapping;bg.mapping=THREE.EquirectangularReflectionMapping;bg.colorSpace=THREE.SRGBColorSpace;scene.environment=hdr;scene.environmentIntensity=1.15;scene.background=bg;scene.backgroundIntensity=julySkyline?1:.95;sky.visible=false;
 }else if(overcast){
- const [hdr,backdrop]=await Promise.all([new HDRLoader().loadAsync(assetUrl('sky/overcast.hdr')),new THREE.TextureLoader().loadAsync(assetUrl('sky/overcast.webp'))]);
+ const [hdr,backdrop]=await Promise.all([new HDRLoader().loadAsync(assetUrl('sky/overcast.hdr')),new THREE.TextureLoader().loadAsync(assetUrl(realism&&params.get('photoClouds')!=='off'?'sky/promenade-clouds.webp':'sky/overcast.webp'))]);
  hdr.mapping=THREE.EquirectangularReflectionMapping;backdrop.mapping=THREE.EquirectangularReflectionMapping;backdrop.colorSpace=THREE.SRGBColorSpace;
  scene.environment=hdr;scene.environmentIntensity=1.35;scene.background=backdrop;scene.backgroundIntensity=.92;sky.visible=false;
  if(photoSkyline){scene.backgroundIntensity=.84;}
@@ -151,8 +153,8 @@ for(let z=-440;z<440;z+=photoWaterfront?waterfrontLayout.bandSpacing:12){
 let photoWaterfrontStats=null;
 if(photoWaterfront){photoWaterfrontStats=buildWaterfrontRail(scene,railingStone,night);instances(bands,waterfrontMaterials.band);}else{instances(rails,metal);instances(walls,railingStone);instances(piers,railingStone);instances(bands,bandMaterial);}
 const terraceStats=detailedStreet&&!flowerClose?buildTerraces(scene,paving,northDeckSurface):null;
-const deckStats=detailedStreet&&northDeckSurface?await buildNorthDeck(scene,paving):null;
-let northRailStats=null;if(detailedStreet&&northDeckSurface&&params.get('northRail')!=='off'){const {buildNorthRail}=await import('./northRail.js');northRailStats=await buildNorthRail(scene,night);}
+const deckStats=detailedStreet&&northDeckSurface?await buildNorthDeck(scene,paving,raisedNorthDeck):null;
+let northRailStats=null;if(detailedStreet&&northDeckSurface&&params.get('northRail')!=='off'){const {buildNorthRail}=await import('./northRail.js');northRailStats=await buildNorthRail(scene,night,raisedNorthDeck?northSteps.height-.025:0);}
 const flowerStats=flowerClose?await buildFlowerWalk(scene,paving):null;
 if(detailedStreet)addRailContactShadows(scene,piers.filter(p=>p[1]===.43).map(p=>[p[0],p[2]]));
 let facadeMaps=null;
@@ -179,6 +181,7 @@ const southernEnabled=params.get('southernLandmarks')!=='off';facadeMaps=facadeM
 if(!night&&southernEnabled&&params.get('facades')!=='off'){const {loadSouthernLandmarks}=await import('./southernLandmarks.js');facadeMaps.southern=await loadSouthernLandmarks();}
 const northernEnabled=params.get('northernLandmarks')!=='off';facadeMaps.northernEnabled=northernEnabled;
 if(northernEnabled&&params.get('facades')!=='off'&&(!night||params.get('northernNight')!=='off')){const {loadNorthernLandmarks}=await import('./northernLandmarks.js');facadeMaps.northern=await loadNorthernLandmarks(night,params.get('centralNight')!=='off');}
+if(realism&&facadeMaps&&params.get('bundCenter')!=='off')facadeMaps.bundCenter=await loadBundCenterTexture();
 const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade,photoSkyline,julySkyline);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null,skylineStats=null,videoOverlayStats=null,lionStats=null,capturedBlend=null;
 let lionPromise=null;
  function ensureLion(){
@@ -277,7 +280,7 @@ document.querySelector('#start').onclick=()=>{try{const lock=canvas.requestPoint
 document.addEventListener('pointerlockchange',()=>{document.querySelector('#guide').style.visibility=document.pointerLockElement?'hidden':'visible';document.body.classList.toggle('immersive',document.pointerLockElement===canvas);keys.clear()});
 document.addEventListener('mousemove',e=>{if(document.pointerLockElement===canvas){camera.rotation.y-=e.movementX*.002;camera.rotation.x=THREE.MathUtils.clamp(camera.rotation.x-e.movementY*.002,-1.15,1.15)}});
 document.querySelector('#east').onclick=()=>{camera.rotation.y=-Math.PI/2;camera.rotation.x=.19;};
-function scenicPoint(name){if(northDeckClose){const z=name==='north'?-310:-200,ls=northDeckIntervals(z),l=ls.find(r=>r[1]-r[0]>2)||ls[0];camera.position.set((l[0]+l[1])/2,1.68,z);camera.rotation.y=name==='north'?Math.PI:0;camera.rotation.x=0;return;}if(correctedOverlay){const sorted=[...videoOverlayStats.views].sort((a,b)=>a.camera[2]-b.camera[2]),v=name==='north'?sorted[0]:sorted[sorted.length-1];camera.position.fromArray(v.camera);camera.up.fromArray(v.up);camera.lookAt(camera.position.clone().add(new THREE.Vector3(...v.forward)));camera.fov=v.verticalFov;camera.updateProjectionMatrix();return;}if(flowerClose){const z=name==='north'?140:229,l=flowerLimits(z);camera.position.set((l.minX+l.maxX)/2,1.68,z);camera.rotation.y=name==='north'?Math.PI:0;camera.rotation.x=0;return;}if(customsClose||lionClose){const q=new URLSearchParams(location.search);q.delete('lionClose');q.delete('customsClose');q.delete('videoWalkOverlay');location.search=q.toString();return;}let z=name==='north'?-185:190;camera.position.set(shoreline(z)[0]-9,1.68,z);const v=referenceViews[name==='north'?'pudong':'bund'];camera.rotation.set(v.pitch,v.yaw,0,'YXZ');camera.fov=name==='north'?48:55;camera.updateProjectionMatrix();}
+function scenicPoint(name){if(northDeckClose){const z=name==='north'?-310:-200,ls=northDeckIntervals(z,raisedNorthDeck),l=ls.find(r=>r[1]-r[0]>2)||ls[0];camera.position.set((l[0]+l[1])/2,1.68+northDeckElevation((l[0]+l[1])/2,z,raisedNorthDeck),z);camera.rotation.y=name==='north'?Math.PI:0;camera.rotation.x=0;return;}if(correctedOverlay){const sorted=[...videoOverlayStats.views].sort((a,b)=>a.camera[2]-b.camera[2]),v=name==='north'?sorted[0]:sorted[sorted.length-1];camera.position.fromArray(v.camera);camera.up.fromArray(v.up);camera.lookAt(camera.position.clone().add(new THREE.Vector3(...v.forward)));camera.fov=v.verticalFov;camera.updateProjectionMatrix();return;}if(flowerClose){const z=name==='north'?140:229,l=flowerLimits(z);camera.position.set((l.minX+l.maxX)/2,1.68,z);camera.rotation.y=name==='north'?Math.PI:0;camera.rotation.x=0;return;}if(customsClose||lionClose){const q=new URLSearchParams(location.search);q.delete('lionClose');q.delete('customsClose');q.delete('videoWalkOverlay');location.search=q.toString();return;}let z=name==='north'?-185:190;camera.position.set(shoreline(z)[0]-9,1.68,z);const v=referenceViews[name==='north'?'pudong':'bund'];camera.rotation.set(v.pitch,v.yaw,0,'YXZ');camera.fov=name==='north'?48:55;camera.updateProjectionMatrix();}
 document.querySelector('#north').onclick=()=>scenicPoint('north');
 document.querySelector('#south').onclick=()=>scenicPoint('south');
 document.querySelector('#west').onclick=()=>{const b=map.west.find(b=>b.id==='178407318'),[x,z]=center(b);camera.rotation.y=Math.atan2(camera.position.x-x,camera.position.z-z);camera.rotation.x=.23;};
@@ -286,7 +289,7 @@ if(capturedFacade&&params.get('captureView')==='1'&&!reference){const z=275;cons
 if(lionClose&&!reference&&lionStats){const a=southLion?lionStats.southLocation:lionStats.location;camera.position.set(a.x+4.4,1.68,a.z-1.7);camera.lookAt(a.clone().add(new THREE.Vector3(0,.56,0)));camera.fov=58;camera.updateProjectionMatrix();}
 function setSouthernView(){const z=282;camera.position.set(shoreline(z)[0]-7,1.68,z);camera.lookAt(new THREE.Vector3(13,11,340));camera.fov=62;camera.updateProjectionMatrix();}
 if(params.get('southView')==='1'&&!reference)setSouthernView();
-if(northDeckClose&&!reference){const fromPhoto=params.get('panoReturn')==='1',z=fromPhoto?-220:-278,targetX=fromPhoto?-11:6,l=northDeckIntervals(z).find(r=>r[0]<=targetX&&r[1]>=targetX)||northDeckIntervals(z)[0];camera.position.set(Math.max(l[0]+.4,Math.min(targetX,l[1]-.4)),1.68,z);camera.rotation.y=fromPhoto?-Math.PI/2:Math.PI;camera.rotation.x=-.03;camera.fov=66;camera.updateProjectionMatrix();}
+if(northDeckClose&&!reference){const fromPhoto=params.get('panoReturn')==='1',z=fromPhoto?-220:-278,targetX=fromPhoto?-11:6,l=northDeckIntervals(z,raisedNorthDeck).find(r=>r[0]<=targetX&&r[1]>=targetX)||northDeckIntervals(z,raisedNorthDeck)[0];const x=Math.max(l[0]+.4,Math.min(targetX,l[1]-.4));camera.position.set(x,1.68+northDeckElevation(x,z,raisedNorthDeck),z);camera.rotation.y=fromPhoto?-Math.PI/2:Math.PI;camera.rotation.x=-.03;camera.fov=66;camera.updateProjectionMatrix();}
 if(correctedOverlay&&!reference){const v=videoOverlayStats.views.find(q=>q.frame==='C61')||videoOverlayStats.views[0];camera.position.fromArray(v.camera);camera.up.fromArray(v.up);camera.lookAt(camera.position.clone().add(new THREE.Vector3(...v.forward)));camera.fov=v.verticalFov;camera.updateProjectionMatrix();}
 if(flowerClose&&!reference){const z=207,l=flowerLimits(z);camera.position.set((l.minX+l.maxX)/2,1.68,z);camera.rotation.y=0;camera.rotation.x=.035;camera.fov=65;camera.updateProjectionMatrix();}
 if(customsClose&&!reference){if(videoOverlay){const v=videoOverlayStats.views[0];camera.position.fromArray(v.camera);camera.up.fromArray(v.up);camera.lookAt(camera.position.clone().add(new THREE.Vector3(...v.forward)));camera.fov=v.verticalFov;}else{camera.position.set(-45,1.68,119);camera.rotation.set(.19,Math.PI/2,0,'YXZ');camera.fov=70;}camera.updateProjectionMatrix();}
@@ -299,8 +302,8 @@ function frame(now){
  const s=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
  // Preserve walk speed at lower FPS by substepping the navigation integrator.
  if(!reference&&!(capture&&params.get('freeCapture')==='1'))for(let remain=dt;remain>1e-6;remain-=.05){
-  const p=(northDeckClose?walkNorthDeck:correctedOverlay?walkCaptured:flowerClose?walkFlower:lionClose?walkLion:customsClose?walkCustoms:plaza?walkPlaza:walk)(camera.position,camera.rotation.y,f,s,Math.min(remain,.05),keys.has('ShiftLeft'),lionClose?southLion:videoOverlay);
-  camera.position.x=p.x;camera.position.z=p.z;if(correctedOverlay)camera.position.y=p.y;
+  const p=(northDeckClose?((p,y,f,s,dt,r)=>walkNorthDeck(p,y,f,s,dt,r,raisedNorthDeck)):correctedOverlay?walkCaptured:flowerClose?walkFlower:lionClose?walkLion:customsClose?walkCustoms:plaza?walkPlaza:walk)(camera.position,camera.rotation.y,f,s,Math.min(remain,.05),keys.has('ShiftLeft'),lionClose?southLion:videoOverlay);
+  camera.position.x=p.x;camera.position.z=p.z;if(correctedOverlay)camera.position.y=p.y;else if(northDeckClose)camera.position.y=1.68+northDeckElevation(p.x,p.z,raisedNorthDeck);
  }
  if(!lionPromise&&params.get('lion')!=='off'&&Math.hypot(camera.position.x+40,camera.position.z-180)<100)ensureLion();
  if(videoOverlayStats){
@@ -327,6 +330,6 @@ function frame(now){
 }
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,capturedBlend:()=>capturedBlend,boatStats:()=>traffic.stats(),waterfrontStats:()=>photoWaterfrontStats,promenadeArchitectureStats:()=>facadeMaps?.promenadeArchitecture?promenadeArchitectureStats:null,northRailStats:()=>northRailStats,wetStats:()=>wetPaving?.stats()??null,iconicNightStats:()=>({count:Object.keys(facadeMaps?.iconicNight??{}).length}),centralNightStats:()=>({count:Object.keys(facadeMaps?.centralNight??{}).length}),northernStats:()=>({enabled:northernEnabled,textured:!!facadeMaps?.northern,buildings:northernEnabled?2:0}),deckStats:()=>deckStats,realismStats:()=>({enabled:realism,ao:aoEnabled,shadows:renderer.shadowMap.enabled,photoSkyline,stereoSkyline}),southernStats:()=>({enabled:southernEnabled,textured:!!facadeMaps?.southern,buildings:southernEnabled?3:0,reliefCells:facadeMaps?.southern?.reliefData?.measuredCells??0}),setCorrectedOverlay:b=>{correctedOverlayVisible=!!b;},flowerStats:()=>flowerStats,streetStats:()=>streetStats,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,photoVisitorCount:()=>visitors.photoCount??0,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,lionStats:()=>lionStats?{location:lionStats.location.toArray(),triangles:lionStats.triangles,southTriangles:lionStats.southTriangles,southLocation:lionStats.southLocation.toArray(),observed:lionStats.observed}:null,videoOverlayStats:()=>videoOverlayStats?{triangles:videoOverlayStats.triangles,views:videoOverlayStats.views,newTriangles:videoOverlayStats.newTriangles}:null,neuralRelief:()=>!!facadeMaps?.neuralRelief,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
+window.__bund={camera,renderer,capturedBlend:()=>capturedBlend,boatStats:()=>traffic.stats(),waterfrontStats:()=>photoWaterfrontStats,photoClouds:()=>realism&&overcast&&params.get('photoClouds')!=='off',promenadeArchitectureStats:()=>facadeMaps?.promenadeArchitecture?promenadeArchitectureStats:null,bundCenterStats:()=>facadeMaps?.bundCenter?{height:198.9,petals:16}:null,northRailStats:()=>northRailStats,wetStats:()=>wetPaving?.stats()??null,iconicNightStats:()=>({count:Object.keys(facadeMaps?.iconicNight??{}).length}),centralNightStats:()=>({count:Object.keys(facadeMaps?.centralNight??{}).length}),northernStats:()=>({enabled:northernEnabled,textured:!!facadeMaps?.northern,buildings:northernEnabled?2:0}),deckStats:()=>deckStats,realismStats:()=>({enabled:realism,ao:aoEnabled,shadows:renderer.shadowMap.enabled,photoSkyline,stereoSkyline}),southernStats:()=>({enabled:southernEnabled,textured:!!facadeMaps?.southern,buildings:southernEnabled?3:0,reliefCells:facadeMaps?.southern?.reliefData?.measuredCells??0}),setCorrectedOverlay:b=>{correctedOverlayVisible=!!b;},flowerStats:()=>flowerStats,streetStats:()=>streetStats,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,photoVisitorCount:()=>visitors.photoCount??0,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,lionStats:()=>lionStats?{location:lionStats.location.toArray(),triangles:lionStats.triangles,southTriangles:lionStats.southTriangles,southLocation:lionStats.southLocation.toArray(),observed:lionStats.observed}:null,videoOverlayStats:()=>videoOverlayStats?{triangles:videoOverlayStats.triangles,views:videoOverlayStats.views,newTriangles:videoOverlayStats.newTriangles}:null,neuralRelief:()=>!!facadeMaps?.neuralRelief,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
 
 }

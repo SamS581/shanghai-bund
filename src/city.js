@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {bundCenterId,makeBundCenter} from './bundCenter.js';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {map,center,towerCenter} from './geography.js';
 import {addLandmark,landmarkBodyHeights,isDetailedLandmark} from './landmarks.js';
@@ -202,6 +203,7 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileCo
   const unresolvedMuseum=new Set(['ovt-54b82ebf-9fac-4284-99ae-c799941e92a2','ovt-6013eccb-2bc0-4b34-8db3-d6858f5c0923']);
   for(const b of overture.context){
     if(unresolvedMuseum.has(b.id)||(photoSkyline&&b.bank==='east'&&capturedSector(...center(b),night,julySkyline)))continue;
+    if(b.id===bundCenterId&&facadeMaps?.bundCenter){queue(makeBundCenter(b,facadeMaps.bundCenter,night));continue;}
     const {height:h}=resolvedHeight(b),[low,high,top]=contextMats[b.bank];
     const [x,z]=center(b),key=tileContext?b.bank+':'+Math.floor(x/240)+':'+Math.floor(z/240):b.bank;
     if(!tiles.has(key))tiles.set(key,new Map());

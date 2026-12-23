@@ -6,13 +6,13 @@ const samples=layout.smoothedRail;
 function xAt(z){for(let i=1;i<samples.length;i++)if(z<=samples[i][1]){const a=samples[i-1],b=samples[i],t=THREE.MathUtils.clamp((z-a[1])/(b[1]-a[1]),0,1);return THREE.MathUtils.lerp(a[0],b[0],t);}return samples.at(-1)[0];}
 const yawAt=z=>Math.atan2(xAt(z+.3)-xAt(z-.3),.6);
 const cube=new THREE.BoxGeometry(1,1,1);
-export async function buildNorthRail(scene,night=false){
+export async function buildNorthRail(scene,night=false,elevation=0){
  const loader=new THREE.TextureLoader(),[map,normalMap]=await Promise.all(['north-rail-stone.webp','north-rail-stone-normal.webp'].map(k=>loader.loadAsync(assetUrl('materials/'+k))));map.colorSpace=THREE.SRGBColorSpace;map.anisotropy=8;normalMap.anisotropy=8;
  const stone=new THREE.MeshStandardMaterial({color:0xffffff,map,normalMap,normalScale:new THREE.Vector2(.26,.26),roughness:.91}),
  metal=new THREE.MeshStandardMaterial({color:0x30383c,metalness:.55,roughness:.58}),dark=new THREE.MeshStandardMaterial({color:0x435057,roughness:.77,metalness:.3});
  const lum=new THREE.MeshStandardMaterial({color:0xe8e5d5,roughness:.4,emissive:night?0xffeed6:0,emissiveIntensity:night?4:0});
  const plainStone=new THREE.MeshStandardMaterial({color:0x96938f,roughness:.91}),stoneFront=[stone,plainStone,plainStone,plainStone,plainStone,plainStone];
- const g=new THREE.Group();g.name='Photo-guided local west railing';scene.add(g);
+ const g=new THREE.Group();g.name='Photo-guided local west railing';g.position.y=elevation;scene.add(g);
  function box(x,y,z,w,h,d,m,yaw=0){const o=new THREE.Mesh(cube,m);o.position.set(x,y,z);o.scale.set(w,h,d);o.rotation.y=yaw;o.castShadow=true;o.receiveShadow=true;g.add(o);return o}
  let panels=0,lamps=0;
  const isBlock=z=>layout.blocks.some(b=>Math.abs(z-b.z)<b.length/2+.15);
