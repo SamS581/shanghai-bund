@@ -13,7 +13,7 @@ function applyView(i){selected=i;const v=data.views[i];anchor.fromArray(v.camera
 function updateVisibility(){meshes.forEach((m,i)=>m.visible=!raw&&(combined||i===selected));rawGeometry.meshes.forEach((m,i)=>m.visible=raw&&(combined||i===selected));}
 applyView(0);
 const button=(id,label,fn)=>{const b=document.querySelector(id);b.textContent=label;b.onclick=fn};
-document.querySelector('#local-blend-study').hidden=true;document.querySelector('header h1').textContent=extended?'Historic Bund · extended video geometry':'Customs House · video geometry';
+document.querySelector('#local-blend-study').hidden=true;document.querySelector('#wet-paving').hidden=true;document.querySelector('header h1').textContent=extended?'Historic Bund · extended video geometry':'Customs House · video geometry';
 document.querySelector('header p').textContent='March 2026 · calibrated multi-view stereo · incomplete captured surfaces';
 document.querySelector('#guide p').textContent='WASD or arrows · mouse look · 5 m local inspection radius';
 button('#start','Inspect photographed 3D geometry',()=>renderer.domElement.requestPointerLock());

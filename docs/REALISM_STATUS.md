@@ -1,0 +1,29 @@
+# Photorealism status — checkpoint 0.61
+
+## Target
+A browser-playable, lifelike 3D environment along the actual Bund, with a continuous approximately 490 m pedestrian route, free head rotation toward both the historic Bund and Pudong skyline, plausible close-range geometry and lighting, and no obvious texture stretching, missing walls or generic building proxies during normal camera movement.
+
+## What is currently verified
+- The geographic shoreline, walkable corridor and building footprints use public geodata. The 490 m main route, 122 m north deck, separate close-up/flower-wall areas, day/night and photographic skyline modes play offline.
+- Three connected March 2026 street-side capture blocks provide 136 unique registered cameras and a corrected 338 m capture corridor. The footage is mainly at the **street-facing side**, not a complete promenade capture.
+- Six additional local stereo selections extend the corrected video mesh study to 22 source views and add 332,637 triangles. Depth-tested neighbor-photo blending works where source views agree; holes/overlap remain.
+- The local 2018 panorama is high-resolution, about 7 m diameter with analytic paving, estimated vertical foreground surfaces, and inferred remaining depth. It is the closest current local appearance to the target, but cannot demonstrate full volumetric coverage.
+- Numerous individual historic façades have licensed recent photographs attached to modeled geometry. Several actual night illumination photographs are integrated. The real HSBC lions have separate reconstructed 3D surfaces.
+- The mapped architecture and skyline positions are recognizable but some building sides, close streetscape detail and roof geometry are approximate. Distant photographic skyline methods are view-limited hybrids. Historic captured lighting and people are not live/current conditions.
+
+## Primary realism blockers
+1. **Continuous source coverage:** adjacent, overlapping high-resolution capture from the pedestrian promenade, in both directions, is not yet available. Street-side video omits much of the walk's near-field view. Single-view depth and sparse internet photographs cannot recover hidden surfaces.
+2. **True multi-view surface representation:** the current calibrated mesh fragments have incomplete occlusion coverage and visible registration conflicts. Simple surfel fusion was tested and rejected for visual quality; depth-checked color blending improves coverage locally but cannot resolve absent geometry.
+3. **Geometry validation:** current absolute alignment uses approximate map control, not a survey. Holdout reprojection and distance agreement within the same video measure calibration consistency, not true independent geographic accuracy.
+4. **Runtime:** the compact browser build is practical offline, but a future continuous detailed captured scene will require tiled asset streaming/LOD. A high-quality multi-view radiance-field or Gaussian-splat training pipeline is more practical on a GPU than the current CPU-only development environment.
+
+## Next highest-leverage work
+- Obtain reusable continuous pedestrian-level capture covering the actual north/south route. Prioritize overlapping moving imagery and both facing directions over additional isolated pictures. Record source licenses and capture dates.
+- Acquire or reconstruct a small contiguous **ground-truth-quality** local section first; compare against held-out photos and translated views rather than only matching a source-camera image.
+- Use calibrated positions for view-dependent radiance/mesh optimization, recover occlusion layers, and align to mapped navigation and collision geometry. Benchmark image accuracy, temporal stability, coverage, and browser performance, then expand along contiguous chunks.
+- Keep the existing offline mapped walkthrough as the fallback while replacing approximate surfaces only when the captured version is visibly and geometrically superior.
+
+A genuinely lifelike 490 m scene remains the goal; neither the local photographic study nor the current mapped hybrid should be presented as the completed photorealistic reconstruction. Publicly licensed source imagery and available compute determine how far this can be achieved without a new acquisition.
+
+## End-of-session validation
+The compact ZIP retains the full-resolution local photo plaza and primary mapped modes while excluding the bulky diagnostics. It is under the 20 MiB attachment limit. Actual browser checks validated the day, wet-night north deck and local photographic plaza offline. The direct geometric navigation regression fixed the new railing intersection and passed afterward. Full Playwright suite was not rerun to completion on this final checkpoint; the current targeted renders and direct geometry checks are the verified result.

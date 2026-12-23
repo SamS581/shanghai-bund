@@ -28,7 +28,7 @@ function applyView(i){selected=i;const v=data.views[i];anchor.fromArray(v.camera
 function updateVisibility(){meshes.forEach((m,i)=>m.visible=combined||i===selected);}
 applyView(0);
 const button=(id,label,fn)=>{const b=document.querySelector(id);b.textContent=label;b.onclick=fn};
-document.querySelector('#local-blend-study').hidden=true;document.querySelector('header h1').textContent='Historic Bund · neural capture';
+document.querySelector('#local-blend-study').hidden=true;document.querySelector('#wet-paving').hidden=true;document.querySelector('header h1').textContent='Historic Bund · neural capture';
 document.querySelector('header p').textContent='Five overlapping 2025 photographs · four estimated 3D surfaces';
 document.querySelector('#guide p').textContent='WASD or arrows · mouse look · 8 m local inspection radius';
 button('#start','Explore reconstructed row',()=>renderer.domElement.requestPointerLock());

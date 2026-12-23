@@ -2,9 +2,10 @@ import * as THREE from 'three';
 import {assetUrl} from './assets.js';
 import {plazaIntervals,promenade,shoreline} from './geography.js';
 import data from '../data/north-deck-layout.json' with {type:'json'};
+import rail from '../data/north-rail-layout.json' with {type:'json'};
 export const deckBounds=Object.freeze({minZ:-317,maxZ:-195});
 function intervals(ring,z){const xs=[];for(let i=0;i<ring.length;i++){const [a,b]=ring[i],[c,d]=ring[(i+1)%ring.length];if(Math.min(b,d)<=z&&z<Math.max(b,d))xs.push(a+(c-a)*(z-b)/(d-b));}xs.sort((a,b)=>a-b);const o=[];for(let i=0;i+1<xs.length;i+=2)o.push([xs[i],xs[i+1]]);return o;}
-export function northDeckIntervals(z){let a=plazaIntervals(z).concat(intervals(data.ring,z).map(([x,y])=>[x+.35,y-.35]));for(const p of data.planters){if(Math.abs(z-p.z)>p.length/2+.65)continue;const l=p.x-p.width/2-.75,r=p.x+p.width/2+.75,out=[];for(const [x,y] of a){if(r<=x||l>=y)out.push([x,y]);else{if(l>x)out.push([x,l]);if(r<y)out.push([r,y]);}}a=out;}return a.filter(([x,y])=>y-x>.4);}
+export function northDeckIntervals(z){let a=plazaIntervals(z).concat(intervals(data.ring,z).map(([x,y])=>[x+.35,y-.35]));for(const p of data.planters){if(Math.abs(z-p.z)>p.length/2+.65)continue;const l=p.x-p.width/2-.75,r=p.x+p.width/2+.75,out=[];for(const [x,y] of a){if(r<=x||l>=y)out.push([x,y]);else{if(l>x)out.push([x,l]);if(r<y)out.push([r,y]);}}a=out;}const r=rail.smoothedRail,z0=r[0][1],z1=r.at(-1)[1];if(z>=z0-.55&&z<=z1+.55){let rx=r[0][0];for(let i=1;i<r.length;i++){const p=r[i-1],q=r[i];if(z<=q[1]){rx=THREE.MathUtils.lerp(p[0],q[0],THREE.MathUtils.clamp((z-p[1])/(q[1]-p[1]),0,1));break;}rx=q[0];}const left=rx-.75,right=rx+.75,out=[];for(const [x,y] of a){if(right<=x||left>=y)out.push([x,y]);else{if(left>x)out.push([x,left]);if(right<y)out.push([right,y]);}}a=out;}return a.filter(([x,y])=>y-x>.4);}
 export function northDeckContains(x,z){return northDeckIntervals(z).some(([a,b])=>x>=a&&x<=b);}
 export function walkNorthDeck(p,yaw,f,s,dt,running=false){
  const speed=(running?5:2.1)*Math.max(0,Math.min(dt,.05))/Math.max(1,Math.hypot(f,s)),x=p.x+(-Math.sin(yaw)*f+Math.cos(yaw)*s)*speed,z=THREE.MathUtils.clamp(p.z+(-Math.cos(yaw)*f-Math.sin(yaw)*s)*speed,deckBounds.minZ,deckBounds.maxZ);
