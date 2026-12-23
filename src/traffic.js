@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 import {shoreline,promenade} from './geography.js';
+import {buildCaptain8,buildShanghaiFerry} from './riverVessels.js';
 const material=(color,roughness=.6,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
 // Sculpted generic sedan profiles, without claiming an exact vehicle model.
 function sedanShell(sections){
@@ -32,13 +33,13 @@ const cars=16,parts=[
  ...[-1,1].map(z=>({geometry:new RoundedBoxGeometry(.42,.12,.025,1,.01),y:.57,z:z*2.19,mat:material(0x365a8b,.58)}))
 ];
 // Reuse each component geometry/material across animated cars; one draw call per component.
-export function createTraffic(scene,night=false){
+export async function createTraffic(scene,night=false,realVessels=true){
  if(night){for(const p of parts){if(p.headlight||p.tail){p.mat.emissive.copy(p.mat.color);p.mat.emissiveIntensity=1.8}}}
  const palettes=[0xe5e6e7,0x25313c,0x8e969b,0x9a3030,0x182628,0xb3a88f];
  const meshes=parts.map(p=>{const m=new THREE.InstancedMesh(p.geometry,p.mat,cars);m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);m.frustumCulled=false;m.castShadow=true;
  if(p.body)for(let i=0;i<cars;i++)m.setColorAt(i,new THREE.Color(palettes[i%palettes.length]));scene.add(m);return m});
  const o=new THREE.Object3D(),local=new THREE.Object3D(),r=new THREE.Matrix4(),world=new THREE.Matrix4();
- const boats=[];for(let i=0;i<2;i++){
+ const boats=[];if(realVessels){boats.push(await buildCaptain8(scene,night),buildShanghaiFerry(scene,night));}else for(let i=0;i<2;i++){
   const g=new THREE.Group();scene.add(g);boats.push(g);
   const white=material(0xe6e0d4),blue=material(0x355b72,.65,.1),glass=material(0x526975,.24,.22),deck=material(0xa9a29a);
   if(night){glass.emissive.setHex(0xf1d69c);glass.emissiveIntensity=1.0;white.emissive.setHex(0x75634c);white.emissiveIntensity=.08;}
@@ -60,7 +61,7 @@ export function createTraffic(scene,night=false){
    parts.forEach((p,j)=>{local.position.set(p.x||0,p.y,p.z||0);local.rotation.set(0,0,p.rot||0);local.updateMatrix();world.multiplyMatrices(o.matrix,local.matrix);meshes[j].setMatrixAt(i,world);});
   }
   meshes.forEach(m=>m.instanceMatrix.needsUpdate=true);
-  boats.forEach((g,i)=>{const dir=i?1:-1,z=((i*380+dir*t*3.5+900)%900+900)%900-450;const [w,e]=shoreline(z);g.position.set(w+(e-w)*(i?.63:.38),-.95,z);g.rotation.y=dir<0?Math.PI:0;});
+  boats.forEach((g,i)=>{const dir=i?1:-1,z=(((realVessels?390+i*335:i*380)+dir*t*3.5+900)%900+900)%900-450;const [w,e]=shoreline(z);g.position.set(w+(e-w)*(i?.63:.38),-.95,z);g.rotation.y=dir<0?Math.PI:0;});
  }
- update(0);return {update};
+ update(0);return {update,stats:()=>({realVessels,boats:boats.map((g,i)=>({name:g.name,world:g.position.toArray(),length:realVessels?(i?30:66):29}))})};
 }
