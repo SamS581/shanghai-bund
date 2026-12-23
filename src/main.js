@@ -4,31 +4,33 @@ import { Water } from 'three/addons/objects/Water.js';
 import { walk } from './navigation.js';
 import { shoreline, map, center } from './geography.js';
 import { buildCity } from './city.js';
+import {pbrMaterial} from './materials.js';
+import {buildStreet} from './streetscape.js';
 import './style.css';
 
 const capture=new URLSearchParams(location.search).has('capture');
 const low=capture||new URLSearchParams(location.search).get('quality')==='low';
 const scene=new THREE.Scene();
-scene.fog=new THREE.FogExp2(0xbac8ce,.00064);
+scene.fog=new THREE.FogExp2(0xb9c9cd,.00042);
 const camera=new THREE.PerspectiveCamera(67,innerWidth/innerHeight,.08,3500);
 camera.rotation.order='YXZ'; camera.position.set(shoreline(0)[0]-9,1.68,0);camera.rotation.y=-Math.PI/2;
 const renderer=new THREE.WebGLRenderer({antialias:true});
 renderer.setPixelRatio(low?1:Math.min(devicePixelRatio,1.6));renderer.setSize(innerWidth,innerHeight);
-renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.88;
 renderer.shadowMap.enabled=!low;renderer.shadowMap.type=THREE.PCFShadowMap;
 document.querySelector('#view').append(renderer.domElement);
-const sun=new THREE.Vector3(-.65,.65,.42).normalize();
+const sun=new THREE.Vector3(.66,.67,-.25).normalize();
 const sky=new Sky();sky.scale.setScalar(2900);scene.add(sky);
 sky.material.uniforms.rayleigh.value=2;sky.material.uniforms.mieCoefficient.value=.014;sky.material.uniforms.mieDirectionalG.value=.8;sky.material.uniforms.sunPosition.value.copy(sun);
-scene.add(new THREE.HemisphereLight(0xd7e8f5,0x8e7f6b,2.2));
-const light=new THREE.DirectionalLight(0xffe0bb,3);light.position.copy(sun).multiplyScalar(130);light.castShadow=true;light.shadow.mapSize.set(2048,2048);Object.assign(light.shadow.camera,{left:-75,right:75,top:75,bottom:-75,near:1,far:260});light.shadow.bias=-.0003;scene.add(light,light.target);
+scene.add(new THREE.HemisphereLight(0xd7e8f5,0x8e7f6b,1.55));
+const light=new THREE.DirectionalLight(0xffe7c9,2.7);light.position.copy(sun).multiplyScalar(130);light.castShadow=true;light.shadow.mapSize.set(2048,2048);Object.assign(light.shadow.camera,{left:-75,right:75,top:75,bottom:-75,near:1,far:260});light.shadow.bias=-.0003;scene.add(light,light.target);
 const mat=(color,roughness=.84,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
 const stone=mat(0xb9aa91),sand=mat(0xc8bba7),trim=mat(0xd7c6a9),dark=mat(0x33444e,.45,.2),roof=mat(0x657d73,.55,.15),glass=mat(0x7f9fae,.28,.6),metal=mat(0x46575d,.47,.65),asphalt=mat(0x696f70),ground=mat(0x8a897c);
 const cube=new THREE.BoxGeometry(1,1,1);
 function box(x,y,z,w,h,d,m,shadow=false){const o=new THREE.Mesh(cube,m);o.position.set(x,y,z);o.scale.set(w,h,d);o.castShadow=shadow;o.receiveShadow=true;scene.add(o);return o;}
 let seed=817;function rand(){seed=(1664525*seed+1013904223)>>>0;return seed/4294967296;}
 function pavement(){const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d');for(let y=0;y<8;y++)for(let x=0;x<8;x++){let v=150+rand()*22;g.fillStyle=`rgb(${v},${v-4},${v-10})`;g.fillRect(x*64,y*64,63,63);}for(let i=0;i<25000;i++){const v=rand()>.5?255:10;g.fillStyle=`rgba(${v},${v},${v},.08)`;g.fillRect(rand()*512,rand()*512,2,2);}const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(3,58);t.colorSpace=THREE.SRGBColorSpace;return t;}
-const paving=mat(0xffffff);paving.map=pavement();
+const [paving,road,landmarkStone]=await Promise.all([pbrMaterial('granite_tile_04',{color:0xbfc8d3,normalStrength:.6}),pbrMaterial('asphalt_01',{normalStrength:.55}),pbrMaterial('sandstone_blocks_04',{color:0xd4d0c4,normalStrength:.48})]);
 // Terrain is generated from the sampled Huangpu river boundary; river water
 // lies behind the west and east ground meshes rather than crossing the pavement.
 function strip(rows,lo,hi,y,m){
@@ -40,7 +42,7 @@ function strip(rows,lo,hi,y,m){
 }
 paving.map.repeat.set(1,1);paving.map.anisotropy=8;
 strip(map.shoreline,()=>-1200,(z,w)=>w-36,-.08,ground);
-strip(map.shoreline,(z,w)=>w-36,(z,w)=>w-19,-.04,asphalt);
+strip(map.shoreline,(z,w)=>w-36,(z,w)=>w-19,-.04,road);
 strip(map.shoreline,(z,w)=>w-19,(z,w)=>w,0,paving);
 strip(map.shoreline,(z,w,e)=>e,()=>2200,-.12,ground);
 function instances(items,material){const mesh=new THREE.InstancedMesh(cube,material,items.length);const o=new THREE.Object3D();items.forEach(([x,y,z,w,h,d,angle=0],i)=>{o.position.set(x,y,z);o.scale.set(w,h,d);o.rotation.y=angle;o.updateMatrix();mesh.setMatrixAt(i,o.matrix)});mesh.receiveShadow=true;scene.add(mesh);return mesh;}
@@ -52,9 +54,9 @@ for(let z=-450;z<450;z+=3){
  walls.push([x+.52,-.5,z+1.5,.65,1.2,d+.10,angle]);
 }
 instances(rails,metal);instances(walls,stone);
-buildCity(scene);
+buildCity(scene,landmarkStone);buildStreet(scene);
 const n=128,arr=new Uint8Array(n*n*4);for(let j=0;j<n;j++)for(let i=0;i<n;i++){let a=(j*n+i)*4;arr[a]=128+20*Math.sin(i*.31+j*.12);arr[a+1]=128+18*Math.cos(j*.43-i*.18);arr[a+2]=245;arr[a+3]=255;}const normals=new THREE.DataTexture(arr,n,n);normals.wrapS=normals.wrapT=THREE.RepeatWrapping;normals.needsUpdate=true;
-const river=new Water(new THREE.PlaneGeometry(3000,1500),{textureWidth:low?128:512,textureHeight:low?128:512,waterNormals:normals,sunDirection:sun,sunColor:0xffeee0,waterColor:0x416b76,distortionScale:2.1,fog:true});river.rotation.x=-Math.PI/2;river.position.set(400,-.95,0);scene.add(river);
+const river=new Water(new THREE.PlaneGeometry(3000,1500),{textureWidth:low?128:512,textureHeight:low?128:512,waterNormals:normals,sunDirection:sun,sunColor:0xffeee0,waterColor:0x3d5b55,distortionScale:1.35,fog:true});river.rotation.x=-Math.PI/2;river.position.set(400,-.95,0);scene.add(river);
 const keys=new Set();const canvas=renderer.domElement;
 addEventListener('keydown',e=>{if(['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','ShiftLeft'].includes(e.code)){e.preventDefault();keys.add(e.code)}});
 addEventListener('keyup',e=>keys.delete(e.code));addEventListener('blur',()=>keys.clear());

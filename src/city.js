@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
-import {map,center,shoreline} from './geography.js';
+import {map,center} from './geography.js';
+import {addLandmark} from './landmarks.js';
 
 const cube=new THREE.BoxGeometry(1,1,1);
 const material=(color,roughness=.83,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
@@ -44,7 +45,7 @@ function loft(scene,x,z,sections,mat,sides=48){
   sections.forEach(([y,r,rotation],j)=>{for(let i=0;i<=sides;i++){let a=i/sides*Math.PI*2+rotation;pts.push(x+Math.cos(a)*r,y,z+Math.sin(a)*r);uv.push(i/sides*24,y/4)}if(j)for(let i=0;i<sides;i++){let k=(j-1)*(sides+1)+i;ind.push(k,k+1,k+sides+2,k,k+sides+2,k+sides+1)}});
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);geo.computeVertexNormals();const o=new THREE.Mesh(geo,mat);scene.add(o);
 }
-export function buildCity(scene){
+export function buildCity(scene,landmarkStone){
   const historic=material(0xffffff),modern=material(0xffffff,.35,.22),roof=material(0x8a8c82),bronze=material(0x91a59d,.5,.2),stone=material(0xbbad98),dark=material(0x4e666f,.45,.38);
   historic.map=facadeTexture();modern.map=facadeTexture(true);historic.side=modern.side=THREE.DoubleSide;
   const batches=new Map();
@@ -52,12 +53,7 @@ export function buildCity(scene){
   const special=new Set(['10691100','165792123','376075961','40778038']);
   for(const b of map.west){
     const h=b.height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
-    if(['178407318','178407325','177998986'].includes(b.id)){
-      const [x,z]=center(b),front=Math.max(...b.ring.map(p=>p[0]));const accentZ=z;
-      if(b.id==='178407318'){box(scene,front-12,h+8,accentZ,13,16,13,stone);box(scene,front-12,h+16,accentZ,14,2,14,stone);const clock=new THREE.Mesh(new THREE.CircleGeometry(2.6,48),material(0xece0c3));clock.rotation.y=Math.PI/2;clock.position.set(front-5.44,h+9.5,accentZ);scene.add(clock);box(scene,front-5.3,h+10.4,accentZ,.12,1.8,.16,dark);box(scene,front-5.3,h+9.5,accentZ+.7,.12,.16,1.4,dark);}
-      if(b.id==='178407325'){cyl(scene,front-14,h+1.3,z,11,11,3,stone,40);sphere(scene,front-14,h+3,z,10,bronze,.7)}
-      if(b.id==='177998986'){const cone=new THREE.Mesh(new THREE.ConeGeometry(12,19,4),bronze);cone.position.set(front-14,h+9,z);cone.rotation.y=Math.PI/4;scene.add(cone);}
-    }
+    if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone);if(landmark){queue(landmark);landmark.removeFromParent()}}
   }
   for(const b of map.east){
     if(!special.has(b.id)){queue(polygonMesh(b.ring,b.height,modern,roof));continue}

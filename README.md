@@ -20,7 +20,7 @@ Use a local metric coordinate frame anchored to surveyed geographic coordinates.
 - No unlicensed assets or undisclosed placeholder geometry in a release presented as photorealistic.
 
 ## Status
-Project initialized. No reconstruction assets acquired, renderer implemented or visual benchmarks performed yet. Asset availability and licensing are the primary feasibility gates.
+The foundational WebGL renderer, mapped shoreline, building massing and architectural material study are implemented. Current geometry is approximate; asset coverage and matched-view visual validation remain key feasibility gates.
 
 ## Prototype 0.1 — development checkpoint
 \`npm ci\`, then \`npm run dev\`. Open the printed local URL. Click Explore to lock the mouse; WASD/arrow keys move, Shift runs, Esc releases. East/west buttons orient the camera. The 360 m route and rail collision are **illustrative**, not surveyed. This is an authored Three.js/WebGL study, not a photographic reconstruction. 
@@ -28,3 +28,6 @@ Project initialized. No reconstruction assets acquired, renderer implemented or 
 
 ## Prototype 0.2 — geospatial massing
 The route now follows the mapped Huangpu shoreline for approximately 400 m. Both banks and 129 building footprints come from OpenStreetMap; the principal Pudong towers have distinct authored silhouettes. Building heights not explicitly provided by the source are estimates, and facade materials, precise elevations and landmark architectural details remain approximations. See [data provenance and license](data/README.md). No third-party photography or scan has been imported.
+
+## Prototype 0.3 — detail and physically based surfaces
+Three authored landmark facade studies now use separate physical geometry for windows, columns, pediments, clock dials and roof details. Granite pavement, asphalt and sandstone use CC0 photoscanned diffuse, normal and roughness maps; trees, planters and lamps provide foreground scale. This remains a reconstruction study, not an archival photograph or completed photorealistic twin. Low-quality mode is available via `?quality=low`; `?capture=1` is a deterministic low-quality test view, not a performance benchmark.
