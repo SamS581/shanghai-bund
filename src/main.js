@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { Sky } from 'three/addons/objects/Sky.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { Water } from 'three/addons/objects/Water.js';
-import { walk } from './navigation.js';
+import { walk,bounds } from './navigation.js';
 import { shoreline, map, center, promenade, promenadeData } from './geography.js';
 import { buildCity } from './city.js';
 import {pbrMaterial} from './materials.js';
@@ -70,10 +70,12 @@ strip(map.shoreline,z=>promenade(z).roadWest,z=>promenade(z).roadEast,-.04,road)
 strip(map.shoreline,z=>promenade(z).roadEast,z=>promenade(z).west,-.025,paving);
 strip(map.shoreline,z=>promenade(z).west,(z,w)=>w,0,paving);
 // OSM inner rings mark non-walkable islands; surface treatment is illustrative.
-const islandMaterial=mat(0x93988c,.88);
+const islandMaterial=paving.clone();islandMaterial.color.setHex(0xa2ada8);
 for(const {ring} of promenadeData.holes){
  const shape=new THREE.Shape(ring.map(([x,z])=>new THREE.Vector2(x,-z)));
- const mesh=new THREE.Mesh(new THREE.ShapeGeometry(shape),islandMaterial);mesh.rotation.x=-Math.PI/2;mesh.position.y=.022;mesh.receiveShadow=true;scene.add(mesh);
+ const geo=new THREE.ShapeGeometry(shape),pos=geo.attributes.position,uv=geo.attributes.uv;
+ for(let i=0;i<uv.count;i++)uv.setXY(i,pos.getX(i)/3,-pos.getY(i)/3);
+ const mesh=new THREE.Mesh(geo,islandMaterial);mesh.rotation.x=-Math.PI/2;mesh.position.y=.022;mesh.receiveShadow=true;scene.add(mesh);
 }
 strip(map.shoreline,(z,w,e)=>e,()=>2200,-.12,ground);
 function instances(items,material){const mesh=new THREE.InstancedMesh(cube,material,items.length);const o=new THREE.Object3D();items.forEach(([x,y,z,w,h,d,angle=0],i)=>{o.position.set(x,y,z);o.scale.set(w,h,d);o.rotation.y=angle;o.updateMatrix();mesh.setMatrixAt(i,o.matrix)});mesh.receiveShadow=true;scene.add(mesh);return mesh;}
@@ -104,6 +106,10 @@ if(!night&&params.get('facades')!=='off'){
  const loader=new THREE.TextureLoader(),[customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank]=await Promise.all(['customs-facade.webp','hsbc-facade.webp','hsbc-crown.webp','peace-facade.webp','merchants-facade.webp','telegraph-facade.webp','bank-of-china-facade.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
  for(const tex of [customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
  facadeMaps={customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank};
+}else if(night&&params.get('facades')!=='off'){
+ const loader=new THREE.TextureLoader(),[telegraphNight,bankNight]=await Promise.all(['telegraph-night.webp','bank-of-china-night.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
+ for(const tex of [telegraphNight,bankNight]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
+ facadeMaps={telegraphNight,bankNight};
 }
 const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null;
 if(capturedFacade){const {buildCapturedFacade}=await import('./capturedFacade.js');capturedStats=await buildCapturedFacade(scene,{showPoints:params.get('capturePoints')==='1',raw:params.get('captureRaw')==='1'});}
@@ -164,7 +170,7 @@ document.querySelector('#north').onclick=()=>scenicPoint('north');
 document.querySelector('#south').onclick=()=>scenicPoint('south');
 document.querySelector('#west').onclick=()=>{const b=map.west.find(b=>b.id==='178407318'),[x,z]=center(b);camera.rotation.y=Math.atan2(camera.position.x-x,camera.position.z-z);camera.rotation.x=.23;};
 camera.rotation.x=.19;
-if(capturedFacade&&params.get('captureView')==='1'&&!reference){scenicPoint('south');camera.rotation.y=Math.atan2(camera.position.x+5,camera.position.z-288);camera.rotation.x=.11;camera.fov=55;camera.updateProjectionMatrix();}
+if(capturedFacade&&params.get('captureView')==='1'&&!reference){const z=275;camera.position.set(shoreline(z)[0]-9,1.68,z);camera.rotation.y=Math.atan2(camera.position.x+5,camera.position.z-288);camera.rotation.x=.11;camera.fov=55;camera.updateProjectionMatrix();}
 if(reference){applyReference(camera,reference);document.body.classList.add('reference');}
 let prev=performance.now(),frames=0,elapsed=0,simulationTime=0,scaleElapsed=0,scaleFrames=0;
 const status=document.querySelector('#status');
@@ -183,7 +189,7 @@ function frame(now){
  frames++;elapsed+=realDt;scaleElapsed+=realDt;scaleFrames++;
  if(elapsed>.6||capture){
   const mode=capturedFacade?'experimental captured facade':night?'night study':photoEnabled?'photo-assisted':'mapped massing';
-  status.textContent=capture?`Walkable 400 m · capture mode · ${mode}`:`Walkable 400 m · ${Math.round(frames/elapsed)} FPS · ${Math.round(renderScale*100)}% render scale · ${mode}`;
+  status.textContent=capture?`Walkable ${bounds.maxZ-bounds.minZ} m · capture mode · ${mode}`:`Walkable ${bounds.maxZ-bounds.minZ} m · ${Math.round(frames/elapsed)} FPS · ${Math.round(renderScale*100)}% render scale · ${mode}`;
   frames=0;elapsed=0;
  }
  if(!capture&&quality==='auto'&&scaleElapsed>2.0){

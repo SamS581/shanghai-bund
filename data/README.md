@@ -35,3 +35,6 @@ The release provider retains public release files for up to 60 days. The 1,034-f
 python scripts/process_overture.py data/source/overture-shanghai-2026-12-16.geojson.gz
 ```
 Verified byte-identical derived database SHA256 `8346049d0bccd87310c2151d22b8a39c10e3d4219e1044e69c94e615577ffd90` using the committed OSM and promenade inputs.
+
+## v0.27 route extension
+The same OSM pedestrian cross-sections support a continuous route from local z=-200 m to z=290 m (490 m total). The new southern extension was checked at quarter-meter intervals, retaining at least 12.54 m of traversable width. The capture inspection position z=275 m lies inside that corridor. No new surveyed elevation or plaza-feature classification is implied.

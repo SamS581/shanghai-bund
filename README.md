@@ -108,3 +108,6 @@ A CPU COLMAP reconstruction of four CC BY 4.0 night photographs recovered 4,631 
 
 ## Checkpoint 0.26 — regularized captured relief
 A 32,046-triangle coherent facade relief interpolates measured depth from the sparse reconstruction and uses a planar fallback where capture support is weak. The same actual registered night photograph is mapped to the reconstructed surface. This reduces gaps while making estimated areas explicit in the documented confidence layer. Use `captureRaw=1` to see the prior incomplete sparse patch.
+
+## Checkpoint 0.27 — longer route and captured nighttime appearance
+The continuous mapped waterfront corridor now extends to 490 m, including a walkable close-up vantage for the captured Telegraph facade. Two fixed nighttime wall textures use actual licensed illuminated photographs of the Telegraph and Bank of China buildings; occluded areas are explicitly approximate fills. Mapped plaza inner rings have textured paving rather than flat-colored strips. This is still estimated night lighting and geometry, not a fully captured street.

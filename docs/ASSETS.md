@@ -93,3 +93,9 @@ The China Merchants three-storey brick frontage and the Telegraph building's two
 
 ### v0.25 captured Telegraph patch
 [Chainwit., Bangkok Bank Building in Shanghai (2024), images 01–04](https://commons.wikimedia.org/wiki/Category:Great_Northern_Telegraph_Building), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reconstructed coordinates/mesh and masked source image 02 night texture derived from these photographs. Source hashes in `data/reconstruction/telegraph-sfm.json`; processing and registration explained in [RECONSTRUCTION_NEXT.md](RECONSTRUCTION_NEXT.md). Not measured illumination or a dense captured scene; missing areas have no captured surface.
+
+### v0.27 night facade materials
+- `telegraph-night.webp`: Chainwit., image 02 in [Bangkok Bank Building in Shanghai (2024)](https://commons.wikimedia.org/wiki/Category:Great_Northern_Telegraph_Building), April 24 2024, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source SHA256 `46c25f00d892ae4fe2fc9dce6f7b3bb7b65bc77fea453192d2102bf013817c49`. Perspective rectified, masked street lamps and mirrored facade fills. Derivative SHA256 `e5802708349902764b7856c21296f96b1e5e409a3ee969fc2571af2e2cd9daf1`.
+- `bank-of-china-night.webp`: Suicasmo, [Bank of China Building, Shanghai 20250503](https://commons.wikimedia.org/wiki/File:Bank_of_China_Building,_Shanghai_20250503.jpg), May 3 2025, CC0. Source SHA256 `a0a928a7c02596c202761bd3f62a9508bb2683b07772b3ad21b8bf32496b72a7`. Rectified and masked; missing areas are filled with the documented daytime map color-scaled by median nighttime/daytime channel ratios (0.994, 0.804, 0.516). Derivative SHA256 `ccec9b5ccc3f00c09af541913c6836a5ee83dca1720f708976fbdcf84e44ff92`.
+
+Regenerate both with `python scripts/rectify_night_facades.py INPUT_DIR`. The material is illuminated by the photograph itself, not a measurement of physical surface reflectance or brightness. Both remain stable fixed wall maps while walking.

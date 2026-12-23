@@ -85,7 +85,7 @@ test('actual pedestrian multipolygon and adjacent road geometry form a connected
  const {promenade,promenadeData}=await import('../src/geography.js');
  expect(promenadeData.relation).toBe('2142077');expect(promenadeData.holes.length).toBeGreaterThan(0);
  let widest=0,narrowest=Infinity;
- for(let z=-200;z<=200;z++){
+ for(let z=bounds.minZ;z<=bounds.maxZ;z++){
   const p=promenade(z),w=walkLimits(z);
   widest=Math.max(widest,p.east-p.west);narrowest=Math.min(narrowest,w.maxX-w.minX);
   expect(w.minX).toBeLessThan(w.maxX);
@@ -96,7 +96,7 @@ test('actual pedestrian multipolygon and adjacent road geometry form a connected
  expect(widest).toBeGreaterThan(40);expect(narrowest).toBeGreaterThan(10);
 });
 test('walking along a corridor narrowing never teleports laterally',()=>{
- for(let z=-199;z<199;z+=.5){
+ for(let z=bounds.minZ+1;z<bounds.maxZ-1;z+=.5){
   const {minX}=walkLimits(z),start={x:minX+.05,z};
   const p=walk(start,Math.PI,1,0,.05,false);
   expect(Math.hypot(p.x-start.x,p.z-start.z)).toBeLessThanOrEqual(.106);
@@ -156,3 +156,8 @@ test('regularized facade records measured support and packed geometry arrays',as
  expect(Buffer.from(g.confidence8,'base64').length).toBe(n);
  expect(g.stats.confidence_over_0_3_fraction).toBeCloseTo(.731,3);
 });
+
+ test('southern extension contains the captured-facade inspection position',()=>{
+ const w=walkLimits(275),x=shoreline(275)[0]-9;
+ expect(bounds.maxZ-bounds.minZ).toBe(490);expect(x).toBeGreaterThan(w.minX);expect(x).toBeLessThan(w.maxX);
+ });
