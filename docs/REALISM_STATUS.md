@@ -388,3 +388,15 @@ the target pose and source contributed to geometric calibration, not
 the render. The near people, trees, rails and water still warp and
 disocclusion gaps remain; the study is not a fully reconstructed place.
 No full-route realism claim.
+
+### Checkpoint 88 — interleaved 2-second capture refinement
+The official download provided two additional frames taken at 17:09:50
+and 17:09:54 in the same November 20, 2026 sequence. Their independently
+withheld 9-feature median pose reprojection discrepancies are 0.282 and
+0.510 pixels respectively. The latter has one approximately 15-pixel
+outlier, so absolute camera accuracy is still provisional. The five
+captures now span 11.6 m with about 3 m adjacent spacing. Independent
+spherical sweeps using the three anchor views recovered 2,539 and 2,394
+additional cross-supported reference pixels (30.5% and 30.6% of the
+conservative projected static regions), not filled geometry. Source
+hashes, licenses and exact links are in the new intermediate manifest.

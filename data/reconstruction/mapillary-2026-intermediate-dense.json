@@ -1,0 +1,22 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0",
+  "views": [
+    {
+      "capture": "1711232787134265",
+      "selectedPixels": 8317,
+      "supportedPixels": 2539,
+      "supportFraction": 0.3052783455572923,
+      "bothOtherViews": 2338,
+      "medianDepthM": 106.1005859375
+    },
+    {
+      "capture": "1923943142310508",
+      "selectedPixels": 7832,
+      "supportedPixels": 2394,
+      "supportFraction": 0.30566905005107253,
+      "bothOtherViews": 2226,
+      "medianDepthM": 110.2514877319336
+    }
+  ],
+  "limits": "New reference images matched against three anchor images, with previous depth agreement. The reference masks are derived by reprojecting existing measured points and dilating by three grid cells, not exhaustive static segmentation."
+}

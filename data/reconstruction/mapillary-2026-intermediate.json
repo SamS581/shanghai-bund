@@ -1,0 +1,96 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0",
+  "poses": [
+    {
+      "id": "1711232787134265",
+      "latitude": 31.239643609868,
+      "longitude": 121.48620799889,
+      "captureKey": "WS85oqDfABQcTmxRhGF0uv",
+      "captureTimeLocal": "2026-11-20T17:09:50+08:00",
+      "sourceLink": "https://www.mapillary.com/app/?pKey=1711232787134265",
+      "sha256": "1f622573863321eb474d9b7233bd09148a8bc2dc3a0d5c6fd16d81e4cacf3ef5",
+      "exportSize": [
+        2048,
+        1024
+      ],
+      "originalReportedSize": [
+        7680,
+        3840
+      ],
+      "cameraLocalM": [
+        7.6264395999120485,
+        5.997085908209848,
+        6.455030099831532
+      ],
+      "rotationCameraToWorld": [
+        [
+          0.9139050782436159,
+          -0.013084399866885872,
+          0.4057170275458671
+        ],
+        [
+          0.061496733428864,
+          0.9924069541913637,
+          -0.10652036917979457
+        ],
+        [
+          -0.4012426444660508,
+          0.12229977822033826,
+          0.9077704029704573
+        ]
+      ],
+      "trainingTracks": 39,
+      "holdoutTracks": 9,
+      "heldoutMedianPixels": 0.28194018006111865,
+      "initialHeldoutMedianPixels": 0.31673633021388187,
+      "heldoutMaxPixels": 0.6390379668343916,
+      "gpsShiftM": 0.2917922222393071
+    },
+    {
+      "id": "1923943142310508",
+      "latitude": 31.239696799434,
+      "longitude": 121.48621203046,
+      "captureKey": "WS85oqDfABQcTmxRhGF0uv",
+      "captureTimeLocal": "2026-11-20T17:09:54+08:00",
+      "sourceLink": "https://www.mapillary.com/app/?pKey=1923943142310508",
+      "sha256": "2b29aab17a5d02aa29f7781bf99bc1803f39ae81e19fdd4c10fb4301d9a5382c",
+      "exportSize": [
+        2048,
+        1024
+      ],
+      "originalReportedSize": [
+        7680,
+        3840
+      ],
+      "cameraLocalM": [
+        7.840964281399511,
+        6.427561125332738,
+        0.1577839639861192
+      ],
+      "rotationCameraToWorld": [
+        [
+          0.9137515718858947,
+          -0.009801809757419387,
+          0.40615512972451223
+        ],
+        [
+          0.05838223051628527,
+          0.9925009235431657,
+          -0.10739381698173517
+        ],
+        [
+          -0.4020566875901946,
+          0.12184351148683487,
+          0.9074715305025045
+        ]
+      ],
+      "trainingTracks": 37,
+      "holdoutTracks": 9,
+      "heldoutMedianPixels": 0.5100792950719445,
+      "initialHeldoutMedianPixels": 0.5615671303244301,
+      "heldoutMaxPixels": 15.022075814614064,
+      "gpsShiftM": 0.21224795582440265
+    }
+  ],
+  "limits": "Static sparse tie points from original three poses; independently withheld target observations but common geographic/vertical assumptions. Official public image downloads, 2-second intermediate frames."
+}
