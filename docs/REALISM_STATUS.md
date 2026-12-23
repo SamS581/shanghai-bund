@@ -304,3 +304,25 @@ An additional group-aware SfM pipeline is prepared for 69 relevant
 land-side images (484 candidate pairs); exact registration results will
 be reported only when the run finishes. The full 490 m scene is still
 not photorealistic.
+
+### Checkpoint 83 — owner-photo roadside and northern flower wall
+The original 2025 photos confirm the distinctive ornamental roadside planter
+style remains present, and supply a substantially sharper stone material.
+The modeled planters now include white fluted stone, the dark square plinth
+and raised central foot visible in the close-up. A second inferred northern
+row joins the previous 2017-based southern row (31 total, ~98.6 m combined
+row lengths). The northern row is based on visible 2025 placement, not an
+individually surveyed inventory. All 1,240 collision approaches passed.
+
+The owner's 2025 north-facing-river photograph also shows a real dark floral
+display above the lower plaza. Its static, unobstructed surface crop informs
+a dedicated 24 m local steep wall in the connected north terrain. The
+relative tier heights remain 1.2 and 3.4 m; placement is an inferred
+map-guided proxy, not a dense scan. 9,640 local profile checks and four
+northern stair crossings passed, along with the original 9,810 route-floor
+samples, 2,131-step 490 m route and southern wall stairs. The previous
+standalone local studies remain unchanged.
+The connected north approach also replaces its previously untextured
+roadside foreground with the existing licensed granite/cobble material
+and removes obstructing generic planters from the observed open terrace.
+This is a photo-informed layout correction, not a surveyed inventory.

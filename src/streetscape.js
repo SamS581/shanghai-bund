@@ -19,7 +19,7 @@ function batch(scene,geo,items,material,shadow=false,partition=true){
  items.forEach(([x,y,z,sx,sy,sz,a=0,rx=0,rz=0],i)=>{o.position.set(x,y,z);o.scale.set(sx,sy,sz);o.rotation.set(rx,a,rz);o.updateMatrix();mesh.setMatrixAt(i,o.matrix)});
  mesh.computeBoundingSphere();mesh.castShadow=shadow;mesh.receiveShadow=true;scene.add(mesh);return mesh;
 }
-export async function buildStreet(scene,night=false,terraces=null,aerialCanopies=true,riverLamps=true){
+export async function buildStreet(scene,night=false,terraces=null,aerialCanopies=true,riverLamps=true,clearTerrace=null){
  const stone=mat(0xb7b8b5),metal=mat(0x3e484a,.55,.55),bark=mat(0xb5b1a8),lamp=mat(0xe0ddc9,.35),mark=mat(0xe5e3d8);
  if(night){lamp.emissive.setHex(0xffd58b);lamp.emissiveIntensity=3;}
  const loader=new THREE.TextureLoader();
@@ -75,8 +75,8 @@ export async function buildStreet(scene,night=false,terraces=null,aerialCanopies
  for(let z=-430;z<430;z+=24){
   const w=shoreline(z)[0],p=promenade(z),x=w-1.1;
   if(riverLamps){bases.push([x,.12,z,.52,.24,.52]);posts.push([x,2.05,z,.066,3.9,.066]);tops.push([x,4.2,z,.19,.5,.19]);caps.push([x,4.47,z,.29,.14,.29],[x,3.94,z,.16,.12,.16]);}
-  const planterX=(p.west+p.roadEast)/2;planters.push([planterX,.26,z+5,1.3,.52,12]);
-  for(let q=0;q<48;q++){const pz=z+q*.25;hedges.push([(promenade(pz).west+promenade(pz).roadEast)/2+(rand()-.5)*.5,.82,pz,1.15,.72,1,rand()*6.28,rand()*.35,rand()*.5]);}
+  const planterX=(p.west+p.roadEast)/2;if(!clearTerrace?.(planterX,z+5))planters.push([planterX,.26,z+5,1.3,.52,12]);
+  for(let q=0;q<48;q++){const pz=z+q*.25,xx=(promenade(pz).west+promenade(pz).roadEast)/2;if(clearTerrace?.(xx,pz))continue;hedges.push([xx+(rand()-.5)*.5,.82,pz,1.15,.72,1,rand()*6.28,rand()*.35,rand()*.5]);}
   const treeX=p.roadWest-1.7-rand()*1.2;if(!nearObserved(treeX,z+8))tree(treeX,z+8);
   // Waterfront park greenery at plausible spots, not mapped individual trees.
   if(z%48===-22||z%48===2){const e=shoreline(z)[1];tree(e+10,z,.8);tree(e+19,z+8,.95);}

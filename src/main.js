@@ -1,4 +1,4 @@
-import {measuredWallWeight,connectedSectionFraction} from './connectedWallProfile.js';
+import {measuredWallWeight,connectedSectionFraction,ownerNorthWallWeight} from './connectedWallProfile.js';
 import {buildConnectedWallSurface} from './connectedWallSurface.js';
 import {buildRoadsidePlanters} from './roadsidePlanters.js';
 import {walkElevationPlaza} from './elevationNavigation.js';
@@ -125,6 +125,7 @@ if(detailedStreet&&params.get('westSidewalk')!=='off'){
  // repeating the same pattern along the nearby modeled frontage is an
  // illustrative material treatment, not a mapped pavement inventory.
  const rows=map.shoreline.filter(r=>r[0]>=72&&r[0]<=225);
+ if(connectedElevation){const north=map.shoreline.filter(r=>r[0]>=-162&&r[0]<=-120);strip(north,z=>promenade(z).roadWest-28,z=>promenade(z).roadWest,-.035,westPaving);strip(north,z=>promenade(z).roadWest-1.7,z=>promenade(z).roadWest,-.022,cobbles);}
  strip(rows,z=>promenade(z).roadWest-17,z=>promenade(z).roadWest,-.035,westPaving);
  strip(rows,z=>promenade(z).roadWest-1.7,z=>promenade(z).roadWest,-.022,cobbles);
  strip(rows,z=>promenade(z).roadWest-3.05,z=>promenade(z).roadWest-2.36,-.018,tactile,true);
@@ -177,7 +178,7 @@ let northRailStats=null;if(detailedStreet&&northDeckSurface&&!elevationPreview&&
 const flowerStats=flowerClose?await buildFlowerWalk(scene,paving,kartaWall,params.get('kartaRelief')!=='off'):null;
 const promenadeGroundStats=realism&&!night&&!elevationPreview&&params.get('groundCapture')==='1'?await buildPromenadeGround(scene):null;
 const beforePlanters=new Set(scene.children);
-const photoPlanterStats=photoPlanters?await buildPhotoPlanters(scene,night,elevationPreview?(x,z)=>accessPath(x,z,.4)||(connectedElevation&&measuredWallWeight(z)>.7&&connectedSectionFraction(x,z)>.12&&connectedSectionFraction(x,z)<.82):null):null;
+const photoPlanterStats=photoPlanters?await buildPhotoPlanters(scene,night,elevationPreview?(x,z)=>accessPath(x,z,.4)||(connectedElevation&&Math.max(measuredWallWeight(z),ownerNorthWallWeight(z))>.7&&connectedSectionFraction(x,z)>.12&&connectedSectionFraction(x,z)<.82):null):null;
 if(elevationPreview)raiseProps(scene.children.filter(o=>!beforePlanters.has(o)));
 const connectedWallStats=connectedElevation&&params.get('connectedWallTexture')!=='off'?await buildConnectedWallSurface(scene,night):null;
 const roadsidePlanterStats=connectedElevation&&params.get('roadsidePlanters')!=='off'?await buildRoadsidePlanters(scene,height,night):null;
@@ -235,7 +236,7 @@ if(videoOverlay){const {buildVideoWalkGeometry,videoWalkData}=await import('./vi
 if(photoSkyline){const {buildSkylineProxy,buildLayeredSkyline,buildStereoSkyline}=await import('./skylineProxy.js');skylineStats=await (julySkyline?buildStereoSkyline(scene,true):!night&&params.get('skylineWarp')==='1'?buildSkylineProxy(scene):!night&&stereoSkyline&&params.get('skylineStereoRaw')==='1'?buildStereoSkyline(scene):buildLayeredSkyline(scene,night,stereoSkyline&&!night,geographicSkyline));}
 if(capturedFacade){const {buildCapturedFacade}=await import('./capturedFacade.js');capturedStats=await buildCapturedFacade(scene,{showPoints:params.get('capturePoints')==='1',raw:params.get('captureRaw')==='1',dense:denseCapture});}
 const beforeStreet=new Set(scene.children);
-const streetStats=await buildStreet(scene,night,terraceStats,params.get('aerialCanopy')!=='off',!photoWaterfront);if(elevationPreview)raiseProps(scene.children.filter(o=>!beforeStreet.has(o)));const traffic=await createTraffic(scene,night,params.get('realVessels')!=='off');const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off',!night&&params.get('photoCrowd')!=='off',height);const walkingCrowd=await createWalkingCrowd(scene,renderer,quality,realism&&params.get('crowd')!=='off'&&params.get('walkingCrowd')!=='off',height);const nightLighting=night?addNightLighting(scene,photoWaterfront?waterfrontLampPositions().map(([x,y,z])=>[x,y+height(x,z),z]):null):null;
+const streetStats=await buildStreet(scene,night,terraceStats,params.get('aerialCanopy')!=='off',!photoWaterfront,connectedElevation?(x,z)=>Math.max(measuredWallWeight(z),ownerNorthWallWeight(z))>.7&&connectedSectionFraction(x,z)>.12&&connectedSectionFraction(x,z)<.82:null);if(elevationPreview)raiseProps(scene.children.filter(o=>!beforeStreet.has(o)));const traffic=await createTraffic(scene,night,params.get('realVessels')!=='off');const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off',!night&&params.get('photoCrowd')!=='off',height);const walkingCrowd=await createWalkingCrowd(scene,renderer,quality,realism&&params.get('crowd')!=='off'&&params.get('walkingCrowd')!=='off',height);const nightLighting=night?addNightLighting(scene,photoWaterfront?waterfrontLampPositions().map(([x,y,z])=>[x,y+height(x,z),z]):null):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}

@@ -322,3 +322,14 @@ pedestrian-level captures from the upper promenade. Originals are not included.
   `scripts/calibrate_mapillary_panoramas.py`,
   `scripts/triangulate_mapillary_panoramas.py`.
   The derived observations are distributed under CC BY-SA 4.0.
+
+### Owner-authorized December 2025 planter and flower-wall surfaces
+The creator/owner expressly authorized use of their iPhone media for this
+project. The private originals, full image metadata, and Drive links are
+not distributed. Two static crops (no identifiable visitors, no EXIF)
+are integrated: `materials/roadside-planter-stone-owner2025.webp` from
+IMG_4263 and `materials/owner-north-flowerwall-2025.webp` from IMG_4228.
+Preparation scripts preserve the crop coordinates and identify the source
+filenames. The planter model retains the prior permitted KartaView
+2017 shape and spacing evidence. Individual northern planter positions,
+wall dimensions and decorative repetitions remain estimates.
