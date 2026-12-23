@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {map,center,towerCenter} from './geography.js';
-import {addLandmark} from './landmarks.js';
+import {addLandmark,landmarkBodyHeights} from './landmarks.js';
 import {resolvedHeight} from './heights.js';
 
 const cube=new THREE.BoxGeometry(1,1,1);
@@ -72,7 +72,7 @@ function loft(scene,x,z,sections,mat,sides=48){
   sections.forEach(([y,r,rotation],j)=>{for(let i=0;i<=sides;i++){let a=i/sides*Math.PI*2+rotation;pts.push(x+Math.cos(a)*r,y,z+Math.sin(a)*r);uv.push(i/sides*24,y/4)}if(j)for(let i=0;i<sides;i++){let k=(j-1)*(sides+1)+i;ind.push(k,k+1,k+sides+2,k,k+sides+2,k+sides+1)}});
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);geo.computeVertexNormals();const o=new THREE.Mesh(geo,mat);scene.add(o);
 }
-export function buildCity(scene,landmarkStone,night=false){
+export function buildCity(scene,landmarkStone,night=false,facadeMaps=null){
   const historic=material(0xffffff),modern=material(0xc4d2dc,.48,.12),roof=material(0x8a8c82),bronze=material(0x91a59d,.5,.2),stone=material(0xbbad98),dark=material(0x4e666f,.45,.38);
   historic.map=facadeTexture();modern.map=facadeTexture(true);historic.side=modern.side=THREE.DoubleSide;
   const neonBlue=new THREE.MeshStandardMaterial({color:0x157ccb,emissive:0x37acff,emissiveIntensity:3.4,roughness:.35});
@@ -85,9 +85,10 @@ export function buildCity(scene,landmarkStone,night=false){
   for(const b of map.west){
     // Untagged structure crosses the promenade and obscures the verified camera photograph.
     // Retain its source footprint in the database; omit above-grade mass until its elevation is resolved.
-    if(b.id==='160033736')continue;
-    const h=resolvedHeight(b).height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
-    if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone,night);if(landmark){queue(landmark);landmark.removeFromParent()}}
+    if(b.id==='160033736'||b.id==='178407326')continue;
+    if(['178407323','178407328','178407330','178407333'].includes(b.id)){const roofPart=polygonMesh(b.ring,5.5,historic,roof);roofPart.position.y=40;queue(roofPart);continue;}
+    const h=landmarkBodyHeights[b.id]??resolvedHeight(b).height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
+    if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone,night,facadeMaps);if(landmark){queue(landmark);landmark.removeFromParent()}}
   }
   for(const b of map.east){
     if(!special.has(b.id)){

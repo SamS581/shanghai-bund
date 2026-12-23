@@ -46,3 +46,21 @@ Optimized asset checksums:
 - `public/models/chinese-woman.glb`: `0e919ccc1aaa00f34c5c55b770e707a50cf1144eb6b663b99eb313d51f3d01ad`
 - `public/models/human.glb`: `91648bbe9e8d268b9ebf2ff1376cdcb5ca949f837ac7e54db7295e866c7dbe2e`
 - `public/models/person.glb`: `7dde2d2e2fb4847f49738be8faa365031da1321b357155f78485d8d8ca528697`
+
+## 0.11 fixed façade textures (CC BY-SA 4.0)
+These are separate photographic derivatives under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/), not CC0. Their use does not change the licensing of the independently authored renderer or the ODbL map data. Each photograph was cropped, perspective-rectified, mildly color-balanced, and compressed with `scripts/rectify_facades.py`. The visible browser credit identifies both photographers, links the originals and links the license; the individual derived textures remain under that same license.
+
+- **ScareCriterion12**, [Shanghai Customs House Dec 2017](https://commons.wikimedia.org/wiki/File:Shanghai_Customs_House_Dec_2017.jpg), 24 December 2017, CC BY-SA 4.0. Original SHA256 `0ca633652f38499bd4b7d8f476055dfbea2efe2a32ee53d126c3f595dd8715d9`. Derived fixed map `public/facades/customs-facade.webp`.
+- **ScareCriterion12**, [HSBC Building, The Bund, Dec 2017](https://commons.wikimedia.org/wiki/File:HSBC_Building,_The_Bund,_Dec_2017.jpg), 24 December 2017, CC BY-SA 4.0. Original SHA256 `b4063ab57276e6b06039ed2607ae572ea987f9b65b5e0224b912191b94e0cf69`. Derived maps `hsbc-facade.webp` and `hsbc-crown.webp`.
+- **Legolas1024**, [Peace Hotel north building, Shanghai (2020)](https://commons.wikimedia.org/wiki/File:和平饭店北楼·华懋饭店·上海.jpg), 28 January 2020, CC BY-SA 4.0. Original SHA256 `183c52af0c0da7e5da0ca630b4aa987f911930143a743b6c6ddf118db32fb886`. Derived fixed map `peace-facade.webp`.
+
+The historic architecture of these three 1920s landmarks was designed by Palmer & Turner; the textures reproduce cropped photographic surface appearance rather than full measured structural geometry. Baked lighting, foreground poles/obstructions and perspective remain limitations. The daytime local facade maps are stable while moving, unlike the separate optional camera-projection mode. No daytime textures are forced into the night scene. Facade body heights 30 m HSBC, 40 m Customs, 48 m Peace Hotel are approximate architectural body heights, not new published survey measurements; they align the previously floating façade faces with their 3D massing. The published Customs tower height remains 79.2 m.
+
+Derivative texture checksums (CC BY-SA 4.0):
+
+- `public/facades/customs-facade.webp`: `020e5aeb6b343b874cf4de96d19b982457540af265b1e6ca9091f62353697637`
+- `public/facades/hsbc-crown.webp`: `abef1ee254fe580bdc09212a29dcba30845591e99bfdf61257e0e956444a4c0c`
+- `public/facades/hsbc-facade.webp`: `96b1ad0a570765de7e45f403a50d5f6efbb322b7105caf8c9d4bffc48f2b7f57`
+- `public/facades/peace-facade.webp`: `1a5c67e62ce2742c24bc8d00822a85a0048ccebb4e1afaad1f43bcca12458a1a`
+
+The Customs House source footprint has contiguous nearly collinear frontage segments and several overlapping level-tagged rooftop polygons. The local photo frame spans the complete straight frontage rather than just its longest individual segment. The overlapping corner footprints are represented as approximate raised roof details and the central clock footprint is represented by the authored clock tower, avoiding duplicate full-height boxes in front of the façade. These are visual interpretations of map geometry.

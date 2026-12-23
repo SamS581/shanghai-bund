@@ -14,6 +14,12 @@ function frontEdge(ring){
   const score=x+Math.min(30,len)*.25;
   if(!best||score>best.score)best={x,z,len,angle:Math.atan2(dx,dz),score};
  }
+ if(best){
+  const dx=Math.sin(best.angle),dz=Math.cos(best.angle),projections=[];
+  // OSM sometimes splits a single straight street-facing wall into several edges.
+  for(const [x,z] of ring){const vx=x-best.x,vz=z-best.z;if(Math.abs(vx*dz-vz*dx)<.85)projections.push(vx*dx+vz*dz)}
+  if(projections.length>=2){const lo=Math.min(...projections),hi=Math.max(...projections),mid=(lo+hi)/2;best.x+=mid*dx;best.z+=mid*dz;best.len=hi-lo;}
+ }
  return best;
 }
 function plane(g,width,height,stone){
@@ -69,7 +75,8 @@ function clockTower(g,x,y,z){
  cylinder(g,x,y+36.3,z,.08,.1,3.7,hand,8);
 }
 function corniceTower(g,x,y,z,w){box(g,x,y,z,w,.7,w,trim);box(g,x,y+.52,z,w-.5,.34,w-.5,darkStone);}
-export function addLandmark(scene,b,stone,night=false){
+export const landmarkBodyHeights={'178407318':40,'178407325':30,'177998986':48};
+export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
  if(night){
   trim.emissive.setHex(0xe2aa69);trim.emissiveIntensity=.2;
   recess.emissive.setHex(0x72512a);recess.emissiveIntensity=.38;
@@ -81,16 +88,22 @@ export function addLandmark(scene,b,stone,night=false){
  const e=frontEdge(b.ring);if(!e)return;
  const g=new THREE.Group();g.position.set(e.x,0,e.z);g.rotation.y=e.angle;scene.add(g);
  const w=e.len,customs=b.id==='178407318',hsbc=b.id==='178407325';
- const height=customs?40:hsbc?30:48;
+ const height=landmarkBodyHeights[b.id];
  plane(g,w,height,stone);
+ const photo=!night&&(customs?facadeMaps?.customs:hsbc?facadeMaps?.hsbc:facadeMaps?.peace);
+ const textureBase=.7;
+ if(photo){
+  const material=new THREE.MeshStandardMaterial({map:photo,roughness:.88,metalness:0,color:0xffffff});
+  const panel=new THREE.Mesh(new THREE.PlaneGeometry(w,height-textureBase),material);panel.rotation.y=Math.PI/2;panel.position.set(.2,(height+textureBase)/2,0);g.add(panel);
+ }
  const bays=customs?7:hsbc?17:7,spacing=w/bays;
  const floors=customs?7:hsbc?6:9,base=customs?7:hsbc?5:6;
  for(let i=0;i<bays;i++){const z=-w/2+(i+.5)*spacing;
   for(let f=0;f<floors;f++){
    const y=base+((height-base-4)/floors)*(f+.45);
-   window(g,z,y,spacing*(customs?.47:hsbc?.42:.52),Math.min(3.5,(height-base-4)/floors*.62),f===0&&!hsbc);
+   if(!photo||y<textureBase-.8)window(g,z,y,spacing*(customs?.47:hsbc?.42:.52),Math.min(3.5,(height-base-4)/floors*.62),f===0&&!hsbc);
   }
-  if(!hsbc||i<5||i>11)box(g,.37,(height+base)/2,-w/2+i*spacing,.47,height-base-.6,.42,trim);
+  if(!photo&&(!hsbc||i<5||i>11))box(g,.37,(height+base)/2,-w/2+i*spacing,.47,height-base-.6,.42,trim);
  }
  cornice(g,base-1,w);cornice(g,height-2.5,w);cornice(g,height,w);
  box(g,.35,1.1,0,.7,2.2,w,trim);
@@ -101,14 +114,16 @@ export function addLandmark(scene,b,stone,night=false){
    box(g,-9,35,0,19,10,22,darkStone);
    clockTower(g,-9,40,0);
  }else if(hsbc){
-   const centerWidth=w*.35;
-   for(let i=0;i<6;i++)column(g,(i-2.5)*centerWidth/6,5,16,.78,1.4);
+   const centerWidth=w*(photo?.235:.35);
+   for(let i=0;i<6;i++)column(g,(i-2.5)*centerWidth/6,photo?8:5,photo?14:16,.75,1.4);
    cornice(g,22,centerWidth+2,2);
-   pediment(g,1.1,0,22.4,centerWidth+2,4.0);
+   if(!photo)pediment(g,1.1,0,22.4,centerWidth+2,4.0);
    box(g,-11,32,0,23,4,23,darkStone);
+   if(photo&&facadeMaps?.hsbcCrown){const panel=new THREE.Mesh(new THREE.PlaneGeometry(w*.17,5.8),new THREE.MeshStandardMaterial({map:facadeMaps.hsbcCrown,roughness:.88}));panel.rotation.y=Math.PI/2;panel.position.set(.65,32.9,0);g.add(panel);}
+
    dome(g,-11,34,0,10.2);
  }else{
-   for(let i=-1;i<=1;i++)window(g,i*5.2,3.3,3.25,4.8,true);
+   if(!photo)for(let i=-1;i<=1;i++)window(g,i*5.2,3.3,3.25,4.8,true);
    for(let j=0;j<3;j++)box(g,-8,48+3*j,0,22-4*j,3.4,22-4*j,trim);
    const p=new THREE.Mesh(new THREE.ConeGeometry(10.4,16,4),copper);p.position.set(-8,65,0);p.rotation.y=Math.PI/4;g.add(p);
    box(g,-8,74.5,0,3.6,3,3.6,darkStone);cylinder(g,-8,77.7,0,.06,.06,3.4,hand,8);

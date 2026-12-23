@@ -73,7 +73,13 @@ for(let z=-450;z<450;z+=3){
  walls.push([x+.52,-.5,z+1.5,.65,1.2,d+.10,angle]);
 }
 instances(rails,metal);instances(walls,stone);
-const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
+let facadeMaps=null;
+if(!night&&params.get('facades')!=='off'){
+ const loader=new THREE.TextureLoader(),[customs,hsbc,hsbcCrown,peace]=await Promise.all(['customs-facade.webp','hsbc-facade.webp','hsbc-crown.webp','peace-facade.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
+ for(const tex of [customs,hsbc,hsbcCrown,peace]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
+ facadeMaps={customs,hsbc,hsbcCrown,peace};
+}
+const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}
