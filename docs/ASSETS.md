@@ -125,3 +125,9 @@ All seven May 1 2025 originals are by Suicasmo, own work, CC0. The renderer uses
 - [Former Yokohama Specie Bank Building Shanghai 20250501](https://commons.wikimedia.org/wiki/File:Former_Yokohama_Specie_Bank_Building_Shanghai_20250501.jpg): source `5547914ac8884f3aa3e5f58f8b90adcf66d272d5251275e6e695166cf3d5c0d1`, derivative `6d0d3ccf6a9871e764f8056fa3516057ef026b1c03f040a736385d89aecf48b9`.
 
 Regenerate with `python scripts/rectify_central_row.py INPUT_DIR` using inputs named by the seven asset keys above.
+
+### v0.32 nighttime photographic skyline
+DvTor8303, [Pudong skyline at night from Huangpu River 20260417 (2)](https://commons.wikimedia.org/wiki/File:Pudong_skyline_at_night_from_Huangpu_River_20260417_(2).jpg), April 17 2026, CC0. Original 8192 × 5114 SHA256 `8f8e3f708113c9de77c909881994006e72e2b38debd144df6be52904c4e9aa51`. Perspective-corrected and manually masked to visible skyline; approximate layer depths use the same geographic framework as the day study. Sky gradient estimated from the actual photo's upper unobstructed regions, not an independent measured illumination environment.
+- `pudong-night-labels.webp`: `517a49c55f1f5860ce4ca0de0da9ab4bafcbe4b80c14e79b4fb42b2691aa4247`
+- `pudong-night-photo.webp`: `a7124a592bdca0131d74fec952d36fd3d89421f2eb3b48bcf89c42937789bd75`
+- `pudong-night-sky.webp`: `b5ca2df510744ae2faa1242afbc01128cb79c0074b96b08b1cc1ebf14c7ca6cb`

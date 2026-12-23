@@ -123,3 +123,6 @@ Select **Photographic skyline study** to try a different distant-city rendering 
 
 ## Checkpoint 0.31 — seven additional historic fronts
 Seven distinct historic buildings now have actual perspective-corrected May 2025 photographs and wall-specific geometric profiles: Bank of Communications, Russo-Chinese Bank, Bank of Taiwan, North China Daily News, Chartered Bank, Palace Hotel and Yokohama Specie Bank. Photographs remain fixed on their local 3D surfaces as the viewer moves. Approximate shallow column and cornice relief and authored crowns replace uniform facade boxes; these are photo-informed approximations, not surveyed geometry. Night retains the authored materials when no corresponding night photograph exists.
+
+## Checkpoint 0.32 — actual photographic night skyline
+The photographic skyline option also works with night weather. Eighteen depth-separated layers from a licensed April 2026 image capture the illuminated towers, glass facades and waterfront; a projective correction reduces camera keystone, and a sky-color gradient is estimated from the source. The existing real-time water reflects these surfaces. As with the daytime LOD, unobserved sides and wide-baseline disocclusions are not recovered; the original modeled city is available.

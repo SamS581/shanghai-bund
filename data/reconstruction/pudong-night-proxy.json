@@ -1,0 +1,264 @@
+{
+  "source": "DvTor8303, Pudong skyline at night from Huangpu River 20260417 (2), CC0",
+  "source_sha256": "8f8e3f708113c9de77c909881994006e72e2b38debd144df6be52904c4e9aa51",
+  "anchor": [
+    7.423975223631896,
+    -218.58287500005514
+  ],
+  "f": 933.7354300088325,
+  "heading": 0.15105038638461316,
+  "fy": 540.0,
+  "baseY": 348.0,
+  "width": 960,
+  "height": 400,
+  "layers": [
+    {
+      "id": 1,
+      "name": "left tower",
+      "distance": 730.0,
+      "bounds": [
+        128,
+        241,
+        198,
+        331
+      ],
+      "centerX": 163.0,
+      "pixels": 1504
+    },
+    {
+      "id": 2,
+      "name": "Convention Center globes",
+      "distance": 535.0,
+      "bounds": [
+        161,
+        276,
+        314,
+        331
+      ],
+      "centerX": 237.5,
+      "pixels": 7223
+    },
+    {
+      "id": 3,
+      "name": "Oriental Pearl",
+      "distance": 809.8478703282212,
+      "bounds": [
+        307,
+        56,
+        371,
+        331
+      ],
+      "centerX": 339.0,
+      "pixels": 7361
+    },
+    {
+      "id": 4,
+      "name": "left lit masonry tower",
+      "distance": 810.0,
+      "bounds": [
+        371,
+        253,
+        439,
+        295
+      ],
+      "centerX": 405.0,
+      "pixels": 1883
+    },
+    {
+      "id": 5,
+      "name": "left rear glass",
+      "distance": 1100.0,
+      "bounds": [
+        438,
+        260,
+        473,
+        297
+      ],
+      "centerX": 455.5,
+      "pixels": 1082
+    },
+    {
+      "id": 6,
+      "name": "mid city",
+      "distance": 990.0,
+      "bounds": [
+        473,
+        250,
+        545,
+        298
+      ],
+      "centerX": 509.0,
+      "pixels": 895
+    },
+    {
+      "id": 7,
+      "name": "back left glass",
+      "distance": 1250.0,
+      "bounds": [
+        545,
+        225,
+        590,
+        267
+      ],
+      "centerX": 567.5,
+      "pixels": 1514
+    },
+    {
+      "id": 8,
+      "name": "Jin Mao cluster",
+      "distance": 1500.0,
+      "bounds": [
+        585,
+        215,
+        642,
+        267
+      ],
+      "centerX": 613.5,
+      "pixels": 2142
+    },
+    {
+      "id": 9,
+      "name": "World Financial Center",
+      "distance": 1696.76841710274,
+      "bounds": [
+        636,
+        199,
+        679,
+        244
+      ],
+      "centerX": 657.5,
+      "pixels": 1476
+    },
+    {
+      "id": 10,
+      "name": "central foreground highrise",
+      "distance": 900.0,
+      "bounds": [
+        629,
+        238,
+        708,
+        267
+      ],
+      "centerX": 668.5,
+      "pixels": 1769
+    },
+    {
+      "id": 11,
+      "name": "Shanghai Tower",
+      "distance": 1592.0062276149436,
+      "bounds": [
+        703,
+        130,
+        763,
+        247
+      ],
+      "centerX": 733.0,
+      "pixels": 3924
+    },
+    {
+      "id": 12,
+      "name": "right glass tower",
+      "distance": 1000.0,
+      "bounds": [
+        705,
+        232,
+        781,
+        267
+      ],
+      "centerX": 743.0,
+      "pixels": 1856
+    },
+    {
+      "id": 13,
+      "name": "right gilded building",
+      "distance": 690.0,
+      "bounds": [
+        718,
+        255,
+        805,
+        331
+      ],
+      "centerX": 761.5,
+      "pixels": 4796
+    },
+    {
+      "id": 14,
+      "name": "right edge towers",
+      "distance": 1200.0,
+      "bounds": [
+        778,
+        228,
+        859,
+        331
+      ],
+      "centerX": 818.5,
+      "pixels": 3306
+    },
+    {
+      "id": 15,
+      "name": "Museum of Art Pudong",
+      "distance": 510.0,
+      "bounds": [
+        351,
+        282,
+        479,
+        331
+      ],
+      "centerX": 415.0,
+      "pixels": 4887
+    },
+    {
+      "id": 16,
+      "name": "riverfront foreground glass",
+      "distance": 580.0,
+      "bounds": [
+        478,
+        265,
+        572,
+        331
+      ],
+      "centerX": 525.0,
+      "pixels": 5629
+    },
+    {
+      "id": 17,
+      "name": "mall and foreground masonry",
+      "distance": 690.0,
+      "bounds": [
+        559,
+        265,
+        735,
+        331
+      ],
+      "centerX": 647.0,
+      "pixels": 10446
+    },
+    {
+      "id": 18,
+      "name": "shoreline foreground",
+      "distance": 560.0,
+      "bounds": [
+        135,
+        331,
+        814,
+        357
+      ],
+      "centerX": 474.5,
+      "pixels": 16221
+    }
+  ],
+  "coverage": [
+    128,
+    859
+  ],
+  "horizontal_fit_residual_degrees": [
+    -0.13617087904333586,
+    0.861087689467707,
+    -0.7249168091533056
+  ],
+  "rectification_vanishing_point": [
+    460.0,
+    -1130.0
+  ],
+  "limitations": "Manual perspective correction and visible-region masks, approximate geographic layer distances. LOD reduces wide-baseline parallax. Not multiview or survey geometry."
+}

@@ -106,3 +106,8 @@ python scripts/skyline_proxy_depth.py pudong-original.jpg buildings.json
 npm run portable
 CHROMIUM_PATH=/path/to/chromium node scripts/verify_skyline_proxy.mjs
 ```
+
+## v0.32 night skyline proxy
+An independent April 2026 night photograph replaces the day appearance in the optional photographic skyline mode. Manual vertical-vanishing-point correction is performed before fitting azimuths to three identifiable towers; the final horizontal-fit residual is documented in `data/reconstruction/pudong-night-proxy.json`. The 18 layers are source-visible masks with approximate geographic distances, not recovered volumetric geometry. The sky color is sampled from open areas of the source. The same proximity-dependent flattening avoids large disocclusion gaps at wide-baseline translations. The actual moving river shader reflects the lit surfaces; no river photograph is composited into the scene. Tested the original and photo night modes at north, center and south walking positions offline, no browser errors or external requests.
+
+Reproduce using `python scripts/prepare_night_skyline.py SOURCE.jpg` with NumPy, Pillow, OpenCV and SciPy. Build and run `scripts/verify_night_skyline.mjs`.
