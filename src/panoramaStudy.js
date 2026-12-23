@@ -39,7 +39,7 @@ if(layered){const fgeo=new THREE.BufferGeometry(),fidx=[];for(let j=0;j<H;j++)fo
 const initial=()=>{camera.position.set(0,0,0);const a=.62*2*Math.PI;camera.rotation.set(.035,Math.atan2(-Math.cos(a),-Math.sin(a)),0,'YXZ')};initial();
 const keys=new Set(),status=document.querySelector('#status');
 const heading=u=>{const a=u*2*Math.PI;camera.rotation.y=Math.atan2(-Math.cos(a),-Math.sin(a));camera.rotation.x=.035};
-document.querySelector('header h1').textContent='The Bund · capture study';
+document.querySelector('#local-blend-study').hidden=true;document.querySelector('header h1').textContent='The Bund · capture study';
 document.querySelector('header p').textContent=layered?'2018 photographic panorama · analytic paving plane + estimated layers':'2018 photographic panorama · estimated depth';
 document.querySelector('#guide p').textContent='WASD or arrows: ≤ '+radius+' m from anchor · mouse look · Esc to release';
 const button=(id,label,fn)=>{const b=document.querySelector(id);b.textContent=label;b.onclick=fn};

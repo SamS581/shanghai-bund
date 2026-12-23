@@ -30,7 +30,7 @@ function showOverview(){overview=true;camera.up.set(0,1,0);controls.target.copy(
 function select(i){selected=THREE.MathUtils.clamp(i,0,data.views.length-1);overview=false;const v=data.views[selected];camera.position.fromArray(v.camera);camera.up.fromArray(v.up);controls.target.copy(camera.position).add(new THREE.Vector3(...v.forward).multiplyScalar(12));camera.fov=60;camera.updateProjectionMatrix();controls.update();}
 showOverview();
 const btn=(id,label,fn)=>{const b=document.querySelector(id);if(b){b.textContent=label;b.onclick=fn;}};
-document.querySelector('header h1').textContent=corrected?'Geographically corrected street capture':'Connected video capture · historic Bund';
+document.querySelector('#local-blend-study').hidden=true;document.querySelector('header h1').textContent=corrected?'Geographically corrected street capture':'Connected video capture · historic Bund';
 document.querySelector('header p').textContent='March 2026 · measured-from-images sparse geometry · approximate geographic alignment';
 document.querySelector('#guide p').textContent='Drag to orbit · scroll to zoom · switch between the actual reconstructed camera positions.';
 btn('#start','Overview of recovered route',showOverview);btn('#east','First capture',()=>select(0));btn('#west','Last capture',()=>select(data.views.length-1));btn('#north','Next capture',()=>select(selected+1));btn('#south','Previous capture',()=>select(selected-1));

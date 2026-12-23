@@ -10,7 +10,7 @@ const result=await build({entryPoints:['src/main.js'],bundle:true,write:false,fo
  // geometry, landmarks, deck, photographic skyline and lion close-ups.
  source=source.replace(/else if\(params\.get\('neuralStudy'\).*?else\{/s,'else{');
  for(const [active,expr] of [['capturedFacade',/const capturedFacade=[^;]+;/],['denseCapture',/const denseCapture=[^;]+;/],['correctedOverlay',/const correctedOverlay=[^;]+;/],['videoOverlay',/const videoOverlay=[^;]+;/]])source=source.replace(expr,'const '+active+'=false;');
- source=source.replace(/if\(correctedOverlay\)\{const \{buildCorrectedStreetGeometry\}.*?\}/s,'');
+ source=source.replace(/^if\(correctedOverlay\)\{const \{buildCorrectedStreetGeometry\}.*$/m,'');
  source=source.replace(/if\(videoOverlay\)\{const \{buildVideoWalkGeometry,videoWalkData\}.*?\}\}/s,'');
  source=source.replace(/if\(capturedFacade\)\{const \{buildCapturedFacade\}.*?;\}/s,'');
  // Prevent mode links from opening omitted data in the compact artifact.

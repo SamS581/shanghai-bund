@@ -14,7 +14,7 @@ const controls=new OrbitControls(camera,renderer.domElement);controls.target.set
 function setView(i){const pos=[[.1,1.48,3.9],[-2.8,1.50,2.9],[2.8,1.7,2.6],[.3,1.6,-3.7]][i];camera.position.set(...pos);controls.update();}
 setView(0);
 const button=(id,label,fn)=>{const b=document.querySelector(id);b.textContent=label;b.onclick=fn};
-document.querySelector('header h1').textContent=south?'HSBC south lion · captured silhouette':'HSBC north lion · captured silhouette';document.querySelector('header p').textContent='March 2026 photographs from video · reconstructed volume, approximate size';
+document.querySelector('#local-blend-study').hidden=true;document.querySelector('header h1').textContent=south?'HSBC south lion · captured silhouette':'HSBC north lion · captured silhouette';document.querySelector('header p').textContent='March 2026 photographs from video · reconstructed volume, approximate size';
 document.querySelector('#guide p').textContent='Drag to orbit · scroll to zoom · backside and concavities inferred';
 button('#start','Front view',()=>setView(0));button('#east',south?'Tail side':'Roaring head',()=>setView(1));button('#west',south?'Quiet head':'Tail side',()=>setView(2));button('#north','Unobserved rear',()=>setView(3));button('#south',south?'Inspect roaring north lion':'Inspect quiet south lion',()=>{const next=new URLSearchParams(location.search);if(south)next.delete('southLion');else next.set('southLion','1');location.search=next.toString();});
 button('#photo','Show in mapped Bund',()=>{location.search='?lionClose=1'+(south?'&southLion=1':'')});button('#weather','Return to mapped waterfront',()=>{location.search=''});
