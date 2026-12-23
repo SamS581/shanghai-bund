@@ -19,6 +19,7 @@ button('#east','View 1 · Customs House frontage',()=>applyView(0));button('#wes
 button('#photo',combined?'Combined captured surfaces':'One source surface',()=>{combined=!combined;updateVisibility();document.querySelector('#photo').textContent=combined?'Combined captured surfaces':'One source surface';});
 button('#daylight',raw?'Raw stereo samples':'Regularized measured planes',()=>{raw=!raw;updateVisibility();document.querySelector('#daylight').textContent=raw?'Raw stereo samples':'Regularized measured planes';});
 button('#weather','Return to mapped waterfront',()=>{location.search=''});
+button('#video-context','Show in mapped street',()=>{location.search='?customsClose=1&videoWalkOverlay=1'});
 for(const id of ['#captured-facade','#dense-capture','#plaza','#panorama-study','#skyline-capture','#skyline-stereo','#skyline-july','#customs-close','#video-walk','#neural-row','#neural-relief'])document.querySelector(id).hidden=true;
 document.querySelector('#attribution').textContent='LOVE SHANGHAI · March 2026 video · CC BY 4.0';document.querySelector('#attribution').href='https://www.youtube.com/watch?v=zBaL5GRhd0U';
 document.querySelector('#height-credit').hidden=true;document.querySelector('#facade-credit').hidden=true;

@@ -165,3 +165,6 @@ The previously documented Radosław Botev / Nomos Foundation July source under C
 
 ### v0.39 static video stereo patches
 The three public/video/customs-walk-{29,41,49}.webp textures contain only manually selected static architecture and pavement from the already documented LOVE SHANGHAI March 2026 video under CC BY 4.0. Remaining image regions are cleared; video overlays and visible people outside static masks are excluded. Images are lens-undistorted and resampled to 640 × 360. Numeric geometry derives from calibrated multi-view matches with explicitly estimated ground scale and one mapped frontage anchor. Source watermark is outside the static samples; the UI and this ledger retain creator attribution.
+
+### v0.40 west sidewalk materials
+The new public/materials/bund-sidewalk-cobbles.webp and bund-sidewalk-tactile.webp are perspective-corrected crops from frame 029 of the previously attributed March 2026 LOVE SHANGHAI video, CC BY 4.0. They contain no people, text overlays or watermarks, and are repeated along the nearby illustrative west-side sidewalk. The public/facades/customs-sidewalk.webp sample is reused on broad paving.

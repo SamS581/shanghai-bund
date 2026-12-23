@@ -185,3 +185,6 @@ npm run portable
 CHROMIUM_PATH=/path/to/chromium node scripts/verify_video_walk.mjs
 ```
 Here WALK_VIDEO_DIR contains frames/ and the generated alignment.json. The renderer offers the raw and regularized geometry for inspection rather than implying every inferred pixel is a surveyed point.
+
+## v0.40 hybrid mapped context
+Captured video surfaces are now optionally rendered alongside the mapped buildings and street, selecting the nearest source patch. Vertex-alpha edge feathering softens the transition to authored context; it does not solve occluded geometry or inconsistent texture placement. The diagnostic still exhibits visible ghosting and is disabled by default. The original isolated stereo inspection remains available. The local sidewalk boundaries extend from z=108 to z=145 with conservative clearance from the modeled building frontage and road. The street-side location is separate from the default shoreline navigation. Actual photographed granite, cobbles and tactile paving improve the modeled context in the central-west frontage. The repeated tile pattern and exact placement of these strips are estimates. Test three geographically anchored video cameras with and without the experimental context via scripts/verify_video_context.mjs.

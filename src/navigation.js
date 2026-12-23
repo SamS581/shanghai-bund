@@ -29,10 +29,10 @@ export function walkPlaza(position,yaw,forward,side,dt,running=false){
 // Small modeled sidewalk immediately outside the Customs House portico.
 // The frontage derives from the mapped east wall; this is not a surveyed
 // public-access path. Keep the user outside building/road geometry.
-export function customsLimits(z){return {minX:-54.9+(z-118.9)*.115+3.15,maxX:promenade(z).roadWest-1.1};}
-export function walkCustoms(position,yaw,forward,side,dt,running=false){
+export function customsLimits(z,extended=false){return {minX:extended&&z>130?-48:-54.9+(z-118.9)*.115+3.15,maxX:promenade(z).roadWest-1.1};}
+export function walkCustoms(position,yaw,forward,side,dt,running=false,extended=false){
  const len=Math.hypot(forward,side)||1,step=Math.min(Math.max(dt,0),.05)*(running?5:2.1)/Math.max(1,len);
- const z=Math.max(108,Math.min(130,position.z+(-Math.cos(yaw)*forward-Math.sin(yaw)*side)*step));
- const b=customsLimits(z),x=Math.max(b.minX,Math.min(b.maxX,position.x+(-Math.sin(yaw)*forward+Math.cos(yaw)*side)*step));
+ const z=Math.max(108,Math.min(extended?145:130,position.z+(-Math.cos(yaw)*forward-Math.sin(yaw)*side)*step));
+ const b=customsLimits(z,extended),x=Math.max(b.minX,Math.min(b.maxX,position.x+(-Math.sin(yaw)*forward+Math.cos(yaw)*side)*step));
  return {x,z};
 }
