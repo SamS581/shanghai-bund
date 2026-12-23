@@ -292,3 +292,19 @@ pedestrian-level captures from the upper promenade. Originals are not included.
   depth differences computed from stereo-supported static points, CC BY-SA
   4.0, © Grab and KartaView Contributors. Reproduce with
   `scripts/fit_kartaview_wall_relief.py`.
+
+### KartaView roadside ornamental planters (2017)
+- Source: processed privacy-blurred frame 051 of KartaView sequence 2924414,
+  20 July 2017; exact image URL and SHA-256 in
+  `data/reconstruction/kartaview-waterfront-sources.json`.
+- © Grab and KartaView Contributors, CC BY-SA 4.0;
+  [terms](https://kartaview.org/terms), [license](https://creativecommons.org/licenses/by-sa/4.0/).
+- `public/materials/roadside-planter-stone-2017.webp` is a cropped,
+  exposure-normalized static cream post material. Preparation:
+  `scripts/prepare_roadside_planter_material.py`.
+- `data/reconstruction/kartaview-roadside-planters.json` contains the
+  manually traced ground-contact rays from frames 047–051 using the
+  previously registered cameras (assumed 0.1 m sidewalk datum). Neighbor
+  spacing is estimated from these points, and exact placement is not a survey.
+- The fluted stone posts, curved open ribs and modeled chains are rebuilt as
+  3D geometry; existing attributed plant textures provide modeled vegetation.

@@ -1,0 +1,143 @@
+{
+  "license": "CC BY-SA 4.0",
+  "credit": "\u00a9 Grab and KartaView Contributors",
+  "sourceSequence": 2924414,
+  "sourceYear": 2017,
+  "assumedSidewalkHeightM": 0.1,
+  "observations": [
+    {
+      "frame": 47,
+      "displayPixel": [
+        479,
+        592
+      ],
+      "nearCorner": [
+        -0.20042865424151035,
+        0.09999999999999987,
+        217.24914826619508
+      ],
+      "offsetFromEstimatedRoadEdgeM": 6.145646003669885
+    },
+    {
+      "frame": 48,
+      "displayPixel": [
+        400,
+        598
+      ],
+      "nearCorner": [
+        -1.9095247769246635,
+        0.10000000000000009,
+        204.22610944229476
+      ],
+      "offsetFromEstimatedRoadEdgeM": 7.125253334616388
+    },
+    {
+      "frame": 48,
+      "displayPixel": [
+        749,
+        576
+      ],
+      "nearCorner": [
+        -1.0207326926019826,
+        0.10000000000000009,
+        207.39840364682107
+      ],
+      "offsetFromEstimatedRoadEdgeM": 7.380914590189874
+    },
+    {
+      "frame": 49,
+      "displayPixel": [
+        327,
+        594
+      ],
+      "nearCorner": [
+        -5.32376891363591,
+        0.10000000000000009,
+        188.99421707136077
+      ],
+      "offsetFromEstimatedRoadEdgeM": 6.547098525659975
+    },
+    {
+      "frame": 49,
+      "displayPixel": [
+        677,
+        576
+      ],
+      "nearCorner": [
+        -4.685090344653328,
+        0.10000000000000009,
+        192.53497279990088
+      ],
+      "offsetFromEstimatedRoadEdgeM": 6.643264823365503
+    },
+    {
+      "frame": 50,
+      "displayPixel": [
+        220,
+        590
+      ],
+      "nearCorner": [
+        -9.286439144083133,
+        0.10000000000000009,
+        175.97299946851706
+      ],
+      "offsetFromEstimatedRoadEdgeM": 4.524187600534365
+    },
+    {
+      "frame": 50,
+      "displayPixel": [
+        520,
+        577
+      ],
+      "nearCorner": [
+        -8.62568054076154,
+        0.10000000000000009,
+        179.13787142320854
+      ],
+      "offsetFromEstimatedRoadEdgeM": 4.71363874575718
+    },
+    {
+      "frame": 51,
+      "displayPixel": [
+        308,
+        562
+      ],
+      "nearCorner": [
+        -10.944128739477417,
+        0.10000000000000009,
+        162.6811717015005
+      ],
+      "offsetFromEstimatedRoadEdgeM": 4.703212945695864
+    },
+    {
+      "frame": 51,
+      "displayPixel": [
+        572,
+        558
+      ],
+      "nearCorner": [
+        -10.640927364056239,
+        0.10000000000000009,
+        165.85640473853542
+      ],
+      "offsetFromEstimatedRoadEdgeM": 4.64488533747237
+    }
+  ],
+  "neighborDistancesM": [
+    3.294450164932817,
+    3.5978968083683713,
+    3.23311249749466,
+    3.1896764590684348
+  ],
+  "medianSpacingM": 3.2637813312137385,
+  "medianNearCornerOffsetM": 6.145646003669885,
+  "model": {
+    "startZ": 163,
+    "endZ": 218,
+    "periodM": 3.4,
+    "roadOffsetM": 7.15,
+    "widthM": 1.45,
+    "heightM": 0.81
+  },
+  "limits": "Single-view rays, ground datum and camera alignment assumed. Exact planter count/locations are not surveyed; repeated geometry and modeled chains between observed locations."
+}

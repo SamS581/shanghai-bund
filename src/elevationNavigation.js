@@ -1,8 +1,10 @@
 import {plazaContains} from './geography.js';
 import {bounds} from './navigation.js';
+import {roadsidePlanterBlocked} from './roadsidePlanterLayout.js';
 import {planterBounds} from './planterLayout.js';
 import {accessPath,gateAt,waterfrontFraction,waterfrontHeight,stairGates,elevationStudy,connectedWaterfrontHeight} from './waterfrontElevation.js';
-function allowed(x,z,plants){
+function allowed(x,z,plants,connected){
+ if(connected&&roadsidePlanterBlocked(x,z))return false;
  const fraction=waterfrontFraction(x,z);if(z>=elevationStudy.plateauBegin&&z<=elevationStudy.plateauEnd&&fraction>=.55&&fraction<.76&&!gateAt(z))return false;
  if(accessPath(x,z)){
   const g=gateAt(z),t=waterfrontFraction(x,z);
@@ -22,7 +24,7 @@ export function walkElevationPlaza(p,yaw,f,s,dt,running=false,plants=true,connec
  const oldH=heightAt(p.x,p.z),valid=(a,b)=>{
   const oldGate=gateAt(p.z),t=waterfrontFraction(p.x,p.z),nextT=waterfrontFraction(a,b);
   if(oldGate&&t>=.55&&t<.76&&nextT>=.55&&nextT<.76&&(b<oldGate.start+.46||b>oldGate.end-.46))return false;
-  return allowed(a,b,plants)&&Math.abs(heightAt(a,b)-oldH)<=.21;
+  return allowed(a,b,plants,connected)&&Math.abs(heightAt(a,b)-oldH)<=.21;
  };
  if(valid(x,z))return{x,z};if(valid(x,p.z))return{x,z:p.z};if(valid(p.x,z))return{x:p.x,z};return{x:p.x,z:p.z};
 }

@@ -201,3 +201,15 @@ The full-route numerical checks passed 9,810 triangle intersections (maximum
 The legacy elevation checks also passed; exact tread edges may disagree by
 one riser (15.7 cm). These are implementation consistency checks, not survey
 accuracy.
+
+### Checkpoint 78 — reconstructed roadside planter forms
+Five views from the registered 2017 KartaView sequence provide nine
+visible planter foot-contact ray estimates. Four adjacent pair distances
+have median 3.26 m (3.19–3.60 m); the sidewalk datum is assumed and camera
+alignment is uncertain by metres. The connected terrain now has a 54.4 m
+row of 17 repeated 3D planters based on the observed curved ribs, cream
+fluted corner piers, dark chains and flowers. A small actual stone crop
+provides the surface material. Position/size estimates are explicit in the
+manifest, rather than a claim that each planter has been surveyed. The
+numerical test passed 680 collision approaches across all 17 elements and
+verified clearance along the upper route.
