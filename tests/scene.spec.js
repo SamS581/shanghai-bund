@@ -171,3 +171,19 @@ test('plaza mode reaches the photographic sidewalk point without stepping throug
  const interval=plazaIntervals(275)[0];expect(p.x).toBeGreaterThan(before.x+30);
  expect(p.x).toBeLessThanOrEqual(interval[1]);expect(p.x).toBeLessThan(plazaIntervals(275)[1][0]);
 });
+
+test('photo-informed terrace platforms remain confined to mapped inner rings',async()=>{
+ const {default:data}=await import('../data/terrace-study.json',{with:{type:'json'}});
+ const {promenadeData}=await import('../src/geography.js');
+ const inside=(p,ring)=>{
+  let yes=false;for(let i=0;i<ring.length;i++){
+   const [x,z]=ring[i],[a,b]=ring[(i+1)%ring.length];
+   const dx=a-x,dz=b-z,t=Math.max(0,Math.min(1,((p[0]-x)*dx+(p[1]-z)*dz)/(dx*dx+dz*dz)));
+   if(Math.hypot(p[0]-x-t*dx,p[1]-z-t*dz)<.01)return true;
+   if((z>p[1])!==(b>p[1])&&p[0]<(a-x)*(p[1]-z)/(b-z)+x)yes=!yes;
+  }return yes;
+ };
+ for(const t of data.terraces){const h=promenadeData.holes.find(r=>r.id===t.id);expect(h).toBeTruthy();
+  for(const step of t.steps){expect(step.height).toBeLessThan(1);for(const p of step.ring)expect(inside(p,h.ring)).toBeTruthy();}
+ }
+});

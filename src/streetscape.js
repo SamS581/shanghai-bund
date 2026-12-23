@@ -18,7 +18,7 @@ function batch(scene,geo,items,material,shadow=false,partition=true){
  items.forEach(([x,y,z,sx,sy,sz,a=0,rx=0,rz=0],i)=>{o.position.set(x,y,z);o.scale.set(sx,sy,sz);o.rotation.set(rx,a,rz);o.updateMatrix();mesh.setMatrixAt(i,o.matrix)});
  mesh.computeBoundingSphere();mesh.castShadow=shadow;mesh.receiveShadow=true;scene.add(mesh);return mesh;
 }
-export async function buildStreet(scene,night=false){
+export async function buildStreet(scene,night=false,terraces=null){
  const stone=mat(0xb7b8b5),metal=mat(0x3e484a,.55,.55),bark=mat(0xb5b1a8),lamp=mat(0xe0ddc9,.35),mark=mat(0xe5e3d8);
  if(night){lamp.emissive.setHex(0xffd58b);lamp.emissiveIntensity=3;}
  const loader=new THREE.TextureLoader();
@@ -29,15 +29,15 @@ export async function buildStreet(scene,night=false){
  const hedgeMat=foliage.clone();hedgeMat.color.setHex(0x81985f);
  const cube=new THREE.BoxGeometry(1,1,1),cyl=new THREE.CylinderGeometry(1,1,1,10),cone=new THREE.CylinderGeometry(.65,1,1,9),card=new THREE.PlaneGeometry(1,1);
  const bases=[],posts=[],tops=[],caps=[],trunks=[],branches=[],leaves=[],hedges=[],planters=[],lanes=[],curbs=[];
- function tree(tx,tz,scale=1){
-  const h=(3.3+rand()*1.2)*scale;trunks.push([tx,h*.45,tz,.19*scale,h*.9,.19*scale,0,0,.035]);
+ function tree(tx,tz,scale=1,base=0){
+  const h=(3.3+rand()*1.2)*scale;trunks.push([tx,base+h*.45,tz,.19*scale,h*.9,.19*scale,0,0,.035]);
   for(let i=0;i<10;i++){
    const theta=i*Math.PI/5+rand()*.25,rad=(.9+rand()*.8)*scale,top=h+(rand()*.7-.25)*scale;
    const bx=tx+Math.cos(theta)*rad,bz=tz+Math.sin(theta)*rad;
-   branches.push({a:[tx,h*.55,tz],b:[bx,top,bz],rad:.045*scale});
+   branches.push({a:[tx,base+h*.55,tz],b:[bx,base+top,bz],rad:.045*scale});
    for(let j=0;j<14;j++){
     const a=rand()*Math.PI*2,r=rand()*.75*scale,x=tx+Math.cos(theta)*rad+Math.cos(a)*r,z=tz+Math.sin(theta)*rad+Math.sin(a)*r;
-    const y=top+rand()*1.6*scale,sz=(1.25+rand()*.8)*scale;leaves.push([x,y,z,sz,sz*.92,1,rand()*Math.PI*2,(rand()-.5)*1.4,(rand()-.5)*1.5]);
+    const y=base+top+rand()*1.6*scale,sz=(1.25+rand()*.8)*scale;leaves.push([x,y,z,sz,sz*.92,1,rand()*Math.PI*2,(rand()-.5)*1.4,(rand()-.5)*1.5]);
    }
   }
  }
@@ -49,6 +49,11 @@ export async function buildStreet(scene,night=false){
   tree(p.roadWest-1.7-rand()*1.2,z+8);
   // Waterfront park greenery at plausible spots, not mapped individual trees.
   if(z%48===-22||z%48===2){const e=shoreline(z)[1];tree(e+10,z,.8);tree(e+19,z+8,.95);}
+ }
+ if(terraces){
+  for(const p of terraces.trees)tree(p.x,p.z,1.05+rand()*.32,p.height);
+  for(const p of terraces.planters)planters.push([p.x,p.height+.14,p.z,p.w,.28,2.9]);
+  for(const p of terraces.hedges)for(let i=0;i<12;i++){const r=rand();hedges.push([p.x+(r-.5)*p.w,p.height+.5,p.z+(rand()-.5)*2.6,1.2,.9,1,rand()*6.28,rand()-.5,rand()-.5]);}
  }
  for(let z=-440;z<440;z+=6){
   const p=promenade(z),q=promenade(z+6),c=(p.roadWestCenter+p.roadEastCenter)/2,c2=(q.roadWestCenter+q.roadEastCenter)/2;

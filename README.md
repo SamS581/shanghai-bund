@@ -126,3 +126,6 @@ Seven distinct historic buildings now have actual perspective-corrected May 2025
 
 ## Checkpoint 0.32 — actual photographic night skyline
 The photographic skyline option also works with night weather. Eighteen depth-separated layers from a licensed April 2026 image capture the illuminated towers, glass facades and waterfront; a projective correction reduces camera keystone, and a sky-color gradient is estimated from the source. The existing real-time water reflects these surfaces. As with the daytime LOD, unobserved sides and wide-baseline disocclusions are not recovered; the original modeled city is available.
+
+## Checkpoint 0.33 — promenade material and low terrace study
+The photo-informed foreground now uses a lighter, warmer granite tone, an actual stone sample from the licensed 2019 walkway image, contact shadows at the river railing, and eleven stepped platform levels within four mapped inner-ring regions. Fourteen additional trees and planted strips establish scale. These low platform forms approximate the photographed promenade architecture; the mapped rings do not identify exact current stairs or elevations. They remain inside already excluded inner rings, and the default walking limits are unchanged. Set `streetscape=off` for the previous material/terrain study.

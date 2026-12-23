@@ -41,3 +41,6 @@ The same OSM pedestrian cross-sections support a continuous route from local z=-
 
 ## v0.29 plaza intervals
 The optional plaza mode includes the interpolated pedestrian outer cross-section and the adjacent *modeled* roadside sidewalk between its outer edge and the approximate road. Subtracts mapped inner-ring intersections with a small clearance and enforces the existing z limits. The original river-edge corridor is unchanged by default. The additional close-up position x=19.8 m, z=275 m lies inside the modeled pedestrian interval, not on a verified surveyed sidewalk.
+
+## v0.33 terrace study
+`terrace-study.json` contains four OSM inner-ring geometries and inward-buffered nested footprints, ODbL. Eleven estimated low platform levels are based on appearance in the CC0 2019 walkway photo; not an authoritative classification of these inner ways. The source rings remain unchanged, collision continues excluding them in plaza mode, and the original river corridor remains unchanged. Regenerate using Shapely, Pillow and NumPy via `python scripts/prepare_terraces.py SOURCE.jpg`. The regression test verifies the authored rings stay within their mapped source boundaries.

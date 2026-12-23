@@ -131,3 +131,8 @@ DvTor8303, [Pudong skyline at night from Huangpu River 20260417 (2)](https://com
 - `pudong-night-labels.webp`: `517a49c55f1f5860ce4ca0de0da9ab4bafcbe4b80c14e79b4fb42b2691aa4247`
 - `pudong-night-photo.webp`: `a7124a592bdca0131d74fec952d36fd3d89421f2eb3b48bcf89c42937789bd75`
 - `pudong-night-sky.webp`: `b5ca2df510744ae2faa1242afbc01128cb79c0074b96b08b1cc1ebf14c7ca6cb`
+
+### v0.33 walkway appearance study
+Balon Greyjoy, [20191112 Bund walkway-2](https://commons.wikimedia.org/wiki/File:20191112_Bund_walkway-2.jpg), CC0, original SHA256 `c20e63b0e746bb2f97b80fad434b79f5a85e06d2d2cd4fe874ffb1ee668f937c`. The small `bund-pier-photo.webp` is a rectified/cropped stone face sample from the photograph, not calibrated diffuse reflectance. The same photo is used as a visual reference for the estimated stepped platform and planting arrangement. No claim is made about the exact present-day identity or heights of all four OSM rings. The existing scanned stone and granite maps remain their original licenses.
+
+Derived pier photo SHA256: `7b644e8430ffbf191d79f2534a118f935fbb4aaf6918952b4a8c92dfca88a322`.

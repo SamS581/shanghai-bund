@@ -7,6 +7,7 @@ import { walk,walkPlaza,bounds } from './navigation.js';
 import { shoreline, map, center, promenade, promenadeData, plazaContains } from './geography.js';
 import { buildCity } from './city.js';
 import {centralRowKeys} from './centralRow.js';
+import {buildTerraces,addRailContactShadows} from './terraces.js';
 import {pbrMaterial} from './materials.js';
 import {buildStreet} from './streetscape.js';
 import {createTraffic} from './traffic.js';
@@ -26,6 +27,7 @@ const capture=params.has('capture')||!!reference;
 const quality=params.get('quality')==='high'?'high':capture||params.get('quality')==='low'?'low':'auto';
 const low=quality==='low';
 const night=params.get('weather')==='night';
+const detailedStreet=params.get('streetscape')!=='off';
 const photoSkyline=params.get('skylineCapture')==='1';
 const capturedFacade=night&&params.get('capturedFacade')==='1';
 const denseCapture=capturedFacade&&params.get('captureDense')==='1';
@@ -61,7 +63,7 @@ const mat=(color,roughness=.84,metalness=0)=>new THREE.MeshStandardMaterial({col
 const stone=mat(0xb9aa91),sand=mat(0xc8bba7),trim=mat(0xd7c6a9),dark=mat(0x33444e,.45,.2),roof=mat(0x657d73,.55,.15),glass=mat(0x7f9fae,.28,.6),metal=mat(0x46575d,.47,.65),asphalt=mat(0x696f70),ground=mat(0x8a897c);
 const cube=new THREE.BoxGeometry(1,1,1);
 function box(x,y,z,w,h,d,m,shadow=false){const o=new THREE.Mesh(cube,m);o.position.set(x,y,z);o.scale.set(w,h,d);o.castShadow=shadow;o.receiveShadow=true;scene.add(o);return o;}
-const [paving,road,landmarkStone]=await Promise.all([pbrMaterial('granite_tile_04',{color:0xbfc8d3,normalStrength:.6}),pbrMaterial('asphalt_01',{normalStrength:.55}),pbrMaterial('sandstone_blocks_04',{color:0xd4d0c4,normalStrength:.48})]);
+const [paving,road,landmarkStone]=await Promise.all([pbrMaterial('granite_tile_04',{color:detailedStreet?0xffffff:0xbfc8d3,normalStrength:detailedStreet?.38:.6}),pbrMaterial('asphalt_01',{normalStrength:.55}),pbrMaterial('sandstone_blocks_04',{color:0xd4d0c4,normalStrength:.48})]);
 // Terrain is generated from the sampled Huangpu river boundary; river water
 // lies behind the west and east ground meshes rather than crossing the pavement.
 function strip(rows,lo,hi,y,m){
@@ -72,6 +74,7 @@ function strip(rows,lo,hi,y,m){
  });const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(ix);g.computeVertexNormals();let o=new THREE.Mesh(g,m);o.receiveShadow=true;scene.add(o);return o;
 }
 paving.map.repeat.set(1,1);paving.map.anisotropy=8;
+if(detailedStreet&&!night){paving.emissiveMap=paving.map;paving.emissive.setHex(0xffffff);paving.emissiveIntensity=.055;}
 strip(map.shoreline,()=>-1200,z=>promenade(z).roadWest,-.08,ground);
 strip(map.shoreline,z=>promenade(z).roadWest,z=>promenade(z).roadEast,-.04,road);
 strip(map.shoreline,z=>promenade(z).roadEast,z=>promenade(z).west,-.025,paving);
@@ -89,8 +92,9 @@ function instances(items,material){const mesh=new THREE.InstancedMesh(cube,mater
 // Photo-informed authored detail: the promenade rail has masonry piers,
  // raked horizontal bars and a broad raised plinth; it is not a surveyed rail.
 const rails=[],walls=[],piers=[],bands=[];
-const railingStone=mat(0xa8a6a0,.87),bandMaterial=paving.clone();
-bandMaterial.color.setHex(0x79858a);
+const railingStone=mat(detailedStreet?0xb3b0a9:0xa8a6a0,.87),bandMaterial=paving.clone();
+if(detailedStreet){const t=await new THREE.TextureLoader().loadAsync(assetUrl('materials/bund-pier-photo.webp'));t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;railingStone.map=t;railingStone.color.setHex(0xd5d2ca);}
+bandMaterial.color.setHex(detailedStreet?0x81827e:0x79858a);if(detailedStreet)bandMaterial.emissiveIntensity=.015;
 for(let z=-450;z<450;z+=3){
  const [a]=shoreline(z),[b]=shoreline(z+3),x=(a+b)/2-.65,angle=Math.atan2(b-a,3),d=Math.hypot(b-a,3);
  piers.push([a-.62,.43,z,.53,.86,.46,angle],[a-.62,.87,z,.60,.10,.54,angle]);
@@ -108,6 +112,8 @@ for(let z=-440;z<440;z+=12){
  if(width>1)bands.push([(w+p.west)/2,.004,z,width,.008,.75]);
 }
 instances(rails,metal);instances(walls,railingStone);instances(piers,railingStone);instances(bands,bandMaterial);
+const terraceStats=detailedStreet?buildTerraces(scene,paving):null;
+if(detailedStreet)addRailContactShadows(scene,piers.filter(p=>p[1]===.43).map(p=>[p[0],p[2]]));
 let facadeMaps=null;
 if(!night&&params.get('facades')!=='off'){
  const loader=new THREE.TextureLoader(),[customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank]=await Promise.all(['customs-facade.webp','hsbc-facade.webp','hsbc-crown.webp','peace-facade.webp','merchants-facade.webp','telegraph-facade.webp','bank-of-china-facade.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
@@ -123,7 +129,7 @@ if(!night&&params.get('facades')!=='off'){
 const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade,photoSkyline);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null,skylineStats=null;
 if(photoSkyline){const {buildSkylineProxy,buildLayeredSkyline}=await import('./skylineProxy.js');skylineStats=await (!night&&params.get('skylineWarp')==='1'?buildSkylineProxy(scene):buildLayeredSkyline(scene,night));}
 if(capturedFacade){const {buildCapturedFacade}=await import('./capturedFacade.js');capturedStats=await buildCapturedFacade(scene,{showPoints:params.get('capturePoints')==='1',raw:params.get('captureRaw')==='1',dense:denseCapture});}
-await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
+await buildStreet(scene,night,terraceStats);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}
@@ -215,6 +221,6 @@ function frame(now){
 }
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats};requestAnimationFrame(frame);
+window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
 
 }
