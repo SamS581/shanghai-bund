@@ -186,7 +186,12 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileCo
   const contextMats={west:[historic.clone(),modern.clone(),roof.clone()],east:[eastLow.clone(),modern.clone(),eastRoof.clone()]};
   if(night)for(const bank of Object.values(contextMats)){applyNightWindows(bank[0],false);applyNightWindows(bank[1],true);}
   const tiles=new Map();
+  // The two satellite footprints immediately in front of the museum's
+  // glass facade are not confirmed above-grade buildings. A current reference
+  // photograph shows unobstructed glass; retain source records but omit masses.
+  const unresolvedMuseum=new Set(['ovt-54b82ebf-9fac-4284-99ae-c799941e92a2','ovt-6013eccb-2bc0-4b34-8db3-d6858f5c0923']);
   for(const b of overture.context){
+    if(unresolvedMuseum.has(b.id))continue;
     const {height:h}=resolvedHeight(b),[low,high,top]=contextMats[b.bank];
     const [x,z]=center(b),key=tileContext?b.bank+':'+Math.floor(x/240)+':'+Math.floor(z/240):b.bank;
     if(!tiles.has(key))tiles.set(key,new Map());

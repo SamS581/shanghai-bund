@@ -13,6 +13,7 @@ import {createVisitors} from './visitors.js';
 import {referenceViews,applyReference} from './referenceViews.js';
 import {addNightLighting} from './nightLighting.js';
 import {adaptiveScale,reflectionDue} from './quality.js';
+import {makeWaveNormalData} from './waterNormals.js';
 import './style.css';
 
 const params=new URLSearchParams(location.search);
@@ -114,7 +115,7 @@ daylightButton.onclick=()=>{const next=new URLSearchParams(location.search);if(s
 async function loadPhotos(){if(!photoProjection){const {createPhotoProjection}=await import('./photoProjection.js');photoProjection=await createPhotoProjection(cityNodes);}return photoProjection;}
 if(photoEnabled){await loadPhotos();photoButton.textContent='Photo detail: on';}
 photoButton.onclick=async()=>{if(!photoEnabled){photoButton.disabled=true;photoButton.textContent='Loading photos…';try{await loadPhotos();photoEnabled=true;}catch(e){console.error(e);}finally{photoButton.disabled=false;}}else photoEnabled=false;photoButton.textContent=photoEnabled?'Photo detail: on':'Photo detail: off';};
-const n=128,arr=new Uint8Array(n*n*4);for(let j=0;j<n;j++)for(let i=0;i<n;i++){let a=(j*n+i)*4;arr[a]=128+20*Math.sin(i*.31+j*.12);arr[a+1]=128+18*Math.cos(j*.43-i*.18);arr[a+2]=245;arr[a+3]=255;}const normals=new THREE.DataTexture(arr,n,n);normals.wrapS=normals.wrapT=THREE.RepeatWrapping;normals.needsUpdate=true;
+const n=128,arr=makeWaveNormalData(n);const normals=new THREE.DataTexture(arr,n,n);normals.wrapS=normals.wrapT=THREE.RepeatWrapping;normals.needsUpdate=true;
 const river=new Water(new THREE.PlaneGeometry(3000,1500),{textureWidth:low?128:quality==='high'?512:256,textureHeight:low?128:quality==='high'?512:256,waterNormals:normals,sunDirection:sun,sunColor:night?0x112037:0xffeee0,waterColor:night?0x0e202e:0x5f7069,distortionScale:night?2.4:3.2,fog:true});river.rotation.x=-Math.PI/2;river.position.set(400,-.95,0);scene.add(river);
 // Shallow, turbid river: cap mirror contribution and retain diffuse sediment color at grazing angles.
 river.material.fragmentShader=river.material.fragmentShader.replace('vec3 scatter = theta * waterColor;','vec3 scatter = waterColor * (0.72 + 0.28 * theta);').replace('reflectionSample + specularLight * shadowMask, reflectance',night?'reflectionSample * vec3(1.09, 1.05, 1.1) + specularLight * shadowMask, reflectance * 0.85':'reflectionSample * vec3(0.73, 0.79, 0.77) + specularLight * shadowMask, reflectance * 0.30');

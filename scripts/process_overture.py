@@ -2,7 +2,7 @@
 Requires Shapely; source is Overture release 2026-12-16.0 building theme, ODbL.
 Usage: python scripts/process_overture.py shanghai.geojson
 """
-import sys,json,math,collections,bisect
+import sys,json,math,collections,bisect,gzip
 from pathlib import Path
 from shapely.geometry import Polygon,shape
 from shapely.ops import transform,unary_union
@@ -17,7 +17,8 @@ def valid_bank(poly):
  if all(-700<z<700 and -1100<x<=lerp(rows,z,1)-2 and (not -450<=z<=450 or x<lerp(pz,z,5)-7) for x,z in pts):return 'west'
  if all(-700<z<700 and lerp(rows,z,2)+2<=x<2180 for x,z in pts):return 'east'
  return None
-features=json.loads(Path(sys.argv[1]).read_text())['features'];new=[];stats=collections.Counter()
+input_path=Path(sys.argv[1]);raw=gzip.open(input_path,'rt').read() if input_path.suffix=='.gz' else input_path.read_text()
+features=json.loads(raw)['features'];new=[];stats=collections.Counter()
 for f in features:
  p=f['properties'];g=shape(f['geometry']);g=transform(lambda lon,lat:((lon-lon0)*mx,(lat0-lat)*mz),g)
  if not g.is_valid:g=g.buffer(0)

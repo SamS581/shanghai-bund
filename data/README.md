@@ -26,3 +26,12 @@ python scripts/download_overture_context.py shanghai.geojson
 python scripts/process_overture.py shanghai.geojson
 ```
 Or use the Overture command-line client with release 2026-12-16.0 and the same bbox; then run the processing script. The public release is time-limited, according to the provider's [release documentation](https://docs.overturemaps.org/release-calendar/). The transformed database remains distributed under ODbL.
+
+v0.20 comparison against the July 2026 reference exposed two satellite-derived footprints directly west of the Museum of Art Pudong glass frontage (Overture IDs 54b82ebf-9fac-4284-99ae-c799941e92a2 and 6013eccb-2bc0-4b34-8db3-d6858f5c0923) that rendered as obstructions in a visibly unobstructed view. Their source data remains in the context layer, but above-grade massing is omitted pending feature/elevation verification. This does not imply the mapped features are necessarily wrong; the extrusion assumption is unresolved.
+
+### Long-term reproducibility
+The release provider retains public release files for up to 60 days. The 1,034-feature geographic source clip is therefore preserved as `data/source/overture-shanghai-2026-12-16.geojson.gz` (95,538 bytes, SHA256 `d5ab04336a991a2c4f87b24d05351790df692493705678e41c1b7e9a2e1a3139`). This is the same downloaded bbox with only the geometric and attribution/height fields required by the filter, licensed ODbL with the source attributions above. It is not included in the portable viewer. Reproduce without the expiring upstream shard:
+```sh
+python scripts/process_overture.py data/source/overture-shanghai-2026-12-16.geojson.gz
+```
+Verified byte-identical derived database SHA256 `8346049d0bccd87310c2151d22b8a39c10e3d4219e1044e69c94e615577ffd90` using the committed OSM and promenade inputs.

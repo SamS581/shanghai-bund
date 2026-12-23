@@ -88,3 +88,8 @@ The offline builder now inserts minified modules with callback replacements (avo
 
 ## Prototype 0.19 — spatially culled context meshes
 An optional `?contextTiles=1` mode groups the expanded context buildings into 240 m spatial tiles by material and shore. The measured tradeoff was fewer triangles but increased draw calls; the default bank-wide batches remain in place pending hardware testing. Map data and collision rules are unchanged. See [performance notes](docs/PERFORMANCE.md).
+
+## Prototype 0.20 — less repetitive water normals
+A tileable 26-mode directional wave slope field replaces the two sinusoidal inputs, retaining the animated water shader while reducing repeated bands. The water appearance remains an authored study, not a physical Huangpu hydrodynamics simulation.
+
+The small original Overture bbox clip is also preserved with its source attribution and checksum, allowing offline regeneration of the 535-record filtered context even after the provider's release expires.

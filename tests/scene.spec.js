@@ -115,3 +115,16 @@ test('additional Overture context stays outside river and preserves mapped route
   }
  }
 });
+
+test('periodic multi-directional water normal map is deterministic and normalized',async()=>{
+ const {makeWaveNormalData}=await import('../src/waterNormals.js');
+ const a=makeWaveNormalData(32),b=makeWaveNormalData(32);
+ expect(a).toEqual(b);expect(a.length).toBe(32*32*4);
+ let minX=255,maxX=0,minY=255,maxY=0;
+ for(let k=0;k<a.length;k+=4){
+  const x=a[k]/127.5-1,y=a[k+1]/127.5-1,z=a[k+2]/127.5-1;
+  expect(Math.hypot(x,y,z)).toBeCloseTo(1,2);expect(a[k+3]).toBe(255);
+  minX=Math.min(minX,a[k]);maxX=Math.max(maxX,a[k]);minY=Math.min(minY,a[k+1]);maxY=Math.max(maxY,a[k+1]);
+ }
+ expect(maxX-minX).toBeGreaterThan(15);expect(maxY-minY).toBeGreaterThan(15);
+});
