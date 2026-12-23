@@ -1,0 +1,92 @@
+{
+  "source": "Owner-authorized 2025 photos; aggregate diagnostics only",
+  "models": [
+    {
+      "model": 0,
+      "registered": 3,
+      "points": 1693,
+      "reprojection_px": 0.7745293103858214,
+      "intrinsicGroups": 1,
+      "accepted": false,
+      "reason": "fewer than four geotagged registered cameras"
+    },
+    {
+      "model": 1,
+      "registered": 27,
+      "points": 4810,
+      "reprojection_px": 0.8601812522420555,
+      "intrinsicGroups": 3,
+      "gpsInliers": 21,
+      "gpsInlierMedianM": 3.6805982412932057,
+      "gpsLeaveOneOutMedianM": 3.895188610916276,
+      "gpsInlierSpanM": 1034.3016391276863,
+      "medianHeadingDisagreementDeg": 5.761508617574236,
+      "verticalDatum": "not estimated",
+      "accepted": true
+    },
+    {
+      "model": 2,
+      "registered": 9,
+      "points": 3099,
+      "reprojection_px": 0.6421857787583752,
+      "intrinsicGroups": 6,
+      "gpsInliers": 9,
+      "gpsInlierMedianM": 2.6628169224791693,
+      "gpsLeaveOneOutMedianM": 3.722998810385849,
+      "gpsInlierSpanM": 257.803188802288,
+      "medianHeadingDisagreementDeg": 8.142427860593784,
+      "verticalDatum": "not estimated",
+      "accepted": true
+    },
+    {
+      "model": 3,
+      "registered": 3,
+      "points": 13,
+      "reprojection_px": 0.2989017719805906,
+      "intrinsicGroups": 2,
+      "accepted": false,
+      "reason": "fewer than four geotagged registered cameras"
+    },
+    {
+      "model": 4,
+      "registered": 7,
+      "points": 2740,
+      "reprojection_px": 0.6187906207119737,
+      "intrinsicGroups": 2,
+      "gpsInliers": 5,
+      "gpsInlierMedianM": 1.8339422806245258,
+      "gpsLeaveOneOutMedianM": 2.5873346657774468,
+      "gpsInlierSpanM": 181.1598651972883,
+      "medianHeadingDisagreementDeg": 13.608295281700975,
+      "verticalDatum": "not estimated",
+      "accepted": true
+    },
+    {
+      "model": 5,
+      "registered": 3,
+      "points": 1446,
+      "reprojection_px": 0.3310816486907767,
+      "intrinsicGroups": 1,
+      "accepted": false,
+      "reason": "fewer than four geotagged registered cameras"
+    },
+    {
+      "model": 6,
+      "registered": 3,
+      "points": 184,
+      "reprojection_px": 0.7746662245882069,
+      "intrinsicGroups": 1,
+      "accepted": false,
+      "reason": "fewer than four geotagged registered cameras"
+    },
+    {
+      "model": 7,
+      "registered": 3,
+      "points": 2225,
+      "reprojection_px": 0.45265396212615133,
+      "intrinsicGroups": 2,
+      "accepted": false,
+      "reason": "fewer than four geotagged registered cameras"
+    }
+  ]
+}

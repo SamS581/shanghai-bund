@@ -326,3 +326,20 @@ The connected north approach also replaces its previously untextured
 roadside foreground with the existing licensed granite/cobble material
 and removes obstructing generic planters from the observed open terrace.
 This is a photo-informed layout correction, not a surveyed inventory.
+
+### Checkpoint 84 — grouped iPhone SfM and geographic alignment
+The 69 selected photographs registered into eight separate SfM components;
+do not add their image counts as unique coverage because some overlap.
+The strongest connected component has 27 camera views, 4,810 reconstructed
+points and 0.860 pixel mean reprojection error. A robust horizontal map fit
+retains 21 GPS inliers with 3.90 m median leave-one-out error and a
+1,034 m capture-center span. Camera heading disagreement is 5.76° median.
+Two other components with 9 and 7 registered views respectively also
+passed the provisional alignment criteria (3.72 m and 2.59 m median
+held-out GPS discrepancy; 258 m and 181 m spans). Vertical datum is not
+estimated, and far-away skyline features, relative camera drift and
+duplicate models remain limitations. The aggregate diagnostic and
+alignment script are checked in; the original images and private
+reconstruction work products stay private. Further dense matching,
+view-dependent appearance and explicit collision geometry are still
+required for a lifelike freely walkable full route.
