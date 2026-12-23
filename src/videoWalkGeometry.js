@@ -2,16 +2,16 @@ import * as THREE from 'three';
 import {assetUrl} from './assets.js';
 import data from '../data/reconstruction/customs-walk-dense.json' with {type:'json'};
 export {data as videoWalkData};
-export async function buildVideoWalkGeometry(scene,raw=false,overlay=false){
+export async function buildVideoWalkGeometry(scene,raw=false,overlay=false,dataset=data){
  const loader=new THREE.TextureLoader(),meshes=[],counts=[];
- for(const v of data.views){
+ for(const v of dataset.views){
   const tex=await loader.loadAsync(assetUrl('video/'+v.texture));tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
   const bytes=Uint8Array.from(atob(raw?v.positionsRawGzipCM:v.positionsGzipCM),c=>c.charCodeAt(0));
   const decoded=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
   const buf=new DataView(decoded),pos=[],uv=[],valid=[],indices=[];
   for(let y=0;y<v.height;y++)for(let x=0;x<v.width;x++){
    const i=y*v.width+x,d=[0,1,2].map(k=>buf.getInt16(i*6+k*2,true));const ok=d[0]!==-32768;
-   valid.push(ok);pos.push(...d.map((val,k)=>ok?data.datum[k]+val*.01:0));
+   valid.push(ok);pos.push(...d.map((val,k)=>ok?dataset.datum[k]+val*.01:0));
    uv.push((v.sample0[0]+x*v.stride+.5)/v.sourceSize[0],1-(v.sample0[1]+y*v.stride+.5)/v.sourceSize[1]);
   }
   const edge=(a,b)=>Math.hypot(pos[a*3]-pos[b*3],pos[a*3+1]-pos[b*3+1],pos[a*3+2]-pos[b*3+2]);
