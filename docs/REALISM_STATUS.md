@@ -1,4 +1,4 @@
-# Photorealism status — checkpoint 0.62
+# Photorealism status — checkpoint 0.63
 
 ## Target
 A browser-playable, lifelike 3D environment along the actual Bund, with a continuous approximately 490 m pedestrian route, free head rotation toward both the historic Bund and Pudong skyline, plausible close-range geometry and lighting, and no obvious texture stretching, missing walls or generic building proxies during normal camera movement.
@@ -12,6 +12,8 @@ A browser-playable, lifelike 3D environment along the actual Bund, with a contin
 - The mapped architecture and skyline positions are recognizable but some building sides, close streetscape detail and roof geometry are approximate. Distant photographic skyline methods are view-limited hybrids. Historic captured lighting and people are not live/current conditions.
 
 - Real-person-height waterfront photographs from 2015 provide a rectified tile/band material and distinct modeled canted railing and lantern profile. Fixture spacing is estimated and repeatable, not surveyed.
+
+- Nine actual waterfront photo cameras from September 2015 register at 0.312 px reprojection error over 374 m of inferred longitudinal span. Five stereo sweeps recover actual wall depth over 42–60% of selected static pixels; 0.54–0.95% median same-source sparse comparison error. This is dated and incomplete, not a survey. Bank of China’s upper tower now uses two fitted wall planes and actual side/front photo material; other dimensions remain estimates.
 
 ## Primary realism blockers
 1. **Continuous source coverage:** adjacent, overlapping high-resolution capture from the pedestrian promenade, in both directions, is not yet available. Street-side video omits much of the walk's near-field view. Single-view depth and sparse internet photographs cannot recover hidden surfaces.

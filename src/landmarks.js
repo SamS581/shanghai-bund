@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {addMeasuredBankUpper,addPeaceNorth} from './promenadeArchitecture.js';
 import {centralRowHeights,addCentralRow} from './centralRow.js';
 import {southernHeights,addSouthernLandmark} from './southernLandmarks.js';
 import {northernHeights,addNorthernLandmark} from './northernLandmarks.js';
@@ -163,29 +164,29 @@ function addExtendedLandmark(scene,b,night,facadeMaps){
  }else if(bank){
   // Owner's archive records 227 ft (69.19 m) architectural height.
   // Approximate stepped central tower, actual polygon lower body.
-  const centralWidth=w*.69,top=65.4;
+  const centralWidth=w*.69,top=65.4,measured=!night&&facadeMaps?.promenadeArchitecture;
   box(g,.10,body/2,0,.18,body,w,bankStone);
-  box(g,-7.6,51.2,-w*.12,15.2,4.8,w*.74,bankStone);
-  box(g,-8,(body+top)/2,0,16,top-body,centralWidth,bankStone);
+  if(!measured){box(g,-7.6,51.2,-w*.12,15.2,4.8,w*.74,bankStone);
+  box(g,-8,(body+top)/2,0,16,top-body,centralWidth,bankStone);}
   for(let f=0;f<15;f++)for(let i=0;i<5;i++){
    const z=-w/2+(i+.5)*w/5,y=3.3+f*4.05;
-   if(y>body&&Math.abs(z)>centralWidth*.4)continue;
+   if(y>body&&(measured||Math.abs(z)>centralWidth*.4))continue;
    if(y<16&&Math.abs(z)<w*.28)continue;
    window(g,z,y,Math.min(w*.1,2.25),2.4);
   }
-  for(const z of [-w*.23,0,w*.23])box(g,.31,32.8,z,.42,59.0,.22,trim);
+  for(const z of [-w*.23,0,w*.23])box(g,.31,measured?25:32.8,z,.42,measured?45:59.0,.22,trim);
   box(g,.9,5.4,0,2.0,10.6,w*.61,bankStone);
   box(g,1.96,3.9,0,.08,6.5,w*.30,recess);
   if(tex){
    // Pulse-free local photo mapping on the front face, with transparent
    // stepped silhouette and masked/mirrored lamp occlusions.
    const split=(10.6-.65)/(65.9-.65);
-   facadePanel(g,w,65.9,10.6,tex,.65,[0,split,1,1],night);
+   facadePanel(g,w,measured?body:65.9,10.6,tex,.65,[0,split,1,measured?(body-.65)/(65.9-.65):1],night);
    facadePanel(g,w,10.6,.65,tex,.65,[0,0,1,split],night);
    facadePanel(g,w*.61,10.6,.65,tex,2.12,[.195,0,.805,split],night);
   }
-  box(g,-7,65.8,0,16.5,.8,centralWidth+1.1,trim);
-  const cap=new THREE.Mesh(new THREE.CylinderGeometry(centralWidth*.39,centralWidth*.58,2.9,4),roofSlate);cap.rotation.y=Math.PI/4;cap.scale.x=1.1;cap.position.set(-7,67.65,0);g.add(cap);
+  if(measured)addMeasuredBankUpper(scene,g,measured);else{box(g,-7,65.8,0,16.5,.8,centralWidth+1.1,trim);
+  const cap=new THREE.Mesh(new THREE.CylinderGeometry(centralWidth*.39,centralWidth*.58,2.9,4),roofSlate);cap.rotation.y=Math.PI/4;cap.scale.x=1.1;cap.position.set(-7,67.65,0);g.add(cap);}
  }
  return g;
 }
@@ -253,6 +254,7 @@ export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
 
    dome(g,-11,34,0,10.2,night&&!!nightMaps?.['hsbc-night-body']);
  }else{
+   if(!night&&facadeMaps?.promenadeArchitecture)addPeaceNorth(scene,g,facadeMaps.promenadeArchitecture,height);
    if(nightMaps?.['peace-night-south']&&night){
     const a=new THREE.Vector2(-210.33,-117.8),b=new THREE.Vector2(-79.67,-144.62),d=b.clone().sub(a),len=d.length(),dir=d.normalize(),normal=new THREE.Vector2(-dir.y,dir.x),width=len*.84;
     const mat=new THREE.MeshBasicMaterial({map:nightMaps['peace-night-south'],alphaTest:.4,toneMapped:false,side:THREE.DoubleSide});mat.userData.fixedPhoto=true;
@@ -266,7 +268,8 @@ export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
      const o=new THREE.Mesh(new THREE.PlaneGeometry(22,10),m);o.rotation.y=Math.PI/2+a;o.position.set(-8+Math.cos(a)*11.22,52.4,-Math.sin(a)*11.22);g.add(o);
     }
    }
-   const p=new THREE.Mesh(new THREE.ConeGeometry(10.4,16,4),copper);p.position.set(-8,65,0);p.rotation.y=Math.PI/4;g.add(p);
+   const roofMaterial=!night&&facadeMaps?.promenadeArchitecture?new THREE.MeshStandardMaterial({map:facadeMaps.promenadeArchitecture['peace-copper-2015'],roughness:.72,color:0xffffff}):copper;
+   const p=new THREE.Mesh(new THREE.ConeGeometry(10.4,16,4),roofMaterial);p.position.set(-8,65,0);p.rotation.y=Math.PI/4;g.add(p);
    box(g,-8,74.5,0,3.6,3,3.6,darkStone);cylinder(g,-8,77.7,0,.06,.06,3.4,hand,8);
  }
   if(night&&photo&&(customs||hsbc)){

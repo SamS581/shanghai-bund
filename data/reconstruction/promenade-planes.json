@@ -1,0 +1,469 @@
+{
+  "source": "Soramimi 2015 CC BY-SA 4.0; same-source multiview depth",
+  "metrics": [
+    {
+      "ref": 9,
+      "sources": [
+        11,
+        8,
+        0,
+        13
+      ],
+      "maskPixels": 34573,
+      "supportedPixels": 20539,
+      "supportFraction": 0.5940763023168368,
+      "sparseComparisonCount": 314,
+      "medianRelativeDepthDifference": 0.005405482064599187
+    },
+    {
+      "ref": 10,
+      "sources": [
+        9,
+        0,
+        8,
+        13
+      ],
+      "maskPixels": 69222,
+      "supportedPixels": 29139,
+      "supportFraction": 0.4209499869983531,
+      "sparseComparisonCount": 216,
+      "medianRelativeDepthDifference": 0.00555123460376775
+    },
+    {
+      "ref": 11,
+      "sources": [
+        9,
+        0,
+        8,
+        13
+      ],
+      "maskPixels": 49610,
+      "supportedPixels": 26549,
+      "supportFraction": 0.5351542027816972,
+      "sparseComparisonCount": 414,
+      "medianRelativeDepthDifference": 0.005533325618371263
+    },
+    {
+      "ref": 13,
+      "sources": [
+        5,
+        0,
+        6,
+        11,
+        9
+      ],
+      "maskPixels": 50502,
+      "supportedPixels": 24717,
+      "supportFraction": 0.48942616134014494,
+      "sparseComparisonCount": 259,
+      "medianRelativeDepthDifference": 0.009491376168139344
+    },
+    {
+      "ref": 6,
+      "sources": [
+        5,
+        7,
+        13,
+        0
+      ],
+      "maskPixels": 40094,
+      "supportedPixels": 24199,
+      "supportFraction": 0.6035566418915549,
+      "sparseComparisonCount": 316,
+      "medianRelativeDepthDifference": 0.006811990178219844
+    }
+  ],
+  "fits": {
+    "bankEast": {
+      "view": 9,
+      "polygon": [
+        [
+          795,
+          130
+        ],
+        [
+          864,
+          77
+        ],
+        [
+          865,
+          304
+        ],
+        [
+          801,
+          333
+        ]
+      ],
+      "inliers": 1524,
+      "eligible": 2016,
+      "centerXZ": [
+        -77.98158476571243,
+        -200.62554345023153
+      ],
+      "normalXZ": [
+        0.9864494947103959,
+        0.1640652138193968
+      ],
+      "extentXZ": [
+        [
+          -76.81822663455993,
+          -207.62028666195147
+        ],
+        [
+          -79.58157009198311,
+          -191.00555954321538
+        ]
+      ],
+      "heightPercentiles": [
+        41.276564264056304,
+        66.57773998103552
+      ],
+      "medianResidualM": 0.4318987814170771
+    },
+    "bankNorth": {
+      "view": 9,
+      "polygon": [
+        [
+          872,
+          83
+        ],
+        [
+          990,
+          90
+        ],
+        [
+          995,
+          195
+        ],
+        [
+          871,
+          194
+        ]
+      ],
+      "inliers": 1658,
+      "eligible": 3444,
+      "centerXZ": [
+        -85.97467373129061,
+        -208.5425835320086
+      ],
+      "normalXZ": [
+        -0.13195086717697052,
+        0.9912562578118967
+      ],
+      "extentXZ": [
+        [
+          -78.62153867615815,
+          -207.56377251382057
+        ],
+        [
+          -95.0424386852158,
+          -209.7496371466496
+        ]
+      ],
+      "heightPercentiles": [
+        54.16618451077595,
+        67.98340354657672
+      ],
+      "medianResidualM": 0.637957613732288
+    },
+    "bankNorthCheck": {
+      "view": 11,
+      "polygon": [
+        [
+          809,
+          86
+        ],
+        [
+          919,
+          88
+        ],
+        [
+          922,
+          210
+        ],
+        [
+          809,
+          206
+        ]
+      ],
+      "inliers": 1394,
+      "eligible": 2535,
+      "centerXZ": [
+        -81.57060492917809,
+        -208.67146511047483
+      ],
+      "normalXZ": [
+        0.384822177228083,
+        -0.9229907323009467
+      ],
+      "extentXZ": [
+        [
+          -88.21645374580282,
+          -211.44231634618185
+        ],
+        [
+          -76.73769903873068,
+          -206.6564834838836
+        ]
+      ],
+      "heightPercentiles": [
+        51.54532402223382,
+        64.91583832973771
+      ],
+      "medianResidualM": 0.48615112736502
+    },
+    "peaceNorth": {
+      "view": 10,
+      "polygon": [
+        [
+          201,
+          285
+        ],
+        [
+          248,
+          302
+        ],
+        [
+          250,
+          425
+        ],
+        [
+          201,
+          448
+        ]
+      ],
+      "inliers": 934,
+      "eligible": 1348,
+      "centerXZ": [
+        -86.21689095392563,
+        -168.86824961482912
+      ],
+      "normalXZ": [
+        0.6389185118898343,
+        -0.769274421233723
+      ],
+      "extentXZ": [
+        [
+          -88.54271684806353,
+          -170.79995718001015
+        ],
+        [
+          -83.89551068812344,
+          -166.94023435263162
+        ]
+      ],
+      "heightPercentiles": [
+        27.304749913966823,
+        45.58141538255308
+      ],
+      "medianResidualM": 0.46825897881053696
+    },
+    "peaceNorthCheck": {
+      "view": 11,
+      "polygon": [
+        [
+          677,
+          272
+        ],
+        [
+          730,
+          285
+        ],
+        [
+          727,
+          416
+        ],
+        [
+          673,
+          436
+        ]
+      ],
+      "inliers": 864,
+      "eligible": 1477,
+      "centerXZ": [
+        -85.92402219747312,
+        -169.16968019988713
+      ],
+      "normalXZ": [
+        0.8474812162712526,
+        -0.5308253837820853
+      ],
+      "extentXZ": [
+        [
+          -84.42865220748263,
+          -166.78226992032725
+        ],
+        [
+          -87.17026402512215,
+          -171.15934869000156
+        ]
+      ],
+      "heightPercentiles": [
+        25.77533235649199,
+        45.6800011386969
+      ],
+      "medianResidualM": 0.4618984630970817
+    },
+    "peaceEast": {
+      "view": 10,
+      "polygon": [
+        [
+          126,
+          292
+        ],
+        [
+          198,
+          267
+        ],
+        [
+          198,
+          445
+        ],
+        [
+          127,
+          472
+        ]
+      ],
+      "inliers": 1571,
+      "eligible": 1934,
+      "centerXZ": [
+        -83.25871833174826,
+        -158.3053157078047
+      ],
+      "normalXZ": [
+        -0.9997422093514847,
+        0.022704951905075942
+      ],
+      "extentXZ": [
+        [
+          -83.42850514627878,
+          -165.78135202742152
+        ],
+        [
+          -83.07728890736486,
+          -150.31663313614652
+        ]
+      ],
+      "heightPercentiles": [
+        27.7918619385076,
+        52.9631525633684
+      ],
+      "medianResidualM": 0.431857824327835
+    },
+    "icbcEast": {
+      "view": 10,
+      "polygon": [
+        [
+          345,
+          341
+        ],
+        [
+          503,
+          307
+        ],
+        [
+          506,
+          407
+        ],
+        [
+          348,
+          431
+        ]
+      ],
+      "inliers": 1285,
+      "eligible": 2240,
+      "centerXZ": [
+        -69.71939813625023,
+        -227.50257697834522
+      ],
+      "normalXZ": [
+        0.9875320709111394,
+        0.15741794345612636
+      ],
+      "extentXZ": [
+        [
+          -68.11275325223869,
+          -237.58156362175097
+        ],
+        [
+          -71.23200255038923,
+          -218.01353566089
+        ]
+      ],
+      "heightPercentiles": [
+        25.74771849241399,
+        33.78130500400384
+      ],
+      "medianResidualM": 0.39207869604481743
+    },
+    "aiaEast": {
+      "view": 13,
+      "polygon": [
+        [
+          797,
+          253
+        ],
+        [
+          914,
+          219
+        ],
+        [
+          989,
+          269
+        ],
+        [
+          993,
+          454
+        ],
+        [
+          803,
+          459
+        ]
+      ],
+      "inliers": 1788,
+      "eligible": 6533,
+      "centerXZ": [
+        -77.70946611450226,
+        -54.69801494979594
+      ],
+      "normalXZ": [
+        -0.98352030029864,
+        0.1807977292458992
+      ],
+      "extentXZ": [
+        [
+          -80.23818314530602,
+          -68.45396500447737
+        ],
+        [
+          -75.74655268548013,
+          -44.019975943308395
+        ]
+      ],
+      "heightPercentiles": [
+        23.069697294123074,
+        42.07089226353922
+      ],
+      "medianResidualM": 0.4712487304424753
+    }
+  },
+  "bankUpperGeometry": {
+    "northEastCornerXZ": [
+      -76.86648209539742,
+      -207.33014852814486
+    ],
+    "eastDirectionXZ": [
+      0.9864494947103959,
+      0.1640652138193968
+    ],
+    "southDirectionXZ": [
+      -0.1640652138193968,
+      0.9864494947103959
+    ],
+    "width": 18.2,
+    "depth": 18.0,
+    "baseY": 48.3,
+    "topY": 67.8
+  },
+  "warning": "90th-ish facet extents and height are inferred from supported points; no absolute survey. Bank north rotation differs in held-out view; keep an orthogonal main volume, preserve measured corner and roof height; bottom and west/south dimensions are approximate."
+}
