@@ -280,3 +280,15 @@ pedestrian-level captures from the upper promenade. Originals are not included.
   is the original input. Reproducible via
   `scripts/sfm_kartaview_waterfront.py`, `scripts/align_kartaview_waterfront.py`,
   `scripts/dense_kartaview_waterfront.py`, and `scripts/fit_kartaview_wall.py`.
+- `materials/kartaview-wall-composite.webp`: same source photo 1055782542,
+  plus a small granite/step surface sample from processed photo 1055783694
+  (index 55), © Grab and KartaView Contributors, CC BY-SA 4.0. Reconstructed
+  appearance composite: corrected exposure, mirrored foliage from within
+  the measured region, and repeated stone below. Only about 32% of the full
+  panel is observed in the masked stereo-supported source; all other pixels
+  are estimated fill from the same 2017 capture style. Derived via
+  `scripts/compose_kartaview_wall.py`.
+- `data/reconstruction/kartaview-wall-relief.json`: regularized local
+  depth differences computed from stereo-supported static points, CC BY-SA
+  4.0, © Grab and KartaView Contributors. Reproduce with
+  `scripts/fit_kartaview_wall_relief.py`.

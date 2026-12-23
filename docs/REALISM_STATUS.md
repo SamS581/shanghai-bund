@@ -141,3 +141,36 @@ conservative local estimate of 4.1 m, smoothly returning to its prior
 follow the same heights. The texture is from 2017 and the missing parts
 retain the attributed 2019 flower pattern. No entire-route survey is implied.
 The mode can disable the local fit with `kartaWall=off`.
+
+### Checkpoint 75 — regularized measured relief and coherent appearance
+The local flower-wall patch now uses a 64×12 grid of constrained relative
+depth inferred from frame 050's stereo-supported plane inliers. 1,803 points
+within the rectangular study, 365 cells with measurements, and a surface
+offset bounded to approximately −0.24 to +0.14 m. On 361 interleaved held-out
+pixels, median discrepancy relative to the dense stereo depth fell from
+0.108 m for a flat plane to 0.0068 m with regularized relief. These pixels
+are correlated and from the same stereo result, so this checks agreement
+with the depth estimate, **not** independent 7 mm scene accuracy. 12,291
+surface samples and the >1 m walkway clearance check passed.
+
+The initial texture overlay revealed a mismatch between the dark 2017
+photograph and bright 2019 floral treatment. The fitted local sub-section
+now has a coherent exposure-adjusted 2017 appearance, using the observed
+static photo where supported, plus mirrored material and lower fascia fill
+from the same survey. The full-height surface is ~32% directly observed;
+remaining appearance is explicitly estimated. Disable only the measured
+relief using `kartaRelief=off` for a direct planar comparison.
+
+Session five's important progress: a physically raised three-level local
+waterfront, genuine navigable stairs and camera-height coupling, photographed
+retaining wall illumination, expanded recorded night architecture, and
+a geographically anchored 219 m side-facing KartaView photo sequence with
+a measured 21.7 m wall study. It still does not establish continuous upper
+promenade imagery or a lifelike 490 m experience. The public source coverage
+found here is road-side, not a replacement for dense upper-promenade capture.
+
+The production build, two close translated relief renders, and final compact
+day/wet-night/full-resolution photographic-plaza checks passed without external
+asset requests. The standalone HTML archive was verified byte-for-byte after
+ZIP extraction. The direct calibrated source-camera comparison is available
+through `scripts/verify_kartaview_reference.mjs`.

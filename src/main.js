@@ -169,7 +169,7 @@ if(elevationPreview||flowerClose)raiseProps(scene.children.filter(o=>!beforeRail
 const terraceStats=detailedStreet&&!flowerClose?buildTerraces(scene,paving,northDeckSurface,elevationPreview?height:null):null;
 const deckStats=detailedStreet&&northDeckSurface&&!elevationPreview?await buildNorthDeck(scene,paving,raisedNorthDeck):null;
 let northRailStats=null;if(detailedStreet&&northDeckSurface&&!elevationPreview&&params.get('northRail')!=='off'){const {buildNorthRail}=await import('./northRail.js');northRailStats=await buildNorthRail(scene,night,raisedNorthDeck?northSteps.height-.025:0);}
-const flowerStats=flowerClose?await buildFlowerWalk(scene,paving,kartaWall):null;
+const flowerStats=flowerClose?await buildFlowerWalk(scene,paving,kartaWall,params.get('kartaRelief')!=='off'):null;
 const promenadeGroundStats=realism&&!night&&!elevationPreview&&params.get('groundCapture')==='1'?await buildPromenadeGround(scene):null;
 const beforePlanters=new Set(scene.children);
 const photoPlanterStats=photoPlanters?await buildPhotoPlanters(scene,night,elevationPreview?(x,z)=>accessPath(x,z,.4):null):null;
