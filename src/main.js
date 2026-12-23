@@ -182,6 +182,7 @@ const neuralReliefButton=document.querySelector('#neural-relief');neuralReliefBu
 document.querySelector('#neural-row').onclick=()=>{location.search='?neuralStudy=1'};
 document.querySelector('#panorama-study').onclick=()=>{location.search='?panoramaStudy=1'};
 document.querySelector('#track-study').onclick=()=>{location.search='?trackStudy=1'};
+document.querySelector('#corrected-track').onclick=()=>{location.search='?trackStudy=1&correctedTrack=1'};
 document.querySelector('#extended-dense').onclick=()=>{location.search='?videoWalkStudy=1&extendedDense=1'};
 document.querySelector('#aerial-study').onclick=()=>{location.search='?aerialStudy=1'};
 const flowerButton=document.querySelector('#flower-walk');flowerButton.textContent=flowerClose?'Return to upper waterfront':'Lower promenade flower wall';flowerButton.onclick=()=>{location.search=flowerClose?'':'?flowerClose=1'};
