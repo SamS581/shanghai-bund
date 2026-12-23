@@ -689,3 +689,23 @@ better near-field static fusion and sufficient compute (a practical GPU).
 Preserve separate collision geometry, remove moving people from training,
 and score at both source-level holdouts and low/offset novel-view stress
 tests before expanding across all 199 buffered cameras.
+
+### Checkpoint 100 — calibrated Gaussian optimization training set
+The same 35 m pilot is reduced to a western 88° perspective sector at
+384 px (ten training positions and three entire holdout positions). 118,877
+training-only accepted voxel seeds were reduced to 36,000 anisotropic
+Gaussian primitives with local PCA axes and initial scale estimates.
+Thirty-four to forty-four thousand pixels per heldout/training view have
+projected seed support; training depth supervision is actual cross-checked
+stereo. The heldout photos and their features are not packaged for training.
+Camera poses remain the shared provider prior.
+
+The trainer implements differentiable projected covariance and sorted,
+front-to-back alpha compositing in ordinary PyTorch, with geometry, scale,
+opacity, DC RGB and first-order view-direction coefficients optimized.
+This is inspired by [Kerbl et al., 2023](https://arxiv.org/abs/2308.04079)
+but uses its own bounded-kernel renderer rather than the official CUDA
+rasterizer or density-control algorithm. A dedicated user-approved 4 GiB
+NVIDIA RTX 500 Ada GPU experiment is being set up; no optimized result
+has yet been claimed. Full-image holdout reference colors remain on the
+evaluation computer.
