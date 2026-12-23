@@ -160,6 +160,8 @@ if(!night&&params.get('facades')!=='off'){
  for(const tex of [telegraphNight,bankNight]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
  facadeMaps={telegraphNight,bankNight};
 }
+const southernEnabled=params.get('southernLandmarks')!=='off';facadeMaps=facadeMaps||{};facadeMaps.southernEnabled=southernEnabled;
+if(!night&&southernEnabled&&params.get('facades')!=='off'){const {loadSouthernLandmarks}=await import('./southernLandmarks.js');facadeMaps.southern=await loadSouthernLandmarks();}
 const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade,photoSkyline,julySkyline);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null,skylineStats=null,videoOverlayStats=null,lionStats=null;
 let lionPromise=null;
  function ensureLion(){
@@ -189,6 +191,7 @@ document.querySelector('#track-study').onclick=()=>{location.search='?trackStudy
 document.querySelector('#corrected-track').onclick=()=>{location.search='?trackStudy=1&correctedTrack=1'};
 document.querySelector('#corrected-overlay').textContent=correctedOverlay?'Return to waterfront':'Corrected photographic street overlay';
 document.querySelector('#corrected-overlay').onclick=()=>{location.search=correctedOverlay?'':'?correctedOverlay=1'};
+document.querySelector('#southern-row').onclick=()=>{if(correctedOverlay||flowerClose||customsClose||lionClose){location.search='?southView=1';return;}setSouthernView();};
 document.querySelector('#extended-dense').onclick=()=>{location.search='?videoWalkStudy=1&extendedDense=1'};
 document.querySelector('#aerial-study').onclick=()=>{location.search='?aerialStudy=1'};
 const flowerButton=document.querySelector('#flower-walk');flowerButton.textContent=flowerClose?'Return to upper waterfront':'Lower promenade flower wall';flowerButton.onclick=()=>{location.search=flowerClose?'':'?flowerClose=1'};
@@ -251,6 +254,8 @@ document.querySelector('#west').onclick=()=>{const b=map.west.find(b=>b.id==='17
 camera.rotation.x=.19;
 if(capturedFacade&&params.get('captureView')==='1'&&!reference){const z=275;const nearX=19.8;camera.position.set(denseCapture&&plaza&&plazaContains(nearX,z)?nearX:shoreline(z)[0]-9,1.68,z);camera.rotation.y=Math.atan2(camera.position.x+5,camera.position.z-288);camera.rotation.x=.11;camera.fov=55;camera.updateProjectionMatrix();}
 if(lionClose&&!reference&&lionStats){const a=southLion?lionStats.southLocation:lionStats.location;camera.position.set(a.x+4.4,1.68,a.z-1.7);camera.lookAt(a.clone().add(new THREE.Vector3(0,.56,0)));camera.fov=58;camera.updateProjectionMatrix();}
+function setSouthernView(){const z=282;camera.position.set(shoreline(z)[0]-7,1.68,z);camera.lookAt(new THREE.Vector3(13,11,340));camera.fov=62;camera.updateProjectionMatrix();}
+if(params.get('southView')==='1'&&!reference)setSouthernView();
 if(correctedOverlay&&!reference){const v=videoOverlayStats.views.find(q=>q.frame==='C61')||videoOverlayStats.views[0];camera.position.fromArray(v.camera);camera.up.fromArray(v.up);camera.lookAt(camera.position.clone().add(new THREE.Vector3(...v.forward)));camera.fov=v.verticalFov;camera.updateProjectionMatrix();}
 if(flowerClose&&!reference){const z=207,l=flowerLimits(z);camera.position.set((l.minX+l.maxX)/2,1.68,z);camera.rotation.y=0;camera.rotation.x=.035;camera.fov=65;camera.updateProjectionMatrix();}
 if(customsClose&&!reference){if(videoOverlay){const v=videoOverlayStats.views[0];camera.position.fromArray(v.camera);camera.up.fromArray(v.up);camera.lookAt(camera.position.clone().add(new THREE.Vector3(...v.forward)));camera.fov=v.verticalFov;}else{camera.position.set(-45,1.68,119);camera.rotation.set(.19,Math.PI/2,0,'YXZ');camera.fov=70;}camera.updateProjectionMatrix();}
@@ -262,7 +267,7 @@ function frame(now){
  const f=Number(keys.has('KeyW')||keys.has('ArrowUp'))-Number(keys.has('KeyS')||keys.has('ArrowDown'));
  const s=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
  // Preserve walk speed at lower FPS by substepping the navigation integrator.
- if(!reference)for(let remain=dt;remain>1e-6;remain-=.05){
+ if(!reference&&!(capture&&params.get('freeCapture')==='1'))for(let remain=dt;remain>1e-6;remain-=.05){
   const p=(correctedOverlay?walkCaptured:flowerClose?walkFlower:lionClose?walkLion:customsClose?walkCustoms:plaza?walkPlaza:walk)(camera.position,camera.rotation.y,f,s,Math.min(remain,.05),keys.has('ShiftLeft'),lionClose?southLion:videoOverlay);
   camera.position.x=p.x;camera.position.z=p.z;if(correctedOverlay)camera.position.y=p.y;
  }
@@ -291,6 +296,6 @@ function frame(now){
 }
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,setCorrectedOverlay:b=>{correctedOverlayVisible=!!b;},flowerStats:()=>flowerStats,streetStats:()=>streetStats,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,photoVisitorCount:()=>visitors.photoCount??0,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,lionStats:()=>lionStats?{location:lionStats.location.toArray(),triangles:lionStats.triangles,southTriangles:lionStats.southTriangles,southLocation:lionStats.southLocation.toArray(),observed:lionStats.observed}:null,videoOverlayStats:()=>videoOverlayStats?{triangles:videoOverlayStats.triangles,views:videoOverlayStats.views,newTriangles:videoOverlayStats.newTriangles}:null,neuralRelief:()=>!!facadeMaps?.neuralRelief,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
+window.__bund={camera,renderer,southernStats:()=>({enabled:southernEnabled,textured:!!facadeMaps?.southern,buildings:southernEnabled?3:0,reliefCells:facadeMaps?.southern?.reliefData?.measuredCells??0}),setCorrectedOverlay:b=>{correctedOverlayVisible=!!b;},flowerStats:()=>flowerStats,streetStats:()=>streetStats,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,photoVisitorCount:()=>visitors.photoCount??0,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,lionStats:()=>lionStats?{location:lionStats.location.toArray(),triangles:lionStats.triangles,southTriangles:lionStats.southTriangles,southLocation:lionStats.southLocation.toArray(),observed:lionStats.observed}:null,videoOverlayStats:()=>videoOverlayStats?{triangles:videoOverlayStats.triangles,views:videoOverlayStats.views,newTriangles:videoOverlayStats.newTriangles}:null,neuralRelief:()=>!!facadeMaps?.neuralRelief,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
 
 }
