@@ -1,0 +1,307 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; modified RGB-D textures",
+  "model": "Depth Anything V2 Small, ONNX export revision 4472b7362082ad9968fee890ca0f1e5aca36b93d",
+  "modelSha256": "afb6a5c28f3b6bf1618c6e43f02073ef9dfdc70e937502d51603e57b0a1df10c",
+  "dimensions": [
+    1024,
+    512
+  ],
+  "depthEncoding": "log RG uint16 distance .4 to 1800 m; blue 255 only at cross-supported architecture",
+  "limits": "Static architecture cross-supported by multi-view stereo, remaining depth inferred from monocular output and sky/ground/skyline priors. Estimated vertical datum, no guarantee of correctness of near foreground; only short local capture corridor. No new viewpoint validation outside measured image centers.",
+  "views": [
+    {
+      "id": "1888609395834269",
+      "eyeHeightAssumedM": 2.6,
+      "observedPixels": 4073,
+      "inferredPixels": 520215,
+      "sectorFits": [
+        {
+          "headingDeg": 0,
+          "scale": 0.07468987875853973,
+          "offset": -0.0030329330016268022,
+          "anchorMedianInvM": 0.004739056913150415,
+          "anchorCount": 17443
+        },
+        {
+          "headingDeg": 45,
+          "scale": 0.07830653507684555,
+          "offset": -0.00016057372011215126,
+          "anchorMedianInvM": 0.0017931136698537244,
+          "anchorCount": 21433
+        },
+        {
+          "headingDeg": 90,
+          "scale": 0.07608617494316665,
+          "offset": -0.0014441967508454926,
+          "anchorMedianInvM": 0.003105683609616605,
+          "anchorCount": 27782
+        },
+        {
+          "headingDeg": 135,
+          "scale": 0.09656237056051951,
+          "offset": 1.1001724647988723e-05,
+          "anchorMedianInvM": 0.0016626325822649132,
+          "anchorCount": 30318
+        },
+        {
+          "headingDeg": 180,
+          "scale": 0.09317328000966789,
+          "offset": 0.001870166772213309,
+          "anchorMedianInvM": 0.0006733976943401936,
+          "anchorCount": 25752
+        },
+        {
+          "headingDeg": 225,
+          "scale": 0.08846985436796864,
+          "offset": -0.012725054345179638,
+          "anchorMedianInvM": 0.014237665489044177,
+          "anchorCount": 23002
+        },
+        {
+          "headingDeg": 270,
+          "scale": 0.08963259802364631,
+          "offset": -0.018631917039836354,
+          "anchorMedianInvM": 0.02026917514972798,
+          "anchorCount": 20937
+        },
+        {
+          "headingDeg": 315,
+          "scale": 0.08957381089518693,
+          "offset": -0.001685336427631783,
+          "anchorMedianInvM": 0.0035696859382810756,
+          "anchorCount": 17365
+        }
+      ],
+      "pose": {
+        "id": "1888609395834269",
+        "cameraLocalM": [
+          7.539905354644937,
+          6.0,
+          9.142133290456211
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9134399872068996,
+            -0.016744224378661438,
+            0.40662884885533657
+          ],
+          [
+            0.06542279957572657,
+            0.992200159071921,
+            -0.10610702914194173
+          ],
+          [
+            -0.4016805286133912,
+            0.12352520102234846,
+            0.9074107546449155
+          ]
+        ],
+        "positionShiftM": 0.0,
+        "rotationShiftDeg": 0.0
+      },
+      "regularized": {
+        "inferredFacadePixels": 5312,
+        "waterPlanePixels": 15616,
+        "groundPlanePixels": 124330,
+        "distantEastPixels": 58800,
+        "observedPixelsUnchanged": true
+      }
+    },
+    {
+      "id": "1631186428690159",
+      "eyeHeightAssumedM": 2.778662416147084,
+      "observedPixels": 3685,
+      "inferredPixels": 520603,
+      "sectorFits": [
+        {
+          "headingDeg": 0,
+          "scale": 0.062051650728458745,
+          "offset": -0.003999923249110944,
+          "anchorMedianInvM": 0.005671833148588638,
+          "anchorCount": 18551
+        },
+        {
+          "headingDeg": 45,
+          "scale": 0.06832391076456382,
+          "offset": 7.038240505170571e-05,
+          "anchorMedianInvM": 0.0015749423511239049,
+          "anchorCount": 22864
+        },
+        {
+          "headingDeg": 90,
+          "scale": 0.06693581810694793,
+          "offset": -0.0012071407129433309,
+          "anchorMedianInvM": 0.0029256812181875733,
+          "anchorCount": 32047
+        },
+        {
+          "headingDeg": 135,
+          "scale": 0.07810622874022691,
+          "offset": -0.00017167075946029463,
+          "anchorMedianInvM": 0.0018707513874235027,
+          "anchorCount": 33276
+        },
+        {
+          "headingDeg": 180,
+          "scale": 0.07935715725722602,
+          "offset": 0.0015694284042645568,
+          "anchorMedianInvM": 0.00038221671690596515,
+          "anchorCount": 25602
+        },
+        {
+          "headingDeg": 225,
+          "scale": 0.08435108750218691,
+          "offset": -0.011120788273616193,
+          "anchorMedianInvM": 0.012658285600378983,
+          "anchorCount": 20924
+        },
+        {
+          "headingDeg": 270,
+          "scale": 0.07625101958121988,
+          "offset": -0.015298951568978062,
+          "anchorMedianInvM": 0.01691236039412375,
+          "anchorCount": 20618
+        },
+        {
+          "headingDeg": 315,
+          "scale": 0.06768470242069802,
+          "offset": -0.0019408118768436734,
+          "anchorMedianInvM": 0.003885979066168681,
+          "anchorCount": 18438
+        }
+      ],
+      "pose": {
+        "id": "1631186428690159",
+        "cameraLocalM": [
+          7.8698925578994565,
+          6.178662416147084,
+          3.149038148490859
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.913510564722634,
+            -0.009730883247735902,
+            0.40669860837154725
+          ],
+          [
+            0.05876236661779674,
+            0.9923859728830184,
+            -0.10824539294815641
+          ],
+          [
+            -0.40254867085808377,
+            0.1227818827687704,
+            0.9071268802401051
+          ]
+        ],
+        "positionShiftM": 0.3902759173751369,
+        "rotationShiftDeg": 0.766705732850056
+      },
+      "regularized": {
+        "inferredFacadePixels": 4612,
+        "waterPlanePixels": 16736,
+        "groundPlanePixels": 144044,
+        "distantEastPixels": 58800,
+        "observedPixelsUnchanged": true
+      }
+    },
+    {
+      "id": "1619003929977744",
+      "eyeHeightAssumedM": 3.1381941373538313,
+      "observedPixels": 3679,
+      "inferredPixels": 520609,
+      "sectorFits": [
+        {
+          "headingDeg": 0,
+          "scale": 0.05419627759892992,
+          "offset": -0.0033086696935464423,
+          "anchorMedianInvM": 0.004982884861146878,
+          "anchorCount": 17805
+        },
+        {
+          "headingDeg": 45,
+          "scale": 0.05798473338195558,
+          "offset": 4.6502183213433136e-05,
+          "anchorMedianInvM": 0.0015890327994078758,
+          "anchorCount": 22697
+        },
+        {
+          "headingDeg": 90,
+          "scale": 0.0619840543298416,
+          "offset": -0.00076700475409087,
+          "anchorMedianInvM": 0.0024444110600390532,
+          "anchorCount": 29924
+        },
+        {
+          "headingDeg": 135,
+          "scale": 0.06700396418888689,
+          "offset": 0.0003292446431833852,
+          "anchorMedianInvM": 0.0013680992358266742,
+          "anchorCount": 32768
+        },
+        {
+          "headingDeg": 180,
+          "scale": 0.06721681103403353,
+          "offset": 0.0013036277677128667,
+          "anchorMedianInvM": 0.0006103308925380047,
+          "anchorCount": 26997
+        },
+        {
+          "headingDeg": 225,
+          "scale": 0.071472915527229,
+          "offset": -0.00861339004446248,
+          "anchorMedianInvM": 0.010265143677875493,
+          "anchorCount": 22554
+        },
+        {
+          "headingDeg": 270,
+          "scale": 0.07176080773994195,
+          "offset": -0.016093738990172596,
+          "anchorMedianInvM": 0.017622579655738043,
+          "anchorCount": 21022
+        },
+        {
+          "headingDeg": 315,
+          "scale": 0.059435281457947436,
+          "offset": -0.0007243912278108009,
+          "anchorMedianInvM": 0.002677473481538638,
+          "anchorCount": 18171
+        }
+      ],
+      "pose": {
+        "id": "1619003929977744",
+        "cameraLocalM": [
+          8.212742273487969,
+          6.538194137353831,
+          -2.4071873475352623
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.913494417202859,
+            -0.008510957466069733,
+            0.40676223195156597
+          ],
+          [
+            0.05748006615739775,
+            0.9924527935402222,
+            -0.10832125640311992
+          ],
+          [
+            -0.4027703958010692,
+            0.12233158299155629,
+            0.907089296634587
+          ]
+        ],
+        "positionShiftM": 0.6028200845377552,
+        "rotationShiftDeg": 0.691940268467576
+      },
+      "regularized": {
+        "inferredFacadePixels": 3892,
+        "waterPlanePixels": 18131,
+        "groundPlanePixels": 141399,
+        "distantEastPixels": 58800,
+        "observedPixelsUnchanged": true
+      }
+    }
+  ]
+}

@@ -369,3 +369,22 @@ holes. All four offline WebGL views passed, including a 2 m lateral,
 3 m longitudinal translation from the final camera. The new architecture
 study is deliberately separate: it does not claim the whole waterfront
 is recovered, and the dark gaps are real unobserved regions.
+
+### Checkpoint 87 — three-view experimental photographic corridor
+The actual November panoramic captures are mapped into RGB-D meshes, with
+cross-supported static architecture preserved bit-for-bit. Other depths
+are explicitly inferred from Depth Anything V2 Small and local
+photograph-informed plane constraints, including the river and paving.
+The revised camera uses the source panorama's approximate vertical
+axis and visually levels the horizon. Three independently rendered
+depth buffers are composited only at compatible depth/color; unsupported
+regions fall back to a connected nearest-view mesh. The corridor is
+bounded to 11.5 m longitudinal capture span and approximately 3 m lateral
+movement, with 242k–245k strict triangles in each source. Eleven actual
+offline views passed, including four translated directions and an
+appearance holdout with the middle photograph withheld. Static-band
+MAE is 0.080 west, 0.023 east and 0.040 north (normalized RGB);
+the target pose and source contributed to geometric calibration, not
+the render. The near people, trees, rails and water still warp and
+disocclusion gaps remain; the study is not a fully reconstructed place.
+No full-route realism claim.
