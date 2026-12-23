@@ -1,0 +1,50 @@
+[
+  {
+    "pair": [
+      "The_Bund,_Shanghai,_1.jpg",
+      "The_Bund,_Shanghai,_3.jpg"
+    ],
+    "mutual_ratio_matches": 391,
+    "fundamental_inliers": 279,
+    "homography_inliers": 62,
+    "fundamental_coverage": [
+      9,
+      6
+    ],
+    "approx_positive_depth_inliers": 203,
+    "approx_median_ray_angle_deg": 7.174,
+    "sparse_points_with_ray_angle_over_half_degree": 203
+  },
+  {
+    "pair": [
+      "The_Bund,_Shanghai,_1.jpg",
+      "The_Bund,_Shanghai,_6.jpg"
+    ],
+    "mutual_ratio_matches": 45,
+    "fundamental_inliers": 25,
+    "homography_inliers": 19,
+    "fundamental_coverage": [
+      6,
+      5
+    ],
+    "approx_positive_depth_inliers": 17,
+    "approx_median_ray_angle_deg": 1.396,
+    "sparse_points_with_ray_angle_over_half_degree": 17
+  },
+  {
+    "pair": [
+      "The_Bund,_Shanghai,_3.jpg",
+      "The_Bund,_Shanghai,_6.jpg"
+    ],
+    "mutual_ratio_matches": 43,
+    "fundamental_inliers": 24,
+    "homography_inliers": 18,
+    "fundamental_coverage": [
+      5,
+      5
+    ],
+    "approx_positive_depth_inliers": 25,
+    "approx_median_ray_angle_deg": 33.184,
+    "sparse_points_with_ray_angle_over_half_degree": 25
+  }
+]

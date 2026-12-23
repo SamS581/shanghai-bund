@@ -93,3 +93,6 @@ An optional `?contextTiles=1` mode groups the expanded context buildings into 24
 A tileable 26-mode directional wave slope field replaces the two sinusoidal inputs, retaining the animated water shader while reducing repeated bands. The water appearance remains an authored study, not a physical Huangpu hydrodynamics simulation.
 
 The small original Overture bbox clip is also preserved with its source attribution and checksum, allowing offline regeneration of the 535-record filtered context even after the provider's release expires.
+
+## Checkpoint 0.21 — measured multi-view overlap
+A real-photography experiment found 279 robust fundamental-matrix correspondences between two 2024 skyline viewpoints, triangulating 203 sparse positive-depth points under approximate intrinsics. Three views are insufficient for a true walkable capture. The app remains v0.20; see [method, results and limitations](docs/RECONSTRUCTION_NEXT.md).
