@@ -562,3 +562,30 @@ and support checks are required). The withheld image colors, depth and
 features must not enter the fitted reconstruction. The two-source depth
 sweep and shared-pavement fitter run on the training split only. This is
 preparation for the actual reconstruction; no visual realism claim yet.
+
+### Checkpoint 96 — independently cross-supported spherical stereo and ground
+The ten training panoramas were compared over 145 radial depth hypotheses,
+with two or more photometric source matches required, dynamic pixels masked
+and independently swept neighboring depth required to agree. At 640 x 320,
+115,572 cross-supported static depth samples survive (48,799 below 20 m).
+Unvalidated regions are black in the depth diagnostic; no filling is counted.
+The existing corridor used mostly inferred near depth, so this establishes
+actual multiview near-field measurements on a longer seam-crossing segment.
+
+Ground fitting initially failed at plane height 0 m in the provider datum.
+A same-source photometric height sweep identified about -2 m as the
+well-supported candidate; ground feature matching and robust plane fitting
+then accepted 194 triangulated correspondences. The 38 withheld *matched
+features* yield 2.28 cm median plane residual (8.75 cm P90); the fitted plane
+implies a high capture viewpoint approximately 3.8–4 m above the floor.
+This is not an independent survey or human eye-height claim. The 35 mm atlas
+contains 506.76 m² of mutually consistent candidate ground texture (357.89 m²
+supported by at least three source cameras), with clear holes and occasional
+semantic misclassification/shadows. Three entirely withheld photo positions
+evaluate the two-or-more-source texture: supported ground-candidate pixels
+94.2%, 91.4%, 79.5%; median common-view RGB error versus closest projected
+single source improves 8.3%, 0%, 7.7%. These scores compare shared geometry
+and image colors; no held-out image contributed to the reconstruction.
+The atlas and derived diagnostics are modifications of andreymaznyak's
+November 2026 Mapillary imagery (CC BY-SA 4.0). Higher-resolution depth
+refinement and a browser-based, fully held-out novel-view test are next.

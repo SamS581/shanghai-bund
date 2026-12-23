@@ -1,0 +1,100 @@
+{
+  "source": "Mapillary / andreymaznyak, CC BY-SA 4.0",
+  "planeYXZ": [
+    0.006512480490647514,
+    0.004312012023791164,
+    -1.9316435048411338
+  ],
+  "boundsXZ": [
+    -8.0,
+    -64.0,
+    20.000000000000004,
+    -19.97
+  ],
+  "texelM": 0.035,
+  "dimensions": [
+    800,
+    1258
+  ],
+  "initialHeightM": -2.0,
+  "fit": {
+    "points": 194,
+    "trainingPoints": 156,
+    "matchedFeatureHoldout": 38,
+    "heldoutMedianResidualM": 0.022803532264445203,
+    "heldoutP90ResidualM": 0.0874955761257588,
+    "pairs": [
+      {
+        "pair": [
+          "2295010288081784",
+          "1697557095096989"
+        ],
+        "accepted": 52
+      },
+      {
+        "pair": [
+          "2295010288081784",
+          "1864484418230663"
+        ],
+        "accepted": 41
+      },
+      {
+        "pair": [
+          "1697557095096989",
+          "1864484418230663"
+        ],
+        "accepted": 86
+      },
+      {
+        "pair": [
+          "1864484418230663",
+          "1722904476022279"
+        ],
+        "accepted": 10
+      },
+      {
+        "pair": [
+          "3338907653165090",
+          "1884260326083547"
+        ],
+        "accepted": 2
+      },
+      {
+        "pair": [
+          "1884260326083547",
+          "4139087819565093"
+        ],
+        "accepted": 3
+      }
+    ]
+  },
+  "observedAreaM2": 506.7567750000001,
+  "threeSourceAreaM2": 357.8862000000001,
+  "heldoutGroundAppearance": [
+    {
+      "id": "1453959873564265",
+      "groundEvalPixels": 690777,
+      "candidateSupportedPixels": 650805,
+      "commonPixels": 618010,
+      "candidateMedianAbsRGB": 0.02875817008316517,
+      "nearestPlaneMedianAbsRGB": 0.0313725508749485
+    },
+    {
+      "id": "1875548183573593",
+      "groundEvalPixels": 642833,
+      "candidateSupportedPixels": 587403,
+      "commonPixels": 515708,
+      "candidateMedianAbsRGB": 0.07712417840957642,
+      "nearestPlaneMedianAbsRGB": 0.07712417840957642
+    },
+    {
+      "id": "1777575847706792",
+      "groundEvalPixels": 599464,
+      "candidateSupportedPixels": 476794,
+      "commonPixels": 377587,
+      "candidateMedianAbsRGB": 0.0470588244497776,
+      "nearestPlaneMedianAbsRGB": 0.05098039284348488
+    }
+  ],
+  "limits": "Common plane is fitted from matching ground features; absolute height not surveyed. Texture requires agreement in at least two training views, holes remain transparent. Appearance scores at three withheld cameras; shared provider pose prior."
+}
