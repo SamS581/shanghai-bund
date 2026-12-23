@@ -1,0 +1,67 @@
+{
+  "source": "Greg Zaal, Shanghai Bund, 2018, CC0",
+  "source_sha256": "8976e91394c6594b76f0cac3f7e0b667ff50dd6b035b5b9ada7e1da84478f589",
+  "model": "Depth Anything V2 Small, ONNX export onnx-community revision 4472b7362082ad9968fee890ca0f1e5aca36b93d, Apache-2.0",
+  "model_sha256": "afb6a5c28f3b6bf1618c6e43f02073ef9dfdc70e937502d51603e57b0a1df10c",
+  "dimensions": [
+    1024,
+    512
+  ],
+  "distance_encoding": "logarithmic 16-bit RG: .35 to 2000 metres",
+  "eye_height_estimate": 1.65,
+  "fit": [
+    {
+      "heading": 0,
+      "scale": 0.09487795418025241,
+      "offset": -0.018537163483904325,
+      "ground_median_inv_depth_error": 0.0020048804358830663
+    },
+    {
+      "heading": 45,
+      "scale": 0.08336240798802887,
+      "offset": -0.004349484687901135,
+      "ground_median_inv_depth_error": 0.0013979558079651733
+    },
+    {
+      "heading": 90,
+      "scale": 0.08977954256442178,
+      "offset": -0.009763491132102009,
+      "ground_median_inv_depth_error": 0.0010907871948988013
+    },
+    {
+      "heading": 135,
+      "scale": 0.08792146106547073,
+      "offset": -0.014811305146876147,
+      "ground_median_inv_depth_error": 0.004583172293767118
+    },
+    {
+      "heading": 180,
+      "scale": 0.09731750034962554,
+      "offset": -0.014640580488649173,
+      "ground_median_inv_depth_error": 0.003947052291238401
+    },
+    {
+      "heading": 225,
+      "scale": 0.08140406221815437,
+      "offset": 0.0058929202346730755,
+      "ground_median_inv_depth_error": 0.0012377248185647394
+    },
+    {
+      "heading": 270,
+      "scale": 0.09731699918478141,
+      "offset": -0.008477375073632326,
+      "ground_median_inv_depth_error": 0.007832948505087589
+    },
+    {
+      "heading": 315,
+      "scale": 0.08474958670644012,
+      "offset": 0.0023779173015346143,
+      "ground_median_inv_depth_error": 0.003440577668803846
+    }
+  ],
+  "limitations": "Single capture. Ground plane and skyline distances are estimated priors, not measured depth. Multiview consistency not established.",
+  "files": {
+    "bund-2018.webp": "93a42217bf2562a82c663ac5eb8dcd91bc14b640b5eb7ebed0c95ba73dcc9707",
+    "depth.webp": "04f2e671c3269d9b07f735b243d70e4a428a8c8025a6b24673c9adbdd788d7ba"
+  }
+}

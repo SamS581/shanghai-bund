@@ -17,6 +17,8 @@ import {makeWaveNormalData} from './waterNormals.js';
 import './style.css';
 
 const params=new URLSearchParams(location.search);
+if(params.get('panoramaStudy')==='1'){await import('./panoramaStudy.js');}else{
+
 const referenceName=params.get('reference');
 const reference=referenceViews[referenceName];
 const capture=params.has('capture')||!!reference;
@@ -120,6 +122,7 @@ if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode 
 const weatherButton=document.querySelector('#weather');weatherButton.textContent=night?'Switch to daytime':'Switch to night';weatherButton.onclick=()=>{const next=new URLSearchParams(location.search);if(night)next.delete('weather');else{next.set('weather','night');next.delete('photo')}location.search=next.toString();};
 const daylightButton=document.querySelector('#daylight');
 daylightButton.disabled=night;daylightButton.textContent=sunny?'Overcast daylight':'Sunny daylight';
+document.querySelector('#panorama-study').onclick=()=>{location.search='?panoramaStudy=1'};
 const capturedButton=document.querySelector('#captured-facade');capturedButton.textContent=capturedFacade?'Original night facade':'Captured night facade';capturedButton.onclick=()=>{const next=new URLSearchParams(location.search);if(capturedFacade){next.delete('capturedFacade');next.delete('capturePoints');next.delete('captureRaw');next.delete('captureView')}else{next.set('weather','night');next.set('capturedFacade','1');next.set('captureView','1');next.delete('photo')}location.search=next.toString();};
 daylightButton.onclick=()=>{const next=new URLSearchParams(location.search);if(sunny)next.delete('weather');else next.set('weather','sunny');location.search=next.toString();};
 async function loadPhotos(){if(!photoProjection){const {createPhotoProjection}=await import('./photoProjection.js');photoProjection=await createPhotoProjection(cityNodes,renderer,{occlusion:params.get('photoOcclusion')!=='off'});}return photoProjection;}
@@ -202,3 +205,5 @@ function frame(now){
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
 window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,capturedStats:()=>capturedStats};requestAnimationFrame(frame);
+
+}

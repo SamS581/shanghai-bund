@@ -74,3 +74,17 @@ Reproduce after the sparse alignment using:
 python scripts/build_telegraph_relief.py OUTPUT_DIR/sparse/0 data/reconstruction
 ```
 The grid stores quantized residual depths, projected UVs and confidence as compact little-endian base64 arrays. In the experimental captured night mode it is now the default surface. `captureRaw=1` restores the original sparse triangles; `capturePoints=1` shows the diagnostic points. The test renders authored baseline, raw surface, regularized surface and points from the same walkable camera.
+
+## v0.28 local single-view photo-depth experiment
+Rather than relying on sparse, mismatched photographs for facade geometry, this test begins with a complete CC0 8192 × 4096 panorama. CPU inference using the small [Depth Anything V2](https://arxiv.org/abs/2406.09414) model samples eight 105° overlapping rectilinear views. Each predicted disparity is fit to expected inverse camera-z depth on the lower, mostly clear pavement assuming a 1.65 m camera height; ground-plane median inverse-depth fit residuals were 0.0011–0.0078 m⁻¹. These are calibration residuals, **not** independent geometry accuracy. The fused radial depth map uses a conservative photographic-sector distance prior for the distant east-bank skyline (roughly 650–1609 m), an explicit lower ground-plane blend, and a 2000 m upper sky proxy.
+
+The browser converts the depth into 131,841 vertices and 262,144 triangles textured by the real photo. The camera can move within a 1.5 m radius; at 1 m offset the ground shows parallax but people, poles, railings and depth boundaries visibly stretch. The source's approximate geographic camera location is outside the first-person corridor, so this capture remains intentionally separate. Verified both viewing directions at the anchor and 1 m translation in the offline browser, plus walking radius and zero browser errors/network requests. This is a proof of image-based appearance, not a multi-view reconstruction or a solved 490 m experience.
+
+Reproduce:
+```sh
+pip install numpy Pillow opencv-python-headless scipy onnxruntime
+python scripts/reconstruct_panorama_depth.py shanghai_bund.jpg model.onnx
+npm run portable
+CHROMIUM_PATH=/path/to/chromium node scripts/verify_panorama_study.mjs
+```
+Use the exact model revision and original source in the manifest. The dataset audit also found UrbanScene3D's Shanghai simulator explicitly forbids redistributing the data or derivatives, so it is not a suitable source for this public repo. Horizon-GS demonstrates how real overlapping aerial/street images can produce city-scale reconstructions, but we have not found a licensed Bund-specific capture set. This remains the key acquisition target.
