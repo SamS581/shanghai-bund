@@ -70,5 +70,18 @@ export function addCentralRow(scene,b,edge,night,facadeMaps){
   }
   geo.computeVertexNormals();const mesh=new THREE.Mesh(geo,material);mesh.rotation.y=Math.PI/2;mesh.position.set(.38,(p.total+base)/2,0);g.add(mesh);
  }
+ if(!night&&p.key==='taiwan'&&facadeMaps?.taiwanSouth){
+  let e=null;
+  for(let i=0;i<b.ring.length;i++){let a=b.ring[i],b2=b.ring[(i+1)%b.ring.length];if(a[0]>b2[0])[a,b2]=[b2,a];
+   const dx=b2[0]-a[0],dz=b2[1]-a[1],len=Math.hypot(dx,dz);if(len<8||dx/len<.8)continue;
+   const x=(a[0]+b2[0])/2,z=(a[1]+b2[1])/2,score=z+len*.15;
+   if(!e||score>e.score)e={x,z,len,dx:dx/len,dz:dz/len,score};
+  }
+  if(e){const sideMat=new THREE.MeshStandardMaterial({map:facadeMaps.taiwanSouth,roughness:.88,emissive:0xffffff,emissiveMap:facadeMaps.taiwanSouth,emissiveIntensity:.10,alphaTest:.4});
+   sideMat.userData.fixedPhoto=true;const side=new THREE.Mesh(new THREE.PlaneGeometry(e.len*.66,h-.7),sideMat);
+   side.rotation.y=Math.atan2(-e.dz,e.dx);
+   side.position.set(e.x+e.dx*e.len*.16-e.dz*.12,(h+.7)/2,e.z+e.dz*e.len*.16+e.dx*.12);scene.add(side);
+  }
+ }
  return g;
 }

@@ -120,7 +120,8 @@ if(!night&&params.get('facades')!=='off'){
  for(const tex of [customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
  const local=await Promise.all(centralRowKeys.map(k=>loader.loadAsync(assetUrl('facades/'+k+'-facade.webp'))));
  for(const tex of local){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
- facadeMaps={customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank,central:Object.fromEntries(centralRowKeys.map((k,i)=>[k,local[i]]))};
+ const taiwanSouth=await loader.loadAsync(assetUrl('facades/taiwan-south.webp'));taiwanSouth.colorSpace=THREE.SRGBColorSpace;taiwanSouth.anisotropy=8;
+ facadeMaps={customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank,taiwanSouth,central:Object.fromEntries(centralRowKeys.map((k,i)=>[k,local[i]]))};
 }else if(night&&params.get('facades')!=='off'){
  const loader=new THREE.TextureLoader(),[telegraphNight,bankNight]=await Promise.all(['telegraph-night.webp','bank-of-china-night.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
  for(const tex of [telegraphNight,bankNight]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
@@ -129,7 +130,7 @@ if(!night&&params.get('facades')!=='off'){
 const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade,photoSkyline);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null,skylineStats=null;
 if(photoSkyline){const {buildSkylineProxy,buildLayeredSkyline}=await import('./skylineProxy.js');skylineStats=await (!night&&params.get('skylineWarp')==='1'?buildSkylineProxy(scene):buildLayeredSkyline(scene,night));}
 if(capturedFacade){const {buildCapturedFacade}=await import('./capturedFacade.js');capturedStats=await buildCapturedFacade(scene,{showPoints:params.get('capturePoints')==='1',raw:params.get('captureRaw')==='1',dense:denseCapture});}
-await buildStreet(scene,night,terraceStats);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
+await buildStreet(scene,night,terraceStats);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off',!night&&params.get('photoCrowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}
@@ -203,7 +204,7 @@ function frame(now){
   const p=(plaza?walkPlaza:walk)(camera.position,camera.rotation.y,f,s,Math.min(remain,.05),keys.has('ShiftLeft'));
   camera.position.x=p.x;camera.position.z=p.z;
  }
- skylineStats?.update?.(camera);simulationTime+=dt;river.material.uniforms.time.value=simulationTime;traffic.update(simulationTime);
+ skylineStats?.update?.(camera);visitors.update?.(camera);simulationTime+=dt;river.material.uniforms.time.value=simulationTime;traffic.update(simulationTime);
  photoProjection?.update(camera,photoEnabled,referenceName);
  nightLighting?.update(camera);updateShadows(simulationTime);if(composer)composer.render();else renderer.render(scene,camera);
  frames++;elapsed+=realDt;scaleElapsed+=realDt;scaleFrames++;
@@ -221,6 +222,6 @@ function frame(now){
 }
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
+window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,photoVisitorCount:()=>visitors.photoCount??0,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
 
 }

@@ -129,3 +129,6 @@ The photographic skyline option also works with night weather. Eighteen depth-se
 
 ## Checkpoint 0.33 — promenade material and low terrace study
 The photo-informed foreground now uses a lighter, warmer granite tone, an actual stone sample from the licensed 2019 walkway image, contact shadows at the river railing, and eleven stepped platform levels within four mapped inner-ring regions. Fourteen additional trees and planted strips establish scale. These low platform forms approximate the photographed promenade architecture; the mapped rings do not identify exact current stairs or elevations. They remain inside already excluded inner rings, and the default walking limits are unchanged. Set `streetscape=off` for the previous material/terrain study.
+
+## Checkpoint 0.34 — street life and one photographed side wall
+Added a partial photographed south-facing wall of the Bank of Taiwan, sculpted generic sedan body profiles with windows/wheels/lights, and denser visitor placement. At distance, daytime visitors use three small licensed photographic cutouts as an appearance LOD; approaching them switches to existing 3D models, so they are not flat sprites up close. The figures are illustrative static crowds, not tracked people or exact current human positions. `photoCrowd=off` restores exclusive 3D visitor geometry.

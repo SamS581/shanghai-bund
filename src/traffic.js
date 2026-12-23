@@ -2,17 +2,38 @@ import * as THREE from 'three';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 import {shoreline,promenade} from './geography.js';
 const material=(color,roughness=.6,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
+// Sculpted generic sedan profiles, without claiming an exact vehicle model.
+function sedanShell(sections){
+ const positions=[],indices=[],N=12;
+ for(const [z,w,bottom,top] of sections)for(let i=0;i<N;i++){
+  const a=i/N*Math.PI*2,x=Math.cos(a)*w,y=(bottom+top)/2+Math.sin(a)*(top-bottom)/2;
+  positions.push(x,y,z);
+ }
+ for(let j=0;j<sections.length-1;j++)for(let i=0;i<N;i++){
+  const a=j*N+i,b=j*N+(i+1)%N,c=a+N,d=b+N;indices.push(a,b,c,b,d,c);
+ }
+ for(let i=1;i<N-1;i++){indices.push(0,i+1,i);const a=(sections.length-1)*N;indices.push(a,a+i,a+i+1);}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));g.setIndex(indices);g.computeVertexNormals();return g;
+}
 const cars=16,parts=[
- {geometry:new RoundedBoxGeometry(1.82,.67,4.42,2,.17),y:.73,z:0,mat:material(0xffffff,.34,.4),body:true},
- {geometry:new RoundedBoxGeometry(1.54,.57,2.12,2,.22),y:1.25,z:-.05,mat:material(0x536776,.24,.47)},
- {geometry:new RoundedBoxGeometry(1.47,.1,1.3,2,.05),y:1.54,z:-.12,mat:material(0xffffff,.38,.28),body:true},
- ...[-1,1].flatMap(side=>[-1.3,1.3].map(z=>({geometry:new THREE.CylinderGeometry(.34,.34,.22,12),x:side*.83,y:.34,z,rot:Math.PI/2,mat:material(0x232728)}))),
- ...[-1,1].map(x=>({geometry:new RoundedBoxGeometry(.31,.14,.1,1,.035),x:x*.64,y:.79,z:2.19,mat:material(0xe1ebec,.24)})),
- ...[-1,1].map(x=>({geometry:new RoundedBoxGeometry(.31,.14,.1,1,.035),x:x*.64,y:.77,z:-2.19,mat:material(0xa22421,.36)}))
+ {geometry:sedanShell([[-2.22,.67,.48,.73],[-2.08,.87,.38,.91],[-1.57,.92,.39,.96],[-.9,.93,.41,.98],[.55,.93,.41,1.03],[1.2,.91,.40,.95],[1.9,.87,.37,.82],[2.16,.72,.48,.73],[2.23,.48,.54,.68]]),y:0,z:0,mat:material(0xffffff,.26,.48),body:true},
+ {geometry:sedanShell([[-1.22,.70,.88,.98],[-.78,.76,.93,1.33],[-.45,.72,.94,1.51],[.28,.71,.94,1.52],[.78,.73,.92,1.38],[1.15,.77,.90,1.00]]),y:0,z:0,mat:material(0x43515b,.14,.48)},
+ {geometry:sedanShell([[-.48,.65,1.45,1.53],[.12,.65,1.46,1.55],[.48,.61,1.43,1.51]]),y:0,z:0,mat:material(0xffffff,.25,.40),body:true},
+ ...[-1,1].flatMap(side=>[-1.31,1.32].flatMap(z=>[
+  {geometry:new THREE.CylinderGeometry(.39,.39,.08,24),x:side*.88,y:.36,z,rot:Math.PI/2,mat:material(0x1d2126,.85)},
+  {geometry:new THREE.CylinderGeometry(.34,.34,.22,24),x:side*.91,y:.34,z,rot:Math.PI/2,mat:material(0x242628,.96)},
+  {geometry:new THREE.CylinderGeometry(.205,.205,.027,24),x:side*1.03,y:.34,z,rot:Math.PI/2,mat:material(0xabb0b2,.32,.68)},
+  {geometry:new THREE.CylinderGeometry(.09,.09,.03,16),x:side*1.045,y:.34,z,rot:Math.PI/2,mat:material(0x55616a,.46,.38)}
+ ])),
+ ...[-1,1].map(x=>({geometry:new RoundedBoxGeometry(.37,.105,.06,2,.028),x:x*.58,y:.69,z:2.12,mat:material(0xe1ebec,.19),headlight:true})),
+ ...[-1,1].map(x=>({geometry:new RoundedBoxGeometry(.34,.105,.06,2,.028),x:x*.62,y:.74,z:-2.12,mat:material(0xb52421,.28),tail:true})),
+ ...[-1,1].map(x=>({geometry:new RoundedBoxGeometry(.22,.15,.29,2,.045),x:x*.96,y:1.03,z:.74,mat:material(0xffffff,.32,.34),body:true})),
+ {geometry:new RoundedBoxGeometry(.80,.19,.05,2,.035),y:.55,z:2.18,mat:material(0x29313a,.65)},
+ ...[-1,1].map(z=>({geometry:new RoundedBoxGeometry(.42,.12,.025,1,.01),y:.57,z:z*2.19,mat:material(0x365a8b,.58)}))
 ];
 // Reuse each component geometry/material across animated cars; one draw call per component.
 export function createTraffic(scene,night=false){
- if(night){for(const p of parts){if(p.z===2.19||p.z===-2.19){p.mat.emissive.copy(p.mat.color);p.mat.emissiveIntensity=1.8}}}
+ if(night){for(const p of parts){if(p.headlight||p.tail){p.mat.emissive.copy(p.mat.color);p.mat.emissiveIntensity=1.8}}}
  const palettes=[0xe5e6e7,0x25313c,0x8e969b,0x9a3030,0x182628,0xb3a88f];
  const meshes=parts.map(p=>{const m=new THREE.InstancedMesh(p.geometry,p.mat,cars);m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);m.frustumCulled=false;m.castShadow=true;
  if(p.body)for(let i=0;i<cars;i++)m.setColorAt(i,new THREE.Color(palettes[i%palettes.length]));scene.add(m);return m});

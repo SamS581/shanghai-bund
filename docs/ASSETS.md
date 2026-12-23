@@ -136,3 +136,10 @@ DvTor8303, [Pudong skyline at night from Huangpu River 20260417 (2)](https://com
 Balon Greyjoy, [20191112 Bund walkway-2](https://commons.wikimedia.org/wiki/File:20191112_Bund_walkway-2.jpg), CC0, original SHA256 `c20e63b0e746bb2f97b80fad434b79f5a85e06d2d2cd4fe874ffb1ee668f937c`. The small `bund-pier-photo.webp` is a rectified/cropped stone face sample from the photograph, not calibrated diffuse reflectance. The same photo is used as a visual reference for the estimated stepped platform and planting arrangement. No claim is made about the exact present-day identity or heights of all four OSM rings. The existing scanned stone and granite maps remain their original licenses.
 
 Derived pier photo SHA256: `7b644e8430ffbf191d79f2534a118f935fbb4aaf6918952b4a8c92dfca88a322`.
+
+### v0.34 street life
+- Suicasmo, [The Bund 20250501](https://commons.wikimedia.org/wiki/File:The_Bund_20250501.jpg), CC0, original May 1 2025. `taiwan-south.webp` is the visible portion of the Bank of Taiwan south wall, perspective-rectified from that oblique image; its mapped extent is a partial-width estimate. The remainder of the side is authored. A second exploratory AIA side crop is not shipped because the view is obstructed.
+- Balon Greyjoy, [20191112 Bund walkway-2](https://commons.wikimedia.org/wiki/File:20191112_Bund_walkway-2.jpg), CC0. Three small visitor photograph derivatives (1, 2, 5) were locally segmented and manually masked; used as illustrative distant sprites only, with the existing 3D near fallback. Source and output hashes in `data/visitor-photo-manifest.json`; no current people tracking or personal identifiers are stored. Reproduce in a temporary output directory with `scripts/refine_visitor_masks.py`, followed by `scripts/clean_photo_visitors.py`, keeping only 1, 2 and 5.
+- The generic sedan mesh is authored, not a licensed replica of a specific real car.
+
+Taiwan side original SHA256: `c56f1a5b5d8d3c5cb391d5fa6d5b246a7edb4fd8dba5c2cc573de2aad134368c`; derivative SHA256: `91354be2100ce2a830bad03e9193b279213a85c122d46dbabcb171b8f7ef9493`.
