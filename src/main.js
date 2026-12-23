@@ -1,5 +1,5 @@
 import {walkElevationPlaza} from './elevationNavigation.js';
-import {waterfrontHeight,railHeight,elevationStudy,accessPath} from './waterfrontElevation.js';
+import {waterfrontHeight,railHeight,elevationStudy,accessPath,connectedRailHeight,connectedWaterfrontHeight} from './waterfrontElevation.js';
 import {buildElevationTerrain,raiseProps,loadSeawallMaterials,loadElevationLandscape} from './elevationGeometry.js';
 import {loadSignalTower} from './gutzlaffTower.js';
 import {assetUrl} from './assets.js';
@@ -52,9 +52,10 @@ const denseCapture=capturedFacade&&params.get('captureDense')==='1';
 const correctedOverlay=params.get('correctedOverlay')==='1'&&!night;
 const northDeckClose=params.get('northDeck')==='1';
 const northDeckSurface=params.get('northDeckSurface')!=='off';
-const elevationPreview=params.get('elevation')==='1'&&!northDeckClose&&params.get('correctedOverlay')!=='1'&&params.get('flowerClose')!=='1'&&params.get('customsClose')!=='1'&&params.get('lionClose')!=='1';
+const connectedElevation=params.get('elevation')==='connected';
+const elevationPreview=(connectedElevation||params.get('elevation')==='1')&&!northDeckClose&&params.get('correctedOverlay')!=='1'&&params.get('flowerClose')!=='1'&&params.get('customsClose')!=='1'&&params.get('lionClose')!=='1';
 const kartaWall=params.get('kartaWall')!=='off';
-const height=elevationPreview?waterfrontHeight:(x,z)=>params.get('flowerClose')==='1'?flowerHeightAt(x,z,kartaWall):0;
+const height=elevationPreview?(connectedElevation?connectedWaterfrontHeight:waterfrontHeight):(x,z)=>params.get('flowerClose')==='1'?flowerHeightAt(x,z,kartaWall):0;
 const raisedNorthDeck=realism&&northDeckSurface&&params.get('flatDeck')!=='1';
 let correctedOverlayVisible=params.get('overlay')!=='off';
 const flowerClose=params.get('flowerClose')==='1'&&!night&&!correctedOverlay;
@@ -128,7 +129,7 @@ if(detailedStreet&&params.get('westSidewalk')!=='off'){
 strip(map.shoreline,z=>promenade(z).roadWest,z=>promenade(z).roadEast,-.04,road);
 if(!elevationPreview)strip(map.shoreline,z=>promenade(z).roadEast,z=>promenade(z).west,-.025,paving);
 const waterfrontMaterials=photoWaterfront?await loadWaterfrontMaterials(night):null;
-const elevationStats=elevationPreview?buildElevationTerrain(scene,waterfrontMaterials?.tile??paving,paving,landmarkStone,map.shoreline,params.get('wallPhoto')==='off'?null:await loadSeawallMaterials(),night,params.get('elevationPlants')==='off'?null:await loadElevationLandscape()):null;
+const elevationStats=elevationPreview?buildElevationTerrain(scene,waterfrontMaterials?.tile??paving,paving,landmarkStone,map.shoreline,params.get('wallPhoto')==='off'?null:await loadSeawallMaterials(),night,params.get('elevationPlants')==='off'?null:await loadElevationLandscape(),connectedElevation):null;
 if(!elevationPreview)strip(map.shoreline,z=>promenade(z).west,(z,w)=>w,0,waterfrontMaterials?.tile??paving);
 // OSM inner rings mark non-walkable islands; surface treatment is illustrative.
 const islandMaterial=paving.clone();islandMaterial.color.setHex(0xa2ada8);
@@ -165,7 +166,7 @@ for(let z=-440;z<440;z+=photoWaterfront?waterfrontLayout.bandSpacing:12){
 const beforeRail=new Set(scene.children);
 let photoWaterfrontStats=null;
 if(photoWaterfront){photoWaterfrontStats=buildWaterfrontRail(scene,railingStone,night);instances(bands,waterfrontMaterials.band);}else{instances(rails,metal);instances(walls,railingStone);instances(piers,railingStone);instances(bands,bandMaterial);}
-if(elevationPreview||flowerClose)raiseProps(scene.children.filter(o=>!beforeRail.has(o)),(x,z)=>x>shoreline(z)[0]-2?(flowerClose?flowerDeckHeight(z,kartaWall):railHeight(z)):height(x,z));
+if(elevationPreview||flowerClose)raiseProps(scene.children.filter(o=>!beforeRail.has(o)),(x,z)=>x>shoreline(z)[0]-2?(flowerClose?flowerDeckHeight(z,kartaWall):(connectedElevation?connectedRailHeight(z):railHeight(z))):height(x,z));
 const terraceStats=detailedStreet&&!flowerClose?buildTerraces(scene,paving,northDeckSurface,elevationPreview?height:null):null;
 const deckStats=detailedStreet&&northDeckSurface&&!elevationPreview?await buildNorthDeck(scene,paving,raisedNorthDeck):null;
 let northRailStats=null;if(detailedStreet&&northDeckSurface&&!elevationPreview&&params.get('northRail')!=='off'){const {buildNorthRail}=await import('./northRail.js');northRailStats=await buildNorthRail(scene,night,raisedNorthDeck?northSteps.height-.025:0);}
@@ -245,6 +246,7 @@ document.querySelector('#track-study').onclick=()=>{location.search='?trackStudy
 document.querySelector('#corrected-track').onclick=()=>{location.search='?trackStudy=1&correctedTrack=1'};
 const lb=document.querySelector('#local-blend-study');lb.textContent=capturedBlend?'Blending: on':'Multi-view photographic blend';lb.onclick=()=>{if(!capturedBlend){location.search='?correctedOverlay=1&localOverlap=1&capturedBlend=1';return;}const enabled=!capturedBlend.stats().enabled;capturedBlend.setEnabled(enabled);lb.textContent='Blending: '+(enabled?'on':'off');};document.querySelector('#corrected-overlay').textContent=correctedOverlay?'Return to waterfront':'Corrected photographic street overlay';
 document.querySelector('#corrected-overlay').onclick=()=>{location.search=correctedOverlay?'':'?correctedOverlay=1'};
+document.querySelector('#connected-elevation').textContent=connectedElevation?'Return to original terrain':'Connected raised waterfront';document.querySelector('#connected-elevation').onclick=()=>{location.search=connectedElevation?'?realism=1':'?realism=1&elevation=connected&plaza=1';};
 document.querySelector('#elevation-study').textContent=elevationPreview?'Return to flat waterfront':'Waterfront elevation study';document.querySelector('#elevation-study').onclick=()=>{location.search=elevationPreview?'?realism=1':'?realism=1&elevation=1&plaza=1';};
 document.querySelector('#north-deck').textContent=northDeckClose?'Return to waterfront':'North plaza deck';document.querySelector('#north-deck').onclick=()=>{location.search=northDeckClose?'':'?northDeck=1'};
 document.querySelector('#realism-preview').textContent=realism?'Exit best realism preview':'Best realism preview';document.querySelector('#realism-preview').onclick=()=>{location.search=realism?'':'?realism=1&skylineCapture=1&skylineStereo=1';};
@@ -339,7 +341,7 @@ function frame(now){
  const s=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
  // Preserve walk speed at lower FPS by substepping the navigation integrator.
  if(!reference&&!(capture&&params.get('freeCapture')==='1'))for(let remain=dt;remain>1e-6;remain-=.05){
-  const p=(northDeckClose?((p,y,f,s,dt,r)=>walkNorthDeck(p,y,f,s,dt,r,raisedNorthDeck)):correctedOverlay?walkCaptured:flowerClose?((p,y,f,s,dt,r)=>walkFlower(p,y,f,s,dt,r,kartaWall)):lionClose?walkLion:customsClose?walkCustoms:plaza?((p,y,f,s,dt,r)=>(elevationPreview?walkElevationPlaza:walkPlaza)(p,y,f,s,dt,r,photoPlanters)):walk)(camera.position,camera.rotation.y,f,s,Math.min(remain,.05),keys.has('ShiftLeft'),lionClose?southLion:videoOverlay);
+  const p=(northDeckClose?((p,y,f,s,dt,r)=>walkNorthDeck(p,y,f,s,dt,r,raisedNorthDeck)):correctedOverlay?walkCaptured:flowerClose?((p,y,f,s,dt,r)=>walkFlower(p,y,f,s,dt,r,kartaWall)):lionClose?walkLion:customsClose?walkCustoms:plaza?((p,y,f,s,dt,r)=>(elevationPreview?walkElevationPlaza:walkPlaza)(p,y,f,s,dt,r,photoPlanters,connectedElevation)):walk)(camera.position,camera.rotation.y,f,s,Math.min(remain,.05),keys.has('ShiftLeft'),lionClose?southLion:videoOverlay);
   camera.position.x=p.x;camera.position.z=p.z;if(correctedOverlay)camera.position.y=p.y;else if(northDeckClose)camera.position.y=1.68+northDeckElevation(p.x,p.z,raisedNorthDeck);else if(elevationPreview)camera.position.y=1.68+height(p.x,p.z);
  }
  if(!lionPromise&&params.get('lion')!=='off'&&Math.hypot(camera.position.x+40,camera.position.z-180)<100)ensureLion();
@@ -354,7 +356,7 @@ function frame(now){
  nightLighting?.update(camera);updateShadows(simulationTime);if(composer)composer.render();else renderer.render(scene,camera);
  frames++;elapsed+=realDt;scaleElapsed+=realDt;scaleFrames++;
  if(elapsed>.6||capture){
-  const mode=elevationPreview?'waterfront elevation study':northDeckClose?'north plaza deck':correctedOverlay?'corrected captured street overlay':flowerClose?'lower promenade flower wall':lionClose?'HSBC lion close-up':videoOverlay?'Video stereo with mapped context':customsClose?'Customs House local sidewalk':julySkyline?'July photographic stereo surface':photoSkyline?'photographic skyline proxy':capturedFacade?(denseCapture?'dense facade study':'experimental captured facade'):night?'night study':photoEnabled?'photo-assisted':'mapped massing';
+  const mode=elevationPreview?(connectedElevation?'connected waterfront terrain study':'waterfront elevation study'):northDeckClose?'north plaza deck':correctedOverlay?'corrected captured street overlay':flowerClose?'lower promenade flower wall':lionClose?'HSBC lion close-up':videoOverlay?'Video stereo with mapped context':customsClose?'Customs House local sidewalk':julySkyline?'July photographic stereo surface':photoSkyline?'photographic skyline proxy':capturedFacade?(denseCapture?'dense facade study':'experimental captured facade'):night?'night study':photoEnabled?'photo-assisted':'mapped massing';
   status.textContent=capture?`Walkable ${northDeckClose?122:correctedOverlay?Math.round(capturedPathStats.length):flowerClose?100:lionClose?18:customsClose?(videoOverlay?37:22):bounds.maxZ-bounds.minZ} m · capture mode · ${mode}`:`Walkable ${northDeckClose?122:correctedOverlay?Math.round(capturedPathStats.length):flowerClose?100:lionClose?18:customsClose?(videoOverlay?37:22):bounds.maxZ-bounds.minZ} m · ${Math.round(frames/elapsed)} FPS · ${Math.round(renderScale*100)}% render scale · ${mode}`;
   frames=0;elapsed=0;
  }

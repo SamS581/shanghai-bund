@@ -183,3 +183,21 @@ relief cells, and presented the return control without any external requests.
 Production build passed; `Shanghai-Bund-v076.zip` was CRC checked and the
 extracted HTML byte-matched the tested source. SHA-256 of the delivered ZIP:
 `21f1f54faee0600dd5660c02cf2f54ef55491309f01e645fcda55561e10afa76`.
+
+### Checkpoint 77 — connected raised waterfront hypothesis
+The new optional **Connected raised waterfront** mode joins the northern
+3.4 m relative crest from published research with the southern conservative
+4.1 m stereo-assisted crest estimate (z=156–178 m). Between these anchors the
+grade is interpolated, not surveyed; the middle tier preserves the original
+cross-section proportions. The longitudinal crest grade within the playable
+490 m route is at most 0.53%. Rail, retaining face and eye height share the
+same profile. The prior local elevation and separately measured flower-wall
+modes remain available and unchanged. This is a terrain continuity study;
+it does not establish that the full waterfront has been captured.
+
+The full-route numerical checks passed 9,810 triangle intersections (maximum
+7.64 mm agreement with the modeled floor, excluding exact stair-edge samples),
+2,131 navigation steps over all 490 m, and four staircase traversals.
+The legacy elevation checks also passed; exact tread edges may disagree by
+one riser (15.7 cm). These are implementation consistency checks, not survey
+accuracy.

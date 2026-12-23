@@ -24,3 +24,22 @@ export function waterfrontHeight(x,z,continuous=false){
  return waterfrontWeight(z)*(h[i-1]+(h[i]-h[i-1])*(t-b[i-1])/(b[i]-b[i-1]));
 }
 export function railHeight(z){return 3.4*waterfrontWeight(z);}
+
+// Connected design hypothesis: preserve the northern 3.4 m research anchor
+// and the southern 4.1 m conservative stereo-assisted crest. The remaining
+// grades are interpolated, not surveyed. No changes to the geographic map.
+// Extra approach stations outside the playable bounds join to the old scene.
+export const connectedCrestStations=Object.freeze([[-340,0],[-230,3.4],[-105,3.4],[156.14559321854588,4.1],[177.88603410589653,4.1],[310,3.4],[420,0]].map(Object.freeze));
+export function connectedRailHeight(z){
+ const r=connectedCrestStations;if(z<=r[0][0]||z>=r.at(-1)[0])return 0;
+ let i=1;while(z>r[i][0])i++;
+ const [a,h]=r[i-1],[b,k]=r[i];return h+(k-h)*(z-a)/(b-a);
+}
+export function connectedWaterfrontHeight(x,z,continuous=false){
+ const t=clamp(waterfrontFraction(x,z),0,1);
+ if(x<waterfrontX(0,z)||x>shoreline(z)[0]+.8)return 0;
+ if(!continuous&&isGateRamp(t,z))return 1.2+Math.min(stairCount-1,Math.floor((t-.55)/(.76-.55)*stairCount+1e-9))*stairRise;
+ const b=elevationStudy.breakpoints,h=[0,0,1.2,1.2,3.4,3.4],weight=connectedRailHeight(z)/3.4;
+ let i=1;while(i<b.length-1&&t>b[i])i++;
+ return weight*(h[i-1]+(h[i]-h[i-1])*(t-b[i-1])/(b[i]-b[i-1]));
+}

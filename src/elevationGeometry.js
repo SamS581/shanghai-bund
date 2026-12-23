@@ -1,11 +1,13 @@
 import * as THREE from 'three';
-import {elevationStudy,waterfrontX,waterfrontHeight,railHeight,stairGates,stairCount,stairRise,gateAt} from './waterfrontElevation.js';
+import {elevationStudy,waterfrontX,waterfrontHeight,railHeight,stairGates,stairCount,stairRise,gateAt,connectedRailHeight,connectedWaterfrontHeight,connectedCrestStations} from './waterfrontElevation.js';
 import {shoreline,promenade} from './geography.js';
 import {assetUrl} from './assets.js';
 // A single triangulated surface, shared with the camera-height function.
 // The cross-section boundary stations coincide with the piecewise profile.
-export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,rows,wallMaps=null,night=false,landscapeMaps=null){
- const zSamples=[...new Set([...rows.map(r=>r[0]),...Array.from({length:301},(_,i)=>-450+i*3),...Object.values(elevationStudy).filter(x=>typeof x==='number'&&x<0),...stairGates.flatMap(g=>[g.start,g.end])])].sort((a,b)=>a-b);
+export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,rows,wallMaps=null,night=false,landscapeMaps=null,connected=false){
+ const heightAt=connected?connectedWaterfrontHeight:waterfrontHeight,crestAt=connected?connectedRailHeight:railHeight;
+ const begin=connected?connectedCrestStations[0][0]:elevationStudy.begin,end=connected?connectedCrestStations.at(-1)[0]:elevationStudy.end;
+ const zSamples=[...new Set([...rows.map(r=>r[0]),...Array.from({length:301},(_,i)=>-450+i*3),...Object.values(elevationStudy).filter(x=>typeof x==='number'&&x<0),...stairGates.flatMap(g=>[g.start,g.end]),...(connected?connectedCrestStations.map(r=>r[0]):[])])].sort((a,b)=>a-b);
  const m=material.clone(),w=westMaterial.clone();w.color.setHex(0xc1c0b8);
  function mesh(points,uv,ix,mat,name){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(points,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(ix);g.computeVertexNormals();const o=new THREE.Mesh(g,mat);o.name=name;o.receiveShadow=true;scene.add(o);return o;}
  const b=elevationStudy.breakpoints;
@@ -22,7 +24,7 @@ export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,r
    const z0=zSamples[i],z1=zSamples[i+1];if(k===3&&gateAt((z0+z1)/2))continue;
    const plantedZone=!!landscapeMaps&&k===3&&z0>=elevationStudy.plateauBegin&&z1<=elevationStudy.plateauEnd;const vv=plantedZone?pv:v,uu=plantedZone?pu:uv,ii=plantedZone?pi:ix;const n=vv.length/3;
    if(plantedZone)plantRanges.push([z0,z1]);
-   for(const z of [z0,z1]){const a=waterfrontX(b[k],z),c=waterfrontX(b[k+1],z);vv.push(a,waterfrontHeight(a,z,true),z,c,waterfrontHeight(c,z,true),z);uu.push(a/3,z/3,c/3,z/3);}
+   for(const z of [z0,z1]){const a=waterfrontX(b[k],z),c=waterfrontX(b[k+1],z);vv.push(a,heightAt(a,z,true),z,c,heightAt(c,z,true),z);uu.push(a/3,z/3,c/3,z/3);}
    ii.push(n,n+2,n+1,n+1,n+2,n+3);
   }
   mesh(v,uv,ix,k>=3?m:w,'Elevation section '+k);if(pv.length)mesh(pv,pu,pi,planted,'Elevation section planted slope');
@@ -54,7 +56,7 @@ export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,r
   const geo=new THREE.IcosahedronGeometry(1,2),items=[];
   for(const [za,zb] of plantRanges){
    for(let z=za+.48;z<zb-.25;z+=.82){if(stairGates.some(g=>z>=g.start-.45&&z<=g.end+.45))continue;
-    for(const t of [.60,.70,.744]){const x=waterfrontX(t,z),h=waterfrontHeight(x,z);items.push([x,h+.22,z,.52+.10*Math.sin(z*2),.44,.52]);}
+    for(const t of [.60,.70,.744]){const x=waterfrontX(t,z),h=heightAt(x,z);items.push([x,h+.22,z,.52+.10*Math.sin(z*2),.44,.52]);}
    }
   }
   const o=new THREE.Object3D(),g=new THREE.InstancedMesh(geo,leaf,items.length);items.forEach(([x,y,z,a,b,c],i)=>{o.position.set(x,y,z);o.scale.set(a*.72,b*.72,c*.72);o.rotation.y=i*.87;o.updateMatrix();g.setMatrixAt(i,o.matrix)});g.computeBoundingSphere();g.receiveShadow=true;g.castShadow=true;g.name='Planted terrace shrub cores';scene.add(g);
@@ -83,7 +85,7 @@ export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,r
  for(let k=0;k<profile.length-1;k++){
   const v=[],uv=[],ix=[];
   for(let i=0;i<zSamples.length;i++){
-   const z=zSamples[i],crest=railHeight(z),x=shoreline(z)[0];
+   const z=zSamples[i],crest=crestAt(z),x=shoreline(z)[0];
    const level=j=>j<=1?profile[j][0]:j===2?crest-.12:crest+.015;
    const y0=level(k),y1=level(k+1),v0=(y0+.95)/(crest+.965),v1=(y1+.95)/(crest+.965);
    v.push(x+profile[k][1],y0,z,x+profile[k+1][1],y1,z);
@@ -95,13 +97,13 @@ export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,r
  // Short segmented coping with joints cast into the wall. The gap pattern
  // is estimated from photographic repetition, not individual-asset mapping.
  const capGeo=new THREE.BoxGeometry(1,1,1),capMat=new THREE.MeshStandardMaterial({color:night?0x363638:0x85857b,roughness:.94});
- const span=3.1,segments=Math.ceil((elevationStudy.end-elevationStudy.begin)/span),cap=new THREE.InstancedMesh(capGeo,capMat,segments),dummy=new THREE.Object3D();
+ const span=3.1,segments=Math.ceil((end-begin)/span),cap=new THREE.InstancedMesh(capGeo,capMat,segments),dummy=new THREE.Object3D();
  for(let i=0;i<segments;i++){
-  const z=elevationStudy.begin+(i+.5)*span,za=z-span/2,zb=Math.min(z+span/2,elevationStudy.end),x0=shoreline(za)[0],x1=shoreline(zb)[0],h=railHeight(z);
+  const za=begin+i*span,zb=Math.min(za+span,end),z=(za+zb)/2,x0=shoreline(za)[0],x1=shoreline(zb)[0],h=crestAt(z);
   dummy.position.set((x0+x1)/2+.10,h-.085,z);dummy.rotation.set(0,Math.atan2(x1-x0,zb-za),0);dummy.scale.set(.43,.18,Math.hypot(x1-x0,zb-za)-.018);dummy.updateMatrix();cap.setMatrixAt(i,dummy.matrix);
  }
  cap.name='Seawall coping joints';cap.receiveShadow=true;cap.computeBoundingSphere();scene.add(cap);
- return {bands:b.length-1,stations:zSamples.length,peak:3.4,middle:1.2,riverY:-.95,photographicWall:!!wallMaps,copingSegments:segments,stairGates:stairGates.length,stairTreads:stairGates.length*stairCount,plantedRanges:plantRanges.length};
+ return {bands:b.length-1,stations:zSamples.length,peak:connected?4.1:3.4,middle:1.2,connected,crestStations:connected?connectedCrestStations:null,riverY:-.95,photographicWall:!!wallMaps,copingSegments:segments,stairGates:stairGates.length,stairTreads:stairGates.length*stairCount,plantedRanges:plantRanges.length};
 }
 // Keep generated props attached to the reconstructed surface without changing
 // underlying geographic placements or architecture. Instanced objects are
