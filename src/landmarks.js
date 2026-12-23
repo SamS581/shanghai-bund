@@ -69,7 +69,15 @@ function clockTower(g,x,y,z){
  cylinder(g,x,y+36.3,z,.08,.1,3.7,hand,8);
 }
 function corniceTower(g,x,y,z,w){box(g,x,y,z,w,.7,w,trim);box(g,x,y+.52,z,w-.5,.34,w-.5,darkStone);}
-export function addLandmark(scene,b,stone){
+export function addLandmark(scene,b,stone,night=false){
+ if(night){
+  trim.emissive.setHex(0xe2aa69);trim.emissiveIntensity=.2;
+  recess.emissive.setHex(0x72512a);recess.emissiveIntensity=.38;
+  darkStone.emissive.setHex(0xc18b4c);darkStone.emissiveIntensity=.16;
+  cream.emissive.setHex(0xffd69b);cream.emissiveIntensity=1.1;
+  copper.emissive.setHex(0x184f43);copper.emissiveIntensity=.45;
+ }
+
  const e=frontEdge(b.ring);if(!e)return;
  const g=new THREE.Group();g.position.set(e.x,0,e.z);g.rotation.y=e.angle;scene.add(g);
  const w=e.len,customs=b.id==='178407318',hsbc=b.id==='178407325';

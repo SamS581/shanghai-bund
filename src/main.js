@@ -9,6 +9,7 @@ import {pbrMaterial} from './materials.js';
 import {buildStreet} from './streetscape.js';
 import {createTraffic} from './traffic.js';
 import {referenceViews,applyReference} from './referenceViews.js';
+import {addNightLighting} from './nightLighting.js';
 import {adaptiveScale,reflectionDue} from './quality.js';
 import './style.css';
 
@@ -18,9 +19,10 @@ const reference=referenceViews[referenceName];
 const capture=params.has('capture')||!!reference;
 const quality=params.get('quality')==='high'?'high':capture||params.get('quality')==='low'?'low':'auto';
 const low=quality==='low';
-const overcast=params.get('weather')!=='clear';
+const night=params.get('weather')==='night';
+const overcast=!night&&params.get('weather')!=='clear';
 const scene=new THREE.Scene();
-scene.fog=new THREE.FogExp2(reference?0xb9b9bd:0xb9c9cd,.00042);
+scene.fog=new THREE.FogExp2(night?0x141a2a:reference?0xb9b9bd:0xb9c9cd,night?.00032:.00042);
 const camera=new THREE.PerspectiveCamera(67,innerWidth/innerHeight,.08,3500);
 camera.rotation.order='YXZ'; camera.position.set(shoreline(0)[0]-9,1.68,0);camera.rotation.y=-Math.PI/2;
 const renderer=new THREE.WebGLRenderer({antialias:true});
@@ -31,14 +33,16 @@ renderer.shadowMap.enabled=!low;renderer.shadowMap.type=THREE.PCFShadowMap;rende
 document.querySelector('#view').append(renderer.domElement);
 const sun=new THREE.Vector3(.66,.67,-.25).normalize();
 const sky=new Sky();sky.scale.setScalar(2900);scene.add(sky);
-if(overcast){
+if(night){
+ const [hdr,bg]=await Promise.all([new HDRLoader().loadAsync(import.meta.env.BASE_URL+'sky/shanghai-night.hdr'),new THREE.TextureLoader().loadAsync(import.meta.env.BASE_URL+'sky/night-backdrop.webp')]);hdr.mapping=THREE.EquirectangularReflectionMapping;bg.mapping=THREE.EquirectangularReflectionMapping;bg.colorSpace=THREE.SRGBColorSpace;scene.environment=hdr;scene.environmentIntensity=1;scene.background=bg;sky.visible=false;renderer.toneMappingExposure=1.05;
+}else if(overcast){
  const [hdr,backdrop]=await Promise.all([new HDRLoader().loadAsync(import.meta.env.BASE_URL+'sky/overcast.hdr'),new THREE.TextureLoader().loadAsync(import.meta.env.BASE_URL+'sky/overcast.webp')]);
  hdr.mapping=THREE.EquirectangularReflectionMapping;backdrop.mapping=THREE.EquirectangularReflectionMapping;backdrop.colorSpace=THREE.SRGBColorSpace;
  scene.environment=hdr;scene.environmentIntensity=1.35;scene.background=backdrop;scene.backgroundIntensity=.92;sky.visible=false;
 } else if(reference){sky.visible=false;scene.background=new THREE.Color(0xb9bac0);}
 sky.material.uniforms.rayleigh.value=2;sky.material.uniforms.mieCoefficient.value=.014;sky.material.uniforms.mieDirectionalG.value=.8;sky.material.uniforms.sunPosition.value.copy(sun);
-scene.add(new THREE.HemisphereLight(0xd7e8f5,0x8e7f6b,overcast?.85:1.55));
-const light=new THREE.DirectionalLight(0xffe7c9,2.7);light.position.copy(sun).multiplyScalar(130);if(overcast||reference){light.intensity=overcast?.9:1.3;light.color.setHex(0xe2e4ed);}light.castShadow=true;light.shadow.mapSize.set(quality==='high'?2048:1024,quality==='high'?2048:1024);Object.assign(light.shadow.camera,{left:-75,right:75,top:75,bottom:-75,near:1,far:260});light.shadow.bias=-.0003;scene.add(light,light.target);
+scene.add(new THREE.HemisphereLight(0xd7e8f5,0x8e7f6b,night?.1:overcast?.85:1.55));
+const light=new THREE.DirectionalLight(0xffe7c9,2.7);light.position.copy(sun).multiplyScalar(130);if(night){light.intensity=.025;light.color.setHex(0xb5c9e9);}else if(overcast||reference){light.intensity=overcast?.9:1.3;light.color.setHex(0xe2e4ed);}light.castShadow=true;light.shadow.mapSize.set(quality==='high'?2048:1024,quality==='high'?2048:1024);Object.assign(light.shadow.camera,{left:-75,right:75,top:75,bottom:-75,near:1,far:260});light.shadow.bias=-.0003;scene.add(light,light.target);
 const mat=(color,roughness=.84,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
 const stone=mat(0xb9aa91),sand=mat(0xc8bba7),trim=mat(0xd7c6a9),dark=mat(0x33444e,.45,.2),roof=mat(0x657d73,.55,.15),glass=mat(0x7f9fae,.28,.6),metal=mat(0x46575d,.47,.65),asphalt=mat(0x696f70),ground=mat(0x8a897c);
 const cube=new THREE.BoxGeometry(1,1,1);
@@ -67,16 +71,18 @@ for(let z=-450;z<450;z+=3){
  walls.push([x+.52,-.5,z+1.5,.65,1.2,d+.10,angle]);
 }
 instances(rails,metal);instances(walls,stone);
-const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene);const traffic=createTraffic(scene);
-let photoEnabled=params.has('photo'),photoProjection=null;
+const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene,night);const traffic=createTraffic(scene,night);const nightLighting=night?addNightLighting(scene):null;
+let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
+if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}
+const weatherButton=document.querySelector('#weather');weatherButton.textContent=night?'Switch to daytime':'Switch to night';weatherButton.onclick=()=>{const next=new URLSearchParams(location.search);if(night)next.delete('weather');else{next.set('weather','night');next.delete('photo')}location.search=next.toString();};
 async function loadPhotos(){if(!photoProjection){const {createPhotoProjection}=await import('./photoProjection.js');photoProjection=await createPhotoProjection(cityNodes);}return photoProjection;}
 if(photoEnabled){await loadPhotos();photoButton.textContent='Photo detail: on';}
 photoButton.onclick=async()=>{if(!photoEnabled){photoButton.disabled=true;photoButton.textContent='Loading photos…';try{await loadPhotos();photoEnabled=true;}catch(e){console.error(e);}finally{photoButton.disabled=false;}}else photoEnabled=false;photoButton.textContent=photoEnabled?'Photo detail: on':'Photo detail: off';};
 const n=128,arr=new Uint8Array(n*n*4);for(let j=0;j<n;j++)for(let i=0;i<n;i++){let a=(j*n+i)*4;arr[a]=128+20*Math.sin(i*.31+j*.12);arr[a+1]=128+18*Math.cos(j*.43-i*.18);arr[a+2]=245;arr[a+3]=255;}const normals=new THREE.DataTexture(arr,n,n);normals.wrapS=normals.wrapT=THREE.RepeatWrapping;normals.needsUpdate=true;
-const river=new Water(new THREE.PlaneGeometry(3000,1500),{textureWidth:low?128:quality==='high'?512:256,textureHeight:low?128:quality==='high'?512:256,waterNormals:normals,sunDirection:sun,sunColor:0xffeee0,waterColor:0x495550,distortionScale:2.4,fog:true});river.rotation.x=-Math.PI/2;river.position.set(400,-.95,0);scene.add(river);
+const river=new Water(new THREE.PlaneGeometry(3000,1500),{textureWidth:low?128:quality==='high'?512:256,textureHeight:low?128:quality==='high'?512:256,waterNormals:normals,sunDirection:sun,sunColor:night?0x112037:0xffeee0,waterColor:night?0x0e202e:0x495550,distortionScale:2.4,fog:true});river.rotation.x=-Math.PI/2;river.position.set(400,-.95,0);scene.add(river);
 // Shallow, turbid river: cap mirror contribution and retain diffuse sediment color at grazing angles.
-river.material.fragmentShader=river.material.fragmentShader.replace('vec3 scatter = theta * waterColor;','vec3 scatter = waterColor * (0.72 + 0.28 * theta);').replace('reflectionSample + specularLight * shadowMask, reflectance','reflectionSample * vec3(0.73, 0.79, 0.77) + specularLight * shadowMask, reflectance * 0.62');
+river.material.fragmentShader=river.material.fragmentShader.replace('vec3 scatter = theta * waterColor;','vec3 scatter = waterColor * (0.72 + 0.28 * theta);').replace('reflectionSample + specularLight * shadowMask, reflectance',night?'reflectionSample * vec3(1.09, 1.05, 1.1) + specularLight * shadowMask, reflectance * 0.85':'reflectionSample * vec3(0.73, 0.79, 0.77) + specularLight * shadowMask, reflectance * 0.62');
 river.material.uniforms.size.value=8;river.material.needsUpdate=true;
 // The river reflectance is reused for at most three frames when the view is still.
 const mirrorRender=river.onBeforeRender;
@@ -97,6 +103,14 @@ function updateShadows(time){
   light.position.copy(light.target.position).addScaledVector(sun,130);
   renderer.shadowMap.needsUpdate=true;
  }
+}
+let composer=null;
+if(night&&!low){
+ const [{EffectComposer},{RenderPass},{UnrealBloomPass},{OutputPass}]=await Promise.all([import('three/addons/postprocessing/EffectComposer.js'),import('three/addons/postprocessing/RenderPass.js'),import('three/addons/postprocessing/UnrealBloomPass.js'),import('three/addons/postprocessing/OutputPass.js')]);
+ composer=new EffectComposer(renderer);
+ composer.addPass(new RenderPass(scene,camera));
+ composer.addPass(new UnrealBloomPass(new THREE.Vector2(innerWidth,innerHeight),.52,.42,.9));
+ composer.addPass(new OutputPass());
 }
 const keys=new Set();const canvas=renderer.domElement;
 addEventListener('keydown',e=>{if(['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','ShiftLeft'].includes(e.code)){e.preventDefault();keys.add(e.code)}});
@@ -121,20 +135,20 @@ function frame(now){
  }
  simulationTime+=dt;river.material.uniforms.time.value=simulationTime;traffic.update(simulationTime);
  photoProjection?.update(camera,photoEnabled,referenceName);
- updateShadows(simulationTime);renderer.render(scene,camera);
+ nightLighting?.update(camera);updateShadows(simulationTime);if(composer)composer.render();else renderer.render(scene,camera);
  frames++;elapsed+=realDt;scaleElapsed+=realDt;scaleFrames++;
  if(elapsed>.6||capture){
-  const mode=photoEnabled?'photo-assisted':'mapped massing';
+  const mode=night?'night study':photoEnabled?'photo-assisted':'mapped massing';
   status.textContent=capture?`Walkable 400 m · capture mode · ${mode}`:`Walkable 400 m · ${Math.round(frames/elapsed)} FPS · ${Math.round(renderScale*100)}% render scale · ${mode}`;
   frames=0;elapsed=0;
  }
  if(!capture&&quality==='auto'&&scaleElapsed>2.0){
   const newScale=adaptiveScale(renderScale,maximumScale,scaleFrames/scaleElapsed);
-  if(Math.abs(newScale-renderScale)>.015){renderScale=newScale;renderer.setPixelRatio(renderScale);renderer.setSize(innerWidth,innerHeight);}
+  if(Math.abs(newScale-renderScale)>.015){renderScale=newScale;renderer.setPixelRatio(renderScale);renderer.setSize(innerWidth,innerHeight);composer?.setPixelRatio(renderScale);composer?.setSize(innerWidth,innerHeight);}
   scaleElapsed=0;scaleFrames=0;
  }
  if(!capture)requestAnimationFrame(frame);
 }
 
-addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
 window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale};requestAnimationFrame(frame);

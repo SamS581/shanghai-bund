@@ -50,3 +50,25 @@ test('adaptive quality and reflection policies are bounded',async()=>{
  expect(reflectionDue({framesSince:3,positionDelta:0,angularDelta:0,quality:'low'})).toBe(true);
  expect(reflectionDue({framesSince:0,positionDelta:1,angularDelta:0,quality:'low'})).toBe(true);
 });
+test('night lighting renders both shores without daytime photo contamination',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+ await page.setViewportSize({width:1024,height:576});await page.goto('/?capture=1&weather=night&photo=1');
+ await expect(page.locator('#status')).toContainText('night study',{timeout:65000});
+ expect(await page.evaluate(()=>window.__bund.photoEnabled())).toBe(false);
+ await page.screenshot({path:'test-results/night-pudong.png'});
+ await page.getByRole('button',{name:'Look toward the Bund'}).click();
+ await page.evaluate(()=>window.__bund.step());
+ await page.screenshot({path:'test-results/night-bund.png'});
+ expect(errors).toEqual([]);
+});
+test('full-quality night bloom produces a real WebGL reference render',async({page})=>{
+ test.slow();
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+ await page.setViewportSize({width:960,height:427});await page.goto('/?reference=pudong&weather=night&quality=high');
+ await expect(page.locator('#status')).toContainText('night study',{timeout:90000});
+ await page.screenshot({path:'test-results/night-bloom-pudong.png'});
+ await page.setViewportSize({width:960,height:640});await page.goto('/?reference=bund&weather=night&quality=high');
+ await expect(page.locator('#status')).toContainText('night study',{timeout:90000});
+ await page.screenshot({path:'test-results/night-bloom-bund.png'});
+ expect(errors).toEqual([]);
+});

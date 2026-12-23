@@ -48,3 +48,6 @@ A lightweight photoscanned overcast sky provides image-based environmental light
 
 ## Prototype 0.8 — adaptive rendering and profiling
 [Performance notes and reproducible benchmark](docs/PERFORMANCE.md): reflection reuse, frustum-cullable vegetation batches, adaptive scaling and local shadow-update pacing. Short low-quality software-renderer frame samples improved from 63.4 ms median to 34.6 ms; this is not a hardware FPS claim. The runtime HUD measures actual elapsed time, not simulation time.
+
+## Prototype 0.9 — night study
+Select **Switch to night** or `?weather=night` for an interactive evening waterfront: location-captured night HDR environment lighting, sky color derived from the real HDR, illuminated building windows and iconic colored tower accents, warm promenade lamps, and reflected lights on moving water. Auto/high quality supports bloom; low keeps a simpler emission-only path. Night lighting is an authored approximation and the daytime photo projection is disabled at night to avoid combining mismatched lighting conditions.

@@ -23,6 +23,32 @@ function facadeTexture(modern=false){
   }
   const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=8;return t;
 }
+function nightWindows(modern=false){
+ const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');
+ g.fillStyle=modern?'#19212b':'#493c27';g.fillRect(0,0,256,256);
+ if(modern){
+  for(let i=0;i<4;i++)for(let j=0;j<3;j++){
+   const v=rand()>.27;g.fillStyle=v?['#e4c995','#a2b6d0','#589dc7'][Math.floor(rand()*3)]:'#171d27';
+   g.fillRect(i*64+8,j*84+10,43,52);
+  }
+ }else{
+  g.fillStyle='#af9762';g.fillRect(76,34,104,177);
+  g.fillStyle='#20170b';g.fillRect(126,34,6,177);g.fillRect(76,120,104,6);
+ }
+ const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.colorSpace=THREE.SRGBColorSpace;return t;
+}
+function applyNightWindows(m,modern){
+ m.emissive.setHex(0xffffff);m.emissiveMap=nightWindows(modern);m.emissiveIntensity=modern?.62:.65;
+ m.onBeforeCompile=shader=>{
+  // Repeat window geometry, not occupancy: vary individual floor/bay illumination.
+  shader.fragmentShader=shader.fragmentShader.replace('#include <emissivemap_fragment>',`#include <emissivemap_fragment>
+   #ifdef USE_EMISSIVEMAP
+   vec2 cell=floor(vEmissiveMapUv);float occupancy=fract(sin(dot(cell,vec2(12.9898,78.233)))*43758.5453);
+   totalEmissiveRadiance*=mix(0.28,0.88,smoothstep(0.2,0.55,occupancy));
+   #endif`);
+ };
+ m.customProgramCacheKey=()=>modern?'night-modern-v1':'night-historic-v1';
+}
 function polygonMesh(ring,h,wall,roof){
   const positions=[],uv=[],indices=[];
   for(let i=0;i<ring.length;i++){
@@ -46,19 +72,22 @@ function loft(scene,x,z,sections,mat,sides=48){
   sections.forEach(([y,r,rotation],j)=>{for(let i=0;i<=sides;i++){let a=i/sides*Math.PI*2+rotation;pts.push(x+Math.cos(a)*r,y,z+Math.sin(a)*r);uv.push(i/sides*24,y/4)}if(j)for(let i=0;i<sides;i++){let k=(j-1)*(sides+1)+i;ind.push(k,k+1,k+sides+2,k,k+sides+2,k+sides+1)}});
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);geo.computeVertexNormals();const o=new THREE.Mesh(geo,mat);scene.add(o);
 }
-export function buildCity(scene,landmarkStone){
+export function buildCity(scene,landmarkStone,night=false){
   const historic=material(0xffffff),modern=material(0xc4d2dc,.48,.12),roof=material(0x8a8c82),bronze=material(0x91a59d,.5,.2),stone=material(0xbbad98),dark=material(0x4e666f,.45,.38);
   historic.map=facadeTexture();modern.map=facadeTexture(true);historic.side=modern.side=THREE.DoubleSide;
+  const neonBlue=new THREE.MeshStandardMaterial({color:0x157ccb,emissive:0x37acff,emissiveIntensity:3.4,roughness:.35});
+  const neonWarm=new THREE.MeshStandardMaterial({color:0xd1a766,emissive:0xffbc63,emissiveIntensity:2.8,roughness:.55});
+  if(night){applyNightWindows(historic,false);applyNightWindows(modern,true);historic.color.setHex(0x9c8a74);modern.color.setHex(0x7e92ab);landmarkStone.emissive.setHex(0x9b7041);landmarkStone.emissiveIntensity=.22;stone.emissive.setHex(0xa87d4c);stone.emissiveIntensity=.23;}
   const batches=new Map();
   function queue(g){g.updateMatrixWorld(true);g.traverse(o=>{if(!o.isMesh)return;const geom=o.geometry.clone().applyMatrix4(o.matrixWorld);const non=geom.index?geom.toNonIndexed():geom;const list=batches.get(o.material)||[];list.push(non);batches.set(o.material,list);});}
-  const eastLow=historic.clone(),eastRoof=roof.clone();
+  const eastLow=historic.clone(),eastRoof=roof.clone();if(night)applyNightWindows(eastLow,false);
   const special=new Set(['10691100','165792123','376075961','40778038']);
   for(const b of map.west){
     // Untagged structure crosses the promenade and obscures the verified camera photograph.
     // Retain its source footprint in the database; omit above-grade mass until its elevation is resolved.
     if(b.id==='160033736')continue;
     const h=resolvedHeight(b).height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
-    if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone);if(landmark){queue(landmark);landmark.removeFromParent()}}
+    if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone,night);if(landmark){queue(landmark);landmark.removeFromParent()}}
   }
   for(const b of map.east){
     if(!special.has(b.id)){
@@ -83,24 +112,30 @@ export function buildCity(scene,landmarkStone){
     if(b.id==='165792123'){
       const sections=Array.from({length:100},(_,i)=>{const t=i/99;return [632*t,54*(1-.43*t),t*2.1]});
       // Rounded triangular envelope, sampled into a smooth continuously twisting shell.
-      loft(scene,x,z,sections,modern,9);cyl(scene,x,631,z,27,29,2,dark,9);
+      const shanghaiMaterial=modern.clone();
+      if(night){shanghaiMaterial.color.setHex(0x506c91);shanghaiMaterial.emissive.setHex(0x4f8fca);shanghaiMaterial.emissiveIntensity=.6;applyNightWindows(shanghaiMaterial,true);shanghaiMaterial.emissive.setHex(0x8acbff);shanghaiMaterial.emissiveIntensity=.48;}
+      loft(scene,x,z,sections,shanghaiMaterial,36);cyl(scene,x,631,z,27,29,2,dark,24);
+      if(night){const ps=sections.map(([y,r,rot])=>new THREE.Vector3(x+Math.cos(rot+Math.PI*2/3)*r*1.025,y,z+Math.sin(rot+Math.PI*2/3)*r*1.025));const curve=new THREE.CatmullRomCurve3(ps);scene.add(new THREE.Mesh(new THREE.TubeGeometry(curve,100,1.6,6,false),neonBlue));const ring=new THREE.Mesh(new THREE.TorusGeometry(27,1.25,8,48),neonBlue);ring.rotation.x=Math.PI/2;ring.position.set(x,628,z);scene.add(ring);}
+
     }else if(b.id==='10691100'){
       // Two tapered piers and a bridge leave the distinctive trapezoidal aperture open.
       const shape=new THREE.Shape();shape.moveTo(-32,0);shape.lineTo(32,0);shape.lineTo(29,380);shape.lineTo(21,492);shape.lineTo(-21,492);shape.lineTo(-29,380);shape.closePath();
       const hole=new THREE.Path();hole.moveTo(-18,438);hole.lineTo(18,438);hole.lineTo(15,475);hole.lineTo(-15,475);hole.closePath();shape.holes.push(hole);
       const geo=new THREE.ExtrudeGeometry(shape,{depth:44,bevelEnabled:false});
       // Face the waterfront, with the aperture visible from a west/northwest viewpoint.
-      const o=new THREE.Mesh(geo,dark);o.rotation.y=-Math.PI/2+.16;o.position.set(x+22,0,z);scene.add(o);
+      const swfcMaterial=dark.clone();if(night){swfcMaterial.emissive.setHex(0x205280);swfcMaterial.emissiveIntensity=.37;}const o=new THREE.Mesh(geo,swfcMaterial);o.rotation.y=-Math.PI/2+.16;o.position.set(x+22,0,z);scene.add(o);
+      if(night){const outline=new THREE.Group();outline.rotation.y=o.rotation.y;outline.position.copy(o.position);scene.add(outline);const corners=[[-18,438],[18,438],[15,475],[-15,475],[-18,438]];for(let i=1;i<corners.length;i++){const a=corners[i-1],b=corners[i],mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],len=Math.hypot(b[0]-a[0],b[1]-a[1]),edge=new THREE.Mesh(new THREE.BoxGeometry(len,1.15,1.15),neonBlue);edge.position.set(mid[0],mid[1],44.4);edge.rotation.z=Math.atan2(b[1]-a[1],b[0]-a[0]);outline.add(edge);const opposite=edge.clone();opposite.position.z=-.4;outline.add(opposite);}}
+
     }else if(b.id==='376075961'){
-      for(let i=0;i<12;i++){const y=i*29,r=36*(1-i*.057);cyl(scene,x,y+14.5,z,r*.89,r,29,modern,8);cyl(scene,x,y+27,z,r*.98,r*.98,2,stone,8)}
+      for(let i=0;i<12;i++){const y=i*29,r=36*(1-i*.057);cyl(scene,x,y+14.5,z,r*.89,r,29,modern,8);cyl(scene,x,y+27,z,r*.98,r*.98,2,night?neonWarm:stone,8)}
       for(let i=0;i<5;i++)cyl(scene,x,348+i*11,z,15-i*2.6,17-i*2.6,11,dark,8);
       cyl(scene,x,411.5,z,.6,2,18,dark,16);
     }else{
-      const pink=material(0x984f65,.32,.16);cyl(scene,x,190,z,5,9,380,stone);
-      for(let i=0;i<3;i++){const a=i*Math.PI*2/3;cyl(scene,x+Math.cos(a)*7,185,z+Math.sin(a)*7,3,3.4,370,stone);}
+      const pink=material(0x984f65,.32,.16);if(night){pink.color.setHex(0xbd163e);pink.emissive.setHex(0xff183e);pink.emissiveIntensity=1.2;}const core=stone.clone();if(night){core.emissive.setHex(0xe02037);core.emissiveIntensity=.48;}cyl(scene,x,190,z,5,9,380,core);
+      for(let i=0;i<3;i++){const a=i*Math.PI*2/3;cyl(scene,x+Math.cos(a)*7,185,z+Math.sin(a)*7,3,3.4,370,core);}
       for(let y=125;y<242;y+=15){const o=new THREE.Mesh(new THREE.TorusGeometry(9,.6,5,24),dark);o.rotation.x=Math.PI/2;o.position.set(x,y,z);scene.add(o);}
       for(let y of [83,95,107,251,263,275]){const rad=y>200?22:23;const o=new THREE.Mesh(new THREE.TorusGeometry(rad,.45,6,40),dark);o.rotation.x=Math.PI/2;o.position.set(x,y,z);scene.add(o);}for(const [y,r] of [[95,25],[263,23],[350,7]])sphere(scene,x,y,z,r,pink);
-      cyl(scene,x,424,z,.7,2,88,dark);for(let i=0;i<3;i++){const a=i*2*Math.PI/3;const beam=new THREE.Mesh(new THREE.CylinderGeometry(5,5,110,12),stone);const p1=new THREE.Vector3(x+Math.cos(a)*37,0,z+Math.sin(a)*37),p2=new THREE.Vector3(x+Math.cos(a)*7,105,z+Math.sin(a)*7);beam.position.copy(p1).add(p2).multiplyScalar(.5);beam.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),p2.sub(p1).normalize());scene.add(beam)}
+      cyl(scene,x,424,z,.7,2,88,night?pink:dark);for(let i=0;i<3;i++){const a=i*2*Math.PI/3;const beam=new THREE.Mesh(new THREE.CylinderGeometry(5,5,110,12),stone);const p1=new THREE.Vector3(x+Math.cos(a)*37,0,z+Math.sin(a)*37),p2=new THREE.Vector3(x+Math.cos(a)*7,105,z+Math.sin(a)*7);beam.position.copy(p1).add(p2).multiplyScalar(.5);beam.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),p2.sub(p1).normalize());scene.add(beam)}
     }
   }
   for(const [mat,geometries] of batches){const merged=mergeGeometries(geometries,false);if(!merged)throw new Error('City geometry batch failed');scene.add(new THREE.Mesh(merged,mat));for(const g of geometries)g.dispose();}

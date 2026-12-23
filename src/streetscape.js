@@ -17,8 +17,9 @@ function batch(scene,geo,items,material,shadow=false,partition=true){
  items.forEach(([x,y,z,sx,sy,sz,a=0,rx=0,rz=0],i)=>{o.position.set(x,y,z);o.scale.set(sx,sy,sz);o.rotation.set(rx,a,rz);o.updateMatrix();mesh.setMatrixAt(i,o.matrix)});
  mesh.computeBoundingSphere();mesh.castShadow=shadow;mesh.receiveShadow=true;scene.add(mesh);return mesh;
 }
-export async function buildStreet(scene){
+export async function buildStreet(scene,night=false){
  const stone=mat(0xb7b8b5),metal=mat(0x3e484a,.55,.55),bark=mat(0xb5b1a8),lamp=mat(0xe0ddc9,.35),mark=mat(0xe5e3d8);
+ if(night){lamp.emissive.setHex(0xffd58b);lamp.emissiveIntensity=3;}
  const loader=new THREE.TextureLoader();
  const [leafTexture,barkTexture]=await Promise.all(['tree_leaf_card.webp','tree_bark.webp'].map(p=>loader.loadAsync(import.meta.env.BASE_URL+'materials/'+p)));
  for(const t of [leafTexture,barkTexture])t.colorSpace=THREE.SRGBColorSpace;
