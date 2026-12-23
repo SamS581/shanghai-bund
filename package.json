@@ -1,12 +1,13 @@
 {
   "name": "shanghai-bund",
   "version": "1.0.0",
-  "description": "A photorealistic, first-person browser experience along an initial 300–500 m section of the Bund, with recognizable historic facades and geographically accurate views across the Huangpu River to Pudong.",
+  "description": "A photorealistic, first-person browser experience along an initial 300\u2013500 m section of the Bund, with recognizable historic facades and geographically accurate views across the Huangpu River to Pudong.",
   "scripts": {
     "test": "playwright test",
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
-    "portable": "node scripts/build_portable.mjs"
+    "portable": "node scripts/build_portable.mjs",
+    "preview:portable": "node scripts/build_portable.mjs --preview"
   },
   "repository": {
     "type": "git",

@@ -3,17 +3,31 @@
 import {build} from 'esbuild';
 import {readFile,readdir,mkdir,writeFile} from 'node:fs/promises';
 import path from 'node:path';
-const cwd=process.cwd();
-const result=await build({entryPoints:['src/main.js'],bundle:true,write:false,format:'esm',target:'es2022',minify:true,platform:'browser',loader:{'.css':'empty','.json':'json'},define:{'import.meta.env.BASE_URL':'"./"'}});
+const cwd=process.cwd(),preview=process.argv.includes('--preview');
+const result=await build({entryPoints:['src/main.js'],bundle:true,write:false,format:'esm',target:'es2022',minify:true,platform:'browser',loader:{'.css':'empty','.json':'json'},define:{'import.meta.env.BASE_URL':'"./"'},plugins:preview?[{name:'compact-preview',setup(build){build.onLoad({filter:/[\\/]src[\\/]main\.js$/},async args=>{
+ let source=await readFile(args.path,'utf8');
+ // Exclude only independent technical diagnostics; keep all main scene
+ // geometry, landmarks, deck, photographic skyline and lion close-ups.
+ source=source.replace(/else if\(params\.get\('neuralStudy'\).*?else\{/s,'else{');
+ for(const [active,expr] of [['capturedFacade',/const capturedFacade=[^;]+;/],['denseCapture',/const denseCapture=[^;]+;/],['correctedOverlay',/const correctedOverlay=[^;]+;/],['videoOverlay',/const videoOverlay=[^;]+;/]])source=source.replace(expr,'const '+active+'=false;');
+ source=source.replace(/if\(correctedOverlay\)\{const \{buildCorrectedStreetGeometry\}.*?\}/s,'');
+ source=source.replace(/if\(videoOverlay\)\{const \{buildVideoWalkGeometry,videoWalkData\}.*?\}\}/s,'');
+ source=source.replace(/if\(capturedFacade\)\{const \{buildCapturedFacade\}.*?;\}/s,'');
+ // Prevent mode links from opening omitted data in the compact artifact.
+ source=source.replace("const referenceName=params.get('reference');","document.querySelector('#studies').hidden=true;const referenceName=params.get('reference');");
+ source=source.replace("location.search='?lionStudy=1'","location.search='?lionClose=1'");
+ return {contents:source,loader:'js',resolveDir:path.dirname(args.path)};
+ });}}]:[]});
 const js=result.outputFiles[0].text.replace(/<\/script/gi,'<\\/script');
 const mime={'.webp':'image/webp','.hdr':'application/octet-stream','.glb':'model/gltf-binary','.gz':'application/octet-stream'};
 async function walk(dir){
  const files=[];for(const item of await readdir(dir,{withFileTypes:true})){const p=path.join(dir,item.name);if(item.isDirectory())files.push(...await walk(p));else if(mime[path.extname(p)])files.push(p)}return files;
 }
 const assets={};
-for(const p of await walk('public'))assets[path.relative('public',p).replaceAll(path.sep,'/')]=`data:${mime[path.extname(p)]};base64,${(await readFile(p)).toString('base64')}`;
+for(const p of await walk('public')){const key=path.relative('public',p).replaceAll(path.sep,'/');if(preview&&(/^(video|neural)\//.test(key)))continue;assets[key]=`data:${mime[path.extname(p)]};base64,${(await readFile(p)).toString('base64')}`;}
 const css=await readFile('src/style.css','utf8');let html=await readFile('index.html','utf8');
 // Callback replacements preserve literal dollar-token sequences in minified JS.
 html=html.replace('</head>',()=>`<style>${css}</style></head>`).replace('<script type="module" src="/src/main.js"></script>',()=>`<script>window.__bundAssets=${JSON.stringify(assets)};</script><script type="module">${js}</script>`);
-await mkdir('dist',{recursive:true});await writeFile('dist/shanghai-bund-portable.html',html);
-console.log('Portable preview created:',path.join(cwd,'dist/shanghai-bund-portable.html'),Buffer.byteLength(html),'bytes');
+if(preview){html=html.replace('Waterfront study ·','Compact waterfront preview ·');html=html.replace('<button id="lion-study">HSBC bronze lions study</button>','').replace('<button id="north-deck">North plaza deck</button>','<button id="north-deck">North plaza deck</button><button id="lion-study">HSBC bronze lions close-up</button>');}
+const file=preview?'dist/shanghai-bund-preview.html':'dist/shanghai-bund-portable.html';await mkdir('dist',{recursive:true});await writeFile(file,html);
+console.log('Portable preview created:',path.join(cwd,file),Buffer.byteLength(html),'bytes');
