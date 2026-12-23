@@ -19,7 +19,7 @@ import {makeWaveNormalData} from './waterNormals.js';
 import './style.css';
 
 const params=new URLSearchParams(location.search);
-if(params.get('panoramaStudy')==='1'){await import('./panoramaStudy.js');}else if(params.get('neuralStudy')==='1'){await import('./neuralRowStudy.js');}else if(params.get('videoWalkStudy')==='1'){await import('./videoWalkStudy.js');}else if(params.get('lionStudy')==='1'){await import('./lionStudy.js');}else{
+if(params.get('panoramaStudy')==='1'){await import('./panoramaStudy.js');}else if(params.get('neuralStudy')==='1'){await import('./neuralRowStudy.js');}else if(params.get('videoWalkStudy')==='1'){await import('./videoWalkStudy.js');}else if(params.get('lionStudy')==='1'){await import('./lionStudy.js');}else if(params.get('trackStudy')==='1'){await import('./connectedTrackStudy.js');}else{
 
 const referenceName=params.get('reference');
 const reference=referenceViews[referenceName];
@@ -178,7 +178,8 @@ const skylineButton=document.querySelector('#skyline-capture');skylineButton.tex
 const neuralReliefButton=document.querySelector('#neural-relief');neuralReliefButton.textContent=params.get('neuralRelief')==='1'?'Original facade relief':'Neural facade relief';neuralReliefButton.onclick=()=>{const next=new URLSearchParams(location.search);if(params.get('neuralRelief')==='1')next.delete('neuralRelief');else{next.set('neuralRelief','1');next.set('plaza','1');next.delete('weather');}location.search=next.toString();};
 document.querySelector('#neural-row').onclick=()=>{location.search='?neuralStudy=1'};
 document.querySelector('#panorama-study').onclick=()=>{location.search='?panoramaStudy=1'};
-document.querySelector('#lion-study').onclick=()=>{location.search='?lionStudy=1'};
+document.querySelector('#track-study').onclick=()=>{location.search='?trackStudy=1'};
+ document.querySelector('#lion-study').onclick=()=>{location.search='?lionStudy=1'};
  document.querySelector('#video-walk').onclick=()=>{location.search='?videoWalkStudy=1&videoCombined=1'};
 const videoContextButton=document.querySelector('#video-context');videoContextButton.textContent=videoOverlay?'Disable captured video surfaces':'Experimental video geometry in mapped street';videoContextButton.onclick=()=>{const q=new URLSearchParams(location.search);if(videoOverlay)q.delete('videoWalkOverlay');else{q.delete('lionClose');q.set('customsClose','1');q.set('videoWalkOverlay','1');q.delete('weather');q.delete('photo');}location.search=q.toString();};
 const customsButton=document.querySelector('#customs-close');customsButton.textContent=customsClose?'Return to waterfront':'Customs House close-up';customsButton.onclick=()=>{const next=new URLSearchParams(location.search);if(customsClose){next.delete('customsClose');next.delete('videoWalkOverlay');}else{next.delete('lionClose');next.set('customsClose','1');next.delete('weather');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
