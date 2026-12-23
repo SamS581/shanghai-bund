@@ -26,7 +26,7 @@ A browser-playable, lifelike 3D environment along the actual Bund, with a contin
 - Daylight Customs House now uses actual clock images on circular 5.4 m faces, and the HSBC octagonal drum and dome use real 2022 source materials and a contemporary documented total height. Both remain partially authored geometry.
 
 ## Primary realism blockers
-1. **Continuous source coverage:** adjacent, overlapping high-resolution capture from the pedestrian promenade, in both directions, is not yet available. Street-side video omits much of the walk's near-field view. Single-view depth and sparse internet photographs cannot recover hidden surfaces.
+1. **Continuous source coverage:** checkpoint 93 discovered a November 2026 360° camera network covering the complete target longitude/latitude interval. Original-resolution acquisition is in progress; visibility, cross-sequence registration, moving-object removal and dense surface coverage remain unvalidated.
 2. **True multi-view surface representation:** the current calibrated mesh fragments have incomplete occlusion coverage and visible registration conflicts. Simple surfel fusion was tested and rejected for visual quality; depth-checked color blending improves coverage locally but cannot resolve absent geometry.
 3. **Geometry validation:** current absolute alignment uses approximate map control, not a survey. Holdout reprojection and distance agreement within the same video measure calibration consistency, not true independent geographic accuracy.
 4. **Runtime:** the compact browser build is practical offline, but a future continuous detailed captured scene will require tiled asset streaming/LOD. A high-quality multi-view radiance-field or Gaussian-splat training pipeline is more practical on a GPU than the current CPU-only development environment.
@@ -483,3 +483,37 @@ offline views and six pre-fill comparison views passed. This replaces many
 torn independent ground triangles with one observed world-plane texture,
 while remaining foreground people/rail disocclusions are obvious.
 The new build ZIP passed CRC and byte-for-byte HTML extraction checks.
+
+
+### Checkpoint 93 — official original-resolution promenade catalog
+A dedicated read-only Mapillary application token authorized by the project
+owner successfully retrieved image `1888609395834269` as a **decoded
+7680 × 3840 JPEG**, not the earlier 2048 × 1024 export. The official
+image resource also returned the computed rotation/GPS and actual mesh
+(47,464 bytes) and zlib SfM cluster (806,004 bytes); the decoded cluster
+contains 49 shots and 19,644 sparse points. This is a provider reconstruction,
+not our own dense mesh or a verified full surface. Its redistribution license
+is separate from the image license, so provider mesh/cluster binaries remain
+outside the repository and playable build.
+
+The documented public image-search endpoint returned 331 spherical image
+records across eight temporally and spatially adjacent Nov 20, 2026 sequences,
+all reporting 7680 × 3840. Their computed camera path lengths sum to 989 m,
+171 centers lie in the target -200 to +290 m latitude band, and 199 are selected
+including a buffer. At 1 m longitudinal samples, the farthest nearest camera
+is 2.054 m away longitudinally. This demonstrates capture **center**
+coverage, not full surface visibility, verified ground height or successful
+dense reconstruction. The first full-resolution JPEG was decoded and verified;
+the remaining images are being acquired in a resumable cache.
+See `data/reconstruction/mapillary-api-route.json` and
+`scripts/acquire_mapillary_route.py`. The catalog contains public image IDs
+and coordinates, not tokens, secrets, signed URLs or private owner media.
+
+Source: [Mapillary official API fields](https://mapillary.github.io/mapillary-python-sdk/docs/mapillary.config.api/mapillary.config.api.entities/),
+[image license](https://help.mapillary.com/hc/en-us/articles/115001770409-CC-BY-SA-license-for-open-data),
+[first verified panorama](https://www.mapillary.com/app/?pKey=1888609395834269)
+by andreymaznyak, CC BY-SA 4.0. Confirm individual attributions before
+distributing derivative imagery. Original-resolution frames and provider
+mesh/cluster data are not included in this commit. Next: integrate confirmed
+camera geometry, remove dynamic people from static surfaces, and compare
+held-out novel views. The current playable build is unchanged.
