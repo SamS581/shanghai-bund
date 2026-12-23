@@ -274,3 +274,33 @@ points. Source images are preserved in an attributed source archive in
 addition to the reproducible manifest and scripts; raw photos are not
 embedded in the compact playable build. The relevant image license is
 https://creativecommons.org/licenses/by-sa/4.0/.
+
+### Checkpoint 82 — owner's December 2025 source collection and skyline stereo
+All 75 originals (74 HEIC photographs and one 7.13 s MOV) were downloaded
+and byte-count checked. All photographs contain GPS and compass direction.
+The images use the iPhone 16 Pro main and ultrawide lenses and nine
+lens/equivalent-focal-length/orientation combinations (14, 16, 18, 20, 23,
+24 mm equivalent); the preparation code preserves separate intrinsics
+rather than treating all images as identical. The sensitive original media
+and complete EXIF inventory are not committed.
+
+Five owner-authorized sunny skyline views span ~429 m by their GPS positions.
+Manually marked tower tips and Pearl shaft axis jointly calibrated rotation,
+focal length and radial term using a 35 mm equivalent focal prior. The
+sphere vertical coordinates, not used in that fit, differed by roughly
+10–28 pixels at an 800-pixel image width, so initial camera fits are
+approximate. Reciprocal static feature matching across the five images,
+known-pose triangulation and robust orientation-only bundle adjustment
+yielded 40 tracks observed in at least three frames with maximum
+reprojection errors under five pixels (median maximum 1.275 px).
+Orientation adjustments were 0.34–0.84°. For small manually associated
+clusters, median horizontal distance to the map tower axis/center was
+7.9 m (Pearl, four tracks), 23.8 m (SWFC, four), 18.3 m (Shanghai Tower,
+two). These are not errors against surveyed image feature positions.
+They show geographically meaningful skyline depth and establish a stronger
+multi-view basis for subsequent appearance rendering.
+
+An additional group-aware SfM pipeline is prepared for 69 relevant
+land-side images (484 candidate pairs); exact registration results will
+be reported only when the run finishes. The full 490 m scene is still
+not photorealistic.
