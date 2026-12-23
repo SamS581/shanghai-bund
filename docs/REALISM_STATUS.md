@@ -759,3 +759,19 @@ All-static MAE improved 0.14384 → 0.13292 (7.6%), with alpha coverage
 67.2% → 71.7%. This is additional independently measured progress;
 large gray regions and missing near foreground remain. No ongoing GPU
 process remains on the owner's laptop.
+
+### Checkpoint 104 — real browser Gaussian renderer
+Packed the exact learned parameters (prior 36k and refined 58k) into
+losslessly compressed chunks. The offline WebGL renderer projects each
+anisotropic covariance into a screen-space ellipse, applies first-order
+directional RGB and depth-sorted alpha compositing. Six heldout browser
+renders (both models at all three poses) agreed with the training renderer
+to within 0.00567 mean absolute normalized RGB; three additional lateral
+and eye-height visual probes rendered without errors or external network
+requests. These are full 3D parameters, not a sequence of still frames.
+No heldout photo is embedded. The strip is bounded to 35 m; the western
+sector excludes incomplete ground/sky and the east-facing city. Gray is
+deliberate unsupported coverage. The previous coherent and 490 m mapped
+walk remain available. The next priority is training complementary
+sectors and integrating static near-field geometry with the learned
+radiance model; only then should the pilot be expanded in length.

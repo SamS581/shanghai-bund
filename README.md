@@ -247,3 +247,12 @@ Six licensed 2022 photographs were evaluated; three forward-facing views registe
 
 ## v0.68 — daylight architecture detail
 The daytime Customs House uses separate rectified actual 2022 dial photos on 5.4 m circular 3D clock faces, plus distinct shaft-face materials from the same source. Unobserved sides reuse the better-covered surface. The HSBC dome now has a modeled octagonal drum with photographed masonry and window surfaces, fine rib relief and a finial at 54.86 m, following the contemporary 1925 Architects' Journal height of 180 feet. Remaining widths and ornaments are estimates. Older daytime geometry remains available via `dayLandmark2022=off`. The clock belfry now includes modeled dark openings and bronze upper masonry; two proxy masses were recessed to avoid covering the real facade photograph. The Gutzlaff materials were cropped more conservatively to exclude the previous sky/foreground contamination, and the southern clipped hedges gained small irregular 3D foliage tufts.
+
+**2026 optimized Gaussian sector:** a narrow 35 m experimental walking
+strip, with a western-facing sector of actual view-dependent trained 3D
+Gaussians. Toggle the previous 36k model and refined 58k model, inspect
+three withheld camera locations, or switch to walking eye height and
+translate freely within the bounded strip. Gray denotes missing coverage;
+the east-facing skyline/ground are not reconstructed in this experiment.
+Return to the coherent pilot or the main mapped experience for those
+regions. See the held-out validation in docs/REALISM_STATUS.md.

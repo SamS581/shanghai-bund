@@ -1,0 +1,83 @@
+{
+  "counts": {
+    "counts": [
+      36000,
+      58000
+    ],
+    "trainIds": [
+      "2295010288081784",
+      "1697557095096989",
+      "1864484418230663",
+      "1722904476022279",
+      "1465867939032468",
+      "3338907653165090",
+      "1884260326083547",
+      "4139087819565093",
+      "1165506732644108",
+      "1867284851090037"
+    ]
+  },
+  "size": 512,
+  "records": [
+    {
+      "i": 0,
+      "model": "initial",
+      "file": "test-results/mapillary-gaussian/held-1453959873564265-initial.png"
+    },
+    {
+      "i": 0,
+      "model": "optimized",
+      "file": "test-results/mapillary-gaussian/held-1453959873564265-optimized.png"
+    },
+    {
+      "i": 1,
+      "model": "initial",
+      "file": "test-results/mapillary-gaussian/held-1875548183573593-initial.png"
+    },
+    {
+      "i": 1,
+      "model": "optimized",
+      "file": "test-results/mapillary-gaussian/held-1875548183573593-optimized.png"
+    },
+    {
+      "i": 2,
+      "model": "initial",
+      "file": "test-results/mapillary-gaussian/held-1777575847706792-initial.png"
+    },
+    {
+      "i": 2,
+      "model": "optimized",
+      "file": "test-results/mapillary-gaussian/held-1777575847706792-optimized.png"
+    }
+  ],
+  "translated": 3,
+  "errors": [],
+  "externalRequests": [],
+  "limits": "All holdout photos absent from browser bundle. Low-height/lateral views are visual probes, not ground truth. Browser renders actual fitted Gaussian parameters.",
+  "renderParity": [
+    {
+      "file": "held-1453959873564265-initial.png",
+      "meanRGBErrorVsTrainingRenderer": 0.00498701606700623
+    },
+    {
+      "file": "held-1453959873564265-optimized.png",
+      "meanRGBErrorVsTrainingRenderer": 0.004925387513403799
+    },
+    {
+      "file": "held-1777575847706792-initial.png",
+      "meanRGBErrorVsTrainingRenderer": 0.005664955089294833
+    },
+    {
+      "file": "held-1777575847706792-optimized.png",
+      "meanRGBErrorVsTrainingRenderer": 0.005651820563023387
+    },
+    {
+      "file": "held-1875548183573593-initial.png",
+      "meanRGBErrorVsTrainingRenderer": 0.005113035713145936
+    },
+    {
+      "file": "held-1875548183573593-optimized.png",
+      "meanRGBErrorVsTrainingRenderer": 0.00512083464977788
+    }
+  ]
+}

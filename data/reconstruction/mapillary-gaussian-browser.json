@@ -1,0 +1,43 @@
+{
+  "source": "Mapillary / andreymaznyak, CC BY-SA 4.0, trained image-derived radiance parameters",
+  "models": [
+    {
+      "model": "initial",
+      "count": 36000,
+      "bytes": 3369179,
+      "parts": [
+        "initial-part-00.gz",
+        "initial-part-01.gz",
+        "initial-part-02.gz",
+        "initial-part-03.gz",
+        "initial-part-04.gz",
+        "initial-part-05.gz",
+        "initial-part-06.gz"
+      ]
+    },
+    {
+      "model": "optimized",
+      "count": 58000,
+      "bytes": 5460888,
+      "parts": [
+        "optimized-part-00.gz",
+        "optimized-part-01.gz",
+        "optimized-part-02.gz",
+        "optimized-part-03.gz",
+        "optimized-part-04.gz",
+        "optimized-part-05.gz",
+        "optimized-part-06.gz",
+        "optimized-part-07.gz",
+        "optimized-part-08.gz",
+        "optimized-part-09.gz",
+        "optimized-part-10.gz"
+      ]
+    }
+  ],
+  "strideFloats": 25,
+  "trainingSteps": 900,
+  "trainingResolutionScale": 1.0,
+  "trainingResolution": 512,
+  "kernel": 4,
+  "limits": "Browser sorts ellipses back to front by camera depth; training used depth-sorted fragments and bounded raster kernel. West-facing sector only; no full-route claim."
+}

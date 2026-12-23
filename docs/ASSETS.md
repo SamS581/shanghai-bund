@@ -356,3 +356,15 @@ water texture under CC BY-SA 4.0, andreymaznyak / Mapillary, same ten
 training image links. All modifications and inferred portions are recorded
 in the mapillary-pilot-* reconstruction reports. Fitted lamp locations,
 modeled fixtures and water plane are not surveyed asset meshes.
+
+### Trained Gaussian pilot (checkpoints 100–104)
+The two packed radiance parameter sets in `public/mapillaryGaussian`
+are adapted from the ten training panoramas named in
+`data/reconstruction/mapillary-gaussian-refinement-split.json`,
+andreymaznyak / Mapillary (20 November 2026),
+https://www.mapillary.com/app/?pKey=IMAGE_ID, CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/).
+Modifications: static masks, stereo-derived seed points, learned position,
+anisotropic covariance, opacity, and view-dependent color. The exports
+are distributed as CC BY-SA 4.0. No holdout pixels, raw provider mesh,
+access token or owner-original images are included in these new assets.
