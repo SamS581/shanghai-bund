@@ -1,7 +1,8 @@
 # Shanghai Bund — walkable digital twin
 
-## Latest playable modes (checkpoint 92)
+## Latest playable modes (checkpoint 99, v0.98)
 - **Connected raised waterfront:** the existing geographically mapped 490 m route, stairs, terrace, wall and planter studies.
+- **2026 coherent 35 m pilot:** ten original-resolution 2026 captures, measured multi-view depth and fused static landscape, regularized pavement and modeled fixtures. Three complete camera positions withheld for test. Toggle Raw RGB-D or measured-only and capture height vs 1.68 m eye height. Coherence improves motion stability but raw has lower held-out pixel error; neither is lifelike.
 - **2026 photographic corridor:** five actual 360° pedestrian captures, depth-tested appearance and a shared measured pavement study, bounded to roughly 12 m. Near objects and moving visitors still warp; this is not a complete geometric reconstruction.
 - **2026 multi-view architecture:** independently measured static spherical stereo patches, with unobserved gaps retained.
 - **2025 multi-view skyline:** actual owner-authorized static architectural imagery projected onto depth-compatible physical city meshes.

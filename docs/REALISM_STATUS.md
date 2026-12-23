@@ -659,3 +659,33 @@ The 35 m pilot is not a photorealistic final scene and should not be
 blindly expanded to the full route. Improving view-independent foliage,
 foreground coverage/occlusion, physically accurate thin rails, lighting,
 and a proper learned radiance representation are next.
+
+### Checkpoint 99 — motion consistency and final standalone verification
+Across seven actual 1.68 m-eye-height positions at 1 m intervals through the
+seam, 14 offline renders compare raw RGB-D and the coherent material. The
+same fitted world-floor points are reprojected between each successive
+camera pose (93,185 common pixels per step, six translations). The mean
+pairwise absolute RGB change is 0.009095 raw vs 0.002771 coherent (69.5%
+lower); mean of the six median changes is 0.001743 vs 0.001307. This tests
+motion consistency of the same known geometry; it is not photographic
+accuracy or independent survey validation. In particular, the coherent
+material's higher heldout-view pixel error is still reported in checkpoint
+98. The result validates using stable common geometry for walking, not
+declaring the scene lifelike or automatically scaling this ablation.
+
+Latest v0.98 offline HTML includes the new **2026 coherent 35 m pilot** and
+all previous compact playable modes. Build and actual mapped-route menu
+test passed; no network requests were observed in offline tests. The
+verified ZIP sha256 is
+06621c8c4586be31ddd99d0bef15cde93da0543ec41b9524a69bf4429a002b93
+(35,406,776 bytes; no token, raw provider mesh/cluster binaries, or original
+holdout images included). The original HTML within the ZIP matched the
+tested file exactly. The ZIP and real render comparisons were prepared for
+the project owner rather than committing a redundant embedded build to Git.
+
+Next gate: train a view-dependent representation on the short captured
+segment with exactly the same whole-image holdouts, using substantially
+better near-field static fusion and sufficient compute (a practical GPU).
+Preserve separate collision geometry, remove moving people from training,
+and score at both source-level holdouts and low/offset novel-view stress
+tests before expanding across all 199 buffered cameras.

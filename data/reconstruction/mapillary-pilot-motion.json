@@ -1,0 +1,127 @@
+{
+  "test": "Frame-to-frame color stability by same fitted-world-floor reprojected positions. Not a held-out appearance metric; correctness of absolute plane not independently established. No camera poses or photo observations used to change scene for test.",
+  "steps": [
+    {
+      "step": [
+        0,
+        1
+      ],
+      "translationM": 1.0000092966806324,
+      "raw": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.005961351562291384,
+        "medianAbsRGB": 0.0026143791619688272,
+        "fractionAbove0p1": 0.01011965445082363
+      },
+      "coherent": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.002700496232137084,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.0
+      }
+    },
+    {
+      "step": [
+        1,
+        2
+      ],
+      "translationM": 1.0000092966806324,
+      "raw": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.006147347390651703,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.014326340076192521
+      },
+      "coherent": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.0027239369228482246,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.0
+      }
+    },
+    {
+      "step": [
+        2,
+        3
+      ],
+      "translationM": 1.0000092966806324,
+      "raw": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.003919212147593498,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.002994044105811021
+      },
+      "coherent": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.0028386993799358606,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.0
+      }
+    },
+    {
+      "step": [
+        3,
+        4
+      ],
+      "translationM": 1.0000092966806324,
+      "raw": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.009742696769535542,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.022836293394859687
+      },
+      "coherent": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.0029954889323562384,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.0
+      }
+    },
+    {
+      "step": [
+        4,
+        5
+      ],
+      "translationM": 1.0000092966806324,
+      "raw": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.011174355633556843,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.02851317272093148
+      },
+      "coherent": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.0027079167775809765,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.0
+      }
+    },
+    {
+      "step": [
+        5,
+        6
+      ],
+      "translationM": 1.0000092966806324,
+      "raw": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.01762474700808525,
+        "medianAbsRGB": 0.0026143791619688272,
+        "fractionAbove0p1": 0.04635939260610613
+      },
+      "coherent": {
+        "pixels": 93185,
+        "meanAbsRGB": 0.00266019394621253,
+        "medianAbsRGB": 0.0013071895809844136,
+        "fractionAbove0p1": 0.0
+      }
+    }
+  ],
+  "meanPairError": {
+    "raw": 0.00909495175195237,
+    "coherent": 0.0027711220318451524
+  },
+  "medianPairError": {
+    "raw": 0.0017429194413125515,
+    "coherent": 0.0013071895809844136
+  }
+}
