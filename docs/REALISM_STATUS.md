@@ -79,3 +79,13 @@ real water reflection; river level and vessel geometry remain unchanged.
 The materials are repeating samples of licensed 2016/2026 photography, not a
 surveyed panel schedule. Nine checkpoint 69 offline renders passed, and both
 day/night photographic wall renders were verified.
+
+### Checkpoint 71 — coherent recorded 2019 night fronts
+A reviewed 44,421 × 6,636 panoramic photograph by David Zhang now supplies the
+upper facade illumination for Communications, Russo-Chinese Bank and Palace
+Hotel. Visible upper wall support after conservative masks is approximately
+58%, 34%, and roughly half of their respective cropped maps. Occluded lower
+walls use color-scaled detail from existing daytime photographs; these estimates
+are not actual recorded light measurements. The three new textures are attached to
+the existing geographically positioned 3D walls and relief. Turn off with
+`panoramaNight=off` for the previous three-texture night baseline.
