@@ -1,3 +1,4 @@
+import {assetUrl} from './assets.js';
 import * as THREE from 'three';
 import {shoreline} from './geography.js';
 
@@ -21,7 +22,7 @@ export async function buildStreet(scene,night=false){
  const stone=mat(0xb7b8b5),metal=mat(0x3e484a,.55,.55),bark=mat(0xb5b1a8),lamp=mat(0xe0ddc9,.35),mark=mat(0xe5e3d8);
  if(night){lamp.emissive.setHex(0xffd58b);lamp.emissiveIntensity=3;}
  const loader=new THREE.TextureLoader();
- const [leafTexture,barkTexture]=await Promise.all(['tree_leaf_card.webp','tree_bark.webp'].map(p=>loader.loadAsync(import.meta.env.BASE_URL+'materials/'+p)));
+ const [leafTexture,barkTexture]=await Promise.all(['tree_leaf_card.webp','tree_bark.webp'].map(p=>loader.loadAsync(assetUrl('materials/'+p))));
  for(const t of [leafTexture,barkTexture])t.colorSpace=THREE.SRGBColorSpace;
  bark.map=barkTexture;
  const foliage=new THREE.MeshStandardMaterial({map:leafTexture,color:0xc4d7a5,roughness:.88,side:THREE.DoubleSide,alphaTest:.44});

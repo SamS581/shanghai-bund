@@ -28,3 +28,21 @@ v0.7 overcast lighting: [Kloofendal Overcast (Pure Sky)](https://polyhaven.com/a
 v0.9 night lighting: [Shanghai Bund](https://polyhaven.com/a/shanghai_bund), Greg Zaal / Poly Haven, CC0, night HDR capture from the real Bund. Source [1K HDR](https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/shanghai_bund_1k.hdr) MD5 `682071576d231d9ed36309cbe511309f`. `scripts/prepare_night_sky.py` creates an exposure-adjusted and capped 256 × 128 HDR environment map (SHA-256 `1c16456a7bfb7563172667e8a4dc6305ec93b6f70c3bc9d8fd147c20b2edbffe`) and a sky-only tonal gradient derived from median rows of the photographed upper sky (SHA-256 `7e89c12d4d824b3b9d64cf9d136f53c837b350bb65082abafabf52be6f7c1250`). The HDR panorama illuminates/refers in materials; the original full panorama is not used as the visible scenery, avoiding doubling the authored 3D buildings.
 
 The illuminated window variations, tower accent lights, building wash, street lamps, glow sprites and water-light reflections are authored visual approximations, not a survey or copy of a particular nightly light program. Night photography from the 2026 CC0 [reference](https://commons.wikimedia.org/wiki/File:Pudong_skyline_at_night_from_Huangpu_River_20260417_(2).jpg) informed the color palette; calibration from its GPS tags did not match the view well enough to import it as projective texture. Daytime photographic projection is deliberately disabled in night mode.
+
+## 0.10 visitor entourage
+Four explicitly CC0, synthetically generated static figure meshes from Mint's public model library: [Realistic Human](https://mint.gg/free-3d-models/realistic-human?download=glb), [Realistic Person](https://mint.gg/free-3d-models/realistic-person?download=glb), [Chinese Woman in Casual Clothes](https://mint.gg/free-3d-models/chinese-woman-in-casual-clothes), and [Realistic Young Asian Man](https://mint.gg/free-3d-models/realistic-young-asian-man). No real visitors were scanned, tracked or individually represented. These are synthetic scene dressing, not a crowd simulation or real-world reconstruction.
+
+The original GLBs (roughly 19k triangles, 1.3–2 MB each) were decimated in Blender 4.3.2 to 3,000 triangles per figure, with color images resized to 256 pixels and texture JPEG compression; normal/roughness maps were removed for this LOD. Reproduce via `blender -b --factory-startup --python scripts/optimize_figures.py -- public/models human.glb person.glb chinese-woman.glb asian-man.glb`. The optimized CC0 figures are instanced spatially and scaled uniformly to ordinary adult heights. They are stationary and placed outside the navigable corridor.
+
+Original downloads/checksums:
+- `human.glb`: [GLB](https://cdn.mint.gg/owned-artifacts/66a66d41a30b6a5bd779dc4ee29fdd227531e837ae01ad8a8e3ba9b9f8fb3c6b), SHA256 7ea3a18461b761e5dbadf9eefe5ed2fa6e289427ac49cc53ba0f1928349aff09.
+- `person.glb`: [GLB](https://cdn.mint.gg/owned-artifacts/345db537d9511721361ece8f359731975285020afc400473d4a92256a73449f1), SHA256 01c5eba719d1af8a435029bcd5f55081c1c328b4bcaa65f0911151bf79a5ad34.
+- `chinese-woman.glb`: [GLB](https://cdn.mint.gg/owned-artifacts/4dc7a52758d6d9fbe8a9be27f501b61d8701e21b577ea514f4400fe08d1e2bc2), SHA256 b7579b3adf75e0f9bbd062b8dbe77909a1c77780a22e74d9e007b1298d9ad8b0.
+- `asian-man.glb`: [GLB](https://cdn.mint.gg/owned-artifacts/2b6514faa3208b8467ac367890c1b15d9246a5399dcf2d9813ba639a95f6b8f9), SHA256 3d2d09d770ea3fdb17705287b9668737debec5d09be61cd610b9be42a19537e9.
+
+Optimized asset checksums:
+
+- `public/models/asian-man.glb`: `446a936b8a58a23e72eb3fcfa8dfebfe3f1a45031ed8e1718a61a5fa2f0c908a`
+- `public/models/chinese-woman.glb`: `0e919ccc1aaa00f34c5c55b770e707a50cf1144eb6b663b99eb313d51f3d01ad`
+- `public/models/human.glb`: `91648bbe9e8d268b9ebf2ff1376cdcb5ca949f837ac7e54db7295e866c7dbe2e`
+- `public/models/person.glb`: `7dde2d2e2fb4847f49738be8faa365031da1321b357155f78485d8d8ca528697`

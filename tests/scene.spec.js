@@ -72,3 +72,12 @@ test('full-quality night bloom produces a real WebGL reference render',async({pa
  await page.screenshot({path:'test-results/night-bloom-bund.png'});
  expect(errors).toEqual([]);
 });
+test('scenic viewpoints remain inside the mapped walking corridor with synthetic visitor groups',async({page})=>{
+ await page.goto('/?capture=1');await expect(page.locator('#status')).toContainText('Walkable',{timeout:90000});
+ expect(await page.evaluate(()=>window.__bund.visitorCount())).toBeGreaterThan(10);
+ for(const [label,z] of [['North skyline viewpoint',-185],['South Bund viewpoint',190]]){
+  await page.getByRole('button',{name:label}).click();await page.evaluate(()=>window.__bund.step());
+  const p=await page.evaluate(()=>({x:window.__bund.camera.position.x,z:window.__bund.camera.position.z}));
+  expect(p.z).toBeCloseTo(z);const limits=walkLimits(p.z);expect(p.x).toBeGreaterThan(limits.minX);expect(p.x).toBeLessThan(limits.maxX);
+ }
+});

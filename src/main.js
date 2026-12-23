@@ -1,3 +1,4 @@
+import {assetUrl} from './assets.js';
 import * as THREE from 'three';
 import { Sky } from 'three/addons/objects/Sky.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
@@ -8,6 +9,7 @@ import { buildCity } from './city.js';
 import {pbrMaterial} from './materials.js';
 import {buildStreet} from './streetscape.js';
 import {createTraffic} from './traffic.js';
+import {createVisitors} from './visitors.js';
 import {referenceViews,applyReference} from './referenceViews.js';
 import {addNightLighting} from './nightLighting.js';
 import {adaptiveScale,reflectionDue} from './quality.js';
@@ -34,9 +36,9 @@ document.querySelector('#view').append(renderer.domElement);
 const sun=new THREE.Vector3(.66,.67,-.25).normalize();
 const sky=new Sky();sky.scale.setScalar(2900);scene.add(sky);
 if(night){
- const [hdr,bg]=await Promise.all([new HDRLoader().loadAsync(import.meta.env.BASE_URL+'sky/shanghai-night.hdr'),new THREE.TextureLoader().loadAsync(import.meta.env.BASE_URL+'sky/night-backdrop.webp')]);hdr.mapping=THREE.EquirectangularReflectionMapping;bg.mapping=THREE.EquirectangularReflectionMapping;bg.colorSpace=THREE.SRGBColorSpace;scene.environment=hdr;scene.environmentIntensity=1;scene.background=bg;sky.visible=false;renderer.toneMappingExposure=1.05;
+ const [hdr,bg]=await Promise.all([new HDRLoader().loadAsync(assetUrl('sky/shanghai-night.hdr')),new THREE.TextureLoader().loadAsync(assetUrl('sky/night-backdrop.webp'))]);hdr.mapping=THREE.EquirectangularReflectionMapping;bg.mapping=THREE.EquirectangularReflectionMapping;bg.colorSpace=THREE.SRGBColorSpace;scene.environment=hdr;scene.environmentIntensity=1;scene.background=bg;sky.visible=false;renderer.toneMappingExposure=1.05;
 }else if(overcast){
- const [hdr,backdrop]=await Promise.all([new HDRLoader().loadAsync(import.meta.env.BASE_URL+'sky/overcast.hdr'),new THREE.TextureLoader().loadAsync(import.meta.env.BASE_URL+'sky/overcast.webp')]);
+ const [hdr,backdrop]=await Promise.all([new HDRLoader().loadAsync(assetUrl('sky/overcast.hdr')),new THREE.TextureLoader().loadAsync(assetUrl('sky/overcast.webp'))]);
  hdr.mapping=THREE.EquirectangularReflectionMapping;backdrop.mapping=THREE.EquirectangularReflectionMapping;backdrop.colorSpace=THREE.SRGBColorSpace;
  scene.environment=hdr;scene.environmentIntensity=1.35;scene.background=backdrop;scene.backgroundIntensity=.92;sky.visible=false;
 } else if(reference){sky.visible=false;scene.background=new THREE.Color(0xb9bac0);}
@@ -71,7 +73,7 @@ for(let z=-450;z<450;z+=3){
  walls.push([x+.52,-.5,z+1.5,.65,1.2,d+.10,angle]);
 }
 instances(rails,metal);instances(walls,stone);
-const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene,night);const traffic=createTraffic(scene,night);const nightLighting=night?addNightLighting(scene):null;
+const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}
@@ -116,9 +118,12 @@ const keys=new Set();const canvas=renderer.domElement;
 addEventListener('keydown',e=>{if(['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','ShiftLeft'].includes(e.code)){e.preventDefault();keys.add(e.code)}});
 addEventListener('keyup',e=>keys.delete(e.code));addEventListener('blur',()=>keys.clear());
 document.querySelector('#start').onclick=()=>{try{const lock=canvas.requestPointerLock();lock?.catch(()=>{document.querySelector('#start').textContent='Mouse lock unavailable; use view buttons';});}catch{document.querySelector('#start').textContent='Mouse lock unavailable; use view buttons';}};
-document.addEventListener('pointerlockchange',()=>{document.querySelector('#guide').style.visibility=document.pointerLockElement?'hidden':'visible';keys.clear()});
+document.addEventListener('pointerlockchange',()=>{document.querySelector('#guide').style.visibility=document.pointerLockElement?'hidden':'visible';document.body.classList.toggle('immersive',document.pointerLockElement===canvas);keys.clear()});
 document.addEventListener('mousemove',e=>{if(document.pointerLockElement===canvas){camera.rotation.y-=e.movementX*.002;camera.rotation.x=THREE.MathUtils.clamp(camera.rotation.x-e.movementY*.002,-1.15,1.15)}});
 document.querySelector('#east').onclick=()=>{camera.rotation.y=-Math.PI/2;camera.rotation.x=.19;};
+function scenicPoint(name){let z=name==='north'?-185:190;camera.position.set(shoreline(z)[0]-9,1.68,z);const v=referenceViews[name==='north'?'pudong':'bund'];camera.rotation.set(v.pitch,v.yaw,0,'YXZ');camera.fov=name==='north'?48:55;camera.updateProjectionMatrix();}
+document.querySelector('#north').onclick=()=>scenicPoint('north');
+document.querySelector('#south').onclick=()=>scenicPoint('south');
 document.querySelector('#west').onclick=()=>{const b=map.west.find(b=>b.id==='178407318'),[x,z]=center(b);camera.rotation.y=Math.atan2(camera.position.x-x,camera.position.z-z);camera.rotation.x=.23;};
 camera.rotation.x=.19;
 if(reference){applyReference(camera,reference);document.body.classList.add('reference');}
@@ -151,4 +156,4 @@ function frame(now){
 }
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale};requestAnimationFrame(frame);
+window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count};requestAnimationFrame(frame);

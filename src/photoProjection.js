@@ -1,3 +1,4 @@
+import {assetUrl} from './assets.js';
 import * as THREE from 'three';
 import {referenceViews,applyReference} from './referenceViews.js';
 
@@ -33,7 +34,7 @@ function projectedMaterial(original,p){
 
 export async function createPhotoProjection(cityNodes){
  const loader=new THREE.TextureLoader();
- const [east,west]=await Promise.all(['pudong','bund'].map(name=>loader.loadAsync(import.meta.env.BASE_URL+'photos/'+name+'.webp')));
+ const [east,west]=await Promise.all(['pudong','bund'].map(name=>loader.loadAsync(assetUrl('photos/'+name+'.webp'))));
  for(const tex of [east,west]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
  const p={east:projector(referenceViews.pudong,east),west:projector(referenceViews.bund,west)};
  const matCache={east:new Map(),west:new Map()},box=new THREE.Box3();

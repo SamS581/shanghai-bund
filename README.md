@@ -51,3 +51,11 @@ A lightweight photoscanned overcast sky provides image-based environmental light
 
 ## Prototype 0.9 — night study
 Select **Switch to night** or `?weather=night` for an interactive evening waterfront: location-captured night HDR environment lighting, sky color derived from the real HDR, illuminated building windows and iconic colored tower accents, warm promenade lamps, and reflected lights on moving water. Auto/high quality supports bloom; low keeps a simpler emission-only path. Night lighting is an authored approximation and the daytime photo projection is disabled at night to avoid combining mismatched lighting conditions.
+
+## Prototype 0.10 — interactive preview and visitors
+The promenade includes stationary synthetic 3D visitors on the edges of the walking zone (four CC0 figures, simplified and spatially instanced). A pair of scenic viewpoints places the viewer near the most useful photo-aligned camera positions; both are still inside the walkable region. The in-play UI can hide the title and controls for an unobstructed view. This remains a work-in-progress reconstruction, **not a completed photorealistic replica**.
+
+### Portable offline preview
+`npm ci && npm run portable` builds `dist/shanghai-bund-portable.html`, a self-contained local HTML with all assets and code embedded. Download/open that single file in Chrome or Edge; no server, plugins, or internet are required. Select Explore to enter first-person controls, WASD/arrow keys to walk, mouse to look, Esc to leave mouse lock. North/South viewpoint buttons help you find the most useful views. Optional Photo detail (day) and night toggles change the rendering mode. The standard Vite project is still the editable source of truth.
+
+`npm run portable && CHROMIUM_PATH=/path/to/chromium node scripts/verify_portable.mjs` checks the actual file:// demo in a browser, both view directions, navigation, photo and night mode, visitors and absence of network fetches. For the default Playwright browser omit CHROMIUM_PATH.
