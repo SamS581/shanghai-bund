@@ -271,3 +271,12 @@ Contributors, CC BY-SA 4.0, see [KartaView terms, section 4](https://kartaview.o
 Reproducible input retrieval: `scripts/fetch_kartaview_waterfront.py`.
 The images are road-side views looking towards the lower waterfront, not
 pedestrian-level captures from the upper promenade. Originals are not included.
+
+- `materials/kartaview-wall-050.webp`: rectified static portion of
+  KartaView sequence 2924414, photo 1055782542 (index 50). © Grab and
+  KartaView Contributors, CC BY-SA 4.0. Stereo-supported pixels projected
+  onto a locally fitted plane; depth-inconsistent/occluded regions masked;
+  small gaps and edges feathered. The processed privacy-blurred photograph
+  is the original input. Reproducible via
+  `scripts/sfm_kartaview_waterfront.py`, `scripts/align_kartaview_waterfront.py`,
+  `scripts/dense_kartaview_waterfront.py`, and `scripts/fit_kartaview_wall.py`.

@@ -1,0 +1,1265 @@
+{
+  "license": "CC BY-SA 4.0",
+  "credit": "\u00a9 Grab and KartaView Contributors",
+  "sequenceId": "2924414",
+  "source": "https://kartaview.org/doc/photos",
+  "sourceTerms": "https://kartaview.org/terms",
+  "captureDate": "2017-07-20",
+  "models": [
+    {
+      "model": 1,
+      "registered": 21,
+      "points": 4545,
+      "reprojectionPx": 1.0426239666719475,
+      "scaleM": 10.831401923297022,
+      "gpsTrainMedianM": 39.23381348024112,
+      "gpsHoldoutMedianM": 27.320064854040723,
+      "gpsHoldoutMaxM": 96.03046157543567,
+      "cameraHeightRangeM": [
+        -9.71949414398135,
+        4.0721237240385975
+      ],
+      "medianForwardEast": 0.8433592945743501,
+      "spanM": 111.32444472806772,
+      "camera": {
+        "1": {
+          "width": 1400,
+          "height": 1050,
+          "model": "CameraModelId.SIMPLE_RADIAL",
+          "params": [
+            1068.1936084018912,
+            700.0,
+            525.0,
+            0.04242831953304215
+          ]
+        }
+      },
+      "views": [
+        {
+          "name": "2924414-038.jpg",
+          "sourcePhotoId": "1055779922",
+          "shotDate": "2017-07-20 06:54:42.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055779922",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF80YTg3OV81ZjM5ZDM0ZTVjYzI1LmpwZw",
+          "sha256": "c4d7a1d97c607d98ded459e0c16619cecdc8cb52817f6b62c2e3eb9fa3d0cf53",
+          "gpsXZ": [
+            77.57102316826587,
+            379.60299999976274
+          ],
+          "cameraXZ": [
+            -23.931065752208667,
+            186.13042751400374
+          ],
+          "camera": [
+            -23.931065752208667,
+            -1.077839609840038,
+            186.13042751400374
+          ],
+          "forward": [
+            0.9975929194248516,
+            0.06896847461752936,
+            -0.007191427002522302
+          ],
+          "holdout": false,
+          "gpsErrorM": 218.4818307307891
+        },
+        {
+          "name": "2924414-039.jpg",
+          "sourcePhotoId": "1055780130",
+          "shotDate": "2017-07-20 06:54:43.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055780130",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF9jNzZjMl81ZjM5ZDM1YzViYjk3LmpwZw",
+          "sha256": "9ef8114e582ee199eab2006a17641522f1c607c6bade3f3b29969576c517ba2c",
+          "gpsXZ": [
+            69.95668960469945,
+            365.60124999997703
+          ],
+          "cameraXZ": [
+            45.98411888589595,
+            272.6111139449997
+          ],
+          "camera": [
+            45.98411888589595,
+            3.894903159671871,
+            272.6111139449997
+          ],
+          "forward": [
+            0.5554621395958198,
+            0.061685066481464164,
+            -0.8292507244789187
+          ],
+          "holdout": true,
+          "gpsErrorM": 96.03046157543567
+        },
+        {
+          "name": "2924414-040.jpg",
+          "sourcePhotoId": "1055780326",
+          "shotDate": "2017-07-20 06:54:47.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055780326",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF82ZTY5YV81ZjM5ZDM2ZTRmMDM2LmpwZw",
+          "sha256": "a938a76854893b87183412a405bb4f350ca204381ff55e21df81beb1bf5f2e64",
+          "gpsXZ": [
+            43.97277632334039,
+            318.4842499997078
+          ],
+          "cameraXZ": [
+            40.582143791290235,
+            268.32186754191355
+          ],
+          "camera": [
+            40.582143791290235,
+            3.9792033103640656,
+            268.32186754191355
+          ],
+          "forward": [
+            0.6497547403121047,
+            0.01845988999123593,
+            -0.7599197391195078
+          ],
+          "holdout": false,
+          "gpsErrorM": 50.27684360428189
+        },
+        {
+          "name": "2924414-041.jpg",
+          "sourcePhotoId": "1055780578",
+          "shotDate": "2017-07-20 06:54:48.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055780578",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF9kZjQ1ZV81ZjM5ZDM3ZjA1MzMyLmpwZw",
+          "sha256": "bad483d2bb498cbcd9bacb64a5928b0931670029eb8937657cccb607edc1ef85",
+          "gpsXZ": [
+            38.45238449093824,
+            308.8163750000343
+          ],
+          "cameraXZ": [
+            34.49120886266714,
+            262.3015730060671
+          ],
+          "camera": [
+            34.49120886266714,
+            3.9450348284962504,
+            262.3015730060671
+          ],
+          "forward": [
+            0.6691590366361662,
+            0.0051918146812425375,
+            -0.7431010891853638
+          ],
+          "holdout": false,
+          "gpsErrorM": 46.683163098658895
+        },
+        {
+          "name": "2924414-042.jpg",
+          "sourcePhotoId": "1055780870",
+          "shotDate": "2017-07-20 06:54:49.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055780870",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF84MTUwZV81ZjM5ZDM4ZjQ4OTUxLmpwZw",
+          "sha256": "7c3c167b26fe46bf09f3627ea2706616c33910bd8f9a64026af17c7151c23bdb",
+          "gpsXZ": [
+            31.409125944470233,
+            296.9260000000502
+          ],
+          "cameraXZ": [
+            29.834441403219742,
+            257.1531803955489
+          ],
+          "camera": [
+            29.834441403219742,
+            3.8188516602912195,
+            257.1531803955489
+          ],
+          "forward": [
+            0.6636358713886547,
+            -0.014837419744867799,
+            -0.7479086048318576
+          ],
+          "holdout": false,
+          "gpsErrorM": 39.80397983489411
+        },
+        {
+          "name": "2924414-043.jpg",
+          "sourcePhotoId": "1055781030",
+          "shotDate": "2017-07-20 06:54:51.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055781030",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF83OWE1NF81ZjM5ZDM5ZmQxNWU5LmpwZw",
+          "sha256": "7b172ce854199aeca42bf543d0f1c45cc76e85c85c0d36976341732f3deeaf8e",
+          "gpsXZ": [
+            18.274400549854246,
+            273.923125000092
+          ],
+          "cameraXZ": [
+            17.009219161931313,
+            246.63237089389983
+          ],
+          "camera": [
+            17.009219161931313,
+            3.9125974232294727,
+            246.63237089389983
+          ],
+          "forward": [
+            0.7064259905678819,
+            0.016238524404525913,
+            -0.7076006148777364
+          ],
+          "holdout": true,
+          "gpsErrorM": 27.320064854040723
+        },
+        {
+          "name": "2924414-044.jpg",
+          "sourcePhotoId": "1055781238",
+          "shotDate": "2017-07-20 06:54:52.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055781238",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF84NTUyMV81ZjM5ZDNhYzRlODAxLmpwZw",
+          "sha256": "41e35b118fe7d51b7c765271f19078c3858ac7c27b4e85466705637e91cc21db",
+          "gpsXZ": [
+            11.51667951261173,
+            260.9214999997551
+          ],
+          "cameraXZ": [
+            10.565025599232431,
+            242.20774627359825
+          ],
+          "camera": [
+            10.565025599232431,
+            4.0721237240385975,
+            242.20774627359825
+          ],
+          "forward": [
+            0.7733918099030407,
+            0.011935241297481773,
+            -0.6338159499334723
+          ],
+          "holdout": false,
+          "gpsErrorM": 18.737935417065017
+        },
+        {
+          "name": "2924414-045.jpg",
+          "sourcePhotoId": "1055781426",
+          "shotDate": "2017-07-20 06:54:53.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055781426",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF9kMWEzOF81ZjM5ZDNiYTQ0YjE1LmpwZw",
+          "sha256": "e4f08da1cbe45a8f106531093652edfcf78f0468ca08124e978084217ffb5f91",
+          "gpsXZ": [
+            5.425212663111175,
+            248.03099999992727
+          ],
+          "cameraXZ": [
+            4.056545393926246,
+            234.85485738809953
+          ],
+          "camera": [
+            4.056545393926246,
+            3.7922691060442224,
+            234.85485738809953
+          ],
+          "forward": [
+            0.8060107767184825,
+            -0.016753420928540833,
+            -0.5916637141999328
+          ],
+          "holdout": false,
+          "gpsErrorM": 13.24703680907398
+        },
+        {
+          "name": "2924414-046.jpg",
+          "sourcePhotoId": "1055781610",
+          "shotDate": "2017-07-20 06:54:54.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055781610",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF9hYzkwZV81ZjM5ZDNjOTIzMDcxLmpwZw",
+          "sha256": "f60d9c6051dbaef0fe162d499991f5676aea2a9ca8805a66242e57339e1a8a9c",
+          "gpsXZ": [
+            -0.8566125263239023,
+            232.36237500000723
+          ],
+          "cameraXZ": [
+            1.1502806118102615,
+            228.49591609839158
+          ],
+          "camera": [
+            1.1502806118102615,
+            3.260025823653323,
+            228.49591609839158
+          ],
+          "forward": [
+            0.8335757686162919,
+            -0.036078176294410486,
+            -0.5512257279654386
+          ],
+          "holdout": false,
+          "gpsErrorM": 4.356274154110707
+        },
+        {
+          "name": "2924414-047.jpg",
+          "sourcePhotoId": "1055781846",
+          "shotDate": "2017-07-20 06:54:55.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055781846",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF80ZTRmZV81ZjM5ZDNkNTUwMDY5LmpwZw",
+          "sha256": "8f966bad86f39126acebe84f82fc5d04cf8608212b2b79b9b8af867dd793b150",
+          "gpsXZ": [
+            -5.615571003045696,
+            220.1386250000752
+          ],
+          "cameraXZ": [
+            -4.12999207224582,
+            221.29299297622381
+          ],
+          "camera": [
+            -4.12999207224582,
+            2.828370665992608,
+            221.29299297622381
+          ],
+          "forward": [
+            0.8433592945743501,
+            -0.017981461731516036,
+            -0.5370491293066701
+          ],
+          "holdout": true,
+          "gpsErrorM": 1.8813586005846854
+        },
+        {
+          "name": "2924414-048.jpg",
+          "sourcePhotoId": "1055782114",
+          "shotDate": "2017-07-20 06:54:56.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055782114",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF83YmM5NV81ZjM5ZDNlNTVkY2M2LmpwZw",
+          "sha256": "69987950abdc2b4b66a63c2f3941980ac91e2b1851c92769225ee54d5db9ff54",
+          "gpsXZ": [
+            -10.755246156931378,
+            206.24800000000886
+          ],
+          "cameraXZ": [
+            -7.002613895755547,
+            214.9278810964345
+          ],
+          "camera": [
+            -7.002613895755547,
+            2.168438692661863,
+            214.9278810964345
+          ],
+          "forward": [
+            0.8508284820059843,
+            -0.010447643054223755,
+            -0.5253396434327073
+          ],
+          "holdout": false,
+          "gpsErrorM": 9.456351555209064
+        },
+        {
+          "name": "2924414-049.jpg",
+          "sourcePhotoId": "1055782318",
+          "shotDate": "2017-07-20 06:54:57.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055782318",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF8yOTc0Nl81ZjM5ZDNmNmExNWI2LmpwZw",
+          "sha256": "41e78a1bb96c25241346ca1f37ba9a9e489b847189733f4939d8c4917e02010d",
+          "gpsXZ": [
+            -14.467233768747326,
+            194.9132499998063
+          ],
+          "cameraXZ": [
+            -11.508786616361702,
+            207.84488788753396
+          ],
+          "camera": [
+            -11.508786616361702,
+            1.65,
+            207.84488788753396
+          ],
+          "forward": [
+            0.8616219103960732,
+            0.004126689233957466,
+            -0.5075338943966086
+          ],
+          "holdout": false,
+          "gpsErrorM": 13.26573284868845
+        },
+        {
+          "name": "2924414-050.jpg",
+          "sourcePhotoId": "1055782542",
+          "shotDate": "2017-07-20 06:54:58.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055782542",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF9kNjgzNF81ZjM5ZDQwNDdlNTVjLmpwZw",
+          "sha256": "7a23c46214923702cad334fc9f1653fb0a8a930e45a4c1e0a14d17b2bcfb5ff9",
+          "gpsXZ": [
+            -17.608146363464865,
+            181.24487499996843
+          ],
+          "cameraXZ": [
+            -15.418549182709036,
+            202.27429073210772
+          ],
+          "camera": [
+            -15.418549182709036,
+            1.2185532501166503,
+            202.27429073210772
+          ],
+          "forward": [
+            0.8364695844388378,
+            0.0131075768307028,
+            -0.5478565740577963
+          ],
+          "holdout": false,
+          "gpsErrorM": 21.14309962728079
+        },
+        {
+          "name": "2924414-051.jpg",
+          "sourcePhotoId": "1055782770",
+          "shotDate": "2017-07-20 06:54:59.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055782770",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF81NjQ5MV81ZjM5ZDQxNTZiMzc4LmpwZw",
+          "sha256": "ed65b3e41e0ec27f240e09f62f9da9b182756e9ec7667c76a818045f07f6be2e",
+          "gpsXZ": [
+            -19.511729754694613,
+            170.13237499999434
+          ],
+          "cameraXZ": [
+            -19.253487414480517,
+            195.25936345432217
+          ],
+          "camera": [
+            -19.253487414480517,
+            0.6319682080040361,
+            195.25936345432217
+          ],
+          "forward": [
+            0.8473093226807157,
+            0.004402817960595038,
+            -0.531081469166787
+          ],
+          "holdout": true,
+          "gpsErrorM": 25.1283154606552
+        },
+        {
+          "name": "2924414-052.jpg",
+          "sourcePhotoId": "1055783018",
+          "shotDate": "2017-07-20 06:55:00.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055783018",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF8zYzFkM181ZjM5ZDQyNGE5OTRmLmpwZw",
+          "sha256": "64006dd63771082d7e22cba7eed23a61b756f05d6769e71cc1f7a4f7f3060097",
+          "gpsXZ": [
+            -22.081567330961164,
+            157.13075000005227
+          ],
+          "cameraXZ": [
+            -22.433481813844434,
+            189.51585321611878
+          ],
+          "camera": [
+            -22.433481813844434,
+            0.14555139781538862,
+            189.51585321611878
+          ],
+          "forward": [
+            0.8557332369759466,
+            0.0033424316854733034,
+            -0.517406470084301
+          ],
+          "holdout": false,
+          "gpsErrorM": 32.3870152085453
+        },
+        {
+          "name": "2924414-053.jpg",
+          "sourcePhotoId": "1055783286",
+          "shotDate": "2017-07-20 06:55:01.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055783286",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF9kMzAzMl81ZjM5ZDQzNDMxYjQyLmpwZw",
+          "sha256": "7b3a3e35691ba30c9be9ec92cd1de93798e90a77cc2f5cc7b11a15062b8e2ac6",
+          "gpsXZ": [
+            -24.080329891481885,
+            146.12937499979762
+          ],
+          "cameraXZ": [
+            -24.987566538137035,
+            184.78237657430623
+          ],
+          "camera": [
+            -24.987566538137035,
+            -0.2666414198560345,
+            184.78237657430623
+          ],
+          "forward": [
+            0.8543883876979911,
+            0.015186711510940311,
+            -0.5194129828569084
+          ],
+          "holdout": false,
+          "gpsErrorM": 38.66364712558813
+        },
+        {
+          "name": "2924414-054.jpg",
+          "sourcePhotoId": "1055783434",
+          "shotDate": "2017-07-20 06:55:01.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055783434",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF82ZDY2OV81ZjM5ZDQ0NDk0MTRkLmpwZw",
+          "sha256": "60de0999e91ec67231c97edda4f84d8cafa976f85b52ba698ae8ea6ddc4e48ce",
+          "gpsXZ": [
+            -25.508017434904197,
+            136.46149999972934
+          ],
+          "cameraXZ": [
+            -28.105080590994994,
+            180.29534497267477
+          ],
+          "camera": [
+            -28.105080590994994,
+            -0.5215218490077922,
+            180.29534497267477
+          ],
+          "forward": [
+            0.849420100973306,
+            0.004606274847727211,
+            -0.5276971425870393
+          ],
+          "holdout": false,
+          "gpsErrorM": 43.91071284036433
+        },
+        {
+          "name": "2924414-055.jpg",
+          "sourcePhotoId": "1055783694",
+          "shotDate": "2017-07-20 06:55:03.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055783694",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF8yMGE0OV81ZjM5ZDQ0ZDNhYzNiLmpwZw",
+          "sha256": "c98c9f7f1902732458f26abe5ffb8bb2e02c7fca7ebb3dc71ed25fa2d0b2cfae",
+          "gpsXZ": [
+            -26.745346638391986,
+            125.5712499999837
+          ],
+          "cameraXZ": [
+            -30.225269377784315,
+            176.1094867565653
+          ],
+          "camera": [
+            -30.225269377784315,
+            -0.9394028492004498,
+            176.1094867565653
+          ],
+          "forward": [
+            0.8618421047862612,
+            -0.0003325701087217284,
+            -0.5071765726201379
+          ],
+          "holdout": true,
+          "gpsErrorM": 50.65790399075385
+        },
+        {
+          "name": "2924414-056.jpg",
+          "sourcePhotoId": "1055783890",
+          "shotDate": "2017-07-20 06:55:03.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055783890",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF85ODE5Ml81ZjM5ZDQ1ZGU0MWMxLmpwZw",
+          "sha256": "f1fa314e0f2938700dc20bb43ade16a20cbfebaf6aea19d622464a5287f62de2",
+          "gpsXZ": [
+            -27.221242486199426,
+            118.1258749998313
+          ],
+          "cameraXZ": [
+            -32.34466941333192,
+            172.57745372522817
+          ],
+          "camera": [
+            -32.34466941333192,
+            -1.1914863762484762,
+            172.57745372522817
+          ],
+          "forward": [
+            0.8591116096548649,
+            -0.01822011951885041,
+            -0.5114638495543417
+          ],
+          "holdout": false,
+          "gpsErrorM": 54.69208287463332
+        },
+        {
+          "name": "2924414-057.jpg",
+          "sourcePhotoId": "1055784146",
+          "shotDate": "2017-07-20 06:55:05.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055784146",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF83NjRiM181ZjM5ZDQ2OWVkNjk2LmpwZw",
+          "sha256": "567e3d4a64a6323a2f9f460be8351f641174f4dd1bb0e797a30d44f87e537fa3",
+          "gpsXZ": [
+            -27.887496672588806,
+            110.79162499979311
+          ],
+          "cameraXZ": [
+            -33.79542192675469,
+            170.04180589963457
+          ],
+          "camera": [
+            -33.79542192675469,
+            -1.370017638553696,
+            170.04180589963457
+          ],
+          "forward": [
+            0.8653758695252841,
+            -0.026193161054094985,
+            -0.5004383306236173
+          ],
+          "holdout": false,
+          "gpsErrorM": 59.54399648556308
+        },
+        {
+          "name": "2924414-058.jpg",
+          "sourcePhotoId": "1055784338",
+          "shotDate": "2017-07-20 06:55:08.000",
+          "sourceUrl": "https://api.kartaview.org/2.0/photo/1055784338",
+          "processedUrl": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzE3L3Byb2MvMjkyNDQxNF82YTQ5MV81ZjM5ZDQ3YTQ0ODYyLmpwZw",
+          "sha256": "0e413a0eae8eb8b527db062cd1cbf839c053ff06b541859372e6ee0fb37aab2f",
+          "gpsXZ": [
+            -29.600721723884032,
+            99.34574999987112
+          ],
+          "cameraXZ": [
+            87.12817781520262,
+            193.81003767644154
+          ],
+          "camera": [
+            87.12817781520262,
+            -9.71949414398135,
+            193.81003767644154
+          ],
+          "forward": [
+            -0.5879419511558315,
+            0.05822892638536016,
+            -0.8068045948078646
+          ],
+          "holdout": false,
+          "gpsErrorM": 150.163702784155
+        }
+      ],
+      "geographicAlignmentAccepted": false,
+      "localAlignment": {
+        "window": "040\u2013057; rejected misregistered boundary frames 038,039,058",
+        "registered": 18,
+        "scaleM": 19.268891482321916,
+        "assumedCameraHeightM": 1.65,
+        "gpsTrainMedianM": 2.8234234007881156,
+        "gpsHoldoutMedianM": 2.2016779807199134,
+        "gpsHoldoutMaxM": 4.198799585033236,
+        "cameraHeightRangeM": [
+          1.5530459340437688,
+          1.7599660041180276
+        ],
+        "medianForwardEast": 0.9443079006043023,
+        "medianUpY": 0.9758429891615312,
+        "spanM": 219.46929971887278,
+        "sourceCenter": [
+          -0.14947406790483106,
+          -0.016592031862340713,
+          -0.07047508007033512
+        ],
+        "destinationCenter": [
+          -2.8349795497950843,
+          1.6499999999999997,
+          208.32762499989062
+        ],
+        "rotation": [
+          [
+            0.5848288523202875,
+            -0.02796088079467182,
+            0.8106746589347184
+          ],
+          [
+            0.08082373873095623,
+            -0.9924235475187702,
+            -0.09253661755115827
+          ],
+          [
+            0.8071200262360523,
+            0.11963984066959168,
+            -0.5781380213869947
+          ]
+        ],
+        "validNames": [
+          "2924414-040.jpg",
+          "2924414-041.jpg",
+          "2924414-042.jpg",
+          "2924414-043.jpg",
+          "2924414-044.jpg",
+          "2924414-045.jpg",
+          "2924414-046.jpg",
+          "2924414-047.jpg",
+          "2924414-048.jpg",
+          "2924414-049.jpg",
+          "2924414-050.jpg",
+          "2924414-051.jpg",
+          "2924414-052.jpg",
+          "2924414-053.jpg",
+          "2924414-054.jpg",
+          "2924414-055.jpg",
+          "2924414-056.jpg",
+          "2924414-057.jpg"
+        ],
+        "views": [
+          {
+            "name": "2924414-038.jpg",
+            "acceptedWindow": false,
+            "holdout": false,
+            "gpsXZ": [
+              77.57102316826587,
+              379.60299999976274
+            ],
+            "camera": [
+              -21.376744347201853,
+              0.07365134278344398,
+              147.85038013745202
+            ],
+            "gpsErrorM": 251.99686979093383,
+            "forward": [
+              0.931497812837866,
+              0.21196136648995467,
+              0.2956081930427222
+            ],
+            "up": [
+              -0.1964579267103092,
+              0.9771141026423261,
+              -0.08156171559113065
+            ]
+          },
+          {
+            "name": "2924414-039.jpg",
+            "acceptedWindow": false,
+            "holdout": false,
+            "gpsXZ": [
+              69.95668960469945,
+              365.60124999997703
+            ],
+            "camera": [
+              52.674262196773874,
+              1.5463063375195403,
+              331.51191726574575
+            ],
+            "gpsErrorM": 38.22009492074801,
+            "forward": [
+              0.7385665858067975,
+              0.27511692328752807,
+              -0.6154917358100714
+            ],
+            "up": [
+              -0.1783047083937458,
+              0.9601507196642451,
+              0.21521623194557982
+            ]
+          },
+          {
+            "name": "2924414-040.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              43.97277632334039,
+              318.4842499997078
+            ],
+            "camera": [
+              45.64257325250618,
+              1.5530459340437688,
+              321.4543344079082
+            ],
+            "gpsErrorM": 3.40866884096889,
+            "forward": [
+              0.816768292263148,
+              0.23519609662705282,
+              -0.5268513574860929
+            ],
+            "up": [
+              -0.16433856137567207,
+              0.9701515377356381,
+              0.17832226746581947
+            ]
+          },
+          {
+            "name": "2924414-041.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              38.45238449093824,
+              308.8163750000343
+            ],
+            "camera": [
+              38.328724617002536,
+              1.679212655284044,
+              308.08977130401803
+            ],
+            "gpsErrorM": 0.7376300391897581,
+            "forward": [
+              0.8329748855790707,
+              0.22229706360536958,
+              -0.5066920716835467
+            ],
+            "up": [
+              -0.1603103792944707,
+              0.9734274407032176,
+              0.16352247544740287
+            ]
+          },
+          {
+            "name": "2924414-042.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              31.409125944470233,
+              296.9260000000502
+            ],
+            "camera": [
+              33.033538963853296,
+              1.7599660041180276,
+              296.9309022244378
+            ],
+            "gpsErrorM": 1.6281382654451775,
+            "forward": [
+              0.8327591355465397,
+              0.2027346313709572,
+              -0.515180445481641
+            ],
+            "up": [
+              -0.15509371835057897,
+              0.9787088367228244,
+              0.1344431160336851
+            ]
+          },
+          {
+            "name": "2924414-043.jpg",
+            "acceptedWindow": true,
+            "holdout": true,
+            "gpsXZ": [
+              18.274400549854246,
+              273.923125000092
+            ],
+            "camera": [
+              16.537080911986045,
+              1.688938566596257,
+              272.46142663605553
+            ],
+            "gpsErrorM": 2.270761511810068,
+            "forward": [
+              0.8564924335675074,
+              0.23265921529704978,
+              -0.4607498245023757
+            ],
+            "up": [
+              -0.186136811172464,
+              0.9718085661611168,
+              0.14471073996915595
+            ]
+          },
+          {
+            "name": "2924414-044.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              11.51667951261173,
+              260.9214999997551
+            ],
+            "camera": [
+              7.7948694195083394,
+              1.5988753654471397,
+              261.64338140866886
+            ],
+            "gpsErrorM": 3.7915164335552802,
+            "forward": [
+              0.900492566859618,
+              0.22607556941078044,
+              -0.37148751519555523
+            ],
+            "up": [
+              -0.1933768704960387,
+              0.9733108795941452,
+              0.12357717273359838
+            ]
+          },
+          {
+            "name": "2924414-045.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              5.425212663111175,
+              248.03099999992727
+            ],
+            "camera": [
+              0.5040992852068333,
+              1.5775804119379322,
+              245.7607706798255
+            ],
+            "gpsErrorM": 5.420013158727009,
+            "forward": [
+              0.9251431706986277,
+              0.19589980842472554,
+              -0.3251666938184868
+            ],
+            "up": [
+              -0.17107481042937514,
+              0.9798004324625267,
+              0.10355926700589783
+            ]
+          },
+          {
+            "name": "2924414-046.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              -0.8566125263239023,
+              232.36237500000723
+            ],
+            "camera": [
+              -1.1313394081765016,
+              1.7517156673597962,
+              233.39573345217968
+            ],
+            "gpsErrorM": 1.074081294537403,
+            "forward": [
+              0.943758352283405,
+              0.1744166035677104,
+              -0.28088969524569
+            ],
+            "up": [
+              -0.14698359921965862,
+              0.98230112951926,
+              0.11610474798913514
+            ]
+          },
+          {
+            "name": "2924414-047.jpg",
+            "acceptedWindow": true,
+            "holdout": true,
+            "gpsXZ": [
+              -5.615571003045696,
+              220.1386250000752
+            ],
+            "camera": [
+              -6.3809847514288816,
+              1.7376112023384633,
+              218.38025460158008
+            ],
+            "gpsErrorM": 1.9197396665415514,
+            "forward": [
+              0.9458093226552139,
+              0.19117987142125273,
+              -0.2624785361545565
+            ],
+            "up": [
+              -0.1661479161238436,
+              0.9794104703380503,
+              0.11467345185309179
+            ]
+          },
+          {
+            "name": "2924414-048.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              -10.755246156931378,
+              206.24800000000886
+            ],
+            "camera": [
+              -7.915004145855093,
+              1.7004100684592547,
+              205.99641494431168
+            ],
+            "gpsErrorM": 2.851808355541248,
+            "forward": [
+              0.9482932174205636,
+              0.19770137479261482,
+              -0.24830251750488927
+            ],
+            "up": [
+              -0.17357557217926195,
+              0.9779905480371555,
+              0.11578431971828493
+            ]
+          },
+          {
+            "name": "2924414-049.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              -14.467233768747326,
+              194.9132499998063
+            ],
+            "camera": [
+              -11.893393392858307,
+              1.6989169811545402,
+              191.57215505500952
+            ],
+            "gpsErrorM": 4.217814906056036,
+            "forward": [
+              0.9509619318375993,
+              0.21058071300381223,
+              -0.2265549988557025
+            ],
+            "up": [
+              -0.1880019943097206,
+              0.9751447629194222,
+              0.1172516161355216
+            ]
+          },
+          {
+            "name": "2924414-050.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              -17.608146363464865,
+              181.24487499996843
+            ],
+            "camera": [
+              -15.629128976786667,
+              1.5629938482985013,
+              180.03089203625643
+            ],
+            "gpsErrorM": 2.3233240246232283,
+            "forward": [
+              0.9365025300810995,
+              0.2222952886780596,
+              -0.2711970054835369
+            ],
+            "up": [
+              -0.1971138474144388,
+              0.9733543904241908,
+              0.11716382461933056
+            ]
+          },
+          {
+            "name": "2924414-051.jpg",
+            "acceptedWindow": true,
+            "holdout": true,
+            "gpsXZ": [
+              -19.511729754694613,
+              170.13237499999434
+            ],
+            "camera": [
+              -18.49015943282987,
+              1.5951808469441093,
+              166.06011433873766
+            ],
+            "gpsErrorM": 4.198799585033236,
+            "forward": [
+              0.9437895334760082,
+              0.2126259657590546,
+              -0.25308400815967835
+            ],
+            "up": [
+              -0.19190101341867769,
+              0.9758634409523868,
+              0.1042331313040722
+            ]
+          },
+          {
+            "name": "2924414-052.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              -22.081567330961164,
+              157.13075000005227
+            ],
+            "camera": [
+              -20.898037071886414,
+              1.6005958237341242,
+              154.59913880003842
+            ],
+            "gpsErrorM": 2.7950384460349826,
+            "forward": [
+              0.9482266845528486,
+              0.21057578674529995,
+              -0.2377477502280736
+            ],
+            "up": [
+              -0.18932050369732212,
+              0.9758225373706756,
+              0.10921594407067468
+            ]
+          },
+          {
+            "name": "2924414-053.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              -24.080329891481885,
+              146.12937499979762
+            ],
+            "camera": [
+              -22.766704426355094,
+              1.6024706264578468,
+              145.1863652996439
+            ],
+            "gpsErrorM": 1.6177571506758592,
+            "forward": [
+              0.945316504149848,
+              0.22227049497677256,
+              -0.23868919968170157
+            ],
+            "up": [
+              -0.2006723424004932,
+              0.973283212776771,
+              0.11158135472571537
+            ]
+          },
+          {
+            "name": "2924414-054.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              -25.508017434904197,
+              136.46149999972934
+            ],
+            "camera": [
+              -25.75285308385942,
+              1.6619822939053532,
+              135.92563045824824
+            ],
+            "gpsErrorM": 0.5892743298784784,
+            "forward": [
+              0.9448262677325964,
+              0.21257707950522406,
+              -0.24922742439691858
+            ],
+            "up": [
+              -0.19094960351378398,
+              0.9756127912581704,
+              0.10824939007389535
+            ]
+          },
+          {
+            "name": "2924414-055.jpg",
+            "acceptedWindow": true,
+            "holdout": true,
+            "gpsXZ": [
+              -26.745346638391986,
+              125.5712499999837
+            ],
+            "camera": [
+              -27.155238480354356,
+              1.6063668031260585,
+              127.66362757313223
+            ],
+            "gpsErrorM": 2.1325944496297593,
+            "forward": [
+              0.9518954852536131,
+              0.20620143796979276,
+              -0.22666263947324508
+            ],
+            "up": [
+              -0.18691767358120687,
+              0.9768850236224694,
+              0.10371805014131598
+            ]
+          },
+          {
+            "name": "2924414-056.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              -27.221242486199426,
+              118.1258749998313
+            ],
+            "camera": [
+              -28.92671259228952,
+              1.649473365747378,
+              120.53913552712615
+            ],
+            "gpsErrorM": 2.955072745756019,
+            "forward": [
+              0.9537810893993353,
+              0.18904646421005128,
+              -0.23358738808825968
+            ],
+            "up": [
+              -0.1706207471959551,
+              0.9805597292938081,
+              0.09690809003147051
+            ]
+          },
+          {
+            "name": "2924414-057.jpg",
+            "acceptedWindow": true,
+            "holdout": false,
+            "gpsXZ": [
+              -27.887496672588806,
+              110.79162499979311
+            ],
+            "camera": [
+              -30.080346137141436,
+              1.702760954052289,
+              115.46212440079623
+            ],
+            "gpsErrorM": 5.15993576968083,
+            "forward": [
+              0.958173416581296,
+              0.18036952487199273,
+              -0.22219482049403835
+            ],
+            "up": [
+              -0.1628513395408249,
+              0.982071853666329,
+              0.0949437488523559
+            ]
+          },
+          {
+            "name": "2924414-058.jpg",
+            "acceptedWindow": false,
+            "holdout": false,
+            "gpsXZ": [
+              -29.600721723884032,
+              99.34574999987112
+            ],
+            "camera": [
+              164.36314532792895,
+              11.25692241717978,
+              217.37417500879152
+            ],
+            "gpsErrorM": 227.25532730853513,
+            "forward": [
+              -0.34688599291349653,
+              0.10364962028126548,
+              -0.9321624665990191
+            ],
+            "up": [
+              0.06281360556687952,
+              0.9942108073086113,
+              0.08717408781540187
+            ]
+          }
+        ],
+        "accepted": true
+      },
+      "alignment": {
+        "origin": [
+          0.1562461276478455,
+          -0.005407593976843687,
+          0.2580691031980263
+        ],
+        "basis": [
+          [
+            0.8282287032623403,
+            -0.08990303204756862,
+            0.5531316840690254
+          ],
+          [
+            -0.04218094168105797,
+            -0.9942485899712895,
+            -0.09844038550819449
+          ],
+          [
+            0.5588004860871915,
+            0.05819953753043586,
+            -0.8272574149440801
+          ]
+        ],
+        "planarRotation": [
+          [
+            0.9976177634543408,
+            0.06898404192535418
+          ],
+          [
+            -0.06898404192535414,
+            0.9976177634543409
+          ]
+        ],
+        "planarCenterBefore": [
+          -0.045217452373738254,
+          -0.22074523442806882
+        ],
+        "planarCenterAfter": [
+          0.5175367342031667,
+          212.22096874988142
+        ],
+        "verticalOffset": 1.153880350651987,
+        "scale": 10.831401923297022
+      }
+    }
+  ]
+}

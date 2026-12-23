@@ -1,0 +1,66 @@
+[
+  {
+    "model": 1,
+    "ref": 48,
+    "sources": [
+      47,
+      49,
+      50,
+      46
+    ],
+    "maskPixels": 8977,
+    "supportedPixels": 3225,
+    "supportFraction": 0.3592514202963128,
+    "sparseComparisonCount": 37,
+    "medianRelativeDepthDifference": 0.05714848555168481,
+    "alignmentAccepted": true
+  },
+  {
+    "model": 1,
+    "ref": 50,
+    "sources": [
+      49,
+      51,
+      52,
+      48
+    ],
+    "maskPixels": 9694,
+    "supportedPixels": 3728,
+    "supportFraction": 0.384567773880751,
+    "sparseComparisonCount": 140,
+    "medianRelativeDepthDifference": 0.0038745540165133056,
+    "alignmentAccepted": true
+  },
+  {
+    "model": 1,
+    "ref": 55,
+    "sources": [
+      56,
+      54,
+      57,
+      53
+    ],
+    "maskPixels": 10415,
+    "supportedPixels": 5743,
+    "supportFraction": 0.5514162265962554,
+    "sparseComparisonCount": 11,
+    "medianRelativeDepthDifference": 0.43534559583726856,
+    "alignmentAccepted": true
+  },
+  {
+    "model": 1,
+    "ref": 56,
+    "sources": [
+      57,
+      55,
+      54,
+      53
+    ],
+    "maskPixels": 4842,
+    "supportedPixels": 1887,
+    "supportFraction": 0.38971499380421315,
+    "sparseComparisonCount": 16,
+    "medianRelativeDepthDifference": 3.8634825451052586,
+    "alignmentAccepted": true
+  }
+]

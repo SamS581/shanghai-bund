@@ -1,20 +1,26 @@
 import * as THREE from 'three';
 import {assetUrl} from './assets.js';
 import {promenade,shoreline} from './geography.js';
+import wallFit from '../data/reconstruction/kartaview-wall-fit.json' with {type:'json'};
 export const flowerBounds=Object.freeze({minZ:135,maxZ:235});
-const wallX=z=>promenade(z).walkWest-.4;
-export function flowerLimits(z){const p=promenade(z);return {minX:p.roadEast+1.6,maxX:wallX(z)-1.25}}
-export function walkFlower(pos,yaw,forward,side,dt,running=false){
+const zMin=wallFit.rectification.zMin,zMax=wallFit.rectification.zMax;
+const blend=z=>Math.max(0,Math.min(1,(z-zMin+10)/10,(zMax+10-z)/10));
+const wX=(z,measured=true)=>{const old=promenade(z).walkWest-.4,t=measured?blend(z):0;return old*(1-t)+(wallFit.plane.slope*z+wallFit.plane.intercept)*t;};
+export const flowerDeckHeight=(z,measured=true)=>z<flowerBounds.minZ||z>flowerBounds.maxZ?0:2.94+(measured?blend(z)*(4.1-2.94):0);
+export function flowerHeightAt(x,z,measured=true){return x>=wX(z,measured)&&x<=shoreline(z)[0]+.8?flowerDeckHeight(z,measured):0;}
+export function flowerLimits(z,measured=true){const p=promenade(z);return {minX:p.roadEast+1.6,maxX:wX(z,measured)-1.25}}
+export function walkFlower(pos,yaw,forward,side,dt,running=false,measured=true){
  const speed=(running?5:2.1)*Math.max(0,Math.min(dt,.05))/Math.max(1,Math.hypot(forward,side));
- const z=THREE.MathUtils.clamp(pos.z+(-Math.cos(yaw)*forward-Math.sin(yaw)*side)*speed,flowerBounds.minZ,flowerBounds.maxZ),l=flowerLimits(z);
+ const z=THREE.MathUtils.clamp(pos.z+(-Math.cos(yaw)*forward-Math.sin(yaw)*side)*speed,flowerBounds.minZ,flowerBounds.maxZ),l=flowerLimits(z,measured);
  return {z,x:THREE.MathUtils.clamp(pos.x+(-Math.sin(yaw)*forward+Math.cos(yaw)*side)*speed,l.minX,l.maxX)};
 }
 function strip(scene,rows,getLo,getHi,y,material,repeat=1){
  const pos=[],uv=[],index=[];
- for(let i=0;i<rows.length;i++){const z=rows[i],a=getLo(z),b=getHi(z),k=2*i;pos.push(a,y,z,b,y,z);uv.push(a/repeat,z/repeat,b/repeat,z/repeat);if(i)index.push(k-2,k,k-1,k-1,k,k+1);}
+ for(let i=0;i<rows.length;i++){const z=rows[i],a=getLo(z),b=getHi(z),k=2*i;const h=typeof y==='function'?y(z):y;pos.push(a,h,z,b,h,z);uv.push(a/repeat,z/repeat,b/repeat,z/repeat);if(i)index.push(k-2,k,k-1,k-1,k,k+1);}
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(index);g.computeVertexNormals();const mesh=new THREE.Mesh(g,material);mesh.receiveShadow=true;scene.add(mesh);
 }
-export async function buildFlowerWalk(scene,paving){
+export async function buildFlowerWalk(scene,paving,measured=true){
+ const wallX=z=>wX(z,measured),wallHeight=z=>flowerDeckHeight(z,measured);
  const loader=new THREE.TextureLoader();const [flowers,tiles,petals,leaf]=await Promise.all(['bund-flower-wall-2019.webp','bund-lower-paving-2019.webp','bund-flower-petal-card.webp','tree_leaf_card.webp'].map(m=>loader.loadAsync(assetUrl('materials/'+m))));
  for(const t of [flowers,tiles]){t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;t.wrapS=THREE.MirroredRepeatWrapping;t.wrapT=THREE.RepeatWrapping;}
  // Keep the full photo height. Its pattern is a rectified 2019 appearance
@@ -28,26 +34,50 @@ export async function buildFlowerWalk(scene,paving){
  const cap=new THREE.MeshStandardMaterial({color:0x7b5f48,roughness:.86});
  const rows=Array.from({length:101},(_,i)=>135+i);
  strip(scene,rows,z=>promenade(z).roadEast+.25,wallX,.025,tileMat,4.3);
- strip(scene,rows,wallX,z=>shoreline(z)[0]-.3,2.94,paving,3);
+ strip(scene,rows,wallX,z=>shoreline(z)[0],wallHeight,paving,3);
  // A three-metre retaining wall, estimated from photo scale; give the flower
  // surface small nonplanar relief rather than a perfectly flat image card.
  const pos=[],uv=[],idx=[],NX=580,NY=28;
  for(let i=0;i<=NX;i++){
   const z=135+i/NX*100,x=wallX(z);
   for(let j=0;j<=NY;j++){
-   const h=.14+j/NY*2.7,u=(z-135)/6.2,v=j/NY;
-   const relief=(.055+.045*Math.sin(i*.77)*Math.cos(j*1.27)+.028*Math.sin(i*1.89+j*2.4))*Math.min(1,Math.min(v,1-v)*10);
+   const h=.14+j/NY*(wallHeight(z)-.24),u=(z-135)/6.2,v=j/NY;
+   const relief=(.055+.045*Math.sin(i*.77)*Math.cos(j*1.27)+.028*Math.sin(i*1.89+j*2.4))*Math.min(1,Math.min(v,1-v)*10)*(measured?1-.93*blend(z):1);
    pos.push(x-relief,h,z);uv.push(u,v);
    if(i&&j){const a=(i-1)*(NY+1)+j-1,b=a+1,c=i*(NY+1)+j-1,d=c+1;idx.push(a,b,c,b,d,c);}
   }
  }
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();const wall=new THREE.Mesh(g,fmat);wall.castShadow=true;wall.receiveShadow=true;scene.add(wall);
+ // Put the rectified 2017 observed region on the fitted wall itself;
+ // uncovered pixels remain the prior attributed 2019 appearance sample.
+ // 4.1 m crest is a conservative estimate, not the traced 4.73 m elevation.
+ if(measured){
+  const q=wallFit.rectification,t=await loader.loadAsync(assetUrl('materials/kartaview-wall-050.webp'));t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;
+  const p=[],uv=[],ix=[],cols=64;
+  for(let j=0;j<=cols;j++){
+   const z=q.zMin+(q.zMax-q.zMin)*j/cols,x=wallFit.plane.slope*z+wallFit.plane.intercept-.036;
+   p.push(x,q.yMin,z,x,q.yMax,z);uv.push(j/cols,0,j/cols,1);if(j){const n=j*2;ix.push(n-2,n-1,n,n-1,n+1,n);}
+  }
+  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(p,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ix);geo.computeVertexNormals();
+  const m=new THREE.MeshStandardMaterial({map:t,roughness:.94,side:THREE.DoubleSide,transparent:true,depthWrite:false,alphaTest:.03,emissiveMap:t,emissive:0xffffff,emissiveIntensity:.11});const mesh=new THREE.Mesh(geo,m);mesh.name='KartaView 2017 rectified measured wall';mesh.receiveShadow=true;mesh.renderOrder=2;scene.add(mesh);
+ }
+ // Close the river-side edge down to water level so raising the deck does
+ // not leave an unsupported floating slab. Existing railing is raised by
+ // the main scene using the same height function.
+ const rv=[],ru=[],ri=[];
+ for(let i=0;i<rows.length;i++){
+  const z=rows[i],x=shoreline(z)[0]+.045,h=wallHeight(z);rv.push(x,-1.25,z,x,h,z);ru.push(z/4,0,z/4,h/4);if(i){const n=i*2;ri.push(n-2,n-1,n,n-1,n+1,n);}
+ }
+ const rg=new THREE.BufferGeometry();rg.setAttribute('position',new THREE.Float32BufferAttribute(rv,3));rg.setAttribute('uv',new THREE.Float32BufferAttribute(ru,2));rg.setIndex(ri);rg.computeVertexNormals();const rm=stone.clone();rm.side=THREE.DoubleSide;
+ const rwall=new THREE.Mesh(rg,rm);rwall.receiveShadow=true;rwall.name='Lower promenade retaining body';scene.add(rwall);
+
  // A sparse layer of actual petal cutouts and leaf photos adds close-up
  // volume without billboarding the entire flower wall.
  const canvas=document.createElement('canvas');canvas.width=256;canvas.height=128;const cx=canvas.getContext('2d',{willReadFrequently:true});cx.drawImage(flowers.image,0,0,256,128);const pix=cx.getImageData(0,0,256,128).data;
  const redCards=[],greenCards=[];let rng=1949;const rand=()=>((rng=(rng*1664525+1013904223)>>>0)/4294967296);
  for(let k=0;k<2300;k++){
-  const z=135+rand()*100,y=.18+rand()*2.6,u=(z-135)/6.2,phase=u%2,texU=phase>1?2-phase:phase,v=(y-.14)/2.7;
+  const z=135+rand()*100,y=.18+rand()*(wallHeight(z)-.34),u=(z-135)/6.2,phase=u%2,texU=phase>1?2-phase:phase,v=(y-.14)/(wallHeight(z)-.24);
+  if(measured&&z>=zMin&&z<=zMax&&y>=wallFit.rectification.yMin&&y<=wallFit.rectification.yMax)continue;
   const px=Math.min(255,Math.max(0,Math.floor(texU*256))),py=Math.min(127,Math.max(0,Math.floor((1-v)*128))),i=(py*256+px)*4;
   const r=pix[i],g=pix[i+1],b=pix[i+2],size=.075+rand()*.10;
   const item=[wallX(z)-.07-rand()*.065,y,z,size,(rand()-.5)*.7];
@@ -60,9 +90,9 @@ export async function buildFlowerWalk(scene,paving){
  function piece(z1,z2,base,depth,height,material,offset=0){
   const x1=wallX(z1)+offset,x2=wallX(z2)+offset,dx=x2-x1,dz=z2-z1;const o=new THREE.Mesh(box,material);o.position.set((x1+x2)/2,base,(z1+z2)/2);o.scale.set(depth,height,Math.hypot(dx,dz)+.04);o.rotation.y=Math.atan2(dx,dz);o.castShadow=true;o.receiveShadow=true;scene.add(o);
  }
- for(let z=135;z<235;z+=2){piece(z,z+2,.08,.35,.16,stone,-.06);piece(z,z+2,2.87,.40,.14,cap,-.03);}
+ for(let z=135;z<235;z+=2){piece(z,z+2,.08,.35,.16,stone,-.06);piece(z,z+2,(wallHeight(z)+wallHeight(z+2))/2-.07,.40,.14,cap,-.03);}
  // Dark transverse stone joints visible in the source lower plaza.
  // Exact spacing is estimated and deliberately restricted to this study.
  for(let z=147;z<235;z+=22){const a=promenade(z).roadEast+.3,b=wallX(z);const band=new THREE.Mesh(box,dark);band.position.set((a+b)/2,.034,z);band.scale.set(b-a,.024,.39);scene.add(band);}
- return {triangles:idx.length/3,segmentLength:100,wallHeight:2.94,flowerCards:redCards.length+greenCards.length,source:'Balon Greyjoy, 2019 · CC0',bounds:flowerBounds};
+ return {triangles:idx.length/3,segmentLength:100,wallHeight:measured?4.1:2.94,measuredMeters:measured?zMax-zMin:0,measuredInliers:measured?wallFit.inliers:0,flowerCards:redCards.length+greenCards.length,source:'Balon Greyjoy, 2019 · CC0',bounds:flowerBounds};
 }

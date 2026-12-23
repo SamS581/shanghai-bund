@@ -113,3 +113,31 @@ and leaf textures already in the ledger are reused; this is still authored
 vegetation, not a captured scan. Four arbitrary elevated Customs House roof
 blocks are omitted when the detailed photographed Customs House is loaded,
 rather than placing generic window masses on top of its roof.
+
+### Checkpoint 74 — measured southern flower-wall surface
+The public 2017 KartaView sequence registered 21/22 images in one component,
+4,545 sparse points, 1.043 px mean reprojection error. The all-camera GPS fit
+was explicitly rejected (27.3 m held-out median, unphysical camera heights).
+After rejecting the three bad boundary views, the contiguous 040–057
+interior spans 219.5 m with median held-out GPS discrepancy 2.20 m (max 4.20 m).
+The 1.65 m road-camera height is assumed, not externally surveyed.
+
+Near-wall stereo from frame 050 supported 3,728 selected pixels (38.5%;
+median relative depth disagreement 0.39% against 140 triangulated features
+from the same dataset). Frame 048 is lower-confidence (5.7% disagreement);
+055 and 056 were rejected as unreliable despite matching many pixels. A
+vertical-plane fit of 2,309 inliers has 0.130 m median plane residual and a
+0.240 m median offset from the independently mapped upper walkway edge.
+This is local internal consistency, not proof of 13 cm absolute accuracy.
+The supported z span (5th–95th percentiles) is 156.1–177.9 m, supported
+surface y range 1.46–3.78 m. Tracing the wall's top image edge projects to
+median y≈4.73 m, but this has additional datum/registration uncertainty.
+
+The lower flower walkway mode now replaces a 21.7 m section's arbitrary wall
+alignment with that fitted plane and rectified observed imagery wherever
+supported (54.5% of the rectangular map). The upper ledge height is a
+conservative local estimate of 4.1 m, smoothly returning to its prior
+2.94 m outside the fitted segment; the raised rail and retaining body
+follow the same heights. The texture is from 2017 and the missing parts
+retain the attributed 2019 flower pattern. No entire-route survey is implied.
+The mode can disable the local fit with `kartaWall=off`.
