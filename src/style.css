@@ -13,3 +13,17 @@
 #north,#south{margin-top:6px;font-size:12px}body.immersive header{visibility:hidden}
 
 #facade-credit{position:absolute;left:7px;bottom:28px;font:11px Arial;color:white;background:#142c39c9;padding:4px 7px;border-radius:3px;max-width:min(420px,90vw)}#facade-credit a{color:#e9d3a9}#facade-credit summary{cursor:pointer}#facade-credit div{padding:6px 2px;line-height:1.5}
+
+#guide{width:min(475px,calc(100vw - 20px));min-width:0;max-height:76vh;overflow-y:auto;padding:13px 15px;text-align:center}
+#guide p{margin:7px 0 9px;color:#cddde5}
+#guide .primary-controls{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#guide .mode-controls{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-top:7px}
+#guide .study-controls{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:6px}
+#guide button{margin:0;font-size:12px;min-height:33px;padding:7px 8px}
+#guide #start{min-width:170px;font-size:14px}
+#guide #realism-preview{border-color:#e0bc89;color:#f3d9ac;background:#31505d}
+#studies{margin-top:10px;border-top:1px solid #ffffff2f;padding-top:8px;text-align:left}
+#studies summary{font-size:13px;color:#c8d8e0;cursor:pointer;user-select:none;text-align:center}
+#studies[open]{max-height:42vh;overflow:auto}
+#guide button[hidden]{display:none!important}
+@media(max-width:600px){#guide{bottom:44px;width:calc(100vw - 24px);max-height:68vh}#guide button{font-size:11px}header{padding:10px 14px}}

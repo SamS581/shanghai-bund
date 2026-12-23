@@ -26,12 +26,13 @@ if(params.get('panoramaStudy')==='1'){await import('./panoramaStudy.js');}else i
 const referenceName=params.get('reference');
 const reference=referenceViews[referenceName];
 const capture=params.has('capture')||!!reference;
-const quality=params.get('quality')==='high'?'high':capture||params.get('quality')==='low'?'low':'auto';
+const realism=params.get('realism')==='1';
+const quality=params.get('quality')==='high'||(realism&&capture&&params.get('quality')!=='low')?'high':capture||params.get('quality')==='low'?'low':'auto';
 const low=quality==='low';
 const night=params.get('weather')==='night';
 const detailedStreet=params.get('streetscape')!=='off';
-const photoSkyline=params.get('skylineCapture')==='1';
-const stereoSkyline=photoSkyline&&params.get('skylineStereo')==='1';
+const photoSkyline=params.get('skylineCapture')==='1'||(realism&&params.get('skylineCapture')!=='0');
+const stereoSkyline=photoSkyline&&(params.get('skylineStereo')==='1'||(realism&&params.get('skylineStereo')!=='0'));
 const julySkyline=photoSkyline&&params.get('skylineJuly')==='1'&&!night;
 const capturedFacade=night&&params.get('capturedFacade')==='1';
 const denseCapture=capturedFacade&&params.get('captureDense')==='1';
@@ -178,12 +179,12 @@ const streetStats=await buildStreet(scene,night,terraceStats,params.get('aerialC
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}
-const weatherButton=document.querySelector('#weather');weatherButton.textContent=night?'Switch to daytime':'Switch to night';weatherButton.onclick=()=>{const next=new URLSearchParams(location.search);if(night)next.delete('weather');else{next.set('weather','night');next.delete('photo')}location.search=next.toString();};
+const weatherButton=document.querySelector('#weather');weatherButton.textContent=night?'Switch to daytime':'Switch to night';weatherButton.onclick=()=>{const next=new URLSearchParams(location.search);if(night){if(realism&&next.get('skylineJuly')==='1')next.set('weather','sunny');else next.delete('weather');}else{next.set('weather','night');next.delete('photo')}location.search=next.toString();};
 const daylightButton=document.querySelector('#daylight');
 daylightButton.disabled=night;daylightButton.textContent=sunny?'Overcast daylight':'Sunny daylight';
 const julyButton=document.querySelector('#skyline-july');julyButton.textContent=julySkyline?'April photographic skyline':'July sunny stereo skyline';julyButton.onclick=()=>{const next=new URLSearchParams(location.search);if(julySkyline){next.delete('skylineJuly');next.delete('weather');}else{next.set('skylineCapture','1');next.set('skylineJuly','1');next.set('weather','sunny');next.delete('skylineStereo');next.delete('skylineStereoRaw');next.delete('skylineWarp');next.delete('capturedFacade');next.delete('photo');}location.search=next.toString();};
-const stereoButton=document.querySelector('#skyline-stereo');stereoButton.textContent=stereoSkyline?'Exit stereo skyline study':'Stereo skyline study';stereoButton.onclick=()=>{const next=new URLSearchParams(location.search);if(stereoSkyline){next.delete('skylineStereo');next.delete('skylineStereoRaw');}else{next.set('skylineCapture','1');next.set('skylineStereo','1');next.delete('skylineJuly');next.delete('weather');next.delete('skylineWarp');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
-const skylineButton=document.querySelector('#skyline-capture');skylineButton.textContent=photoSkyline?'Original modeled skyline':'Photographic skyline study';skylineButton.onclick=()=>{const next=new URLSearchParams(location.search);if(photoSkyline){next.delete('skylineCapture');next.delete('skylineJuly');next.delete('skylineStereo');next.delete('skylineStereoRaw');}else{next.set('skylineCapture','1');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
+const stereoButton=document.querySelector('#skyline-stereo');stereoButton.textContent=stereoSkyline?'Exit stereo skyline study':'Stereo skyline study';stereoButton.onclick=()=>{const next=new URLSearchParams(location.search);if(stereoSkyline){next.set('skylineStereo','0');next.delete('skylineStereoRaw');}else{next.set('skylineCapture','1');next.set('skylineStereo','1');next.delete('skylineJuly');next.delete('weather');next.delete('skylineWarp');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
+const skylineButton=document.querySelector('#skyline-capture');skylineButton.textContent=photoSkyline?'Original modeled skyline':'Photographic skyline study';skylineButton.onclick=()=>{const next=new URLSearchParams(location.search);if(photoSkyline){next.set('skylineCapture','0');next.delete('skylineJuly');next.delete('skylineStereo');next.delete('skylineStereoRaw');}else{next.set('skylineCapture','1');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
 const neuralReliefButton=document.querySelector('#neural-relief');neuralReliefButton.textContent=params.get('neuralRelief')==='1'?'Original facade relief':'Neural facade relief';neuralReliefButton.onclick=()=>{const next=new URLSearchParams(location.search);if(params.get('neuralRelief')==='1')next.delete('neuralRelief');else{next.set('neuralRelief','1');next.set('plaza','1');next.delete('weather');}location.search=next.toString();};
 document.querySelector('#neural-row').onclick=()=>{location.search='?neuralStudy=1'};
 document.querySelector('#panorama-study').onclick=()=>{location.search='?panoramaStudy=1'};
@@ -191,6 +192,7 @@ document.querySelector('#track-study').onclick=()=>{location.search='?trackStudy
 document.querySelector('#corrected-track').onclick=()=>{location.search='?trackStudy=1&correctedTrack=1'};
 document.querySelector('#corrected-overlay').textContent=correctedOverlay?'Return to waterfront':'Corrected photographic street overlay';
 document.querySelector('#corrected-overlay').onclick=()=>{location.search=correctedOverlay?'':'?correctedOverlay=1'};
+document.querySelector('#realism-preview').textContent=realism?'Exit best realism preview':'Best realism preview';document.querySelector('#realism-preview').onclick=()=>{location.search=realism?'':'?realism=1&skylineCapture=1&skylineStereo=1';};
 document.querySelector('#southern-row').onclick=()=>{if(correctedOverlay||flowerClose||customsClose||lionClose){location.search='?southView=1';return;}setSouthernView();};
 document.querySelector('#extended-dense').onclick=()=>{location.search='?videoWalkStudy=1&extendedDense=1'};
 document.querySelector('#aerial-study').onclick=()=>{location.search='?aerialStudy=1'};
@@ -202,7 +204,7 @@ const customsButton=document.querySelector('#customs-close');customsButton.textC
 const plazaButton=document.querySelector('#plaza');plazaButton.textContent=plaza?'River-edge corridor':'Explore plaza and sidewalk';plazaButton.onclick=()=>{const next=new URLSearchParams(location.search);if(plaza)next.delete('plaza');else next.set('plaza','1');location.search=next.toString();};
 document.querySelector('#dense-capture').onclick=()=>{location.search='?weather=night&capturedFacade=1&captureDense=1&captureView=1&plaza=1'};
 const capturedButton=document.querySelector('#captured-facade');capturedButton.textContent=capturedFacade?'Original night facade':'Captured night facade';capturedButton.onclick=()=>{const next=new URLSearchParams(location.search);if(capturedFacade){next.delete('capturedFacade');next.delete('capturePoints');next.delete('captureRaw');next.delete('captureDense');next.delete('captureView')}else{next.set('weather','night');next.set('capturedFacade','1');next.set('captureView','1');next.delete('photo')}location.search=next.toString();};
-daylightButton.onclick=()=>{const next=new URLSearchParams(location.search);if(sunny){next.delete('weather');next.delete('skylineJuly');}else next.set('weather','sunny');location.search=next.toString();};
+daylightButton.onclick=()=>{const next=new URLSearchParams(location.search);if(sunny){next.delete('weather');next.delete('skylineJuly');}else{next.set('weather','sunny');if(realism&&photoSkyline){next.set('skylineCapture','1');next.set('skylineJuly','1');}}location.search=next.toString();};
 async function loadPhotos(){if(!photoProjection){const {createPhotoProjection}=await import('./photoProjection.js');photoProjection=await createPhotoProjection(cityNodes,renderer,{occlusion:params.get('photoOcclusion')!=='off'});}return photoProjection;}
 if(photoEnabled){await loadPhotos();photoButton.textContent='Photo detail: on';}
 photoButton.onclick=async()=>{if(!photoEnabled){photoButton.disabled=true;photoButton.textContent='Loading photos…';try{await loadPhotos();photoEnabled=true;}catch(e){console.error(e);}finally{photoButton.disabled=false;}}else photoEnabled=false;photoButton.textContent=photoEnabled?'Photo detail: on':'Photo detail: off';};
@@ -233,6 +235,13 @@ function updateShadows(time){
  }
 }
 let composer=null;
+let aoEnabled=false;
+if(realism&&!night&&!low&&params.get('ao')!=='off'){
+ const [{EffectComposer},{RenderPass},{OutputPass},{ContactAOPass}]=await Promise.all([import('three/addons/postprocessing/EffectComposer.js'),import('three/addons/postprocessing/RenderPass.js'),import('three/addons/postprocessing/OutputPass.js'),import('./contactAO.js')]);
+ const size=renderer.getDrawingBufferSize(new THREE.Vector2()),target=new THREE.WebGLRenderTarget(size.x,size.y,{type:THREE.HalfFloatType,depthBuffer:true,stencilBuffer:false});
+ target.depthTexture=new THREE.DepthTexture(size.x,size.y,THREE.UnsignedIntType);target.depthTexture.minFilter=target.depthTexture.magFilter=THREE.NearestFilter;
+ composer=new EffectComposer(renderer,target);composer.setPixelRatio(renderer.getPixelRatio());composer.setSize(innerWidth,innerHeight);composer.addPass(new RenderPass(scene,camera));composer.addPass(new ContactAOPass(camera));composer.addPass(new OutputPass());aoEnabled=true;
+}
 if(night&&!low){
  const [{EffectComposer},{RenderPass},{UnrealBloomPass},{OutputPass}]=await Promise.all([import('three/addons/postprocessing/EffectComposer.js'),import('three/addons/postprocessing/RenderPass.js'),import('three/addons/postprocessing/UnrealBloomPass.js'),import('three/addons/postprocessing/OutputPass.js')]);
  composer=new EffectComposer(renderer);
@@ -296,6 +305,6 @@ function frame(now){
 }
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,southernStats:()=>({enabled:southernEnabled,textured:!!facadeMaps?.southern,buildings:southernEnabled?3:0,reliefCells:facadeMaps?.southern?.reliefData?.measuredCells??0}),setCorrectedOverlay:b=>{correctedOverlayVisible=!!b;},flowerStats:()=>flowerStats,streetStats:()=>streetStats,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,photoVisitorCount:()=>visitors.photoCount??0,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,lionStats:()=>lionStats?{location:lionStats.location.toArray(),triangles:lionStats.triangles,southTriangles:lionStats.southTriangles,southLocation:lionStats.southLocation.toArray(),observed:lionStats.observed}:null,videoOverlayStats:()=>videoOverlayStats?{triangles:videoOverlayStats.triangles,views:videoOverlayStats.views,newTriangles:videoOverlayStats.newTriangles}:null,neuralRelief:()=>!!facadeMaps?.neuralRelief,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
+window.__bund={camera,renderer,realismStats:()=>({enabled:realism,ao:aoEnabled,shadows:renderer.shadowMap.enabled,photoSkyline,stereoSkyline}),southernStats:()=>({enabled:southernEnabled,textured:!!facadeMaps?.southern,buildings:southernEnabled?3:0,reliefCells:facadeMaps?.southern?.reliefData?.measuredCells??0}),setCorrectedOverlay:b=>{correctedOverlayVisible=!!b;},flowerStats:()=>flowerStats,streetStats:()=>streetStats,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,photoVisitorCount:()=>visitors.photoCount??0,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats,lionStats:()=>lionStats?{location:lionStats.location.toArray(),triangles:lionStats.triangles,southTriangles:lionStats.southTriangles,southLocation:lionStats.southLocation.toArray(),observed:lionStats.observed}:null,videoOverlayStats:()=>videoOverlayStats?{triangles:videoOverlayStats.triangles,views:videoOverlayStats.views,newTriangles:videoOverlayStats.newTriangles}:null,neuralRelief:()=>!!facadeMaps?.neuralRelief,terraceStats:()=>terraceStats?{count:terraceStats.count,steps:terraceStats.steps,trees:terraceStats.trees.length}:null};requestAnimationFrame(frame);
 
 }
