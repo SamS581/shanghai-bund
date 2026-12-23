@@ -1,13 +1,14 @@
 import * as THREE from 'three';
 import {elevationStudy,waterfrontX,waterfrontHeight,railHeight,stairGates,stairCount,stairRise,gateAt,connectedRailHeight,connectedWaterfrontHeight,connectedCrestStations} from './waterfrontElevation.js';
+import {connectedSectionX,measuredWallBounds,isConnectedLowerStairs,connectedLowerStairCount,connectedLowerStairRise} from './connectedWallProfile.js';
 import {shoreline,promenade} from './geography.js';
 import {assetUrl} from './assets.js';
 // A single triangulated surface, shared with the camera-height function.
 // The cross-section boundary stations coincide with the piecewise profile.
 export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,rows,wallMaps=null,night=false,landscapeMaps=null,connected=false){
- const heightAt=connected?connectedWaterfrontHeight:waterfrontHeight,crestAt=connected?connectedRailHeight:railHeight;
+ const heightAt=connected?connectedWaterfrontHeight:waterfrontHeight,crestAt=connected?connectedRailHeight:railHeight,xAt=connected?connectedSectionX:waterfrontX;
  const begin=connected?connectedCrestStations[0][0]:elevationStudy.begin,end=connected?connectedCrestStations.at(-1)[0]:elevationStudy.end;
- const zSamples=[...new Set([...rows.map(r=>r[0]),...Array.from({length:301},(_,i)=>-450+i*3),...Object.values(elevationStudy).filter(x=>typeof x==='number'&&x<0),...stairGates.flatMap(g=>[g.start,g.end]),...(connected?connectedCrestStations.map(r=>r[0]):[])])].sort((a,b)=>a-b);
+ const zSamples=[...new Set([...rows.map(r=>r[0]),...Array.from({length:301},(_,i)=>-450+i*3),...Object.values(elevationStudy).filter(x=>typeof x==='number'&&x<0),...stairGates.flatMap(g=>[g.start,g.end]),...(connected?[...connectedCrestStations.map(r=>r[0]),...Array.from({length:281},(_,i)=>135+i*.25),measuredWallBounds.minZ,measuredWallBounds.maxZ,measuredWallBounds.minZ-measuredWallBounds.transitionM,measuredWallBounds.maxZ+measuredWallBounds.transitionM]:[])])].sort((a,b)=>a-b);
  const m=material.clone(),w=westMaterial.clone();w.color.setHex(0xc1c0b8);
  function mesh(points,uv,ix,mat,name){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(points,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(ix);g.computeVertexNormals();const o=new THREE.Mesh(g,mat);o.name=name;o.receiveShadow=true;scene.add(o);return o;}
  const b=elevationStudy.breakpoints;
@@ -22,9 +23,10 @@ export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,r
   // two explicit stairs. Each triangle station matches the analytical floor.
   for(let i=0;i<zSamples.length-1;i++){
    const z0=zSamples[i],z1=zSamples[i+1];if(k===3&&gateAt((z0+z1)/2))continue;
+   if(connected&&k===1&&isConnectedLowerStairs(.25,(z0+z1)/2))continue;
    const plantedZone=!!landscapeMaps&&k===3&&z0>=elevationStudy.plateauBegin&&z1<=elevationStudy.plateauEnd;const vv=plantedZone?pv:v,uu=plantedZone?pu:uv,ii=plantedZone?pi:ix;const n=vv.length/3;
    if(plantedZone)plantRanges.push([z0,z1]);
-   for(const z of [z0,z1]){const a=waterfrontX(b[k],z),c=waterfrontX(b[k+1],z);vv.push(a,heightAt(a,z,true),z,c,heightAt(c,z,true),z);uu.push(a/3,z/3,c/3,z/3);}
+   for(const z of [z0,z1]){const a=xAt(b[k],z),c=xAt(b[k+1],z);vv.push(a,heightAt(a,z,true),z,c,heightAt(c,z,true),z);uu.push(a/3,z/3,c/3,z/3);}
    ii.push(n,n+2,n+1,n+1,n+2,n+3);
   }
   mesh(v,uv,ix,k>=3?m:w,'Elevation section '+k);if(pv.length)mesh(pv,pu,pi,planted,'Elevation section planted slope');
@@ -47,6 +49,22 @@ export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,r
   for(const zz of [gate.start,gate.end]){
    const a=waterfrontX(t0,zz),c=waterfrontX(t1,zz),pts=[a,1.2,zz-.14,c,3.4,zz-.14,c,3.65,zz-.14,a,1.45,zz-.14,a,1.2,zz+.14,c,3.4,zz+.14,c,3.65,zz+.14,a,1.45,zz+.14],ix=[0,1,2,0,2,3,4,6,5,4,7,6,0,4,5,0,5,1,3,2,6,3,6,7,1,5,6,1,6,2,0,3,7,0,7,4],uv=Array(16).fill(0);
    const mat=riserMat.clone();mat.side=THREE.DoubleSide;mesh(pts,uv,ix,mat,'Elevation stair side divider');
+  }
+ }
+
+ // Local broad granular stairs at the base of the measured wall. These are
+ // photo-informed authored dimensions, not stereo-measured treads.
+ if(connected){
+  const z=zSamples.filter(z=>z>=measuredWallBounds.minZ&&z<=measuredWallBounds.maxZ);
+  for(let k=0;k<connectedLowerStairCount;k++){
+   const a=.16+.20*k/connectedLowerStairCount,c=.16+.20*(k+1)/connectedLowerStairCount,base=k*connectedLowerStairRise,v=[],uv=[],ix=[],rv=[],ru=[],ri=[];
+   for(let i=0;i<z.length;i++){
+    const zz=z[i],x=xAt(a,zz),y=xAt(c,zz);
+    v.push(x,base,zz,y,base,zz);uv.push(x/1.6,zz/1.6,y/1.6,zz/1.6);rv.push(y,base,zz,y,base+connectedLowerStairRise,zz);ru.push(zz/2,0,zz/2,connectedLowerStairRise/2);
+    if(i){const n=i*2;ix.push(n-2,n,n-1,n-1,n,n+1);ri.push(n-2,n-1,n,n-1,n+1,n);}
+   }
+   mesh(v,uv,ix,topMat,'Elevation stair tread');
+   const rm=riserMat.clone();rm.side=THREE.DoubleSide;mesh(rv,ru,ri,rm,'Elevation stair riser');
   }
  }
  // Photograph-informed dense hedge lines on the planted band. Keep
@@ -103,7 +121,7 @@ export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,r
   dummy.position.set((x0+x1)/2+.10,h-.085,z);dummy.rotation.set(0,Math.atan2(x1-x0,zb-za),0);dummy.scale.set(.43,.18,Math.hypot(x1-x0,zb-za)-.018);dummy.updateMatrix();cap.setMatrixAt(i,dummy.matrix);
  }
  cap.name='Seawall coping joints';cap.receiveShadow=true;cap.computeBoundingSphere();scene.add(cap);
- return {bands:b.length-1,stations:zSamples.length,peak:connected?4.1:3.4,middle:1.2,connected,crestStations:connected?connectedCrestStations:null,riverY:-.95,photographicWall:!!wallMaps,copingSegments:segments,stairGates:stairGates.length,stairTreads:stairGates.length*stairCount,plantedRanges:plantRanges.length};
+ return {bands:b.length-1,stations:zSamples.length,peak:connected?4.1:3.4,middle:1.2,connected,crestStations:connected?connectedCrestStations:null,riverY:-.95,photographicWall:!!wallMaps,copingSegments:segments,stairGates:stairGates.length,stairTreads:stairGates.length*stairCount+(connected?connectedLowerStairCount:0),plantedRanges:plantRanges.length};
 }
 // Keep generated props attached to the reconstructed surface without changing
 // underlying geographic placements or architecture. Instanced objects are

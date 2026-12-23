@@ -1,10 +1,12 @@
 import {plazaContains} from './geography.js';
 import {bounds} from './navigation.js';
+import {measuredWallBlocked,measuredWallWeight,connectedSectionFraction} from './connectedWallProfile.js';
 import {roadsidePlanterBlocked} from './roadsidePlanterLayout.js';
 import {planterBounds} from './planterLayout.js';
 import {accessPath,gateAt,waterfrontFraction,waterfrontHeight,stairGates,elevationStudy,connectedWaterfrontHeight} from './waterfrontElevation.js';
 function allowed(x,z,plants,connected){
- if(connected&&roadsidePlanterBlocked(x,z))return false;
+ if(connected&&(roadsidePlanterBlocked(x,z)||measuredWallBlocked(x,z)))return false;
+ if(connected&&measuredWallWeight(z)===1){const t=connectedSectionFraction(x,z);if(t>=.12&&t<.55)return true;}
  const fraction=waterfrontFraction(x,z);if(z>=elevationStudy.plateauBegin&&z<=elevationStudy.plateauEnd&&fraction>=.55&&fraction<.76&&!gateAt(z))return false;
  if(accessPath(x,z)){
   const g=gateAt(z),t=waterfrontFraction(x,z);
@@ -14,7 +16,7 @@ function allowed(x,z,plants,connected){
   return true;
  }
  if(!plazaContains(x,z))return false;
- const b=plants?planterBounds(z,.55):null;
+ const b=plants&&!(connected&&measuredWallWeight(z)>.7&&connectedSectionFraction(x,z)>.12&&connectedSectionFraction(x,z)<.82)?planterBounds(z,.55):null;
  return !b||x<b[0]||x>b[1];
 }
 export function walkElevationPlaza(p,yaw,f,s,dt,running=false,plants=true,connected=false){

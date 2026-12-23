@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import * as THREE from 'three';
 import {connectedRailHeight as crest,connectedWaterfrontHeight as height,connectedCrestStations,waterfrontX,stairGates,stairRise} from '../src/waterfrontElevation.js';
+import {connectedSectionX} from '../src/connectedWallProfile.js';
 import {buildElevationTerrain} from '../src/elevationGeometry.js';
 import {map,shoreline,plazaContains} from '../src/geography.js';
 import {walkElevationPlaza} from '../src/elevationNavigation.js';
@@ -14,7 +15,7 @@ for(let z=-200;z<=290;z+=.75){
  assert(crest(z)>=2.94&&crest(z)<=4.100001);
  maxGrade=Math.max(maxGrade,Math.abs(crest(z+.1)-crest(z))/.1);
  for(let t=.027;t<.99;t+=.065){
-  const x=waterfrontX(t,z);ray.set(new THREE.Vector3(x,10,z),dir);
+  const x=connectedSectionX(t,z);ray.set(new THREE.Vector3(x,10,z),dir);
   const hit=ray.intersectObjects(surfaces)[0];assert(hit,JSON.stringify({x,z,t}));
   const error=Math.abs(hit.point.y-height(x,z));if(stairGates.some(g=>Math.abs(z-g.start)<1e-6||Math.abs(z-g.end)<1e-6)&&t>=.55&&t<.76)edgeError=Math.max(edgeError,error);else maxError=Math.max(maxError,error);samples++;
  }

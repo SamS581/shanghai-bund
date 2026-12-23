@@ -213,3 +213,25 @@ provides the surface material. Position/size estimates are explicit in the
 manifest, rather than a claim that each planter has been surveyed. The
 numerical test passed 680 collision approaches across all 17 elements and
 verified clearance along the upper route.
+
+### Checkpoint 79 — integrate the measured flower wall into connected terrain
+The same accepted 2017 fitted wall is now used by the shared connected terrain
+cross-section, rather than placed as a detached overlay in a separate mode.
+For its observed 21.74 m extent the near-vertical 0.36 m-wide cross-section
+straddles the fitted geographic plane, with a local middle terrace at the
+conservative 0.8 m height and crest at 4.1 m. Both are estimates from the
+previous single-network fit, not a surveyed elevation. The shape blends
+back over 12 m approaches. The texture reuses the earlier CC BY-SA composite
+(only ~32% directly observed). An outward-only portion of the 365-cell
+regularized relief is applied to avoid embedding the photographic surface
+through the supporting terrain; the crest planting and coping are modeled.
+
+The broad steps at the base are **photo-informed estimates**: five 16 cm
+rises over a 3 m run. We attempted independent known-pose sparse stereo
+with eight 2017 views and 13 camera pairs, 22 candidate terrace points under
+1.8 px reprojection, but zero had cross-pair support within 0.65 m, so
+none is used as measured stair geometry. The rejection report and matching
+script are preserved for reproducibility. The two new lower stair crossings
+passed at the intended 0.16 m step size, while the steep wall is blocked.
+Full 490 m navigation, the 17 roadside planter collision checks, and the
+9,810-sample mesh-height consistency check passed.
