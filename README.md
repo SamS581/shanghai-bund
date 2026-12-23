@@ -21,3 +21,7 @@ Use a local metric coordinate frame anchored to surveyed geographic coordinates.
 
 ## Status
 Project initialized. No reconstruction assets acquired, renderer implemented or visual benchmarks performed yet. Asset availability and licensing are the primary feasibility gates.
+
+## Prototype 0.1 — development checkpoint
+\`npm ci\`, then \`npm run dev\`. Open the printed local URL. Click Explore to lock the mouse; WASD/arrow keys move, Shift runs, Esc releases. East/west buttons orient the camera. The 360 m route and rail collision are **illustrative**, not surveyed. This is an authored Three.js/WebGL study, not a photographic reconstruction. 
+\`npm run build\` builds the static application. \`npx playwright install chromium --only-shell\` installs the test browser; \`npm test\` checks navigation and browser rendering. 
