@@ -19,7 +19,7 @@ def crop(p,root,size,dir):
     u,v=project(q,rgb.shape[1],rgb.shape[0]);im=cv2.remap(rgb,u,v,cv2.INTER_LINEAR,borderMode=cv2.BORDER_WRAP);u1,v1=project(q,lab.shape[1],lab.shape[0]);label=cv2.remap(lab,u1,v1,cv2.INTER_NEAREST,borderMode=cv2.BORDER_WRAP)
     dynamic=cv2.dilate(np.uint8((label>=11)&(label<=18)),np.ones((7,7),np.uint8))>0
     static=np.isin(label,[2,3,4,5,6,7,8])&~dynamic
-    return im,static.astype(np.uint8),world,C,camera,np.float32(f),q
+    sky=((label==10)&(world[...,1]>.035));sky=cv2.erode(np.uint8(sky),np.ones((5,5),np.uint8));return im,static.astype(np.uint8),world,C,camera,np.float32(f),q,sky
 def seed_points(root,fine,train,plane,max_points):
     P=[];colors=[];sources=[];agree=[]
     for i,p in enumerate(train):
@@ -61,8 +61,8 @@ def prepare(root,fine,out,size,max_points,plane):
     np.savez_compressed(ds/'initial.npz',xyz=P,color=c,axes=axes,scale=scale,sourceCount=V)
     rows=[];evalrows=[]
     for p in train+held:
-        img,mask,world,C,M,f,q=crop(p,root,size,direction);cover=coverage(P,C,M,f,size);m=(mask>0)&(cover>0)
-        folder=ds if p['role']=='train' else ev;id=p['id'];Image.fromarray(img).save(folder/(id+'-color.png'));Image.fromarray(np.uint8(mask*255)).save(folder/(id+'-static.png'));Image.fromarray(np.uint8(m)*255).save(folder/(id+'-fit.png'))
+        img,mask,world,C,M,f,q,sky=crop(p,root,size,direction);cover=coverage(P,C,M,f,size);m=(mask>0)&(cover>0)
+        folder=ds if p['role']=='train' else ev;id=p['id'];Image.fromarray(img).save(folder/(id+'-color.png'));Image.fromarray(np.uint8(mask*255)).save(folder/(id+'-static.png'));Image.fromarray(np.uint8(m)*255).save(folder/(id+'-fit.png'));Image.fromarray(sky*255).save(folder/(id+'-sky.png'))
         row={'id':id,'role':p['role'],'C':C.tolist(),'rotationWorldToCamera':M.tolist(),'focal':float(f),'size':size,'directionWorld':direction,'staticPixels':int(mask.sum()),'seedSupportedPixels':int(m.sum())}
         # Depth supervision only from actual training stereo. Never inspect a
         # holdout depth map. Use perspective-forward metric depth.

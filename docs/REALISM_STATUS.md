@@ -730,3 +730,19 @@ Actual CUDA matrix multiplication verified. No full original holdouts
 are transferred to the training computer. Official installation source:
 https://pytorch.org/get-started/previous-versions/ and Python NuGet package
 https://www.nuget.org/packages/python/3.11.9.
+
+### Checkpoint 102 — 1,200 GPU optimization steps and withheld-view validation
+The first 36,000-primitive GPU model trained at 384 × 384 in 157 seconds
+(peak torch GPU allocation approximately 380 MiB; driver overhead separate).
+Mean training fit MAE decreased 0.12757 → 0.05312. Mean of three wholly
+heldout, predefined static seed-supported regions: MAE 0.12283 → 0.08165
+(33.5% reduction), PSNR 15.07 → 17.64 dB, alpha above .35 86.6% → 98.6%.
+Across all static pixels, including those lacking initial measured coverage,
+MAE 0.16520 → 0.13180 and alpha coverage 60.7% → 72.5%. These are actual
+optimized radiance renders, not projected original heldout photos. The
+near vegetation and upper historic architecture are improved, while
+the modeled western scene remains incomplete and sky halos remain visible.
+GPU is idle following the first run. A second, 512-pixel training-only
+dataset is prepared with 85,000 candidate measured seeds, residual-guided
+density increase and a sky-alpha silhouette constraint. Its results are
+not yet known.
