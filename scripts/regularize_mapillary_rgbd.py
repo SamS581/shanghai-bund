@@ -16,8 +16,12 @@ polys=[
  [(172,505),(985,505),(985,550),(935,560),(900,563),(860,572),(824,580),(800,592),(770,598),(735,603),(720,612),(680,615),(630,616),(565,613),(515,607),(460,599),(420,594),(380,583),(340,578),(300,566),(260,552),(210,541),(172,528)],
  [(166,505),(995,505),(995,552),(961,550),(922,570),(881,585),(848,592),(810,602),(770,609),(730,616),(660,621),(600,620),(530,616),(475,607),(424,597),(365,580),(330,576),(295,566),(250,554),(210,543),(172,530)],
  [(165,505),(997,505),(997,542),(965,553),(920,572),(880,586),(838,600),(790,610),(740,620),(695,627),(640,631),(575,625),(510,620),(452,610),(402,600),(354,587),(320,581),(270,568),(225,555),(190,540),(165,529)]]
+extra_polys=[
+ [(172,506),(985,506),(985,550),(935,560),(900,565),(860,577),(815,590),(780,602),(745,613),(700,617),(650,618),(600,619),(550,616),(500,610),(450,602),(400,590),(350,579),(300,564),(250,551),(200,540),(172,530)],
+ [(165,506),(997,506),(997,545),(960,554),(925,565),(880,581),(835,595),(790,607),(740,615),(690,621),(640,622),(590,619),(540,615),(490,608),(440,599),(390,589),(340,577),(290,566),(245,552),(195,540),(165,530)]]
 lamps=[[(342,8),(688,9),(940,10)],[(322,8),(483,10),(875,11)],[(296,8),(713,11),(960,9)]]
 for i,row in enumerate(meta['views']):
+ water_i={'1711232787134265':0,'1923943142310508':1}.get(row['id']);poly=polys[i] if water_i is None else extra_polys[water_i];lamp=lamps[i] if water_i is None else ([ (400,10),(784,10)] if water_i==0 else [(610,10),(928,10)])
  d=np.array(Image.open(a.raw/f'corridor-{i}-depth.webp'));dep=.4*np.power(1800/.4,(d[...,0].astype(np.float64)*256+d[...,1])/65535);obs=d[...,2]>127
  q=np.load(a.dense/f'dense-{i}.npz');sel=np.zeros((H,W),bool);sel[160:270,512:]=q['mask']
  # nearest observed sample only within the same manually traced architectural
@@ -32,8 +36,8 @@ for i,row in enumerate(meta['views']):
  gray=rgb.mean(-1);sat=(rgb.max(-1)-rgb.min(-1))/np.maximum(rgb.max(-1),.01);eye=row['eyeHeightAssumedM']
  gp=eye/np.maximum(-rays[...,1],.05);gmask=(v>.615)&(v<.94)&(gray>.28)&(gray<.80)&(sat<.26)&(dep>gp*.62)&(dep<gp*1.9)&~obs
  # Static water, manually bounded and excluding lamp poles; no exact flow model.
- wm=np.zeros((H,W),np.uint8);cv2.fillPoly(wm,[np.rint(np.array(polys[i])/2).astype(np.int32)],255)
- for x,r in lamps[i]:wm[:,max(0,(x-r)//2):min(W,(x+r)//2+1)]=0
+ wm=np.zeros((H,W),np.uint8);cv2.fillPoly(wm,[np.rint(np.array(poly)/2).astype(np.int32)],255)
+ for x,r in lamp:wm[:,max(0,(x-r)//2):min(W,(x+r)//2+1)]=0
  wm=(wm>0)&~obs
  water=np.clip((eye+4.35)/np.maximum(-rays[...,1],.012),12,650)
  dep[wm]=water[wm];dep[gmask]=gp[gmask]

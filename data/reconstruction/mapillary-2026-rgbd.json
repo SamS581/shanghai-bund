@@ -7,7 +7,7 @@
     512
   ],
   "depthEncoding": "log RG uint16 distance .4 to 1800 m; blue 255 only at cross-supported architecture",
-  "limits": "Static architecture cross-supported by multi-view stereo, remaining depth inferred from monocular output and sky/ground/skyline priors. Estimated vertical datum, no guarantee of correctness of near foreground; only short local capture corridor. No new viewpoint validation outside measured image centers.",
+  "limits": "Static architecture cross-supported by multi-view stereo, remaining depth inferred from monocular output and sky/ground/skyline priors. Estimated vertical datum, no guarantee of correctness of near foreground; only short local capture corridor. No new viewpoint validation outside measured image centers. Five captures interleaved at 2-second intervals. Additional source images cross-checked against the anchor stereo surfaces. Local inferred geometry and floating fallback do not establish full 3D reconstruction.",
   "views": [
     {
       "id": "1888609395834269",
@@ -299,6 +299,238 @@
         "inferredFacadePixels": 3892,
         "waterPlanePixels": 18131,
         "groundPlanePixels": 141399,
+        "distantEastPixels": 58800,
+        "observedPixelsUnchanged": true
+      }
+    },
+    {
+      "id": "1711232787134265",
+      "eyeHeightAssumedM": 2.597085908209848,
+      "observedPixels": 2539,
+      "inferredPixels": 521749,
+      "sectorFits": [
+        {
+          "headingDeg": 0,
+          "scale": 0.06773596529922596,
+          "offset": -0.003139398881556094,
+          "anchorMedianInvM": 0.004831426062170639,
+          "anchorCount": 18710
+        },
+        {
+          "headingDeg": 45,
+          "scale": 0.06710265572522099,
+          "offset": -0.0003116926982797295,
+          "anchorMedianInvM": 0.0019535172325530568,
+          "anchorCount": 23171
+        },
+        {
+          "headingDeg": 90,
+          "scale": 0.07506107966131961,
+          "offset": -0.001339924135347257,
+          "anchorMedianInvM": 0.0030533272165166967,
+          "anchorCount": 31458
+        },
+        {
+          "headingDeg": 135,
+          "scale": 0.08792343125932735,
+          "offset": 0.00011932187858475815,
+          "anchorMedianInvM": 0.0015602374302985562,
+          "anchorCount": 31390
+        },
+        {
+          "headingDeg": 180,
+          "scale": 0.0977751607526685,
+          "offset": 0.003957384911948609,
+          "anchorMedianInvM": 0.0026800132122339355,
+          "anchorCount": 23872
+        },
+        {
+          "headingDeg": 225,
+          "scale": 0.09750150268032633,
+          "offset": -0.0028874931235484892,
+          "anchorMedianInvM": 0.006045500186606045,
+          "anchorCount": 20246
+        },
+        {
+          "headingDeg": 270,
+          "scale": 0.08355764788271354,
+          "offset": -0.005448553419503938,
+          "anchorMedianInvM": 0.008638978603156183,
+          "anchorCount": 19052
+        },
+        {
+          "headingDeg": 315,
+          "scale": 0.07594171304191165,
+          "offset": -0.0010818967218167047,
+          "anchorMedianInvM": 0.003050228203073359,
+          "anchorCount": 18112
+        }
+      ],
+      "pose": {
+        "id": "1711232787134265",
+        "latitude": 31.239643609868,
+        "longitude": 121.48620799889,
+        "captureKey": "WS85oqDfABQcTmxRhGF0uv",
+        "captureTimeLocal": "2026-11-20T17:09:50+08:00",
+        "sourceLink": "https://www.mapillary.com/app/?pKey=1711232787134265",
+        "sha256": "1f622573863321eb474d9b7233bd09148a8bc2dc3a0d5c6fd16d81e4cacf3ef5",
+        "exportSize": [
+          2048,
+          1024
+        ],
+        "originalReportedSize": [
+          7680,
+          3840
+        ],
+        "cameraLocalM": [
+          7.6264395999120485,
+          5.997085908209848,
+          6.455030099831532
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9139050782436159,
+            -0.013084399866885872,
+            0.4057170275458671
+          ],
+          [
+            0.061496733428864,
+            0.9924069541913637,
+            -0.10652036917979457
+          ],
+          [
+            -0.4012426444660508,
+            0.12229977822033826,
+            0.9077704029704573
+          ]
+        ],
+        "trainingTracks": 39,
+        "holdoutTracks": 9,
+        "heldoutMedianPixels": 0.28194018006111865,
+        "initialHeldoutMedianPixels": 0.31673633021388187,
+        "heldoutMaxPixels": 0.6390379668343916,
+        "gpsShiftM": 0.2917922222393071
+      },
+      "regularized": {
+        "inferredFacadePixels": 5765,
+        "waterPlanePixels": 15985,
+        "groundPlanePixels": 135524,
+        "distantEastPixels": 58800,
+        "observedPixelsUnchanged": true
+      }
+    },
+    {
+      "id": "1923943142310508",
+      "eyeHeightAssumedM": 3.027561125332738,
+      "observedPixels": 2394,
+      "inferredPixels": 521894,
+      "sectorFits": [
+        {
+          "headingDeg": 0,
+          "scale": 0.05924472440068356,
+          "offset": -0.0029197060256191533,
+          "anchorMedianInvM": 0.00458922011631803,
+          "anchorCount": 18330
+        },
+        {
+          "headingDeg": 45,
+          "scale": 0.06106010595828951,
+          "offset": -1.6889036462813096e-05,
+          "anchorMedianInvM": 0.0016530778327025256,
+          "anchorCount": 22631
+        },
+        {
+          "headingDeg": 90,
+          "scale": 0.06327826420879264,
+          "offset": -0.0011238218959809193,
+          "anchorMedianInvM": 0.0028285679969763397,
+          "anchorCount": 31090
+        },
+        {
+          "headingDeg": 135,
+          "scale": 0.07030453464103946,
+          "offset": -5.808385670401328e-06,
+          "anchorMedianInvM": 0.0017066906795972243,
+          "anchorCount": 33228
+        },
+        {
+          "headingDeg": 180,
+          "scale": 0.06842290416848007,
+          "offset": 0.0019901785878818374,
+          "anchorMedianInvM": 0.0008299732080810501,
+          "anchorCount": 27508
+        },
+        {
+          "headingDeg": 225,
+          "scale": 0.07459312213753991,
+          "offset": -0.00450046905784838,
+          "anchorMedianInvM": 0.006222250316877607,
+          "anchorCount": 21841
+        },
+        {
+          "headingDeg": 270,
+          "scale": 0.0744602901639785,
+          "offset": -0.007261518068990929,
+          "anchorMedianInvM": 0.009116458503434507,
+          "anchorCount": 19100
+        },
+        {
+          "headingDeg": 315,
+          "scale": 0.06518597754354977,
+          "offset": -0.0008764073441692063,
+          "anchorMedianInvM": 0.002769371498527686,
+          "anchorCount": 17381
+        }
+      ],
+      "pose": {
+        "id": "1923943142310508",
+        "latitude": 31.239696799434,
+        "longitude": 121.48621203046,
+        "captureKey": "WS85oqDfABQcTmxRhGF0uv",
+        "captureTimeLocal": "2026-11-20T17:09:54+08:00",
+        "sourceLink": "https://www.mapillary.com/app/?pKey=1923943142310508",
+        "sha256": "2b29aab17a5d02aa29f7781bf99bc1803f39ae81e19fdd4c10fb4301d9a5382c",
+        "exportSize": [
+          2048,
+          1024
+        ],
+        "originalReportedSize": [
+          7680,
+          3840
+        ],
+        "cameraLocalM": [
+          7.840964281399511,
+          6.427561125332738,
+          0.1577839639861192
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9137515718858947,
+            -0.009801809757419387,
+            0.40615512972451223
+          ],
+          [
+            0.05838223051628527,
+            0.9925009235431657,
+            -0.10739381698173517
+          ],
+          [
+            -0.4020566875901946,
+            0.12184351148683487,
+            0.9074715305025045
+          ]
+        ],
+        "trainingTracks": 37,
+        "holdoutTracks": 9,
+        "heldoutMedianPixels": 0.5100792950719445,
+        "initialHeldoutMedianPixels": 0.5615671303244301,
+        "heldoutMaxPixels": 15.022075814614064,
+        "gpsShiftM": 0.21224795582440265
+      },
+      "regularized": {
+        "inferredFacadePixels": 5251,
+        "waterPlanePixels": 16795,
+        "groundPlanePixels": 140266,
         "distantEastPixels": 58800,
         "observedPixelsUnchanged": true
       }

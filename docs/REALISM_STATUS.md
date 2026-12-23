@@ -400,3 +400,19 @@ spherical sweeps using the three anchor views recovered 2,539 and 2,394
 additional cross-supported reference pixels (30.5% and 30.6% of the
 conservative projected static regions), not filled geometry. Source
 hashes, licenses and exact links are in the new intermediate manifest.
+
+### Checkpoint 89 — five-view depth-tested corridor
+Five 360° RGB-D sources now supply the local corridor; only the three
+closest eligible cameras render each frame. A panoramic gap fallback
+replaces extreme stretched triangles only where no depth-supported
+render is available; it is explicitly not geometry. The original
+stretched-mesh diagnostic remains selectable. All 13 offline renders
+passed, including identical translated positions with and without
+the new intermediate sources. The appearance holdout on the same
+static-band mask improved normalized RGB MAE from 0.080 to 0.071 west,
+0.0234 to 0.0203 east, and 0.0398 to 0.0328 north. Median adjacent camera
+spacing is now approximately 2.9 m. This does not validate the moving
+crowd, near rails, foliage or full route. A separate ground plane
+photometric sweep found only about 5.2% pairwise support under its strict
+agreement threshold, so the estimated ground was not promoted to a
+measured dense pavement reconstruction.

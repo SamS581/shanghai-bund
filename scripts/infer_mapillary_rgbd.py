@@ -9,10 +9,10 @@ import cv2,numpy as np,onnxruntime as ort
 from PIL import Image
 from scipy.optimize import least_squares
 from scipy.ndimage import distance_transform_edt,gaussian_filter
-p=argparse.ArgumentParser();p.add_argument('frames',type=Path);p.add_argument('dense',type=Path);p.add_argument('model',type=Path);p.add_argument('out',type=Path);p.add_argument('report',type=Path);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
+p=argparse.ArgumentParser();p.add_argument('frames',type=Path);p.add_argument('dense',type=Path);p.add_argument('model',type=Path);p.add_argument('out',type=Path);p.add_argument('report',type=Path);p.add_argument('--poses',type=Path,default=Path('data/reconstruction/mapillary-2026-refined.json'));a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
 cv2.setNumThreads(2); opts=ort.SessionOptions();opts.intra_op_num_threads=6
 sess=ort.InferenceSession(str(a.model),opts,providers=['CPUExecutionProvider']);print('inputs',[(i.name,i.shape) for i in sess.get_inputs()],flush=True)
-poses=json.load(open('data/reconstruction/mapillary-2026-refined.json'))['poses']
+poses=json.load(open(a.poses))['poses']
 W,H=1024,512;N=518;f=N/2/np.tan(np.radians(53))
 u,v=np.meshgrid((np.arange(W)+.5)/W,(np.arange(H)+.5)/H);az=2*np.pi*u;el=(.5-v)*np.pi
 def unit(az,el):

@@ -1,0 +1,27 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0",
+  "method": "Source 1 excluded from render, exact same calibrated perspective. Static selected image bands are approximate and include some non-static pixels. Source 1 participated in camera and stereo depth calibration. Appearance holdout only, not held-out geometry.",
+  "views": [
+    {
+      "look": "bund",
+      "staticBandPixels": 237640,
+      "MAE_0to1": 0.07056686282157898,
+      "PSNR_dB": 15.955412683351591,
+      "fullMAE_0to1": 0.11342905461788177
+    },
+    {
+      "look": "pudong",
+      "staticBandPixels": 214593,
+      "MAE_0to1": 0.02030489780008793,
+      "PSNR_dB": 26.33746820548131,
+      "fullMAE_0to1": 0.07997754961252213
+    },
+    {
+      "look": "north",
+      "staticBandPixels": 183176,
+      "MAE_0to1": 0.03283756598830223,
+      "PSNR_dB": 22.28861922098104,
+      "fullMAE_0to1": 0.08690207451581955
+    }
+  ]
+}
