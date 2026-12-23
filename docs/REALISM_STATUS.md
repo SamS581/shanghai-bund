@@ -69,3 +69,13 @@ cross-section samples and 3,744 ray intersections (max error 0.020 m), with
 max river-edge longitudinal slope 4.25%. The comparison photographs do not
 yet validate all lateral widths; add local staircase access and better
 photographic material before switching the default.
+
+### Checkpoint 70 — photographic retaining face
+Actual river-facing concrete, drainage apertures, water staining and blue
+night illumination replace the earlier uniform sandstone. The geometry now
+includes a tapered face, lower toe and 80 short coping sections in the local
+elevation study. The night texture is emissive and participates in the existing
+real water reflection; river level and vessel geometry remain unchanged.
+The materials are repeating samples of licensed 2016/2026 photography, not a
+surveyed panel schedule. Nine checkpoint 69 offline renders passed, and both
+day/night photographic wall renders were verified.
