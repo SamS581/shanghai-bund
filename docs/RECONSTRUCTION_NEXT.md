@@ -146,3 +146,13 @@ npm run portable
 CHROMIUM_PATH=/path/to/chromium node scripts/verify_stereo_skyline.mjs
 ```
 The original numerical fit outputs are archived in `data/reconstruction/stereo/`. Feature ordering may vary by OpenCV version. The July view is now a training input, not an independent reference benchmark. A third independently located, calibrated photo and sufficiently dense lateral coverage remain important next steps.
+
+## v0.37 second source depth and color
+The April surface is reprojected into the July calibration to form a z-buffer prior. A reverse 101-plane depth sweep in the July camera from 400–2100 m has 56.2% heuristic confidence; after local consistency and first-source plausibility checks, 34.0% of the 112,583 masked pixels are directly accepted. Near the capture, the continuous 3D rays use that per-pixel surface. Because unobserved surfaces cannot be reconstructed from this pair alone, the appearance mode retains silhouette triangles and progressively contracts depth variation at wide baselines. April and July remain separately selectable because mixing their different lighting and sky conditions would introduce ghosting. Sky palette and foreground sunny lighting are approximate. Reverse depth agreement is internal, not independent geographic validation.
+ 
+Reproduce (with original source images set up as in v0.36):
+```sh
+python scripts/prepare_july_skyline.py
+npm run portable
+CHROMIUM_PATH=/path/to/chromium node scripts/verify_july_skyline.mjs
+```

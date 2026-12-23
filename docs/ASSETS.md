@@ -151,3 +151,10 @@ Inputs: Suicasmo's CC0 May 1 2025 photographs `The Bund 20250501.jpg`, `Bank of 
 - DvTor8303, [Pudong Skyline from The Bund 20260417](https://commons.wikimedia.org/wiki/File:Pudong_Skyline_from_The_Bund_20260417.jpg), CC0, original JPEG SHA256 `e42bd635f209f143c0f0d1e8cf6a9ea0d9f219a87b5614733f74a18fca7d53eb`.
 - Radosław Botev / Nomos Foundation, [Lujiazui from the Bund (1)](https://commons.wikimedia.org/wiki/File:Lujiazui_from_the_Bund_(1).jpg), [CC BY 3.0 Poland](https://creativecommons.org/licenses/by/3.0/pl/), July 23 2026, original JPEG SHA256 `36f521b0ebe1fa35e349daf6a9cc6621d665ccf233b1e8709e4c27233c3eb1ea`. Resized, tonal normalization and matched to the April image to estimate stereo range; no original July color image shipped.
 - Derived geographic/stereo depth map `pudong-stereo-depth.webp` SHA256 `73ce6df4a86c221a53b499c7fc3de316522b6599d57ea5f4a3b401416776029a` contains lossless packed radial distances with direct support (blue=255) and fallback (blue=80) labels. Map prior retains OSM attribution. The two original photos are not included in the repo.
+
+### v0.37 July sunny stereo
+The previously documented Radosław Botev / Nomos Foundation July source under CC BY 3.0 Poland is now used in `pudong-july-photo.webp`, a 1920 × 1440 resampled photograph with a hand-traced and GrabCut-refined skyline mask. `pudong-july-sky.webp` is a gradient sampled from the photographed sky, not a panorama; the original sky illumination is not calibrated. `pudong-july-depth.webp` contains reverse stereo depth and mapped fallback with the same support encoding as the April map. July source derivatives retain the attribution and [CC BY 3.0 Poland license](https://creativecommons.org/licenses/by/3.0/pl/).
+ 
+- `pudong-july-photo.webp`: SHA256 `6f1fde91af9537d59044232ae23d69a0760c35e840abed1b2c0077eeb876c1fc`
+- `pudong-july-depth.webp`: SHA256 `00350c50a993d0ea40df22b4a78d66e474c0e1290527ce65579272bee7a991a4`
+- `pudong-july-sky.webp`: SHA256 `9c203e50e66856cd1c7769a4719ad166fcd3dcaf22b78b699df2223b0c5f28e7`
