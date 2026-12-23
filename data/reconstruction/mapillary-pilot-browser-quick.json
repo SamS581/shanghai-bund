@@ -1,0 +1,145 @@
+{
+  "stats": {
+    "trainIds": [
+      "2295010288081784",
+      "1697557095096989",
+      "1864484418230663",
+      "1722904476022279",
+      "1465867939032468",
+      "3338907653165090",
+      "1884260326083547",
+      "4139087819565093",
+      "1165506732644108",
+      "1867284851090037"
+    ],
+    "stats": [
+      {
+        "observedTriangles": 15131,
+        "inferredTriangles": 228884
+      },
+      {
+        "observedTriangles": 16176,
+        "inferredTriangles": 210690
+      },
+      {
+        "observedTriangles": 16776,
+        "inferredTriangles": 211942
+      },
+      {
+        "observedTriangles": 16440,
+        "inferredTriangles": 219858
+      },
+      {
+        "observedTriangles": 14008,
+        "inferredTriangles": 215636
+      },
+      {
+        "observedTriangles": 14296,
+        "inferredTriangles": 221358
+      },
+      {
+        "observedTriangles": 14276,
+        "inferredTriangles": 220096
+      },
+      {
+        "observedTriangles": 14276,
+        "inferredTriangles": 218641
+      },
+      {
+        "observedTriangles": 11079,
+        "inferredTriangles": 232781
+      },
+      {
+        "observedTriangles": 9638,
+        "inferredTriangles": 244302
+      }
+    ]
+  },
+  "navigation": {
+    "checks": 560,
+    "spanM": 35.302537083958406
+  },
+  "records": [
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "hybrid",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "hybrid",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "hybrid",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "pilot": "All heldout images excluded from renderer assets; provider pose prior shared. Lateral and lower eye-height views are visual stress tests, not independent photographic ground truth."
+}

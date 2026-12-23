@@ -339,3 +339,13 @@ wall dimensions and decorative repetitions remain estimates.
 - **2025 owner multi-view skyline:** owner-authorized December 2025 original photographs. The repository contains only masked static architecture crops and cross-checked stereo depth derivatives, with raw files and complete EXIF remaining private. The five source cameras are independently lens-calibrated. Mesh projection rejects unsupported and occluded texels.
 - **Owner skyline photo-surface layers:** static masked owner-authorized architecture only, with measured and inferred depth explicitly distinguished. Clear-sky gradient uses sampled upper-sky colors from the owner's photo, not a new photographic panorama. The waterline correction and height-scale assumptions are documented separately.
 - **Shared 2026 pavement:** [andreymaznyak / Mapillary](https://www.mapillary.com/app/?pKey=1619003929977744), November 20, 2026, CC BY-SA 4.0. Five official panorama exports orthorectified with jointly refined relative camera poses. Pairwise color/patch consistency supplies the observed texture; alpha 190 marks bounded inferred small-hole interpolation, alpha 255 observed support. No raw personal photo is included.
+
+#### November 2026 seam pilot (checkpoint 97)
+The ten image IDs listed as train in data/reconstruction/mapillary-pilot-split.json
+are original Mapillary panoramas by andreymaznyak (November 20 2026):
+https://www.mapillary.com/app/?pKey=IMAGE_ID. Adaptations
+(public/mapillaryPilot/) are licensed CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/): downsampled and alpha-masked
+RGB, cross-supported stereo depth plus explicitly encoded monocular estimates,
+appearance-only inpainting, projected ground, limited inferred ground fill and
+sampled repeating stone. Three held-out original photos are not included.

@@ -1,0 +1,1073 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0, November 20 2026, modified RGB-D layers",
+  "model": "Depth Anything V2 Small ONNX",
+  "modelSha256": "afb6a5c28f3b6bf1618c6e43f02073ef9dfdc70e937502d51603e57b0a1df10c",
+  "dimensions": [
+    1024,
+    512
+  ],
+  "depthFlags": "RG log distance .4\u20131800 m; B=255 observed stereo, 160 inferred static, 96 common ground, 0 excluded; separate explicitly inferred appearance fallback.",
+  "limits": "Three whole held-out images not used. Monocular and far/sky priors are inferred, not measured. Inpainted appearance fallback is not geometry. Segmentation may miss dynamic objects.",
+  "views": [
+    {
+      "id": "2295010288081784",
+      "pose": {
+        "id": "2295010288081784",
+        "sequence": "WS85oqDfABQcTmxRhGF0uv",
+        "role": "train",
+        "cameraLocalM": [
+          6.779263158476299,
+          1.9486454091699243,
+          -23.33080544621223
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9216424414593936,
+            0.0011451537956905667,
+            0.38803852737009525
+          ],
+          [
+            -0.003694067394931539,
+            0.999976223970595,
+            0.005822830891595903
+          ],
+          [
+            -0.3880226333177611,
+            -0.006800008551070765,
+            0.9216247587369036
+          ]
+        ],
+        "classCounts": {
+          "0": 827176,
+          "1": 3667,
+          "2": 312516,
+          "3": 6034,
+          "4": 2450,
+          "5": 4188,
+          "6": 1913,
+          "7": 2106,
+          "8": 155420,
+          "9": 3014,
+          "10": 674750,
+          "11": 74484,
+          "12": 8932,
+          "13": 3726,
+          "14": 0,
+          "15": 0,
+          "16": 128,
+          "17": 1560,
+          "18": 2810
+        }
+      },
+      "observedDepthPixels": 41802,
+      "fineDepthPixels": 25129,
+      "staticInferredPixels": 304703,
+      "sharedGroundPixels": 120674,
+      "dynamicOrInvalidPixels": 70939,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 25210,
+          "medianInverseDepthResidual": 0.006964627661239633
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21716,
+          "medianInverseDepthResidual": 0.0012902559713550243
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 20900,
+          "medianInverseDepthResidual": 0.00038886108334949506
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 20807,
+          "medianInverseDepthResidual": 0.0022919709336407636
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21026,
+          "medianInverseDepthResidual": 0.0005971841759697301
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 25683,
+          "medianInverseDepthResidual": 0.0022365828790124054
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 23860,
+          "medianInverseDepthResidual": 0.0042108117706221165
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 32665,
+          "medianInverseDepthResidual": 0.00018560623873035628
+        }
+      ]
+    },
+    {
+      "id": "1697557095096989",
+      "pose": {
+        "id": "1697557095096989",
+        "sequence": "WS85oqDfABQcTmxRhGF0uv",
+        "role": "train",
+        "cameraLocalM": [
+          6.32954400862118,
+          1.9498767806408503,
+          -25.872095893438335
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9207788817734259,
+            0.0029301079453408515,
+            0.39007392292680565
+          ],
+          [
+            -0.006500371449636185,
+            0.9999481933076746,
+            0.007832998897855433
+          ],
+          [
+            -0.39003076295479006,
+            -0.009748085357940747,
+            0.9207502260552307
+          ]
+        ],
+        "classCounts": {
+          "0": 785097,
+          "1": 17905,
+          "2": 119366,
+          "3": 3511,
+          "4": 2128,
+          "5": 6461,
+          "6": 503,
+          "7": 1135,
+          "8": 148819,
+          "9": 561,
+          "10": 876014,
+          "11": 109961,
+          "12": 4615,
+          "13": 2402,
+          "14": 0,
+          "15": 0,
+          "16": 103,
+          "17": 4900,
+          "18": 1393
+        }
+      },
+      "observedDepthPixels": 51889,
+      "fineDepthPixels": 31387,
+      "staticInferredPixels": 280133,
+      "sharedGroundPixels": 132969,
+      "dynamicOrInvalidPixels": 81478,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 25159,
+          "medianInverseDepthResidual": 0.005913013988960837
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 23198,
+          "medianInverseDepthResidual": 0.0006796602248756581
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22139,
+          "medianInverseDepthResidual": 0.0006886070638725983
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22558,
+          "medianInverseDepthResidual": 0.0016633924938087555
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 24791,
+          "medianInverseDepthResidual": 0.0011137226058552207
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 26905,
+          "medianInverseDepthResidual": 0.0033029133919723333
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 23363,
+          "medianInverseDepthResidual": 0.003167459406792472
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 32792,
+          "medianInverseDepthResidual": 0.00018760150858740908
+        }
+      ]
+    },
+    {
+      "id": "1864484418230663",
+      "pose": {
+        "id": "1864484418230663",
+        "sequence": "WS85oqDfABQcTmxRhGF0uv",
+        "role": "train",
+        "cameraLocalM": [
+          6.246036378567306,
+          1.8938734355003075,
+          -28.285784533390796
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.919694960451451,
+            0.003791838218718043,
+            0.39261533551700056
+          ],
+          [
+            -0.008928410769542868,
+            0.9998967678781627,
+            0.011257755901347173
+          ],
+          [
+            -0.39253211741376554,
+            -0.01385913235837929,
+            0.9196338734784288
+          ]
+        ],
+        "classCounts": {
+          "0": 767793,
+          "1": 6685,
+          "2": 132390,
+          "3": 1864,
+          "4": 3580,
+          "5": 7986,
+          "6": 784,
+          "7": 983,
+          "8": 152177,
+          "9": 110,
+          "10": 883738,
+          "11": 108503,
+          "12": 8060,
+          "13": 3434,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 2768,
+          "18": 4019
+        }
+      },
+      "observedDepthPixels": 48606,
+      "fineDepthPixels": 30114,
+      "staticInferredPixels": 280951,
+      "sharedGroundPixels": 129467,
+      "dynamicOrInvalidPixels": 82809,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 24565,
+          "medianInverseDepthResidual": 0.006904091763257535
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21308,
+          "medianInverseDepthResidual": 0.0008554218831399866
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21469,
+          "medianInverseDepthResidual": 0.0004392370527598192
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 23653,
+          "medianInverseDepthResidual": 0.002734746052014527
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 25643,
+          "medianInverseDepthResidual": 0.00255721555719273
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 27130,
+          "medianInverseDepthResidual": 0.003920405299786355
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 22641,
+          "medianInverseDepthResidual": 0.0027069222681701532
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 32762,
+          "medianInverseDepthResidual": 0.00018923733164154092
+        }
+      ]
+    },
+    {
+      "id": "1722904476022279",
+      "pose": {
+        "id": "1722904476022279",
+        "sequence": "WS85oqDfABQcTmxRhGF0uv",
+        "role": "train",
+        "cameraLocalM": [
+          4.75246456637631,
+          1.8491975262975795,
+          -33.866391593002305
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9183750564330684,
+            0.0035624739951096085,
+            0.3956950397725401
+          ],
+          [
+            -0.012304910408934435,
+            0.9997330014425444,
+            0.019557990860753993
+          ],
+          [
+            -0.39551971493389065,
+            -0.022830562974123197,
+            0.9181736875411417
+          ]
+        ],
+        "classCounts": {
+          "0": 723489,
+          "1": 3944,
+          "2": 130224,
+          "3": 23948,
+          "4": 4886,
+          "5": 4702,
+          "6": 1953,
+          "7": 789,
+          "8": 184460,
+          "9": 0,
+          "10": 872579,
+          "11": 104274,
+          "12": 6920,
+          "13": 4273,
+          "14": 127,
+          "15": 0,
+          "16": 0,
+          "17": 5157,
+          "18": 13149
+        }
+      },
+      "observedDepthPixels": 38672,
+      "fineDepthPixels": 24587,
+      "staticInferredPixels": 291243,
+      "sharedGroundPixels": 117212,
+      "dynamicOrInvalidPixels": 84881,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21933,
+          "medianInverseDepthResidual": 0.004834485576158428
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22781,
+          "medianInverseDepthResidual": 0.0012678549351107186
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21371,
+          "medianInverseDepthResidual": 0.0003652068742024527
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 24516,
+          "medianInverseDepthResidual": 0.0022608721225229533
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 23929,
+          "medianInverseDepthResidual": 0.003269245727676627
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22094,
+          "medianInverseDepthResidual": 0.006457440689289145
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 19018,
+          "medianInverseDepthResidual": 0.0035255392526394036
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 32804,
+          "medianInverseDepthResidual": 0.0002077655009953116
+        }
+      ]
+    },
+    {
+      "id": "1465867939032468",
+      "pose": {
+        "id": "1465867939032468",
+        "sequence": "WS85oqDfABQcTmxRhGF0uv",
+        "role": "train",
+        "cameraLocalM": [
+          4.300865557381167,
+          1.8660862729953152,
+          -37.001264704507065
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9172184817707788,
+            0.0038284715305920212,
+            0.3983661625989915
+          ],
+          [
+            -0.016536202403080978,
+            0.9994579003759113,
+            0.0284685683914622
+          ],
+          [
+            -0.3980412173483936,
+            -0.032699360573480184,
+            0.9167845663567282
+          ]
+        ],
+        "classCounts": {
+          "0": 740709,
+          "1": 2345,
+          "2": 124010,
+          "3": 1864,
+          "4": 3731,
+          "5": 3789,
+          "6": 58,
+          "7": 1033,
+          "8": 155413,
+          "9": 64,
+          "10": 891745,
+          "11": 125689,
+          "12": 14642,
+          "13": 12381,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 1411,
+          "18": 5990
+        }
+      },
+      "observedDepthPixels": 26912,
+      "fineDepthPixels": 18653,
+      "staticInferredPixels": 284910,
+      "sharedGroundPixels": 118889,
+      "dynamicOrInvalidPixels": 95523,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 24100,
+          "medianInverseDepthResidual": 0.005928325670929661
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21407,
+          "medianInverseDepthResidual": 0.0007063102371643915
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 20844,
+          "medianInverseDepthResidual": 0.0004972079258274629
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22535,
+          "medianInverseDepthResidual": 0.00036971879294502973
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21670,
+          "medianInverseDepthResidual": 0.0034609531778985276
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 23814,
+          "medianInverseDepthResidual": 0.0045253120825327125
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 17960,
+          "medianInverseDepthResidual": 0.002271980173171831
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 32749,
+          "medianInverseDepthResidual": 0.00021102904626024168
+        }
+      ]
+    },
+    {
+      "id": "3338907653165090",
+      "pose": {
+        "id": "3338907653165090",
+        "sequence": "aQPvSjIhoViJLgMOdcxnEp",
+        "role": "train",
+        "cameraLocalM": [
+          5.372033138590599,
+          1.8627703869341319,
+          -44.80400450459528
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9998127697499536,
+            0.005324763895507274,
+            -0.018603019496393862
+          ],
+          [
+            -0.005174880025719807,
+            0.9999538379769645,
+            0.008095834228646355
+          ],
+          [
+            0.018645269149184032,
+            -0.007998050049569343,
+            0.9997941713841698
+          ]
+        ],
+        "classCounts": {
+          "0": 1141921,
+          "1": 1870,
+          "2": 195406,
+          "3": 22642,
+          "4": 10032,
+          "5": 1624,
+          "6": 238,
+          "7": 1662,
+          "8": 193385,
+          "9": 839,
+          "10": 373988,
+          "11": 107231,
+          "12": 14004,
+          "13": 13122,
+          "14": 254,
+          "15": 192,
+          "16": 182,
+          "17": 2968,
+          "18": 3314
+        }
+      },
+      "observedDepthPixels": 29523,
+      "fineDepthPixels": 17703,
+      "staticInferredPixels": 293439,
+      "sharedGroundPixels": 117075,
+      "dynamicOrInvalidPixels": 88196,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22312,
+          "medianInverseDepthResidual": 0.001208636292920248
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22347,
+          "medianInverseDepthResidual": 0.0013004794421942198
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21831,
+          "medianInverseDepthResidual": 0.0012136899184708235
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 23370,
+          "medianInverseDepthResidual": 0.0030135782960020374
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 24121,
+          "medianInverseDepthResidual": 0.005792369885275419
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21142,
+          "medianInverseDepthResidual": 0.0075061680777280555
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 21306,
+          "medianInverseDepthResidual": 0.0019643263485986384
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 32299,
+          "medianInverseDepthResidual": 0.00019563723298005715
+        }
+      ]
+    },
+    {
+      "id": "1884260326083547",
+      "pose": {
+        "id": "1884260326083547",
+        "sequence": "aQPvSjIhoViJLgMOdcxnEp",
+        "role": "train",
+        "cameraLocalM": [
+          4.479190428489977,
+          1.8396716470900687,
+          -46.43033344853865
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9998785567519655,
+            -0.0012233055438952449,
+            -0.015536256664766934
+          ],
+          [
+            0.001386012868470423,
+            0.9999442661734169,
+            0.010466303800094863
+          ],
+          [
+            0.015522587282269452,
+            -0.01048656618983155,
+            0.9998245252111049
+          ]
+        ],
+        "classCounts": {
+          "0": 1145745,
+          "1": 6698,
+          "2": 180872,
+          "3": 3052,
+          "4": 10033,
+          "5": 1137,
+          "6": 158,
+          "7": 1605,
+          "8": 194938,
+          "9": 1568,
+          "10": 404911,
+          "11": 109341,
+          "12": 10142,
+          "13": 4346,
+          "14": 1290,
+          "15": 2304,
+          "16": 64,
+          "17": 521,
+          "18": 6149
+        }
+      },
+      "observedDepthPixels": 31682,
+      "fineDepthPixels": 17708,
+      "staticInferredPixels": 292588,
+      "sharedGroundPixels": 121375,
+      "dynamicOrInvalidPixels": 83981,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21713,
+          "medianInverseDepthResidual": 0.002466212693605461
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22275,
+          "medianInverseDepthResidual": 0.001027673460528329
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 23654,
+          "medianInverseDepthResidual": 0.0004655050513530959
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 23554,
+          "medianInverseDepthResidual": 0.0012803135600044954
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 24701,
+          "medianInverseDepthResidual": 0.006322529478002159
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22773,
+          "medianInverseDepthResidual": 0.007907780376186318
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 21340,
+          "medianInverseDepthResidual": 0.002134529185099085
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 32045,
+          "medianInverseDepthResidual": 0.00018506503720666992
+        }
+      ]
+    },
+    {
+      "id": "4139087819565093",
+      "pose": {
+        "id": "4139087819565093",
+        "sequence": "aQPvSjIhoViJLgMOdcxnEp",
+        "role": "train",
+        "cameraLocalM": [
+          3.4160255255881045,
+          1.8061326699845477,
+          -49.72987065250187
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9998305881357519,
+            -0.0025626882908239956,
+            -0.018227113233886878
+          ],
+          [
+            0.002730622385035215,
+            0.9999540012857607,
+            0.009194509991700501
+          ],
+          [
+            0.018202712147018203,
+            -0.00924272369603285,
+            0.9997915949482532
+          ]
+        ],
+        "classCounts": {
+          "0": 1004149,
+          "1": 1031,
+          "2": 325013,
+          "3": 7893,
+          "4": 5294,
+          "5": 1536,
+          "6": 166,
+          "7": 111,
+          "8": 211244,
+          "9": 558,
+          "10": 384301,
+          "11": 125598,
+          "12": 7163,
+          "13": 4480,
+          "14": 0,
+          "15": 105,
+          "16": 198,
+          "17": 1126,
+          "18": 4908
+        }
+      },
+      "observedDepthPixels": 33676,
+      "fineDepthPixels": 17781,
+      "staticInferredPixels": 291298,
+      "sharedGroundPixels": 115741,
+      "dynamicOrInvalidPixels": 89526,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 19693,
+          "medianInverseDepthResidual": 0.0015562297878495676
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 20923,
+          "medianInverseDepthResidual": 0.0003992967170406332
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21007,
+          "medianInverseDepthResidual": 0.0011400534415646774
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22046,
+          "medianInverseDepthResidual": 0.0018871710821678016
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 23833,
+          "medianInverseDepthResidual": 0.005622848263921289
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 22517,
+          "medianInverseDepthResidual": 0.007649681930290127
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 19356,
+          "medianInverseDepthResidual": 0.0018345465517269621
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 31960,
+          "medianInverseDepthResidual": 0.00018642877739691787
+        }
+      ]
+    },
+    {
+      "id": "1165506732644108",
+      "pose": {
+        "id": "1165506732644108",
+        "sequence": "aQPvSjIhoViJLgMOdcxnEp",
+        "role": "train",
+        "cameraLocalM": [
+          3.4327687183583993,
+          1.7857518419204617,
+          -55.9124226069073
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9999039300800593,
+            0.0016328095125175024,
+            -0.013764612001360053
+          ],
+          [
+            -0.0015378676007421638,
+            0.9999749755748234,
+            0.006905301396348719
+          ],
+          [
+            0.013775542591663673,
+            -0.006883469853762679,
+            0.9998814191038244
+          ]
+        ],
+        "classCounts": {
+          "0": 678687,
+          "1": 5431,
+          "2": 578155,
+          "3": 5714,
+          "4": 8739,
+          "5": 1609,
+          "6": 327,
+          "7": 1736,
+          "8": 251275,
+          "9": 120,
+          "10": 381685,
+          "11": 148120,
+          "12": 5690,
+          "13": 2629,
+          "14": 8508,
+          "15": 0,
+          "16": 53,
+          "17": 6181,
+          "18": 215
+        }
+      },
+      "observedDepthPixels": 25050,
+      "fineDepthPixels": 14262,
+      "staticInferredPixels": 310272,
+      "sharedGroundPixels": 94621,
+      "dynamicOrInvalidPixels": 96308,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 18433,
+          "medianInverseDepthResidual": 0.0019261606486279115
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 17829,
+          "medianInverseDepthResidual": 0.00027982406079708495
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 17962,
+          "medianInverseDepthResidual": 0.00029301343671498206
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 20635,
+          "medianInverseDepthResidual": 0.0022023034265037447
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 20366,
+          "medianInverseDepthResidual": 0.00432666151706829
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 19467,
+          "medianInverseDepthResidual": 0.008059014275636052
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 14118,
+          "medianInverseDepthResidual": 0.002415340295810059
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 32106,
+          "medianInverseDepthResidual": 0.00019210107712474558
+        }
+      ]
+    },
+    {
+      "id": "1867284851090037",
+      "pose": {
+        "id": "1867284851090037",
+        "sequence": "aQPvSjIhoViJLgMOdcxnEp",
+        "role": "train",
+        "cameraLocalM": [
+          2.516720408987143,
+          1.7759638862642568,
+          -58.63334253017064
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9999194659360142,
+            -0.003583772849774478,
+            -0.012174490313657242
+          ],
+          [
+            0.0036650259998246334,
+            0.9999711168451005,
+            0.006658307591507767
+          ],
+          [
+            0.012150276813995772,
+            -0.006702391194472288,
+            0.9999037197278645
+          ]
+        ],
+        "classCounts": {
+          "0": 657194,
+          "1": 6016,
+          "2": 497368,
+          "3": 1636,
+          "4": 1479,
+          "5": 3068,
+          "6": 114,
+          "7": 1038,
+          "8": 245103,
+          "9": 0,
+          "10": 513118,
+          "11": 152074,
+          "12": 1962,
+          "13": 2006,
+          "14": 467,
+          "15": 0,
+          "16": 0,
+          "17": 656,
+          "18": 1575
+        }
+      },
+      "observedDepthPixels": 21651,
+      "fineDepthPixels": 12110,
+      "staticInferredPixels": 325861,
+      "sharedGroundPixels": 86031,
+      "dynamicOrInvalidPixels": 91457,
+      "inferredFits": [
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 17132,
+          "medianInverseDepthResidual": 0.0028168590556993077
+        },
+        {
+          "headingDeg": 59.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 17342,
+          "medianInverseDepthResidual": 0.00043296363932022834
+        },
+        {
+          "headingDeg": 119.99999999999999,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 19949,
+          "medianInverseDepthResidual": 0.000873558732525651
+        },
+        {
+          "headingDeg": 180.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 21833,
+          "medianInverseDepthResidual": 0.0019620625805337744
+        },
+        {
+          "headingDeg": 239.99999999999997,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 18293,
+          "medianInverseDepthResidual": 0.004433912296372864
+        },
+        {
+          "headingDeg": 300.0,
+          "pitchDeg": -5.729577951308233,
+          "anchors": 16188,
+          "medianInverseDepthResidual": 0.007751937683321949
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": -68.75493541569878,
+          "anchors": 12522,
+          "medianInverseDepthResidual": 0.0027520260040072297
+        },
+        {
+          "headingDeg": 0.0,
+          "pitchDeg": 68.75493541569878,
+          "anchors": 32091,
+          "medianInverseDepthResidual": 0.00019790666388153815
+        }
+      ]
+    }
+  ]
+}

@@ -589,3 +589,29 @@ and image colors; no held-out image contributed to the reconstruction.
 The atlas and derived diagnostics are modifications of andreymaznyak's
 November 2026 Mapillary imagery (CC BY-SA 4.0). Higher-resolution depth
 refinement and a browser-based, fully held-out novel-view test are next.
+
+### Checkpoint 97 — ten-view static/inferred 35 m walk, first render
+A higher-resolution local stereo refinement at 1280 × 640 retains 327,440
+samples that agree with a separately refined neighboring view (120,431 nearer
+than 20 m). Coarse and fine measurements feed ten separately colored 3D
+surfaces; measured, static-but-inferred, common-ground and excluded pixels
+are distinguished in the depth flag. The observed ground atlas is preserved
+with 105.85 m² single-source texture and 6.06 m² bounded hole fill added as
+explicitly inferred overlays, plus a physically flat repeating pavement
+fallback. The map-derived ground texture remains a patchy photographic
+reconstruction rather than survey precision.
+
+The new portable mode loads all ten **training** views; it has no color or
+depth asset from the three held-out photos. Browser proof: six renders at
+the middle held-out pose (three directions, appearance and support), two
+1.68 m walking-eye-height probes, and 560 route/ground-height checks.
+The photorealism result is inadequate: inferred near-field depth and
+segmentation misses still create broken people, foliage, and warped light
+fixtures. A support view identifies the large inferred regions. A coherent
+static-scene ablation (multi-source fused vegetation, real stable fixture
+positions, and geometric rail) is intended to remove these distortions.
+All adapted panoramas, masks, depth and pavement/fallback textures in
+`public/mapillaryPilot/` are CC BY-SA 4.0, credited to andreymaznyak /
+Mapillary, November 20 2026; exact training IDs and source links are in
+`data/reconstruction/mapillary-pilot-split.json` (image URLs:
+https://www.mapillary.com/app/?pKey=IMAGE_ID).

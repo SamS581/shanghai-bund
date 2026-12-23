@@ -1,0 +1,33 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0, sampled and inpainted",
+  "observedAreaM2": 506.7567750000001,
+  "singleSourceInferredAreaM2": 105.85102500000002,
+  "smallHoleInferredAreaM2": 6.058850000000001,
+  "heldoutCompletedAppearance": [
+    {
+      "id": "1453959873564265",
+      "groundEvalPixels": 690777,
+      "candidateSupportedPixels": 685699,
+      "commonPixels": 634358,
+      "candidateMedianAbsRGB": 0.03006535954773426,
+      "nearestPlaneMedianAbsRGB": 0.0313725508749485
+    },
+    {
+      "id": "1875548183573593",
+      "groundEvalPixels": 642833,
+      "candidateSupportedPixels": 638223,
+      "commonPixels": 539534,
+      "candidateMedianAbsRGB": 0.0784313753247261,
+      "nearestPlaneMedianAbsRGB": 0.0784313753247261
+    },
+    {
+      "id": "1777575847706792",
+      "groundEvalPixels": 599464,
+      "candidateSupportedPixels": 566824,
+      "commonPixels": 420260,
+      "candidateMedianAbsRGB": 0.04967320337891579,
+      "nearestPlaneMedianAbsRGB": 0.05228758230805397
+    }
+  ],
+  "limits": "Inferred texture only; original observed atlas unchanged. Repeating tile fallback separately modeled, not a measured surface."
+}
