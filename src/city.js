@@ -3,6 +3,7 @@ import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {map,center,towerCenter} from './geography.js';
 import {addLandmark,landmarkBodyHeights} from './landmarks.js';
 import {resolvedHeight} from './heights.js';
+import overture from '../data/overture-context.json' with {type:'json'};
 
 const cube=new THREE.BoxGeometry(1,1,1);
 const material=(color,roughness=.83,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
@@ -179,6 +180,14 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null){
       for(let y of [83,95,107,251,263,275]){const rad=y>200?22:23;const o=new THREE.Mesh(new THREE.TorusGeometry(rad,.45,6,40),dark);o.rotation.x=Math.PI/2;o.position.set(x,y,z);scene.add(o);}for(const [y,r] of [[95,25],[263,23],[350,7]])sphere(scene,x,y,z,r,pink);
       cyl(scene,x,424,z,.7,2,88,night?pink:dark);for(let i=0;i<3;i++){const a=i*2*Math.PI/3;const beam=new THREE.Mesh(new THREE.CylinderGeometry(5,5,110,12),stone);const p1=new THREE.Vector3(x+Math.cos(a)*37,0,z+Math.sin(a)*37),p2=new THREE.Vector3(x+Math.cos(a)*7,105,z+Math.sin(a)*7);beam.position.copy(p1).add(p2).multiplyScalar(.5);beam.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),p2.sub(p1).normalize());scene.add(beam)}
     }
+  }
+  // Separate contextual material batches by bank so photography projection
+  // cannot select a bank using a cross-river aggregate bounding box.
+  const contextMats={west:[historic.clone(),modern.clone(),roof.clone()],east:[eastLow.clone(),modern.clone(),eastRoof.clone()]};
+  if(night)for(const bank of Object.values(contextMats)){applyNightWindows(bank[0],false);applyNightWindows(bank[1],true);}
+  for(const b of overture.context){
+    const {height:h}=resolvedHeight(b),[low,high,top]=contextMats[b.bank];
+    queue(polygonMesh(b.ring,h,h<35?low:high,top));
   }
   for(const [mat,geometries] of batches){const merged=mergeGeometries(geometries,false);if(!merged)throw new Error('City geometry batch failed');scene.add(new THREE.Mesh(merged,mat));for(const g of geometries)g.dispose();}
 }

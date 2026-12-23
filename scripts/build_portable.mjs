@@ -13,6 +13,7 @@ async function walk(dir){
 const assets={};
 for(const p of await walk('public'))assets[path.relative('public',p).replaceAll(path.sep,'/')]=`data:${mime[path.extname(p)]};base64,${(await readFile(p)).toString('base64')}`;
 const css=await readFile('src/style.css','utf8');let html=await readFile('index.html','utf8');
-html=html.replace('</head>',`<style>${css}</style></head>`).replace('<script type="module" src="/src/main.js"></script>',`<script>window.__bundAssets=${JSON.stringify(assets)};</script><script type="module">${js}</script>`);
+// Callback replacements preserve literal dollar-token sequences in minified JS.
+html=html.replace('</head>',()=>`<style>${css}</style></head>`).replace('<script type="module" src="/src/main.js"></script>',()=>`<script>window.__bundAssets=${JSON.stringify(assets)};</script><script type="module">${js}</script>`);
 await mkdir('dist',{recursive:true});await writeFile('dist/shanghai-bund-portable.html',html);
 console.log('Portable preview created:',path.join(cwd,'dist/shanghai-bund-portable.html'),Buffer.byteLength(html),'bytes');

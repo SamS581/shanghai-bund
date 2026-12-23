@@ -14,3 +14,15 @@ v0.4 expands the selection to 100 west-bank and 133 east-bank buildings and shor
 
 ## v0.12 promenade and road extract
 `promenade-osm.json` is derived solely from the same west XML extract under ODbL. It includes cross-sections of the [Bund pedestrian multipolygon relation 2142077](https://www.openstreetmap.org/relation/2142077), its outer way 160033684, eight intersecting inner rings, and adjacent named East Zhongshan No. 1 Road centerlines. Recreate using `python scripts/process_promenade.py west.osm`. The road boundaries are estimated from centerlines using approximately 3 × 3.2 m travel lanes on each side, rather than a surveyed curb polygon. The pedestrian outer width varies locally up to about 59 m. The selected river-facing continuous walkable band uses a 0.9 m inner-edge buffer and 2 m river-edge buffer, approximately 13–48 m wide over the 400 m playable route. Inner regions are treated as nonwalkable or visually distinct; actual elevation and individual planter/stair/fixture geometry remain unresolved.
+
+## v0.18 expanded building context (ODbL)
+`overture-context.json` is a transformed extract of the [Overture Maps Foundation buildings theme](https://docs.overturemaps.org/guides/buildings/) release 2026-12-16.0, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [Overture attribution](https://docs.overturemaps.org/attribution/). The added records comprise 357 OSM-sourced features and 178 satellite-derived features from **Qian Shi et al., A first high-quality vector data of buildings in East Asian countries based on a comprehensive large-scale mapping framework** ([Zenodo 8174931](https://doi.org/10.5281/zenodo.8174931), CC BY 4.0). Records retain original dataset, license and source ID. Attribution appears in the app.
+
+Requested bbox 121.481, 31.232, 121.505, 31.248. Overture's STAC index selects one Parquet shard. A direct HTTP range reader obtained its metadata and intersecting row group 122 of 128 (4.54 MB actually transferred instead of 495 MB full shard), returning 1,034 features; open S3 access through the native CLI did not resolve in the test environment. 535 contextual buildings survived overlap, size, courtyard, land-side, scene-boundary and promenade exclusion checks; 365 west and 170 east. Footprints are simplified by 0.38 m, then rounded to centimeters. Existing OSM landmark and route data take precedence, preventing duplicate skyline structures. The added buildings are a context layer, not survey-quality coverage of individual details. Raster height estimates remain separate.
+
+Reproduce using PyArrow and Shapely:
+```sh
+python scripts/download_overture_context.py shanghai.geojson
+python scripts/process_overture.py shanghai.geojson
+```
+Or use the Overture command-line client with release 2026-12-16.0 and the same bbox; then run the processing script. The public release is time-limited, according to the provider's [release documentation](https://docs.overturemaps.org/release-calendar/). The transformed database remains distributed under ODbL.

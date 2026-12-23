@@ -103,3 +103,15 @@ test('walking along a corridor narrowing never teleports laterally',()=>{
   const b=walkLimits(p.z);expect(p.x).toBeGreaterThanOrEqual(b.minX-1e-3);expect(p.x).toBeLessThanOrEqual(b.maxX+1e-3);
  }
 });
+
+test('additional Overture context stays outside river and preserves mapped route',async()=>{
+ const {default:data}=await import('../data/overture-context.json',{with:{type:'json'}});
+ expect(data.context).toHaveLength(535);
+ for(const b of data.context){
+  expect(b.source.length).toBeGreaterThan(0);
+  for(const [x,z] of b.ring){
+   const [west,east]=shoreline(z);
+   if(b.bank==='west')expect(x).toBeLessThan(west-1);else expect(x).toBeGreaterThan(east+1);
+  }
+ }
+});
