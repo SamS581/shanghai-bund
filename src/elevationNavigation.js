@@ -1,0 +1,26 @@
+import {plazaContains} from './geography.js';
+import {bounds} from './navigation.js';
+import {planterBounds} from './planterLayout.js';
+import {accessPath,gateAt,waterfrontFraction,waterfrontHeight,stairGates} from './waterfrontElevation.js';
+function allowed(x,z,plants){
+ if(accessPath(x,z)){
+  const g=gateAt(z),t=waterfrontFraction(x,z);
+  // The divider edges are physical; stay in the central stair lane while
+  // moving through the rise, exiting via the upper or lower end.
+  if(t>=.55&&t<.76&&(z<g.start+.46||z>g.end-.46))return false;
+  return true;
+ }
+ if(!plazaContains(x,z))return false;
+ const b=plants?planterBounds(z,.55):null;
+ return !b||x<b[0]||x>b[1];
+}
+export function walkElevationPlaza(p,yaw,f,s,dt,running=false,plants=true){
+ const len=Math.max(1,Math.hypot(f,s)),d=Math.min(Math.max(dt,0),.05)*(running?5:2.1)/len;
+ const z=Math.max(bounds.minZ,Math.min(bounds.maxZ,p.z+(-Math.cos(yaw)*f-Math.sin(yaw)*s)*d)),x=p.x+(-Math.sin(yaw)*f+Math.cos(yaw)*s)*d;
+ const oldH=waterfrontHeight(p.x,p.z),valid=(a,b)=>{
+  const oldGate=gateAt(p.z),t=waterfrontFraction(p.x,p.z),nextT=waterfrontFraction(a,b);
+  if(oldGate&&t>=.55&&t<.76&&nextT>=.55&&nextT<.76&&(b<oldGate.start+.46||b>oldGate.end-.46))return false;
+  return allowed(a,b,plants)&&Math.abs(waterfrontHeight(a,b)-oldH)<=.21;
+ };
+ if(valid(x,z))return{x,z};if(valid(x,p.z))return{x,z:p.z};if(valid(p.x,z))return{x:p.x,z};return{x:p.x,z:p.z};
+}

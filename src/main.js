@@ -1,4 +1,5 @@
-import {waterfrontHeight,railHeight,elevationStudy} from './waterfrontElevation.js';
+import {walkElevationPlaza} from './elevationNavigation.js';
+import {waterfrontHeight,railHeight,elevationStudy,accessPath} from './waterfrontElevation.js';
 import {buildElevationTerrain,raiseProps,loadSeawallMaterials} from './elevationGeometry.js';
 import {loadSignalTower} from './gutzlaffTower.js';
 import {assetUrl} from './assets.js';
@@ -170,7 +171,7 @@ let northRailStats=null;if(detailedStreet&&northDeckSurface&&!elevationPreview&&
 const flowerStats=flowerClose?await buildFlowerWalk(scene,paving):null;
 const promenadeGroundStats=realism&&!night&&!elevationPreview&&params.get('groundCapture')==='1'?await buildPromenadeGround(scene):null;
 const beforePlanters=new Set(scene.children);
-const photoPlanterStats=photoPlanters?await buildPhotoPlanters(scene,night):null;
+const photoPlanterStats=photoPlanters?await buildPhotoPlanters(scene,night,elevationPreview?(x,z)=>accessPath(x,z,.4):null):null;
 if(elevationPreview)raiseProps(scene.children.filter(o=>!beforePlanters.has(o)));
 if(detailedStreet&&!elevationPreview)addRailContactShadows(scene,piers.filter(p=>p[1]===.43).map(p=>[p[0],p[2]]));
 let facadeMaps=null;
@@ -337,7 +338,7 @@ function frame(now){
  const s=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
  // Preserve walk speed at lower FPS by substepping the navigation integrator.
  if(!reference&&!(capture&&params.get('freeCapture')==='1'))for(let remain=dt;remain>1e-6;remain-=.05){
-  const p=(northDeckClose?((p,y,f,s,dt,r)=>walkNorthDeck(p,y,f,s,dt,r,raisedNorthDeck)):correctedOverlay?walkCaptured:flowerClose?walkFlower:lionClose?walkLion:customsClose?walkCustoms:plaza?((p,y,f,s,dt,r)=>walkPlaza(p,y,f,s,dt,r,photoPlanters)):walk)(camera.position,camera.rotation.y,f,s,Math.min(remain,.05),keys.has('ShiftLeft'),lionClose?southLion:videoOverlay);
+  const p=(northDeckClose?((p,y,f,s,dt,r)=>walkNorthDeck(p,y,f,s,dt,r,raisedNorthDeck)):correctedOverlay?walkCaptured:flowerClose?walkFlower:lionClose?walkLion:customsClose?walkCustoms:plaza?((p,y,f,s,dt,r)=>(elevationPreview?walkElevationPlaza:walkPlaza)(p,y,f,s,dt,r,photoPlanters)):walk)(camera.position,camera.rotation.y,f,s,Math.min(remain,.05),keys.has('ShiftLeft'),lionClose?southLion:videoOverlay);
   camera.position.x=p.x;camera.position.z=p.z;if(correctedOverlay)camera.position.y=p.y;else if(northDeckClose)camera.position.y=1.68+northDeckElevation(p.x,p.z,raisedNorthDeck);else if(elevationPreview)camera.position.y=1.68+height(p.x,p.z);
  }
  if(!lionPromise&&params.get('lion')!=='off'&&Math.hypot(camera.position.x+40,camera.position.z-180)<100)ensureLion();

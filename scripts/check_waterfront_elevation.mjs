@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {elevationStudy as E,waterfrontHeight,waterfrontX,railHeight} from '../src/waterfrontElevation.js';
+import {elevationStudy as E,waterfrontHeight,waterfrontX,railHeight,gateAt,stairCount,stairRise,stairGates} from '../src/waterfrontElevation.js';
 import {walkLimits,shoreline} from '../src/geography.js';
 import {walk} from '../src/navigation.js';
 let samples=0,maxGrade=0;
@@ -30,11 +30,34 @@ const scene=new THREE.Scene(),m=new THREE.MeshBasicMaterial({side:THREE.DoubleSi
 buildElevationTerrain(scene,m,m,m,map.shoreline);
 scene.updateMatrixWorld(true);
 const ray=new THREE.Raycaster(),dir=new THREE.Vector3(0,-1,0),p0=new THREE.Vector3();
-let meshSamples=0,maxGroundError=0;
+let meshSamples=0,maxGroundError=0,edgeSamples=0,maxEdgeError=0;
 for(let z=-265;z<-30;z+=1.13)for(let t=.035;t<1;t+=.055){
  const x=waterfrontX(t,z);p0.set(x,12,z);ray.set(p0,dir);
- const hits=ray.intersectObjects(scene.children.slice(0,5));assert(hits.length>0);
- maxGroundError=Math.max(maxGroundError,Math.abs(hits[0].point.y-waterfrontHeight(x,z)));meshSamples++;
+ const hits=ray.intersectObjects(scene.children.filter(o=>o.name.startsWith('Elevation section')||o.name==='Elevation stair tread'));assert(hits.length>0);
+ const err=Math.abs(hits[0].point.y-waterfrontHeight(x,z)),k=(t-.55)/(.76-.55)*stairCount;
+ if(gateAt(z)&&k>=0&&k<=stairCount&&Math.abs(k-Math.round(k))<1e-5){maxEdgeError=Math.max(maxEdgeError,err);edgeSamples++;}
+ else {maxGroundError=Math.max(maxGroundError,err);meshSamples++;}
+
 }
 assert(maxGroundError<.11);
-console.log({meshSamples,maxGroundError});
+assert(maxEdgeError<=stairRise+.001);console.log({meshSamples,maxGroundError,edgeSamples,maxEdgeError});
+
+// Walk the two inferred cross-plaza stair paths in both directions.
+import {walkElevationPlaza} from '../src/elevationNavigation.js';
+let crossings=0,maxStep=0;
+for(const g of stairGates)for(const dir of [1,-1]){
+ const z=(g.start+g.end)/2,start=waterfrontX(dir===1?.49:.83,z),finish=waterfrontX(dir===1?.83:.49,z);
+ let p={x:start,z};
+ for(let i=0;i<600&&dir*(finish-p.x)>.1;i++){
+  const q=walkElevationPlaza(p,dir===1?-Math.PI/2:Math.PI/2,1,0,.05,true,true);
+  maxStep=Math.max(maxStep,Math.abs(waterfrontHeight(q.x,z)-waterfrontHeight(p.x,z)));p=q;
+ }
+ assert(dir*(finish-p.x)<.15,JSON.stringify({g,dir,p,finish}));
+ crossings++;
+ // Move toward the stone side divider; must stop before its edge.
+ let q={x:waterfrontX(.64,z),z};
+ for(let i=0;i<100;i++)q=walkElevationPlaza(q,0,1,0,.05,true,true);
+ assert(q.z>=g.start+.45);
+}
+assert(maxStep<=stairRise+.005);
+console.log({crossings,maxStep});

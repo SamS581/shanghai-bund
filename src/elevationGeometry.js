@@ -1,18 +1,47 @@
 import * as THREE from 'three';
-import {elevationStudy,waterfrontX,waterfrontHeight,railHeight} from './waterfrontElevation.js';
+import {elevationStudy,waterfrontX,waterfrontHeight,railHeight,stairGates,stairCount,stairRise,gateAt} from './waterfrontElevation.js';
 import {shoreline,promenade} from './geography.js';
 import {assetUrl} from './assets.js';
 // A single triangulated surface, shared with the camera-height function.
 // The cross-section boundary stations coincide with the piecewise profile.
 export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,rows,wallMaps=null,night=false){
- const zSamples=[...new Set([...rows.map(r=>r[0]),...Array.from({length:301},(_,i)=>-450+i*3),...Object.values(elevationStudy).filter(x=>typeof x==='number'&&x<0)])].sort((a,b)=>a-b);
+ const zSamples=[...new Set([...rows.map(r=>r[0]),...Array.from({length:301},(_,i)=>-450+i*3),...Object.values(elevationStudy).filter(x=>typeof x==='number'&&x<0),...stairGates.flatMap(g=>[g.start,g.end])])].sort((a,b)=>a-b);
  const m=material.clone(),w=westMaterial.clone();w.color.setHex(0xc1c0b8);
  function mesh(points,uv,ix,mat,name){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(points,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(ix);g.computeVertexNormals();const o=new THREE.Mesh(g,mat);o.name=name;o.receiveShadow=true;scene.add(o);return o;}
  const b=elevationStudy.breakpoints;
+ const topMat=material.clone();topMat.color.setHex(0xbfc1bd);
+ const riserMat=new THREE.MeshStandardMaterial({color:0x777874,roughness:.92});
  for(let k=0;k<b.length-1;k++){
   const v=[],uv=[],ix=[];
-  for(let i=0;i<zSamples.length;i++){const z=zSamples[i],a=waterfrontX(b[k],z),c=waterfrontX(b[k+1],z);v.push(a,waterfrontHeight(a,z),z,c,waterfrontHeight(c,z),z);uv.push(a/3,z/3,c/3,z/3);if(i){const n=i*2;ix.push(n-2,n,n-1,n-1,n,n+1);}}
+  // Main ramp occupies the same underlying cross-section except for the
+  // two explicit stairs. Each triangle station matches the analytical floor.
+  for(let i=0;i<zSamples.length-1;i++){
+   const z0=zSamples[i],z1=zSamples[i+1];if(k===3&&gateAt((z0+z1)/2))continue;
+   const n=v.length/3;
+   for(const z of [z0,z1]){const a=waterfrontX(b[k],z),c=waterfrontX(b[k+1],z);v.push(a,waterfrontHeight(a,z,true),z,c,waterfrontHeight(c,z,true),z);uv.push(a/3,z/3,c/3,z/3);}
+   ix.push(n,n+2,n+1,n+1,n+2,n+3);
+  }
   mesh(v,uv,ix,k>=3?m:w,'Elevation section '+k);
+ }
+ const t0=.55,t1=.76;
+ for(const gate of stairGates){
+  const z=zSamples.filter(z=>z>=gate.start&&z<=gate.end);
+  for(let k=0;k<stairCount;k++){
+   const a=t0+(t1-t0)*k/stairCount,c=t0+(t1-t0)*(k+1)/stairCount,base=1.2+k*stairRise,v=[],uv=[],ix=[],rv=[],ru=[],ri=[];
+   for(let i=0;i<z.length;i++){
+    const zz=z[i],x=waterfrontX(a,zz),y=waterfrontX(c,zz);
+    v.push(x,base,zz,y,base,zz);uv.push(x/1.6,zz/1.6,y/1.6,zz/1.6);rv.push(y,base,zz,y,base+stairRise,zz);ru.push(zz/2,0,zz/2,stairRise/2);
+    if(i){const n=i*2;ix.push(n-2,n,n-1,n-1,n,n+1);ri.push(n-2,n-1,n,n-1,n+1,n);}
+   }
+   mesh(v,uv,ix,topMat,'Elevation stair tread');
+   const rm=riserMat.clone();rm.side=THREE.DoubleSide;mesh(rv,ru,ri,rm,'Elevation stair riser');
+  }
+  // Two thin stone dividers define the stair opening and cover the tiny
+  // saw-tooth side transition. Their width is estimated.
+  for(const zz of [gate.start,gate.end]){
+   const a=waterfrontX(t0,zz),c=waterfrontX(t1,zz),pts=[a,1.2,zz-.14,c,3.4,zz-.14,c,3.65,zz-.14,a,1.45,zz-.14,a,1.2,zz+.14,c,3.4,zz+.14,c,3.65,zz+.14,a,1.45,zz+.14],ix=[0,1,2,0,2,3,4,6,5,4,7,6,0,4,5,0,5,1,3,2,6,3,6,7,1,5,6,1,6,2,0,3,7,0,7,4],uv=Array(16).fill(0);
+   const mat=riserMat.clone();mat.side=THREE.DoubleSide;mesh(pts,uv,ix,mat,'Elevation stair side divider');
+  }
  }
  // Retaining face follows the full raised crest down below the constant river
  // plane; it is not a new static water level.
@@ -46,7 +75,7 @@ export function buildElevationTerrain(scene,material,westMaterial,wallMaterial,r
   dummy.position.set((x0+x1)/2+.10,h-.085,z);dummy.rotation.set(0,Math.atan2(x1-x0,zb-za),0);dummy.scale.set(.43,.18,Math.hypot(x1-x0,zb-za)-.018);dummy.updateMatrix();cap.setMatrixAt(i,dummy.matrix);
  }
  cap.name='Seawall coping joints';cap.receiveShadow=true;cap.computeBoundingSphere();scene.add(cap);
- return {bands:b.length-1,stations:zSamples.length,peak:3.4,middle:1.2,riverY:-.95,photographicWall:!!wallMaps,copingSegments:segments};
+ return {bands:b.length-1,stations:zSamples.length,peak:3.4,middle:1.2,riverY:-.95,photographicWall:!!wallMaps,copingSegments:segments,stairGates:stairGates.length,stairTreads:stairGates.length*stairCount};
 }
 // Keep generated props attached to the reconstructed surface without changing
 // underlying geographic placements or architecture. Instanced objects are

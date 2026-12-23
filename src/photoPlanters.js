@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import {assetUrl} from './assets.js';
 import {planterLayout as L,planterEdge} from './planterLayout.js';
 const cube=new THREE.BoxGeometry(1,1,1),obj=new THREE.Object3D();
-export async function buildPhotoPlanters(scene,night=false){
+export async function buildPhotoPlanters(scene,night=false,blocked=null){
  const l=new THREE.TextureLoader(),maps=await Promise.all(['planter-stone-2015','planter-leaves-2015','planter-grass-2015','bund-bench-stone-2022','bund-bench-wood-2022','bund-hedge-2022'].map(x=>l.loadAsync(assetUrl('materials/'+x+'.webp'))));
  maps.forEach(t=>{t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=8;});
  const stone=new THREE.MeshStandardMaterial({map:maps[0],roughness:.91,color:0xe0ded6,emissive:night?0x34291c:0,emissiveIntensity:night?.1:0});
@@ -14,7 +14,7 @@ export async function buildPhotoPlanters(scene,night=false){
  const hedge=new THREE.MeshStandardMaterial({map:maps[5],roughness:.98,color:0xc3d1b5});
  const groups={curb:[],cap:[],bed:[],bush:[],tuft:[],rail:[],post:[],benchStone:[],benchWood:[],hedge:[]};
  let seed=91457;const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296);
- function add(list,x,y,z,w,h,d,a=0,rx=0,rz=0){obj.position.set(x,y,z);obj.rotation.set(rx,a,rz);obj.scale.set(w,h,d);obj.updateMatrix();list.push(obj.matrix.clone());}
+ function add(list,x,y,z,w,h,d,a=0,rx=0,rz=0){if(blocked&&blocked(x,z))return;obj.position.set(x,y,z);obj.rotation.set(rx,a,rz);obj.scale.set(w,h,d);obj.updateMatrix();list.push(obj.matrix.clone());}
  for(let z0=L.first;z0<L.last;z0+=L.period){
   const end=Math.min(z0+L.segment,L.last);
   if(z0>=85){

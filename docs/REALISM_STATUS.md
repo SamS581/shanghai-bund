@@ -89,3 +89,17 @@ walls use color-scaled detail from existing daytime photographs; these estimates
 are not actual recorded light measurements. The three new textures are attached to
 the existing geographically positioned 3D walls and relief. Turn off with
 `panoramaNight=off` for the previous three-texture night baseline.
+
+### Checkpoint 72 — actual navigable local stair connections
+The 2021 field study confirms stairs on both sides of Chen Yi Square; the new
+experimental layout contains two estimated eight-metre-wide gate intervals
+and 14 risers per connection based on the nominal 2.2 m middle-to-upper
+difference (0.157 m per rise). These dimensions/locations are invented
+working hypotheses, not a survey or reconstruction of individual real steps.
+The paths through the previously blocked OSM landscape band are constrained to
+the two openings, with side dividers and cleared planter geometry. Height
+and movement use the same stair profile as the rendered treads.
+Four full ascents/descents passed the navigation test, and 3,730 non-edge
+ray hits agreed to 0.020 m; the 14 exact stair-edge samples have inherent
+one-riser ambiguity. Browser checks rendered both gates and verified a real
+first-person keypress rose the expected 0.157 m.
