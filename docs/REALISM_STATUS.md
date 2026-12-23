@@ -1,4 +1,4 @@
-# Photorealism status — checkpoint 0.61
+# Photorealism status — checkpoint 0.62
 
 ## Target
 A browser-playable, lifelike 3D environment along the actual Bund, with a continuous approximately 490 m pedestrian route, free head rotation toward both the historic Bund and Pudong skyline, plausible close-range geometry and lighting, and no obvious texture stretching, missing walls or generic building proxies during normal camera movement.
@@ -10,6 +10,8 @@ A browser-playable, lifelike 3D environment along the actual Bund, with a contin
 - The local 2018 panorama is high-resolution, about 7 m diameter with analytic paving, estimated vertical foreground surfaces, and inferred remaining depth. It is the closest current local appearance to the target, but cannot demonstrate full volumetric coverage.
 - Numerous individual historic façades have licensed recent photographs attached to modeled geometry. Several actual night illumination photographs are integrated. The real HSBC lions have separate reconstructed 3D surfaces.
 - The mapped architecture and skyline positions are recognizable but some building sides, close streetscape detail and roof geometry are approximate. Distant photographic skyline methods are view-limited hybrids. Historic captured lighting and people are not live/current conditions.
+
+- Real-person-height waterfront photographs from 2015 provide a rectified tile/band material and distinct modeled canted railing and lantern profile. Fixture spacing is estimated and repeatable, not surveyed.
 
 ## Primary realism blockers
 1. **Continuous source coverage:** adjacent, overlapping high-resolution capture from the pedestrian promenade, in both directions, is not yet available. Street-side video omits much of the walk's near-field view. Single-view depth and sparse internet photographs cannot recover hidden surfaces.
