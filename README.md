@@ -74,3 +74,6 @@ Updated the waterfront railing, stone piers, river-edge lamps and paving bands t
 
 ## Prototype 0.15 — skyline profiles and surface response
 Shanghai Tower now has a twisting rounded-triangular rather than circular shell. The Shanghai World Financial Center aperture orientation and facade mapping were refined from matched-view comparison, curtain-wall materials vary across secondary towers, and daylight river reflections are reduced to better resemble its turbid appearance. These are photo-informed authored adjustments, not measured facade geometry or water optics.
+
+## Prototype 0.16 — recognizable east-bank foreground
+Custom riverfront geometry distinguishes the Museum of Art Pudong, its two glass halls, the International Convention Center's two globe structures and the mall's glass frontage from generic footprint massing. See [source notes](docs/ASSETS.md).

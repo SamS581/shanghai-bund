@@ -92,7 +92,44 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null){
     const h=landmarkBodyHeights[b.id]??resolvedHeight(b).height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
     if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone,night,facadeMaps);if(landmark){queue(landmark);landmark.removeFromParent()}}
   }
+  // Dedicated waterfront structures derived from their mapped footprints.
+  // The museum's two river-facing halls use published dimensions; other
+  // ornament and surface appearance are approximate, not captured geometry.
+  const museumGranite=material(0xdbdcd7,.7),museumGlass=material(0x425b66,.24,.25);
+  if(night){museumGlass.emissive.setHex(0x446f8b);museumGlass.emissiveIntensity=.8;}
+  const conventionStone=material(0xd5c6aa,.78);conventionStone.map=historic.map;
+  const globeMat=material(0x7bb8bd,.32,.28);
+  const globeCanvas=document.createElement('canvas');globeCanvas.width=512;globeCanvas.height=256;const gg=globeCanvas.getContext('2d');
+  gg.fillStyle='#78afb4';gg.fillRect(0,0,512,256);
+  for(let i=0;i<16;i++)for(let j=0;j<8;j++){gg.fillStyle=['#7eb5b9','#87b6b6','#92bdbe','#69a1ad'][(i*7+j*3)%4];gg.fillRect(i*32+1,j*32+1,30,30)}
+  gg.strokeStyle='#c2d4c8';gg.lineWidth=1;
+  for(let i=0;i<=16;i++){gg.beginPath();gg.moveTo(i*32,0);gg.lineTo(i*32,256);gg.stroke();}
+  for(let i=0;i<=8;i++){gg.beginPath();gg.moveTo(0,i*32);gg.lineTo(512,i*32);gg.stroke();}
+  globeMat.map=new THREE.CanvasTexture(globeCanvas);globeMat.map.colorSpace=THREE.SRGBColorSpace;
+  if(night){globeMat.emissive.setHex(0x478a92);globeMat.emissiveIntensity=.75;}
   for(const b of map.east){
+    if(b.id==='803292747'){
+      queue(polygonMesh(b.ring,30,museumGranite,museumGranite));
+      const z=(-87.79-33.26)/2;
+      for(const [y,h] of [[10,6],[20.5,11]]){
+        box(scene,513.1,y,z,.65,h,53,museumGlass);
+        for(let i=-8;i<=8;i++)box(scene,512.72,y,z+i*3,.12,h,.09,museumGranite);
+      }
+      box(scene,513.0,6,z,.9,.6,54,museumGranite);box(scene,513.0,14,z,.9,.7,54,museumGranite);box(scene,513.0,27,z,.9,.75,54,museumGranite);
+      continue;
+    }
+    if(b.id==='40778072'){
+      queue(polygonMesh(b.ring,22.2,conventionStone,roof));
+      // Curved portions of the OSM outline indicate the two globe bases.
+      sphere(scene,613,27,-248,25,globeMat,.97);
+      sphere(scene,539,22,-145,19,globeMat,.95);
+      continue;
+    }
+    if(b.id==='40779113'){
+      const {height:h}=resolvedHeight(b);
+      queue(polygonMesh(b.ring,h,curtainWall(b),museumGranite));
+      continue;
+    }
     if(!special.has(b.id)){
       const {height:h,source}=resolvedHeight(b);
       if(source.startsWith('CVU')){
