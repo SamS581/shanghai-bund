@@ -333,3 +333,5 @@ Preparation scripts preserve the crop coordinates and identify the source
 filenames. The planter model retains the prior permitted KartaView
 2017 shape and spacing evidence. Individual northern planter positions,
 wall dimensions and decorative repetitions remain estimates.
+
+- **Mapillary 2026 static architecture:** [andreymaznyak / Mapillary](https://www.mapillary.com/app/?pKey=1619003929977744), November 20, 2026; source images and derived masked texture/depth assets under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Official 2048×1024 image export, cropped to static architecture; reconstructed through spherical stereo, depth consistency filtering and meshing. Original capture links and calibration are in `data/reconstruction/mapillary-2026-prom-upload.json`.

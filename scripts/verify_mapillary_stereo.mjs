@@ -1,0 +1,7 @@
+import {chromium} from '@playwright/test';import {mkdir} from 'node:fs/promises';import {pathToFileURL} from 'node:url';import path from 'node:path';
+const b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});await mkdir('test-results',{recursive:true});
+try{const p=await b.newPage({viewport:{width:1000,height:680}}),errors=[],ext=[];p.on('pageerror',e=>errors.push(e.message));p.on('request',r=>{if(/^https?:/.test(r.url()))ext.push(r.url())});
+ await p.goto(pathToFileURL(path.resolve('dist/shanghai-bund-preview.html')).href+'?mapillaryStudy=1&capture=1');await p.waitForFunction(()=>!!window.__bundMapillary,undefined,{timeout:120000});const counts=await p.evaluate(()=>window.__bundMapillary.counts);console.log('actual triangle counts',counts);if(counts.some(n=>n<5000))throw Error('unexpected surface triangle count');
+ for(let i=0;i<3;i++){await p.evaluate(i=>{const v=window.__bundMapillary;v.select(i);v.step();document.body.classList.add('reference')},i);await p.screenshot({path:'test-results/mapillary-stereo-'+i+'.png'});}
+ await p.evaluate(()=>{const v=window.__bundMapillary;v.camera.position.z-=3;v.camera.position.x+=2;v.step()});await p.screenshot({path:'test-results/mapillary-stereo-translated.png'});if(errors.length||ext.length)throw Error(JSON.stringify({errors,ext}));console.log('Four offline novel-view stereo renders passed');
+}finally{await b.close()}

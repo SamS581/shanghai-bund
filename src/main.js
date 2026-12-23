@@ -35,7 +35,7 @@ import {makeWaveNormalData} from './waterNormals.js';
 import './style.css';
 
 const params=new URLSearchParams(location.search);
-if(params.get('panoramaStudy')==='1'){await import('./panoramaStudy.js');}else if(params.get('neuralStudy')==='1'){await import('./neuralRowStudy.js');}else if(params.get('videoWalkStudy')==='1'){await import('./videoWalkStudy.js');}else if(params.get('lionStudy')==='1'){await import('./lionStudy.js');}else if(params.get('aerialStudy')==='1'){await import('./aerialStudy.js');}else if(params.get('trackStudy')==='1'){await import('./connectedTrackStudy.js');}else{
+if(params.get('mapillaryStudy')==='1'){await import('./mapillaryStudy.js');}else if(params.get('panoramaStudy')==='1'){await import('./panoramaStudy.js');}else if(params.get('neuralStudy')==='1'){await import('./neuralRowStudy.js');}else if(params.get('videoWalkStudy')==='1'){await import('./videoWalkStudy.js');}else if(params.get('lionStudy')==='1'){await import('./lionStudy.js');}else if(params.get('aerialStudy')==='1'){await import('./aerialStudy.js');}else if(params.get('trackStudy')==='1'){await import('./connectedTrackStudy.js');}else{
 
 const referenceName=params.get('reference');
 const reference=referenceViews[referenceName];
@@ -248,6 +248,7 @@ const stereoButton=document.querySelector('#skyline-stereo');stereoButton.textCo
 const skylineButton=document.querySelector('#skyline-capture');skylineButton.textContent=photoSkyline?'Original modeled skyline':'Photographic skyline study';skylineButton.onclick=()=>{const next=new URLSearchParams(location.search);if(photoSkyline){next.set('skylineCapture','0');next.delete('skylineJuly');next.delete('skylineStereo');next.delete('skylineStereoRaw');}else{next.set('skylineCapture','1');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
 const neuralReliefButton=document.querySelector('#neural-relief');neuralReliefButton.textContent=params.get('neuralRelief')==='1'?'Original facade relief':'Neural facade relief';neuralReliefButton.onclick=()=>{const next=new URLSearchParams(location.search);if(params.get('neuralRelief')==='1')next.delete('neuralRelief');else{next.set('neuralRelief','1');next.set('plaza','1');next.delete('weather');}location.search=next.toString();};
 document.querySelector('#neural-row').onclick=()=>{location.search='?neuralStudy=1'};
+document.querySelector('#mapillary-study').onclick=()=>{location.search='?mapillaryStudy=1'};
 document.querySelector('#panorama-study').onclick=()=>{location.search='?panoramaStudy=1&panoLayered=1'+(capture?'&capture=1':'')};
 document.querySelector('#track-study').onclick=()=>{location.search='?trackStudy=1'};
 document.querySelector('#corrected-track').onclick=()=>{location.search='?trackStudy=1&correctedTrack=1'};

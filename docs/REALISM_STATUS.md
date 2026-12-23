@@ -354,3 +354,18 @@ at the downloaded 2048-pixel panorama width. The maximum camera shift was
 0.60 m; the vertical datum and common geographic orientation remain
 approximate. This independently tests relative pose rather than claiming
 absolute ground-truth calibration.
+
+### Checkpoint 86 — spherical dense multi-view architecture
+Three independent spherical depth sweeps use two overlapping photographs
+per reference, with a second independently swept depth map required to
+agree. Static architectural masks are manually selected, with foreground
+crowds/trees and the sky omitted. Direct support is 42.9%, 44.4% and 50.1%
+of the selected masks. This recovers the Customs House and adjacent
+historic walls, but the map-edge distances remain several metres, so
+these surfaces are not silently merged with surveyed geometry.
+The browser reconstructs 18,102 independent support-limited triangles
+across the three views, with depth-discontinuity rejection and no filled
+holes. All four offline WebGL views passed, including a 2 m lateral,
+3 m longitudinal translation from the final camera. The new architecture
+study is deliberately separate: it does not claim the whole waterfront
+is recovered, and the dark gaps are real unobserved regions.

@@ -1,0 +1,156 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0",
+  "depthRangeM": [
+    25,
+    250
+  ],
+  "views": [
+    {
+      "capture": "1888609395834269",
+      "selectedPixels": 10159,
+      "supportedPixels": 4362,
+      "supportFraction": 0.4293729697804902,
+      "medianDepthM": 128.54379272460938,
+      "bothOtherViews": 3380,
+      "exportedSupport": 4073,
+      "triangles": 6522,
+      "mapEdgeMedianM": 3.745679169916533,
+      "pose": {
+        "id": "1888609395834269",
+        "cameraLocalM": [
+          7.539905354644937,
+          6.0,
+          9.142133290456211
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.9134399872068996,
+            -0.016744224378661438,
+            0.40662884885533657
+          ],
+          [
+            0.06542279957572657,
+            0.992200159071921,
+            -0.10610702914194173
+          ],
+          [
+            -0.4016805286133912,
+            0.12352520102234846,
+            0.9074107546449155
+          ]
+        ],
+        "positionShiftM": 0.0,
+        "rotationShiftDeg": 0.0
+      },
+      "grid": [
+        512,
+        110
+      ],
+      "crop": [
+        1024,
+        320,
+        2048,
+        540
+      ]
+    },
+    {
+      "capture": "1631186428690159",
+      "selectedPixels": 8686,
+      "supportedPixels": 3856,
+      "supportFraction": 0.4439327653695602,
+      "medianDepthM": 130.19871520996094,
+      "bothOtherViews": 3180,
+      "exportedSupport": 3685,
+      "triangles": 5723,
+      "mapEdgeMedianM": 4.319138826591216,
+      "pose": {
+        "id": "1631186428690159",
+        "cameraLocalM": [
+          7.8698925578994565,
+          6.178662416147084,
+          3.149038148490859
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.913510564722634,
+            -0.009730883247735902,
+            0.40669860837154725
+          ],
+          [
+            0.05876236661779674,
+            0.9923859728830184,
+            -0.10824539294815641
+          ],
+          [
+            -0.40254867085808377,
+            0.1227818827687704,
+            0.9071268802401051
+          ]
+        ],
+        "positionShiftM": 0.3902759173751369,
+        "rotationShiftDeg": 0.766705732850056
+      },
+      "grid": [
+        512,
+        110
+      ],
+      "crop": [
+        1024,
+        320,
+        2048,
+        540
+      ]
+    },
+    {
+      "capture": "1619003929977744",
+      "selectedPixels": 7840,
+      "supportedPixels": 3925,
+      "supportFraction": 0.5006377551020408,
+      "medianDepthM": 130.19871520996094,
+      "bothOtherViews": 3000,
+      "exportedSupport": 3679,
+      "triangles": 5857,
+      "mapEdgeMedianM": 4.451879959923292,
+      "pose": {
+        "id": "1619003929977744",
+        "cameraLocalM": [
+          8.212742273487969,
+          6.538194137353831,
+          -2.4071873475352623
+        ],
+        "rotationCameraToWorld": [
+          [
+            0.913494417202859,
+            -0.008510957466069733,
+            0.40676223195156597
+          ],
+          [
+            0.05748006615739775,
+            0.9924527935402222,
+            -0.10832125640311992
+          ],
+          [
+            -0.4027703958010692,
+            0.12233158299155629,
+            0.907089296634587
+          ]
+        ],
+        "positionShiftM": 0.6028200845377552,
+        "rotationShiftDeg": 0.691940268467576
+      },
+      "grid": [
+        512,
+        110
+      ],
+      "crop": [
+        1024,
+        320,
+        2048,
+        540
+      ]
+    }
+  ],
+  "limits": "Three views, manually selected architectural masks only, cross-referenced raw depth estimates; incomplete coverage. No geometric interpolation.",
+  "textureLicense": "CC BY-SA 4.0, andreymaznyak / Mapillary; derived cropped images and geometry; source links in the capture manifest.",
+  "triangleRule": "Three cross-supported samples, all above nominal base; maximum edge depth variation 3 m or 7%. No gap filling."
+}
