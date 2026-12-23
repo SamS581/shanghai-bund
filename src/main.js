@@ -7,10 +7,12 @@ import { buildCity } from './city.js';
 import {pbrMaterial} from './materials.js';
 import {buildStreet} from './streetscape.js';
 import {referenceViews,applyReference} from './referenceViews.js';
+import {createPhotoProjection} from './photoProjection.js';
 import './style.css';
 
 const params=new URLSearchParams(location.search);
-const reference=referenceViews[params.get('reference')];
+const referenceName=params.get('reference');
+const reference=referenceViews[referenceName];
 const capture=params.has('capture')||!!reference;
 const low=capture||new URLSearchParams(location.search).get('quality')==='low';
 const scene=new THREE.Scene();
@@ -58,7 +60,12 @@ for(let z=-450;z<450;z+=3){
  walls.push([x+.52,-.5,z+1.5,.65,1.2,d+.10,angle]);
 }
 instances(rails,metal);instances(walls,stone);
-buildCity(scene,landmarkStone);buildStreet(scene);
+const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));buildStreet(scene);
+let photoEnabled=params.has('photo'),photoProjection=null;
+const photoButton=document.querySelector('#photo');
+async function loadPhotos(){if(!photoProjection)photoProjection=await createPhotoProjection(cityNodes);return photoProjection;}
+if(photoEnabled){await loadPhotos();photoButton.textContent='Photo detail: on';}
+photoButton.onclick=async()=>{if(!photoEnabled){photoButton.disabled=true;photoButton.textContent='Loading photos…';try{await loadPhotos();photoEnabled=true;}catch(e){console.error(e);}finally{photoButton.disabled=false;}}else photoEnabled=false;photoButton.textContent=photoEnabled?'Photo detail: on':'Photo detail: off';};
 const n=128,arr=new Uint8Array(n*n*4);for(let j=0;j<n;j++)for(let i=0;i<n;i++){let a=(j*n+i)*4;arr[a]=128+20*Math.sin(i*.31+j*.12);arr[a+1]=128+18*Math.cos(j*.43-i*.18);arr[a+2]=245;arr[a+3]=255;}const normals=new THREE.DataTexture(arr,n,n);normals.wrapS=normals.wrapT=THREE.RepeatWrapping;normals.needsUpdate=true;
 const river=new Water(new THREE.PlaneGeometry(3000,1500),{textureWidth:low?128:512,textureHeight:low?128:512,waterNormals:normals,sunDirection:sun,sunColor:0xffeee0,waterColor:0x495550,distortionScale:2.4,fog:true});river.rotation.x=-Math.PI/2;river.position.set(400,-.95,0);scene.add(river);
 // Shallow, turbid river: cap mirror contribution and retain diffuse sediment color at grazing angles.
@@ -75,6 +82,6 @@ document.querySelector('#west').onclick=()=>{const b=map.west.find(b=>b.id==='17
 camera.rotation.x=.19;
 if(reference){applyReference(camera,reference);document.body.classList.add('reference');}
 let prev=performance.now(),frames=0,elapsed=0;const status=document.querySelector('#status');
-function frame(now){const realDt=(now-prev)/1000;let dt=Math.min(realDt,.05);prev=now;const f=Number(keys.has('KeyW')||keys.has('ArrowUp'))-Number(keys.has('KeyS')||keys.has('ArrowDown')),s=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));const p=walk(camera.position,camera.rotation.y,f,s,dt,keys.has('ShiftLeft'));if(!reference){camera.position.x=p.x;camera.position.z=p.z;}river.material.uniforms.time.value+=dt;renderer.render(scene,camera);frames++;elapsed+=realDt;if(elapsed>.6||capture){status.textContent=capture?"Walkable 400 m · capture mode · mapped massing":`Walkable 400 m · ${Math.round(frames/elapsed)} FPS (local) · mapped massing`;frames=0;elapsed=0;}if(!capture)requestAnimationFrame(frame);}
+function frame(now){const realDt=(now-prev)/1000;let dt=Math.min(realDt,.05);prev=now;const f=Number(keys.has('KeyW')||keys.has('ArrowUp'))-Number(keys.has('KeyS')||keys.has('ArrowDown')),s=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));const p=walk(camera.position,camera.rotation.y,f,s,dt,keys.has('ShiftLeft'));if(!reference){camera.position.x=p.x;camera.position.z=p.z;}river.material.uniforms.time.value+=dt;photoProjection?.update(camera,photoEnabled,referenceName);renderer.render(scene,camera);frames++;elapsed+=realDt;if(elapsed>.6||capture){status.textContent=capture?"Walkable 400 m · capture mode · mapped massing":`Walkable 400 m · ${Math.round(frames/elapsed)} FPS (local) · mapped massing`;frames=0;elapsed=0;}if(!capture)requestAnimationFrame(frame);}
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,step:()=>frame(prev+50)};requestAnimationFrame(frame);
+window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled};requestAnimationFrame(frame);

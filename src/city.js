@@ -50,6 +50,7 @@ export function buildCity(scene,landmarkStone){
   historic.map=facadeTexture();modern.map=facadeTexture(true);historic.side=modern.side=THREE.DoubleSide;
   const batches=new Map();
   function queue(g){g.updateMatrixWorld(true);g.traverse(o=>{if(!o.isMesh)return;const geom=o.geometry.clone().applyMatrix4(o.matrixWorld);const non=geom.index?geom.toNonIndexed():geom;const list=batches.get(o.material)||[];list.push(non);batches.set(o.material,list);});}
+  const eastLow=historic.clone(),eastRoof=roof.clone();
   const special=new Set(['10691100','165792123','376075961','40778038']);
   for(const b of map.west){
     // Untagged structure crosses the promenade and obscures the verified camera photograph.
@@ -59,7 +60,7 @@ export function buildCity(scene,landmarkStone){
     if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone);if(landmark){queue(landmark);landmark.removeFromParent()}}
   }
   for(const b of map.east){
-    if(!special.has(b.id)){queue(polygonMesh(b.ring,b.height,b.height<35?historic:modern,roof));continue}
+    if(!special.has(b.id)){queue(polygonMesh(b.ring,b.height,b.height<35?eastLow:modern,eastRoof));continue}
     const [x,z]=towerCenter(b);
     if(b.id==='165792123'){
       const sections=Array.from({length:100},(_,i)=>{const t=i/99;return [632*t,54*(1-.43*t),t*2.1]});

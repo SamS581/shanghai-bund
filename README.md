@@ -34,3 +34,6 @@ Three authored landmark facade studies now use separate physical geometry for wi
 
 ## Prototype 0.4 — camera-alignment studies
 The [reference-camera protocol](docs/REFERENCE_VIEWS.md) adds two CC0 photo comparison viewpoints and a reproducible calibration script. The east-bank low-rise context has been populated with additional mapped footprints, with missing heights explicitly estimated. The Pearl axis has been corrected using a separate geographical point. Water reflection has been softened to better approximate the turbid river.
+
+## Prototype 0.5 — experimental photo-assisted surfaces
+Enable **Photo detail** or open `?photo=1` to project the two licensed, masked reference photographs onto the actual 3D mesh surfaces. This does not replace the scene with a flat photo; camera movement and depth remain three-dimensional. The projection fades away as the player moves beyond 145 m from each capture position. For direct comparison, open `?reference=pudong&photo=1` or `?reference=bund&photo=1`. It is deliberately optional: baked lighting, inaccurate silhouettes and occlusions can produce texture misalignment. The standard PBR scene remains available.

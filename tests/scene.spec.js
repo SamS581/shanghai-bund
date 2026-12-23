@@ -24,3 +24,12 @@ test('fixed reference cameras preserve photographic viewport without moving play
   expect(await page.evaluate(()=>window.__bund.camera.position.z)).toBeCloseTo(name==='pudong'?-198.8:264.7,0);
  }
 });
+test('experimental photo projection compiles on real geometry',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+ for(const [name,width,height] of [['pudong',960,427],['bund',960,640]]){
+  await page.setViewportSize({width,height});await page.goto('/?reference='+name+'&photo=1');
+  await page.waitForFunction(()=>window.__bund?.photoEnabled());await page.evaluate(()=>window.__bund.step());
+  await page.screenshot({path:'test-results/projected-'+name+'.png'});
+ }
+ expect(errors).toEqual([]);
+});
