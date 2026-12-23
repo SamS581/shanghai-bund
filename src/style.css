@@ -27,3 +27,7 @@
 #studies[open]{max-height:42vh;overflow:auto}
 #guide button[hidden]{display:none!important}
 @media(max-width:600px){#guide{bottom:44px;width:calc(100vw - 24px);max-height:68vh}#guide button{font-size:11px}header{padding:10px 14px}}
+
+/* The read-only overlay must not block a mode control on short displays. */
+#status{pointer-events:none;max-width:min(330px,calc(100vw - 24px))}
+#guide{z-index:2}
