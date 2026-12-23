@@ -22,7 +22,7 @@ export function addCentralRow(scene,b,edge,night,facadeMaps){
  const w=edge.len,h=p.body,stone=mat(p.color),trim=mat(0xd2c5a9),shadow=mat(0x35404a),cap=mat(0x58746b);
  if(night){stone.emissive.setHex(0x9f7742);stone.emissiveIntensity=.22;trim.emissive.setHex(0xcba373);trim.emissiveIntensity=.25;shadow.emissive.setHex(0x9c713b);shadow.emissiveIntensity=.2;}
  box(g,.03,h/2,0,.16,h,w,stone);
- const photo=!night&&facadeMaps?.central?.[p.key];
+ const photo=night?facadeMaps?.centralNight?.[p.key]:facadeMaps?.central?.[p.key];
  // Specific cornice rhythm and upright masses. With an actual wall map these
  // profiles are shallow; their photographic surface is displaced coherently.
  for(let f=1;f<p.floors;f++){
@@ -44,7 +44,7 @@ export function addCentralRow(scene,b,edge,night,facadeMaps){
   for(const z of [-w*.34,w*.34]){
    box(g,-2,h+1.65,z,4,3.3,w*.25,stone);
    box(g,-2,h+3.55,z,4.6,.5,w*.29,trim);
-   roof(g,-2,h+4.05,z,4,.8,w*.26,cap);
+   roof(g,-2,h+4.05,z,4,.8,w*.26,cap);if(night&&facadeMaps?.dailyNewsPavilion){const m=new THREE.MeshBasicMaterial({map:facadeMaps.dailyNewsPavilion,alphaTest:.4,side:THREE.DoubleSide,toneMapped:false});m.userData.fixedPhoto=true;const o=new THREE.Mesh(new THREE.PlaneGeometry(w*.29,4.5),m);o.rotation.y=Math.PI/2;o.position.set(.18,h+2.25,z);g.add(o);}
   }
  }else if(p.crown==='palace'){
   const z=-w*.37;
@@ -57,7 +57,7 @@ export function addCentralRow(scene,b,edge,night,facadeMaps){
   for(let i=0;i<11;i++)box(g,-.8,h+.38,w*((i+.5)/11-.5),1.6,.76,w/11*.55,trim);
  }
  if(photo){
-  const material=new THREE.MeshStandardMaterial({map:photo,color:0xffffff,roughness:.88,metalness:0,emissive:0xffffff,emissiveMap:photo,emissiveIntensity:.12,alphaTest:.45,side:THREE.FrontSide});
+  const material=night?new THREE.MeshBasicMaterial({map:photo,alphaTest:.45,side:THREE.FrontSide,toneMapped:false}):new THREE.MeshStandardMaterial({map:photo,color:0xffffff,roughness:.88,metalness:0,emissive:0xffffff,emissiveMap:photo,emissiveIntensity:.12,alphaTest:.45,side:THREE.FrontSide});
   material.userData.fixedPhoto=true;
   const base=.65,geo=new THREE.PlaneGeometry(w,p.total-base,72,90),pos=geo.attributes.position,uv=geo.attributes.uv;
   const predicted=facadeMaps?.neuralRelief?neuralRelief.fronts[b.id]:null;

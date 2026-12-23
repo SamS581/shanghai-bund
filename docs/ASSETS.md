@@ -213,3 +213,6 @@ Supanut Arunoprayote, [Jardine Matheson Building 20251127.jpg](https://commons.w
 
 ### Constrained local photographic plaza (v0.56)
 Existing CC0 source Greg Zaal, [Shanghai Bund](https://polyhaven.com/a/shanghai_bund), 2018. bund-2018-hd.webp retains the full 8192×4096 image resolution, converted from the licensed source. ground-depth.webp uses manually marked contact curves and estimated physical ground/foreground layer ranges alongside earlier inferred depth. Nearby people remain frozen as observed in the panorama; the local layered appearance is not a live or complete volumetric capture.
+
+### Central night facades (v0.58)
+Suicasmo, [The Bund by night 20250503-1.jpg](https://commons.wikimedia.org/wiki/File:The_Bund_by_night_20250503-1.jpg) and [The Bund by night 20250503-3.jpg](https://commons.wikimedia.org/wiki/File:The_Bund_by_night_20250503-3.jpg), CC0 Wikimedia metadata verified. Derived textures chartered-night.webp, daily-news-night.webp, daily-news-pavilion-night.webp, yokohama-night.webp and no26-night-detail.webp use manually matched photo rectification and masks of lamps, signs and foreground regions. Unobserved or obstructed masonry retains CC0 daytime detail and estimated low-frequency color illumination. These are photographic appearance improvements, not fully captured geometry.
