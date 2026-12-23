@@ -35,7 +35,7 @@ button('#start','Explore reconstructed row',()=>renderer.domElement.requestPoint
 button('#east','Oblique street view',()=>applyView(0));button('#west','Bank of Taiwan',()=>applyView(1));button('#north','AIA Building',()=>applyView(2));button('#south','Chartered Bank',()=>applyView(3));
 button('#photo',combined?'Fused surfaces (alignment gaps)':'Selected camera surface',()=>{combined=!combined;updateVisibility();document.querySelector('#photo').textContent=combined?'Fused surfaces (alignment gaps)':'Selected camera surface';});
 button('#weather','Return to mapped route',()=>{location.search=''});
-for(const id of ['#daylight','#captured-facade','#dense-capture','#plaza','#panorama-study','#skyline-capture','#skyline-stereo','#skyline-july','#customs-close','#video-walk','#video-context','#lion-study','#track-study','#extended-dense','#neural-row','#neural-relief'])document.querySelector(id).hidden=true;
+for(const id of ['#daylight','#captured-facade','#dense-capture','#plaza','#panorama-study','#skyline-capture','#skyline-stereo','#skyline-july','#customs-close','#video-walk','#video-context','#lion-study','#track-study','#extended-dense','#aerial-study','#neural-row','#neural-relief'])document.querySelector(id).hidden=true;
 document.querySelector('#attribution').textContent='2025 photos: Suicasmo · CC0 / DA3 Small · Apache-2.0';
 document.querySelector('#attribution').href='https://huggingface.co/depth-anything/DA3-SMALL';
 document.querySelector('#height-credit').hidden=true;document.querySelector('#facade-credit').hidden=true;
