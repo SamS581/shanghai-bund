@@ -113,3 +113,15 @@ DvTor8303, [Pudong Skyline from The Bund 20260417](https://commons.wikimedia.org
 - `pudong-proxy-depth.webp`: `3119d556665dd3bcd3801f660b1e25bc6dc1b0b0a5e1d71c7fdeefe8967cbeb4`
 - `pudong-proxy-labels.webp`: `c2d2f11553ef45a99cde693ec967a428a3338afcd2a2b217f9beaadc4ad91179`
 - `pudong-proxy-photo.webp`: `8ca210350aac242856f3b9cd0b5cf1b4e54ebba11bd8bd06c1fcfaf4dbae3898`
+
+### v0.31 central historic row, CC0
+All seven May 1 2025 originals are by Suicasmo, own work, CC0. The renderer uses perspective-rectified front-facing material maps, with foreground furniture/pedestrians masked, some missing areas filled from mirrored corresponding wall portions or narrow local inpainting. The photographic relief profiles and crown forms are approximations based on visual reference and OSM frontage widths. They do not constitute measured architectural geometry. Original and derived SHA256 checksums:
+- [Bank of Communications Building, Shanghai 20250501](https://commons.wikimedia.org/wiki/File:Bank_of_Communications_Building%2C_Shanghai_20250501.jpg): source `b768d0cf0099d3443b8d52b40830f3c983c96be846eea6e4e58a13e0844fe5d9`, derivative `f3a4ccd88ee6f1a874a6c1c54c0b6b5d99fbbe9c560e36751243835c7e539b7e`.
+- [Former Russo-Chinese Bank Building, Shanghai 20250501](https://commons.wikimedia.org/wiki/File:Former_Russo-Chinese_Bank_Building%2C_Shanghai_20250501.jpg): source `4aaf6b17ea10d749d268dd6e48ca347daf3e3674a3432e4536103949c0f080d9`, derivative `db39ff714b0dcda5dbe50bb5affa5ef315a8ad02e694623fbf81baaf544e190d`.
+- [Bank of Taiwan Building, Shanghai 20250501](https://commons.wikimedia.org/wiki/File:Bank_of_Taiwan_Building%2C_Shanghai_20250501.jpg): source `6d798f947c4e9210569ee72aa93f14652a13240ad8f5552e21c6ebb95d00ae52`, derivative `67e859c622c86739c785b51166f700400989cc7208c8906988bb982185b49b48`.
+- [North China Daily News Building 20250501](https://commons.wikimedia.org/wiki/File:North_China_Daily_News_Building_20250501.jpg): source `0a7efe74f0c8acd24f115123c70f538793a07249a44cc430028c85ced58cd7b7`, derivative `08654583dfbdd285300b69a1b0dc38698fca07e26c226bdf55954131c01362d0`.
+- [Chartered Bank Building, Shanghai 20250501](https://commons.wikimedia.org/wiki/File:Chartered_Bank_Building%2C_Shanghai_20250501.jpg): source `cec784eb2b74d317a29a25f2ce5ee682f55eced576429993dd1a6bedb4416312`, derivative `98117cc2eec26c0491cce8e7b82aa4b3cb9aa13e7e17f83d8f02f9e1d5dc6aee`.
+- [Shanghai Palace Hotel 20250501](https://commons.wikimedia.org/wiki/File:Shanghai_Palace_Hotel_20250501.jpg): source `62850f3a23303c4b358037b3deed4c84091b4fbc0240afab1159538d115073ea`, derivative `9bf92f30cb8a7d992741a71c3acec5fd23bf312c493bf24acb520a9500d5ba39`.
+- [Former Yokohama Specie Bank Building Shanghai 20250501](https://commons.wikimedia.org/wiki/File:Former_Yokohama_Specie_Bank_Building_Shanghai_20250501.jpg): source `5547914ac8884f3aa3e5f58f8b90adcf66d272d5251275e6e695166cf3d5c0d1`, derivative `6d0d3ccf6a9871e764f8056fa3516057ef026b1c03f040a736385d89aecf48b9`.
+
+Regenerate with `python scripts/rectify_central_row.py INPUT_DIR` using inputs named by the seven asset keys above.

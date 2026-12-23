@@ -6,6 +6,7 @@ import { Water } from 'three/addons/objects/Water.js';
 import { walk,walkPlaza,bounds } from './navigation.js';
 import { shoreline, map, center, promenade, promenadeData, plazaContains } from './geography.js';
 import { buildCity } from './city.js';
+import {centralRowKeys} from './centralRow.js';
 import {pbrMaterial} from './materials.js';
 import {buildStreet} from './streetscape.js';
 import {createTraffic} from './traffic.js';
@@ -111,7 +112,9 @@ let facadeMaps=null;
 if(!night&&params.get('facades')!=='off'){
  const loader=new THREE.TextureLoader(),[customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank]=await Promise.all(['customs-facade.webp','hsbc-facade.webp','hsbc-crown.webp','peace-facade.webp','merchants-facade.webp','telegraph-facade.webp','bank-of-china-facade.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
  for(const tex of [customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
- facadeMaps={customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank};
+ const local=await Promise.all(centralRowKeys.map(k=>loader.loadAsync(assetUrl('facades/'+k+'-facade.webp'))));
+ for(const tex of local){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
+ facadeMaps={customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank,central:Object.fromEntries(centralRowKeys.map((k,i)=>[k,local[i]]))};
 }else if(night&&params.get('facades')!=='off'){
  const loader=new THREE.TextureLoader(),[telegraphNight,bankNight]=await Promise.all(['telegraph-night.webp','bank-of-china-night.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
  for(const tex of [telegraphNight,bankNight]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}

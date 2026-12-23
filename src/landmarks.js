@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {centralRowHeights,addCentralRow} from './centralRow.js';
 const cube=new THREE.BoxGeometry(1,1,1);
 const mat=(c,r=.7,m=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});
 const trim=mat(0xbeb9ab), recess=mat(0x303a3d,.52,.09), frame=mat(0x555c57,.7,.1), copper=mat(0x436660,.46,.25), roof=mat(0x9a9c93), cream=mat(0xe8e0c6), hand=mat(0x303638), darkStone=mat(0x96978d);
@@ -77,7 +78,7 @@ function clockTower(g,x,y,z){
 function corniceTower(g,x,y,z,w){box(g,x,y,z,w,.7,w,trim);box(g,x,y+.52,z,w-.5,.34,w-.5,darkStone);}
 // Body heights for the two short photographed buildings are approximate,
  // inferred from photo rectification and mapped front-edge width.
-export const landmarkBodyHeights={'178407318':40,'178407325':30,'177998986':48,'178408820':14.1,'178408810':21.5,'177995050':48.8};
+export const landmarkBodyHeights={'178407318':40,'178407325':30,'177998986':48,'178408820':14.1,'178408810':21.5,'177995050':48.8,...centralRowHeights};
 const brick=mat(0x995744,.82),bankStone=mat(0xb9ad97,.86),roofSlate=mat(0x4d5b58,.72);
 export function isDetailedLandmark(id){return Object.hasOwn(landmarkBodyHeights,id);}
 function facadePanel(g,w,h,base,texture,offset=.25,uvRect=[0,0,1,1],bakedNight=false){
@@ -143,6 +144,7 @@ function addExtendedLandmark(scene,b,night,facadeMaps){
  return g;
 }
 export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
+ if(Object.hasOwn(centralRowHeights,b.id))return addCentralRow(scene,b,frontEdge(b.ring),night,facadeMaps);
  if(['178408820','178408810','177995050'].includes(b.id))return addExtendedLandmark(scene,b,night,facadeMaps);
  if(night){
   trim.emissive.setHex(0xe2aa69);trim.emissiveIntensity=.2;
