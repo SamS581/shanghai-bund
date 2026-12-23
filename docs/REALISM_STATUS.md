@@ -249,3 +249,28 @@ depth. Six offline views passed, but they reveal unacceptable disocclusion
 holes: surfaces hidden from the source photo become exposed after movement.
 Consequently this is optional and **not** the default appearance mode.
 It is an informative geometric correction rather than a visual upgrade.
+
+### Checkpoint 81 — verified November 2026 pedestrian-level capture
+Mapillary contributor andreymaznyak published a continuous 360° promenade
+capture on 20 November 2026, capture key WS85oqDfABQcTmxRhGF0uv. The public
+viewer shows the actual elevated waterfront, rail, paving, visitors and
+both banks at dusk. Five individual images were obtained through the
+provider's own **Download image** control under its displayed CC BY-SA 4.0
+license; the delivered renditions are 2048×1024, not the advertised
+7680×3840 origination resolution. The exact URLs (public image pages),
+time, coordinates and source SHA-256 hashes are recorded in the manifest.
+No bulk access token has been obtained or used.
+
+Calibrating from three recognized Pudong tower tips, the five orientations
+have fitting residuals of roughly 0.1–0.7°; leave-one-out errors reach 4.1°,
+so the orientations and assumed 6 m absolute camera height are provisional.
+The original three widely spaced views (43–54 m intervals) did not yield
+reliable three-view static correspondences. Two additional nearby images
+created a 11.8 m capture group with ~6 m spacing. The known-pose spherical
+triangulation recovered 59 three-view feature tracks on the historic row,
+with 0.464° median maximum angular disagreement. Repeated detector
+orientations may represent the same feature; these are not dense surveyed
+points. Source images are preserved in an attributed source archive in
+addition to the reproducible manifest and scripts; raw photos are not
+embedded in the compact playable build. The relevant image license is
+https://creativecommons.org/licenses/by-sa/4.0/.

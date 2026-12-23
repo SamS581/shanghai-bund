@@ -308,3 +308,17 @@ pedestrian-level captures from the upper promenade. Originals are not included.
   spacing is estimated from these points, and exact placement is not a survey.
 - The fluted stone posts, curved open ribs and modeled chains are rebuilt as
   3D geometry; existing attributed plant textures provide modeled vegetation.
+
+### November 2026 Mapillary 360° upper-promenade source
+- Contributor **andreymaznyak / Mapillary**, CC BY-SA 4.0.
+  [Source image](https://www.mapillary.com/app/?pKey=1619003929977744),
+  [license](https://creativecommons.org/licenses/by-sa/4.0/),
+  [platform license guidance](https://help.mapillary.com/hc/en-us/articles/115001770409-CC-BY-SA-license-for-open-data).
+- Five official privacy-processed 2048×1024 downloads. Original uploaded
+  resolution is listed as 7680×3840, but no original-resolution export was
+  obtained. Exact checksums, capture dates and public image URLs:
+  `data/reconstruction/mapillary-2026-prom-upload.json`.
+- Calibration and spherical triangulation:
+  `scripts/calibrate_mapillary_panoramas.py`,
+  `scripts/triangulate_mapillary_panoramas.py`.
+  The derived observations are distributed under CC BY-SA 4.0.

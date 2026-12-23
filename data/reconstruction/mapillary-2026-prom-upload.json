@@ -1,0 +1,334 @@
+{
+  "license": "CC BY-SA 4.0",
+  "credit": "andreymaznyak / Mapillary",
+  "licenseLink": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUse": "Official Mapillary web image download; no private API, full-resolution access has not been obtained.",
+  "calibrationLimits": "Manual approximate tower-tip marks on 1000x500 normalized images, GPS positions from public image details, nominal map heights and assumed camera datum. No survey precision or per-pixel geometry implied.",
+  "captures": [
+    {
+      "id": "29582759011373519",
+      "captureKey": "WS85oqDfABQcTmxRhGF0uv",
+      "username": "andreymaznyak",
+      "sourceLink": "https://www.mapillary.com/app/?pKey=29582759011373519",
+      "latitude": 31.238853461549,
+      "longitude": 121.48634117122,
+      "captureTimeLocal": "2026-11-20T17:08:40+08:00",
+      "sha256": "fac465a214603a5171ca0874c3d46c97deae83f94d795bd64f9ac2d38681515f",
+      "exportSize": [
+        2048,
+        1024
+      ],
+      "originalReportedSize": [
+        7680,
+        3840
+      ],
+      "cameraLocalM": [
+        20.09910134868876,
+        6.0,
+        94.07158536741456
+      ],
+      "assumedCameraY_M": 6.0,
+      "observedTowerTips1000x500": {
+        "Oriental Pearl": [
+          242,
+          179
+        ],
+        "World Financial Center": [
+          329,
+          203
+        ],
+        "Shanghai Tower": [
+          343,
+          185
+        ]
+      },
+      "rotationCameraToWorld": [
+        [
+          0.9328710257148408,
+          -0.013352500980322791,
+          0.359962998236362
+        ],
+        [
+          0.04567769916827429,
+          0.9956305709194576,
+          -0.0814451597658658
+        ],
+        [
+          -0.3573026688683326,
+          0.09242011127544292,
+          0.9294048234496104
+        ]
+      ],
+      "fitAngularErrorDeg": [
+        0.15692328054054372,
+        0.11162559296605666,
+        0.23975234561322797
+      ],
+      "leaveOneOutErrorDeg": [
+        1.3483755271905429,
+        0.17365960183894283,
+        0.3947020451019163
+      ]
+    },
+    {
+      "id": "2094745894559860",
+      "captureKey": "WS85oqDfABQcTmxRhGF0uv",
+      "username": "andreymaznyak",
+      "sourceLink": "https://www.mapillary.com/app/?pKey=2094745894559860",
+      "latitude": 31.239242044047,
+      "longitude": 121.48628199247,
+      "captureTimeLocal": "2026-11-20T17:09:16+08:00",
+      "sha256": "ff184d12e50f4dd498f364709944e21fb5c1cadb4c3fe427bbdff899a7a1ddef",
+      "exportSize": [
+        2048,
+        1024
+      ],
+      "originalReportedSize": [
+        7680,
+        3840
+      ],
+      "cameraLocalM": [
+        14.466517069118774,
+        6.0,
+        50.89035527705343
+      ],
+      "assumedCameraY_M": 6.0,
+      "observedTowerTips1000x500": {
+        "Oriental Pearl": [
+          252,
+          179
+        ],
+        "World Financial Center": [
+          334,
+          203
+        ],
+        "Shanghai Tower": [
+          349,
+          185
+        ]
+      },
+      "rotationCameraToWorld": [
+        [
+          0.9271635440631779,
+          -0.016310924454178966,
+          0.37430163812580014
+        ],
+        [
+          0.05472303445867373,
+          0.9942332504342546,
+          -0.09222598999507282
+        ],
+        [
+          -0.37063884316115897,
+          0.1059914971796631,
+          0.9227094073790356
+        ]
+      ],
+      "fitAngularErrorDeg": [
+        0.14816818417215932,
+        0.3881152175663066,
+        0.2709750677354794
+      ],
+      "leaveOneOutErrorDeg": [
+        2.2819813047341295,
+        0.6022616868097568,
+        0.41139211683911886
+      ]
+    },
+    {
+      "id": "1888609395834269",
+      "captureKey": "WS85oqDfABQcTmxRhGF0uv",
+      "username": "andreymaznyak",
+      "sourceLink": "https://www.mapillary.com/app/?pKey=1888609395834269",
+      "latitude": 31.239617731084,
+      "longitude": 121.48620921802,
+      "captureTimeLocal": "2026-11-20T17:09:48+08:00",
+      "sha256": "857e984043c7c011996351b903f3b4087a8022b5cc300588edad23b9ee26fbee",
+      "exportSize": [
+        2048,
+        1024
+      ],
+      "originalReportedSize": [
+        7680,
+        3840
+      ],
+      "cameraLocalM": [
+        7.539905354644937,
+        6.0,
+        9.142133290456211
+      ],
+      "assumedCameraY_M": 6.0,
+      "observedTowerTips1000x500": {
+        "Oriental Pearl": [
+          264,
+          179
+        ],
+        "World Financial Center": [
+          342,
+          202
+        ],
+        "Shanghai Tower": [
+          358,
+          185
+        ]
+      },
+      "rotationCameraToWorld": [
+        [
+          0.9134399872068996,
+          -0.016744224378661438,
+          0.40662884885533657
+        ],
+        [
+          0.06542279957572657,
+          0.992200159071921,
+          -0.10610702914194173
+        ],
+        [
+          -0.4016805286133912,
+          0.12352520102234846,
+          0.9074107546449155
+        ]
+      ],
+      "fitAngularErrorDeg": [
+        0.2318818199933491,
+        0.6615690679554359,
+        0.4730750699403073
+      ],
+      "leaveOneOutErrorDeg": [
+        4.051650865668318,
+        1.003909300725938,
+        0.7667979344571577
+      ]
+    },
+    {
+      "id": "1631186428690159",
+      "captureKey": "WS85oqDfABQcTmxRhGF0uv",
+      "username": "andreymaznyak",
+      "sourceLink": "https://www.mapillary.com/app/?pKey=1631186428690159",
+      "latitude": 31.239670081895,
+      "longitude": 121.48620954087,
+      "captureTimeLocal": "2026-11-20T17:09:52+08:00",
+      "sha256": "13f6d4f57c62703473edd8b25bf89dc854978231f36ede6638aec2e1deea1c74",
+      "exportSize": [
+        2048,
+        1024
+      ],
+      "originalReportedSize": [
+        7680,
+        3840
+      ],
+      "cameraLocalM": [
+        7.570633949449985,
+        6.0,
+        3.3246494180847463
+      ],
+      "assumedCameraY_M": 6.0,
+      "observedTowerTips1000x500": {
+        "Oriental Pearl": [
+          265,
+          179
+        ],
+        "World Financial Center": [
+          343,
+          203
+        ],
+        "Shanghai Tower": [
+          358,
+          186
+        ]
+      },
+      "rotationCameraToWorld": [
+        [
+          0.9145172870979512,
+          -0.02147786443734652,
+          0.40397627769240907
+        ],
+        [
+          0.06681581519580969,
+          0.992894550781671,
+          -0.09846856284004177
+        ],
+        [
+          -0.3989909503218373,
+          0.11704320726669623,
+          0.9094542919762391
+        ]
+      ],
+      "fitAngularErrorDeg": [
+        0.16032254694700274,
+        0.46423686223064076,
+        0.3244495057163144
+      ],
+      "leaveOneOutErrorDeg": [
+        2.904361980593023,
+        0.7007781274950772,
+        0.5659338085411536
+      ]
+    },
+    {
+      "id": "1619003929977744",
+      "captureKey": "WS85oqDfABQcTmxRhGF0uv",
+      "username": "andreymaznyak",
+      "sourceLink": "https://www.mapillary.com/app/?pKey=1619003929977744",
+      "latitude": 31.239723469812,
+      "longitude": 121.48621436762,
+      "captureTimeLocal": "2026-11-20T17:09:56+08:00",
+      "sha256": "e3d14ce2d462d38689b4752a3372267a2605d4216114ba6b5aadc71d4145c640",
+      "exportSize": [
+        2048,
+        1024
+      ],
+      "originalReportedSize": [
+        7680,
+        3840
+      ],
+      "cameraLocalM": [
+        8.0300400060398,
+        6.0,
+        -2.6080828584591487
+      ],
+      "assumedCameraY_M": 6.0,
+      "observedTowerTips1000x500": {
+        "Oriental Pearl": [
+          266,
+          179
+        ],
+        "World Financial Center": [
+          343,
+          203
+        ],
+        "Shanghai Tower": [
+          359,
+          185
+        ]
+      },
+      "rotationCameraToWorld": [
+        [
+          0.9135110153392798,
+          -0.02037888230667387,
+          0.4063032439074647
+        ],
+        [
+          0.06907084482063702,
+          0.9920134730701152,
+          -0.10553903374169804
+        ],
+        [
+          -0.400907524560916,
+          0.12447477818135902,
+          0.9076228216319485
+        ]
+      ],
+      "fitAngularErrorDeg": [
+        0.219068682303498,
+        0.5877771478559798,
+        0.43468208214322757
+      ],
+      "leaveOneOutErrorDeg": [
+        3.154355663697533,
+        0.9343969100046499,
+        0.6548233830684302
+      ]
+    }
+  ]
+}
