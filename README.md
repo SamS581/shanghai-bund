@@ -68,3 +68,6 @@ The actual OpenStreetMap pedestrian multipolygon replaces the constant-width wal
 
 ## Prototype 0.13 — independent skyline validation
 A new July 2026 comparison camera is fitted using three tower tips, then evaluated against two excluded sphere centers (10.81 px RMSE at 960 × 720). It is not a whole-image metric. See [reference method](docs/REFERENCE_VIEWS.md) and [captured reconstruction plan and source audit](docs/RECONSTRUCTION_NEXT.md). Try `?reference=july2026` to inspect this camera in the browser without the optional photograph projection.
+
+## Prototype 0.14 — foreground photo study
+Updated the waterfront railing, stone piers, river-edge lamps and paving bands to more closely resemble the observed promenade in a 2019 reference photograph. These are authored, photo-informed estimated details rather than measured or scanned fixtures. See [assets](docs/ASSETS.md).

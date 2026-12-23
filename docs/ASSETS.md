@@ -64,3 +64,7 @@ Derivative texture checksums (CC BY-SA 4.0):
 - `public/facades/peace-facade.webp`: `1a5c67e62ce2742c24bc8d00822a85a0048ccebb4e1afaad1f43bcca12458a1a`
 
 The Customs House source footprint has contiguous nearly collinear frontage segments and several overlapping level-tagged rooftop polygons. The local photo frame spans the complete straight frontage rather than just its longest individual segment. The overlapping corner footprints are represented as approximate raised roof details and the central clock footprint is represented by the authored clock tower, avoiding duplicate full-height boxes in front of the façade. These are visual interpretations of map geometry.
+
+### Authored promenade details, v0.14
+
+Visual reference: [Balon Greyjoy, 20191112 Bund walkway-2](https://commons.wikimedia.org/wiki/File:20191112_Bund_walkway-2.jpg), 12 November 2019, CC0. The photograph is used as a design/appearance reference only; its pixels are not shipped. Source imagery shows masonry rail piers, dark horizontal metal rails, dark transverse bands in the paving, and lamps on the river edge. The reconstructed dimensions, spacing, surface elevations and lamp positions are estimates. The actual 3D walkway limits remain the mapped bounds; no assumption about current fixture placement or specific stair elevations is made.

@@ -72,14 +72,28 @@ for(const {ring} of promenadeData.holes){
 }
 strip(map.shoreline,(z,w,e)=>e,()=>2200,-.12,ground);
 function instances(items,material){const mesh=new THREE.InstancedMesh(cube,material,items.length);const o=new THREE.Object3D();items.forEach(([x,y,z,w,h,d,angle=0],i)=>{o.position.set(x,y,z);o.scale.set(w,h,d);o.rotation.y=angle;o.updateMatrix();mesh.setMatrixAt(i,o.matrix)});mesh.receiveShadow=true;scene.add(mesh);return mesh;}
-const rails=[],walls=[];
+// Photo-informed authored detail: the promenade rail has masonry piers,
+ // raked horizontal bars and a broad raised plinth; it is not a surveyed rail.
+const rails=[],walls=[],piers=[],bands=[];
+const railingStone=mat(0xa8a6a0,.87),bandMaterial=paving.clone();
+bandMaterial.color.setHex(0x79858a);
 for(let z=-450;z<450;z+=3){
  const [a]=shoreline(z),[b]=shoreline(z+3),x=(a+b)/2-.65,angle=Math.atan2(b-a,3),d=Math.hypot(b-a,3);
- rails.push([a-.65,.55,z,.16,1.1,.19,angle],[x,1.08,z+1.5,.14,.10,d+.05,angle],[x,.42,z+1.5,.105,.08,d+.05,angle]);
- for(let j=1;j<6;j++){let p=z+j*.5;rails.push([shoreline(p)[0]-.65,.75,p,.045,.65,.045,angle]);}
+ piers.push([a-.62,.43,z,.53,.86,.46,angle],[a-.62,.87,z,.60,.10,.54,angle]);
+ piers.push([x,.07,z+1.5,.61,.14,d+.04,angle]);
+ // The upper rail is riverward of the lower rail, echoing the photographed rake.
+ for(let j=0;j<4;j++){const y=.20+j*.19;rails.push([x+.14-j*.08,y,z+1.5,.065,.065,d-.35,angle]);}
+ rails.push([x-.14,.88,z+1.5,.10,.075,d-.35,angle]);
+ for(let j=1;j<=2;j++){
+  const p=z+j;rails.push([shoreline(p)[0]-.64,.44,p,.06,.70,.065,angle]);
+ }
  walls.push([x+.52,-.5,z+1.5,.65,1.2,d+.10,angle]);
 }
-instances(rails,metal);instances(walls,stone);
+for(let z=-440;z<440;z+=12){
+ const p=promenade(z),w=shoreline(z)[0],width=w-p.west;
+ if(width>1)bands.push([(w+p.west)/2,.004,z,width,.008,.75]);
+}
+instances(rails,metal);instances(walls,railingStone);instances(piers,railingStone);instances(bands,bandMaterial);
 let facadeMaps=null;
 if(!night&&params.get('facades')!=='off'){
  const loader=new THREE.TextureLoader(),[customs,hsbc,hsbcCrown,peace]=await Promise.all(['customs-facade.webp','hsbc-facade.webp','hsbc-crown.webp','peace-facade.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));

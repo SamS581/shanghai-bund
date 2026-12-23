@@ -42,7 +42,7 @@ export async function buildStreet(scene,night=false){
   }
  }
  for(let z=-430;z<430;z+=24){
-  const w=shoreline(z)[0],p=promenade(z),x=p.west+.25;
+  const w=shoreline(z)[0],p=promenade(z),x=w-1.1;
   bases.push([x,.12,z,.52,.24,.52]);posts.push([x,2.05,z,.066,3.9,.066]);tops.push([x,4.2,z,.19,.5,.19]);caps.push([x,4.47,z,.29,.14,.29],[x,3.94,z,.16,.12,.16]);
   const planterX=(p.west+p.roadEast)/2;planters.push([planterX,.26,z+5,1.3,.52,12]);
   for(let q=0;q<48;q++){const pz=z+q*.25;hedges.push([(promenade(pz).west+promenade(pz).roadEast)/2+(rand()-.5)*.5,.82,pz,1.15,.72,1,rand()*6.28,rand()*.35,rand()*.5]);}

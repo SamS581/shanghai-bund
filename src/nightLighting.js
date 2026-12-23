@@ -6,5 +6,5 @@ export function addNightLighting(scene){
  const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;
  const lights=[],glows=[];
  for(let i=0;i<5;i++){const light=new THREE.PointLight(0xffd299,48,22,2);scene.add(light);lights.push(light);const s=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));s.scale.set(2.0,2.0,1);scene.add(s);glows.push(s);}
- return {update(camera){const nearest=Math.round((camera.position.z+430)/24)*24-430;for(let i=0;i<lights.length;i++){let z=nearest+(i-2)*24,x=promenade(z).west+.25;lights[i].position.set(x,4.2,z);glows[i].position.set(x,4.2,z);}}};
+ return {update(camera){const nearest=Math.round((camera.position.z+430)/24)*24-430;for(let i=0;i<lights.length;i++){let z=nearest+(i-2)*24,x=shoreline(z)[0]-1.1;lights[i].position.set(x,4.2,z);glows[i].position.set(x,4.2,z);}}};
 }
