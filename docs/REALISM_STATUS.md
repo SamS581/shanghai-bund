@@ -775,3 +775,11 @@ deliberate unsupported coverage. The previous coherent and 490 m mapped
 walk remain available. The next priority is training complementary
 sectors and integrating static near-field geometry with the learned
 radiance model; only then should the pilot be expanded in length.
+
+### Checkpoint 105 — offline mode navigation
+The read-only status overlay no longer intercepts lower mode buttons on
+shorter desktop displays. The actual compact HTML main menu opened the
+Gaussian renderer, toggled 36k/58k models, entered eye-height inspection,
+and returned to the coherent pilot at 896 × 560, with no network requests
+or JS errors. The mapped 490 m scene also loaded and connected terrain
+was verified. The release ZIP contains the same fixed offline HTML.
