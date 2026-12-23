@@ -235,3 +235,17 @@ script are preserved for reproducibility. The two new lower stair crossings
 passed at the intended 0.16 m step size, while the steep wall is blocked.
 Full 490 m navigation, the 17 roadside planter collision checks, and the
 9,810-sample mesh-height consistency check passed.
+
+### Checkpoint 80 — geographically anchored skyline diagnostic
+The wide-baseline photographic appearance LOD previously compressed the
+skyline onto an approximately 1 km plane. At the southern end this can
+misplace landmarks by hundreds of metres and change effective heights.
+The new optional **Geographically anchored skyline** diagnostic places
+three separately segmented landmark silhouettes at their mapped centers
+and nominal tops: Oriental Pearl 468 m, SWFC 492 m, Shanghai Tower 632 m.
+The Jin Mao source label also contains a foreground glass building, so is
+not treated as an isolated tower. Mixed surrounding labels keep partial
+depth. Six offline views passed, but they reveal unacceptable disocclusion
+holes: surfaces hidden from the source photo become exposed after movement.
+Consequently this is optional and **not** the default appearance mode.
+It is an informative geometric correction rather than a visual upgrade.

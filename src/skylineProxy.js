@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {geographicTowerLayer} from './geographicSkyline.js';
 import {assetUrl} from './assets.js';
 import meta from '../data/reconstruction/pudong-proxy.json' with {type:'json'};
 import julyMeta from '../data/reconstruction/pudong-july-stereo.json' with {type:'json'};
@@ -47,7 +48,7 @@ export async function buildSkylineProxy(scene){
  return {vertices:positions.length/3,triangles:indices.length/3,clipped,proxySupport:meta.proxy_depth_support_fraction};
 }
 
-export async function buildLayeredSkyline(scene,night=false,stereo=false){
+export async function buildLayeredSkyline(scene,night=false,stereo=false,geographic=false){
  const m=night?nightMeta:stereo?{...meta,layers:stereoMeta.layers}:meta;
  const [photo,labels]=await Promise.all((night?['pudong-night-photo.webp','pudong-night-labels.webp']:['pudong-proxy-photo.webp','pudong-proxy-labels.webp']).map(f=>new THREE.TextureLoader().loadAsync(assetUrl('panorama/'+f))));
  photo.colorSpace=THREE.SRGBColorSpace;photo.anisotropy=8;
@@ -67,7 +68,7 @@ export async function buildLayeredSkyline(scene,night=false,stereo=false){
   };
   mat.customProgramCacheKey=()=> 'bund-skyline-layer-v1';
   const mesh=new THREE.Mesh(g,mat);mesh.name='Photographic skyline: '+layer.name;scene.add(mesh);
-  surfaces.push({layer,bearing,coords,g});
+  surfaces.push({layer,bearing,coords,g,anchor:geographic?geographicTowerLayer(layer,m):null});
  }
  // One photograph has no information behind foreground objects. Wide-baseline
  // layer motion would open large disocclusion holes. Progressively reduce the
@@ -77,17 +78,23 @@ export async function buildLayeredSkyline(scene,night=false,stereo=false){
  function update(camera){
   const displacement=Math.hypot(camera.position.x-m.anchor[0],camera.position.z-m.anchor[1]);
   const w=1/(1+Math.pow(displacement/35,4));if(Math.abs(w-weight)<.001)return;weight=w;
-  for(const {layer,bearing,coords,g} of surfaces){
-   const angle=THREE.MathUtils.lerp(m.heading,bearing,w),distance=THREE.MathUtils.lerp(1000,layer.distance,w);
+  for(const {layer,bearing,coords,g,anchor} of surfaces){
+   // For the new geographic diagnostic keep the three separately masked
+   // major towers at their map locations. Mixed layers preserve partial
+   // depth to limit disocclusion; they are not individually surveyed.
+   const q=geographic?Math.max(.45,w):w;
+   const angle=THREE.MathUtils.lerp(m.heading,bearing,q),distance=THREE.MathUtils.lerp(1000,layer.distance,q);
    for(let i=0;i<coords.length;i++){
-    const [x,y]=coords[i],theta=Math.atan((x-480)/m.f)+m.heading,r=distance/Math.cos(theta-angle);
+    const [x,y]=coords[i];
+    if(anchor){g.attributes.position.setXYZ(i,...anchor.position(x,y));continue;}
+    const theta=Math.atan((x-480)/m.f)+m.heading,r=distance/Math.cos(theta-angle);
     g.attributes.position.setXYZ(i,m.anchor[0]+r*Math.cos(theta),r*(m.baseY-y)/m.fy,m.anchor[1]+r*Math.sin(theta));
    }
    g.attributes.position.needsUpdate=true;g.computeBoundingSphere();
   }
  }
  update({position:{x:m.anchor[0],z:m.anchor[1]}});
- return {mode:'layered',layers:m.layers.length,triangles:m.layers.length*2,proxySupport:m.proxy_depth_support_fraction??null,stereo,stereoDirectSupport:stereo?stereoMeta.directSupport:null,night,update,parallaxWeight:()=>weight};
+ return {mode:geographic?'geographic-layered':'layered',geographicAnchors:surfaces.filter(s=>s.anchor).map(s=>({name:s.anchor.name,center:s.anchor.center,height:s.anchor.height})),layers:m.layers.length,triangles:m.layers.length*2,proxySupport:m.proxy_depth_support_fraction??null,stereo,stereoDirectSupport:stereo?stereoMeta.directSupport:null,night,update,parallaxWeight:()=>weight};
 }
 
 // True calibrated source rays with stereo-supported planar-depth estimates,
