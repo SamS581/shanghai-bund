@@ -25,6 +25,7 @@ const capture=params.has('capture')||!!reference;
 const quality=params.get('quality')==='high'?'high':capture||params.get('quality')==='low'?'low':'auto';
 const low=quality==='low';
 const night=params.get('weather')==='night';
+const photoSkyline=!night&&params.get('skylineCapture')==='1';
 const capturedFacade=night&&params.get('capturedFacade')==='1';
 const denseCapture=capturedFacade&&params.get('captureDense')==='1';
 const plaza=params.get('plaza')==='1';
@@ -50,6 +51,7 @@ if(night){
  const [hdr,backdrop]=await Promise.all([new HDRLoader().loadAsync(assetUrl('sky/overcast.hdr')),new THREE.TextureLoader().loadAsync(assetUrl('sky/overcast.webp'))]);
  hdr.mapping=THREE.EquirectangularReflectionMapping;backdrop.mapping=THREE.EquirectangularReflectionMapping;backdrop.colorSpace=THREE.SRGBColorSpace;
  scene.environment=hdr;scene.environmentIntensity=1.35;scene.background=backdrop;scene.backgroundIntensity=.92;sky.visible=false;
+ if(photoSkyline){scene.backgroundIntensity=.84;}
 } else if(reference){sky.visible=false;scene.background=new THREE.Color(0xb9bac0);}
 sky.material.uniforms.rayleigh.value=2;sky.material.uniforms.mieCoefficient.value=.014;sky.material.uniforms.mieDirectionalG.value=.8;sky.material.uniforms.sunPosition.value.copy(sun);
 scene.add(new THREE.HemisphereLight(0xd7e8f5,0x8e7f6b,night?.1:overcast?.85:1.55));
@@ -115,7 +117,8 @@ if(!night&&params.get('facades')!=='off'){
  for(const tex of [telegraphNight,bankNight]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
  facadeMaps={telegraphNight,bankNight};
 }
-const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null;
+const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade,photoSkyline);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null,skylineStats=null;
+if(photoSkyline){const {buildSkylineProxy,buildLayeredSkyline}=await import('./skylineProxy.js');skylineStats=await (params.get('skylineWarp')==='1'?buildSkylineProxy:buildLayeredSkyline)(scene);}
 if(capturedFacade){const {buildCapturedFacade}=await import('./capturedFacade.js');capturedStats=await buildCapturedFacade(scene,{showPoints:params.get('capturePoints')==='1',raw:params.get('captureRaw')==='1',dense:denseCapture});}
 await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
@@ -124,6 +127,7 @@ if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode 
 const weatherButton=document.querySelector('#weather');weatherButton.textContent=night?'Switch to daytime':'Switch to night';weatherButton.onclick=()=>{const next=new URLSearchParams(location.search);if(night)next.delete('weather');else{next.set('weather','night');next.delete('photo')}location.search=next.toString();};
 const daylightButton=document.querySelector('#daylight');
 daylightButton.disabled=night;daylightButton.textContent=sunny?'Overcast daylight':'Sunny daylight';
+const skylineButton=document.querySelector('#skyline-capture');skylineButton.textContent=photoSkyline?'Original modeled skyline':'Photographic skyline study';skylineButton.onclick=()=>{const next=new URLSearchParams(location.search);if(photoSkyline)next.delete('skylineCapture');else{next.set('skylineCapture','1');next.delete('weather');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
 document.querySelector('#panorama-study').onclick=()=>{location.search='?panoramaStudy=1'};
 const plazaButton=document.querySelector('#plaza');plazaButton.textContent=plaza?'River-edge corridor':'Explore plaza and sidewalk';plazaButton.onclick=()=>{const next=new URLSearchParams(location.search);if(plaza)next.delete('plaza');else next.set('plaza','1');location.search=next.toString();};
 document.querySelector('#dense-capture').onclick=()=>{location.search='?weather=night&capturedFacade=1&captureDense=1&captureView=1&plaza=1'};
@@ -190,12 +194,12 @@ function frame(now){
   const p=(plaza?walkPlaza:walk)(camera.position,camera.rotation.y,f,s,Math.min(remain,.05),keys.has('ShiftLeft'));
   camera.position.x=p.x;camera.position.z=p.z;
  }
- simulationTime+=dt;river.material.uniforms.time.value=simulationTime;traffic.update(simulationTime);
+ skylineStats?.update?.(camera);simulationTime+=dt;river.material.uniforms.time.value=simulationTime;traffic.update(simulationTime);
  photoProjection?.update(camera,photoEnabled,referenceName);
  nightLighting?.update(camera);updateShadows(simulationTime);if(composer)composer.render();else renderer.render(scene,camera);
  frames++;elapsed+=realDt;scaleElapsed+=realDt;scaleFrames++;
  if(elapsed>.6||capture){
-  const mode=capturedFacade?(denseCapture?'dense facade study':'experimental captured facade'):night?'night study':photoEnabled?'photo-assisted':'mapped massing';
+  const mode=photoSkyline?'photographic skyline proxy':capturedFacade?(denseCapture?'dense facade study':'experimental captured facade'):night?'night study':photoEnabled?'photo-assisted':'mapped massing';
   status.textContent=capture?`Walkable ${bounds.maxZ-bounds.minZ} m · capture mode · ${mode}`:`Walkable ${bounds.maxZ-bounds.minZ} m · ${Math.round(frames/elapsed)} FPS · ${Math.round(renderScale*100)}% render scale · ${mode}`;
   frames=0;elapsed=0;
  }
@@ -208,6 +212,6 @@ function frame(now){
 }
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,capturedStats:()=>capturedStats};requestAnimationFrame(frame);
+window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,capturedStats:()=>capturedStats,skylineStats:()=>skylineStats};requestAnimationFrame(frame);
 
 }

@@ -107,3 +107,9 @@ Regenerate both with `python scripts/rectify_night_facades.py INPUT_DIR`. The ma
 
 ### v0.29 dense multi-view facade
 The dense depth grid is derived from the same four CC BY 4.0 Chainwit. photographs documented under v0.25, using a photometric plane sweep; all source hashes and original attribution are unchanged. No additional photo content is introduced.
+
+### v0.30 photographic skyline
+DvTor8303, [Pudong Skyline from The Bund 20260417](https://commons.wikimedia.org/wiki/File:Pudong_Skyline_from_The_Bund_20260417.jpg), April 17 2026, CC0; original 8192 × 3645 SHA256 `e42bd635f209f143c0f0d1e8cf6a9ea0d9f219a87b5614733f74a18fca7d53eb`. The 3840 × 1709 color texture retains the actual source photography and previously prepared silhouette mask. Depth and layer estimates are derived from OSM/Overture geometry and heights plus manual landmark priors; geographic derived data retains its source database attribution and license. No new source image was fabricated. Derivative texture checksums below.
+- `pudong-proxy-depth.webp`: `3119d556665dd3bcd3801f660b1e25bc6dc1b0b0a5e1d71c7fdeefe8967cbeb4`
+- `pudong-proxy-labels.webp`: `c2d2f11553ef45a99cde693ec967a428a3338afcd2a2b217f9beaadc4ad91179`
+- `pudong-proxy-photo.webp`: `8ca210350aac242856f3b9cd0b5cf1b4e54ebba11bd8bd06c1fcfaf4dbae3898`

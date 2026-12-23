@@ -3,6 +3,7 @@ import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {map,center,towerCenter} from './geography.js';
 import {addLandmark,landmarkBodyHeights,isDetailedLandmark} from './landmarks.js';
 import {resolvedHeight} from './heights.js';
+import {capturedSector} from './skylineProxy.js';
 import overture from '../data/overture-context.json' with {type:'json'};
 
 const cube=new THREE.BoxGeometry(1,1,1);
@@ -73,7 +74,7 @@ function loft(scene,x,z,sections,mat,sides=48,triangular=false){
   sections.forEach(([y,r,rotation],j)=>{for(let i=0;i<=sides;i++){let local=i/sides*Math.PI*2,a=local+rotation;const radius=r*(triangular?.85+.15*Math.cos(3*local):1);pts.push(x+Math.cos(a)*radius,y,z+Math.sin(a)*radius);uv.push(i/sides*24,y/4)}if(j)for(let i=0;i<sides;i++){let k=(j-1)*(sides+1)+i;ind.push(k,k+1,k+sides+2,k,k+sides+2,k+sides+1)}});
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);geo.computeVertexNormals();const o=new THREE.Mesh(geo,mat);scene.add(o);
 }
-export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileContext=false,capturedFacade=false){
+export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileContext=false,capturedFacade=false,photoSkyline=false){
   const historic=material(0xffffff),modern=material(0xc4d2dc,.48,.12),roof=material(0x8a8c82),bronze=material(0x91a59d,.5,.2),stone=material(0xbbad98),dark=material(0x4e666f,.45,.38);
   historic.map=facadeTexture();modern.map=facadeTexture(true);historic.side=modern.side=THREE.DoubleSide;
   const neonBlue=new THREE.MeshStandardMaterial({color:0x157ccb,emissive:0x37acff,emissiveIntensity:3.4,roughness:.35});
@@ -117,6 +118,7 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileCo
   globeMat.map=new THREE.CanvasTexture(globeCanvas);globeMat.map.colorSpace=THREE.SRGBColorSpace;
   if(night){globeMat.emissive.setHex(0x478a92);globeMat.emissiveIntensity=.75;}
   for(const b of map.east){
+    if(photoSkyline&&capturedSector(...towerCenter(b)))continue;
     if(b.id==='803292747'){
       queue(polygonMesh(b.ring,30,museumGranite,museumGranite));
       const z=(-87.79-33.26)/2;
@@ -199,7 +201,7 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileCo
   // photograph shows unobstructed glass; retain source records but omit masses.
   const unresolvedMuseum=new Set(['ovt-54b82ebf-9fac-4284-99ae-c799941e92a2','ovt-6013eccb-2bc0-4b34-8db3-d6858f5c0923']);
   for(const b of overture.context){
-    if(unresolvedMuseum.has(b.id))continue;
+    if(unresolvedMuseum.has(b.id)||(photoSkyline&&b.bank==='east'&&capturedSector(...center(b))))continue;
     const {height:h}=resolvedHeight(b),[low,high,top]=contextMats[b.bank];
     const [x,z]=center(b),key=tileContext?b.bank+':'+Math.floor(x/240)+':'+Math.floor(z/240):b.bank;
     if(!tiles.has(key))tiles.set(key,new Map());
