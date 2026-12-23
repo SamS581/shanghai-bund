@@ -1,0 +1,707 @@
+{
+  "stats": {
+    "trainIds": [
+      "2295010288081784",
+      "1697557095096989",
+      "1864484418230663",
+      "1722904476022279",
+      "1465867939032468",
+      "3338907653165090",
+      "1884260326083547",
+      "4139087819565093",
+      "1165506732644108",
+      "1867284851090037"
+    ],
+    "stats": [
+      {
+        "observedTriangles": 15131,
+        "inferredTriangles": 228884,
+        "farObservedTriangles": 10633
+      },
+      {
+        "observedTriangles": 16176,
+        "inferredTriangles": 210690,
+        "farObservedTriangles": 11880
+      },
+      {
+        "observedTriangles": 16776,
+        "inferredTriangles": 211942,
+        "farObservedTriangles": 11571
+      },
+      {
+        "observedTriangles": 16440,
+        "inferredTriangles": 219858,
+        "farObservedTriangles": 11347
+      },
+      {
+        "observedTriangles": 14008,
+        "inferredTriangles": 215636,
+        "farObservedTriangles": 11135
+      },
+      {
+        "observedTriangles": 14296,
+        "inferredTriangles": 221358,
+        "farObservedTriangles": 10902
+      },
+      {
+        "observedTriangles": 14276,
+        "inferredTriangles": 220096,
+        "farObservedTriangles": 10665
+      },
+      {
+        "observedTriangles": 14276,
+        "inferredTriangles": 218641,
+        "farObservedTriangles": 10125
+      },
+      {
+        "observedTriangles": 11079,
+        "inferredTriangles": 232781,
+        "farObservedTriangles": 7296
+      },
+      {
+        "observedTriangles": 9638,
+        "inferredTriangles": 244302,
+        "farObservedTriangles": 6356
+      }
+    ],
+    "coherenceStats": {
+      "surfels": 55051,
+      "fixtures": [
+        {
+          "x": 13.584,
+          "z": -22.734,
+          "h": 4.05,
+          "width": 0.48,
+          "height": 0.71,
+          "kind": "pole-seed"
+        },
+        {
+          "x": 13.010979792410536,
+          "z": -33.04088635169894,
+          "h": 4.0923107139990265,
+          "width": 0.53,
+          "height": 0.78,
+          "kind": "fitted"
+        },
+        {
+          "x": 12.665554408284303,
+          "z": -43.35257285372089,
+          "h": 4.0035419334347235,
+          "width": 0.45556061248341523,
+          "height": 0.6997355932258086,
+          "kind": "fitted"
+        },
+        {
+          "x": 12.22,
+          "z": -53.6,
+          "h": 4.05,
+          "width": 0.48,
+          "height": 0.71,
+          "kind": "estimated"
+        },
+        {
+          "x": 11.8,
+          "z": -63.9,
+          "h": 4.05,
+          "width": 0.48,
+          "height": 0.71,
+          "kind": "estimated"
+        }
+      ]
+    }
+  },
+  "navigation": {
+    "checks": 560,
+    "spanM": 35.302537083958406
+  },
+  "records": [
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "coherent",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "raw",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "nearest",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "panorama",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "coherent",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "raw",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "nearest",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "panorama",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "coherent",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "raw",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "nearest",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "panorama",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1453959873564265",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "coherent",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "raw",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "nearest",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "panorama",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "coherent",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "raw",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "nearest",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "panorama",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "coherent",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "raw",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "nearest",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "panorama",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1875548183573593",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "coherent",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "raw",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "nearest",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "panorama",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "coherent",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "raw",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "nearest",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "panorama",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "coherent",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "raw",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "nearest",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "panorama",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    },
+    {
+      "id": "1777575847706792",
+      "eye": "capture",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variant": "diagnostic",
+      "width": 896,
+      "height": 560,
+      "fovDeg": 68
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "pilot": "All heldout images excluded from renderer assets; provider pose prior shared. Lateral and lower eye-height views are visual stress tests, not independent photographic ground truth."
+}

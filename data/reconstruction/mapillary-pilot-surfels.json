@@ -1,0 +1,24 @@
+{
+  "source": "andreymaznyak / Mapillary 2026 CC BY-SA 4.0; fused static stereo surface samples",
+  "inputSamples": 96539,
+  "voxelM": 0.085,
+  "surfels": 55051,
+  "multiSourceVoxels": 4434,
+  "radiusRangeM": [
+    0.04,
+    0.15
+  ],
+  "boundsXYZ": [
+    [
+      -21.999446868896484,
+      -2.083193778991699,
+      -76.7640609741211
+    ],
+    [
+      -0.9004740715026855,
+      12.694559097290039,
+      -9.000099182128906
+    ]
+  ],
+  "limits": "Color and position from cross-supported reconstructions; disc display extent estimated from local density. Not an optimized Gaussian radiance field or complete solid mesh. Held-out images not used."
+}

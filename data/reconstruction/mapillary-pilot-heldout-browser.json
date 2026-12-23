@@ -1,0 +1,888 @@
+{
+  "source": "Actual withheld 2026 Mapillary panorama perspective crops, no held-out image part of candidate",
+  "limits": "Static region masks are approximate; pose prior shared; scores avoid sky and moving people, but segmentation mistakes/occlusions remain. Creature/plant shadows, lighting and unseen geometry can reduce image similarity. Eye-height/lateral probes are visual stress tests only.",
+  "views": [
+    {
+      "id": "1453959873564265",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variants": {
+        "coherent": {
+          "static": {
+            "pixels": 177145,
+            "medianAbsRGB": 0.05228758230805397,
+            "meanAbsRGB": 0.1211404800415039
+          },
+          "ground": {
+            "pixels": 37360,
+            "medianAbsRGB": 0.04313725605607033,
+            "meanAbsRGB": 0.0840756893157959
+          },
+          "architecture": {
+            "pixels": 81720,
+            "medianAbsRGB": 0.0313725508749485,
+            "meanAbsRGB": 0.06595472246408463
+          },
+          "vegetation": {
+            "pixels": 58065,
+            "medianAbsRGB": 0.14901961386203766,
+            "meanAbsRGB": 0.22265635430812836
+          }
+        },
+        "raw": {
+          "static": {
+            "pixels": 177145,
+            "medianAbsRGB": 0.04444444179534912,
+            "meanAbsRGB": 0.12157254666090012
+          },
+          "ground": {
+            "pixels": 37360,
+            "medianAbsRGB": 0.02875817008316517,
+            "meanAbsRGB": 0.07773121446371078
+          },
+          "architecture": {
+            "pixels": 81720,
+            "medianAbsRGB": 0.02875817008316517,
+            "meanAbsRGB": 0.056660253554582596
+          },
+          "vegetation": {
+            "pixels": 58065,
+            "medianAbsRGB": 0.16732026636600494,
+            "meanAbsRGB": 0.24113762378692627
+          }
+        },
+        "nearest": {
+          "static": {
+            "pixels": 177145,
+            "medianAbsRGB": 0.05359477177262306,
+            "meanAbsRGB": 0.12208493053913116
+          },
+          "ground": {
+            "pixels": 37360,
+            "medianAbsRGB": 0.04313725605607033,
+            "meanAbsRGB": 0.08407093584537506
+          },
+          "architecture": {
+            "pixels": 81720,
+            "medianAbsRGB": 0.033986929804086685,
+            "meanAbsRGB": 0.06743751466274261
+          },
+          "vegetation": {
+            "pixels": 58065,
+            "medianAbsRGB": 0.14901961386203766,
+            "meanAbsRGB": 0.22345387935638428
+          }
+        },
+        "panorama": {
+          "static": {
+            "pixels": 177145,
+            "medianAbsRGB": 0.04967320337891579,
+            "meanAbsRGB": 0.1317315250635147
+          },
+          "ground": {
+            "pixels": 37360,
+            "medianAbsRGB": 0.020915033295750618,
+            "meanAbsRGB": 0.07583298534154892
+          },
+          "architecture": {
+            "pixels": 81720,
+            "medianAbsRGB": 0.03790849819779396,
+            "meanAbsRGB": 0.08132237941026688
+          },
+          "vegetation": {
+            "pixels": 58065,
+            "medianAbsRGB": 0.18039216101169586,
+            "meanAbsRGB": 0.23864281177520752
+          }
+        }
+      }
+    },
+    {
+      "id": "1453959873564265",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variants": {
+        "coherent": {
+          "static": {
+            "pixels": 330441,
+            "medianAbsRGB": 0.05359477177262306,
+            "meanAbsRGB": 0.10487648844718933
+          },
+          "ground": {
+            "pixels": 87299,
+            "medianAbsRGB": 0.04444444179534912,
+            "meanAbsRGB": 0.0794639140367508
+          },
+          "architecture": {
+            "pixels": 89527,
+            "medianAbsRGB": 0.03921568766236305,
+            "meanAbsRGB": 0.09427834302186966
+          },
+          "vegetation": {
+            "pixels": 153615,
+            "medianAbsRGB": 0.07189542800188065,
+            "meanAbsRGB": 0.12549498677253723
+          }
+        },
+        "raw": {
+          "static": {
+            "pixels": 330441,
+            "medianAbsRGB": 0.03660130500793457,
+            "meanAbsRGB": 0.0826563835144043
+          },
+          "ground": {
+            "pixels": 87299,
+            "medianAbsRGB": 0.0235294122248888,
+            "meanAbsRGB": 0.046525102108716965
+          },
+          "architecture": {
+            "pixels": 89527,
+            "medianAbsRGB": 0.0313725508749485,
+            "meanAbsRGB": 0.07778569310903549
+          },
+          "vegetation": {
+            "pixels": 153615,
+            "medianAbsRGB": 0.05359477177262306,
+            "meanAbsRGB": 0.10602834820747375
+          }
+        },
+        "nearest": {
+          "static": {
+            "pixels": 330441,
+            "medianAbsRGB": 0.054901961237192154,
+            "meanAbsRGB": 0.10824622958898544
+          },
+          "ground": {
+            "pixels": 87299,
+            "medianAbsRGB": 0.04444444179534912,
+            "meanAbsRGB": 0.0794639140367508
+          },
+          "architecture": {
+            "pixels": 89527,
+            "medianAbsRGB": 0.04313725605607033,
+            "meanAbsRGB": 0.10037236660718918
+          },
+          "vegetation": {
+            "pixels": 153615,
+            "medianAbsRGB": 0.07450980693101883,
+            "meanAbsRGB": 0.1291920393705368
+          }
+        },
+        "panorama": {
+          "static": {
+            "pixels": 330441,
+            "medianAbsRGB": 0.06535947322845459,
+            "meanAbsRGB": 0.13290560245513916
+          },
+          "ground": {
+            "pixels": 87299,
+            "medianAbsRGB": 0.0235294122248888,
+            "meanAbsRGB": 0.0456014946103096
+          },
+          "architecture": {
+            "pixels": 89527,
+            "medianAbsRGB": 0.10196078568696976,
+            "meanAbsRGB": 0.1655278354883194
+          },
+          "vegetation": {
+            "pixels": 153615,
+            "medianAbsRGB": 0.10196078568696976,
+            "meanAbsRGB": 0.16350802779197693
+          }
+        }
+      }
+    },
+    {
+      "id": "1453959873564265",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variants": {
+        "coherent": {
+          "static": {
+            "pixels": 297831,
+            "medianAbsRGB": 0.05228758230805397,
+            "meanAbsRGB": 0.12067198753356934
+          },
+          "ground": {
+            "pixels": 110862,
+            "medianAbsRGB": 0.04444444179534912,
+            "meanAbsRGB": 0.08384445309638977
+          },
+          "architecture": {
+            "pixels": 35904,
+            "medianAbsRGB": 0.03660130500793457,
+            "meanAbsRGB": 0.06770702451467514
+          },
+          "vegetation": {
+            "pixels": 151065,
+            "medianAbsRGB": 0.0797385647892952,
+            "meanAbsRGB": 0.16028691828250885
+          }
+        },
+        "raw": {
+          "static": {
+            "pixels": 297831,
+            "medianAbsRGB": 0.0470588244497776,
+            "meanAbsRGB": 0.11868897825479507
+          },
+          "ground": {
+            "pixels": 110862,
+            "medianAbsRGB": 0.04313725605607033,
+            "meanAbsRGB": 0.0876169502735138
+          },
+          "architecture": {
+            "pixels": 35904,
+            "medianAbsRGB": 0.03529411926865578,
+            "meanAbsRGB": 0.06422912329435349
+          },
+          "vegetation": {
+            "pixels": 151065,
+            "medianAbsRGB": 0.05882352963089943,
+            "meanAbsRGB": 0.1544354259967804
+          }
+        },
+        "nearest": {
+          "static": {
+            "pixels": 297831,
+            "medianAbsRGB": 0.05359477177262306,
+            "meanAbsRGB": 0.1212632954120636
+          },
+          "ground": {
+            "pixels": 110862,
+            "medianAbsRGB": 0.04444444179534912,
+            "meanAbsRGB": 0.0838216170668602
+          },
+          "architecture": {
+            "pixels": 35904,
+            "medianAbsRGB": 0.03660130500793457,
+            "meanAbsRGB": 0.06778551638126373
+          },
+          "vegetation": {
+            "pixels": 151065,
+            "medianAbsRGB": 0.08104574680328369,
+            "meanAbsRGB": 0.16145078837871552
+          }
+        },
+        "panorama": {
+          "static": {
+            "pixels": 297831,
+            "medianAbsRGB": 0.056209150701761246,
+            "meanAbsRGB": 0.13119962811470032
+          },
+          "ground": {
+            "pixels": 110862,
+            "medianAbsRGB": 0.04313725605607033,
+            "meanAbsRGB": 0.0866221934556961
+          },
+          "architecture": {
+            "pixels": 35904,
+            "medianAbsRGB": 0.03790849819779396,
+            "meanAbsRGB": 0.07258958369493484
+          },
+          "vegetation": {
+            "pixels": 151065,
+            "medianAbsRGB": 0.0941176488995552,
+            "meanAbsRGB": 0.17784366011619568
+          }
+        }
+      }
+    },
+    {
+      "id": "1875548183573593",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variants": {
+        "coherent": {
+          "static": {
+            "pixels": 143544,
+            "medianAbsRGB": 0.05882352963089943,
+            "meanAbsRGB": 0.1298002004623413
+          },
+          "ground": {
+            "pixels": 18686,
+            "medianAbsRGB": 0.05359477177262306,
+            "meanAbsRGB": 0.08549807965755463
+          },
+          "architecture": {
+            "pixels": 88166,
+            "medianAbsRGB": 0.03921568766236305,
+            "meanAbsRGB": 0.08034404367208481
+          },
+          "vegetation": {
+            "pixels": 36692,
+            "medianAbsRGB": 0.21960784494876862,
+            "meanAbsRGB": 0.2711983323097229
+          }
+        },
+        "raw": {
+          "static": {
+            "pixels": 143544,
+            "medianAbsRGB": 0.05751634016633034,
+            "meanAbsRGB": 0.13291077315807343
+          },
+          "ground": {
+            "pixels": 18686,
+            "medianAbsRGB": 0.04444444179534912,
+            "meanAbsRGB": 0.09454290568828583
+          },
+          "architecture": {
+            "pixels": 88166,
+            "medianAbsRGB": 0.041830066591501236,
+            "meanAbsRGB": 0.07893547415733337
+          },
+          "vegetation": {
+            "pixels": 36692,
+            "medianAbsRGB": 0.23267973959445953,
+            "meanAbsRGB": 0.2821457087993622
+          }
+        },
+        "nearest": {
+          "static": {
+            "pixels": 143544,
+            "medianAbsRGB": 0.05882352963089943,
+            "meanAbsRGB": 0.13045565783977509
+          },
+          "ground": {
+            "pixels": 18686,
+            "medianAbsRGB": 0.05359477177262306,
+            "meanAbsRGB": 0.08575565367937088
+          },
+          "architecture": {
+            "pixels": 88166,
+            "medianAbsRGB": 0.040522873401641846,
+            "meanAbsRGB": 0.08110127598047256
+          },
+          "vegetation": {
+            "pixels": 36692,
+            "medianAbsRGB": 0.2209150344133377,
+            "meanAbsRGB": 0.27181190252304077
+          }
+        },
+        "panorama": {
+          "static": {
+            "pixels": 143544,
+            "medianAbsRGB": 0.05882352963089943,
+            "meanAbsRGB": 0.13746733963489532
+          },
+          "ground": {
+            "pixels": 18686,
+            "medianAbsRGB": 0.03790849819779396,
+            "meanAbsRGB": 0.08022209256887436
+          },
+          "architecture": {
+            "pixels": 88166,
+            "medianAbsRGB": 0.040522873401641846,
+            "meanAbsRGB": 0.08530303090810776
+          },
+          "vegetation": {
+            "pixels": 36692,
+            "medianAbsRGB": 0.2679738700389862,
+            "meanAbsRGB": 0.2919643223285675
+          }
+        }
+      }
+    },
+    {
+      "id": "1875548183573593",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variants": {
+        "coherent": {
+          "static": {
+            "pixels": 304057,
+            "medianAbsRGB": 0.06013071909546852,
+            "meanAbsRGB": 0.12059100717306137
+          },
+          "ground": {
+            "pixels": 39486,
+            "medianAbsRGB": 0.03921568766236305,
+            "meanAbsRGB": 0.0829969272017479
+          },
+          "architecture": {
+            "pixels": 87909,
+            "medianAbsRGB": 0.05228758230805397,
+            "meanAbsRGB": 0.10673846304416656
+          },
+          "vegetation": {
+            "pixels": 176662,
+            "medianAbsRGB": 0.07189542800188065,
+            "meanAbsRGB": 0.13588689267635345
+          }
+        },
+        "raw": {
+          "static": {
+            "pixels": 304057,
+            "medianAbsRGB": 0.04967320337891579,
+            "meanAbsRGB": 0.10869251191616058
+          },
+          "ground": {
+            "pixels": 39486,
+            "medianAbsRGB": 0.0313725508749485,
+            "meanAbsRGB": 0.06563150137662888
+          },
+          "architecture": {
+            "pixels": 87909,
+            "medianAbsRGB": 0.0470588244497776,
+            "meanAbsRGB": 0.09581735730171204
+          },
+          "vegetation": {
+            "pixels": 176662,
+            "medianAbsRGB": 0.06013071909546852,
+            "meanAbsRGB": 0.12472396343946457
+          }
+        },
+        "nearest": {
+          "static": {
+            "pixels": 304057,
+            "medianAbsRGB": 0.0640522912144661,
+            "meanAbsRGB": 0.1239984929561615
+          },
+          "ground": {
+            "pixels": 39486,
+            "medianAbsRGB": 0.03921568766236305,
+            "meanAbsRGB": 0.0829969272017479
+          },
+          "architecture": {
+            "pixels": 87909,
+            "medianAbsRGB": 0.05751634016633034,
+            "meanAbsRGB": 0.11209622025489807
+          },
+          "vegetation": {
+            "pixels": 176662,
+            "medianAbsRGB": 0.07581699639558792,
+            "meanAbsRGB": 0.13908550143241882
+          }
+        },
+        "panorama": {
+          "static": {
+            "pixels": 304057,
+            "medianAbsRGB": 0.09934640675783157,
+            "meanAbsRGB": 0.17407861351966858
+          },
+          "ground": {
+            "pixels": 39486,
+            "medianAbsRGB": 0.032679736614227295,
+            "meanAbsRGB": 0.07122385501861572
+          },
+          "architecture": {
+            "pixels": 87909,
+            "medianAbsRGB": 0.09934640675783157,
+            "meanAbsRGB": 0.15667302906513214
+          },
+          "vegetation": {
+            "pixels": 176662,
+            "medianAbsRGB": 0.125490203499794,
+            "meanAbsRGB": 0.20572906732559204
+          }
+        }
+      }
+    },
+    {
+      "id": "1875548183573593",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variants": {
+        "coherent": {
+          "static": {
+            "pixels": 302198,
+            "medianAbsRGB": 0.05098039284348488,
+            "meanAbsRGB": 0.1045307144522667
+          },
+          "ground": {
+            "pixels": 128770,
+            "medianAbsRGB": 0.04575163498520851,
+            "meanAbsRGB": 0.06144506856799126
+          },
+          "architecture": {
+            "pixels": 43366,
+            "medianAbsRGB": 0.041830066591501236,
+            "meanAbsRGB": 0.08763396739959717
+          },
+          "vegetation": {
+            "pixels": 130062,
+            "medianAbsRGB": 0.08235294371843338,
+            "meanAbsRGB": 0.15282216668128967
+          }
+        },
+        "raw": {
+          "static": {
+            "pixels": 302198,
+            "medianAbsRGB": 0.04575163498520851,
+            "meanAbsRGB": 0.10201957076787949
+          },
+          "ground": {
+            "pixels": 128770,
+            "medianAbsRGB": 0.041830066591501236,
+            "meanAbsRGB": 0.07094286382198334
+          },
+          "architecture": {
+            "pixels": 43366,
+            "medianAbsRGB": 0.03921568766236305,
+            "meanAbsRGB": 0.07498108595609665
+          },
+          "vegetation": {
+            "pixels": 130062,
+            "medianAbsRGB": 0.06013071909546852,
+            "meanAbsRGB": 0.14180289208889008
+          }
+        },
+        "nearest": {
+          "static": {
+            "pixels": 302198,
+            "medianAbsRGB": 0.05098039284348488,
+            "meanAbsRGB": 0.10505082458257675
+          },
+          "ground": {
+            "pixels": 128770,
+            "medianAbsRGB": 0.04575163498520851,
+            "meanAbsRGB": 0.06144506856799126
+          },
+          "architecture": {
+            "pixels": 43366,
+            "medianAbsRGB": 0.041830066591501236,
+            "meanAbsRGB": 0.08813036233186722
+          },
+          "vegetation": {
+            "pixels": 130062,
+            "medianAbsRGB": 0.08366013318300247,
+            "meanAbsRGB": 0.15386514365673065
+          }
+        },
+        "panorama": {
+          "static": {
+            "pixels": 302198,
+            "medianAbsRGB": 0.048366010189056396,
+            "meanAbsRGB": 0.11076207458972931
+          },
+          "ground": {
+            "pixels": 128770,
+            "medianAbsRGB": 0.040522873401641846,
+            "meanAbsRGB": 0.05922013148665428
+          },
+          "architecture": {
+            "pixels": 43366,
+            "medianAbsRGB": 0.03921568766236305,
+            "meanAbsRGB": 0.0836157351732254
+          },
+          "vegetation": {
+            "pixels": 130062,
+            "medianAbsRGB": 0.09150326997041702,
+            "meanAbsRGB": 0.17084328830242157
+          }
+        }
+      }
+    },
+    {
+      "id": "1777575847706792",
+      "direction": [
+        1,
+        -0.1,
+        0
+      ],
+      "variants": {
+        "coherent": {
+          "static": {
+            "pixels": 138567,
+            "medianAbsRGB": 0.048366010189056396,
+            "meanAbsRGB": 0.0930747538805008
+          },
+          "ground": {
+            "pixels": 50600,
+            "medianAbsRGB": 0.05751634016633034,
+            "meanAbsRGB": 0.1173582524061203
+          },
+          "architecture": {
+            "pixels": 87467,
+            "medianAbsRGB": 0.04313725605607033,
+            "meanAbsRGB": 0.07915573567152023
+          },
+          "vegetation": {
+            "pixels": 500,
+            "medianAbsRGB": 0.033986929804086685,
+            "meanAbsRGB": 0.07049412280321121
+          }
+        },
+        "raw": {
+          "static": {
+            "pixels": 138567,
+            "medianAbsRGB": 0.0313725508749485,
+            "meanAbsRGB": 0.06576266139745712
+          },
+          "ground": {
+            "pixels": 50600,
+            "medianAbsRGB": 0.026143791154026985,
+            "meanAbsRGB": 0.06547466665506363
+          },
+          "architecture": {
+            "pixels": 87467,
+            "medianAbsRGB": 0.03660130500793457,
+            "meanAbsRGB": 0.06581105291843414
+          },
+          "vegetation": {
+            "pixels": 500,
+            "medianAbsRGB": 0.04313725605607033,
+            "meanAbsRGB": 0.0864444449543953
+          }
+        },
+        "nearest": {
+          "static": {
+            "pixels": 138567,
+            "medianAbsRGB": 0.04967320337891579,
+            "meanAbsRGB": 0.09351669251918793
+          },
+          "ground": {
+            "pixels": 50600,
+            "medianAbsRGB": 0.05751634016633034,
+            "meanAbsRGB": 0.11771285533905029
+          },
+          "architecture": {
+            "pixels": 87467,
+            "medianAbsRGB": 0.04444444179534912,
+            "meanAbsRGB": 0.07965123653411865
+          },
+          "vegetation": {
+            "pixels": 500,
+            "medianAbsRGB": 0.033986929804086685,
+            "meanAbsRGB": 0.0704026147723198
+          }
+        },
+        "panorama": {
+          "static": {
+            "pixels": 138567,
+            "medianAbsRGB": 0.0313725508749485,
+            "meanAbsRGB": 0.06999657303094864
+          },
+          "ground": {
+            "pixels": 50600,
+            "medianAbsRGB": 0.020915033295750618,
+            "meanAbsRGB": 0.057199105620384216
+          },
+          "architecture": {
+            "pixels": 87467,
+            "medianAbsRGB": 0.040522873401641846,
+            "meanAbsRGB": 0.07736871391534805
+          },
+          "vegetation": {
+            "pixels": 500,
+            "medianAbsRGB": 0.04575163498520851,
+            "meanAbsRGB": 0.07546143978834152
+          }
+        }
+      }
+    },
+    {
+      "id": "1777575847706792",
+      "direction": [
+        -1,
+        -0.1,
+        0
+      ],
+      "variants": {
+        "coherent": {
+          "static": {
+            "pixels": 358162,
+            "medianAbsRGB": 0.06143790856003761,
+            "meanAbsRGB": 0.1364271640777588
+          },
+          "ground": {
+            "pixels": 40653,
+            "medianAbsRGB": 0.0313725508749485,
+            "meanAbsRGB": 0.05502166971564293
+          },
+          "architecture": {
+            "pixels": 47974,
+            "medianAbsRGB": 0.054901961237192154,
+            "meanAbsRGB": 0.11550022661685944
+          },
+          "vegetation": {
+            "pixels": 269535,
+            "medianAbsRGB": 0.07320261001586914,
+            "meanAbsRGB": 0.15242999792099
+          }
+        },
+        "raw": {
+          "static": {
+            "pixels": 358162,
+            "medianAbsRGB": 0.04444444179534912,
+            "meanAbsRGB": 0.10869329422712326
+          },
+          "ground": {
+            "pixels": 40653,
+            "medianAbsRGB": 0.019607843831181526,
+            "meanAbsRGB": 0.03810805082321167
+          },
+          "architecture": {
+            "pixels": 47974,
+            "medianAbsRGB": 0.05098039284348488,
+            "meanAbsRGB": 0.10571178048849106
+          },
+          "vegetation": {
+            "pixels": 269535,
+            "medianAbsRGB": 0.05098039284348488,
+            "meanAbsRGB": 0.11987008899450302
+          }
+        },
+        "nearest": {
+          "static": {
+            "pixels": 358162,
+            "medianAbsRGB": 0.06797385960817337,
+            "meanAbsRGB": 0.14292021095752716
+          },
+          "ground": {
+            "pixels": 40653,
+            "medianAbsRGB": 0.0313725508749485,
+            "meanAbsRGB": 0.05502166971564293
+          },
+          "architecture": {
+            "pixels": 47974,
+            "medianAbsRGB": 0.07058823853731155,
+            "meanAbsRGB": 0.1306772530078888
+          },
+          "vegetation": {
+            "pixels": 269535,
+            "medianAbsRGB": 0.0784313753247261,
+            "meanAbsRGB": 0.15835675597190857
+          }
+        },
+        "panorama": {
+          "static": {
+            "pixels": 358162,
+            "medianAbsRGB": 0.07058823853731155,
+            "meanAbsRGB": 0.14245694875717163
+          },
+          "ground": {
+            "pixels": 40653,
+            "medianAbsRGB": 0.019607843831181526,
+            "meanAbsRGB": 0.03885911777615547
+          },
+          "architecture": {
+            "pixels": 47974,
+            "medianAbsRGB": 0.1267973780632019,
+            "meanAbsRGB": 0.18943573534488678
+          },
+          "vegetation": {
+            "pixels": 269535,
+            "medianAbsRGB": 0.0784313753247261,
+            "meanAbsRGB": 0.14972057938575745
+          }
+        }
+      }
+    },
+    {
+      "id": "1777575847706792",
+      "direction": [
+        0.03,
+        -0.3,
+        -1
+      ],
+      "variants": {
+        "coherent": {
+          "static": {
+            "pixels": 328944,
+            "medianAbsRGB": 0.06797385960817337,
+            "meanAbsRGB": 0.1291334629058838
+          },
+          "ground": {
+            "pixels": 139441,
+            "medianAbsRGB": 0.05359477177262306,
+            "meanAbsRGB": 0.09352879971265793
+          },
+          "architecture": {
+            "pixels": 40800,
+            "medianAbsRGB": 0.02875817008316517,
+            "meanAbsRGB": 0.06091762334108353
+          },
+          "vegetation": {
+            "pixels": 148703,
+            "medianAbsRGB": 0.12941177189350128,
+            "meanAbsRGB": 0.18123704195022583
+          }
+        },
+        "raw": {
+          "static": {
+            "pixels": 328944,
+            "medianAbsRGB": 0.05098039284348488,
+            "meanAbsRGB": 0.11782531440258026
+          },
+          "ground": {
+            "pixels": 139441,
+            "medianAbsRGB": 0.03921568766236305,
+            "meanAbsRGB": 0.08241552114486694
+          },
+          "architecture": {
+            "pixels": 40800,
+            "medianAbsRGB": 0.02875817008316517,
+            "meanAbsRGB": 0.05799714848399162
+          },
+          "vegetation": {
+            "pixels": 148703,
+            "medianAbsRGB": 0.0941176488995552,
+            "meanAbsRGB": 0.16744479537010193
+          }
+        },
+        "nearest": {
+          "static": {
+            "pixels": 328944,
+            "medianAbsRGB": 0.06928104162216187,
+            "meanAbsRGB": 0.1302371472120285
+          },
+          "ground": {
+            "pixels": 139441,
+            "medianAbsRGB": 0.05359477177262306,
+            "meanAbsRGB": 0.09361040592193604
+          },
+          "architecture": {
+            "pixels": 40800,
+            "medianAbsRGB": 0.02875817008316517,
+            "meanAbsRGB": 0.061361659318208694
+          },
+          "vegetation": {
+            "pixels": 148703,
+            "medianAbsRGB": 0.13202615082263947,
+            "meanAbsRGB": 0.18348011374473572
+          }
+        },
+        "panorama": {
+          "static": {
+            "pixels": 328944,
+            "medianAbsRGB": 0.056209150701761246,
+            "meanAbsRGB": 0.12758730351924896
+          },
+          "ground": {
+            "pixels": 139441,
+            "medianAbsRGB": 0.03660130500793457,
+            "meanAbsRGB": 0.07487044483423233
+          },
+          "architecture": {
+            "pixels": 40800,
+            "medianAbsRGB": 0.032679736614227295,
+            "meanAbsRGB": 0.06541730463504791
+          },
+          "vegetation": {
+            "pixels": 148703,
+            "medianAbsRGB": 0.13071894645690918,
+            "meanAbsRGB": 0.19407841563224792
+          }
+        }
+      }
+    }
+  ]
+}

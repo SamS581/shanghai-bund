@@ -349,3 +349,10 @@ https://www.mapillary.com/app/?pKey=IMAGE_ID. Adaptations
 RGB, cross-supported stereo depth plus explicitly encoded monocular estimates,
 appearance-only inpainting, projected ground, limited inferred ground fill and
 sampled repeating stone. Three held-out original photos are not included.
+
+Checkpoint 98 also distributes photograph-derived coherent 3840px
+backdrops, colored surfels, regularized fitted-band ground, and sampled
+water texture under CC BY-SA 4.0, andreymaznyak / Mapillary, same ten
+training image links. All modifications and inferred portions are recorded
+in the mapillary-pilot-* reconstruction reports. Fitted lamp locations,
+modeled fixtures and water plane are not surveyed asset meshes.

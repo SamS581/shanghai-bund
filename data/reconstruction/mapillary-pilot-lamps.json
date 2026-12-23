@@ -1,0 +1,62 @@
+{
+  "source": "andreymaznyak / Mapillary 2026 CC BY-SA 4.0; training depth samples and image-derived shade centroids",
+  "fixtures": [
+    {
+      "centerWorldM": [
+        13.010979792410536,
+        2.1029282619949323,
+        -33.04088635169894
+      ],
+      "heightAboveFittedGroundM": 4.0923107139990265,
+      "diameterEstimateM": 0.8504992708603474,
+      "luminousHeightEstimateM": 0.8220891000483099,
+      "poleSeedSamples": 301,
+      "poleSeedViews": 4,
+      "fitViews": 6,
+      "medianReprojectionPxAt3840": 3.2202576915324683,
+      "holdoutCentroids": [
+        {
+          "id": "1453959873564265",
+          "reprojectionPxAt3840": 7.499358542257508
+        },
+        {
+          "id": "1875548183573593",
+          "reprojectionPxAt3840": 11.925818198224729
+        },
+        {
+          "id": "1777575847706792",
+          "reprojectionPxAt3840": 7.868919799595472
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        12.665554408284303,
+        1.9674457891732489,
+        -43.35257285372089
+      ],
+      "heightAboveFittedGroundM": 4.0035419334347235,
+      "diameterEstimateM": 0.45556061248341523,
+      "luminousHeightEstimateM": 0.6997355932258086,
+      "poleSeedSamples": 359,
+      "poleSeedViews": 7,
+      "fitViews": 5,
+      "medianReprojectionPxAt3840": 3.1806037880060507,
+      "holdoutCentroids": [
+        {
+          "id": "1453959873564265",
+          "reprojectionPxAt3840": 6.1985055438233925
+        },
+        {
+          "id": "1875548183573593",
+          "reprojectionPxAt3840": 9.417659376730278
+        },
+        {
+          "id": "1777575847706792",
+          "reprojectionPxAt3840": 12.716364729666413
+        }
+      ]
+    }
+  ],
+  "limits": "Only lamp positions and luminous bounds fitted; pole, pier and railing cross section are photo-informed modeled geometry. Height datum not surveyed. Bright centroid extraction approximate. Holdout centroids used only for evaluation."
+}

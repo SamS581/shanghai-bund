@@ -1,0 +1,114 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; regularized fitted-band/stone material",
+  "bands": [
+    {
+      "centerX": 2.516720408987143,
+      "coeffZ": [
+        -58.304850872640415,
+        0.27999999999999997,
+        0.039496114732481595
+      ],
+      "sampleColumns": 7,
+      "medianResidualM": 0.11496261954525977
+    },
+    {
+      "centerX": 3.42462433931456,
+      "coeffZ": [
+        -52.890052248481666,
+        -0.09674642347107155,
+        -0.01493947464162001
+      ],
+      "sampleColumns": 13,
+      "medianResidualM": 0.08150846783755128
+    },
+    {
+      "centerX": 3.983062141993136,
+      "coeffZ": [
+        -47.989900602610355,
+        -0.03542694518398049,
+        -0.0033487376988286756
+      ],
+      "sampleColumns": 14,
+      "medianResidualM": 0.0635337131275584
+    },
+    {
+      "centerX": 5.052318055722408,
+      "coeffZ": [
+        -42.504380903952956,
+        0.004713075536634771,
+        0.01250319285164813
+      ],
+      "sampleColumns": 9,
+      "medianResidualM": 0.02674785238258437
+    },
+    {
+      "centerX": 4.384449115204369,
+      "coeffZ": [
+        -37.54495547438193,
+        -0.016633816262782347,
+        -0.000869600762831569
+      ],
+      "sampleColumns": 14,
+      "medianResidualM": 0.055908012722888145
+    },
+    {
+      "centerX": 5.071287395185763,
+      "coeffZ": [
+        -32.64836838452818,
+        -0.04341020099139652,
+        -0.011908007914308207
+      ],
+      "sampleColumns": 15,
+      "medianResidualM": 0.0663245977760809
+    },
+    {
+      "centerX": 6.285499130148603,
+      "coeffZ": [
+        -27.179047745379503,
+        0.05810656130628062,
+        0.02438194875048673
+      ],
+      "sampleColumns": 16,
+      "medianResidualM": 0.1041317792892027
+    },
+    {
+      "centerX": 6.779263158476299,
+      "coeffZ": [
+        -22.590928711379487,
+        0.12066192645643602,
+        0.035712955698398455
+      ],
+      "sampleColumns": 12,
+      "medianResidualM": 0.0921535959885258
+    }
+  ],
+  "darkBandHalfWidthEstimateM": 0.5,
+  "photographicDetailMaskAreaM2": 295.05717500000003,
+  "heldoutRegularizedAppearance": [
+    {
+      "id": "1453959873564265",
+      "groundEvalPixels": 690777,
+      "candidateSupportedPixels": 687710,
+      "commonPixels": 632601,
+      "candidateMedianAbsRGB": 0.040522873401641846,
+      "nearestPlaneMedianAbsRGB": 0.0313725508749485
+    },
+    {
+      "id": "1875548183573593",
+      "groundEvalPixels": 642833,
+      "candidateSupportedPixels": 642831,
+      "commonPixels": 539711,
+      "candidateMedianAbsRGB": 0.07712417840957642,
+      "nearestPlaneMedianAbsRGB": 0.0784313753247261
+    },
+    {
+      "id": "1777575847706792",
+      "groundEvalPixels": 599464,
+      "candidateSupportedPixels": 598126,
+      "commonPixels": 422908,
+      "candidateMedianAbsRGB": 0.06143790856003761,
+      "nearestPlaneMedianAbsRGB": 0.05228758230805397
+    }
+  ],
+  "limits": "The floor geometry remains the fitted plane. Band shape is fit from dark pavement samples, slab spacing and regularized material are explicitly inferred. Preserve the unmodified multi-view atlas in the observed-only view."
+}

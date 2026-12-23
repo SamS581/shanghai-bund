@@ -615,3 +615,47 @@ All adapted panoramas, masks, depth and pavement/fallback textures in
 Mapillary, November 20 2026; exact training IDs and source links are in
 `data/reconstruction/mapillary-pilot-split.json` (image URLs:
 https://www.mapillary.com/app/?pKey=IMAGE_ID).
+
+### Checkpoint 98 — coherent geometry ablation, complete holdout comparison
+Raw RGB-D merging remains available in the pilot, but the default is now a
+coherent static study. Instead of broken inferred foreground patches, it uses
+55,051 geographically anchored colored surfels (4,434 voxels observed in
+multiple training-source depth maps; the rest have multiple neighbor-depth
+checks), 8.5 cm voxel grouping, and 4–15 cm inferred display radii. These are
+not optimized Gaussian splats or complete solid geometry. The measured
+photo-textured facade/landscape pieces are preserved with tighter continuity
+tests. Three east-edge pole clusters are found in stereo (495, 301 and 359
+point samples across >=4 distinct views for each). Two luminous lamp
+centers fit 6 and 5 training image views (3.22 and 3.18 px median at 3840);
+the three entire heldout sets give approximate centroid disagreements of
+6.2–12.7 px. Rail cross-section, piers, pole and two further positions
+are modeled estimates; the first position uses a dense pole seed.
+The shade-fit width is conservative because of bright bloom.
+
+The same boardwalk camera plane is preserved, with eight dark band curves
+fitted from observed material; grout and regularized stone are explicit
+appearance estimates. The observed-only mode retains the unmodified
+multi-view ground. The ground regularization fills the observed gaps but
+does not improve held-out pixel similarity consistently. The water surface
+and coherent wide background are inferred appearance/geometry: far photo
+details are maintained at 3840 px, near objects masked, neighboring colors
+reprojected on approximate distances, and residual holes filled with
+blurred nearby colors. Far scenery is not a full 3D model.
+
+Verified: production build, offline standalone, 45 browser renders
+(3 fully heldout positions × 3 directions × 5 modes), six eye-height/lateral
+probes, 560 boundary and ground-height checks. Existing connected 490 m
+mapped route, actual new mode menu, and raw/coherent button tested. No
+network requests in offline verification. 
+**Appearance tradeoff:** mean of the nine static-region per-view median
+absolute RGB errors: coherent 0.0562, raw 0.0453, nearest coherent 0.0581,
+nearest flat panorama plus ground 0.0595. For architecture alone coherent
+0.0408 vs raw 0.0378, nearest 0.0442 and panorama 0.0619. Lower errors are
+better; coherent has visibly less tearing at walking height but does not
+beat raw RGB-D in heldout high-capture-camera similarity. There is no
+independent low-eye-height photo truth. Actual comparison is in the user
+delivery and aggregate numeric table in mapillary-pilot-heldout-browser.json.
+The 35 m pilot is not a photorealistic final scene and should not be
+blindly expanded to the full route. Improving view-independent foliage,
+foreground coverage/occlusion, physically accurate thin rails, lighting,
+and a proper learned radiance representation are next.
