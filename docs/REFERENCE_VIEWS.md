@@ -1,0 +1,18 @@
+# Photo-alignment validation study
+
+The objective is to measure what the reconstruction gets wrong against real photographs, rather than judge only the attractiveness of invented renders. `?reference=pudong` and `?reference=bund` produce fixed comparison camera views; they do not expand or change walkable bounds. `npm test` captures both matching-aspect reference views.
+
+## References
+- **Pudong, 17 April 2026**, [DvTor8303 / Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Pudong_Skyline_from_The_Bund_20260417.jpg). Published GPS: 31.241489 N, 121.486131 E; 23 mm equivalent camera lens; original 8192 × 3645. Local camera position approx (0.1, 1.68, -198.8) m. Camera elevation above the reconstructed surface is assumed.
+- **The Bund, 16 November 2014**, [Hermann Luyken / Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:2014.11.16.144818_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg). Published GPS: 31.237318 N, 121.486863 E; heading 316.64°; 25 mm equivalent, 2736 × 1824. Local camera approx (69.8, 1.68, 264.7) m; fov preliminary from lens metadata and yaw adjusted 4.84° from the published heading; pitch inferred from image framing. The actual images may be cropped, rectified or contain GPS error. Neither photo is a survey or a current ground-truth dataset for every structure.
+- Oriental Pearl tower axis from the [CC0 Wikidata coordinate](https://www.wikidata.org/wiki/Q223207), correcting the earlier centroid of the club-shaped OSM podium footprint.
+
+## Calibration
+`python scripts/fit_reference.py` (optional NumPy/SciPy) fits yaw, pitch, roll and focal length using the three skyscraper tips and the two large Pearl sphere centers, marked on the 960 × 427 reference thumbnail. It fixes the camera position from EXIF (height assumed) and uses modeled heights and coordinates. The fit gives about 8.9 pixels RMSE, on the **same five calibration points** (not independently validated); estimated focal 690 px, vertical FOV 34.4°. The Bund camera instead starts with inferred lens FOV and a manually adjusted yaw and pitch; it is not independently fitted.
+
+## Remaining work
+Compare images side by side, prioritize missing structures and inaccurate silhouettes, then use independent holdout views. The photographed city has richer facade variation and foreground details than this scene. Additional east-bank low-rise mapped footprints use 12 m default height where OSM has no values. Water uses a reduced sky-mirror contribution and procedural scattering for turbid river water; surface response is still approximate. Reference cameras use simplified overcast lighting, not matched exposure or weather.
+
+OSM way 160033736 is an untagged-height structure overlapping the north promenade. Its default 15 m mass blocked the 2026 camera completely. It remains in the source database but is excluded from above-grade rendering pending elevation/obstruction verification; the reference confirms open visibility at that approximate viewpoint.
+
+Actual v0.4 browser renders: the Pudong major tower tips visually align reasonably well after camera fitting, but the foreground waterfront layer is incomplete and many skyline widths, forms and cladding still differ. The Bund view shows the principal landmark order, but the HSBC frontage/dome silhouette and decoration diverge, the surrounding buildings lack sufficient variation, and there are no people or vehicles. This comparison demonstrates a useful calibration workflow, not photorealism. All three automated browser/navigation tests and production build passed on the cloud test machine; no real-time GPU benchmark was performed.

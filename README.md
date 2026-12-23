@@ -27,7 +27,10 @@ The foundational WebGL renderer, mapped shoreline, building massing and architec
 \`npm run build\` builds the static application. \`npx playwright install chromium --only-shell\` installs the test browser; \`npm test\` checks navigation and browser rendering. 
 
 ## Prototype 0.2 — geospatial massing
-The route now follows the mapped Huangpu shoreline for approximately 400 m. Both banks and 129 building footprints come from OpenStreetMap; the principal Pudong towers have distinct authored silhouettes. Building heights not explicitly provided by the source are estimates, and facade materials, precise elevations and landmark architectural details remain approximations. See [data provenance and license](data/README.md). No third-party photography or scan has been imported.
+The route now follows the mapped Huangpu shoreline for approximately 400 m. Both banks and 129 building footprints (in v0.2) come from OpenStreetMap; the principal Pudong towers have distinct authored silhouettes. Building heights not explicitly provided by the source are estimates, and facade materials, precise elevations and landmark architectural details remain approximations. See [data provenance and license](data/README.md). No third-party photography or scan has been imported.
 
 ## Prototype 0.3 — detail and physically based surfaces
 Three authored landmark facade studies now use separate physical geometry for windows, columns, pediments, clock dials and roof details. Granite pavement, asphalt and sandstone use CC0 photoscanned diffuse, normal and roughness maps; trees, planters and lamps provide foreground scale. This remains a reconstruction study, not an archival photograph or completed photorealistic twin. Low-quality mode is available via `?quality=low`; `?capture=1` is a deterministic low-quality test view, not a performance benchmark.
+
+## Prototype 0.4 — camera-alignment studies
+The [reference-camera protocol](docs/REFERENCE_VIEWS.md) adds two CC0 photo comparison viewpoints and a reproducible calibration script. The east-bank low-rise context has been populated with additional mapped footprints, with missing heights explicitly estimated. The Pearl axis has been corrected using a separate geographical point. Water reflection has been softened to better approximate the turbid river.

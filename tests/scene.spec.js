@@ -15,3 +15,12 @@ test('real WebGL scene loads and camera can move and face both shores',async({pa
  await page.screenshot({path:'test-results/bund.png'});await page.keyboard.down('KeyA');await page.evaluate(()=>window.__bund.step());await page.keyboard.up('KeyA');
  expect(await page.evaluate(()=>Math.abs(window.__bund.camera.position.z))).toBeGreaterThan(.01);expect(errors).toEqual([]);
 });
+test('fixed reference cameras preserve photographic viewport without moving player',async({page})=>{
+ for(const [name,width,height] of [['pudong',960,427],['bund',960,640]]){
+  await page.setViewportSize({width,height});await page.goto('/?reference='+name);
+  await expect(page.locator('canvas')).toBeVisible();await page.waitForFunction(()=>window.__bund);
+  await page.evaluate(()=>window.__bund.step());
+  await page.screenshot({path:'test-results/reference-'+name+'.png'});
+  expect(await page.evaluate(()=>window.__bund.camera.position.z)).toBeCloseTo(name==='pudong'?-198.8:264.7,0);
+ }
+});

@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
-import {map,center} from './geography.js';
+import {map,center,towerCenter} from './geography.js';
 import {addLandmark} from './landmarks.js';
 
 const cube=new THREE.BoxGeometry(1,1,1);
@@ -46,18 +46,21 @@ function loft(scene,x,z,sections,mat,sides=48){
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);geo.computeVertexNormals();const o=new THREE.Mesh(geo,mat);scene.add(o);
 }
 export function buildCity(scene,landmarkStone){
-  const historic=material(0xffffff),modern=material(0xffffff,.35,.22),roof=material(0x8a8c82),bronze=material(0x91a59d,.5,.2),stone=material(0xbbad98),dark=material(0x4e666f,.45,.38);
+  const historic=material(0xffffff),modern=material(0xc4d2dc,.48,.12),roof=material(0x8a8c82),bronze=material(0x91a59d,.5,.2),stone=material(0xbbad98),dark=material(0x4e666f,.45,.38);
   historic.map=facadeTexture();modern.map=facadeTexture(true);historic.side=modern.side=THREE.DoubleSide;
   const batches=new Map();
   function queue(g){g.updateMatrixWorld(true);g.traverse(o=>{if(!o.isMesh)return;const geom=o.geometry.clone().applyMatrix4(o.matrixWorld);const non=geom.index?geom.toNonIndexed():geom;const list=batches.get(o.material)||[];list.push(non);batches.set(o.material,list);});}
   const special=new Set(['10691100','165792123','376075961','40778038']);
   for(const b of map.west){
+    // Untagged structure crosses the promenade and obscures the verified camera photograph.
+    // Retain its source footprint in the database; omit above-grade mass until its elevation is resolved.
+    if(b.id==='160033736')continue;
     const h=b.height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
     if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone);if(landmark){queue(landmark);landmark.removeFromParent()}}
   }
   for(const b of map.east){
-    if(!special.has(b.id)){queue(polygonMesh(b.ring,b.height,modern,roof));continue}
-    const [x,z]=center(b);
+    if(!special.has(b.id)){queue(polygonMesh(b.ring,b.height,b.height<35?historic:modern,roof));continue}
+    const [x,z]=towerCenter(b);
     if(b.id==='165792123'){
       const sections=Array.from({length:100},(_,i)=>{const t=i/99;return [632*t,54*(1-.43*t),t*2.1]});
       // Rounded triangular envelope, sampled into a smooth continuously twisting shell.
@@ -74,7 +77,10 @@ export function buildCity(scene,landmarkStone){
       for(let i=0;i<5;i++)cyl(scene,x,348+i*11,z,15-i*2.6,17-i*2.6,11,dark,8);
       cyl(scene,x,411.5,z,.6,2,18,dark,16);
     }else{
-      const pink=material(0x984f65,.32,.3);cyl(scene,x,190,z,4,8,380,stone);for(const [y,r] of [[95,25],[263,23],[350,7]])sphere(scene,x,y,z,r,pink);
+      const pink=material(0x984f65,.32,.16);cyl(scene,x,190,z,5,9,380,stone);
+      for(let i=0;i<3;i++){const a=i*Math.PI*2/3;cyl(scene,x+Math.cos(a)*7,185,z+Math.sin(a)*7,3,3.4,370,stone);}
+      for(let y=125;y<242;y+=15){const o=new THREE.Mesh(new THREE.TorusGeometry(9,.6,5,24),dark);o.rotation.x=Math.PI/2;o.position.set(x,y,z);scene.add(o);}
+      for(let y of [83,95,107,251,263,275]){const rad=y>200?22:23;const o=new THREE.Mesh(new THREE.TorusGeometry(rad,.45,6,40),dark);o.rotation.x=Math.PI/2;o.position.set(x,y,z);scene.add(o);}for(const [y,r] of [[95,25],[263,23],[350,7]])sphere(scene,x,y,z,r,pink);
       cyl(scene,x,424,z,.7,2,88,dark);for(let i=0;i<3;i++){const a=i*2*Math.PI/3;const beam=new THREE.Mesh(new THREE.CylinderGeometry(5,5,110,12),stone);const p1=new THREE.Vector3(x+Math.cos(a)*37,0,z+Math.sin(a)*37),p2=new THREE.Vector3(x+Math.cos(a)*7,105,z+Math.sin(a)*7);beam.position.copy(p1).add(p2).multiplyScalar(.5);beam.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),p2.sub(p1).normalize());scene.add(beam)}
     }
   }

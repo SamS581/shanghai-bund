@@ -10,3 +10,10 @@ export function walkLimits(z){const w=shoreline(z)[0];return {minX:w-18,maxX:w-2
 export function center(record){
   return record.ring.reduce((a,p)=>[a[0]+p[0]/record.ring.length,a[1]+p[1]/record.ring.length],[0,0]);
 }
+
+// The Oriental Pearl OSM building outline includes attached podium structures.
+// The tower axis is the CC0 Wikidata Q223207 WGS84 point.
+export function towerCenter(record){
+ if(record.id==='40778038')return [817.2718,-218.8545];
+ return center(record);
+}

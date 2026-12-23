@@ -35,11 +35,12 @@ def building_records(ways,shore):
         if 'building' not in t or t['building']=='no' or len(ring)<4 or None in ring or ring[0]!=ring[-1]: continue
         ring=ring[:-1]
         x=sum(p[0] for p in ring)/len(ring); z=sum(p[1] for p in ring)/len(ring)
-        if shore=='west' and not(-350<x<30 and -350<z<350): continue
+        if shore=='west' and not(-420<x<45 and -520<z<520): continue
         if shore=='east' and not(370<x<1750 and -850<z<850): continue
         h=468 if id=='40778038' else number(t.get('height')); levels=number(t.get('building:levels'))
-        if not h and not levels and shore=='east': continue
-        source='published architectural height' if id=='40778038' else 'height' if h else 'levels' if levels else 'estimated'
+        if not h and not levels and shore=='east': h=12; source_override='estimated'
+        else: source_override=None
+        source=source_override or ('published architectural height' if id=='40778038' else 'height' if h else 'levels' if levels else 'estimated')
         h=h or (levels*3.7 if levels else 15)
         if h<3: continue
         if shore=='east' and h<12: continue
@@ -50,7 +51,7 @@ river=west['71118583'][1]
 assert None not in river
 samples=[]
 # The river polygon crosses this local north-south strip twice. Ignore narrow dock cutouts.
-for z in range(-480,481,6):
+for z in range(-720,721,6):
     xs=intersections(river,z)
     if len(xs)<2: raise RuntimeError(f'River section missing at {z}')
     samples.append([z,round(xs[0],2),round(xs[-1],2)])
