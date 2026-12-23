@@ -168,7 +168,7 @@ if(!night&&params.get('facades')!=='off'){
 const southernEnabled=params.get('southernLandmarks')!=='off';facadeMaps=facadeMaps||{};facadeMaps.southernEnabled=southernEnabled;
 if(!night&&southernEnabled&&params.get('facades')!=='off'){const {loadSouthernLandmarks}=await import('./southernLandmarks.js');facadeMaps.southern=await loadSouthernLandmarks();}
 const northernEnabled=params.get('northernLandmarks')!=='off';facadeMaps.northernEnabled=northernEnabled;
-if(!night&&northernEnabled&&params.get('facades')!=='off'){const {loadNorthernLandmarks}=await import('./northernLandmarks.js');facadeMaps.northern=await loadNorthernLandmarks();}
+if(northernEnabled&&params.get('facades')!=='off'&&(!night||params.get('northernNight')!=='off')){const {loadNorthernLandmarks}=await import('./northernLandmarks.js');facadeMaps.northern=await loadNorthernLandmarks(night);}
 const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade,photoSkyline,julySkyline);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null,skylineStats=null,videoOverlayStats=null,lionStats=null;
 let lionPromise=null;
  function ensureLion(){
