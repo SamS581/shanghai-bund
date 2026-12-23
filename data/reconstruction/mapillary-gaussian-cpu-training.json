@@ -1,0 +1,307 @@
+{
+  "algorithm": "anisotropic Gaussian projected covariance; bounded raster kernel, segmented front-to-back alpha; train positions, scales, opacity, RGB and first-order directional coefficients",
+  "device": "CPU",
+  "torch": "2.7.1+cpu",
+  "kernel": 3,
+  "resize": 0.83333333,
+  "gaussians": 36000,
+  "trainingIds": [
+    "2295010288081784",
+    "1697557095096989",
+    "1864484418230663",
+    "1722904476022279",
+    "1465867939032468",
+    "3338907653165090",
+    "1884260326083547",
+    "4139087819565093",
+    "1165506732644108",
+    "1867284851090037"
+  ],
+  "heldoutIds": [
+    "1453959873564265",
+    "1875548183573593",
+    "1777575847706792"
+  ],
+  "limits": "Frozen provider camera prior, west crops only, masks imperfect, depth partial, no whole-holdout image read. No claim of official rasterizer, competition-level 3DGS or complete geometry.",
+  "history": [
+    {
+      "step": 1,
+      "objective": 0.16941916942596436,
+      "viewL1": 0.15189522504806519,
+      "coverage": 0.7041414976119995,
+      "elapsedSeconds": 3.7
+    },
+    {
+      "step": 20,
+      "objective": 0.12659178972244262,
+      "viewL1": 0.09751065075397491,
+      "coverage": 0.8328074812889099,
+      "elapsedSeconds": 14.0
+    },
+    {
+      "step": 40,
+      "objective": 0.11085503399372101,
+      "viewL1": 0.08692826330661774,
+      "coverage": 0.8473445773124695,
+      "elapsedSeconds": 25.4
+    },
+    {
+      "step": 60,
+      "objective": 0.09982942342758179,
+      "viewL1": 0.07884421944618225,
+      "coverage": 0.8627620935440063,
+      "elapsedSeconds": 44.1
+    },
+    {
+      "step": 80,
+      "objective": 0.10353804789483548,
+      "viewL1": 0.07758203148841858,
+      "coverage": 0.8725833892822266,
+      "elapsedSeconds": 65.1
+    },
+    {
+      "step": 100,
+      "objective": 0.08476803377270699,
+      "viewL1": 0.07385925948619843,
+      "coverage": 0.8901271224021912,
+      "elapsedSeconds": 76.5
+    },
+    {
+      "step": 120,
+      "objective": 0.08397112078964711,
+      "viewL1": 0.08051915466785431,
+      "coverage": 0.8629781007766724,
+      "elapsedSeconds": 91.3
+    },
+    {
+      "step": 140,
+      "objective": 0.08240238353610038,
+      "viewL1": 0.0652293935418129,
+      "coverage": 0.8992236852645874,
+      "elapsedSeconds": 107.1
+    },
+    {
+      "step": 160,
+      "objective": 0.08320512436330318,
+      "viewL1": 0.06681546568870544,
+      "coverage": 0.9024249911308289,
+      "elapsedSeconds": 116.5
+    },
+    {
+      "step": 180,
+      "objective": 0.07718082591891288,
+      "viewL1": 0.09199657291173935,
+      "coverage": 0.831682562828064,
+      "elapsedSeconds": 129.0
+    },
+    {
+      "step": 200,
+      "objective": 0.07550955004990101,
+      "viewL1": 0.06280715763568878,
+      "coverage": 0.9162133932113647,
+      "elapsedSeconds": 134.6
+    },
+    {
+      "step": 220,
+      "objective": 0.07228282410651446,
+      "viewL1": 0.06336270272731781,
+      "coverage": 0.9135953187942505,
+      "elapsedSeconds": 140.8
+    },
+    {
+      "step": 240,
+      "objective": 0.068922109156847,
+      "viewL1": 0.06180666387081146,
+      "coverage": 0.9218467473983765,
+      "elapsedSeconds": 145.3
+    },
+    {
+      "step": 260,
+      "objective": 0.0712069433182478,
+      "viewL1": 0.06193871423602104,
+      "coverage": 0.9236958026885986,
+      "elapsedSeconds": 166.4
+    },
+    {
+      "step": 280,
+      "objective": 0.07063117548823357,
+      "viewL1": 0.05770022049546242,
+      "coverage": 0.9225727319717407,
+      "elapsedSeconds": 199.5
+    },
+    {
+      "step": 300,
+      "objective": 0.06232708189636469,
+      "viewL1": 0.056119270622730255,
+      "coverage": 0.9270727634429932,
+      "elapsedSeconds": 213.3
+    }
+  ],
+  "initialTraining": [
+    {
+      "id": "2295010288081784",
+      "fitMAE": 0.11493788659572601,
+      "fitPSNR": 15.718547821044922,
+      "fitCoverage": 0.8659443855285645,
+      "staticCoverage": 0.6681042313575745,
+      "staticMAE": 0.14619046449661255
+    },
+    {
+      "id": "1697557095096989",
+      "fitMAE": 0.11112216114997864,
+      "fitPSNR": 16.150371551513672,
+      "fitCoverage": 0.8760804533958435,
+      "staticCoverage": 0.6680048108100891,
+      "staticMAE": 0.1442892998456955
+    },
+    {
+      "id": "1864484418230663",
+      "fitMAE": 0.10942301899194717,
+      "fitPSNR": 16.185781478881836,
+      "fitCoverage": 0.8746199607849121,
+      "staticCoverage": 0.6392210721969604,
+      "staticMAE": 0.15230780839920044
+    },
+    {
+      "id": "1722904476022279",
+      "fitMAE": 0.10715552419424057,
+      "fitPSNR": 16.301124572753906,
+      "fitCoverage": 0.8722707629203796,
+      "staticCoverage": 0.5021426677703857,
+      "staticMAE": 0.14300093054771423
+    },
+    {
+      "id": "1465867939032468",
+      "fitMAE": 0.10790655761957169,
+      "fitPSNR": 16.113372802734375,
+      "fitCoverage": 0.882889986038208,
+      "staticCoverage": 0.6361052393913269,
+      "staticMAE": 0.14268384873867035
+    },
+    {
+      "id": "3338907653165090",
+      "fitMAE": 0.1086275652050972,
+      "fitPSNR": 15.77206039428711,
+      "fitCoverage": 0.8882293701171875,
+      "staticCoverage": 0.6340265870094299,
+      "staticMAE": 0.13941538333892822
+    },
+    {
+      "id": "1884260326083547",
+      "fitMAE": 0.11494600027799606,
+      "fitPSNR": 15.222569465637207,
+      "fitCoverage": 0.8845775127410889,
+      "staticCoverage": 0.6595723628997803,
+      "staticMAE": 0.14635634422302246
+    },
+    {
+      "id": "4139087819565093",
+      "fitMAE": 0.1237819492816925,
+      "fitPSNR": 14.85173225402832,
+      "fitCoverage": 0.8497313261032104,
+      "staticCoverage": 0.5500612258911133,
+      "staticMAE": 0.16890528798103333
+    },
+    {
+      "id": "1165506732644108",
+      "fitMAE": 0.15173527598381042,
+      "fitPSNR": 13.528182983398438,
+      "fitCoverage": 0.7848430871963501,
+      "staticCoverage": 0.5042166709899902,
+      "staticMAE": 0.1885329633951187
+    },
+    {
+      "id": "1867284851090037",
+      "fitMAE": 0.16305167973041534,
+      "fitPSNR": 13.091957092285156,
+      "fitCoverage": 0.7652462720870972,
+      "staticCoverage": 0.4506283700466156,
+      "staticMAE": 0.19885841012001038
+    }
+  ],
+  "completedSteps": 300,
+  "trainingElapsedSeconds": 213.51328672700015,
+  "finalTraining": [
+    {
+      "id": "2295010288081784",
+      "fitMAE": 0.05242723599076271,
+      "fitPSNR": 21.07769203186035,
+      "fitCoverage": 0.9780236482620239,
+      "staticCoverage": 0.7658378481864929,
+      "staticMAE": 0.09524016827344894
+    },
+    {
+      "id": "1697557095096989",
+      "fitMAE": 0.05183035880327225,
+      "fitPSNR": 21.281543731689453,
+      "fitCoverage": 0.9827911257743835,
+      "staticCoverage": 0.7604852914810181,
+      "staticMAE": 0.09713304042816162
+    },
+    {
+      "id": "1864484418230663",
+      "fitMAE": 0.055332280695438385,
+      "fitPSNR": 20.61893653869629,
+      "fitCoverage": 0.982397198677063,
+      "staticCoverage": 0.7286336421966553,
+      "staticMAE": 0.11081110686063766
+    },
+    {
+      "id": "1722904476022279",
+      "fitMAE": 0.0550256073474884,
+      "fitPSNR": 20.633224487304688,
+      "fitCoverage": 0.9801154136657715,
+      "staticCoverage": 0.5747010111808777,
+      "staticMAE": 0.11111625283956528
+    },
+    {
+      "id": "1465867939032468",
+      "fitMAE": 0.05870586633682251,
+      "fitPSNR": 20.47564697265625,
+      "fitCoverage": 0.9842951893806458,
+      "staticCoverage": 0.7214281558990479,
+      "staticMAE": 0.10490627586841583
+    },
+    {
+      "id": "3338907653165090",
+      "fitMAE": 0.06186345964670181,
+      "fitPSNR": 19.7601318359375,
+      "fitCoverage": 0.978684663772583,
+      "staticCoverage": 0.7107885479927063,
+      "staticMAE": 0.10370282083749771
+    },
+    {
+      "id": "1884260326083547",
+      "fitMAE": 0.051585715264081955,
+      "fitPSNR": 20.7595272064209,
+      "fitCoverage": 0.9816164374351501,
+      "staticCoverage": 0.7476882338523865,
+      "staticMAE": 0.09580587595701218
+    },
+    {
+      "id": "4139087819565093",
+      "fitMAE": 0.06545370817184448,
+      "fitPSNR": 19.449848175048828,
+      "fitCoverage": 0.971034586429596,
+      "staticCoverage": 0.6445411443710327,
+      "staticMAE": 0.12751878798007965
+    },
+    {
+      "id": "1165506732644108",
+      "fitMAE": 0.07759897410869598,
+      "fitPSNR": 18.090742111206055,
+      "fitCoverage": 0.9584419131278992,
+      "staticCoverage": 0.6351791620254517,
+      "staticMAE": 0.13570281863212585
+    },
+    {
+      "id": "1867284851090037",
+      "fitMAE": 0.07332022488117218,
+      "fitPSNR": 18.47006607055664,
+      "fitCoverage": 0.950481116771698,
+      "staticCoverage": 0.5805038809776306,
+      "staticMAE": 0.1406831294298172
+    }
+  ],
+  "totalElapsedSeconds": 216.05896139800006
+}

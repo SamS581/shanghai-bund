@@ -709,3 +709,24 @@ rasterizer or density-control algorithm. A dedicated user-approved 4 GiB
 NVIDIA RTX 500 Ada GPU experiment is being set up; no optimized result
 has yet been claimed. Full-image holdout reference colors remain on the
 evaluation computer.
+
+### Checkpoint 101 — first actual optimized view-dependent Gaussians
+A 36,000-primitive CPU experiment at 320 px ran 300 gradient steps while
+the dedicated GPU was being prepared. It is the same western-sector
+calibrated split, with 3 complete photographs withheld; the saved model
+renders the heldout camera poses without accessing their pixels. On the
+predeclared static seed-supported mask the mean heldout MAE decreased
+0.11669 → 0.08026 (31.2% reduction), mean PSNR 15.47 → 18.01 dB, and
+alpha coverage >.35 increased 86.3% → 97.1%. On all eligible static
+pixels (including unsupported holes), MAE decreased 0.15840 → 0.13100
+and alpha coverage increased 60.5% → 69.2%. This is the first measured
+trained view-dependent improvement with genuine whole-photo holdouts;
+large gray gaps remain and the model is not a complete scene. Ground,
+water, moving people and sky are not trained in this sector.
+
+The same dataset is now running on the owner-approved RTX 500 Ada
+laptop GPU through isolated Python 3.11.9 and PyTorch 2.7.1 CUDA 12.8.
+Actual CUDA matrix multiplication verified. No full original holdouts
+are transferred to the training computer. Official installation source:
+https://pytorch.org/get-started/previous-versions/ and Python NuGet package
+https://www.nuget.org/packages/python/3.11.9.
