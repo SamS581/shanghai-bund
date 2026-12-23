@@ -1,6 +1,6 @@
 import {assetUrl} from './assets.js';
 import * as THREE from 'three';
-import {shoreline} from './geography.js';
+import {shoreline,promenade} from './geography.js';
 
 // Authored approximation, not surveyed street-furniture coordinates.
 const mat=(color,roughness=.75,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
@@ -42,18 +42,19 @@ export async function buildStreet(scene,night=false){
   }
  }
  for(let z=-430;z<430;z+=24){
-  const w=shoreline(z)[0],x=w-19.0;
+  const w=shoreline(z)[0],p=promenade(z),x=p.west+.25;
   bases.push([x,.12,z,.52,.24,.52]);posts.push([x,2.05,z,.066,3.9,.066]);tops.push([x,4.2,z,.19,.5,.19]);caps.push([x,4.47,z,.29,.14,.29],[x,3.94,z,.16,.12,.16]);
-  planters.push([w-20.2,.26,z+5,1.7,.52,12]);
-  for(let q=0;q<48;q++){const pz=z+q*.25;hedges.push([shoreline(pz)[0]-20.2+(rand()-.5)*.65,.82,pz,1.15,.72,1,rand()*6.28,rand()*.35,rand()*.5]);}
-  tree(w-39-rand()*1.2,z+8);
+  const planterX=(p.west+p.roadEast)/2;planters.push([planterX,.26,z+5,1.3,.52,12]);
+  for(let q=0;q<48;q++){const pz=z+q*.25;hedges.push([(promenade(pz).west+promenade(pz).roadEast)/2+(rand()-.5)*.5,.82,pz,1.15,.72,1,rand()*6.28,rand()*.35,rand()*.5]);}
+  tree(p.roadWest-1.7-rand()*1.2,z+8);
   // Waterfront park greenery at plausible spots, not mapped individual trees.
   if(z%48===-22||z%48===2){const e=shoreline(z)[1];tree(e+10,z,.8);tree(e+19,z+8,.95);}
  }
  for(let z=-440;z<440;z+=6){
-  let w=shoreline(z)[0],w2=shoreline(z+6)[0],a=Math.atan2(w2-w,6),x=(w+w2)/2;
-  lanes.push([x-27,.003,z+3,.13,.012,2.8,a]);
-  curbs.push([x-19.25,.04,z+3,.24,.12,6.05,a],[x-36,.04,z+3,.24,.12,6.05,a])
+  const p=promenade(z),q=promenade(z+6),c=(p.roadWestCenter+p.roadEastCenter)/2,c2=(q.roadWestCenter+q.roadEastCenter)/2;
+  const angle=Math.atan2(c2-c,6);
+  lanes.push([(c+c2)/2,.003,z+3,.13,.012,2.8,angle]);
+  for(const edge of ['roadEast','roadWest']){const x=(p[edge]+q[edge])/2,a=Math.atan2(q[edge]-p[edge],6);curbs.push([x,.04,z+3,.24,.12,6.05,a])}
  }
  batch(scene,cube,bases,stone);batch(scene,cyl,posts,metal);batch(scene,cone,tops,lamp);batch(scene,cyl,caps,metal);
  batch(scene,cone,trunks,bark,true);

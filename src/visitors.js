@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import {shoreline} from './geography.js';
+import {shoreline,walkLimits} from './geography.js';
 import {assetUrl} from './assets.js';
 
 const models=['human.glb','person.glb','chinese-woman.glb','asian-man.glb'];
@@ -27,7 +27,7 @@ export async function createVisitors(scene,quality,enabled=true){
    const zi=loc+i*1.2,wx=shoreline(zi)[0],x=wx-1.32;
    instances.push({model:j++%models.length,x,z:zi,yaw:Math.PI/2+(rand()-.5)*1.25,height:1.57+rand()*.24});
   }
-  if(quality!=='low'&&rand()>.65){let zi=loc+4;instances.push({model:j++%models.length,x:shoreline(zi)[0]-18.65,z:zi,yaw:(rand()-.5)*Math.PI,height:1.60+rand()*.20});}
+  if(quality!=='low'&&rand()>.65){let zi=loc+4;instances.push({model:j++%models.length,x:walkLimits(zi).minX-.65,z:zi,yaw:(rand()-.5)*Math.PI,height:1.60+rand()*.20});}
  }
  for(let k=0;k<geometry.length;k++){
   const chunks=new Map();

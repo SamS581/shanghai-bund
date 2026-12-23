@@ -4,7 +4,7 @@ import { Sky } from 'three/addons/objects/Sky.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { Water } from 'three/addons/objects/Water.js';
 import { walk } from './navigation.js';
-import { shoreline, map, center } from './geography.js';
+import { shoreline, map, center, promenade, promenadeData } from './geography.js';
 import { buildCity } from './city.js';
 import {pbrMaterial} from './materials.js';
 import {buildStreet} from './streetscape.js';
@@ -60,9 +60,16 @@ function strip(rows,lo,hi,y,m){
  });const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(ix);g.computeVertexNormals();let o=new THREE.Mesh(g,m);o.receiveShadow=true;scene.add(o);return o;
 }
 paving.map.repeat.set(1,1);paving.map.anisotropy=8;
-strip(map.shoreline,()=>-1200,(z,w)=>w-36,-.08,ground);
-strip(map.shoreline,(z,w)=>w-36,(z,w)=>w-19,-.04,road);
-strip(map.shoreline,(z,w)=>w-19,(z,w)=>w,0,paving);
+strip(map.shoreline,()=>-1200,z=>promenade(z).roadWest,-.08,ground);
+strip(map.shoreline,z=>promenade(z).roadWest,z=>promenade(z).roadEast,-.04,road);
+strip(map.shoreline,z=>promenade(z).roadEast,z=>promenade(z).west,-.025,paving);
+strip(map.shoreline,z=>promenade(z).west,(z,w)=>w,0,paving);
+// OSM inner rings mark non-walkable islands; surface treatment is illustrative.
+const islandMaterial=mat(0x93988c,.88);
+for(const {ring} of promenadeData.holes){
+ const shape=new THREE.Shape(ring.map(([x,z])=>new THREE.Vector2(x,-z)));
+ const mesh=new THREE.Mesh(new THREE.ShapeGeometry(shape),islandMaterial);mesh.rotation.x=-Math.PI/2;mesh.position.y=.022;mesh.receiveShadow=true;scene.add(mesh);
+}
 strip(map.shoreline,(z,w,e)=>e,()=>2200,-.12,ground);
 function instances(items,material){const mesh=new THREE.InstancedMesh(cube,material,items.length);const o=new THREE.Object3D();items.forEach(([x,y,z,w,h,d,angle=0],i)=>{o.position.set(x,y,z);o.scale.set(w,h,d);o.rotation.y=angle;o.updateMatrix();mesh.setMatrixAt(i,o.matrix)});mesh.receiveShadow=true;scene.add(mesh);return mesh;}
 const rails=[],walls=[];

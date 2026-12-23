@@ -62,3 +62,6 @@ The promenade includes stationary synthetic 3D visitors on the edges of the walk
 
 ## Prototype 0.11 — fixed photographic facades
 Three west-bank landmark photo studies use rectified, licensed CC BY-SA facade images as local material maps on actual building faces. Unlike experimental view-dependent projection, these textures stay attached to each wall as the viewer walks. The source photographs, changes and derivative licenses are listed in [assets](docs/ASSETS.md); attribution appears directly within the app and portable demo. This improves architectural detail without claiming survey-level geometry or removing photographic shadows and occlusions. Disable with `?facades=off` to compare the underlying authored mats.
+
+## Prototype 0.12 — mapped promenade and roadway
+The actual OpenStreetMap pedestrian multipolygon replaces the constant-width walkway assumption. The modeled plaza now widens and narrows according to its mapped outline, and the 400 m walkable band follows the river-facing intervals after subtracting mapped inner rings. The boulevard, curbs, vegetation, lights, traffic and railing-edge visitors follow separate mapped road/promenade lines rather than offsets from a fictional straight roadway. Exact elevation and fixture positions remain approximations. Walking at corridor narrowings stops at the boundary rather than snapping the user sideways.

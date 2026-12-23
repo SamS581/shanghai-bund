@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
-import {shoreline} from './geography.js';
+import {shoreline,promenade} from './geography.js';
 const material=(color,roughness=.6,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
 const cars=16,parts=[
  {geometry:new RoundedBoxGeometry(1.82,.67,4.42,2,.17),y:.73,z:0,mat:material(0xffffff,.34,.4),body:true},
@@ -34,8 +34,8 @@ export function createTraffic(scene,night=false){
  function update(t){
   for(let i=0;i<cars;i++){
    const dir=i%2===0?1:-1,z=((i*53+dir*t*(6.4+i%3)+1200)%900+900)%900-450;
-   const w=shoreline(z)[0],yaw=Math.atan2(shoreline(z+1)[0]-w,1)+(dir<0?Math.PI:0),lane=dir>0?-23.5:-32.5;
-   o.position.set(w+lane,.0,z);o.rotation.y=yaw;o.updateMatrix();
+   const p=promenade(z),q=promenade(z+1),key=dir>0?'roadEastCenter':'roadWestCenter';const lane=p[key]+(i%3-1)*1.0,yaw=Math.atan2(q[key]-p[key],1)+(dir<0?Math.PI:0);
+   o.position.set(lane,.0,z);o.rotation.y=yaw;o.updateMatrix();
    parts.forEach((p,j)=>{local.position.set(p.x||0,p.y,p.z||0);local.rotation.set(0,0,p.rot||0);local.updateMatrix();world.multiplyMatrices(o.matrix,local.matrix);meshes[j].setMatrixAt(i,world);});
   }
   meshes.forEach(m=>m.instanceMatrix.needsUpdate=true);

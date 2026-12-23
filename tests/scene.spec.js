@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test';
 import {walk,bounds} from '../src/navigation.js';
 import {map,shoreline,walkLimits} from '../src/geography.js';
 test('mapped river and movement bounds',()=>{
- for(let z=bounds.minZ;z<=bounds.maxZ;z++){const [w,e]=shoreline(z);expect(e-w).toBeGreaterThan(300);const {minX,maxX}=walkLimits(z);expect(minX).toBeLessThan(maxX);expect(w-maxX).toBe(2)}
+ for(let z=bounds.minZ;z<=bounds.maxZ;z++){const [w,e]=shoreline(z);expect(e-w).toBeGreaterThan(300);const {minX,maxX}=walkLimits(z);expect(minX).toBeLessThan(maxX);expect(w-maxX).toBeGreaterThanOrEqual(1.99)}
  expect(walk({x:walkLimits(0).maxX,z:0},-Math.PI/2,1,0,.05).x).toBe(walkLimits(0).maxX);
  let p=walk({x:8,z:0},0,1,1,.05);expect(Math.hypot(p.x-8,p.z)).toBeCloseTo(.105);
  expect(map.west.some(b=>b.id==='178407318')).toBeTruthy();expect(map.east.filter(b=>['10691100','165792123','376075961','40778038'].includes(b.id))).toHaveLength(4);
@@ -79,5 +79,27 @@ test('scenic viewpoints remain inside the mapped walking corridor with synthetic
   await page.getByRole('button',{name:label}).click();await page.evaluate(()=>window.__bund.step());
   const p=await page.evaluate(()=>({x:window.__bund.camera.position.x,z:window.__bund.camera.position.z}));
   expect(p.z).toBeCloseTo(z);const limits=walkLimits(p.z);expect(p.x).toBeGreaterThan(limits.minX);expect(p.x).toBeLessThan(limits.maxX);
+ }
+});
+test('actual pedestrian multipolygon and adjacent road geometry form a connected corridor',async()=>{
+ const {promenade,promenadeData}=await import('../src/geography.js');
+ expect(promenadeData.relation).toBe('2142077');expect(promenadeData.holes.length).toBeGreaterThan(0);
+ let widest=0,narrowest=Infinity;
+ for(let z=-200;z<=200;z++){
+  const p=promenade(z),w=walkLimits(z);
+  widest=Math.max(widest,p.east-p.west);narrowest=Math.min(narrowest,w.maxX-w.minX);
+  expect(w.minX).toBeLessThan(w.maxX);
+  expect(w.maxX).toBeLessThanOrEqual(p.east);
+  expect(p.roadWest).toBeLessThan(p.roadEast);expect(p.roadEast).toBeLessThan(p.west);
+  if(z>-200){const prev=walkLimits(z-1);expect(Math.min(prev.maxX,w.maxX)).toBeGreaterThan(Math.max(prev.minX,w.minX));}
+ }
+ expect(widest).toBeGreaterThan(40);expect(narrowest).toBeGreaterThan(10);
+});
+test('walking along a corridor narrowing never teleports laterally',()=>{
+ for(let z=-199;z<199;z+=.5){
+  const {minX}=walkLimits(z),start={x:minX+.05,z};
+  const p=walk(start,Math.PI,1,0,.05,false);
+  expect(Math.hypot(p.x-start.x,p.z-start.z)).toBeLessThanOrEqual(.106);
+  const b=walkLimits(p.z);expect(p.x).toBeGreaterThanOrEqual(b.minX-1e-3);expect(p.x).toBeLessThanOrEqual(b.maxX+1e-3);
  }
 });
