@@ -26,7 +26,7 @@ function createDepthScene(cityNodes){
  for(const root of cityNodes){
   root.updateMatrixWorld(true);
   root.traverse(mesh=>{
-   if(!mesh.isMesh)return;
+   if(!mesh.isMesh||mesh.material?.userData?.fixedPhoto)return;
    const clone=mesh.isInstancedMesh?mesh.clone(false):new THREE.Mesh(mesh.geometry,material);
    clone.material=material;clone.matrixAutoUpdate=false;clone.matrix.copy(mesh.matrixWorld);
    clone.frustumCulled=mesh.frustumCulled;depthScene.add(clone);
@@ -87,7 +87,7 @@ export async function createPhotoProjection(cityNodes,renderer,{occlusion=true}=
  for (const root of cityNodes){
   root.updateMatrixWorld(true);
   root.traverse(mesh=>{
-   if(!mesh.isMesh||Array.isArray(mesh.material))return;
+   if(!mesh.isMesh||Array.isArray(mesh.material)||mesh.material?.userData?.fixedPhoto)return;
    box.setFromObject(mesh);const center=box.getCenter(new THREE.Vector3());
    const bank=center.x>300?'east':'west';
    const cache=matCache[bank];

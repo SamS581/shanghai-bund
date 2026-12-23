@@ -100,9 +100,9 @@ for(let z=-440;z<440;z+=12){
 instances(rails,metal);instances(walls,railingStone);instances(piers,railingStone);instances(bands,bandMaterial);
 let facadeMaps=null;
 if(!night&&params.get('facades')!=='off'){
- const loader=new THREE.TextureLoader(),[customs,hsbc,hsbcCrown,peace]=await Promise.all(['customs-facade.webp','hsbc-facade.webp','hsbc-crown.webp','peace-facade.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
- for(const tex of [customs,hsbc,hsbcCrown,peace]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
- facadeMaps={customs,hsbc,hsbcCrown,peace};
+ const loader=new THREE.TextureLoader(),[customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank]=await Promise.all(['customs-facade.webp','hsbc-facade.webp','hsbc-crown.webp','peace-facade.webp','merchants-facade.webp','telegraph-facade.webp','bank-of-china-facade.webp'].map(f=>loader.loadAsync(assetUrl('facades/'+f))));
+ for(const tex of [customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
+ facadeMaps={customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank};
 }
 const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1');const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;

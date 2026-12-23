@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {map,center,towerCenter} from './geography.js';
-import {addLandmark,landmarkBodyHeights} from './landmarks.js';
+import {addLandmark,landmarkBodyHeights,isDetailedLandmark} from './landmarks.js';
 import {resolvedHeight} from './heights.js';
 import overture from '../data/overture-context.json' with {type:'json'};
 
@@ -91,7 +91,7 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileCo
     if(b.id==='160033736'||b.id==='178407326')continue;
     if(['178407323','178407328','178407330','178407333'].includes(b.id)){const roofPart=polygonMesh(b.ring,5.5,historic,roof);roofPart.position.y=40;queue(roofPart);continue;}
     const h=landmarkBodyHeights[b.id]??resolvedHeight(b).height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
-    if(['178407318','178407325','177998986'].includes(b.id)){const landmark=addLandmark(scene,b,landmarkStone,night,facadeMaps);if(landmark){queue(landmark);landmark.removeFromParent()}}
+    if(isDetailedLandmark(b.id)){const landmark=addLandmark(scene,b,landmarkStone,night,facadeMaps);if(landmark){queue(landmark);landmark.removeFromParent()}}
   }
   // Dedicated waterfront structures derived from their mapped footprints.
   // The museum's two river-facing halls use published dimensions; other

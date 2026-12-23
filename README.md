@@ -99,3 +99,6 @@ A real-photography experiment found 279 robust fundamental-matrix correspondence
 
 ## Checkpoint 0.23 — depth-tested photo projection
 Photo mode now builds a depth map from each photographic camera once at activation, and uses a surface-facing check plus metric depth tolerance to reject projection onto hidden or back-facing city geometry. The original projection is available for controlled comparison via `?photo=1&photoOcclusion=off`. This reduces geometric leakage, but cannot fix incorrectly aligned silhouettes or recover unseen surfaces. Verified actual offline screenshots from both playable viewpoints with mask enabled and disabled; no browser or shader errors.
+
+## Checkpoint 0.24 — three additional historic landmark textures
+The China Merchants Steam Navigation Company, Great Northern Telegraph and Bank of China buildings now have unique, photo-derived wall textures and photo-informed roof forms. The Bank of China height follows its owner's historical 227 ft specification rather than the former crude floor estimate. Masked street furniture is removed or filled from corresponding facade regions. Fixed-photo materials are protected from camera-dependent projection, so the actual wall detail remains stable as the user moves.

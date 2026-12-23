@@ -76,3 +76,17 @@ Visual reference: [Balon Greyjoy, 20191112 Bund walkway-2](https://commons.wikim
 
 ### Sunny daylight environment, v0.17
 [Poly Haven Kloppenheim 03 (Pure Sky)](https://polyhaven.com/a/kloppenheim_03_puresky), Greg Zaal (original), Jarod Guest (sky edits), CC0. Source 1K Radiance HDR SHA256 `9806bc452fc8e1564418e7b45b50683732c0b37584423fa026ff0e2edf4eb1ce`. `python scripts/prepare_sunny_sky.py SOURCE.hdr` generates normalized and capped 256 × 128 lighting HDR plus a 1024 × 512 display WebP. Derived SHA256s: HDR `622011340dfd039ebf02c16b8ab34bba24edcfb8d896aaada9033c0fca4abd9e`, WebP `0b1b8219267a8f592bb0015a2e716a445e6996535b7c2972aee148a7764d5c93`. The image is a generic pure sky, not a photograph of the Bund or its exact weather. Approximate dominant light direction is estimated from the brightest source pixel.
+
+### v0.24 additional historical facades
+
+Three local, wall-attached photo maps, using openly licensed source photographs. Perspective correction selects a planar front-facing region, excludes street furniture with alpha masks, and fills some occlusions with reflected counterparts from the same facade; those fills are approximations, not hidden-surface evidence. Exact attribution and modification descriptions are also visible within the app.
+
+| Asset | Original, credit and license | Original SHA256 |
+|---|---|---|
+| `merchants-facade.webp` | [20210-Shanghai, China Merchants Steam Navigation Company](https://commons.wikimedia.org/wiki/File:20210-Shanghai,_China_Merchants_Steam_Navigation_Company.jpg), xiquinhosilva, Oct 11 2016, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | d7b639c8167a366305d5a3dffebac5bf38c011c27f1a7ab2de7d14cf246799ec |
+| `telegraph-facade.webp` | [20216-Shanghai, Great Northern Telegraph Building](https://commons.wikimedia.org/wiki/File:20216-Shanghai,_Great_Northern_Telegraph_Building.jpg), xiquinhosilva, Oct 11 2016, CC BY 2.0 | f258c7b6ae1cfeb1d79420126935ede0c6f4d9e88c1e8af8309e3fab2451a08a |
+| `bank-of-china-facade.webp` | [Bank of China Building, Shanghai 20250501](https://commons.wikimedia.org/wiki/File:Bank_of_China_Building,_Shanghai_20250501.jpg), Suicasmo, May 1 2025, CC0 | bfb197d68030b30325ea861353cc84bfdf0561e8d8e0aded662272b712c7657a |
+
+Generate with `python scripts/rectify_additional_facades.py INPUT_DIR` using original photos named 147298490.jpg, 147298491.jpg, boc-20250501.jpg (see source links). Derived SHA256s respectively `7685b91edc9b9bffec16b5cc374ac9b5d90cb582b13224e6b86f8c79d246eef3`, `2292c8f5526fd6c397135f72de60edd2d6b5c232a532e959b08a6e347edaf6db`, `3e7f50e3d788ffe25afb12b6632bd5595ffd2173c7cec915ae2fe0c73e6029e6`.
+
+The China Merchants three-storey brick frontage and the Telegraph building's two roof pavilions now have approximate geometry informed by those photos and mapped widths. The Bank of China account specifies 227 ft (69.19 m), including its overhanging roof ([owner archive](https://www.boc.cn/en/aboutboc/ab7/200809/t20080926_1601875.html)); the model uses 69.1 m architectural height, a stepped main tower and explicit entrance projection. Shorter building body heights are photo-ratio estimates, not published measurements. Fixed photo maps remain unchanged when camera-dependent photo mode is enabled.

@@ -75,8 +75,75 @@ function clockTower(g,x,y,z){
  cylinder(g,x,y+36.3,z,.08,.1,3.7,hand,8);
 }
 function corniceTower(g,x,y,z,w){box(g,x,y,z,w,.7,w,trim);box(g,x,y+.52,z,w-.5,.34,w-.5,darkStone);}
-export const landmarkBodyHeights={'178407318':40,'178407325':30,'177998986':48};
+// Body heights for the two short photographed buildings are approximate,
+ // inferred from photo rectification and mapped front-edge width.
+export const landmarkBodyHeights={'178407318':40,'178407325':30,'177998986':48,'178408820':14.1,'178408810':21.5,'177995050':48.8};
+const brick=mat(0x995744,.82),bankStone=mat(0xb9ad97,.86),roofSlate=mat(0x4d5b58,.72);
+export function isDetailedLandmark(id){return Object.hasOwn(landmarkBodyHeights,id);}
+function facadePanel(g,w,h,base,texture,offset=.25,uvRect=[0,0,1,1]){
+ if(!texture)return;
+ const m=new THREE.MeshStandardMaterial({map:texture,roughness:.88,metalness:0,color:0xffffff,alphaTest:.5,side:THREE.FrontSide});
+ m.userData.fixedPhoto=true;
+ const geo=new THREE.PlaneGeometry(w,h-base),uv=geo.attributes.uv;
+ for(let i=0;i<uv.count;i++)uv.setXY(i,uvRect[0]+uv.getX(i)*(uvRect[2]-uvRect[0]),uvRect[1]+uv.getY(i)*(uvRect[3]-uvRect[1]));
+ const mesh=new THREE.Mesh(geo,m);mesh.rotation.y=Math.PI/2;mesh.position.set(offset,(h+base)/2,0);g.add(mesh);
+}
+function capDome(g,x,y,z,r){
+ cylinder(g,x,y+.45,z,r,r,.9,trim,32);
+ const cap=new THREE.Mesh(new THREE.SphereGeometry(r,32,12,0,Math.PI*2,0,Math.PI/2),roofSlate);cap.scale.y=.34;cap.position.set(x,y+.9,z);g.add(cap);
+ cylinder(g,x,y+.9+r*.34+.12,z,.12,.14,.45,hand,12);
+}
+function addExtendedLandmark(scene,b,night,facadeMaps){
+ const e=frontEdge(b.ring);if(!e)return;
+ const g=new THREE.Group();scene.add(g);g.position.set(e.x,0,e.z);g.rotation.y=e.angle;
+ const w=e.len,id=b.id,body=landmarkBodyHeights[id];
+ const merchants=id==='178408820',telegraph=id==='178408810',bank=id==='177995050';
+ const tex=night?null:merchants?facadeMaps?.merchants:telegraph?facadeMaps?.telegraph:facadeMaps?.bank;
+ if(merchants){
+  // Three-storey red brick frontage with paired triangular pediments.
+  box(g,.08,body/2,0,.19,body,w,brick);
+  for(let f=0;f<3;f++)for(let i=0;i<6;i++)window(g,-w/2+(i+.5)*w/6,2.6+4.15*f,w*.092,2.6,f===0);
+  if(tex)facadePanel(g,w,body,1.1,tex,.65);
+  cornice(g,body-.35,w);
+  for(const z of [-w*.34,w*.34])pediment(g,.3,z,body-.12,w*.29,1.8);
+  box(g,-5,body+.7,0,10,1.4,w*.88,roofSlate);
+ } else if(telegraph){
+  box(g,.06,body/2,0,.16,body,w,bankStone);
+  for(let f=0;f<4;f++)for(let i=0;i<7;i++)window(g,-w/2+(i+.5)*w/7,3+f*4.7,w*.085,3.1,f===0);
+  if(tex)facadePanel(g,w,body,1.1,tex,.65);
+  cornice(g,body-.3,w);
+  for(const z of [-w*.34,w*.34]){box(g,-2,body+.5,z,4.1,1,w*.25,trim);capDome(g,-2,body+.95,z,w*.135);}
+ }else if(bank){
+  // Owner's archive records 227 ft (69.19 m) architectural height.
+  // Approximate stepped central tower, actual polygon lower body.
+  const centralWidth=w*.69,top=65.4;
+  box(g,.10,body/2,0,.18,body,w,bankStone);
+  box(g,-7.6,51.2,-w*.12,15.2,4.8,w*.74,bankStone);
+  box(g,-8,(body+top)/2,0,16,top-body,centralWidth,bankStone);
+  for(let f=0;f<15;f++)for(let i=0;i<5;i++){
+   const z=-w/2+(i+.5)*w/5,y=3.3+f*4.05;
+   if(y>body&&Math.abs(z)>centralWidth*.4)continue;
+   if(y<16&&Math.abs(z)<w*.28)continue;
+   window(g,z,y,Math.min(w*.1,2.25),2.4);
+  }
+  for(const z of [-w*.23,0,w*.23])box(g,.31,32.8,z,.42,59.0,.22,trim);
+  box(g,.9,5.4,0,2.0,10.6,w*.61,bankStone);
+  box(g,1.96,3.9,0,.08,6.5,w*.30,recess);
+  if(tex){
+   // Pulse-free local photo mapping on the front face, with transparent
+   // stepped silhouette and masked/mirrored lamp occlusions.
+   const split=(10.6-.65)/(65.9-.65);
+   facadePanel(g,w,65.9,10.6,tex,.65,[0,split,1,1]);
+   facadePanel(g,w,10.6,.65,tex,.65,[0,0,1,split]);
+   facadePanel(g,w*.61,10.6,.65,tex,2.12,[.195,0,.805,split]);
+  }
+  box(g,-7,65.8,0,16.5,.8,centralWidth+1.1,trim);
+  const cap=new THREE.Mesh(new THREE.CylinderGeometry(centralWidth*.39,centralWidth*.58,2.9,4),roofSlate);cap.rotation.y=Math.PI/4;cap.scale.x=1.1;cap.position.set(-7,67.65,0);g.add(cap);
+ }
+ return g;
+}
 export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
+ if(['178408820','178408810','177995050'].includes(b.id))return addExtendedLandmark(scene,b,night,facadeMaps);
  if(night){
   trim.emissive.setHex(0xe2aa69);trim.emissiveIntensity=.2;
   recess.emissive.setHex(0x72512a);recess.emissiveIntensity=.38;
@@ -94,6 +161,7 @@ export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
  const textureBase=.7;
  if(photo){
   const material=new THREE.MeshStandardMaterial({map:photo,roughness:.88,metalness:0,color:0xffffff});
+  material.userData.fixedPhoto=true;
   const panel=new THREE.Mesh(new THREE.PlaneGeometry(w,height-textureBase),material);panel.rotation.y=Math.PI/2;panel.position.set(.2,(height+textureBase)/2,0);g.add(panel);
  }
  const bays=customs?7:hsbc?17:7,spacing=w/bays;
@@ -119,7 +187,7 @@ export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
    cornice(g,22,centerWidth+2,2);
    if(!photo)pediment(g,1.1,0,22.4,centerWidth+2,4.0);
    box(g,-11,32,0,23,4,23,darkStone);
-   if(photo&&facadeMaps?.hsbcCrown){const panel=new THREE.Mesh(new THREE.PlaneGeometry(w*.17,5.8),new THREE.MeshStandardMaterial({map:facadeMaps.hsbcCrown,roughness:.88}));panel.rotation.y=Math.PI/2;panel.position.set(.65,32.9,0);g.add(panel);}
+   if(photo&&facadeMaps?.hsbcCrown){const crownMat=new THREE.MeshStandardMaterial({map:facadeMaps.hsbcCrown,roughness:.88});crownMat.userData.fixedPhoto=true;const panel=new THREE.Mesh(new THREE.PlaneGeometry(w*.17,5.8),crownMat);panel.rotation.y=Math.PI/2;panel.position.set(.65,32.9,0);g.add(panel);}
 
    dome(g,-11,34,0,10.2);
  }else{
