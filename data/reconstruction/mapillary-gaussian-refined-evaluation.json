@@ -1,0 +1,154 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0. Complete heldout panorama views not accessed during optimization.",
+  "trainingSteps": 900,
+  "renderResolution": 512,
+  "device": "NVIDIA RTX 500 Ada Generation Laptop GPU",
+  "limits": "Western-sector static photo masks and predefined seed coverage; common provider poses; gray background shows unrepresented regions. Coverage is separately reported; model is not complete lifelike reconstruction.",
+  "views": [
+    {
+      "id": "1453959873564265",
+      "fitPixels": 60653,
+      "staticPixels": 86367,
+      "variants": {
+        "initial": {
+          "seedSupported": {
+            "pixels": 60653,
+            "MAE": 0.08373911678791046,
+            "PSNR": 17.988065719604492,
+            "alphaCoverage35": 0.9565891217252238,
+            "alphaCoverage80": 0.8030435427761199
+          },
+          "allStatic": {
+            "pixels": 86367,
+            "MAE": 0.1398981809616089,
+            "PSNR": 13.829147338867188,
+            "alphaCoverage35": 0.6931235309782672,
+            "alphaCoverage80": 0.5669758125209861
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 60653,
+            "MAE": 0.07486744225025177,
+            "PSNR": 18.53816795349121,
+            "alphaCoverage35": 0.9852933902692365,
+            "alphaCoverage80": 0.9183387466407268
+          },
+          "allStatic": {
+            "pixels": 86367,
+            "MAE": 0.1326512098312378,
+            "PSNR": 14.018534660339355,
+            "alphaCoverage35": 0.7277548137598852,
+            "alphaCoverage80": 0.6536061227089051
+          }
+        }
+      }
+    },
+    {
+      "id": "1875548183573593",
+      "fitPixels": 67605,
+      "staticPixels": 93360,
+      "variants": {
+        "initial": {
+          "seedSupported": {
+            "pixels": 67605,
+            "MAE": 0.09351062774658203,
+            "PSNR": 16.776870727539062,
+            "alphaCoverage35": 0.9658161378596257,
+            "alphaCoverage80": 0.8344501146364914
+          },
+          "allStatic": {
+            "pixels": 93360,
+            "MAE": 0.13138984143733978,
+            "PSNR": 14.406595230102539,
+            "alphaCoverage35": 0.7183697514995715,
+            "alphaCoverage80": 0.6066302485004285
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 67605,
+            "MAE": 0.0850687250494957,
+            "PSNR": 17.16108512878418,
+            "alphaCoverage35": 0.9918349234524073,
+            "alphaCoverage80": 0.9319724872420679
+          },
+          "allStatic": {
+            "pixels": 93360,
+            "MAE": 0.12447283416986465,
+            "PSNR": 14.60976791381836,
+            "alphaCoverage35": 0.7505784061696658,
+            "alphaCoverage80": 0.6821015424164525
+          }
+        }
+      }
+    },
+    {
+      "id": "1777575847706792",
+      "fitPixels": 74104,
+      "staticPixels": 116187,
+      "variants": {
+        "initial": {
+          "seedSupported": {
+            "pixels": 74104,
+            "MAE": 0.10572342574596405,
+            "PSNR": 16.065889358520508,
+            "alphaCoverage35": 0.9009904998380655,
+            "alphaCoverage80": 0.6915146280902515
+          },
+          "allStatic": {
+            "pixels": 116187,
+            "MAE": 0.16023515164852142,
+            "PSNR": 13.320379257202148,
+            "alphaCoverage35": 0.6033635432535481,
+            "alphaCoverage80": 0.44548873798273475
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 74104,
+            "MAE": 0.08348934352397919,
+            "PSNR": 17.179920196533203,
+            "alphaCoverage35": 0.967761524344165,
+            "alphaCoverage80": 0.85699827269783
+          },
+          "allStatic": {
+            "pixels": 116187,
+            "MAE": 0.14162175357341766,
+            "PSNR": 13.86271858215332,
+            "alphaCoverage35": 0.6712627058104608,
+            "alphaCoverage80": 0.5602606143544459
+          }
+        }
+      }
+    }
+  ],
+  "seedSupportedMean": {
+    "initial": {
+      "MAE": 0.09432439009348552,
+      "PSNR": 16.94360860188802,
+      "alphaCoverage35": 0.9411319198076383,
+      "alphaCoverage80": 0.776336095167621
+    },
+    "optimized": {
+      "MAE": 0.08114183694124222,
+      "PSNR": 17.6263910929362,
+      "alphaCoverage35": 0.9816299460219362,
+      "alphaCoverage80": 0.9024365021935417
+    }
+  },
+  "allStaticMean": {
+    "initial": {
+      "MAE": 0.14384105801582336,
+      "PSNR": 13.852040608723959,
+      "alphaCoverage35": 0.6716189419104622,
+      "alphaCoverage80": 0.5396982663347164
+    },
+    "optimized": {
+      "MAE": 0.13291526585817337,
+      "PSNR": 14.163673718770346,
+      "alphaCoverage35": 0.7165319752466704,
+      "alphaCoverage80": 0.6319894264932678
+    }
+  }
+}

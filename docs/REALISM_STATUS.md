@@ -746,3 +746,16 @@ GPU is idle following the first run. A second, 512-pixel training-only
 dataset is prepared with 85,000 candidate measured seeds, residual-guided
 density increase and a sky-alpha silhouette constraint. Its results are
 not yet known.
+
+### Checkpoint 103 — residual-guided densification
+Selected 22,000 additional measured seeds from training residuals and
+visibility, bringing the prior 36,000 trained primitives to 58,000. The
+512 × 512 refinement used 900 gradient steps in 143.6 s (peak torch
+allocation 652 MiB), with a sky-alpha penalty. The three whole-image
+holdouts remain excluded from training. Compared with the **prior trained**
+model at the same resolution, seed-supported MAE improved 0.09432 → 0.08114
+(14.0%), PSNR 16.94 → 17.63 dB, and alpha coverage above .35 94.1% → 98.2%.
+All-static MAE improved 0.14384 → 0.13292 (7.6%), with alpha coverage
+67.2% → 71.7%. This is additional independently measured progress;
+large gray regions and missing near foreground remain. No ongoing GPU
+process remains on the owner's laptop.

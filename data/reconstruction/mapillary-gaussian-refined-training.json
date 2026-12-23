@@ -1,0 +1,572 @@
+{
+  "algorithm": "residual-driven addition of training-only cross-supported measured seeds plus anisotropic view-dependent optimization",
+  "device": "NVIDIA RTX 500 Ada Generation Laptop GPU",
+  "torch": "2.7.1+cu128",
+  "kernel": 4,
+  "resize": 1.0,
+  "gaussians": 58000,
+  "densification": {
+    "baseGaussians": 36000,
+    "novelEligibleMeasuredCandidates": 59266,
+    "addedGaussians": 22000,
+    "newGaussians": 58000,
+    "medianSelectedTrainingSupport": 5.0,
+    "medianResidualPriority": 0.1916806995868683
+  },
+  "trainingIds": [
+    "2295010288081784",
+    "1697557095096989",
+    "1864484418230663",
+    "1722904476022279",
+    "1465867939032468",
+    "3338907653165090",
+    "1884260326083547",
+    "4139087819565093",
+    "1165506732644108",
+    "1867284851090037"
+  ],
+  "heldoutIds": [
+    "1453959873564265",
+    "1875548183573593",
+    "1777575847706792"
+  ],
+  "initialTraining": [
+    {
+      "id": "2295010288081784",
+      "fitMAE": 0.06819961220026016,
+      "fitPSNR": 19.65300941467285,
+      "fitCoverage": 0.9476695656776428,
+      "staticCoverage": 0.7438028454780579,
+      "staticMAE": 0.10919014364480972
+    },
+    {
+      "id": "1697557095096989",
+      "fitMAE": 0.06937547773122787,
+      "fitPSNR": 19.552776336669922,
+      "fitCoverage": 0.9554169178009033,
+      "staticCoverage": 0.7381288409233093,
+      "staticMAE": 0.11281314492225647
+    },
+    {
+      "id": "1864484418230663",
+      "fitMAE": 0.06775862723588943,
+      "fitPSNR": 19.67342185974121,
+      "fitCoverage": 0.964877188205719,
+      "staticCoverage": 0.7113383412361145,
+      "staticMAE": 0.12375731021165848
+    },
+    {
+      "id": "1722904476022279",
+      "fitMAE": 0.07215118408203125,
+      "fitPSNR": 19.183307647705078,
+      "fitCoverage": 0.96150803565979,
+      "staticCoverage": 0.5585488677024841,
+      "staticMAE": 0.12475275248289108
+    },
+    {
+      "id": "1465867939032468",
+      "fitMAE": 0.07166305184364319,
+      "fitPSNR": 19.330860137939453,
+      "fitCoverage": 0.9658266305923462,
+      "staticCoverage": 0.6991434693336487,
+      "staticMAE": 0.11896962672472
+    },
+    {
+      "id": "3338907653165090",
+      "fitMAE": 0.06819126754999161,
+      "fitPSNR": 19.194000244140625,
+      "fitCoverage": 0.9579665064811707,
+      "staticCoverage": 0.6933071613311768,
+      "staticMAE": 0.11110388487577438
+    },
+    {
+      "id": "1884260326083547",
+      "fitMAE": 0.07276029884815216,
+      "fitPSNR": 18.806299209594727,
+      "fitCoverage": 0.9505509734153748,
+      "staticCoverage": 0.7233851552009583,
+      "staticMAE": 0.11457770317792892
+    },
+    {
+      "id": "4139087819565093",
+      "fitMAE": 0.07811422646045685,
+      "fitPSNR": 18.45180892944336,
+      "fitCoverage": 0.936069130897522,
+      "staticCoverage": 0.6236189007759094,
+      "staticMAE": 0.13891011476516724
+    },
+    {
+      "id": "1165506732644108",
+      "fitMAE": 0.08966606855392456,
+      "fitPSNR": 17.519134521484375,
+      "fitCoverage": 0.9008598327636719,
+      "staticCoverage": 0.6163721084594727,
+      "staticMAE": 0.14367040991783142
+    },
+    {
+      "id": "1867284851090037",
+      "fitMAE": 0.09877493977546692,
+      "fitPSNR": 16.89415740966797,
+      "fitCoverage": 0.8720192909240723,
+      "staticCoverage": 0.5552681088447571,
+      "staticMAE": 0.15544477105140686
+    }
+  ],
+  "history": [
+    {
+      "step": 1,
+      "objective": 0.10369157791137695,
+      "viewL1": 0.09616025537252426,
+      "coverage": 0.846711277961731,
+      "elapsedSeconds": 8.2,
+      "peakAllocatedMiB": 596.1
+    },
+    {
+      "step": 20,
+      "objective": 0.08588641844689845,
+      "viewL1": 0.07206632941961288,
+      "coverage": 0.9289988875389099,
+      "elapsedSeconds": 10.9,
+      "peakAllocatedMiB": 647.2
+    },
+    {
+      "step": 40,
+      "objective": 0.07945004999637603,
+      "viewL1": 0.06662941724061966,
+      "coverage": 0.9317675828933716,
+      "elapsedSeconds": 13.6,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 60,
+      "objective": 0.0739398293197155,
+      "viewL1": 0.06285877525806427,
+      "coverage": 0.9339609742164612,
+      "elapsedSeconds": 16.3,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 80,
+      "objective": 0.0777820523828268,
+      "viewL1": 0.06475771218538284,
+      "coverage": 0.9348704218864441,
+      "elapsedSeconds": 19.0,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 100,
+      "objective": 0.067443772777915,
+      "viewL1": 0.06292757391929626,
+      "coverage": 0.9366470575332642,
+      "elapsedSeconds": 21.9,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 120,
+      "objective": 0.06711344085633755,
+      "viewL1": 0.06485160440206528,
+      "coverage": 0.9125736355781555,
+      "elapsedSeconds": 24.9,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 140,
+      "objective": 0.06733890883624553,
+      "viewL1": 0.058873534202575684,
+      "coverage": 0.9388678669929504,
+      "elapsedSeconds": 27.7,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 160,
+      "objective": 0.06889102831482888,
+      "viewL1": 0.05827227979898453,
+      "coverage": 0.9384816884994507,
+      "elapsedSeconds": 30.5,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 180,
+      "objective": 0.06519421152770519,
+      "viewL1": 0.07402252405881882,
+      "coverage": 0.8753064274787903,
+      "elapsedSeconds": 33.3,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 200,
+      "objective": 0.06533449050039053,
+      "viewL1": 0.057080719619989395,
+      "coverage": 0.940444827079773,
+      "elapsedSeconds": 36.3,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 220,
+      "objective": 0.06319544315338135,
+      "viewL1": 0.05793682485818863,
+      "coverage": 0.9410211443901062,
+      "elapsedSeconds": 39.5,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 240,
+      "objective": 0.0615572951734066,
+      "viewL1": 0.05709864944219589,
+      "coverage": 0.9417164325714111,
+      "elapsedSeconds": 42.4,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 260,
+      "objective": 0.06316645815968513,
+      "viewL1": 0.05688749626278877,
+      "coverage": 0.942160964012146,
+      "elapsedSeconds": 45.3,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 280,
+      "objective": 0.06369041539728641,
+      "viewL1": 0.05377652496099472,
+      "coverage": 0.9363560676574707,
+      "elapsedSeconds": 48.2,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 300,
+      "objective": 0.057568206638097766,
+      "viewL1": 0.052851106971502304,
+      "coverage": 0.9435165524482727,
+      "elapsedSeconds": 51.1,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 320,
+      "objective": 0.05682682190090418,
+      "viewL1": 0.05676740035414696,
+      "coverage": 0.9248179793357849,
+      "elapsedSeconds": 54.6,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 340,
+      "objective": 0.05826442167162895,
+      "viewL1": 0.053434520959854126,
+      "coverage": 0.9460100531578064,
+      "elapsedSeconds": 57.9,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 360,
+      "objective": 0.06059295479208231,
+      "viewL1": 0.050142016261816025,
+      "coverage": 0.9457398056983948,
+      "elapsedSeconds": 60.8,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 380,
+      "objective": 0.05807770416140556,
+      "viewL1": 0.05443402752280235,
+      "coverage": 0.9452778100967407,
+      "elapsedSeconds": 63.7,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 400,
+      "objective": 0.059009694308042523,
+      "viewL1": 0.055193979293107986,
+      "coverage": 0.9453347325325012,
+      "elapsedSeconds": 66.8,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 420,
+      "objective": 0.05787275787442923,
+      "viewL1": 0.06122783571481705,
+      "coverage": 0.8952266573905945,
+      "elapsedSeconds": 70.5,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 440,
+      "objective": 0.05501692146062851,
+      "viewL1": 0.05371535196900368,
+      "coverage": 0.940222442150116,
+      "elapsedSeconds": 73.5,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 460,
+      "objective": 0.05788979157805443,
+      "viewL1": 0.06029095873236656,
+      "coverage": 0.8967539668083191,
+      "elapsedSeconds": 76.4,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 480,
+      "objective": 0.05539473667740822,
+      "viewL1": 0.04869725555181503,
+      "coverage": 0.9484007954597473,
+      "elapsedSeconds": 79.3,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 500,
+      "objective": 0.0562865262851119,
+      "viewL1": 0.048641387373209,
+      "coverage": 0.9481046795845032,
+      "elapsedSeconds": 82.2,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 520,
+      "objective": 0.05734709780663252,
+      "viewL1": 0.05127112194895744,
+      "coverage": 0.9463677406311035,
+      "elapsedSeconds": 85.4,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 540,
+      "objective": 0.05542635936290026,
+      "viewL1": 0.05032312870025635,
+      "coverage": 0.9466184377670288,
+      "elapsedSeconds": 88.2,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 560,
+      "objective": 0.05664676446467638,
+      "viewL1": 0.04863515496253967,
+      "coverage": 0.948877215385437,
+      "elapsedSeconds": 91.1,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 580,
+      "objective": 0.057385823130607604,
+      "viewL1": 0.050045937299728394,
+      "coverage": 0.9317719340324402,
+      "elapsedSeconds": 94.0,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 600,
+      "objective": 0.05368782393634319,
+      "viewL1": 0.04841601848602295,
+      "coverage": 0.9324592351913452,
+      "elapsedSeconds": 96.8,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 620,
+      "objective": 0.053796126134693624,
+      "viewL1": 0.045043669641017914,
+      "coverage": 0.933364987373352,
+      "elapsedSeconds": 100.1,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 640,
+      "objective": 0.054252348840236664,
+      "viewL1": 0.04367426037788391,
+      "coverage": 0.9337800741195679,
+      "elapsedSeconds": 102.9,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 660,
+      "objective": 0.054880634695291516,
+      "viewL1": 0.054248031228780746,
+      "coverage": 0.9047608971595764,
+      "elapsedSeconds": 105.6,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 680,
+      "objective": 0.05792167987674475,
+      "viewL1": 0.06606446206569672,
+      "coverage": 0.8679231405258179,
+      "elapsedSeconds": 108.6,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 700,
+      "objective": 0.05506143402308226,
+      "viewL1": 0.04827100783586502,
+      "coverage": 0.9338603615760803,
+      "elapsedSeconds": 111.6,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 720,
+      "objective": 0.052608777582645413,
+      "viewL1": 0.05004344508051872,
+      "coverage": 0.9479478597640991,
+      "elapsedSeconds": 115.0,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 740,
+      "objective": 0.05416804533451795,
+      "viewL1": 0.048236243426799774,
+      "coverage": 0.9498434662818909,
+      "elapsedSeconds": 117.9,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 760,
+      "objective": 0.05514326747506857,
+      "viewL1": 0.054677676409482956,
+      "coverage": 0.94229656457901,
+      "elapsedSeconds": 120.7,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 780,
+      "objective": 0.05277340803295374,
+      "viewL1": 0.0451139472424984,
+      "coverage": 0.9446811079978943,
+      "elapsedSeconds": 123.5,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 800,
+      "objective": 0.05291778668761253,
+      "viewL1": 0.05161255970597267,
+      "coverage": 0.9428325295448303,
+      "elapsedSeconds": 126.3,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 820,
+      "objective": 0.051746415160596373,
+      "viewL1": 0.05086832493543625,
+      "coverage": 0.9347686171531677,
+      "elapsedSeconds": 129.4,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 840,
+      "objective": 0.05410164147615433,
+      "viewL1": 0.04892559349536896,
+      "coverage": 0.9487159252166748,
+      "elapsedSeconds": 132.2,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 860,
+      "objective": 0.053808875009417535,
+      "viewL1": 0.05203815549612045,
+      "coverage": 0.9091174602508545,
+      "elapsedSeconds": 135.1,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 880,
+      "objective": 0.05186382345855236,
+      "viewL1": 0.049192335456609726,
+      "coverage": 0.9505850672721863,
+      "elapsedSeconds": 138.0,
+      "peakAllocatedMiB": 651.7
+    },
+    {
+      "step": 900,
+      "objective": 0.051960786990821364,
+      "viewL1": 0.049267664551734924,
+      "coverage": 0.9442855715751648,
+      "elapsedSeconds": 140.8,
+      "peakAllocatedMiB": 651.7
+    }
+  ],
+  "skySilhouettePenalty": 0.045,
+  "limits": "The before model is the preceding optimized 384px model rendered at the new resolution. Only training residual and stereo candidates choose density; heldout images excluded. Not full official 3DGS density control.",
+  "completedSteps": 900,
+  "finalTraining": [
+    {
+      "id": "2295010288081784",
+      "fitMAE": 0.03984825313091278,
+      "fitPSNR": 22.743738174438477,
+      "fitCoverage": 0.9898881316184998,
+      "staticCoverage": 0.7890737056732178,
+      "staticMAE": 0.08586929738521576
+    },
+    {
+      "id": "1697557095096989",
+      "fitMAE": 0.047806266695261,
+      "fitPSNR": 21.646381378173828,
+      "fitCoverage": 0.9921269416809082,
+      "staticCoverage": 0.7808093428611755,
+      "staticMAE": 0.0950879454612732
+    },
+    {
+      "id": "1864484418230663",
+      "fitMAE": 0.04650093987584114,
+      "fitPSNR": 21.720979690551758,
+      "fitCoverage": 0.9944011569023132,
+      "staticCoverage": 0.7468855381011963,
+      "staticMAE": 0.10710472613573074
+    },
+    {
+      "id": "1722904476022279",
+      "fitMAE": 0.04787138104438782,
+      "fitPSNR": 21.6358585357666,
+      "fitCoverage": 0.9926216006278992,
+      "staticCoverage": 0.5895097255706787,
+      "staticMAE": 0.10960333794355392
+    },
+    {
+      "id": "1465867939032468",
+      "fitMAE": 0.04488728195428848,
+      "fitPSNR": 22.016319274902344,
+      "fitCoverage": 0.9952905774116516,
+      "staticCoverage": 0.7363358736038208,
+      "staticMAE": 0.0985652431845665
+    },
+    {
+      "id": "3338907653165090",
+      "fitMAE": 0.049949321895837784,
+      "fitPSNR": 20.77389907836914,
+      "fitCoverage": 0.9909975528717041,
+      "staticCoverage": 0.7313997149467468,
+      "staticMAE": 0.09657994657754898
+    },
+    {
+      "id": "1884260326083547",
+      "fitMAE": 0.04837062209844589,
+      "fitPSNR": 21.065589904785156,
+      "fitCoverage": 0.9908936619758606,
+      "staticCoverage": 0.7702897191047668,
+      "staticMAE": 0.09408856183290482
+    },
+    {
+      "id": "4139087819565093",
+      "fitMAE": 0.04545549303293228,
+      "fitPSNR": 21.546754837036133,
+      "fitCoverage": 0.988579511642456,
+      "staticCoverage": 0.6787274479866028,
+      "staticMAE": 0.11424975842237473
+    },
+    {
+      "id": "1165506732644108",
+      "fitMAE": 0.05196331813931465,
+      "fitPSNR": 20.493072509765625,
+      "fitCoverage": 0.9826965928077698,
+      "staticCoverage": 0.6937094330787659,
+      "staticMAE": 0.11517183482646942
+    },
+    {
+      "id": "1867284851090037",
+      "fitMAE": 0.059844210743904114,
+      "fitPSNR": 19.511201858520508,
+      "fitCoverage": 0.9581769108772278,
+      "staticCoverage": 0.6271376013755798,
+      "staticMAE": 0.12930411100387573
+    }
+  ],
+  "totalElapsedSeconds": 143.625,
+  "peakAllocatedMiB": 651.697265625
+}
