@@ -21,6 +21,8 @@ A browser-playable, lifelike 3D environment along the actual Bund, with a contin
 
 - A photo-informed modeled 240 m planter belt uses actual cropped stone, grass and leaf appearances. Narrow mapped sections exclude obstructive fixtures and the plaza walk respects planter collision. The placement and seasonal planting are estimates.
 
+- Six reusable 2022 daylight pictures yielded three registered views, 309 points and 0.180 px mean reprojection error; the geographic fit was rejected due to unphysical elevations. The 2022 sources still improve the authored southern seating, foliage and lamps and the mapped Gutzlaff Tower. No metric surface from the rejected fit is shipped.
+
 ## Primary realism blockers
 1. **Continuous source coverage:** adjacent, overlapping high-resolution capture from the pedestrian promenade, in both directions, is not yet available. Street-side video omits much of the walk's near-field view. Single-view depth and sparse internet photographs cannot recover hidden surfaces.
 2. **True multi-view surface representation:** the current calibrated mesh fragments have incomplete occlusion coverage and visible registration conflicts. Simple surfel fusion was tested and rejected for visual quality; depth-checked color blending improves coverage locally but cannot resolve absent geometry.

@@ -3,7 +3,7 @@ import {assetUrl} from './assets.js';
 import {shoreline,promenade} from './geography.js';
 // Photo-informed estimates from Soramimi's 2015 north and central promenade
 // photographs. The geometry is authored rather than measured point-for-point.
-export const waterfrontLayout=Object.freeze({pierSpacing:8.1,railHeight:1.04,curbHeight:.22,supportInterval:1.25,lampHeight:4.25,bandSpacing:6.2,bandWidth:.67,tileRepeat:[2.2,1.22]});
+export const waterfrontLayout=Object.freeze({pierSpacing:8.1,railHeight:1.04,curbHeight:.22,supportInterval:1.25,lampHeight:4.38,bandSpacing:6.2,bandWidth:.67,tileRepeat:[2.2,1.22]});
 const L=waterfrontLayout,first=-450,finish=450;
 export function waterfrontLampPositions(){
  const out=[];for(let z=first;z<finish;z+=L.pierSpacing*3)out.push([shoreline(z)[0]-.62,L.lampHeight-.24,z]);return out;
@@ -65,13 +65,13 @@ export function buildWaterfrontRail(scene,stone,night=false){
  const lampXs=waterfrontLampPositions();
  for(let i=0;i<lampXs.length;i++){
   const [x,_,z]=lampXs[i];
-  beam(poles,[x,1.05,z],[x,3.88,z],.044,.044,true);
-  box(shades,x,4.05,z,.132,.32,.132);
-  box(caps,x,4.24,z,.17,.065,.17);
-  box(caps,x,3.86,z,.095,.06,.095);
-  for(let j=0;j<4;j++){
-   const a=j*Math.PI/2,px=Math.cos(a),pz=Math.sin(a);
-   beam(ribs,[x+.057*px,3.88,z+.057*pz],[x+.106*px,4.24,z+.106*pz],.013,.013,true);
+  beam(poles,[x,1.05,z],[x,3.70,z],.056,.056,true);
+  box(shades,x,4.015,z,.186,.64,.186);
+  box(caps,x,4.36,z,.226,.075,.226);
+  box(caps,x,3.69,z,.12,.09,.12);
+  for(let j=0;j<6;j++){
+   const a=j*Math.PI/3,px=Math.cos(a),pz=Math.sin(a);
+   beam(ribs,[x+.105*px,3.70,z+.105*pz],[x+.186*px,4.34,z+.186*pz],.012,.012,true);
   }
  }
  const boxGeo=new THREE.BoxGeometry(1,1,1),cyl=new THREE.CylinderGeometry(1,1,1,12);

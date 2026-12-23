@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Gutzlaff_Signal_Tower_%26_The_Bund.jpg",
+      "sha256": "41cfb3c6688756425369ecb4eb45a7423a45bc562c8891e482ee586c006a1ff7",
+      "author": "钉钉",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_Bund_2.jpg",
+      "sha256": "6d1a996e52b64d31899b464f0f960d541228280e98d759e26f59afe7bf78a721",
+      "author": "钉钉",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "gutzlaff-brick-upper.webp",
+      "sha256": "f935646d3961e9538a0735248c16e48b52ddbd03886201a2025b08e3f16c6d15"
+    },
+    {
+      "file": "gutzlaff-shaft-stone.webp",
+      "sha256": "629a6ad75b30154c5cbaa268474ba6319ee9885dd893a11e1d4a4c110ebefdd1"
+    },
+    {
+      "file": "bund-bench-wood-2022.webp",
+      "sha256": "7203ae04b0a14125e9a85391c94bf610b31f407d51de43b357dccbe33eebd11b"
+    },
+    {
+      "file": "bund-bench-stone-2022.webp",
+      "sha256": "7ecab6480c251bdad78974e115d708d4944ed469ca390bfb15bfd56865802339"
+    },
+    {
+      "file": "bund-hedge-2022.webp",
+      "sha256": "94b7da467802fb6417c237452415fab83e5ac7005ed02a78f2c689a1ff5e1fcf"
+    }
+  ],
+  "changes": "Cropped, perspective rectified, repeated texture surfaces; independently authored geometry."
+}

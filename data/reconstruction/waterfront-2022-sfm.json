@@ -1,0 +1,203 @@
+{
+  "sourceDate": "2022-08-28",
+  "sources": [
+    {
+      "name": "01.jpg",
+      "title": "File:Gutzlaff Signal Tower & The Bund.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gutzlaff_Signal_Tower_%26_The_Bund.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Gutzlaff_Signal_Tower_%26_The_Bund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "41cfb3c6688756425369ecb4eb45a7423a45bc562c8891e482ee586c006a1ff7",
+      "license": "CC BY-SA 4.0",
+      "author": "钉钉"
+    },
+    {
+      "name": "02.jpg",
+      "title": "File:HSBC Building, Shanghai 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:HSBC_Building,_Shanghai_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/HSBC_Building%2C_Shanghai_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "52a7ad0ec9ec5bb87555c9389f43badd79cffc20a8a207c31735abf2272f912b",
+      "license": "CC BY-SA 4.0",
+      "author": "钉钉"
+    },
+    {
+      "name": "03.jpg",
+      "title": "File:Lujiazui from the Bund 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lujiazui_from_the_Bund_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Lujiazui_from_the_Bund_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "45c747f9f14d188da027f3c8c0082a01a4cb2f8a7ab51c2de92b8c13d5a0c152",
+      "license": "CC BY-SA 4.0",
+      "author": "钉钉"
+    },
+    {
+      "name": "05.jpg",
+      "title": "File:Peace Hotel & Bank of China Building, Shanghai.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_%26_Bank_of_China_Building,_Shanghai.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Peace_Hotel_%26_Bank_of_China_Building%2C_Shanghai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "d460c28bcee967187e07c6ff69d1ee71cad63e2f2ee9100b197f057ede6ec53f",
+      "license": "CC BY-SA 4.0",
+      "author": "钉钉"
+    },
+    {
+      "name": "06.jpg",
+      "title": "File:The Bund 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Bund_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/The_Bund_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "e974e588d38555eb4ebe347b93ffc7278978775c35c115d3c8d9474f5ef4d8de",
+      "license": "CC BY-SA 4.0",
+      "author": "钉钉"
+    },
+    {
+      "name": "07.jpg",
+      "title": "File:The Bund 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Bund_2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/The_Bund_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "6d1a996e52b64d31899b464f0f960d541228280e98d759e26f59afe7bf78a721",
+      "license": "CC BY-SA 4.0",
+      "author": "钉钉"
+    }
+  ],
+  "models": [
+    {
+      "model": 0,
+      "registered": 3,
+      "points": 309,
+      "reprojection_px": 0.17970531552168606,
+      "cameras": {
+        "1": {
+          "width": 1200,
+          "height": 824,
+          "model": "CameraModelId.SIMPLE_RADIAL",
+          "params": [
+            898.1591596069975,
+            600.0,
+            412.0,
+            -0.019572419659338033
+          ]
+        },
+        "5": {
+          "width": 1200,
+          "height": 721,
+          "model": "CameraModelId.SIMPLE_RADIAL",
+          "params": [
+            919.2868128235298,
+            600.0,
+            360.5,
+            0.01396085106656206
+          ]
+        },
+        "6": {
+          "width": 1200,
+          "height": 900,
+          "model": "CameraModelId.SIMPLE_RADIAL",
+          "params": [
+            811.818445360134,
+            600.0,
+            450.0,
+            0.02661103315887268
+          ]
+        }
+      },
+      "views": [
+        {
+          "name": "01.jpg",
+          "center": [
+            -0.20289235603337843,
+            -1.6266530220302915,
+            -4.89254066729877
+          ],
+          "pose": [
+            [
+              0.9956356414062921,
+              -0.014734368842347592,
+              -0.09215512973404637,
+              -0.2728335644934029
+            ],
+            [
+              0.013902262333741373,
+              0.9998566482710832,
+              -0.009664885416762243,
+              1.5819546563200306
+            ],
+            [
+              0.09228432512342004,
+              0.008341539602073714,
+              0.9956977563766938,
+              4.903784340162457
+            ]
+          ],
+          "camera": 1
+        },
+        {
+          "name": "06.jpg",
+          "center": [
+            -0.04442909692070963,
+            0.13488203637475582,
+            0.29441543412008075
+          ],
+          "pose": [
+            [
+              0.9377285282675234,
+              -0.10785616777510795,
+              -0.33020032456993786,
+              0.15342636311764585
+            ],
+            [
+              0.08389057836946859,
+              0.9927541108488963,
+              -0.08603282079214498,
+              -0.10484812317150323
+            ],
+            [
+              0.337086899973969,
+              0.052974734218163386,
+              0.9399819675932376,
+              -0.268914072532123
+            ]
+          ],
+          "camera": 5
+        },
+        {
+          "name": "07.jpg",
+          "center": [
+            0.24732145295408817,
+            1.4917709856555357,
+            4.59812523317869
+          ],
+          "pose": [
+            [
+              0.9982003043730986,
+              -0.0027857709141992353,
+              -0.059903187142813986,
+              0.032721738954915834
+            ],
+            [
+              0.0001594458743240986,
+              0.9990401761027347,
+              -0.043802980602124765,
+              -1.2889669922044953
+            ],
+            [
+              0.05996771570158859,
+              0.04371459725344109,
+              0.9972426520463827,
+              -4.665490072386464
+            ]
+          ],
+          "camera": 6
+        }
+      ]
+    }
+  ],
+  "roughAnchorControlFitMeters": [
+    6.17,
+    7.94,
+    1.81
+  ],
+  "estimatedCameraHeightsMeters": [
+    -136.14,
+    -193.36,
+    -88.86
+  ],
+  "acceptedGeographicAlignment": false,
+  "warning": "The three-view registration has low relative reprojection error, but the forward-facing camera trajectory and approximate control similarity produce unphysical camera heights. It is unsuitable for placement or dense metric reconstruction. No captured surfaces were integrated from this degraded solution. The scene uses independently authored view-informed fixtures and local photo materials."
+}

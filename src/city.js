@@ -1,3 +1,4 @@
+import {signalTowerId,makeSignalTower} from './gutzlaffTower.js';
 import * as THREE from 'three';
 import {bundCenterId,makeBundCenter} from './bundCenter.js';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
@@ -91,6 +92,7 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileCo
     // Untagged structure crosses the promenade and obscures the verified camera photograph.
     // Retain its source footprint in the database; omit above-grade mass until its elevation is resolved.
     if(b.id==='160033736'||b.id==='178407326')continue;
+    if(b.id===signalTowerId&&facadeMaps?.signalTower){queue(makeSignalTower(b,facadeMaps.signalTower,night));continue;}
     if(['178407323','178407328','178407330','178407333'].includes(b.id)){const roofPart=polygonMesh(b.ring,5.5,historic,roof);roofPart.position.y=40;queue(roofPart);continue;}
     const h=landmarkBodyHeights[b.id]??resolvedHeight(b).height;
     const captured=capturedFacade&&b.id==='178408810';
