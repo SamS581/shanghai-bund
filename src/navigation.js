@@ -40,8 +40,8 @@ export function walkCustoms(position,yaw,forward,side,dt,running=false,extended=
 // Approximate public sidewalk near the northern HSBC lion pedestal.
 // Keep the camera outside the building and pedestal and away from traffic.
 export function lionLimits(z){return {minX:-48.17+(z-149.61)*.1252+5.5,maxX:promenade(z).roadWest-1.0};}
-export function walkLion(position,yaw,forward,side,dt,running=false){
+export function walkLion(position,yaw,forward,side,dt,running=false,south=false){
  const len=Math.hypot(forward,side)||1,step=Math.min(Math.max(dt,0),.05)*(running?5:2.1)/Math.max(1,len);
- const z=Math.max(172,Math.min(190,position.z+(-Math.cos(yaw)*forward-Math.sin(yaw)*side)*step)),b=lionLimits(z);
+ const z=Math.max(south?194:172,Math.min(south?212:190,position.z+(-Math.cos(yaw)*forward-Math.sin(yaw)*side)*step)),b=lionLimits(z);
  return {x:Math.max(b.minX,Math.min(b.maxX,position.x+(-Math.sin(yaw)*forward+Math.cos(yaw)*side)*step)),z};
 }

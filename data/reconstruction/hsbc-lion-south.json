@@ -1,0 +1,87 @@
+{
+  "registered": 12,
+  "points": 7351,
+  "reprojectionPx": 0.4242090178528299,
+  "mask_views": [
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28
+  ],
+  "silhouette_voxels": 165128,
+  "depth_carved_voxels": 33228,
+  "stereo": [
+    {
+      "frame": 20,
+      "support_pixels": 46219,
+      "support_fraction": 0.8705782633264268,
+      "same_source_sparse_count": 1080,
+      "median_relative_difference": 0.006963285002430618
+    },
+    {
+      "frame": 28,
+      "support_pixels": 67899,
+      "support_fraction": 0.859111268567958,
+      "same_source_sparse_count": 955,
+      "median_relative_difference": 0.004986851848724664
+    }
+  ],
+  "hull_vertices": 24192,
+  "hull_triangles": 48380,
+  "estimated_dimensions_m": [
+    2.1500000953674316,
+    1.3984720706939697,
+    0.9145535230636597
+  ],
+  "observed_vertex_fraction": 0.43018353174603174,
+  "photo_textured_face_fraction": 0.32106242248863165,
+  "texture_atlas_size": [
+    2880,
+    1620
+  ],
+  "canonical_bounds": [
+    [
+      -6.527928868308942,
+      -2.25543287596165,
+      -4.871787411023099
+    ],
+    [
+      -0.28788592867222085,
+      1.662936850595854,
+      -2.0679952960372647
+    ]
+  ],
+  "wall_fit": {
+    "axes": [
+      [
+        0.4118606763065176,
+        0.00027362788111870776,
+        -0.9112467878901526
+      ],
+      [
+        0.01916420045796628,
+        -0.9997813852667803,
+        0.008361524672257809
+      ],
+      [
+        -0.9110452879704417,
+        -0.020907099316274498,
+        -0.4117758813542078
+      ]
+    ],
+    "wall_normal": [
+      -0.9110452879704417,
+      -0.020907099316274498,
+      -0.4117758813542078
+    ],
+    "wall_offset": 5.472891617946848,
+    "inliers": 1353
+  },
+  "scale_assumed_length_m": 2.15,
+  "limitations": "Visual hull constrained by silhouettes and carved by supported calibrated stereo depths, not full surface scan. Back and concavities not measured; scale assumed. Actual source photo colors where visible."
+}
