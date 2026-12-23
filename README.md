@@ -96,3 +96,6 @@ The small original Overture bbox clip is also preserved with its source attribut
 
 ## Checkpoint 0.21 — measured multi-view overlap
 A real-photography experiment found 279 robust fundamental-matrix correspondences between two 2024 skyline viewpoints, triangulating 203 sparse positive-depth points under approximate intrinsics. Three views are insufficient for a true walkable capture. The app remains v0.20; see [method, results and limitations](docs/RECONSTRUCTION_NEXT.md).
+
+## Checkpoint 0.23 — depth-tested photo projection
+Photo mode now builds a depth map from each photographic camera once at activation, and uses a surface-facing check plus metric depth tolerance to reject projection onto hidden or back-facing city geometry. The original projection is available for controlled comparison via `?photo=1&photoOcclusion=off`. This reduces geometric leakage, but cannot fix incorrectly aligned silhouettes or recover unseen surfaces. Verified actual offline screenshots from both playable viewpoints with mask enabled and disabled; no browser or shader errors.

@@ -112,7 +112,7 @@ const weatherButton=document.querySelector('#weather');weatherButton.textContent
 const daylightButton=document.querySelector('#daylight');
 daylightButton.disabled=night;daylightButton.textContent=sunny?'Overcast daylight':'Sunny daylight';
 daylightButton.onclick=()=>{const next=new URLSearchParams(location.search);if(sunny)next.delete('weather');else next.set('weather','sunny');location.search=next.toString();};
-async function loadPhotos(){if(!photoProjection){const {createPhotoProjection}=await import('./photoProjection.js');photoProjection=await createPhotoProjection(cityNodes);}return photoProjection;}
+async function loadPhotos(){if(!photoProjection){const {createPhotoProjection}=await import('./photoProjection.js');photoProjection=await createPhotoProjection(cityNodes,renderer,{occlusion:params.get('photoOcclusion')!=='off'});}return photoProjection;}
 if(photoEnabled){await loadPhotos();photoButton.textContent='Photo detail: on';}
 photoButton.onclick=async()=>{if(!photoEnabled){photoButton.disabled=true;photoButton.textContent='Loading photos…';try{await loadPhotos();photoEnabled=true;}catch(e){console.error(e);}finally{photoButton.disabled=false;}}else photoEnabled=false;photoButton.textContent=photoEnabled?'Photo detail: on':'Photo detail: off';};
 const n=128,arr=makeWaveNormalData(n);const normals=new THREE.DataTexture(arr,n,n);normals.wrapS=normals.wrapT=THREE.RepeatWrapping;normals.needsUpdate=true;
