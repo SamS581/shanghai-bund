@@ -174,3 +174,12 @@ day/wet-night/full-resolution photographic-plaza checks passed without external
 asset requests. The standalone HTML archive was verified byte-for-byte after
 ZIP extraction. The direct calibrated source-camera comparison is available
 through `scripts/verify_kartaview_reference.mjs`.
+
+### Checkpoint 76 — final session compact release
+The **Measured lower promenade** control is now directly visible in the
+compact offline build, not hidden behind excluded reconstruction experiments.
+An actual browser click loaded the 100 m lower walk, verified all 365 measured
+relief cells, and presented the return control without any external requests.
+Production build passed; `Shanghai-Bund-v076.zip` was CRC checked and the
+extracted HTML byte-matched the tested source. SHA-256 of the delivered ZIP:
+`21f1f54faee0600dd5660c02cf2f54ef55491309f01e645fcda55561e10afa76`.

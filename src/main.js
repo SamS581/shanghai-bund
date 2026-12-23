@@ -251,7 +251,7 @@ document.querySelector('#realism-preview').textContent=realism?'Exit best realis
 document.querySelector('#southern-row').onclick=()=>{if(northDeckClose||correctedOverlay||flowerClose||customsClose||lionClose){location.search='?southView=1';return;}setSouthernView();};
 document.querySelector('#extended-dense').onclick=()=>{location.search='?videoWalkStudy=1&extendedDense=1'};
 document.querySelector('#aerial-study').onclick=()=>{location.search='?aerialStudy=1'};
-const flowerButton=document.querySelector('#flower-walk');flowerButton.textContent=flowerClose?'Return to upper waterfront':'Lower promenade flower wall';flowerButton.onclick=()=>{location.search=flowerClose?'':'?flowerClose=1'};
+const flowerButton=document.querySelector('#flower-walk');flowerButton.textContent=flowerClose?'Return to upper waterfront':(window.__bundCompact?'Measured lower promenade':'Lower promenade flower wall');flowerButton.onclick=()=>{location.search=flowerClose?'':('?flowerClose=1'+(capture?'&capture=1&quality=low&crowd=off':''))};
  document.querySelector('#lion-study').onclick=()=>{location.search='?lionStudy=1'};
  document.querySelector('#video-walk').onclick=()=>{location.search='?videoWalkStudy=1&videoCombined=1'};
 const videoContextButton=document.querySelector('#video-context');videoContextButton.textContent=videoOverlay?'Disable captured video surfaces':'Experimental video geometry in mapped street';videoContextButton.onclick=()=>{const q=new URLSearchParams(location.search);if(videoOverlay)q.delete('videoWalkOverlay');else{q.delete('lionClose');q.set('customsClose','1');q.set('videoWalkOverlay','1');q.delete('weather');q.delete('photo');}location.search=q.toString();};

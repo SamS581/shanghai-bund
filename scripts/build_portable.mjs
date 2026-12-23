@@ -35,6 +35,6 @@ ${notices}
 </head>`);
 // Callback replacements preserve literal dollar-token sequences in minified JS.
 html=html.replace('</head>',()=>`<style>${css}</style></head>`).replace('<script type="module" src="/src/main.js"></script>',()=>`<script>window.__bundCompact=${preview?'true':'false'};window.__bundAssets=${JSON.stringify(assets)};</script><script type="module">${js}</script>`);
-if(preview){html=html.replace('Waterfront study ·','Compact waterfront preview ·');html=html.replace('<button id="lion-study">HSBC bronze lions study</button>','').replace('<button id="north-deck">North plaza deck</button>','<button id="north-deck">North plaza deck</button><button id="lion-study">HSBC bronze lions close-up</button>');}
+if(preview){html=html.replace('Waterfront study ·','Compact waterfront preview ·');html=html.replace('<button id="lion-study">HSBC bronze lions study</button>','').replace('<button id="flower-walk">Lower promenade flower wall</button>','').replace('<button id="north-deck">North plaza deck</button>','<button id="north-deck">North plaza deck</button><button id="flower-walk">Measured lower promenade</button><button id="lion-study">HSBC bronze lions close-up</button>');}
 const file=preview?'dist/shanghai-bund-preview.html':'dist/shanghai-bund-portable.html';await mkdir('dist',{recursive:true});await writeFile(file,html);
 console.log('Portable preview created:',path.join(cwd,file),Buffer.byteLength(html),'bytes');
