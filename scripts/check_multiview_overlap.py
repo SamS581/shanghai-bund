@@ -56,6 +56,12 @@ for a,b in itertools.combinations(names,2):
     file.write('ply\nformat ascii 1.0\ncomment unscaled diagnostic points in camera-1 coordinates; not a survey\nelement vertex '+str(int(keep3.sum()))+'\nproperty float x\nproperty float y\nproperty float z\nproperty uchar red\nproperty uchar green\nproperty uchar blue\nend_header\n')
     for p,c in zip(xyz[keep3],colors[keep3]):file.write(' '.join([f'{v:.6f}' for v in p]+[str(int(v)) for v in c])+'\n')
    row['sparse_points_with_ray_angle_over_half_degree']=int(keep3.sum())
+   if keep3.any():
+    pred1=xyz[keep3,:2]/xyz[keep3,2,None]
+    pred2=xyz2[keep3,:2]/xyz2[keep3,2,None]
+    errors=np.r_[np.linalg.norm((pred1-pnorm[keep][keep3])*fa,axis=1),np.linalg.norm((pred2-qnorm[keep][keep3])*fb,axis=1)]
+    row['reprojection_median_px']=round(float(np.median(errors)),3)
+    row['reprojection_p90_px']=round(float(np.percentile(errors,90)),3)
  stats.append(row);print(row,flush=True)
  # Draw up to 100 of the strongest mutual matches with epipolar support.
  selected=[m for m,k in zip(matches,fmask) if k][::max(1,int(fmask.sum())//100)]

@@ -13,7 +13,9 @@
     ],
     "approx_positive_depth_inliers": 203,
     "approx_median_ray_angle_deg": 7.174,
-    "sparse_points_with_ray_angle_over_half_degree": 203
+    "sparse_points_with_ray_angle_over_half_degree": 203,
+    "reprojection_median_px": 0.468,
+    "reprojection_p90_px": 0.971
   },
   {
     "pair": [
@@ -29,7 +31,9 @@
     ],
     "approx_positive_depth_inliers": 17,
     "approx_median_ray_angle_deg": 1.396,
-    "sparse_points_with_ray_angle_over_half_degree": 17
+    "sparse_points_with_ray_angle_over_half_degree": 17,
+    "reprojection_median_px": 0.055,
+    "reprojection_p90_px": 0.415
   },
   {
     "pair": [
@@ -45,6 +49,8 @@
     ],
     "approx_positive_depth_inliers": 25,
     "approx_median_ray_angle_deg": 33.184,
-    "sparse_points_with_ray_angle_over_half_degree": 25
+    "sparse_points_with_ray_angle_over_half_degree": 25,
+    "reprojection_median_px": 0.219,
+    "reprojection_p90_px": 0.857
   }
 ]
