@@ -22,9 +22,10 @@ const capture=params.has('capture')||!!reference;
 const quality=params.get('quality')==='high'?'high':capture||params.get('quality')==='low'?'low':'auto';
 const low=quality==='low';
 const night=params.get('weather')==='night';
-const overcast=!night&&params.get('weather')!=='clear';
+const sunny=params.get('weather')==='sunny';
+const overcast=!night&&!sunny&&params.get('weather')!=='clear';
 const scene=new THREE.Scene();
-scene.fog=new THREE.FogExp2(night?0x141a2a:reference?0xb9b9bd:0xb9c9cd,night?.00032:.00042);
+scene.fog=new THREE.FogExp2(night?0x141a2a:sunny?0xacc7d8:reference?0xb9b9bd:0xb9c9cd,night?.00032:.00042);
 const camera=new THREE.PerspectiveCamera(67,innerWidth/innerHeight,.08,3500);
 camera.rotation.order='YXZ'; camera.position.set(shoreline(0)[0]-9,1.68,0);camera.rotation.y=-Math.PI/2;
 const renderer=new THREE.WebGLRenderer({antialias:true});
@@ -33,10 +34,12 @@ let renderScale=maximumScale;renderer.setPixelRatio(renderScale);renderer.setSiz
 renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.88;
 renderer.shadowMap.enabled=!low;renderer.shadowMap.type=THREE.PCFShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=!low;
 document.querySelector('#view').append(renderer.domElement);
-const sun=new THREE.Vector3(.66,.67,-.25).normalize();
+const sun=(sunny?new THREE.Vector3(.4221,.853,.3071):new THREE.Vector3(.66,.67,-.25)).normalize();
 const sky=new Sky();sky.scale.setScalar(2900);scene.add(sky);
 if(night){
  const [hdr,bg]=await Promise.all([new HDRLoader().loadAsync(assetUrl('sky/shanghai-night.hdr')),new THREE.TextureLoader().loadAsync(assetUrl('sky/night-backdrop.webp'))]);hdr.mapping=THREE.EquirectangularReflectionMapping;bg.mapping=THREE.EquirectangularReflectionMapping;bg.colorSpace=THREE.SRGBColorSpace;scene.environment=hdr;scene.environmentIntensity=1;scene.background=bg;sky.visible=false;renderer.toneMappingExposure=1.05;
+}else if(sunny){
+ const [hdr,bg]=await Promise.all([new HDRLoader().loadAsync(assetUrl('sky/sunny.hdr')),new THREE.TextureLoader().loadAsync(assetUrl('sky/sunny.webp'))]);hdr.mapping=THREE.EquirectangularReflectionMapping;bg.mapping=THREE.EquirectangularReflectionMapping;bg.colorSpace=THREE.SRGBColorSpace;scene.environment=hdr;scene.environmentIntensity=1.15;scene.background=bg;scene.backgroundIntensity=.95;sky.visible=false;
 }else if(overcast){
  const [hdr,backdrop]=await Promise.all([new HDRLoader().loadAsync(assetUrl('sky/overcast.hdr')),new THREE.TextureLoader().loadAsync(assetUrl('sky/overcast.webp'))]);
  hdr.mapping=THREE.EquirectangularReflectionMapping;backdrop.mapping=THREE.EquirectangularReflectionMapping;backdrop.colorSpace=THREE.SRGBColorSpace;
@@ -44,7 +47,7 @@ if(night){
 } else if(reference){sky.visible=false;scene.background=new THREE.Color(0xb9bac0);}
 sky.material.uniforms.rayleigh.value=2;sky.material.uniforms.mieCoefficient.value=.014;sky.material.uniforms.mieDirectionalG.value=.8;sky.material.uniforms.sunPosition.value.copy(sun);
 scene.add(new THREE.HemisphereLight(0xd7e8f5,0x8e7f6b,night?.1:overcast?.85:1.55));
-const light=new THREE.DirectionalLight(0xffe7c9,2.7);light.position.copy(sun).multiplyScalar(130);if(night){light.intensity=.025;light.color.setHex(0xb5c9e9);}else if(overcast||reference){light.intensity=overcast?.9:1.3;light.color.setHex(0xe2e4ed);}light.castShadow=true;light.shadow.mapSize.set(quality==='high'?2048:1024,quality==='high'?2048:1024);Object.assign(light.shadow.camera,{left:-75,right:75,top:75,bottom:-75,near:1,far:260});light.shadow.bias=-.0003;scene.add(light,light.target);
+const light=new THREE.DirectionalLight(0xffe7c9,2.7);light.position.copy(sun).multiplyScalar(130);if(night){light.intensity=.025;light.color.setHex(0xb5c9e9);}else if(overcast||(!sunny&&reference)){light.intensity=overcast?.9:1.3;light.color.setHex(0xe2e4ed);}light.castShadow=true;light.shadow.mapSize.set(quality==='high'?2048:1024,quality==='high'?2048:1024);Object.assign(light.shadow.camera,{left:-75,right:75,top:75,bottom:-75,near:1,far:260});light.shadow.bias=-.0003;scene.add(light,light.target);
 const mat=(color,roughness=.84,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
 const stone=mat(0xb9aa91),sand=mat(0xc8bba7),trim=mat(0xd7c6a9),dark=mat(0x33444e,.45,.2),roof=mat(0x657d73,.55,.15),glass=mat(0x7f9fae,.28,.6),metal=mat(0x46575d,.47,.65),asphalt=mat(0x696f70),ground=mat(0x8a897c);
 const cube=new THREE.BoxGeometry(1,1,1);
@@ -105,6 +108,9 @@ let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}
 const weatherButton=document.querySelector('#weather');weatherButton.textContent=night?'Switch to daytime':'Switch to night';weatherButton.onclick=()=>{const next=new URLSearchParams(location.search);if(night)next.delete('weather');else{next.set('weather','night');next.delete('photo')}location.search=next.toString();};
+const daylightButton=document.querySelector('#daylight');
+daylightButton.disabled=night;daylightButton.textContent=sunny?'Overcast daylight':'Sunny daylight';
+daylightButton.onclick=()=>{const next=new URLSearchParams(location.search);if(sunny)next.delete('weather');else next.set('weather','sunny');location.search=next.toString();};
 async function loadPhotos(){if(!photoProjection){const {createPhotoProjection}=await import('./photoProjection.js');photoProjection=await createPhotoProjection(cityNodes);}return photoProjection;}
 if(photoEnabled){await loadPhotos();photoButton.textContent='Photo detail: on';}
 photoButton.onclick=async()=>{if(!photoEnabled){photoButton.disabled=true;photoButton.textContent='Loading photos…';try{await loadPhotos();photoEnabled=true;}catch(e){console.error(e);}finally{photoButton.disabled=false;}}else photoEnabled=false;photoButton.textContent=photoEnabled?'Photo detail: on':'Photo detail: off';};

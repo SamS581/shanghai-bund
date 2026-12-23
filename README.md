@@ -77,3 +77,6 @@ Shanghai Tower now has a twisting rounded-triangular rather than circular shell.
 
 ## Prototype 0.16 — recognizable east-bank foreground
 Custom riverfront geometry distinguishes the Museum of Art Pudong, its two glass halls, the International Convention Center's two globe structures and the mall's glass frontage from generic footprint massing. See [source notes](docs/ASSETS.md).
+
+## Prototype 0.17 — sunny daylight
+Choose Sunny daylight to display a separate CC0 photographed sky and lighting environment, with a directional light estimated from the source. Overcast and night remain available. `?weather=sunny` enables the same mode on comparison cameras. This is an illustrative weather option, not the original capture's measured atmospheric condition.
