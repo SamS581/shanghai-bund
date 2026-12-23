@@ -52,19 +52,21 @@ function pediment(g,x,z,base,w,h){
  const o=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:.5,bevelEnabled:true,bevelThickness:.12,bevelSize:.12,bevelSegments:1}),trim);o.rotation.y=Math.PI/2;o.position.set(x,base,z);g.add(o);
  box(g,x+.22,base, z,.9,.4,w+.6,trim);
 }
-function dome(g,x,y,z,r){
+function dome(g,x,y,z,r,night=false){
  cylinder(g,x,y+2,z,r*.9,r,4,trim,48);
  for(let i=0;i<16;i++){const a=i*Math.PI/8;cylinder(g,x+Math.cos(a)*r*.91,y+2,z+Math.sin(a)*r*.91,.22,.27,3.8,trim,8);}
- const o=new THREE.Mesh(new THREE.SphereGeometry(r,48,24,0,Math.PI*2,0,Math.PI/2),roof);o.scale.y=.78;o.position.set(x,y+4,z);g.add(o);
+ const domeMat=night?roof.clone():roof;if(night){domeMat.color.setHex(0x7e765f);domeMat.emissive.setHex(0xeac88b);domeMat.emissiveIntensity=.66;}
+ const o=new THREE.Mesh(new THREE.SphereGeometry(r,48,24,0,Math.PI*2,0,Math.PI/2),domeMat);o.scale.y=.78;o.position.set(x,y+4,z);g.add(o);
  cylinder(g,x,y+4+r*.78+1,z,1.1,1.4,2,trim);cylinder(g,x,y+4+r*.78+2.8,z,.07,.08,3.4,hand,8);
 }
-function clockTower(g,x,y,z){
+function clockTower(g,x,y,z,maps=null){
  box(g,x,y+7,z,12,14,12,darkStone);
- for(let i=0;i<4;i++){const a=i*Math.PI/2,side=new THREE.Group();side.position.set(x+Math.cos(a)*6.05,y,z-Math.sin(a)*6.05);side.rotation.y=a;g.add(side);for(let n=-2;n<=2;n++){box(side,.12,7,n*2.0,.25,11,.32,trim);if(n<2)box(side,.14,7,n*2+1,.15,7.5,1.05,recess);}box(side,.17,1.5,0,.5,.5,12.2,trim);box(side,.17,12.8,0,.5,.6,12.2,trim);}
+ for(let i=0;i<4;i++){const a=i*Math.PI/2,side=new THREE.Group();side.position.set(x+Math.cos(a)*6.05,y,z-Math.sin(a)*6.05);side.rotation.y=a;g.add(side);if(maps?.['customs-clock-shaft-night']){const mat=new THREE.MeshBasicMaterial({map:maps['customs-clock-shaft-night'],toneMapped:false});mat.userData.fixedPhoto=true;const face=new THREE.Mesh(new THREE.PlaneGeometry(12,14),mat);face.rotation.y=Math.PI/2;face.position.set(.30,7,0);side.add(face);}else{for(let n=-2;n<=2;n++){box(side,.12,7,n*2.0,.25,11,.32,trim);if(n<2)box(side,.14,7,n*2+1,.15,7.5,1.05,recess);}box(side,.17,1.5,0,.5,.5,12.2,trim);box(side,.17,12.8,0,.5,.6,12.2,trim);}}
  corniceTower(g,x,y+14,z,12.8);
  box(g,x,y+19,z,10.4,10,10.4,trim);
  for(let i=0;i<4;i++){
   const angle=i*Math.PI/2,local=new THREE.Group();local.position.set(x+Math.cos(angle)*5.25,y+19.7,z-Math.sin(angle)*5.25);local.rotation.y=angle;g.add(local);
+  if(maps?.['customs-clock-night']){const mat=new THREE.MeshBasicMaterial({map:maps['customs-clock-night'],toneMapped:false});mat.userData.fixedPhoto=true;const face=new THREE.Mesh(new THREE.PlaneGeometry(10.4,10),mat);face.rotation.y=Math.PI/2;face.position.set(.18,-.7,0);local.add(face);continue;}
   const dial=new THREE.Mesh(new THREE.CircleGeometry(2.7,64),cream);dial.rotation.y=Math.PI/2;local.add(dial);dial.position.x=.03;
   const ring=new THREE.Mesh(new THREE.TorusGeometry(2.74,.12,8,64),hand);ring.rotation.y=Math.PI/2;ring.position.x=.08;local.add(ring);
   for(let n=0;n<12;n++){let theta=n*Math.PI/6;let tick=box(local,.12,Math.cos(theta)*2.25,Math.sin(theta)*2.25,.15,.28,.08,hand);tick.rotation.x=theta;}
@@ -205,10 +207,11 @@ export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
  const w=e.len,customs=b.id==='178407318',hsbc=b.id==='178407325';
  const height=landmarkBodyHeights[b.id];
  plane(g,w,height,stone);
- const photo=!night&&(customs?facadeMaps?.customs:hsbc?facadeMaps?.hsbc:facadeMaps?.peace);
+ const nightMaps=facadeMaps?.iconicNight;
+ const photo=night?nightMaps?.[customs?'customs-night-body':hsbc?'hsbc-night-body':'peace-night-body']:(customs?facadeMaps?.customs:hsbc?facadeMaps?.hsbc:facadeMaps?.peace);
  const textureBase=.7;
  if(photo){
-  const material=new THREE.MeshStandardMaterial({map:photo,roughness:.88,metalness:0,color:0xffffff});
+  const material=night?new THREE.MeshBasicMaterial({map:photo,toneMapped:false,alphaTest:.4}):new THREE.MeshStandardMaterial({map:photo,roughness:.88,metalness:0,color:0xffffff});
   material.userData.fixedPhoto=true;
   const panel=new THREE.Mesh(new THREE.PlaneGeometry(w,height-textureBase),material);panel.rotation.y=Math.PI/2;panel.position.set(.2,(height+textureBase)/2,0);g.add(panel);
  }
@@ -237,22 +240,43 @@ export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
    else {for(let i=0;i<4;i++)column(g,(i-1.5)*3.25,1,8,0.66,1.7);
     box(g,1.1,9.5,0,3.1,.8,13.5,trim);box(g,.39,3.7,0,.11,5,4.3,recess);}
    // 79.2 m total architectural height, 5.4 m clock face.
-   box(g,-9,35,0,19,10,22,darkStone);
-   clockTower(g,-9,40,0);
+   box(g,night&&photo?-10:-9,35,0,19,10,22,darkStone);
+   clockTower(g,-9,40,0,night?nightMaps:null);
  }else if(hsbc){
    const centerWidth=w*(photo?.235:.35);
    for(let i=0;i<6;i++)column(g,(i-2.5)*centerWidth/6,photo?8:5,photo?14:16,.75,1.4);
    cornice(g,22,centerWidth+2,2);
    if(!photo)pediment(g,1.1,0,22.4,centerWidth+2,4.0);
    box(g,-11,32,0,23,4,23,darkStone);
-   if(photo&&facadeMaps?.hsbcCrown){const crownMat=new THREE.MeshStandardMaterial({map:facadeMaps.hsbcCrown,roughness:.88});crownMat.userData.fixedPhoto=true;const panel=new THREE.Mesh(new THREE.PlaneGeometry(w*.17,5.8),crownMat);panel.rotation.y=Math.PI/2;panel.position.set(.65,32.9,0);g.add(panel);}
+   const crownPhoto=night?nightMaps?.['hsbc-night-crown']:facadeMaps?.hsbcCrown;
+   if(photo&&crownPhoto){const crownMat=night?new THREE.MeshBasicMaterial({map:crownPhoto,alphaTest:.4,toneMapped:false}):new THREE.MeshStandardMaterial({map:crownPhoto,roughness:.88});crownMat.userData.fixedPhoto=true;const panel=new THREE.Mesh(new THREE.PlaneGeometry(w*.17,5.8),crownMat);panel.rotation.y=Math.PI/2;panel.position.set(.65,32.9,0);g.add(panel);}
 
-   dome(g,-11,34,0,10.2);
+   dome(g,-11,34,0,10.2,night&&!!nightMaps?.['hsbc-night-body']);
  }else{
+   if(nightMaps?.['peace-night-south']&&night){
+    const a=new THREE.Vector2(-210.33,-117.8),b=new THREE.Vector2(-79.67,-144.62),d=b.clone().sub(a),len=d.length(),dir=d.normalize(),normal=new THREE.Vector2(-dir.y,dir.x),width=len*.84;
+    const mat=new THREE.MeshBasicMaterial({map:nightMaps['peace-night-south'],alphaTest:.4,toneMapped:false,side:THREE.DoubleSide});mat.userData.fixedPhoto=true;
+    const panel=new THREE.Mesh(new THREE.PlaneGeometry(width,height),mat),center=b.clone().addScaledVector(dir,-width/2).addScaledVector(normal,.35);panel.position.set(center.x,height/2,center.y);panel.rotation.y=Math.atan2(normal.x,normal.y);scene.add(panel);g.attach(panel);
+   }
    if(!photo)for(let i=-1;i<=1;i++)window(g,i*5.2,3.3,3.25,4.8,true);
    for(let j=0;j<3;j++)box(g,-8,48+3*j,0,22-4*j,3.4,22-4*j,trim);
+   if(night&&nightMaps?.['peace-night-crown']){
+    for(const [a,key] of [[0,'peace-night-crown'],[-Math.PI/2,'peace-night-crown-south']]){
+     const m=new THREE.MeshBasicMaterial({map:nightMaps[key],alphaTest:.35,toneMapped:false,side:THREE.DoubleSide});m.userData.fixedPhoto=true;
+     const o=new THREE.Mesh(new THREE.PlaneGeometry(22,10),m);o.rotation.y=Math.PI/2+a;o.position.set(-8+Math.cos(a)*11.22,52.4,-Math.sin(a)*11.22);g.add(o);
+    }
+   }
    const p=new THREE.Mesh(new THREE.ConeGeometry(10.4,16,4),copper);p.position.set(-8,65,0);p.rotation.y=Math.PI/4;g.add(p);
    box(g,-8,74.5,0,3.6,3,3.6,darkStone);cylinder(g,-8,77.7,0,.06,.06,3.4,hand,8);
  }
+  if(night&&photo&&(customs||hsbc)){
+   const projectMat=new THREE.MeshBasicMaterial({map:photo,toneMapped:false,alphaTest:.35,side:THREE.DoubleSide});projectMat.userData.fixedPhoto=true;
+   g.updateMatrixWorld(true);const inv=g.matrixWorld.clone().invert(),local=new THREE.Vector3();
+   g.traverse(o=>{if(!o.isMesh||o.material?.userData?.fixedPhoto)return;const m=inv.clone().multiply(o.matrixWorld),bb=new THREE.Box3().setFromBufferAttribute(o.geometry.attributes.position).applyMatrix4(m);if(bb.max.x<.01||bb.min.y<-.05||bb.max.y>height+.15)return;
+    const geo=o.geometry.clone(),pos=geo.attributes.position,uv=new Float32Array(pos.count*2);
+    for(let i=0;i<pos.count;i++){local.fromBufferAttribute(pos,i).applyMatrix4(m);uv[i*2]=THREE.MathUtils.clamp(.5-local.z/w,0,1);uv[i*2+1]=THREE.MathUtils.clamp((local.y-textureBase)/(height-textureBase),0,1);}
+    geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));o.geometry=geo;o.material=projectMat;
+   });
+  }
   return g;
 }
