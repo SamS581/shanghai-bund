@@ -161,3 +161,13 @@ test('regularized facade records measured support and packed geometry arrays',as
  const w=walkLimits(275),x=shoreline(275)[0]-9;
  expect(bounds.maxZ-bounds.minZ).toBe(490);expect(x).toBeGreaterThan(w.minX);expect(x).toBeLessThan(w.maxX);
  });
+
+test('plaza mode reaches the photographic sidewalk point without stepping through mapped islands',async()=>{
+ const {plazaContains,plazaIntervals}=await import('../src/geography.js');
+ const {walkPlaza}=await import('../src/navigation.js');
+ let p={x:19.8,z:275};expect(plazaContains(p.x,p.z)).toBeTruthy();
+ const before={...p};
+ for(let i=0;i<800;i++){p=walkPlaza(p,-Math.PI/2,1,0,.05);expect(plazaContains(p.x,p.z)).toBeTruthy();}
+ const interval=plazaIntervals(275)[0];expect(p.x).toBeGreaterThan(before.x+30);
+ expect(p.x).toBeLessThanOrEqual(interval[1]);expect(p.x).toBeLessThan(plazaIntervals(275)[1][0]);
+});

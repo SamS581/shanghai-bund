@@ -10,7 +10,7 @@ function decode16(base64,signed=false){
  const a=Uint8Array.from(atob(base64),c=>c.charCodeAt(0));const v=new DataView(a.buffer);
  return Array.from({length:a.length/2},(_,i)=>signed?v.getInt16(i*2,true):v.getUint16(i*2,true));
 }
-function regularizedGeometry(){
+function regularizedGeometry(grid){
  const depth=decode16(grid.depthMillimetersLE,true),uv=decode16(grid.uv16LE),pos=[],idx=[];
  const {nx,ny,minU,maxU,minY,maxY,worldCenter,worldRight,worldNormal}=grid;
  for(let iy=0;iy<ny;iy++)for(let ix=0;ix<nx;ix++){
@@ -21,10 +21,11 @@ function regularizedGeometry(){
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
  g.setAttribute('uv',new THREE.Float32BufferAttribute(uv.map(v=>v/65535),2));g.setIndex(idx);g.computeVertexNormals();g.computeBoundingSphere();return g;
 }
-export async function buildCapturedFacade(scene,{showPoints=false,raw=false}={}){
+export async function buildCapturedFacade(scene,{showPoints=false,raw=false,dense=false}={}){
  const tex=await new THREE.TextureLoader().loadAsync(assetUrl('photos/telegraph-capture-night.webp'));
  tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
- const geo=raw?new THREE.BufferGeometry():regularizedGeometry();
+ const model=dense&&!raw?(await import('../data/reconstruction/telegraph-capture-dense.json')).default:grid;
+ const geo=raw?new THREE.BufferGeometry():regularizedGeometry(model);
  if(raw){geo.setAttribute('position',new THREE.Float32BufferAttribute(meshData.positions,3));
  geo.setAttribute('uv',new THREE.Float32BufferAttribute(meshData.uv,2));geo.setIndex(meshData.indices);geo.computeVertexNormals();geo.computeBoundingSphere();}
  const material=new THREE.MeshBasicMaterial({map:tex,alphaTest:.5,side:THREE.DoubleSide,toneMapped:false});
@@ -41,5 +42,5 @@ export async function buildCapturedFacade(scene,{showPoints=false,raw=false}={})
   const points=new THREE.Points(pgeo,new THREE.PointsMaterial({size:.16,vertexColors:true,toneMapped:false,depthTest:false,depthWrite:false}));
   points.renderOrder=1000;points.name='Telegraph: alignment diagnostic captured points';scene.add(points);
  }
- return {...(raw?meshData.stats:grid.stats),mode:raw?'raw':'regularized',pointCount:pointData.positions.length/3};
+ return {...(raw?meshData.stats:model.stats),mode:raw?'raw':dense?'dense':'regularized',triangles:geo.index.count/3,pointCount:pointData.positions.length/3};
 }

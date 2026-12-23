@@ -38,3 +38,6 @@ Verified byte-identical derived database SHA256 `8346049d0bccd87310c2151d22b8a39
 
 ## v0.27 route extension
 The same OSM pedestrian cross-sections support a continuous route from local z=-200 m to z=290 m (490 m total). The new southern extension was checked at quarter-meter intervals, retaining at least 12.54 m of traversable width. The capture inspection position z=275 m lies inside that corridor. No new surveyed elevation or plaza-feature classification is implied.
+
+## v0.29 plaza intervals
+The optional plaza mode includes the interpolated pedestrian outer cross-section and the adjacent *modeled* roadside sidewalk between its outer edge and the approximate road. Subtracts mapped inner-ring intersections with a small clearance and enforces the existing z limits. The original river-edge corridor is unchanged by default. The additional close-up position x=19.8 m, z=275 m lies inside the modeled pedestrian interval, not on a verified surveyed sidewalk.

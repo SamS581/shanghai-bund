@@ -27,3 +27,28 @@ export function towerCenter(record){
  if(record.id==='40778038')return [817.2718,-218.8545];
  return center(record);
 }
+
+// The river-side band remains the default. This optional exploration expands
+// to the mapped pedestrian outer interval and modeled roadside sidewalk,
+// excluding OSM inner rings with a buffer. Road edges remain approximate.
+export function plazaIntervals(z){
+ const p=promenade(z);
+ let allowed=[[p.roadEast+.75,Math.min(shoreline(z)[0],p.east)-2]];
+ const cuts=[];
+ for(const {ring} of promenadeData.holes){
+  for(const sampleZ of [z-.35,z,z+.35]){
+   const xs=[];
+   for(let i=0;i<ring.length;i++){
+    const [a,b]=ring[i],[c,d]=ring[(i+1)%ring.length];
+    if(Math.min(b,d)<=sampleZ&&sampleZ<Math.max(b,d))xs.push(a+(sampleZ-b)*(c-a)/(d-b));
+   }
+   xs.sort((a,b)=>a-b);
+   for(let i=0;i+1<xs.length;i+=2)cuts.push([xs[i]-.65,xs[i+1]+.65]);
+  }
+ }
+ for(const [a,b] of cuts){const next=[];for(const [l,h] of allowed){
+  if(b<=l||a>=h)next.push([l,h]);else{if(a>l)next.push([l,a]);if(b<h)next.push([b,h]);}
+ }allowed=next;}
+ return allowed.filter(([a,b])=>b-a>.25);
+}
+export function plazaContains(x,z){return plazaIntervals(z).some(([a,b])=>x>=a&&x<=b);}
