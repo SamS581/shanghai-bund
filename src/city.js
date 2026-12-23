@@ -67,9 +67,9 @@ function polygonMesh(ring,h,wall,roof){
 function box(scene,x,y,z,w,h,d,m,rot=0){const o=new THREE.Mesh(cube,m);o.position.set(x,y,z);o.scale.set(w,h,d);o.rotation.y=rot;o.receiveShadow=true;scene.add(o);return o}
 function cyl(scene,x,y,z,r1,r2,h,m,sides=32){const o=new THREE.Mesh(new THREE.CylinderGeometry(r1,r2,h,sides),m);o.position.set(x,y,z);scene.add(o);return o}
 function sphere(scene,x,y,z,r,m,ys=1){const o=new THREE.Mesh(new THREE.SphereGeometry(r,48,24),m);o.position.set(x,y,z);o.scale.y=ys;scene.add(o);return o}
-function loft(scene,x,z,sections,mat,sides=48){
+function loft(scene,x,z,sections,mat,sides=48,triangular=false){
   const pts=[],uv=[],ind=[];
-  sections.forEach(([y,r,rotation],j)=>{for(let i=0;i<=sides;i++){let a=i/sides*Math.PI*2+rotation;pts.push(x+Math.cos(a)*r,y,z+Math.sin(a)*r);uv.push(i/sides*24,y/4)}if(j)for(let i=0;i<sides;i++){let k=(j-1)*(sides+1)+i;ind.push(k,k+1,k+sides+2,k,k+sides+2,k+sides+1)}});
+  sections.forEach(([y,r,rotation],j)=>{for(let i=0;i<=sides;i++){let local=i/sides*Math.PI*2,a=local+rotation;const radius=r*(triangular?.85+.15*Math.cos(3*local):1);pts.push(x+Math.cos(a)*radius,y,z+Math.sin(a)*radius);uv.push(i/sides*24,y/4)}if(j)for(let i=0;i<sides;i++){let k=(j-1)*(sides+1)+i;ind.push(k,k+1,k+sides+2,k,k+sides+2,k+sides+1)}});
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);geo.computeVertexNormals();const o=new THREE.Mesh(geo,mat);scene.add(o);
 }
 export function buildCity(scene,landmarkStone,night=false,facadeMaps=null){
@@ -81,6 +81,8 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null){
   const batches=new Map();
   function queue(g){g.updateMatrixWorld(true);g.traverse(o=>{if(!o.isMesh)return;const geom=o.geometry.clone().applyMatrix4(o.matrixWorld);const non=geom.index?geom.toNonIndexed():geom;const list=batches.get(o.material)||[];list.push(non);batches.set(o.material,list);});}
   const eastLow=historic.clone(),eastRoof=roof.clone();if(night)applyNightWindows(eastLow,false);
+  const glassVariants=[0xa8bcca,0xc0c7cc,0x89a6b1,0x9eb9cb,0xb1b2af].map(c=>{const m=modern.clone();if(!night)m.color.setHex(c);else applyNightWindows(m,true);return m;});
+  const curtainWall=b=>glassVariants[Number(b.id)%glassVariants.length];
   const special=new Set(['10691100','165792123','376075961','40778038']);
   for(const b of map.west){
     // Untagged structure crosses the promenade and obscures the verified camera photograph.
@@ -100,13 +102,13 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null){
           // The OSM polygon is the shared complex; model two approximate shafts.
           for(const [ox,oz] of [[-17,-20],[18,18]]){
             const ring=[[-17,-21],[17,-21],[17,21],[-17,21]].map(([dx,dz])=>[x+ox+dx,z+oz+dz]);
-            const g=polygonMesh(ring,h-base,modern,eastRoof);g.position.y=base;queue(g);
+            const g=polygonMesh(ring,h-base,curtainWall(b),eastRoof);g.position.y=base;queue(g);
           }
         }else{
           const ring=b.ring.map(([a,c])=>[x+(a-x)*.68,z+(c-z)*.68]);
-          const g=polygonMesh(ring,h-base,modern,eastRoof);g.position.y=base;queue(g);
+          const g=polygonMesh(ring,h-base,curtainWall(b),eastRoof);g.position.y=base;queue(g);
         }
-      }else queue(polygonMesh(b.ring,h,h<35?eastLow:modern,eastRoof));
+      }else queue(polygonMesh(b.ring,h,h<35?eastLow:curtainWall(b),eastRoof));
       continue
     }
     const [x,z]=towerCenter(b);
@@ -115,17 +117,19 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null){
       // Rounded triangular envelope, sampled into a smooth continuously twisting shell.
       const shanghaiMaterial=modern.clone();
       if(night){shanghaiMaterial.color.setHex(0x506c91);shanghaiMaterial.emissive.setHex(0x4f8fca);shanghaiMaterial.emissiveIntensity=.6;applyNightWindows(shanghaiMaterial,true);shanghaiMaterial.emissive.setHex(0x8acbff);shanghaiMaterial.emissiveIntensity=.48;}
-      loft(scene,x,z,sections,shanghaiMaterial,36);cyl(scene,x,631,z,27,29,2,dark,24);
+      loft(scene,x,z,sections,shanghaiMaterial,48,true);loft(scene,x,z,[[630,30.7,2.1],[632,.1,2.1]],dark,48,true);
       if(night){const ps=sections.map(([y,r,rot])=>new THREE.Vector3(x+Math.cos(rot+Math.PI*2/3)*r*1.025,y,z+Math.sin(rot+Math.PI*2/3)*r*1.025));const curve=new THREE.CatmullRomCurve3(ps);scene.add(new THREE.Mesh(new THREE.TubeGeometry(curve,100,1.6,6,false),neonBlue));const ring=new THREE.Mesh(new THREE.TorusGeometry(27,1.25,8,48),neonBlue);ring.rotation.x=Math.PI/2;ring.position.set(x,628,z);scene.add(ring);}
 
     }else if(b.id==='10691100'){
       // Two tapered piers and a bridge leave the distinctive trapezoidal aperture open.
       const shape=new THREE.Shape();shape.moveTo(-32,0);shape.lineTo(32,0);shape.lineTo(29,380);shape.lineTo(21,492);shape.lineTo(-21,492);shape.lineTo(-29,380);shape.closePath();
-      const hole=new THREE.Path();hole.moveTo(-18,438);hole.lineTo(18,438);hole.lineTo(15,475);hole.lineTo(-15,475);hole.closePath();shape.holes.push(hole);
+      const hole=new THREE.Path();hole.moveTo(-19,438);hole.lineTo(19,438);hole.lineTo(17,480);hole.lineTo(-17,480);hole.closePath();shape.holes.push(hole);
       const geo=new THREE.ExtrudeGeometry(shape,{depth:44,bevelEnabled:false});
       // Face the waterfront, with the aperture visible from a west/northwest viewpoint.
-      const swfcMaterial=dark.clone();if(night){swfcMaterial.emissive.setHex(0x205280);swfcMaterial.emissiveIntensity=.37;}const o=new THREE.Mesh(geo,swfcMaterial);o.rotation.y=-Math.PI/2+.16;o.position.set(x+22,0,z);scene.add(o);
-      if(night){const outline=new THREE.Group();outline.rotation.y=o.rotation.y;outline.position.copy(o.position);scene.add(outline);const corners=[[-18,438],[18,438],[15,475],[-15,475],[-18,438]];for(let i=1;i<corners.length;i++){const a=corners[i-1],b=corners[i],mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],len=Math.hypot(b[0]-a[0],b[1]-a[1]),edge=new THREE.Mesh(new THREE.BoxGeometry(len,1.15,1.15),neonBlue);edge.position.set(mid[0],mid[1],44.4);edge.rotation.z=Math.atan2(b[1]-a[1],b[0]-a[0]);outline.add(edge);const opposite=edge.clone();opposite.position.z=-.4;outline.add(opposite);}}
+      const swfcMaterial=modern.clone();swfcMaterial.color.setHex(0x98b4c1);if(night){swfcMaterial.emissive.setHex(0x205280);swfcMaterial.emissiveIntensity=.37;}const pos=geo.attributes.position,uv=geo.attributes.uv;
+      for(let i=0;i<pos.count;i++)uv.setXY(i,(pos.getX(i)+pos.getZ(i)*.9)/4.1,pos.getY(i)/3.7);
+      const o=new THREE.Mesh(geo,swfcMaterial);o.rotation.y=-Math.PI/2-.25;const normal=new THREE.Vector3(0,0,1).applyAxisAngle(new THREE.Vector3(0,1,0),o.rotation.y);o.position.set(x-normal.x*22,0,z-normal.z*22);scene.add(o);
+      if(night){const outline=new THREE.Group();outline.rotation.y=o.rotation.y;outline.position.copy(o.position);scene.add(outline);const corners=[[-19,438],[19,438],[17,480],[-17,480],[-19,438]];for(let i=1;i<corners.length;i++){const a=corners[i-1],b=corners[i],mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],len=Math.hypot(b[0]-a[0],b[1]-a[1]),edge=new THREE.Mesh(new THREE.BoxGeometry(len,1.15,1.15),neonBlue);edge.position.set(mid[0],mid[1],44.4);edge.rotation.z=Math.atan2(b[1]-a[1],b[0]-a[0]);outline.add(edge);const opposite=edge.clone();opposite.position.z=-.4;outline.add(opposite);}}
 
     }else if(b.id==='376075961'){
       for(let i=0;i<12;i++){const y=i*29,r=36*(1-i*.057);cyl(scene,x,y+14.5,z,r*.89,r,29,modern,8);cyl(scene,x,y+27,z,r*.98,r*.98,2,night?neonWarm:stone,8)}

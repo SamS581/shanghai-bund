@@ -71,3 +71,6 @@ A new July 2026 comparison camera is fitted using three tower tips, then evaluat
 
 ## Prototype 0.14 — foreground photo study
 Updated the waterfront railing, stone piers, river-edge lamps and paving bands to more closely resemble the observed promenade in a 2019 reference photograph. These are authored, photo-informed estimated details rather than measured or scanned fixtures. See [assets](docs/ASSETS.md).
+
+## Prototype 0.15 — skyline profiles and surface response
+Shanghai Tower now has a twisting rounded-triangular rather than circular shell. The Shanghai World Financial Center aperture orientation and facade mapping were refined from matched-view comparison, curtain-wall materials vary across secondary towers, and daylight river reflections are reduced to better resemble its turbid appearance. These are photo-informed authored adjustments, not measured facade geometry or water optics.
