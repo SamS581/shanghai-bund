@@ -1,0 +1,375 @@
+{
+  "width": 960,
+  "height": 427,
+  "depthMax": 2400,
+  "C1": [
+    1.5253910065303709,
+    1.68,
+    -143.88794577454215
+  ],
+  "K1": [
+    [
+      653.7578464530844,
+      0.0,
+      430.6939887599827
+    ],
+    [
+      0.0,
+      653.7578464530844,
+      226.15846196898354
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "E1": [
+    [
+      -0.12185646590973032,
+      0.004412457016559056,
+      0.9925379246855344,
+      142.99270891572723
+    ],
+    [
+      0.22959104646675377,
+      -0.9727440179222054,
+      0.032511951323548526,
+      5.962071721716327
+    ],
+    [
+      0.9656287863865138,
+      0.2318396122746087,
+      0.11752208763490998,
+      15.04755975790075
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "baseline": 91.38553160846732,
+  "heldout_median_px": 0.06331849351110108,
+  "directSupport": 0.3359577360038981,
+  "stereoConfidenceFraction": 0.6391147128971867,
+  "layers": [
+    {
+      "id": 1,
+      "name": "far west skyline",
+      "distance": 1264.6979170210677,
+      "bounds": [
+        79,
+        305,
+        155,
+        365
+      ],
+      "pixels": 3431,
+      "centerX": 117.0,
+      "priorDistance": 1223.1182861328125,
+      "directSupport": 0.1519024970273484
+    },
+    {
+      "id": 2,
+      "name": "left historic block",
+      "distance": 1519.55859375,
+      "bounds": [
+        155,
+        267,
+        197,
+        365
+      ],
+      "pixels": 3557,
+      "centerX": 176.0,
+      "priorDistance": 1519.55859375,
+      "directSupport": 0.019072018218047253
+    },
+    {
+      "id": 3,
+      "name": "left glass complex",
+      "distance": 890.60888671875,
+      "bounds": [
+        197,
+        268,
+        275,
+        365
+      ],
+      "pixels": 5142,
+      "centerX": 236.0,
+      "priorDistance": 890.60888671875,
+      "directSupport": 0.02125565833497343
+    },
+    {
+      "id": 4,
+      "name": "mid-left tower group",
+      "distance": 1048.9785345903601,
+      "bounds": [
+        317,
+        279,
+        365,
+        322
+      ],
+      "pixels": 1315,
+      "centerX": 341.0,
+      "priorDistance": 1212.660400390625,
+      "directSupport": 0.8471892319873318
+    },
+    {
+      "id": 5,
+      "name": "slender glass tower",
+      "distance": 1743.2994384765625,
+      "bounds": [
+        365,
+        253,
+        410,
+        365
+      ],
+      "pixels": 2247,
+      "centerX": 387.5,
+      "priorDistance": 1743.2994384765625,
+      "directSupport": 0.029453015427769985
+    },
+    {
+      "id": 6,
+      "name": "left low skyline",
+      "distance": 520.5441795171043,
+      "bounds": [
+        410,
+        297,
+        461,
+        365
+      ],
+      "pixels": 752,
+      "centerX": 435.5,
+      "priorDistance": 555.9915161132812,
+      "directSupport": 0.22033898305084745
+    },
+    {
+      "id": 7,
+      "name": "glass tower left of triple cluster",
+      "distance": 1043.014030233805,
+      "bounds": [
+        458,
+        230,
+        502,
+        340
+      ],
+      "pixels": 2933,
+      "centerX": 480.0,
+      "priorDistance": 1116.7083740234375,
+      "directSupport": 0.6561181434599156
+    },
+    {
+      "id": 8,
+      "name": "Jin Mao and adjacent glass",
+      "distance": 1550.0,
+      "bounds": [
+        508,
+        214,
+        546,
+        344
+      ],
+      "pixels": 912,
+      "centerX": 527.0,
+      "priorDistance": 1550.0,
+      "directSupport": 0.01740139211136891
+    },
+    {
+      "id": 9,
+      "name": "World Financial Center",
+      "distance": 1620.1347389761786,
+      "bounds": [
+        522,
+        193,
+        557,
+        344
+      ],
+      "pixels": 3791,
+      "centerX": 539.5,
+      "priorDistance": 1697.2065933606389,
+      "directSupport": 0.36110366997053306
+    },
+    {
+      "id": 10,
+      "name": "mid foreground glass",
+      "distance": 905.7779811492853,
+      "bounds": [
+        549,
+        268,
+        608,
+        365
+      ],
+      "pixels": 2566,
+      "centerX": 578.5,
+      "priorDistance": 963.94580078125,
+      "directSupport": 0.26645519429024583
+    },
+    {
+      "id": 11,
+      "name": "Shanghai Tower",
+      "distance": 1504.023095193196,
+      "bounds": [
+        584,
+        119,
+        625,
+        289
+      ],
+      "pixels": 4905,
+      "centerX": 604.5,
+      "priorDistance": 1590.3049754575497,
+      "directSupport": 0.4916649082084828
+    },
+    {
+      "id": 12,
+      "name": "right blue glass",
+      "distance": 842.1120066738459,
+      "bounds": [
+        608,
+        254,
+        663,
+        347
+      ],
+      "pixels": 3198,
+      "centerX": 635.5,
+      "priorDistance": 865.8389282226562,
+      "directSupport": 0.6783570300157978
+    },
+    {
+      "id": 13,
+      "name": "right brown glass",
+      "distance": 789.067319240462,
+      "bounds": [
+        660,
+        282,
+        699,
+        365
+      ],
+      "pixels": 2892,
+      "centerX": 679.5,
+      "priorDistance": 868.5375366210938,
+      "directSupport": 0.20418848167539266
+    },
+    {
+      "id": 14,
+      "name": "right gold tower",
+      "distance": 928.808943593307,
+      "bounds": [
+        698,
+        257,
+        739,
+        365
+      ],
+      "pixels": 4217,
+      "centerX": 718.5,
+      "priorDistance": 1009.4124755859375,
+      "directSupport": 0.5305141758769822
+    },
+    {
+      "id": 15,
+      "name": "right slim glass",
+      "distance": 1040.9523517758207,
+      "bounds": [
+        739,
+        273,
+        776,
+        365
+      ],
+      "pixels": 2456,
+      "centerX": 757.5,
+      "priorDistance": 1121.72802734375,
+      "directSupport": 0.18524658101947783
+    },
+    {
+      "id": 16,
+      "name": "distant eastern skyline",
+      "distance": 1600.0,
+      "bounds": [
+        776,
+        330,
+        953,
+        365
+      ],
+      "pixels": 3435,
+      "centerX": 864.5,
+      "priorDistance": 1600.0,
+      "directSupport": 0.01689291101055807
+    },
+    {
+      "id": 17,
+      "name": "Oriental Pearl",
+      "distance": 812.0978292806847,
+      "bounds": [
+        270,
+        34,
+        317,
+        324
+      ],
+      "pixels": 5729,
+      "centerX": 293.5,
+      "priorDistance": 817.4178452208454,
+      "directSupport": 0.7442713107241063
+    },
+    {
+      "id": 18,
+      "name": "Convention Center",
+      "distance": 515.4640609477053,
+      "bounds": [
+        237,
+        315,
+        403,
+        365
+      ],
+      "pixels": 6983,
+      "centerX": 320.0,
+      "priorDistance": 550.0,
+      "directSupport": 0.5524205098825551
+    },
+    {
+      "id": 19,
+      "name": "Museum of Art and surrounding waterfront",
+      "distance": 520.8757384399772,
+      "bounds": [
+        421,
+        300,
+        555,
+        365
+      ],
+      "pixels": 5931,
+      "centerX": 488.0,
+      "priorDistance": 550.0,
+      "directSupport": 0.3201487491548343
+    },
+    {
+      "id": 20,
+      "name": "right waterfront mall",
+      "distance": 757.4559478084695,
+      "bounds": [
+        557,
+        305,
+        671,
+        365
+      ],
+      "pixels": 4228,
+      "centerX": 614.0,
+      "priorDistance": 730.0,
+      "directSupport": 0.18779564806054871
+    },
+    {
+      "id": 21,
+      "name": "shore trees and quay",
+      "distance": 524.1115032497635,
+      "bounds": [
+        80,
+        365,
+        953,
+        375
+      ],
+      "pixels": 8724,
+      "centerX": 516.5,
+      "priorDistance": 570.0,
+      "directSupport": 0.22324194103475967
+    }
+  ],
+  "source": "2026 April and July calibrated photographic stereo; remaining samples are regularized map/region estimates."
+}

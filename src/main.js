@@ -29,6 +29,7 @@ const low=quality==='low';
 const night=params.get('weather')==='night';
 const detailedStreet=params.get('streetscape')!=='off';
 const photoSkyline=params.get('skylineCapture')==='1';
+const stereoSkyline=photoSkyline&&params.get('skylineStereo')==='1';
 const capturedFacade=night&&params.get('capturedFacade')==='1';
 const denseCapture=capturedFacade&&params.get('captureDense')==='1';
 const plaza=params.get('plaza')==='1';
@@ -128,7 +129,7 @@ if(!night&&params.get('facades')!=='off'){
  facadeMaps={telegraphNight,bankNight};
 }
 const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade,photoSkyline);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null,skylineStats=null;
-if(photoSkyline){const {buildSkylineProxy,buildLayeredSkyline}=await import('./skylineProxy.js');skylineStats=await (!night&&params.get('skylineWarp')==='1'?buildSkylineProxy(scene):buildLayeredSkyline(scene,night));}
+if(photoSkyline){const {buildSkylineProxy,buildLayeredSkyline,buildStereoSkyline}=await import('./skylineProxy.js');skylineStats=await (!night&&params.get('skylineWarp')==='1'?buildSkylineProxy(scene):!night&&stereoSkyline&&params.get('skylineStereoRaw')==='1'?buildStereoSkyline(scene):buildLayeredSkyline(scene,night,stereoSkyline&&!night));}
 if(capturedFacade){const {buildCapturedFacade}=await import('./capturedFacade.js');capturedStats=await buildCapturedFacade(scene,{showPoints:params.get('capturePoints')==='1',raw:params.get('captureRaw')==='1',dense:denseCapture});}
 await buildStreet(scene,night,terraceStats);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off',!night&&params.get('photoCrowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
@@ -137,7 +138,8 @@ if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode 
 const weatherButton=document.querySelector('#weather');weatherButton.textContent=night?'Switch to daytime':'Switch to night';weatherButton.onclick=()=>{const next=new URLSearchParams(location.search);if(night)next.delete('weather');else{next.set('weather','night');next.delete('photo')}location.search=next.toString();};
 const daylightButton=document.querySelector('#daylight');
 daylightButton.disabled=night;daylightButton.textContent=sunny?'Overcast daylight':'Sunny daylight';
-const skylineButton=document.querySelector('#skyline-capture');skylineButton.textContent=photoSkyline?'Original modeled skyline':'Photographic skyline study';skylineButton.onclick=()=>{const next=new URLSearchParams(location.search);if(photoSkyline)next.delete('skylineCapture');else{next.set('skylineCapture','1');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
+const stereoButton=document.querySelector('#skyline-stereo');stereoButton.textContent=stereoSkyline?'Exit stereo skyline study':'Stereo skyline study';stereoButton.onclick=()=>{const next=new URLSearchParams(location.search);if(stereoSkyline){next.delete('skylineStereo');next.delete('skylineStereoRaw');}else{next.set('skylineCapture','1');next.set('skylineStereo','1');next.delete('weather');next.delete('skylineWarp');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
+const skylineButton=document.querySelector('#skyline-capture');skylineButton.textContent=photoSkyline?'Original modeled skyline':'Photographic skyline study';skylineButton.onclick=()=>{const next=new URLSearchParams(location.search);if(photoSkyline){next.delete('skylineCapture');next.delete('skylineStereo');next.delete('skylineStereoRaw');}else{next.set('skylineCapture','1');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
 const neuralReliefButton=document.querySelector('#neural-relief');neuralReliefButton.textContent=params.get('neuralRelief')==='1'?'Original facade relief':'Neural facade relief';neuralReliefButton.onclick=()=>{const next=new URLSearchParams(location.search);if(params.get('neuralRelief')==='1')next.delete('neuralRelief');else{next.set('neuralRelief','1');next.set('plaza','1');next.delete('weather');}location.search=next.toString();};
 document.querySelector('#neural-row').onclick=()=>{location.search='?neuralStudy=1'};
 document.querySelector('#panorama-study').onclick=()=>{location.search='?panoramaStudy=1'};

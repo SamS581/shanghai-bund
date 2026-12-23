@@ -1,0 +1,32 @@
+import {chromium} from '@playwright/test';
+import {pathToFileURL} from 'node:url';
+import path from 'node:path';
+import {mkdir} from 'node:fs/promises';
+const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+try{
+ const p=await browser.newPage({viewport:{width:1200,height:800}}),errors=[],external=[];
+ p.on('pageerror',e=>{errors.push(e.message);console.error(e.message)});p.on('console',m=>{if(m.type()==='error')errors.push(m.text())});p.on('request',r=>{if(/^https?:/.test(r.url()))external.push(r.url())});
+ const url=pathToFileURL(path.resolve('dist/shanghai-bund-portable.html')).href;
+ await mkdir('test-results',{recursive:true});
+ for(const mode of ['layered','raw']){
+  await p.goto(url+'?capture=1&crowd=off'+'&skylineCapture=1&skylineStereo=1'+(mode==='raw'?'&skylineStereoRaw=1':''));
+  await p.waitForFunction(()=>window.__bund&&document.querySelector('#status').textContent.includes('Walkable'),undefined,{timeout:120000});
+  const stats=await p.evaluate(()=>window.__bund.skylineStats());
+  if(mode==='layered'&&(!stats?.stereo||stats.stereoDirectSupport<.3)||mode==='raw'&&(!stats||stats.mode!=='stereo-surface'||stats.triangles<20000))throw Error(JSON.stringify(stats));
+  for(const [name,z] of [['capture',-144],['translation',-114]]){
+   await p.evaluate(({z})=>{
+    const s=window.__bund,c=s.camera;
+    // All positions inside default river-side band. Use fixed skyline aim
+    // toward the actual tower cluster, allowing source parallax to change.
+    const x=4;c.position.set(x,1.68,z);
+    c.rotation.y=Math.atan2(c.position.x-1050,c.position.z-50);c.rotation.x=.17;c.fov=57;c.updateProjectionMatrix();
+    document.body.classList.add('reference');s.step();
+   },{z});
+   await p.screenshot({path:'test-results/stereo-'+mode+'-'+name+'.png'});
+   
+  }
+  console.log(mode,stats);
+ }
+ if(errors.length||external.length)throw Error(JSON.stringify({errors,external}));
+ console.log('Two translated views in both modes rendered offline; no WebGL errors.');
+}finally{await browser.close()}

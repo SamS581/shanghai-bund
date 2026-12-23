@@ -131,3 +131,18 @@ npm run portable
 CHROMIUM_PATH=/path/to/chromium node scripts/verify_neural_row.mjs
 CHROMIUM_PATH=/path/to/chromium node scripts/verify_neural_fronts.mjs
 ```
+
+## v0.36 calibrated stereo across the Huangpu
+A trial of learned multi-view depth for the distant skyline produced inconsistent metric depth at the landmark anchors, so it is not deployed. We instead estimate pinhole camera poses from geographically anchored landmarks and 107 mutually matched features from two photographs (April and July 2026). The 91.4 m fitted baseline is approximate. A held-back subset of 27 match entries gives median Sampson residual 0.063 px, p90 0.202 px, compared with initial 4.384 px median (some SIFT locations have multiple orientations; this is not independent ground-truth validation). 101 inverse-depth planes from 450 to 1950 m and normalized local patch comparison provide 63.9% heuristic support. Of 107 same-pair triangulated points, 83 pass the dense support threshold; median depth consistency 2.67 m. This is internal consistency only; camera calibration and true dimensions still require independent validation. Geographic consistency and local filtering reduce directly accepted dense support to 33.6%; remaining regions use nearby consensus or map fallback. Stereo-informed stable layer distances are shipped as an option, with optional raw per-pixel calibrated mesh for near-source examination. This is not a complete volumetric model; the two dates, repetitive windows and occlusions generate bad matches.
+ 
+To reproduce from repo root (Python + OpenCV, NumPy, SciPy, Pillow), download the two exact originals in ASSETS.md to `stereo-input/dvtor-2026/day.jpg` and `stereo-input/skyline-multiview/july1.jpg`, then:
+```sh
+python scripts/match_skyline_2026.py
+python scripts/calibrate_skyline_views.py
+python scripts/refine_skyline_stereo.py
+python scripts/dense_skyline_stereo.py
+python scripts/pack_skyline_stereo.py
+npm run portable
+CHROMIUM_PATH=/path/to/chromium node scripts/verify_stereo_skyline.mjs
+```
+The original numerical fit outputs are archived in `data/reconstruction/stereo/`. Feature ordering may vary by OpenCV version. The July view is now a training input, not an independent reference benchmark. A third independently located, calibrated photo and sufficiently dense lateral coverage remain important next steps.

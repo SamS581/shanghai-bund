@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {assetUrl} from './assets.js';
 import meta from '../data/reconstruction/pudong-proxy.json' with {type:'json'};
+import stereoMeta from '../data/reconstruction/pudong-stereo-proxy.json' with {type:'json'};
 import nightMeta from '../data/reconstruction/pudong-night-proxy.json' with {type:'json'};
 // The captured rays use geographic planar distances and a ground-aligned
 // vertical scale. This is a photographic proxy, not measured volumetric data.
@@ -44,8 +45,8 @@ export async function buildSkylineProxy(scene){
  return {vertices:positions.length/3,triangles:indices.length/3,clipped,proxySupport:meta.proxy_depth_support_fraction};
 }
 
-export async function buildLayeredSkyline(scene,night=false){
- const m=night?nightMeta:meta;
+export async function buildLayeredSkyline(scene,night=false,stereo=false){
+ const m=night?nightMeta:stereo?{...meta,layers:stereoMeta.layers}:meta;
  const [photo,labels]=await Promise.all((night?['pudong-night-photo.webp','pudong-night-labels.webp']:['pudong-proxy-photo.webp','pudong-proxy-labels.webp']).map(f=>new THREE.TextureLoader().loadAsync(assetUrl('panorama/'+f))));
  photo.colorSpace=THREE.SRGBColorSpace;photo.anisotropy=8;
  labels.minFilter=labels.magFilter=THREE.NearestFilter;labels.generateMipmaps=false;
@@ -84,5 +85,40 @@ export async function buildLayeredSkyline(scene,night=false){
   }
  }
  update({position:{x:m.anchor[0],z:m.anchor[1]}});
- return {mode:'layered',layers:m.layers.length,triangles:m.layers.length*2,proxySupport:m.proxy_depth_support_fraction??null,night,update,parallaxWeight:()=>weight};
+ return {mode:'layered',layers:m.layers.length,triangles:m.layers.length*2,proxySupport:m.proxy_depth_support_fraction??null,stereo,stereoDirectSupport:stereo?stereoMeta.directSupport:null,night,update,parallaxWeight:()=>weight};
+}
+
+// True calibrated source rays with stereo-supported planar-depth estimates,
+// plus explicitly tagged geographic fallback samples for ambiguous matches.
+export async function buildStereoSkyline(scene){
+ const m=stereoMeta;
+ const [photo,depth]=await Promise.all(['pudong-proxy-photo.webp','pudong-stereo-depth.webp'].map(f=>new THREE.TextureLoader().loadAsync(assetUrl('panorama/'+f))));
+ photo.colorSpace=THREE.SRGBColorSpace;photo.anisotropy=8;
+ const c=document.createElement('canvas');c.width=m.width;c.height=m.height;
+ const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(depth.image,0,0);
+ const data=ctx.getImageData(0,0,c.width,c.height).data;
+ const W=480,H=214,position=[],uv=[],indices=[],ds=[],mask=[];
+ const K=m.K1,R=m.E1,C=m.C1;
+ for(let j=0;j<=H;j++)for(let i=0;i<=W;i++){
+  const u=i/W,v=j/H,x=Math.min(m.width-1,Math.floor(u*m.width)),y=Math.min(m.height-1,Math.floor(v*m.height));
+  const k=(y*m.width+x)*4,d=(data[k]*256+data[k+1])/65535*m.depthMax;
+  const a=(u*m.width-K[0][2])/K[0][0],b=(v*m.height-K[1][2])/K[1][1];
+  const dx=R[0][0]*a+R[1][0]*b+R[2][0],dy=R[0][1]*a+R[1][1]*b+R[2][1],dz=R[0][2]*a+R[1][2]*b+R[2][2];
+  const scale=d/Math.hypot(dx,dz);
+  position.push(C[0]+dx*scale,C[1]+dy*scale,C[2]+dz*scale);
+  uv.push(u,1-v);ds.push(d);mask.push(data[k+2]>0);
+ }
+ let clipped=0;
+ function tri(a,b,c){
+  if(!mask[a]&&!mask[b]&&!mask[c])return;
+  const dd=[ds[a],ds[b],ds[c]];
+  if(Math.max(...dd)/Math.max(1,Math.min(...dd))>1.34){clipped++;return;}
+  indices.push(a,b,c);
+ }
+ for(let j=0;j<H;j++)for(let i=0;i<W;i++){const a=j*(W+1)+i,b=a+1,c=a+W+1,d=c+1;tri(a,c,b);tri(b,c,d);}
+ const g=new THREE.BufferGeometry();
+ g.setAttribute('position',new THREE.Float32BufferAttribute(position,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(indices);g.computeBoundingSphere();
+ const mat=new THREE.MeshBasicMaterial({map:photo,alphaTest:.08,side:THREE.DoubleSide,toneMapped:false});
+ const mesh=new THREE.Mesh(g,mat);mesh.name='Pudong: calibrated stereo depth surface';scene.add(mesh);
+ return {mode:'stereo-surface',vertices:position.length/3,triangles:indices.length/3,clipped,directSupport:m.directSupport,baseline:m.baseline,heldoutMedianPx:m.heldout_median_px};
 }
