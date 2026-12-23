@@ -416,3 +416,20 @@ crowd, near rails, foliage or full route. A separate ground plane
 photometric sweep found only about 5.2% pairwise support under its strict
 agreement threshold, so the estimated ground was not promoted to a
 measured dense pavement reconstruction.
+
+### Checkpoint 90 — owner skyline dense depth on physical city geometry
+Five December 2025 owner-authorized photographs from positions spanning
+429 m now support 51,077 cross-checked static skyline pixels. The median
+held-out whole-track reprojection disagreement improved from 2.10 to
+0.86 pixels at 800-pixel calibration width. Dense points are typically
+6.6–7.8 m from mapped building outline edges; map and reconstruction
+disagreement is not a surveyed error. The new optional 2025 multi-view
+skyline mode applies three nearest source photographs to actual
+mapped building surfaces only where source-facing normals and measured
+or bounded-interpolated depth agree. The 112 affected meshes preserve
+modeled depth and unobserved geometry rather than flattening the
+skyline. The current result is still patchy because the proxy shapes
+have insufficient accuracy and coverage. All seven offline browser
+views passed; the diagnostic exposes projection support on actual
+mesh fragments. Only masked static architectural crops are committed,
+not source photos or personal metadata.
