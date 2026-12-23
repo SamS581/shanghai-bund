@@ -1,0 +1,19 @@
+import {chromium} from '@playwright/test';
+import {pathToFileURL} from 'node:url';
+import path from 'node:path';import {mkdir} from 'node:fs/promises';
+const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+try{
+ const p=await browser.newPage({viewport:{width:1200,height:800}}),errors=[],ext=[];
+ p.on('pageerror',e=>{errors.push(e.message);console.error(e.message)});p.on('request',r=>{if(/^https?:/.test(r.url()))ext.push(r.url())});
+ await mkdir('test-results',{recursive:true});const url=pathToFileURL(path.resolve('dist/shanghai-bund-portable.html')).href;
+ for(const mode of ['off','on']){
+  await p.goto(url+'?capture=1&northDeck=1&crowd=off&freeCapture=1&northernLandmarks='+mode);
+  await p.waitForFunction(()=>window.__bund?.northernStats&&document.querySelector('#status').textContent.includes('Walkable'),undefined,{timeout:180000});
+  const b=await p.evaluate(()=>window.__bund.northernStats());console.log(mode,b);if(b.enabled!==(mode==='on')||b.textured!==(mode==='on'))throw Error(JSON.stringify(b));
+  for(const [name,x,z,tx,tz,y] of [['jardine',5,-294,-54,-292,15],['yangtze',6,-253,-60,-254,15],['both',12,-280,-55,-273,14]]){
+   await p.evaluate(({x,z,tx,tz,y})=>{const s=window.__bund,c=s.camera;c.position.set(x,1.68,z);c.up.set(0,1,0);c.lookAt(tx,y,tz);c.fov=62;c.updateProjectionMatrix();document.body.classList.add('reference');s.step()},{x,z,tx,tz,y});
+   await p.screenshot({path:'test-results/northern-'+name+'-'+mode+'.png',timeout:120000});
+  }
+ }
+ if(errors.length||ext.length)throw Error(JSON.stringify({errors,ext}));console.log('Six northern landmark offline comparisons passed.');
+}finally{await browser.close()}

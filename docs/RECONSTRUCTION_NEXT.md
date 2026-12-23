@@ -247,3 +247,6 @@ Run `scripts/extract_deck_material.py PANORAMA` with the 2018 CC0 panorama. Grou
 
 ## v0.53 — recognizable river life
 Run scripts/extract_boat_hull.py PHOTO public/models/captain8-night-hull.webp using the 2019 licensed broadside. Mask the original buildings/water and retain only the illuminated ship. The 66 m body, three decks, three masts, rigging, windows and separate 30 m red ferry are authored 3D geometry, not vessel scans. The moving surfaces interact with the existing animated reflective water and generated wake; both use batched rigid geometry. Use realVessels=off to compare old generic vessels. See scripts/verify_vessels.mjs.
+
+## v0.54 — northern buildings match their individual facades
+Run scripts/extract_northern_fronts.py SOURCES public/facades with the two CC0 source photos. Their 47.16 m and 18.54 m OSM frontages are individually textured and modeled in the mapped scene. Roof masses, cornices, balcony and column projections follow the source photographs. The actual northern plaza deck now has a recognizable historic building backdrop. Six offline comparisons via scripts/verify_northern_landmarks.mjs. Next: use newly located licensed night photographs to preserve the real architectural illumination rather than uniform glowing windows.

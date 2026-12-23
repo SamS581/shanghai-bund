@@ -189,3 +189,6 @@ The mapped north plaza replaces speculative trees and repeated hedge strips with
 
 ## Checkpoint 0.53 — recognizable moving Huangpu vessels
 The generic cruise boats are replaced by a photo-informed 66 m Chuan Zhang 8 sightseeing ship (three decks and three masts) and an independently modeled red Shanghai passenger ferry. At night, a masked licensed photograph provides the actual historic illuminated broadside; the vessel remains a moving 3D model with modeled rigs, windows and wake. Daylight appearance and unseen sides are estimates. The ferry's approximately 30 m length is an illustrative estimate. Rigid geometry is batched by material for playback. Both boats follow illustrative paths, not actual live traffic.
+
+## Checkpoint 0.54 — individually modeled northern historic facades
+The former Jardine Matheson Building (No. 27) and Yangtze Insurance Building (No. 26) now have their own CC0 2025 perspective-corrected photo fronts and modeled cornices, pilasters, upper terraces and roof pavilions. The No. 27 visible corner uses a separate source panel. The width is mapped; the roof heights and unseen walls are estimates. Narrow foreground obstructions in the source were masked or filled from repeated source-photo architectural bays. Choose North plaza deck and turn west to inspect both new landmarks. Six before/after offline render checks passed.
