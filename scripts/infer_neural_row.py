@@ -12,7 +12,7 @@ from safetensors.torch import load_file
 from omegaconf import OmegaConf
 from depth_anything_3.cfg import create_object
 from depth_anything_3.utils.io.input_processor import InputProcessor
-parser=argparse.ArgumentParser();parser.add_argument('model_dir',type=Path);parser.add_argument('source_dir',type=Path);parser.add_argument('output',type=Path);parser.add_argument('--set',choices=['central','telegraph'],default='central');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('model_dir',type=Path);parser.add_argument('source_dir',type=Path);parser.add_argument('output',type=Path);parser.add_argument('--set',choices=['central','telegraph','walk'],default='central');args=parser.parse_args()
 torch.set_num_threads(5);torch.manual_seed(0)
 cfg=json.loads((args.model_dir/'config.json').read_text())['config']
 net=create_object(OmegaConf.create(cfg)).eval()
@@ -24,16 +24,16 @@ print('Missing weights',missing,'Unexpected weights',unexpected)
 # from this Small checkpoint. The learned main-depth and camera-decoder
 # weights must all match exactly; the ray-pose branch is not used.
 if unexpected or any('head.scratch.output_conv2_aux' not in k for k in missing):raise RuntimeError('Unmatched required weights')
-names=['bund2025.jpg','taiwan.jpg','daily-news.jpg','chartered.jpg','palace.jpg'] if args.set=='central' else [f'{i:02}.jpg' for i in range(1,5)]
+names=['bund2025.jpg','taiwan.jpg','daily-news.jpg','chartered.jpg','palace.jpg'] if args.set=='central' else [f'{i:03}.jpg' for i in [25,29,33,37,41,45,49,53,57]] if args.set=='walk' else [f'{i:02}.jpg' for i in range(1,5)]
 paths=[str((args.source_dir/n).resolve()) for n in names];imgs=[ImageOps.exif_transpose(Image.open(p)).convert('RGB') for p in paths];boxes=[]
-if args.set=='central':
+if args.set in ['central','walk']:
  padded=[]
  for a in imgs:
   orig=a.size;a.thumbnail((504,504),Image.Resampling.LANCZOS);w,h=a.size;x0,y0=(504-w)//2,(504-h)//2
   pix=np.pad(np.asarray(a),((y0,504-h-y0),(x0,504-w-x0),(0,0)),mode='edge')
   padded.append(Image.fromarray(pix));boxes.append([x0,y0,w,h,*orig])
  imgs=padded
-batch,_,_=InputProcessor()(imgs,None,None,process_res=504 if args.set=='central' else 392,process_res_method='upper_bound_resize')
+batch,_,_=InputProcessor()(imgs,None,None,process_res=504 if args.set in ['central','walk'] else 392,process_res_method='upper_bound_resize')
 t=time.time()
 with torch.inference_mode():raw=net(batch[None].float(),ref_view_strategy='first',use_ray_pose=False)
 print('Inference seconds:',time.time()-t,'tensor shapes:',{k:list(v.shape) for k,v in raw.items() if isinstance(v,torch.Tensor)})

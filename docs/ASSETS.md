@@ -158,3 +158,7 @@ The previously documented Radosław Botev / Nomos Foundation July source under C
 - `pudong-july-photo.webp`: SHA256 `6f1fde91af9537d59044232ae23d69a0760c35e840abed1b2c0077eeb876c1fc`
 - `pudong-july-depth.webp`: SHA256 `00350c50a993d0ea40df22b4a78d66e474c0e1290527ce65579272bee7a991a4`
 - `pudong-july-sky.webp`: SHA256 `9c203e50e66856cd1c7769a4719ad166fcd3dcaf22b78b699df2223b0c5f28e7`
+
+### v0.38 Customs House video-derived portico
+- LOVE SHANGHAI, [Shanghai March 2026 – Magical City Spring Walk | 4K HDR](https://www.youtube.com/watch?v=zBaL5GRhd0U), March 22 2026; original video metadata confirmed Creative Commons Attribution license (reuse allowed) on December 23 2026, and the [Wikimedia Commons copy](https://commons.wikimedia.org/wiki/File:Shanghai_March_2026_%E2%80%93_Magical_City_Spring_Walk_-_4K_HDR.webm) lists [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Crops from frames around approximately 1:01–1:07, resampled and perspective-rectified to isolate architecture and pavement, excluding visible passersby and source watermark. The original video is not shipped.
+- Source derivatives `customs-gate-left.webp`, `customs-gate-center.webp`, `customs-gate-right.webp`, `customs-column-stone.webp`, and `customs-sidewalk.webp` retain the CC BY 4.0 attribution. Portico shapes are authored estimates.

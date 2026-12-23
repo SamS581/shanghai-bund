@@ -94,6 +94,48 @@ function capDome(g,x,y,z,r){
  const cap=new THREE.Mesh(new THREE.SphereGeometry(r,32,12,0,Math.PI*2,0,Math.PI/2),roofSlate);cap.scale.y=.34;cap.position.set(x,y+.9,z);g.add(cap);
  cylinder(g,x,y+.9+r*.34+.12,z,.12,.14,.45,hand,12);
 }
+
+function addCustomsPortico(g,w,maps){
+ // Video-derived visible textures; the dimensions and coffered structure
+ // remain an architectural estimate until the multi-view scale is aligned.
+ const stoneMap=maps.column.clone();stoneMap.wrapS=THREE.RepeatWrapping;stoneMap.repeat.set(4,1);stoneMap.needsUpdate=true;
+ const stoneMat=new THREE.MeshStandardMaterial({map:stoneMap,color:0xb6ac9c,roughness:.87});
+ const ceilingMat=new THREE.MeshStandardMaterial({color:0x776e63,roughness:.92});
+ const ceilingBeam=new THREE.MeshStandardMaterial({color:0x8e8375,roughness:.9});
+ const metalMat=new THREE.MeshStandardMaterial({color:0x232423,roughness:.63,metalness:.55});
+ const entranceHeight=7.15,entryWidth=11.2;
+ for(let i=0;i<4;i++){
+  const z=(i-1.5)*3.25,gc=new THREE.CylinderGeometry(.53,.59,8.35,112,1);
+  const p=gc.attributes.position;
+  for(let j=0;j<p.count;j++){
+   const x=p.getX(j),zz=p.getZ(j),r=Math.hypot(x,zz);if(r<.01)continue;
+   const a=Math.atan2(zz,x),f=1-.042*(.5+.5*Math.cos(20*a));p.setX(j,x*f);p.setZ(j,zz*f);
+  }
+  gc.computeVertexNormals();
+  const c=new THREE.Mesh(gc,stoneMat);c.position.set(1.68,4.175,z);c.castShadow=true;c.receiveShadow=true;g.add(c);
+  cylinder(g,1.68,8.38,z,.77,.63,.24,stoneMat,32);box(g,1.68,8.53,z,1.57,.2,1.57,stoneMat);
+ }
+ for(let i=0;i<3;i++){
+  const z=(i-1)*3.25;
+  const material=new THREE.MeshStandardMaterial({map:maps.gates[i],roughness:.83});material.userData.fixedPhoto=true;
+  const panel=new THREE.Mesh(new THREE.PlaneGeometry(2.35,entranceHeight),material);panel.rotation.y=Math.PI/2;panel.position.set(.48,entranceHeight/2,z);g.add(panel);panel.receiveShadow=true;
+  // Gate frame and the raised metal edges provide depth at close distance;
+  // inscriptions and fine lattice detail stay in the actual photograph.
+  for(const dz of [-1.15,1.15])box(g,.55,1.83,z+dz,.11,3.66,.075,metalMat);
+  for(const y of [.07,1.84,3.64])box(g,.55,y,z,.12,.075,2.35,metalMat);
+ }
+ // Subdivide the actual recessed portico's ceiling, with a modest depth.
+ box(g,1.05,8.7,0,2.5,.3,entryWidth,ceilingMat);
+ for(let i=-4;i<=4;i++)box(g,1.05,8.45,i*1.28,2.45,.18,.14,ceilingBeam);
+ for(const x of [.27,1.08,1.89])box(g,x,8.45,0,.13,.18,entryWidth,ceilingBeam);
+ for(const z of [-3.25,0,3.25]){
+  cylinder(g,1.0,8.25,z,.045,.045,.3,metalMat,12);
+  const lamp=new THREE.Mesh(new THREE.SphereGeometry(.20,16,12),cream);lamp.scale.y=.48;lamp.position.set(1,8.04,z);g.add(lamp);
+ }
+ const pavement=maps.paving.clone();pavement.wrapS=pavement.wrapT=THREE.RepeatWrapping;pavement.repeat.set(8,3);pavement.needsUpdate=true;
+ const slab=new THREE.Mesh(new THREE.PlaneGeometry(entryWidth+4,7.4),new THREE.MeshStandardMaterial({map:pavement,roughness:.93}));slab.rotation.set(-Math.PI/2,0,Math.PI/2);slab.position.set(4.25,.025,0);slab.receiveShadow=true;g.add(slab);
+}
+
 function addExtendedLandmark(scene,b,night,facadeMaps){
  const e=frontEdge(b.ring);if(!e)return;
  const g=new THREE.Group();scene.add(g);g.position.set(e.x,0,e.z);g.rotation.y=e.angle;
@@ -175,11 +217,20 @@ export function addLandmark(scene,b,stone,night=false,facadeMaps=null){
   }
   if(!photo&&(!hsbc||i<5||i>11))box(g,.37,(height+base)/2,-w/2+i*spacing,.47,height-base-.6,.42,trim);
  }
- cornice(g,base-1,w);cornice(g,height-2.5,w);cornice(g,height,w);
- box(g,.35,1.1,0,.7,2.2,w,trim);
+ const portico=customs&&facadeMaps?.customsPortico;
+ if(!portico){cornice(g,base-1,w);box(g,.35,1.1,0,.7,2.2,w,trim);}
+ else{
+  // The original full-width base obstructs the actual Custom House gates.
+  const side=(w-12)/2;
+  for(const z of [-(6+side/2),6+side/2]){
+   box(g,.24,.33,z,.48,.66,side,new THREE.MeshStandardMaterial({color:0x8b8174,roughness:.94}));
+  }
+ }
+ cornice(g,height-2.5,w);cornice(g,height,w);
  if(customs){
-   for(let i=0;i<4;i++)column(g,(i-1.5)*3.25,1,8,0.66,1.7);
-   box(g,1.1,9.5,0,3.1,.8,13.5,trim);box(g,.39,3.7,0,.11,5,4.3,recess);
+   if(portico)addCustomsPortico(g,w,facadeMaps.customsPortico);
+   else {for(let i=0;i<4;i++)column(g,(i-1.5)*3.25,1,8,0.66,1.7);
+    box(g,1.1,9.5,0,3.1,.8,13.5,trim);box(g,.39,3.7,0,.11,5,4.3,recess);}
    // 79.2 m total architectural height, 5.4 m clock face.
    box(g,-9,35,0,19,10,22,darkStone);
    clockTower(g,-9,40,0);

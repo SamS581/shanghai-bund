@@ -156,3 +156,18 @@ python scripts/prepare_july_skyline.py
 npm run portable
 CHROMIUM_PATH=/path/to/chromium node scripts/verify_july_skyline.mjs
 ```
+
+## v0.38 March 2026 video input and entrance detail
+A licensed continuous video source from LOVE SHANGHAI shows the street-side Customs House entrance and nearby sidewalk, providing multiple real viewpoints rather than one distant facade photograph. This checkpoint rectifies unobstructed video samples of the three gate bays, column stone and nearby paving. The actual inscriptions remain photographic; tall fluted columns, gate frames and ceiling coffers have approximate geometry. Local walkable sidewalk boundaries are derived from the mapped frontage and road edges but are not surveyed access routes. 
+   
+For texture reproduction from the source's Wikimedia WebM, the initial 170 MB range contains the relevant segment. Copy the segment starting near 60 seconds (preceding keyframe is around 58 s) and sample at 2 fps:
+```sh
+ffmpeg -ss 60 -i first-170mb.webm -t 30 -an -c:v copy segment-60.webm
+ffmpeg -i segment-60.webm -an -vf "fps=2,scale=1280:-1" -q:v 3 frames/%03d.jpg
+python scripts/prepare_customs_portico.py frames
+npm run portable
+CHROMIUM_PATH=/path/to/chromium node scripts/verify_customs_portico.mjs
+```
+The sequential COLMAP study registered 28 of 28 selected frames with 9,449 points, 39,951 observations, and mean reprojection error 0.479 px (training reconstruction, not independent positional accuracy). A robust approximate sidewalk ground fit has 284/478 candidates within 0.035 raw SfM units, with a metric scale estimated by assuming a 1.68 m camera height; the estimated endpoint separation is 26.4 m. The archived sparse PLY and camera manifest document the actual recovered geometry. A nine-frame DA3 Small depth trial was also run; camera holdout discrepancy was several metres, and same-source point depth comparisons were weak, so that learned geometry is **not** used for the portico. Next: calibrated multi-view plane sweep with moving-person and overlay exclusion.
+   
+Reproduce the sparse fit by copying odd frames 009..063 into a dedicated image directory and running `python scripts/sfm_walk_video.py frames-selected sfm-output` with PyCOLMAP. The manifest records the largest resulting model; its raw PLY has arbitrary coordinate scale. The optional `python scripts/infer_neural_row.py MODEL_DIR frames da3-walk-2026.npz --set walk` and `align_walk_video.py sfm-output sfm-output/sparse/2 da3-walk-2026.npz` compares a DA3 depth run of the listed frames to the camera solution. The archived results retain the numerical ground alignment and neural consistency metrics.
