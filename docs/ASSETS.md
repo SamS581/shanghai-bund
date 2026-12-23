@@ -261,3 +261,13 @@ Wikimedia user [钉钉](https://commons.wikimedia.org/wiki/User:%E9%92%89%E9%92%
 
 ### Night facade panorama (2019)
 David Zhang, [Bund, Shanghai night panorama](https://commons.wikimedia.org/wiki/File:Bund,_Shanghai_night_panorama.jpg), photographed 2 May 2019, CC BY-SA 2.0 (Wikimedia review confirmed April 2024). The original downloaded file is 44,421 × 6,636 px with SHA1 `e77a1f394d07b647ee1a668d7940991440def249`. Derived `facades/{communications,russo,palace}-panorama-night.webp` maps contain cropped, traced, masked and resampled visible illumination plus color-scaled lower wall estimates from the previously attributed CC BY-SA/CC0 daytime facade maps. Derivatives distributed CC BY-SA 4.0. Reproduce with `scripts/make_panorama_night_fronts.py`.
+
+### Additional public KartaView street imagery (2017)
+[Public sequence 2924414](https://api.kartaview.org/2.0/photo/?sequenceId=2924414&page=1&itemsPerPage=150),
+captured 20 July 2017. The 22 processed, privacy-blurred photos at indices
+37–58 are listed in `data/reconstruction/kartaview-waterfront-sources.json`
+with source IDs, URLs, location and SHA-256 hashes. © Grab and KartaView
+Contributors, CC BY-SA 4.0, see [KartaView terms, section 4](https://kartaview.org/terms).
+Reproducible input retrieval: `scripts/fetch_kartaview_waterfront.py`.
+The images are road-side views looking towards the lower waterfront, not
+pedestrian-level captures from the upper promenade. Originals are not included.

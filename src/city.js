@@ -93,7 +93,7 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileCo
     // Retain its source footprint in the database; omit above-grade mass until its elevation is resolved.
     if(b.id==='160033736'||b.id==='178407326')continue;
     if(b.id===signalTowerId&&facadeMaps?.signalTower){queue(makeSignalTower(b,facadeMaps.signalTower,night));continue;}
-    if(['178407323','178407328','178407330','178407333'].includes(b.id)){const roofPart=polygonMesh(b.ring,5.5,historic,roof);roofPart.position.y=40;queue(roofPart);continue;}
+    if(['178407323','178407328','178407330','178407333'].includes(b.id)){if(facadeMaps?.dayLandmark2022||facadeMaps?.iconicNight?.['customs-night-body'])continue;const roofPart=polygonMesh(b.ring,5.5,historic,roof);roofPart.position.y=40;queue(roofPart);continue;}
     const h=landmarkBodyHeights[b.id]??resolvedHeight(b).height;
     const captured=capturedFacade&&b.id==='178408810';
     // Recess the authored front proxy only in experimental capture mode so the

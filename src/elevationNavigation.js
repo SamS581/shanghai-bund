@@ -1,8 +1,9 @@
 import {plazaContains} from './geography.js';
 import {bounds} from './navigation.js';
 import {planterBounds} from './planterLayout.js';
-import {accessPath,gateAt,waterfrontFraction,waterfrontHeight,stairGates} from './waterfrontElevation.js';
+import {accessPath,gateAt,waterfrontFraction,waterfrontHeight,stairGates,elevationStudy} from './waterfrontElevation.js';
 function allowed(x,z,plants){
+ const fraction=waterfrontFraction(x,z);if(z>=elevationStudy.plateauBegin&&z<=elevationStudy.plateauEnd&&fraction>=.55&&fraction<.76&&!gateAt(z))return false;
  if(accessPath(x,z)){
   const g=gateAt(z),t=waterfrontFraction(x,z);
   // The divider edges are physical; stay in the central stair lane while

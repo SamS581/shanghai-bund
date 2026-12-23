@@ -27,7 +27,7 @@ import * as THREE from 'three';
 import {buildElevationTerrain} from '../src/elevationGeometry.js';
 import {map} from '../src/geography.js';
 const scene=new THREE.Scene(),m=new THREE.MeshBasicMaterial({side:THREE.DoubleSide});
-buildElevationTerrain(scene,m,m,m,map.shoreline);
+const stats=buildElevationTerrain(scene,m,m,m,map.shoreline,null,false,{grass:new THREE.Texture(),leaves:new THREE.Texture()});assert(stats.plantedRanges>0);
 scene.updateMatrixWorld(true);
 const ray=new THREE.Raycaster(),dir=new THREE.Vector3(0,-1,0),p0=new THREE.Vector3();
 let meshSamples=0,maxGroundError=0,edgeSamples=0,maxEdgeError=0;
@@ -61,3 +61,9 @@ for(const g of stairGates)for(const dir of [1,-1]){
 }
 assert(maxStep<=stairRise+.005);
 console.log({crossings,maxStep});
+
+// Non-stair planted slope is not a walkable shortcut.
+let q={x:waterfrontX(.54,-150),z:-150};
+for(let i=0;i<50;i++)q=walkElevationPlaza(q,-Math.PI/2,1,0,.05,true,false);
+assert(q.x<waterfrontX(.55,-150)+.001);
+console.log({plantedRanges:stats.plantedRanges,blocked:true});

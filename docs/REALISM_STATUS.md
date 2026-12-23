@@ -103,3 +103,13 @@ Four full ascents/descents passed the navigation test, and 3,730 non-edge
 ray hits agreed to 0.020 m; the 14 exact stair-edge samples have inherent
 one-riser ambiguity. Browser checks rendered both gates and verified a real
 first-person keypress rose the expected 0.157 m.
+
+### Checkpoint 73 — planted terraces and removal of misleading roof proxies
+The elevation study's central planting band now has 25 textured slope sections
+and modeled foliage with individual leaf cards, with the two stair openings
+kept clear. The non-stair slope is excluded from walkable space; collision and
+both offline stair views and the browser keypress test passed. The 2015 grass
+and leaf textures already in the ledger are reused; this is still authored
+vegetation, not a captured scan. Four arbitrary elevated Customs House roof
+blocks are omitted when the detailed photographed Customs House is loaded,
+rather than placing generic window masses on top of its roof.

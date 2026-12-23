@@ -1,6 +1,6 @@
 import {walkElevationPlaza} from './elevationNavigation.js';
 import {waterfrontHeight,railHeight,elevationStudy,accessPath} from './waterfrontElevation.js';
-import {buildElevationTerrain,raiseProps,loadSeawallMaterials} from './elevationGeometry.js';
+import {buildElevationTerrain,raiseProps,loadSeawallMaterials,loadElevationLandscape} from './elevationGeometry.js';
 import {loadSignalTower} from './gutzlaffTower.js';
 import {assetUrl} from './assets.js';
 import * as THREE from 'three';
@@ -127,7 +127,7 @@ if(detailedStreet&&params.get('westSidewalk')!=='off'){
 strip(map.shoreline,z=>promenade(z).roadWest,z=>promenade(z).roadEast,-.04,road);
 if(!elevationPreview)strip(map.shoreline,z=>promenade(z).roadEast,z=>promenade(z).west,-.025,paving);
 const waterfrontMaterials=photoWaterfront?await loadWaterfrontMaterials(night):null;
-const elevationStats=elevationPreview?buildElevationTerrain(scene,waterfrontMaterials?.tile??paving,paving,landmarkStone,map.shoreline,params.get('wallPhoto')==='off'?null:await loadSeawallMaterials(),night):null;
+const elevationStats=elevationPreview?buildElevationTerrain(scene,waterfrontMaterials?.tile??paving,paving,landmarkStone,map.shoreline,params.get('wallPhoto')==='off'?null:await loadSeawallMaterials(),night,params.get('elevationPlants')==='off'?null:await loadElevationLandscape()):null;
 if(!elevationPreview)strip(map.shoreline,z=>promenade(z).west,(z,w)=>w,0,waterfrontMaterials?.tile??paving);
 // OSM inner rings mark non-walkable islands; surface treatment is illustrative.
 const islandMaterial=paving.clone();islandMaterial.color.setHex(0xa2ada8);
