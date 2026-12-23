@@ -255,7 +255,7 @@ document.querySelector('#owner-skyline').onclick=()=>{location.search=ownerSkyli
 const skylineButton=document.querySelector('#skyline-capture');skylineButton.textContent=photoSkyline?'Original modeled skyline':'Photographic skyline study';skylineButton.onclick=()=>{const next=new URLSearchParams(location.search);if(photoSkyline){next.set('skylineCapture','0');next.delete('skylineJuly');next.delete('skylineStereo');next.delete('skylineStereoRaw');}else{next.set('skylineCapture','1');next.delete('photo');next.delete('capturedFacade');}location.search=next.toString();};
 const neuralReliefButton=document.querySelector('#neural-relief');neuralReliefButton.textContent=params.get('neuralRelief')==='1'?'Original facade relief':'Neural facade relief';neuralReliefButton.onclick=()=>{const next=new URLSearchParams(location.search);if(params.get('neuralRelief')==='1')next.delete('neuralRelief');else{next.set('neuralRelief','1');next.set('plaza','1');next.delete('weather');}location.search=next.toString();};
 document.querySelector('#neural-row').onclick=()=>{location.search='?neuralStudy=1'};
-document.querySelector('#mapillary-corridor').onclick=()=>{location.search='?mapillaryCorridor=1'};
+document.querySelector('#mapillary-corridor').onclick=()=>{location.search='?mapillaryCorridor=1&groundStable=1'+(capture?'&capture=1':'')};
 document.querySelector('#mapillary-study').onclick=()=>{location.search='?mapillaryStudy=1'};
 document.querySelector('#panorama-study').onclick=()=>{location.search='?panoramaStudy=1&panoLayered=1'+(capture?'&capture=1':'')};
 document.querySelector('#track-study').onclick=()=>{location.search='?trackStudy=1'};

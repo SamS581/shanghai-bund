@@ -1,5 +1,15 @@
 # Shanghai Bund — walkable digital twin
 
+## Latest playable modes (checkpoint 92)
+- **Connected raised waterfront:** the existing geographically mapped 490 m route, stairs, terrace, wall and planter studies.
+- **2026 photographic corridor:** five actual 360° pedestrian captures, depth-tested appearance and a shared measured pavement study, bounded to roughly 12 m. Near objects and moving visitors still warp; this is not a complete geometric reconstruction.
+- **2026 multi-view architecture:** independently measured static spherical stereo patches, with unobserved gaps retained.
+- **2025 multi-view skyline:** actual owner-authorized static architectural imagery projected onto depth-compatible physical city meshes.
+- **2025 photo-surface skyline:** five geographically positioned image-conditioned depth surfaces; measured cells plus explicitly inferred fill. The original skyline and map-only modes remain available.
+- Run `npm run build` for the full edit-friendly web build, or `npm run preview:portable` for one offline HTML. The compact artifact uses a 4096-pixel 2018 local panorama; the full build retains the 8192-pixel asset.
+
+**Realism status:** Experimental. Full lifelike appearance from all positions and angles is not achieved. See [REALISM_STATUS.md](docs/REALISM_STATUS.md) for measurement coverage and limitations. Original owner media and complete EXIF are kept private.
+
 ## Objective
 A photorealistic, first-person browser experience along an initial 300–500 m section of the Bund, with recognizable historic facades and geographically accurate views across the Huangpu River to Pudong.
 

@@ -1,0 +1,98 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0",
+  "planeYXZ": [
+    0.04434484031126967,
+    -0.12577555626739195,
+    2.347038131547468
+  ],
+  "boundsXZ": [
+    -2,
+    -12,
+    17.99996566772461,
+    19.999588012695312
+  ],
+  "texelM": 0.032,
+  "dimensions": [
+    625,
+    1000
+  ],
+  "observedAreaM2": 197.262336,
+  "boundedInferredHoleAreaM2": 53.187584,
+  "pairSupportAreaM2": 237.96735999999999,
+  "threeOrMorePairAreaM2": 98.225152,
+  "appearanceHoldoutPixels": 130470,
+  "appearanceHoldoutMedianAbsoluteRGB": 0.02356991171836853,
+  "pairs": [
+    {
+      "views": [
+        "1888609395834269",
+        "1711232787134265"
+      ],
+      "pixels": 62567
+    },
+    {
+      "views": [
+        "1888609395834269",
+        "1631186428690159"
+      ],
+      "pixels": 39332
+    },
+    {
+      "views": [
+        "1888609395834269",
+        "1923943142310508"
+      ],
+      "pixels": 30347
+    },
+    {
+      "views": [
+        "1888609395834269",
+        "1619003929977744"
+      ],
+      "pixels": 27745
+    },
+    {
+      "views": [
+        "1711232787134265",
+        "1631186428690159"
+      ],
+      "pixels": 91923
+    },
+    {
+      "views": [
+        "1711232787134265",
+        "1923943142310508"
+      ],
+      "pixels": 60972
+    },
+    {
+      "views": [
+        "1711232787134265",
+        "1619003929977744"
+      ],
+      "pixels": 44344
+    },
+    {
+      "views": [
+        "1631186428690159",
+        "1923943142310508"
+      ],
+      "pixels": 117139
+    },
+    {
+      "views": [
+        "1631186428690159",
+        "1619003929977744"
+      ],
+      "pixels": 66474
+    },
+    {
+      "views": [
+        "1923943142310508",
+        "1619003929977744"
+      ],
+      "pixels": 96962
+    }
+  ],
+  "limits": "Common provisional plane with relative pose fit, no surveyed datum. Gray/color and local patch consistency reject many moving objects; repeat paving and remaining static shadows can still introduce artifacts. Small enclosed gaps use explicitly lower-alpha inferred color interpolation; larger missing regions remain transparent."
+}

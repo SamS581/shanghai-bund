@@ -451,3 +451,35 @@ raw mode. Distant silhouette edges, source switches, and foreground
 remain unresolved. The compact portable build uses the 4096-pixel
 2018 panorama instead of the 8192-pixel version to retain the new
 studies within the attachment size limit; full assets remain in GitHub.
+
+### Checkpoint 92 — joint near/far calibration and shared pavement
+Top-down rectification of the five November panoramas produced 85 candidate
+near-ground correspondences. A preliminary plane consensus retained 46;
+jointly optimizing 37 ground tracks and 47 far architectural tracks
+reduced the **held-out** nine-ground-track median worst-view reprojection
+error from 6.57 to 0.47 pixels, with far holdout median 0.26 pixels.
+The selection criterion is conditional on preliminary ground-plane
+inliers; no absolute survey accuracy is implied. The fitted plane and
+camera heights are provisional; source depths were inferred from the
+earlier relative camera fit and are not claimed to be newly measured.
+
+With the refined poses a single common photographic paving atlas has
+197.3 m² of observed pair-consistent samples at 3.2 cm texel spacing,
+98.2 m² supported by at least three agreeing image pairs, and 53.2 m²
+of bounded inferred small-hole color fill. A middle-photo appearance
+holdout compared against the other four captures had 130,470 mutually
+plausible ground pixels, with median absolute RGB difference 0.024
+(normalized 0–1). Larger unsupported regions remain transparent.
+The new optional stabilized corridor reuses the common physical
+plane rather than independently warped paving under the camera.
+It remains local to the five-view 12 m capture area, and near people,
+thin railing and vegetation are still substantially distorted. The
+490 m mapped route remains the baseline. No claim of lifelike realism
+from all angles or positions is made.
+The final compact build successfully opened the actual 2026 photographic
+corridor menu control from the connected 490 m mode, with 93,295
+source-mesh vertices classified as stable shared ground. Three translated
+offline views and six pre-fill comparison views passed. This replaces many
+torn independent ground triangles with one observed world-plane texture,
+while remaining foreground people/rail disocclusions are obvious.
+The new build ZIP passed CRC and byte-for-byte HTML extraction checks.
