@@ -1,0 +1,375 @@
+{
+  "source": "Owner-authorized 2025 photos",
+  "views": [
+    {
+      "name": "IMG_4244",
+      "selectedPixels": 37489,
+      "supportedPixels": 11312,
+      "supportFraction": 0.3017418442743205,
+      "medianForwardDepthM": 910.3472900390625,
+      "twoOtherDepthMaps": 8210,
+      "measured": 11312,
+      "inferred": 25630,
+      "mapCompatible": 10842,
+      "silhouettePixels": 36942,
+      "worldToCamera": [
+        [
+          -0.15118769138299923,
+          -0.049681872341515575,
+          0.9872557893144616
+        ],
+        [
+          0.20511462642947673,
+          -0.9785754650644983,
+          -0.017833933904141102
+        ],
+        [
+          0.9669903163935899,
+          0.19980433112032986,
+          0.1581390440927932
+        ]
+      ],
+      "cameraLocalM": [
+        10.892727180142279,
+        5.25,
+        -146.31458333345293
+      ],
+      "K": [
+        [
+          472.6330262231929,
+          0.0,
+          320.0
+        ],
+        [
+          0.0,
+          472.6330262231929,
+          240.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crop": [
+        0,
+        90,
+        640,
+        348
+      ],
+      "grid": [
+        640,
+        258
+      ],
+      "verticalRegistration": {
+        "waterlinePixel800": [
+          400,
+          405
+        ],
+        "nominalBankDistanceM": 800,
+        "slopeCorrection": 0.032055735189615873,
+        "heightScale": 1.0474642769220732,
+        "uncorrectedBankHeightAt800M": 25.644588151692698,
+        "correctedTowerTipHeightM": 632.0,
+        "limits": "Approximate horizon/waterline mark and map tower height. Not new stereo measurements; original depth remains intact."
+      }
+    },
+    {
+      "name": "IMG_4236",
+      "selectedPixels": 38475,
+      "supportedPixels": 11572,
+      "supportFraction": 0.30076673164392465,
+      "medianForwardDepthM": 888.8161010742188,
+      "twoOtherDepthMaps": 8579,
+      "measured": 11572,
+      "inferred": 25424,
+      "mapCompatible": 11112,
+      "silhouettePixels": 36996,
+      "worldToCamera": [
+        [
+          -0.12297152136894804,
+          -0.04427196331874078,
+          0.9914222098561793
+        ],
+        [
+          0.21822083228041797,
+          -0.9757598264697226,
+          -0.01650543566884709
+        ],
+        [
+          0.9681206914899856,
+          0.21431928124105126,
+          0.1296517350337863
+        ]
+      ],
+      "cameraLocalM": [
+        5.869382121154955,
+        5.25,
+        -87.356597222227
+      ],
+      "K": [
+        [
+          467.86608470415007,
+          0.0,
+          320.0
+        ],
+        [
+          0.0,
+          467.86608470415007,
+          240.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crop": [
+        0,
+        90,
+        640,
+        348
+      ],
+      "grid": [
+        640,
+        258
+      ],
+      "verticalRegistration": {
+        "waterlinePixel800": [
+          400,
+          415
+        ],
+        "nominalBankDistanceM": 800,
+        "slopeCorrection": 0.028594385935287875,
+        "heightScale": 1.0344107405423522,
+        "uncorrectedBankHeightAt800M": 22.875508748230303,
+        "correctedTowerTipHeightM": 632.0,
+        "limits": "Approximate horizon/waterline mark and map tower height. Not new stereo measurements; original depth remains intact."
+      }
+    },
+    {
+      "name": "IMG_4272",
+      "selectedPixels": 39592,
+      "supportedPixels": 11813,
+      "supportFraction": 0.29836835724388766,
+      "medianForwardDepthM": 857.470458984375,
+      "twoOtherDepthMaps": 9754,
+      "measured": 11813,
+      "inferred": 24685,
+      "mapCompatible": 10220,
+      "silhouettePixels": 36498,
+      "worldToCamera": [
+        [
+          -0.07186333271256956,
+          -0.0027542207318403816,
+          0.9974106855651801
+        ],
+        [
+          0.26046594150446184,
+          -0.9653487741298274,
+          0.016100857189396224
+        ],
+        [
+          0.9628048372996661,
+          0.2609485745395046,
+          0.07009056083499288
+        ]
+      ],
+      "cameraLocalM": [
+        18.824324639992692,
+        5.25,
+        116.37256944409646
+      ],
+      "K": [
+        [
+          462.8553843584523,
+          0.0,
+          320.0
+        ],
+        [
+          0.0,
+          462.8553843584523,
+          240.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crop": [
+        0,
+        90,
+        640,
+        348
+      ],
+      "grid": [
+        640,
+        258
+      ],
+      "verticalRegistration": {
+        "waterlinePixel800": [
+          400,
+          435
+        ],
+        "nominalBankDistanceM": 800,
+        "slopeCorrection": 0.04134933353636341,
+        "heightScale": 1.0692802445513536,
+        "uncorrectedBankHeightAt800M": 33.07946682909073,
+        "correctedTowerTipHeightM": 632.0,
+        "limits": "Approximate horizon/waterline mark and map tower height. Not new stereo measurements; original depth remains intact."
+      }
+    },
+    {
+      "name": "IMG_4278",
+      "selectedPixels": 35000,
+      "supportedPixels": 8593,
+      "supportFraction": 0.2455142857142857,
+      "medianForwardDepthM": 899.5172729492188,
+      "twoOtherDepthMaps": 6571,
+      "measured": 8593,
+      "inferred": 23715,
+      "mapCompatible": 10969,
+      "silhouettePixels": 32308,
+      "worldToCamera": [
+        [
+          0.11305333063900957,
+          -0.037386218194000204,
+          0.9928852980685015
+        ],
+        [
+          0.22755905095567072,
+          -0.9717563830391953,
+          -0.0625012827927129
+        ],
+        [
+          0.9671793126197339,
+          0.23300601432523335,
+          -0.10135272334124991
+        ]
+      ],
+      "cameraLocalM": [
+        45.79175600808286,
+        5.25,
+        244.78368055525922
+      ],
+      "K": [
+        [
+          468.0271594003334,
+          0.0,
+          320.0
+        ],
+        [
+          0.0,
+          468.0271594003334,
+          240.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crop": [
+        0,
+        90,
+        640,
+        348
+      ],
+      "grid": [
+        640,
+        258
+      ],
+      "verticalRegistration": {
+        "waterlinePixel800": [
+          400,
+          421
+        ],
+        "nominalBankDistanceM": 800,
+        "slopeCorrection": 0.03793616286921628,
+        "heightScale": 1.0485487676857037,
+        "uncorrectedBankHeightAt800M": 30.348930295373023,
+        "correctedTowerTipHeightM": 632.0,
+        "limits": "Approximate horizon/waterline mark and map tower height. Not new stereo measurements; original depth remains intact."
+      }
+    },
+    {
+      "name": "IMG_4281",
+      "selectedPixels": 36336,
+      "supportedPixels": 7787,
+      "supportFraction": 0.2143053720827829,
+      "medianForwardDepthM": 888.8161010742188,
+      "twoOtherDepthMaps": 5950,
+      "measured": 7787,
+      "inferred": 26876,
+      "mapCompatible": 11192,
+      "silhouettePixels": 34663,
+      "worldToCamera": [
+        [
+          0.08242711750892869,
+          -0.04205683332791096,
+          0.9957092914448461
+        ],
+        [
+          0.2264141920551832,
+          -0.9721932821704856,
+          -0.05980665296250188
+        ],
+        [
+          0.9705371625729576,
+          0.23037240475587964,
+          -0.07061282597251921
+        ]
+      ],
+      "cameraLocalM": [
+        55.83844612470492,
+        5.25,
+        279.97326388857635
+      ],
+      "K": [
+        [
+          471.6909211486416,
+          0.0,
+          320.0
+        ],
+        [
+          0.0,
+          471.6909211486416,
+          240.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crop": [
+        0,
+        90,
+        640,
+        348
+      ],
+      "grid": [
+        640,
+        258
+      ],
+      "verticalRegistration": {
+        "waterlinePixel800": [
+          400,
+          425
+        ],
+        "nominalBankDistanceM": 800,
+        "slopeCorrection": 0.03030591109586746,
+        "heightScale": 1.0277243520283221,
+        "uncorrectedBankHeightAt800M": 24.24472887669397,
+        "correctedTowerTipHeightM": 631.9999999999999,
+        "limits": "Approximate horizon/waterline mark and map tower height. Not new stereo measurements; original depth remains intact."
+      }
+    }
+  ],
+  "levelsM": [
+    380,
+    2400
+  ],
+  "limits": "Cross-supported depth is unchanged. Missing static silhouette depths are bounded neighbor interpolation and mapped building-wall intersections. Textures are only static owner-authorized architecture crops; the layers are not a complete volumetric scene or exact unseen sides."
+}

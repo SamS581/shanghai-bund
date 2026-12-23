@@ -24,7 +24,7 @@ async function walk(dir){
  const files=[];for(const item of await readdir(dir,{withFileTypes:true})){const p=path.join(dir,item.name);if(item.isDirectory())files.push(...await walk(p));else if(mime[path.extname(p)])files.push(p)}return files;
 }
 const assets={};
-for(const p of await walk('public')){const key=path.relative('public',p).replaceAll(path.sep,'/');if(preview&&(/^(video|neural)\//.test(key)||/^models\/walker-.*-lod1\.glb$/.test(key)))continue;assets[key]=`data:${mime[path.extname(p)]};base64,${(await readFile(p)).toString('base64')}`;}
+for(const p of await walk('public')){const key=path.relative('public',p).replaceAll(path.sep,'/');if(preview&&(key==='panorama/bund-2018-hd.webp'||/^(video|neural)\//.test(key)||/^models\/walker-.*-lod1\.glb$/.test(key)))continue;assets[key]=`data:${mime[path.extname(p)]};base64,${(await readFile(p)).toString('base64')}`;}
 // Basis decoder is pinned to the same Three.js version as the loader.
 for(const [name,mime] of [['basis_transcoder.js','text/javascript'],['basis_transcoder.wasm','application/wasm']])assets['decoder/'+name]='data:'+mime+';base64,'+(await readFile('node_modules/three/examples/jsm/libs/basis/'+name)).toString('base64');
 const css=await readFile('src/style.css','utf8');let html=await readFile('index.html','utf8');

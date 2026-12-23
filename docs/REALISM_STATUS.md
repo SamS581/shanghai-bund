@@ -433,3 +433,21 @@ have insufficient accuracy and coverage. All seven offline browser
 views passed; the diagnostic exposes projection support on actual
 mesh fragments. Only masked static architectural crops are committed,
 not source photos or personal metadata.
+
+### Checkpoint 91 — owner multi-view photographic skyline surfaces
+Five separately reconstructed static skyline silhouettes now use the
+51,077 measured depth samples plus 126,330 explicitly inferred
+map/neighbor depth samples. These are textured metric surfaces, not
+screen-facing cards. The closest photo surface is selected at each
+walkable position; a second view fills a masked uncovered region.
+An independently marked river waterline showed a 23–33 m apparent
+height error at nominal 800 m distance, so the optional surface
+renderer corrects that vertical offset and anchors the Shanghai
+Tower tip to 632 m. This is a map/visual registration correction,
+not remeasured depth. A connected farther fallback covers remaining
+triangle cracks, with the raw measured-only geometry still testable.
+Five offline rendered views passed at four route positions, including
+raw mode. Distant silhouette edges, source switches, and foreground
+remain unresolved. The compact portable build uses the 4096-pixel
+2018 panorama instead of the 8192-pixel version to retain the new
+studies within the attachment size limit; full assets remain in GitHub.
