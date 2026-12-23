@@ -9,7 +9,7 @@ import { bounds } from './navigation.js';
 const specs=[{key:'casual',height:1.79},{key:'hiker',height:1.70}];
 // Synthetic generic visitors, not a reconstruction of real individuals.
 // Skeletal animations and deterministic lanes; no identity capture.
-export async function createWalkingCrowd(scene,renderer,quality,enabled){
+export async function createWalkingCrowd(scene,renderer,quality,enabled,heightAt=()=>0){
  if(!enabled)return {count:0,update(){},stats:()=>({count:0,active:0,positions:[],clip:'none'})};
  const compact=!!window.__bundCompact,lod=compact?'lod2':'lod1';
  const manager=new THREE.LoadingManager();
@@ -52,7 +52,7 @@ export async function createWalkingCrowd(scene,renderer,quality,enabled){
    q.x=Number.isFinite(q.x)?THREE.MathUtils.lerp(q.x,x,Math.min(1,dt*4)):x;q.z=z;
    const visible=Math.hypot(q.x-camera.position.x,z-camera.position.z)<(quality==='low'?48:70);
    q.g.visible=q.shadow.visible=visible;if(!visible)continue;active++;
-   q.g.position.set(q.x,0,z);q.shadow.position.set(q.x,.024,z);
+   const y=heightAt(q.x,z);q.g.position.set(q.x,y,z);q.shadow.position.set(q.x,.024+y,z);
    const zAhead=THREE.MathUtils.clamp(z+q.dir*1.5,bounds.minZ,bounds.maxZ),n=walkLimits(zAhead),nextX=n.minX+(n.maxX-n.minX)*q.lane;
    q.g.rotation.y=Math.atan2(nextX-x,q.dir*1.5);
    q.mixer.setTime(time*q.speed/1.22+q.phase);

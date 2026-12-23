@@ -43,3 +43,29 @@ A genuinely lifelike 490 m scene remains the goal; neither the local photographi
 
 ## Session validation
 The compact HTML ZIP preserves the mapped 490 m route, north deck, photographic skyline, local photographic plaza and both lions; it excludes the bulky experimental street overlays. It remains below the 20 MiB attachment limit. Dedicated offline render checks cover the new railing, calibrated architecture, stairs, moving pedestrians, central and southern planting, signal tower and day landmarks. Direct navigation checks include 1,500 main-route steps, 1,400 north-deck steps, the seven individual stair rises and eight divider collision checks, plus 3,794 planter clearances and 58 blocked approaches. The compact day, wet night, and full-resolution local plaza regression passed as did the four final daylight landmark comparisons, the direct checked 54.86 m finial and four 5.4 m clock dials. The full Playwright suite was not rerun to completion in this session; targeted visual and geometric checks are the reported evidence.
+
+### Checkpoint 69 — local waterfront elevation study (experimental)
+The existing y=0 promenade does not reproduce the raised riverfront. Shanghai's
+[2008 waterfront plan](https://ghzyj.sh.gov.cn/ghgs/20191231/0032-174998.html)
+explicitly separates the sidewalk, intermediate plazas and upper waterfront. Liu
+Yuanyuan, *A Study on Agent-Based Modeling and Simulation for Analyzing
+Pedestrian Urban Spatial Safety* (Nagoya Institute of Technology, 2021),
+[printed pp. 75–76 / Fig. 17](https://nitech.repo.nii.ac.jp/record/6844/files/ko1223_f.pdf#page=78)
+reports nominal 3.5, 4.7 and 6.9 m levels and shows the separate surfaces at
+Chen Yi Square. The [Shanghai Water Authority](https://swj.sh.gov.cn/shsdfbzssglc-tpxw/20220812/6d901149299e4c529e1ef115ff84fbaf.html)
+also confirms the 6.90 m historical floodwall crest.
+
+The optional **Waterfront elevation study** uses those relative differences,
+not an absolute geodetic datum. It has a 245 m local envelope, with an 85 m
+full-height portion proximate to Chen Yi Square and estimated 80 m longitudinal
+transitions. Lateral widths and ramps are provisional. They are not a measured
+terrain survey or an assertion about the real locations of individual ramps.
+Road, buildings and the river/vessel waterline are unchanged. The analytical
+floor, retaining face, camera, rail, planted areas and pedestrian positions
+are coordinated. Legacy deck, island overlays and wet planar reflector are
+disabled inside this experiment to prevent intersecting surfaces. The usual
+mapped experience remains unchanged. The floor precision test checks 102,440
+cross-section samples and 3,744 ray intersections (max error 0.020 m), with
+max river-edge longitudinal slope 4.25%. The comparison photographs do not
+yet validate all lateral widths; add local staircase access and better
+photographic material before switching the default.

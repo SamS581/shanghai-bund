@@ -1,11 +1,13 @@
 import * as THREE from 'three';
 import data from '../data/terrace-study.json' with {type:'json'};
 // Estimated low platforms confined to the already excluded mapped inner rings.
-export function buildTerraces(scene,paving,northDeck=false){
+export function buildTerraces(scene,paving,northDeck=false,heightAt=null){
  const riser=new THREE.MeshStandardMaterial({color:0x535656,roughness:.88});
  const top=paving.clone();top.color.setHex(0xdcd8d0);top.normalScale.set(.35,.35);
  const planters=[],trees=[],hedges=[];
  for(const t of data.terraces){
+  // Avoid placing legacy islands through the cross-section’s ramp.
+  if(heightAt&&t.steps.some(s=>s.ring.some(([x,z])=>heightAt(x,z)>.01)))continue;
   if(northDeck&&t.id==='160033736')continue;
   for(const step of t.steps){
    const shape=new THREE.Shape(step.ring.map(([x,z])=>new THREE.Vector2(x,-z)));
@@ -18,7 +20,7 @@ export function buildTerraces(scene,paving,northDeck=false){
   for(const [x,z,w] of t.hedges){planters.push({x,z,w,height});hedges.push({x,z,w,height});}
   for(const [x,z] of t.trees)trees.push({x,z,height});
  }
- const active=data.terraces.filter(t=>!northDeck||t.id!=='160033736');return {trees,hedges,planters,count:active.length,steps:active.reduce((a,t)=>a+t.steps.length,0)};
+ const active=data.terraces.filter(t=>(!northDeck||t.id!=='160033736')&&(!heightAt||!t.steps.some(s=>s.ring.some(([x,z])=>heightAt(x,z)>.01))));return {trees,hedges,planters,count:active.length,steps:active.reduce((a,t)=>a+t.steps.length,0)};
 }
 export function addRailContactShadows(scene,points){
  const c=document.createElement('canvas');c.width=c.height=64;const ctx=c.getContext('2d');

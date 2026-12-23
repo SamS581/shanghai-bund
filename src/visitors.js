@@ -8,7 +8,7 @@ let seed=9017;
 function rand(){seed=(1664525*seed+1013904223)>>>0;return seed/4294967296;}
 // Synthetic, stationary visitors at the rail edge, not tracked people or a crowd simulation.
 // Keep the unobstructed walk corridor intact: figures remain outside walkLimits.
-export async function createVisitors(scene,quality,enabled=true,photoCrowd=false){
+export async function createVisitors(scene,quality,enabled=true,photoCrowd=false,heightAt=()=>0){
  if(!enabled)return {count:0};
  const {GLTFLoader}=await import('three/addons/loaders/GLTFLoader.js');
  const loader=new GLTFLoader();
@@ -37,8 +37,8 @@ export async function createVisitors(scene,quality,enabled=true,photoCrowd=false
   for(const p of instances.filter(p=>p.model===k)){const key=Math.floor(p.z/55);if(!chunks.has(key))chunks.set(key,[]);chunks.get(key).push(p);}
   for(const chunk of chunks.values()){
    const mesh=new THREE.InstancedMesh(geometry[k].geom,geometry[k].mat,chunk.length),o=new THREE.Object3D();
-   chunk.forEach((p,i)=>{o.position.set(p.x,0,p.z);o.rotation.y=p.yaw;o.scale.setScalar(p.height);o.updateMatrix();mesh.setMatrixAt(i,o.matrix);
-    if(spriteMaterials.length){const info=spriteMaterials[(k+i)%spriteMaterials.length],sprite=new THREE.Sprite(info.mat);sprite.center.set(.5,0);sprite.position.set(p.x,.02,p.z);sprite.scale.set(p.height*info.aspect,p.height,1);sprite.visible=false;scene.add(sprite);lod.push({sprite,mesh,index:i,matrix:o.matrix.clone(),far:false});}
+   chunk.forEach((p,i)=>{o.position.set(p.x,heightAt(p.x,p.z),p.z);o.rotation.y=p.yaw;o.scale.setScalar(p.height);o.updateMatrix();mesh.setMatrixAt(i,o.matrix);
+    if(spriteMaterials.length){const info=spriteMaterials[(k+i)%spriteMaterials.length],sprite=new THREE.Sprite(info.mat);sprite.center.set(.5,0);sprite.position.set(p.x,.02+heightAt(p.x,p.z),p.z);sprite.scale.set(p.height*info.aspect,p.height,1);sprite.visible=false;scene.add(sprite);lod.push({sprite,mesh,index:i,matrix:o.matrix.clone(),far:false});}
    });
    mesh.computeBoundingSphere();mesh.castShadow=true;mesh.receiveShadow=true;scene.add(mesh);
   }
