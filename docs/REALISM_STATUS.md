@@ -19,6 +19,8 @@ A browser-playable, lifelike 3D environment along the actual Bund, with a contin
 
 - Generic real-rig animation adds walkers rather than frozen models. Ten local ground texture tiles show approximately 246 m² of visible photographic pavement; these are optional because the source capture is dated, coverage is incomplete and alignment is approximate.
 
+- A photo-informed modeled 240 m planter belt uses actual cropped stone, grass and leaf appearances. Narrow mapped sections exclude obstructive fixtures and the plaza walk respects planter collision. The placement and seasonal planting are estimates.
+
 ## Primary realism blockers
 1. **Continuous source coverage:** adjacent, overlapping high-resolution capture from the pedestrian promenade, in both directions, is not yet available. Street-side video omits much of the walk's near-field view. Single-view depth and sparse internet photographs cannot recover hidden surfaces.
 2. **True multi-view surface representation:** the current calibrated mesh fragments have incomplete occlusion coverage and visible registration conflicts. Simple surfel fusion was tested and rejected for visual quality; depth-checked color blending improves coverage locally but cannot resolve absent geometry.

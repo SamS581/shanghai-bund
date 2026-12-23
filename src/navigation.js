@@ -1,4 +1,5 @@
 import {walkLimits,plazaContains,promenade} from './geography.js';
+import {planterBounds} from './planterLayout.js';
 export const bounds=Object.freeze({minZ:-200,maxZ:290});
 export function walk(position,yaw,forward,side,dt,running=false){
   const length=Math.hypot(forward,side)||1;
@@ -15,10 +16,10 @@ export function walk(position,yaw,forward,side,dt,running=false){
 }
 
 // No lateral snapping: each short step stays within a valid pedestrian interval.
-export function walkPlaza(position,yaw,forward,side,dt,running=false){
+export function walkPlaza(position,yaw,forward,side,dt,running=false,photoPlanters=false){
  const len=Math.hypot(forward,side)||1,step=Math.min(Math.max(dt,0),.05)*(running?5:2.1)/Math.max(1,len);
  const target={x:position.x+(-Math.sin(yaw)*forward+Math.cos(yaw)*side)*step,z:Math.max(bounds.minZ,Math.min(bounds.maxZ,position.z+(-Math.cos(yaw)*forward-Math.sin(yaw)*side)*step))};
- const valid=(x,z)=>plazaContains(x,z);
+ const valid=(x,z)=>{if(!plazaContains(x,z))return false;const b=photoPlanters?planterBounds(z,.55):null;return !b||x<b[0]||x>b[1];};
  if(valid(target.x,target.z))return target;
  // Permit wall sliding but never cross a hole or jump between intervals.
  if(valid(target.x,position.z))return {x:target.x,z:position.z};

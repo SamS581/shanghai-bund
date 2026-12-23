@@ -38,7 +38,7 @@ export async function buildNorthDeck(scene,paving,raised=false){
  cards(flowerItems,flowers,0xffffff);cards(leafItems,leaves,0xa4ac8b);
  if(raised){
   const stepTop=paving.clone();stepTop.color.setHex(0xaaa8a2);stepTop.normalScale.set(.25,.25);
-  const stepSide=new THREE.MeshStandardMaterial({color:0x686862,roughness:.9});
+  const stepSide=new THREE.MeshStandardMaterial({color:0x565651,roughness:.9});
   const baseGeo=new THREE.ExtrudeGeometry(shape,{depth:deckHeight-.015,bevelEnabled:false});
   const base=new THREE.Mesh(baseGeo,[stepTop,stepSide]);base.rotation.x=-Math.PI/2;base.receiveShadow=true;scene.add(base);
   const zValues=[northSteps.firstZ,-289.84,-266.96,-253.95,-224.65,-224.14,northSteps.lastZ].sort((a,b)=>a-b);
@@ -52,7 +52,7 @@ export async function buildNorthDeck(scene,paving,raised=false){
    const uv=geo.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/2,uv.getY(i)/2);
    const o=new THREE.Mesh(geo,[stepTop,stepSide]);o.rotation.x=-Math.PI/2;o.receiveShadow=true;o.castShadow=true;scene.add(o);
   }
-  for(const z of northSteps.dividers){const x=eastEdge(z),width=northSteps.steps*northSteps.tread,b=northSteps.height+.1,h=.13,l=.39,v=[x,0,z-l,x+width,0,z-l,x+width,h,z-l,x,b,z-l,x,0,z+l,x+width,0,z+l,x+width,h,z+l,x,b,z+l],ix=[0,2,1,0,3,2,4,5,6,4,6,7,0,4,7,0,7,3,1,2,6,1,6,5,3,7,6,3,6,2];const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(v,3));geo.setIndex(ix);geo.computeVertexNormals();const o=new THREE.Mesh(geo,stepSide);o.castShadow=true;o.receiveShadow=true;scene.add(o);}
+  for(const z of northSteps.dividers){const x=eastEdge(z),width=northSteps.steps*northSteps.tread,b=northSteps.height+.23,h=.25,l=.39,v=[x,0,z-l,x+width,0,z-l,x+width,h,z-l,x,b,z-l,x,0,z+l,x+width,0,z+l,x+width,h,z+l,x,b,z+l],ix=[0,2,1,0,3,2,4,5,6,4,6,7,0,4,7,0,7,3,1,2,6,1,6,5,3,7,6,3,6,2];const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(v,3));geo.setIndex(ix);geo.computeVertexNormals();const o=new THREE.Mesh(geo,stepSide);o.castShadow=true;o.receiveShadow=true;scene.add(o);}
  }
 
  return {planters:data.planters.length,bands:data.bandsZ.length,deckLength:120.53,raised:raised,steps:raised?northSteps.steps:0,stepHeight:raised?northSteps.height:0,dividers:raised?northSteps.dividers.length:0,flowerCards:flowerItems.length+leafItems.length};
