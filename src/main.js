@@ -23,6 +23,7 @@ const capture=params.has('capture')||!!reference;
 const quality=params.get('quality')==='high'?'high':capture||params.get('quality')==='low'?'low':'auto';
 const low=quality==='low';
 const night=params.get('weather')==='night';
+const capturedFacade=night&&params.get('capturedFacade')==='1';
 const sunny=params.get('weather')==='sunny';
 const overcast=!night&&!sunny&&params.get('weather')!=='clear';
 const scene=new THREE.Scene();
@@ -104,13 +105,16 @@ if(!night&&params.get('facades')!=='off'){
  for(const tex of [customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank]){tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;}
  facadeMaps={customs,hsbc,hsbcCrown,peace,merchants,telegraph,bank};
 }
-const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1');const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
+const priorCityNodes=new Set(scene.children);buildCity(scene,landmarkStone,night,facadeMaps,params.get('contextTiles')==='1',capturedFacade);const cityNodes=scene.children.filter(o=>!priorCityNodes.has(o));let capturedStats=null;
+if(capturedFacade){const {buildCapturedFacade}=await import('./capturedFacade.js');capturedStats=await buildCapturedFacade(scene,{showPoints:params.get('capturePoints')==='1'});}
+await buildStreet(scene,night);const traffic=createTraffic(scene,night);const visitors=await createVisitors(scene,quality,params.get('crowd')!=='off');const nightLighting=night?addNightLighting(scene):null;
 let photoEnabled=!night&&params.has('photo'),photoProjection=null;
 const photoButton=document.querySelector('#photo');
 if(night){photoButton.disabled=true;photoButton.textContent='Daytime photo mode unavailable at night';}
 const weatherButton=document.querySelector('#weather');weatherButton.textContent=night?'Switch to daytime':'Switch to night';weatherButton.onclick=()=>{const next=new URLSearchParams(location.search);if(night)next.delete('weather');else{next.set('weather','night');next.delete('photo')}location.search=next.toString();};
 const daylightButton=document.querySelector('#daylight');
 daylightButton.disabled=night;daylightButton.textContent=sunny?'Overcast daylight':'Sunny daylight';
+const capturedButton=document.querySelector('#captured-facade');capturedButton.textContent=capturedFacade?'Original night facade':'Captured night facade';capturedButton.onclick=()=>{const next=new URLSearchParams(location.search);if(capturedFacade){next.delete('capturedFacade');next.delete('capturePoints');next.delete('captureView')}else{next.set('weather','night');next.set('capturedFacade','1');next.set('captureView','1');next.delete('photo')}location.search=next.toString();};
 daylightButton.onclick=()=>{const next=new URLSearchParams(location.search);if(sunny)next.delete('weather');else next.set('weather','sunny');location.search=next.toString();};
 async function loadPhotos(){if(!photoProjection){const {createPhotoProjection}=await import('./photoProjection.js');photoProjection=await createPhotoProjection(cityNodes,renderer,{occlusion:params.get('photoOcclusion')!=='off'});}return photoProjection;}
 if(photoEnabled){await loadPhotos();photoButton.textContent='Photo detail: on';}
@@ -160,6 +164,7 @@ document.querySelector('#north').onclick=()=>scenicPoint('north');
 document.querySelector('#south').onclick=()=>scenicPoint('south');
 document.querySelector('#west').onclick=()=>{const b=map.west.find(b=>b.id==='178407318'),[x,z]=center(b);camera.rotation.y=Math.atan2(camera.position.x-x,camera.position.z-z);camera.rotation.x=.23;};
 camera.rotation.x=.19;
+if(capturedFacade&&params.get('captureView')==='1'&&!reference){scenicPoint('south');camera.rotation.y=Math.atan2(camera.position.x+5,camera.position.z-288);camera.rotation.x=.11;camera.fov=55;camera.updateProjectionMatrix();}
 if(reference){applyReference(camera,reference);document.body.classList.add('reference');}
 let prev=performance.now(),frames=0,elapsed=0,simulationTime=0,scaleElapsed=0,scaleFrames=0;
 const status=document.querySelector('#status');
@@ -177,7 +182,7 @@ function frame(now){
  nightLighting?.update(camera);updateShadows(simulationTime);if(composer)composer.render();else renderer.render(scene,camera);
  frames++;elapsed+=realDt;scaleElapsed+=realDt;scaleFrames++;
  if(elapsed>.6||capture){
-  const mode=night?'night study':photoEnabled?'photo-assisted':'mapped massing';
+  const mode=capturedFacade?'experimental captured facade':night?'night study':photoEnabled?'photo-assisted':'mapped massing';
   status.textContent=capture?`Walkable 400 m · capture mode · ${mode}`:`Walkable 400 m · ${Math.round(frames/elapsed)} FPS · ${Math.round(renderScale*100)}% render scale · ${mode}`;
   frames=0;elapsed=0;
  }
@@ -190,4 +195,4 @@ function frame(now){
 }
 
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer?.setSize(innerWidth,innerHeight)});
-window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count};requestAnimationFrame(frame);
+window.__bund={camera,renderer,step:()=>frame(prev+50),photoEnabled:()=>photoEnabled,quality:()=>quality,renderScale:()=>renderScale,visitorCount:()=>visitors.count,capturedStats:()=>capturedStats};requestAnimationFrame(frame);

@@ -73,7 +73,7 @@ function loft(scene,x,z,sections,mat,sides=48,triangular=false){
   sections.forEach(([y,r,rotation],j)=>{for(let i=0;i<=sides;i++){let local=i/sides*Math.PI*2,a=local+rotation;const radius=r*(triangular?.85+.15*Math.cos(3*local):1);pts.push(x+Math.cos(a)*radius,y,z+Math.sin(a)*radius);uv.push(i/sides*24,y/4)}if(j)for(let i=0;i<sides;i++){let k=(j-1)*(sides+1)+i;ind.push(k,k+1,k+sides+2,k,k+sides+2,k+sides+1)}});
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);geo.computeVertexNormals();const o=new THREE.Mesh(geo,mat);scene.add(o);
 }
-export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileContext=false){
+export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileContext=false,capturedFacade=false){
   const historic=material(0xffffff),modern=material(0xc4d2dc,.48,.12),roof=material(0x8a8c82),bronze=material(0x91a59d,.5,.2),stone=material(0xbbad98),dark=material(0x4e666f,.45,.38);
   historic.map=facadeTexture();modern.map=facadeTexture(true);historic.side=modern.side=THREE.DoubleSide;
   const neonBlue=new THREE.MeshStandardMaterial({color:0x157ccb,emissive:0x37acff,emissiveIntensity:3.4,roughness:.35});
@@ -90,8 +90,16 @@ export function buildCity(scene,landmarkStone,night=false,facadeMaps=null,tileCo
     // Retain its source footprint in the database; omit above-grade mass until its elevation is resolved.
     if(b.id==='160033736'||b.id==='178407326')continue;
     if(['178407323','178407328','178407330','178407333'].includes(b.id)){const roofPart=polygonMesh(b.ring,5.5,historic,roof);roofPart.position.y=40;queue(roofPart);continue;}
-    const h=landmarkBodyHeights[b.id]??resolvedHeight(b).height;const m=polygonMesh(b.ring,h,historic,roof);queue(m);
-    if(isDetailedLandmark(b.id)){const landmark=addLandmark(scene,b,landmarkStone,night,facadeMaps);if(landmark){queue(landmark);landmark.removeFromParent()}}
+    const h=landmarkBodyHeights[b.id]??resolvedHeight(b).height;
+    const captured=capturedFacade&&b.id==='178408810';
+    // Recess the authored front proxy only in experimental capture mode so the
+    // sparse, incompletely sampled measured patch does not vanish inside it.
+    const ring=captured?b.ring.map(([x,z])=>x>-13?[x-2.25*.91,z+2.25*.414]:[x,z]):b.ring;
+    const m=polygonMesh(ring,h,historic,roof);queue(m);
+    if(isDetailedLandmark(b.id)){const landmark=addLandmark(scene,b,landmarkStone,night,facadeMaps);if(landmark){
+      if(captured){landmark.position.x-=2.25*.91;landmark.position.z+=2.25*.414;}
+      queue(landmark);landmark.removeFromParent()
+    }}
   }
   // Dedicated waterfront structures derived from their mapped footprints.
   // The museum's two river-facing halls use published dimensions; other

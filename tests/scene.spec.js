@@ -128,3 +128,20 @@ test('periodic multi-directional water normal map is deterministic and normalize
  }
  expect(maxX-minX).toBeGreaterThan(15);expect(maxY-minY).toBeGreaterThan(15);
 });
+
+test('captured facade is valid sparse geometry tied to the local Bund frame',async()=>{
+ const {default:d}=await import('../data/reconstruction/telegraph-capture-surface.json',{with:{type:'json'}});
+ const {default:p}=await import('../data/reconstruction/telegraph-capture-points.json',{with:{type:'json'}});
+ expect(d.positions.length/3).toBe(3348);
+ expect(d.indices.length/3).toBe(5821);
+ expect(d.uv.length/2).toBe(d.positions.length/3);
+ expect(p.positions.length/3).toBe(4583);
+ expect(p.colors.length).toBe(p.positions.length);
+ expect(d.indices.every(i=>Number.isInteger(i)&&i>=0&&i<d.positions.length/3)).toBeTruthy();
+ expect(d.positions.every(Number.isFinite)).toBeTruthy();
+ for(let i=0;i<d.positions.length;i+=3){
+  expect(d.positions[i]).toBeGreaterThan(-30);expect(d.positions[i]).toBeLessThan(10);
+  expect(d.positions[i+1]).toBeGreaterThan(0);expect(d.positions[i+1]).toBeLessThan(25);
+  expect(d.positions[i+2]).toBeGreaterThan(270);expect(d.positions[i+2]).toBeLessThan(306);
+ }
+});

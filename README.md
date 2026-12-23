@@ -102,3 +102,6 @@ Photo mode now builds a depth map from each photographic camera once at activati
 
 ## Checkpoint 0.24 — three additional historic landmark textures
 The China Merchants Steam Navigation Company, Great Northern Telegraph and Bank of China buildings now have unique, photo-derived wall textures and photo-informed roof forms. The Bank of China height follows its owner's historical 227 ft specification rather than the former crude floor estimate. Masked street furniture is removed or filled from corresponding facade regions. Fixed-photo materials are protected from camera-dependent projection, so the actual wall detail remains stable as the user moves.
+
+## Checkpoint 0.25 — first real photograph-derived building surface
+A CPU COLMAP reconstruction of four CC BY 4.0 night photographs recovered 4,631 3D points and registered all four cameras. Approximate geographic alignment and sparse filtered triangulation produce an actual 5,821-triangle textured facade patch. Select **Captured night facade** to inspect this explicitly experimental partial reconstruction from the walkable path. The ordinary authored day/night view remains available. See [method and limitations](docs/RECONSTRUCTION_NEXT.md).

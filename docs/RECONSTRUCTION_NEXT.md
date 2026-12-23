@@ -39,3 +39,29 @@ Reproduce: download three originals using the Commons filenames with underscores
 
 ### Reprojection diagnostic (same observations, not independent validation)
 The triangulated pair 1,3 reprojects to its own observed keypoints with 0.468 px median error and 0.971 px 90th percentile at the resized input dimensions. This is a self-consistency check of the pairwise fit, not a measure of geographic or novel-view accuracy. Pair 1,6: 0.055/0.415 px; pair 3,6: 0.219/0.857 px. These low in-sample errors do not remove the limited baseline, weak matches and intrinsics ambiguities. Rerunning the experiment produced byte-identical PLY for pair 1,3.
+
+## v0.25 — first locally registered actual facade surface
+
+A Commons geographic search over the route vicinity returned 389 indexed files; 250 records' metadata were retrieved before rate limiting. A same-session group by Chainwit. shows the Great Northern Telegraph (Bangkok Bank) building from slightly different positions on 24 April 2024. The first four originals are self-published under CC BY 4.0: [01](https://commons.wikimedia.org/wiki/File:Bangkok_Bank_Building_in_Shanghai_(Former_Great_Northern_Telegraph_Building)_(2024)_-_img_01.jpg), [02](https://commons.wikimedia.org/wiki/File:Bangkok_Bank_Building_in_Shanghai_(Former_Great_Northern_Telegraph_Building)_(2024)_-_img_02.jpg), [03](https://commons.wikimedia.org/wiki/File:Bangkok_Bank_Building_in_Shanghai_(Former_Great_Northern_Telegraph_Building)_(2024)_-_img_03.jpg), [04](https://commons.wikimedia.org/wiki/File:Bangkok_Bank_Building_in_Shanghai_(Former_Great_Northern_Telegraph_Building)_(2024)_-_img_04.jpg). Other photos in the series were not downloaded after HTTP 429 and are not asserted to be registered.
+
+### Measured reconstruction
+
+CPU COLMAP 4.2.1, shared SIMPLE_RADIAL intrinsics (iPhone XR), masked transient foreground, exhaustive SIFT, incremental mapping and joint bundle adjustment. Initialization threshold relaxed to 3° to accommodate the limited baseline; no GPS position constraints used. All four registered, 4,631 sparse points, 16,769 observations, mean track length 3.62, mean fitted reprojection error 0.478 px. This is an in-sample error, not a metric accuracy guarantee. See `telegraph-sfm.json` for input hashes, final camera intrinsics and poses.
+
+A similarity alignment uses photo-selected frontage spans and the **29.29 m mapped east-facing edge**, camera vertical vanishing points, an approximate ground anchor and a robust median façade depth. 4,583 points retained after spatial filtration. The GPS horizontal check (not used to fit) differed by 2.69–3.54 m at photos 02–04 (reported EXIF accuracies 5.65–6.77 m) and 19.84 m at photo 01 (reported accuracy 37 m). Manual anchor residuals are 0.62–21.86 px, so this is only approximate registration, not a geographic survey; the original camera paths are primarily forward motion with several almost identical positions.
+
+A sparse 2.5D surface is triangulated in the façade plane with max 1.15 m edges, max 0.70 m depth span and at least three-image tracks. 3,348 retained vertices, 5,821 triangles, 432.48 m² sum of triangle areas. Texture from registered photo 02 with foreground masks. Gaps are deliberately not invented. This is actual captured triangulation, not dense MVS or Gaussian splatting. Scene's authored frontage is recessed 2.25 m **only in experimental capture mode** so the incomplete patch remains visible; normal daytime and night modes are unchanged. Captured illumination is baked, so this patch is night-only.
+
+### Reproduce / inspect
+
+Download originals as `01.jpg`–`04.jpg` (hashes in `data/reconstruction/telegraph-sfm.json`); Python environment with PyCOLMAP 4.2.1, NumPy, SciPy, Pillow. From project root:
+
+```sh
+python scripts/reconstruct_telegraph.py INPUT_DIR OUTPUT_DIR
+python scripts/align_telegraph_capture.py OUTPUT_DIR/sparse/0 INPUT_DIR data/reconstruction
+python scripts/build_telegraph_surface.py OUTPUT_DIR/sparse/0 INPUT_DIR data/reconstruction
+npm run portable
+CHROMIUM_PATH=/path/to/chromium node scripts/verify_captured_facade.mjs
+```
+
+In the viewer select **Captured night facade** or use `?weather=night&capturedFacade=1&captureView=1`. Optional `capturePoints=1` draws a diagnostic through-depth point overlay. All derived capture data/texture is CC BY 4.0, attributed to Chainwit. in the app and here. No raw photographs are shipped. The offline test rendered original, surface and point overlay through WebGL without external requests or page errors.
