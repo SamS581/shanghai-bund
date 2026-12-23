@@ -1,0 +1,21 @@
+{
+  "source": "Mapillary API raw mesh diagnostic (no provider binary or vertices redistributed).",
+  "meshCount": 49,
+  "totalVertices": 74407,
+  "totalTriangles": 145120,
+  "sample": {
+    "imageId": "1888609395834269",
+    "vertices": 1474,
+    "triangles": 2894,
+    "distanceQuantilesM": [
+      0.29955033738330816,
+      13.79509975472173,
+      112.49764795588179,
+      1141.3955307667454,
+      2913.6985121089347
+    ],
+    "nearestSparsePointMedianM": 0.0667880647397744,
+    "fractionWithinOneCmOfSparsePoint": 0.25648021828103684
+  },
+  "limits": "Provider mesh includes interpolated/synthetic vertices. Nearest point is not independent validation of surface accuracy. Raw data not suitable as a complete high-quality mesh without further reconstruction."
+}

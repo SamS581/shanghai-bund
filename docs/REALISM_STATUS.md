@@ -517,3 +517,30 @@ distributing derivative imagery. Original-resolution frames and provider
 mesh/cluster data are not included in this commit. Next: integrate confirmed
 camera geometry, remove dynamic people from static surfaces, and compare
 held-out novel views. The current playable build is unchanged.
+
+### Checkpoint 94 — verified original image cache and six connected pose clusters
+The complete buffered acquisition is now local: 199/199 original 7680 × 3840
+JPEGs, each fully decoded and SHA-256 verified (426,124,675 image bytes).
+The API returned six official SfM clusters spanning the target, which align
+243 of the catalog cameras and contain 109,920 aggregate sparse point records
+(not necessarily unique across clusters). The creator was verified for all six
+target sequences as andreymaznyak. Forty-nine original per-image provider meshes
+decode as 74,407 vertices and 145,120 triangles. For the specific sample
+1888609395834269, only 25.65% of non-corner mesh vertices fall within 1 cm of a
+sparse point, indicating that the per-image mesh is substantially interpolated,
+not a dense, survey-quality volumetric scan.
+
+Conversion of the provider poses into a single WGS84 ENU frame reproduces the
+published computed GPS center values (a consistency check, not independent
+location accuracy). Independently identified 59 historical project three-view
+architecture tracks give 0.254 px median maximum angular disagreement at a
+2048-pixel reference panorama; all triangulate in front of all three cameras.
+Five cross-sequence boundary image pairs independently yield 2,493 reciprocal
+feature matches passing positive-depth and <1.5 px angular agreement; their
+median positive-depth angular disagreements are 0.081–0.302 px at 2K.
+This establishes an unusually useful common starting frame, but it does not
+demonstrate complete surface reconstruction or independent absolute survey
+accuracy. Vertical origin and individual surfaces still require validation.
+The original-resolution frames and provider cluster/mesh binaries remain
+outside Git; this commit includes reproducible validation scripts, aggregate
+metrics, and image checksums. No token is stored in the repository or build.

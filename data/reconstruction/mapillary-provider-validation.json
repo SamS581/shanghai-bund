@@ -1,0 +1,144 @@
+{
+  "source": "Mapillary official computed camera poses and local SfM clusters; raw provider resources not redistributed.",
+  "limits": "WGS84 ECEF to common ENU conversion. Cluster height datum is arbitrary. Correspondences compare angular agreement rather than independently surveyed absolute positions. Descriptor matches can include moving objects; accepted threshold is explicitly reported.",
+  "clusterSummary": {
+    "IQpKGHf2E0LPNCTrkDoi48": {
+      "clusterShots": 74,
+      "sparsePoints": 32315,
+      "matchedCatalogCameras": 51,
+      "computedGpsHorizontalDeviationM": 0.00010306882874219143,
+      "cameraLocalZRangeM": [
+        1.6129718799803168,
+        2.045555580665005
+      ]
+    },
+    "lx69EJTLqfSDKd1MgbrtYo": {
+      "clusterShots": 32,
+      "sparsePoints": 13554,
+      "matchedCatalogCameras": 32,
+      "computedGpsHorizontalDeviationM": 7.222348061320138e-05,
+      "cameraLocalZRangeM": [
+        0.13036058673049666,
+        2.145973591457444
+      ]
+    },
+    "rixFvqWNo7jd0RDzZCtH5b": {
+      "clusterShots": 29,
+      "sparsePoints": 12342,
+      "matchedCatalogCameras": 29,
+      "computedGpsHorizontalDeviationM": 4.8042647655586684e-05,
+      "cameraLocalZRangeM": [
+        2.0221441716185637,
+        2.191165608060109
+      ]
+    },
+    "WS85oqDfABQcTmxRhGF0uv": {
+      "clusterShots": 49,
+      "sparsePoints": 19644,
+      "matchedCatalogCameras": 49,
+      "computedGpsHorizontalDeviationM": 1.0955205354789776e-05,
+      "cameraLocalZRangeM": [
+        1.8491975262975795,
+        2.1489474437375113
+      ]
+    },
+    "aQPvSjIhoViJLgMOdcxnEp": {
+      "clusterShots": 38,
+      "sparsePoints": 13841,
+      "matchedCatalogCameras": 38,
+      "computedGpsHorizontalDeviationM": 2.8465274764104108e-05,
+      "cameraLocalZRangeM": [
+        1.7329567288458179,
+        2.1297107223124923
+      ]
+    },
+    "q4a2U8eQ9TOWoP3ISYLvwf": {
+      "clusterShots": 44,
+      "sparsePoints": 18224,
+      "matchedCatalogCameras": 44,
+      "computedGpsHorizontalDeviationM": 6.531624823877788e-05,
+      "cameraLocalZRangeM": [
+        1.7615641952131236,
+        2.0646342649622764
+      ]
+    }
+  },
+  "previousArchitectureTracks": {
+    "count": 59,
+    "medianWorstAngularErrorPxAt2048": 0.2538415733696855,
+    "p90WorstAngularErrorPxAt2048": 0.4851838973853802,
+    "positiveDepthFraction": 1.0
+  },
+  "boundaryComparisons": [
+    {
+      "from": "IQpKGHf2E0LPNCTrkDoi48",
+      "to": "lx69EJTLqfSDKd1MgbrtYo",
+      "ids": [
+        "2152348192153605",
+        "1128468699951242"
+      ],
+      "baselineM": 4.044798749851059,
+      "reciprocalMatches": 797,
+      "positiveDepthMatches": 743,
+      "under1p5Px": 733,
+      "medianWorstAngularErrorPxAt2048Positive": 0.10589883257420482,
+      "medianAcceptedErrorPxAt2048": 0.10332457156334321
+    },
+    {
+      "from": "lx69EJTLqfSDKd1MgbrtYo",
+      "to": "rixFvqWNo7jd0RDzZCtH5b",
+      "ids": [
+        "1418066577072877",
+        "1190017796724695"
+      ],
+      "baselineM": 2.068497217508999,
+      "reciprocalMatches": 742,
+      "positiveDepthMatches": 665,
+      "under1p5Px": 614,
+      "medianWorstAngularErrorPxAt2048Positive": 0.3019361162776849,
+      "medianAcceptedErrorPxAt2048": 0.27599863065698604
+    },
+    {
+      "from": "rixFvqWNo7jd0RDzZCtH5b",
+      "to": "WS85oqDfABQcTmxRhGF0uv",
+      "ids": [
+        "1831376091437502",
+        "1657749672761192"
+      ],
+      "baselineM": 1.1701670062139928,
+      "reciprocalMatches": 450,
+      "positiveDepthMatches": 282,
+      "under1p5Px": 262,
+      "medianWorstAngularErrorPxAt2048Positive": 0.3020816100063526,
+      "medianAcceptedErrorPxAt2048": 0.2912923593509579
+    },
+    {
+      "from": "WS85oqDfABQcTmxRhGF0uv",
+      "to": "aQPvSjIhoViJLgMOdcxnEp",
+      "ids": [
+        "1465867939032468",
+        "1875548183573593"
+      ],
+      "baselineM": 3.7329117030462706,
+      "reciprocalMatches": 323,
+      "positiveDepthMatches": 313,
+      "under1p5Px": 302,
+      "medianWorstAngularErrorPxAt2048Positive": 0.1239479419299664,
+      "medianAcceptedErrorPxAt2048": 0.1203612313091295
+    },
+    {
+      "from": "aQPvSjIhoViJLgMOdcxnEp",
+      "to": "q4a2U8eQ9TOWoP3ISYLvwf",
+      "ids": [
+        "1749432750086085",
+        "29403800289283898"
+      ],
+      "baselineM": 1.947167282200189,
+      "reciprocalMatches": 649,
+      "positiveDepthMatches": 587,
+      "under1p5Px": 582,
+      "medianWorstAngularErrorPxAt2048Positive": 0.08125936082427358,
+      "medianAcceptedErrorPxAt2048": 0.08089370575887667
+    }
+  ]
+}
