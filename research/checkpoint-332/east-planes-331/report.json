@@ -1,0 +1,845 @@
+{
+  "stereoPoints": 224468,
+  "referenceMaps": 14,
+  "fitReferenceMaps": 10,
+  "heldReferenceOrdinals": [
+    2,
+    6,
+    10,
+    13
+  ],
+  "testedPlanes": 32,
+  "acceptedPlanes": 23,
+  "acceptedBuildings": 9,
+  "accepted": [
+    {
+      "name": "Citigroup Tower",
+      "edgeIndex": 4,
+      "centerXZ": [
+        909.5,
+        447.40999999999997
+      ],
+      "normalXZ": [
+        -0.7425334562498447,
+        0.6698089775075131
+      ],
+      "tangentXZ": [
+        -0.6698089775075131,
+        -0.7425334562498447
+      ],
+      "mapLengthM": 48.40185946841303,
+      "mapHeightM": 155.4,
+      "planeShiftM": -5.408228151003523,
+      "trainDepthSamples": 2475,
+      "testDepthSamples": 993,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 3,
+      "observedAlongRangeM": [
+        -34.85707980065839,
+        36.71512865142697
+      ],
+      "observedHeightRangeM": [
+        69.28951492309571,
+        172.2217300415039
+      ],
+      "fitMedianM": 3.5207859668420296,
+      "priorMedianOnFitM": 4.500811244488949,
+      "internalHeldReferenceMedianM": 2.7848629693556743,
+      "priorMedianOnHeldReferenceM": 3.5510430837441054,
+      "accepted": true
+    },
+    {
+      "name": "HSBC Building",
+      "edgeIndex": 5,
+      "centerXZ": [
+        995.41,
+        125.56
+      ],
+      "normalXZ": [
+        -0.9992549260967794,
+        0.03859524156318196
+      ],
+      "tangentXZ": [
+        0.03859524156318196,
+        0.9992549260967794
+      ],
+      "mapLengthM": 33.16471016004813,
+      "mapHeightM": 249.9,
+      "planeShiftM": 7.537990140624871,
+      "trainDepthSamples": 2177,
+      "testDepthSamples": 393,
+      "trainReferenceViews": 10,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -30.286186070262264,
+        15.902545415784187
+      ],
+      "observedHeightRangeM": [
+        98.24927520751953,
+        231.79397583007812
+      ],
+      "fitMedianM": 4.09685127215261,
+      "priorMedianOnFitM": 7.56334049950424,
+      "internalHeldReferenceMedianM": 4.821180214208821,
+      "priorMedianOnHeldReferenceM": 8.288818822824464,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 7,
+      "centerXZ": [
+        1082.9499999999998,
+        68.665
+      ],
+      "normalXZ": [
+        -0.9636473821633358,
+        -0.2671773247297567
+      ],
+      "tangentXZ": [
+        -0.2671773247297567,
+        0.9636473821633358
+      ],
+      "mapLengthM": 14.372477169924446,
+      "mapHeightM": 259.9,
+      "planeShiftM": 38.62586589586149,
+      "trainDepthSamples": 2134,
+      "testDepthSamples": 737,
+      "trainReferenceViews": 10,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -22.180034330456124,
+        13.455688238527053
+      ],
+      "observedHeightRangeM": [
+        129.53864593505858,
+        239.26106948852538
+      ],
+      "fitMedianM": 4.02103951188878,
+      "priorMedianOnFitM": 39.35608100602781,
+      "internalHeldReferenceMedianM": 3.91264179400293,
+      "priorMedianOnHeldReferenceM": 39.0675440817791,
+      "accepted": true
+    },
+    {
+      "name": "Citigroup Tower",
+      "edgeIndex": 0,
+      "centerXZ": [
+        924.7,
+        379.28
+      ],
+      "normalXZ": [
+        -0.6566907020654095,
+        -0.7541600107542428
+      ],
+      "tangentXZ": [
+        0.7541600107542428,
+        -0.6566907020654095
+      ],
+      "mapLengthM": 114.0871947240356,
+      "mapHeightM": 155.4,
+      "planeShiftM": -8.105597202416769,
+      "trainDepthSamples": 1912,
+      "testDepthSamples": 691,
+      "trainReferenceViews": 10,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -69.62294006973839,
+        22.411550979056123
+      ],
+      "observedHeightRangeM": [
+        74.91382904052735,
+        173.31472778320312
+      ],
+      "fitMedianM": 4.198294684750464,
+      "priorMedianOnFitM": 8.583117074122523,
+      "internalHeldReferenceMedianM": 4.4805619071098,
+      "priorMedianOnHeldReferenceM": 9.350379438691599,
+      "accepted": true
+    },
+    {
+      "name": "Citigroup Tower",
+      "edgeIndex": 5,
+      "centerXZ": [
+        887.4849999999999,
+        423.09000000000003
+      ],
+      "normalXZ": [
+        -0.7380701557553457,
+        0.6747239770330379
+      ],
+      "tangentXZ": [
+        -0.6747239770330379,
+        -0.7380701557553457
+      ],
+      "mapLengthM": 17.207036351446465,
+      "mapHeightM": 155.4,
+      "planeShiftM": 3.341199709617953,
+      "trainDepthSamples": 1851,
+      "testDepthSamples": 695,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 3,
+      "observedAlongRangeM": [
+        -23.72242891185305,
+        21.89423449359363
+      ],
+      "observedHeightRangeM": [
+        74.92538070678711,
+        169.03060150146484
+      ],
+      "fitMedianM": 3.860645900677907,
+      "priorMedianOnFitM": 4.430560188296338,
+      "internalHeldReferenceMedianM": 3.5549875243568647,
+      "priorMedianOnHeldReferenceM": 2.8116813684511253,
+      "accepted": true
+    },
+    {
+      "name": "HSBC Building",
+      "edgeIndex": 6,
+      "centerXZ": [
+        1006.855,
+        145.53
+      ],
+      "normalXZ": [
+        -0.30015944038121734,
+        0.9538890450938382
+      ],
+      "tangentXZ": [
+        0.9538890450938382,
+        0.30015944038121734
+      ],
+      "mapLengthM": 22.654626459070137,
+      "mapHeightM": 249.9,
+      "planeShiftM": -8.191446893756044,
+      "trainDepthSamples": 1831,
+      "testDepthSamples": 707,
+      "trainReferenceViews": 10,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -26.644475934214157,
+        26.939283125752866
+      ],
+      "observedHeightRangeM": [
+        108.56996536254883,
+        242.68903350830078
+      ],
+      "fitMedianM": 3.7382881905158794,
+      "priorMedianOnFitM": 8.62054357751784,
+      "internalHeldReferenceMedianM": 3.766378430825812,
+      "priorMedianOnHeldReferenceM": 10.294222867731849,
+      "accepted": true
+    },
+    {
+      "name": "HSBC Building",
+      "edgeIndex": 4,
+      "centerXZ": [
+        998.605,
+        104.145
+      ],
+      "normalXZ": [
+        -0.7840950463698186,
+        -0.6206407642576437
+      ],
+      "tangentXZ": [
+        -0.6206407642576437,
+        0.7840950463698186
+      ],
+      "mapLengthM": 12.358195661179712,
+      "mapHeightM": 249.9,
+      "planeShiftM": -7.11120897905379,
+      "trainDepthSamples": 1805,
+      "testDepthSamples": 678,
+      "trainReferenceViews": 10,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -22.782477974297212,
+        22.365618227518137
+      ],
+      "observedHeightRangeM": [
+        98.0578125,
+        235.86409912109374
+      ],
+      "fitMedianM": 3.9517293623073266,
+      "priorMedianOnFitM": 6.860075018469207,
+      "internalHeldReferenceMedianM": 4.8130356407391695,
+      "priorMedianOnHeldReferenceM": 9.379171851061214,
+      "accepted": true
+    },
+    {
+      "name": "Shangri-La",
+      "edgeIndex": 1,
+      "centerXZ": [
+        901.115,
+        172.195
+      ],
+      "normalXZ": [
+        -0.8246062196497158,
+        0.5657071526107875
+      ],
+      "tangentXZ": [
+        0.5657071526107875,
+        0.8246062196497158
+      ],
+      "mapLengthM": 31.518074179746417,
+      "mapHeightM": 159.1,
+      "planeShiftM": 2.176373681844326,
+      "trainDepthSamples": 1802,
+      "testDepthSamples": 579,
+      "trainReferenceViews": 10,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -29.53725079611461,
+        29.760819044947134
+      ],
+      "observedHeightRangeM": [
+        87.03603820800781,
+        163.22626342773435
+      ],
+      "fitMedianM": 4.185621481675138,
+      "priorMedianOnFitM": 4.1161997934840135,
+      "internalHeldReferenceMedianM": 6.528728860041979,
+      "priorMedianOnHeldReferenceM": 6.076030555568066,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 6,
+      "centerXZ": [
+        1089.605,
+        52.775000000000006
+      ],
+      "normalXZ": [
+        -0.8842433405399732,
+        -0.4670264603967413
+      ],
+      "tangentXZ": [
+        -0.4670264603967413,
+        0.8842433405399732
+      ],
+      "mapLengthM": 20.277223675838872,
+      "mapHeightM": 259.9,
+      "planeShiftM": 6.625384248272805,
+      "trainDepthSamples": 1690,
+      "testDepthSamples": 405,
+      "trainReferenceViews": 10,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -25.163409901382472,
+        25.242248688312873
+      ],
+      "observedHeightRangeM": [
+        115.76480522155762,
+        247.914208984375
+      ],
+      "fitMedianM": 4.084663856656985,
+      "priorMedianOnFitM": 6.068972689540706,
+      "internalHeldReferenceMedianM": 4.700528401436358,
+      "priorMedianOnHeldReferenceM": 4.851829615200675,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 5,
+      "centerXZ": [
+        1099.835,
+        40.525000000000006
+      ],
+      "normalXZ": [
+        -0.5131168559552904,
+        -0.8583187590485003
+      ],
+      "tangentXZ": [
+        -0.8583187590485003,
+        0.5131168559552904
+      ],
+      "mapLengthM": 12.804100905569287,
+      "mapHeightM": 259.9,
+      "planeShiftM": 7.939693483610348,
+      "trainDepthSamples": 1337,
+      "testDepthSamples": 423,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -21.203882993142557,
+        21.242100783273457
+      ],
+      "observedHeightRangeM": [
+        129.55853881835938,
+        248.30794677734374
+      ],
+      "fitMedianM": 2.894043976754199,
+      "priorMedianOnFitM": 8.120907765411102,
+      "internalHeldReferenceMedianM": 3.841833198830015,
+      "priorMedianOnHeldReferenceM": 5.320299265158566,
+      "accepted": true
+    },
+    {
+      "name": "\u9999\u683c\u91cc\u62c9\u9152\u5e97",
+      "edgeIndex": 1,
+      "centerXZ": [
+        754.66,
+        240.295
+      ],
+      "normalXZ": [
+        -0.8938299667164427,
+        0.44840605548953416
+      ],
+      "tangentXZ": [
+        0.44840605548953416,
+        0.8938299667164427
+      ],
+      "mapLengthM": 36.88621016043796,
+      "mapHeightM": 166.5,
+      "planeShiftM": -6.27088757135192,
+      "trainDepthSamples": 1187,
+      "testDepthSamples": 506,
+      "trainReferenceViews": 8,
+      "testReferenceViews": 3,
+      "observedAlongRangeM": [
+        -32.30603941535481,
+        9.255823873080729
+      ],
+      "observedHeightRangeM": [
+        28.378428649902343,
+        101.55141220092774
+      ],
+      "fitMedianM": 3.5739443457094877,
+      "priorMedianOnFitM": 5.700938631443684,
+      "internalHeldReferenceMedianM": 4.987307703780939,
+      "priorMedianOnHeldReferenceM": 10.17262423247579,
+      "accepted": true
+    },
+    {
+      "name": "Shanghai Tower",
+      "edgeIndex": 27,
+      "centerXZ": [
+        1410.7649999999999,
+        434.28
+      ],
+      "normalXZ": [
+        -0.7583072709400153,
+        -0.6518972947017851
+      ],
+      "tangentXZ": [
+        -0.6518972947017851,
+        0.7583072709400153
+      ],
+      "mapLengthM": 27.535012257124635,
+      "mapHeightM": 632.0,
+      "planeShiftM": 2.489755742348396,
+      "trainDepthSamples": 1091,
+      "testDepthSamples": 355,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -26.74185007274611,
+        27.992675344329395
+      ],
+      "observedHeightRangeM": [
+        303.5742950439453,
+        422.5209503173828
+      ],
+      "fitMedianM": 4.249975121589077,
+      "priorMedianOnFitM": 4.389649737042965,
+      "internalHeldReferenceMedianM": 4.865945445802663,
+      "priorMedianOnHeldReferenceM": 4.654255087206679,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 8,
+      "centerXZ": [
+        1086.81,
+        80.53999999999999
+      ],
+      "normalXZ": [
+        -0.6504666603700795,
+        0.7595348074624333
+      ],
+      "tangentXZ": [
+        0.7595348074624333,
+        0.6504666603700795
+      ],
+      "mapLengthM": 15.219842311929469,
+      "mapHeightM": 259.9,
+      "planeShiftM": 10.92557489058979,
+      "trainDepthSamples": 1067,
+      "testDepthSamples": 346,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -23.96307879929059,
+        20.075177816236906
+      ],
+      "observedHeightRangeM": [
+        117.54797668457032,
+        242.29362030029296
+      ],
+      "fitMedianM": 3.1372545331618618,
+      "priorMedianOnFitM": 10.422548478810558,
+      "internalHeldReferenceMedianM": 2.768555580703323,
+      "priorMedianOnHeldReferenceM": 10.81741573361675,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 0,
+      "centerXZ": [
+        1103.3899999999999,
+        90.925
+      ],
+      "normalXZ": [
+        -0.4495279718914942,
+        0.8932662550925787
+      ],
+      "tangentXZ": [
+        0.8932662550925787,
+        0.4495279718914942
+      ],
+      "mapLengthM": 24.180920164460368,
+      "mapHeightM": 259.9,
+      "planeShiftM": -8.442644515767745,
+      "trainDepthSamples": 977,
+      "testDepthSamples": 605,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -27.900988154670287,
+        26.54017887526206
+      ],
+      "observedHeightRangeM": [
+        124.87088775634766,
+        243.5952392578125
+      ],
+      "fitMedianM": 3.0592646535971877,
+      "priorMedianOnFitM": 8.79969994518414,
+      "internalHeldReferenceMedianM": 4.711468036428821,
+      "priorMedianOnHeldReferenceM": 11.420321497067048,
+      "accepted": true
+    },
+    {
+      "name": "Shanghai World Financial Center",
+      "edgeIndex": 13,
+      "centerXZ": [
+        1578.3899999999999,
+        336.37
+      ],
+      "normalXZ": [
+        -0.9961033608891959,
+        0.0881935055729623
+      ],
+      "tangentXZ": [
+        -0.0881935055729623,
+        -0.9961033608891959
+      ],
+      "mapLengthM": 33.10901387839874,
+      "mapHeightM": 492.0,
+      "planeShiftM": -23.732509005113798,
+      "trainDepthSamples": 957,
+      "testDepthSamples": 202,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -24.603518345877312,
+        30.43910306692036
+      ],
+      "observedHeightRangeM": [
+        312.6346740722656,
+        420.9375854492188
+      ],
+      "fitMedianM": 3.7993789071114357,
+      "priorMedianOnFitM": 24.412994541797797,
+      "internalHeldReferenceMedianM": 5.6700990071236,
+      "priorMedianOnHeldReferenceM": 18.536005945528675,
+      "accepted": true
+    },
+    {
+      "name": "Shanghai Tower",
+      "edgeIndex": 26,
+      "centerXZ": [
+        1426.275,
+        418.395
+      ],
+      "normalXZ": [
+        -0.6401265803397239,
+        -0.7682694586813739
+      ],
+      "tangentXZ": [
+        -0.7682694586813739,
+        0.6401265803397239
+      ],
+      "mapLengthM": 17.01226028486509,
+      "mapHeightM": 632.0,
+      "planeShiftM": -2.932262295068794,
+      "trainDepthSamples": 946,
+      "testDepthSamples": 175,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 3,
+      "observedAlongRangeM": [
+        -19.385272934219635,
+        24.13994594917854
+      ],
+      "observedHeightRangeM": [
+        307.3955383300781,
+        422.47808837890625
+      ],
+      "fitMedianM": 4.498047551451582,
+      "priorMedianOnFitM": 4.248442058937705,
+      "internalHeldReferenceMedianM": 3.6597601311415993,
+      "priorMedianOnHeldReferenceM": 4.073792241851549,
+      "accepted": true
+    },
+    {
+      "name": "Shanghai Tower",
+      "edgeIndex": 29,
+      "centerXZ": [
+        1392.8200000000002,
+        460.555
+      ],
+      "normalXZ": [
+        -0.8759047919365195,
+        -0.48248398466958736
+      ],
+      "tangentXZ": [
+        -0.48248398466958736,
+        0.8759047919365195
+      ],
+      "mapLengthM": 14.259540665813839,
+      "mapHeightM": 632.0,
+      "planeShiftM": 12.752337687004491,
+      "trainDepthSamples": 830,
+      "testDepthSamples": 326,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -23.17967357403327,
+        14.475295984289632
+      ],
+      "observedHeightRangeM": [
+        291.7800582885742,
+        419.6088638305664
+      ],
+      "fitMedianM": 4.318834312349423,
+      "priorMedianOnFitM": 12.917258108232808,
+      "internalHeldReferenceMedianM": 4.6373050004288086,
+      "priorMedianOnHeldReferenceM": 12.809360912300317,
+      "accepted": true
+    },
+    {
+      "name": "\u9999\u683c\u91cc\u62c9\u9152\u5e97",
+      "edgeIndex": 0,
+      "centerXZ": [
+        769.395,
+        212.31
+      ],
+      "normalXZ": [
+        -0.4471358310565301,
+        -0.8944660689961281
+      ],
+      "tangentXZ": [
+        -0.8944660689961281,
+        0.4471358310565301
+      ],
+      "mapLengthM": 51.43850794881204,
+      "mapHeightM": 166.5,
+      "planeShiftM": 6.731799455703468,
+      "trainDepthSamples": 811,
+      "testDepthSamples": 208,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 4,
+      "observedAlongRangeM": [
+        -21.43672191483656,
+        35.557962116158286
+      ],
+      "observedHeightRangeM": [
+        27.773682594299316,
+        102.30862808227539
+      ],
+      "fitMedianM": 3.5208671419094486,
+      "priorMedianOnFitM": 6.468899823410539,
+      "internalHeldReferenceMedianM": 5.5861976990001025,
+      "priorMedianOnHeldReferenceM": 2.2329712557094497,
+      "accepted": true
+    },
+    {
+      "name": "Shanghai Tower",
+      "edgeIndex": 5,
+      "centerXZ": [
+        1421.4050000000002,
+        499.57
+      ],
+      "normalXZ": [
+        -0.19190586694522185,
+        0.9814133370970679
+      ],
+      "tangentXZ": [
+        0.9814133370970679,
+        0.19190586694522185
+      ],
+      "mapLengthM": 17.821237330780374,
+      "mapHeightM": 632.0,
+      "planeShiftM": -23.302269552998542,
+      "trainDepthSamples": 789,
+      "testDepthSamples": 43,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 3,
+      "observedAlongRangeM": [
+        -24.730032504847447,
+        22.22089177974351
+      ],
+      "observedHeightRangeM": [
+        293.0941650390625,
+        421.16088256835934
+      ],
+      "fitMedianM": 3.7722310717001406,
+      "priorMedianOnFitM": 23.893148713544715,
+      "internalHeldReferenceMedianM": 4.2539958887127405,
+      "priorMedianOnHeldReferenceM": 20.995664242381494,
+      "accepted": true
+    },
+    {
+      "name": "Shanghai Tower",
+      "edgeIndex": 4,
+      "centerXZ": [
+        1406.66,
+        495.67
+      ],
+      "normalXZ": [
+        -0.3428741871299855,
+        0.939381334602701
+      ],
+      "tangentXZ": [
+        0.939381334602701,
+        0.3428741871299855
+      ],
+      "mapLengthM": 12.774364954861747,
+      "mapHeightM": 632.0,
+      "planeShiftM": -19.329714304586524,
+      "trainDepthSamples": 705,
+      "testDepthSamples": 146,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -21.275813013550056,
+        22.11312788285661
+      ],
+      "observedHeightRangeM": [
+        295.8329284667969,
+        414.06480102539064
+      ],
+      "fitMedianM": 3.7970310708925847,
+      "priorMedianOnFitM": 20.613218588859954,
+      "internalHeldReferenceMedianM": 4.939116437543271,
+      "priorMedianOnHeldReferenceM": 15.958276472091303,
+      "accepted": true
+    },
+    {
+      "name": "Jin Mao Tower",
+      "edgeIndex": 1,
+      "centerXZ": [
+        1426.005,
+        254.1
+      ],
+      "normalXZ": [
+        -0.9999962180150918,
+        0.0027502646260016005
+      ],
+      "tangentXZ": [
+        -0.0027502646260016005,
+        -0.9999962180150918
+      ],
+      "mapLengthM": 18.180068756745676,
+      "mapHeightM": 420.5,
+      "planeShiftM": -17.354202798297173,
+      "trainDepthSamples": 634,
+      "testDepthSamples": 83,
+      "trainReferenceViews": 10,
+      "testReferenceViews": 3,
+      "observedAlongRangeM": [
+        -23.60393669847531,
+        21.283452575034875
+      ],
+      "observedHeightRangeM": [
+        286.21502075195315,
+        393.78843841552737
+      ],
+      "fitMedianM": 4.049461207757973,
+      "priorMedianOnFitM": 17.220648720981078,
+      "internalHeldReferenceMedianM": 3.4940440579240786,
+      "priorMedianOnHeldReferenceM": 16.168823913808282,
+      "accepted": true
+    },
+    {
+      "name": "Shanghai World Financial Center",
+      "edgeIndex": 12,
+      "centerXZ": [
+        1580.54,
+        360.62
+      ],
+      "normalXZ": [
+        -0.9960701246698248,
+        0.08856809098224669
+      ],
+      "tangentXZ": [
+        -0.08856809098224669,
+        -0.9960701246698248
+      ],
+      "mapLengthM": 15.581232300431175,
+      "mapHeightM": 492.0,
+      "planeShiftM": 1.9295311495006067,
+      "trainDepthSamples": 564,
+      "testDepthSamples": 92,
+      "trainReferenceViews": 9,
+      "testReferenceViews": 3,
+      "observedAlongRangeM": [
+        -19.26462383793046,
+        23.990574058223263
+      ],
+      "observedHeightRangeM": [
+        313.04919891357423,
+        419.18894042968753
+      ],
+      "fitMedianM": 4.05985635684851,
+      "priorMedianOnFitM": 3.9647493440094044,
+      "internalHeldReferenceMedianM": 3.9541568409706915,
+      "priorMedianOnHeldReferenceM": 4.263319878938281,
+      "accepted": true
+    },
+    {
+      "name": "BEA Financial Tower",
+      "edgeIndex": 8,
+      "centerXZ": [
+        1092.455,
+        416.69
+      ],
+      "normalXZ": [
+        -0.8173698795661839,
+        0.57611325273592
+      ],
+      "tangentXZ": [
+        -0.57611325273592,
+        -0.8173698795661839
+      ],
+      "mapLengthM": 47.542735512378826,
+      "mapHeightM": 197.7,
+      "planeShiftM": -17.773274424569887,
+      "trainDepthSamples": 265,
+      "testDepthSamples": 83,
+      "trainReferenceViews": 4,
+      "testReferenceViews": 3,
+      "observedAlongRangeM": [
+        -38.39974477375512,
+        29.322943405527273
+      ],
+      "observedHeightRangeM": [
+        152.23646240234376,
+        197.0855712890625
+      ],
+      "fitMedianM": 4.195089905013102,
+      "priorMedianOnFitM": 17.859589486809732,
+      "internalHeldReferenceMedianM": 4.452426784658087,
+      "priorMedianOnHeldReferenceM": 17.417601187267437,
+      "accepted": true
+    }
+  ],
+  "limits": "Vertical map-edge orientations and fitted normal shifts, with actual cross-checked stereo. Internal reference-depth holdout only, not independent photo appearance. Overlapping candidate planes may represent wrong adjacent structures. Further projection/whole-photo validation needed."
+}

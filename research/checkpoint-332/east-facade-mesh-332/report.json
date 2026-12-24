@@ -1,0 +1,311 @@
+{
+  "planes": 10,
+  "buildings": 6,
+  "vertices": 2327,
+  "triangles": 3612,
+  "observedAreaM2": 19568.0,
+  "boundedFillAreaM2": 9328.0,
+  "rows": [
+    {
+      "building": "Citigroup Tower",
+      "edge": 4,
+      "axisXZ": [
+        913.5157903411523,
+        443.78752023204896
+      ],
+      "normalXZ": [
+        -0.7425334562498447,
+        0.6698089775075131
+      ],
+      "tangentXZ": [
+        -0.6698089775075131,
+        -0.7425334562498447
+      ],
+      "heightBounds": [
+        65.28951492309571,
+        167.4
+      ],
+      "alongBounds": [
+        -30.200929734206515,
+        30.200929734206515
+      ],
+      "observedCells": 220,
+      "boundedFilledCells": 54,
+      "areaM2": 4384.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 1783,
+      "heldReferenceMedianM": 2.7848629693556743
+    },
+    {
+      "building": "HSBC Building",
+      "edge": 5,
+      "axisXZ": [
+        987.8776262191116,
+        125.85093055037831
+      ],
+      "normalXZ": [
+        -0.9992549260967794,
+        0.03859524156318196
+      ],
+      "tangentXZ": [
+        0.03859524156318196,
+        0.9992549260967794
+      ],
+      "heightBounds": [
+        94.24927520751953,
+        235.79397583007812
+      ],
+      "alongBounds": [
+        -22.582355080024065,
+        19.90254541578419
+      ],
+      "observedCells": 219,
+      "boundedFilledCells": 87,
+      "areaM2": 4896.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 1597,
+      "heldReferenceMedianM": 4.821180214208821
+    },
+    {
+      "building": "Citigroup Tower",
+      "edge": 0,
+      "axisXZ": [
+        930.0228703175145,
+        385.39291727334415
+      ],
+      "normalXZ": [
+        -0.6566907020654095,
+        -0.7541600107542428
+      ],
+      "tangentXZ": [
+        0.7541600107542428,
+        -0.6566907020654095
+      ],
+      "heightBounds": [
+        70.91382904052735,
+        167.4
+      ],
+      "alongBounds": [
+        -63.0435973620178,
+        26.411550979056123
+      ],
+      "observedCells": 115,
+      "boundedFilledCells": 62,
+      "areaM2": 2832.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 1298,
+      "heldReferenceMedianM": 4.4805619071098
+    },
+    {
+      "building": "HSBC Building",
+      "edge": 6,
+      "axisXZ": [
+        1009.3137401155423,
+        137.71626854457816
+      ],
+      "normalXZ": [
+        -0.30015944038121734,
+        0.9538890450938382
+      ],
+      "tangentXZ": [
+        0.9538890450938382,
+        0.30015944038121734
+      ],
+      "heightBounds": [
+        104.56996536254883,
+        246.68903350830078
+      ],
+      "alongBounds": [
+        -17.32731322953507,
+        17.32731322953507
+      ],
+      "observedCells": 126,
+      "boundedFilledCells": 71,
+      "areaM2": 3152.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 927,
+      "heldReferenceMedianM": 3.766378430825812
+    },
+    {
+      "building": "Shangri-La",
+      "edge": 1,
+      "axisXZ": [
+        899.3203487256692,
+        173.4261901585732
+      ],
+      "normalXZ": [
+        -0.8246062196497158,
+        0.5657071526107875
+      ],
+      "tangentXZ": [
+        0.5657071526107875,
+        0.8246062196497158
+      ],
+      "heightBounds": [
+        83.03603820800781,
+        167.22626342773435
+      ],
+      "alongBounds": [
+        -21.75903708987321,
+        21.75903708987321
+      ],
+      "observedCells": 144,
+      "boundedFilledCells": 90,
+      "areaM2": 3744.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 1174,
+      "heldReferenceMedianM": 6.528728860041979
+    },
+    {
+      "building": "Two International Finance Center",
+      "edge": 6,
+      "axisXZ": [
+        1083.7465480999463,
+        49.68077024576083
+      ],
+      "normalXZ": [
+        -0.8842433405399732,
+        -0.4670264603967413
+      ],
+      "tangentXZ": [
+        -0.4670264603967413,
+        0.8842433405399732
+      ],
+      "heightBounds": [
+        111.76480522155762,
+        251.914208984375
+      ],
+      "alongBounds": [
+        -16.138611837919434,
+        16.138611837919434
+      ],
+      "observedCells": 143,
+      "boundedFilledCells": 80,
+      "areaM2": 3568.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 1088,
+      "heldReferenceMedianM": 4.700528401436358
+    },
+    {
+      "building": "Two International Finance Center",
+      "edge": 5,
+      "axisXZ": [
+        1095.7610094424413,
+        33.710212141922106
+      ],
+      "normalXZ": [
+        -0.5131168559552904,
+        -0.8583187590485003
+      ],
+      "tangentXZ": [
+        -0.8583187590485003,
+        0.5131168559552904
+      ],
+      "heightBounds": [
+        125.55853881835938,
+        252.30794677734374
+      ],
+      "alongBounds": [
+        -12.402050452784643,
+        12.402050452784643
+      ],
+      "observedCells": 92,
+      "boundedFilledCells": 45,
+      "areaM2": 2192.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 776,
+      "heldReferenceMedianM": 3.841833198830015
+    },
+    {
+      "building": "\u9999\u683c\u91cc\u62c9\u9152\u5e97",
+      "edge": 1,
+      "axisXZ": [
+        760.265107229184,
+        237.48309603971174
+      ],
+      "normalXZ": [
+        -0.8938299667164427,
+        0.44840605548953416
+      ],
+      "tangentXZ": [
+        0.44840605548953416,
+        0.8938299667164427
+      ],
+      "heightBounds": [
+        24.378428649902343,
+        105.55141220092774
+      ],
+      "alongBounds": [
+        -24.44310508021898,
+        13.255823873080729
+      ],
+      "observedCells": 75,
+      "boundedFilledCells": 51,
+      "areaM2": 2016.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 886,
+      "heldReferenceMedianM": 4.987307703780939
+    },
+    {
+      "building": "\u9999\u683c\u91cc\u62c9\u9152\u5e97",
+      "edge": 0,
+      "axisXZ": [
+        766.3849712558681,
+        206.28863380358663
+      ],
+      "normalXZ": [
+        -0.4471358310565301,
+        -0.8944660689961281
+      ],
+      "tangentXZ": [
+        -0.8944660689961281,
+        0.4471358310565301
+      ],
+      "heightBounds": [
+        23.773682594299316,
+        106.30862808227539
+      ],
+      "alongBounds": [
+        -25.43672191483656,
+        31.71925397440602
+      ],
+      "observedCells": 63,
+      "boundedFilledCells": 23,
+      "areaM2": 1376.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 740,
+      "heldReferenceMedianM": 5.5861976990001025
+    },
+    {
+      "building": "BEA Financial Tower",
+      "edge": 8,
+      "axisXZ": [
+        1106.9823391759073,
+        406.4505810594929
+      ],
+      "normalXZ": [
+        -0.8173698795661839,
+        0.57611325273592
+      ],
+      "tangentXZ": [
+        -0.57611325273592,
+        -0.8173698795661839
+      ],
+      "heightBounds": [
+        148.23646240234376,
+        201.0855712890625
+      ],
+      "alongBounds": [
+        -29.771367756189413,
+        29.771367756189413
+      ],
+      "observedCells": 26,
+      "boundedFilledCells": 20,
+      "areaM2": 736.0,
+      "cellSizeM": 4.0,
+      "trainSamples": 197,
+      "heldReferenceMedianM": 4.452426784658087
+    }
+  ],
+  "limits": "Actual cell support from >=2 distinct fitting reference depth maps, plane fitted from training cross-supported stereo with map orientation. Small bounded missing cells inferred; no unobserved full building boxes. Independent whole-photo comparison required."
+}

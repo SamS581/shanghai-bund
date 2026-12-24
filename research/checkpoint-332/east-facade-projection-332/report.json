@@ -1,0 +1,35 @@
+{
+  "vertices": 2327,
+  "triangles": 3612,
+  "trainingTextureViews": 10,
+  "actualColorSupportedPixels": 112447,
+  "directDepthSupportedPixels": 75998,
+  "closerMeasuredOccludedPixels": 15514,
+  "observedVertices": 1605,
+  "holdouts": [
+    {
+      "holdoutOrdinal": 5,
+      "fixedInteriorPixels": 4637,
+      "staticMAE": 0.09679163247346878,
+      "projectedMAE": 0.07652498781681061,
+      "actualSourceSupportFraction": 0.7596861991674672
+    },
+    {
+      "holdoutOrdinal": 15,
+      "fixedInteriorPixels": 4876,
+      "staticMAE": 0.08946637064218521,
+      "projectedMAE": 0.0773734599351883,
+      "actualSourceSupportFraction": 0.7979547567400062
+    },
+    {
+      "holdoutOrdinal": 25,
+      "fixedInteriorPixels": 5881,
+      "staticMAE": 0.09230934083461761,
+      "projectedMAE": 0.07242245227098465,
+      "actualSourceSupportFraction": 0.7007789417136717
+    }
+  ],
+  "meanStaticMAE": 0.0928557813167572,
+  "meanProjectedMAE": 0.07544030000766118,
+  "limits": "Measured-supported plane patches only; bounded 2px stereo-neighbor texture support; closer measured foreground excluded. No holdout reference map used for fitting or texture; whole-photo holdouts evaluation only."
+}
