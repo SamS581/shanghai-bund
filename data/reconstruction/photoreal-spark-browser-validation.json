@@ -1,0 +1,203 @@
+{
+  "sparkVersion": "2.4.0",
+  "model": "100-step CPU pilot, 252026 Gaussians, standard PLY",
+  "fullModel": {
+    "results": [
+      {
+        "name": "1130031850037058_0_0.jpg",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0.20575798178484206,
+          0.08669931126086539,
+          3.1573232449379134
+        ],
+        "points": 252026
+      },
+      {
+        "name": "1130031850037058_180_0.jpg",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0.20575798178484206,
+          0.08669931126086539,
+          3.1573232449379134
+        ],
+        "points": 252026
+      },
+      {
+        "name": "1130031850037058_240_0.jpg",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0.20575798178484206,
+          0.08669931126086539,
+          3.1573232449379134
+        ],
+        "points": 252026
+      },
+      {
+        "name": "1130031850037058_300_0.jpg",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0.20575798178484206,
+          0.08669931126086539,
+          3.1573232449379134
+        ],
+        "points": 252026
+      },
+      {
+        "name": "1130031850037058_240_0.jpg",
+        "offset": [
+          0.8,
+          -0.25,
+          1.5
+        ],
+        "position": [
+          1.005757981784842,
+          -0.16330068873913461,
+          4.657323244937913
+        ],
+        "points": 252026
+      }
+    ],
+    "navDistance": 0.30695405875591586,
+    "errors": [],
+    "networkRequests": []
+  },
+  "smokeSubset": {
+    "results": [
+      {
+        "name": "1130031850037058_0_0.jpg",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0.20575798178484206,
+          0.08669931126086539,
+          3.1573232449379134
+        ],
+        "points": 12000
+      },
+      {
+        "name": "1130031850037058_180_0.jpg",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0.20575798178484206,
+          0.08669931126086539,
+          3.1573232449379134
+        ],
+        "points": 12000
+      },
+      {
+        "name": "1130031850037058_240_0.jpg",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0.20575798178484206,
+          0.08669931126086539,
+          3.1573232449379134
+        ],
+        "points": 12000
+      },
+      {
+        "name": "1130031850037058_300_0.jpg",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0.20575798178484206,
+          0.08669931126086539,
+          3.1573232449379134
+        ],
+        "points": 12000
+      },
+      {
+        "name": "1130031850037058_240_0.jpg",
+        "offset": [
+          0.8,
+          -0.25,
+          1.5
+        ],
+        "position": [
+          1.005757981784842,
+          -0.16330068873913461,
+          4.657323244937913
+        ],
+        "points": 12000
+      }
+    ],
+    "navDistance": 0.30695405875591586,
+    "errors": [],
+    "networkRequests": []
+  },
+  "cpuParityOriginal": {
+    "points": 252026,
+    "views": [
+      {
+        "name": "1130031850037058_0_0.jpg",
+        "meanRGBError": 0.19323400908951358
+      },
+      {
+        "name": "1130031850037058_180_0.jpg",
+        "meanRGBError": 0.05121820840650865
+      },
+      {
+        "name": "1130031850037058_240_0.jpg",
+        "meanRGBError": 0.1356491011862653
+      },
+      {
+        "name": "1130031850037058_300_0.jpg",
+        "meanRGBError": 0.10200209556174472
+      }
+    ],
+    "meanRGBError": 0.12052585356100806
+  },
+  "cpuParityBoundedProjection": {
+    "points": 252026,
+    "views": [
+      {
+        "name": "1130031850037058_0_0.jpg",
+        "meanRGBError": 0.066166427180523
+      },
+      {
+        "name": "1130031850037058_180_0.jpg",
+        "meanRGBError": 0.050285655181844184
+      },
+      {
+        "name": "1130031850037058_240_0.jpg",
+        "meanRGBError": 0.051172973022775785
+      },
+      {
+        "name": "1130031850037058_300_0.jpg",
+        "meanRGBError": 0.06224219459308941
+      }
+    ],
+    "meanRGBError": 0.057466812494558095
+  },
+  "limits": "Browser loading, rendering, translation and keyboard verified in software WebGL. CPU and Spark are not yet pixel identical. Clipped projection reduces cross-renderer error but additional color/splat kernel differences remain. No device FPS claim."
+}

@@ -1332,3 +1332,18 @@ holdout IDs were excluded from source selection. The displayed images
 remain very blurred, but filling genuine observed support before training
 is a material improvement. The augmented 1536-pixel train-only package
 and exact initialization are ready for the next bounded training runs.
+
+### Standard Gaussian browser viewer, independent of the old hybrid
+`quality-viewer.html` and `src/photorealViewer.js` use Spark 2.4.0 / Three.js
+for a proper anisotropic SH PLY viewer. `node scripts/build_photoreal_viewer.mjs`
+produces a self-contained HTML with a local PLY file picker. Five actual
+offline 512-pixel browser views passed, including the 252,026-point 100-step
+CPU model, four calibrated headings at a withheld camera, a translated view,
+and keyboard movement (0.307 m). No network requests or browser errors.
+The 12k-point subset smoke test also passed. Initial CPU/WebGL mean RGB
+difference was 0.1205; limiting off-axis projection and center visibility
+to the corresponding bounds reduced it to 0.0575. The two renderers are
+not pixel-identical, and large nearby splats remain a defect; the new CPU
+training run also limits scale based on distance to training cameras.
+This viewer is an optional diagnostic, not a replacement for the full
+shoreline build or evidence of photorealism.
