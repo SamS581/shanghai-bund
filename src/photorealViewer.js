@@ -167,7 +167,7 @@ async function setSceneLighting(mode){
  const v=sceneMeta.lightingVariants[mode];displayRGB=!!v?.displayRGB;const skyFile=mode==='day'&&overcastDay&&sceneMeta.environment.overcastDaySky?sceneMeta.environment.overcastDaySky.file:(v?.skyFile??sceneMeta.environment.skyFile);
  el('lightingMode').disabled=true;
  try{
-  const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes,v?.reflectionFit);await waterLayer?.update(camera,0);old?.dispose();
+  const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes,v?.reflectionFit,v?.waterAppearance);await waterLayer?.update(camera,0);old?.dispose();
   groundStream?.setTint(v?.groundTint,v?.groundLampFit);fallbackFloor?.setTint(v?.groundTint,v?.groundLampFit);fixturesLayer?.setLighting(mode,v?.nearTint);crowdLayer?.setLighting(mode);
   const detailMeta=mode==='dusk'?sceneMeta.farPhotoDetail:v?.farPhotoDetail;
   detailLayer?.dispose();detailLayer=null;

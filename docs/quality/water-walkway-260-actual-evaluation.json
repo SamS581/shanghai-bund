@@ -1,0 +1,323 @@
+{
+  "rows": [
+    {
+      "id": "day-owner-private-water",
+      "kind": "water",
+      "pixels": 4784,
+      "baseline": 0.09268886595964432,
+      "baselineHighpassStd": 0.04481005668640137,
+      "candidate": 0.0926465168595314,
+      "candidateHighpassStd": 0.044809017330408096,
+      "targetHighpassStd": 0.011973347514867783
+    },
+    {
+      "id": "1128468699951242-0",
+      "kind": "pavement",
+      "pixels": 70953,
+      "baseline": 0.06016617640852928,
+      "baselineHighpassStd": 0.012867688201367855,
+      "candidate": 0.06016617640852928,
+      "candidateHighpassStd": 0.012867688201367855,
+      "targetHighpassStd": 0.04837581887841225
+    },
+    {
+      "id": "1128468699951242-180",
+      "kind": "pavement",
+      "pixels": 71861,
+      "baseline": 0.06214888021349907,
+      "baselineHighpassStd": 0.01213948242366314,
+      "candidate": 0.06214888021349907,
+      "candidateHighpassStd": 0.01213948242366314,
+      "targetHighpassStd": 0.04507710412144661
+    },
+    {
+      "id": "1136015399224441-0",
+      "kind": "pavement",
+      "pixels": 61831,
+      "baseline": 0.07009150087833405,
+      "baselineHighpassStd": 0.012363656423985958,
+      "candidate": 0.07007148116827011,
+      "candidateHighpassStd": 0.01235612016171217,
+      "targetHighpassStd": 0.036802832037210464
+    },
+    {
+      "id": "1136015399224441-180",
+      "kind": "pavement",
+      "pixels": 68814,
+      "baseline": 0.07091937959194183,
+      "baselineHighpassStd": 0.012426967732608318,
+      "candidate": 0.07091937959194183,
+      "candidateHighpassStd": 0.012426967732608318,
+      "targetHighpassStd": 0.04463856294751167
+    },
+    {
+      "id": "1130031850037058-0",
+      "kind": "pavement",
+      "pixels": 69461,
+      "baseline": 0.05552007257938385,
+      "baselineHighpassStd": 0.011885940097272396,
+      "candidate": 0.05510733276605606,
+      "candidateHighpassStd": 0.011775948107242584,
+      "targetHighpassStd": 0.04990946128964424
+    },
+    {
+      "id": "1130031850037058-180",
+      "kind": "pavement",
+      "pixels": 66571,
+      "baseline": 0.06114369258284569,
+      "baselineHighpassStd": 0.012680025771260262,
+      "candidate": 0.061138249933719635,
+      "candidateHighpassStd": 0.01265562791377306,
+      "targetHighpassStd": 0.048538755625486374
+    },
+    {
+      "id": "29988865140803532-0",
+      "kind": "pavement",
+      "pixels": 71810,
+      "baseline": 0.05438544228672981,
+      "baselineHighpassStd": 0.012702872976660728,
+      "candidate": 0.05440410226583481,
+      "candidateHighpassStd": 0.012697017751634121,
+      "targetHighpassStd": 0.04435921460390091
+    },
+    {
+      "id": "29988865140803532-180",
+      "kind": "pavement",
+      "pixels": 65792,
+      "baseline": 0.04534097760915756,
+      "baselineHighpassStd": 0.012945353053510189,
+      "candidate": 0.04529758542776108,
+      "candidateHighpassStd": 0.012927625328302383,
+      "targetHighpassStd": 0.04644047096371651
+    },
+    {
+      "id": "1187590720300691-0",
+      "kind": "pavement",
+      "pixels": 71633,
+      "baseline": 0.04984399676322937,
+      "baselineHighpassStd": 0.012891747988760471,
+      "candidate": 0.04984399676322937,
+      "candidateHighpassStd": 0.012891747988760471,
+      "targetHighpassStd": 0.046225182712078094
+    },
+    {
+      "id": "1187590720300691-180",
+      "kind": "pavement",
+      "pixels": 58290,
+      "baseline": 0.05692168325185776,
+      "baselineHighpassStd": 0.01310464646667242,
+      "candidate": 0.05692168325185776,
+      "candidateHighpassStd": 0.01310477964580059,
+      "targetHighpassStd": 0.05307167395949364
+    },
+    {
+      "id": "1879692499832887-0",
+      "kind": "pavement",
+      "pixels": 77104,
+      "baseline": 0.04789794236421585,
+      "baselineHighpassStd": 0.01280420832335949,
+      "candidate": 0.047863103449344635,
+      "candidateHighpassStd": 0.012764759361743927,
+      "targetHighpassStd": 0.03968413919210434
+    },
+    {
+      "id": "1879692499832887-180",
+      "kind": "pavement",
+      "pixels": 58793,
+      "baseline": 0.08052077889442444,
+      "baselineHighpassStd": 0.011469555087387562,
+      "candidate": 0.08052077889442444,
+      "candidateHighpassStd": 0.011469555087387562,
+      "targetHighpassStd": 0.05181242525577545
+    }
+  ],
+  "groundAggregate": {
+    "baseline": 0.05957504361867905,
+    "candidate": 0.05953356251120567
+  },
+  "frameCount": 34,
+  "networkRequests": 0,
+  "pageErrors": 0,
+  "groundMask": {
+    "rows": [
+      {
+        "id": "near-00",
+        "inputPoints": 269410,
+        "considered": 0,
+        "removed": 0,
+        "baseKeepMask": "near-00-clean-ground-mask.bin",
+        "baseKeptPoints": 269410,
+        "historicDuskMask": "near-00-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 237952,
+        "additionalRemovedHistoric": 0
+      },
+      {
+        "id": "near-01",
+        "inputPoints": 153281,
+        "considered": 107,
+        "removed": 4,
+        "baseKeepMask": "near-01-clean-ground-mask.bin",
+        "baseKeptPoints": 153277,
+        "historicDuskMask": "near-01-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 136052,
+        "additionalRemovedHistoric": 4
+      },
+      {
+        "id": "near-02",
+        "inputPoints": 23812,
+        "considered": 9,
+        "removed": 3,
+        "baseKeepMask": "near-02-clean-ground-mask.bin",
+        "baseKeptPoints": 23809,
+        "historicDuskMask": "near-02-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 17524,
+        "additionalRemovedHistoric": 3
+      },
+      {
+        "id": "near-03",
+        "inputPoints": 107079,
+        "considered": 46,
+        "removed": 0,
+        "baseKeepMask": "near-03-clean-ground-mask.bin",
+        "baseKeptPoints": 107079,
+        "historicDuskMask": "near-03-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 98312,
+        "additionalRemovedHistoric": 0
+      },
+      {
+        "id": "near-04",
+        "inputPoints": 75347,
+        "considered": 0,
+        "removed": 0,
+        "baseKeepMask": "near-04-clean-ground-mask.bin",
+        "baseKeptPoints": 75347,
+        "historicDuskMask": "near-04-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 68612,
+        "additionalRemovedHistoric": 0
+      },
+      {
+        "id": "near-05",
+        "inputPoints": 62320,
+        "considered": 15,
+        "removed": 4,
+        "baseKeepMask": "near-05-clean-ground-mask.bin",
+        "baseKeptPoints": 62316,
+        "historicDuskMask": "near-05-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 57210,
+        "additionalRemovedHistoric": 4
+      },
+      {
+        "id": "near-06",
+        "inputPoints": 38037,
+        "considered": 4,
+        "removed": 0,
+        "baseKeepMask": "near-06-clean-ground-mask.bin",
+        "baseKeptPoints": 38037,
+        "historicDuskMask": "near-06-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 33306,
+        "additionalRemovedHistoric": 0
+      },
+      {
+        "id": "near-07",
+        "inputPoints": 65511,
+        "considered": 0,
+        "removed": 0,
+        "baseKeepMask": "near-07-clean-ground-mask.bin",
+        "baseKeptPoints": 65511,
+        "historicDuskMask": "near-07-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 61267,
+        "additionalRemovedHistoric": 0
+      },
+      {
+        "id": "near-08",
+        "inputPoints": 237730,
+        "considered": 0,
+        "removed": 0,
+        "baseKeepMask": "near-08-clean-ground-mask.bin",
+        "baseKeptPoints": 237730,
+        "historicDuskMask": "near-08-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 223343,
+        "additionalRemovedHistoric": 0
+      },
+      {
+        "id": "near-09",
+        "inputPoints": 127340,
+        "considered": 43,
+        "removed": 4,
+        "baseKeepMask": "near-09-clean-ground-mask.bin",
+        "baseKeptPoints": 127336,
+        "historicDuskMask": "near-09-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 103016,
+        "additionalRemovedHistoric": 4
+      },
+      {
+        "id": "near-10",
+        "inputPoints": 115491,
+        "considered": 2337,
+        "removed": 1214,
+        "baseKeepMask": "near-10-clean-ground-mask.bin",
+        "baseKeptPoints": 114277,
+        "historicDuskMask": "near-10-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 75517,
+        "additionalRemovedHistoric": 1214
+      },
+      {
+        "id": "near-11",
+        "inputPoints": 80872,
+        "considered": 6897,
+        "removed": 5916,
+        "baseKeepMask": "near-11-clean-ground-mask.bin",
+        "baseKeptPoints": 74956,
+        "historicDuskMask": "near-11-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 65414,
+        "additionalRemovedHistoric": 5916
+      },
+      {
+        "id": "near-12",
+        "inputPoints": 230214,
+        "considered": 75,
+        "removed": 55,
+        "baseKeepMask": "near-12-clean-ground-mask.bin",
+        "baseKeptPoints": 230159,
+        "historicDuskMask": "near-12-historic-clean-ground-mask.bin",
+        "historicDuskPoints": 183903,
+        "additionalRemovedHistoric": 55
+      }
+    ],
+    "totalRemoved": 7200,
+    "source": "Actual andreymaznyak Mapillary CC BY-SA 4.0 training masks only",
+    "limits": "Central path within 2.6m and low heights; no source holdouts used. Semantic visibility approximate. Actual browser holdout and walking comparison needed."
+  },
+  "waterTexture": {
+    "textureFile": "day-water-ripple.png",
+    "scaleM": 10.0,
+    "strength": 0.25,
+    "textureStdRGB": [
+      0.02531938999891281,
+      0.02562525123357773,
+      0.026165936142206192
+    ],
+    "trainingWaterCrops": 2,
+    "source": "Owner-authorized training-only river water, high-frequency residual; raster and original photographs are private deliverables only",
+    "details": [
+      {
+        "textureStdRGB": [
+          0.036712076514959335,
+          0.0371323823928833,
+          0.03740767389535904
+        ],
+        "samples": 262144
+      },
+      {
+        "textureStdRGB": [
+          0.0426674485206604,
+          0.04324857518076897,
+          0.04472919926047325
+        ],
+        "samples": 262144
+      }
+    ],
+    "limits": "Physically rectified approximate water plane, residual texture only, not actual animated wave field. Global brightness and reflected city lighting are separate."
+  },
+  "decision": "Daytime ripple selected as subtle real texture only; fixed owner water-color holdout essentially unchanged, no claim of measured wave animation. Ground mask selected conservatively: changes remove 7,200 low-height points already overlaid by pavement, small aggregate improvement from .059575 to .059534; one of 12 regressions of 0.000019, 5 improvements, others tied. All 34 actual offline checks passed; no sweeping realism claim."
+}

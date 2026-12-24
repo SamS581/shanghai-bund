@@ -15,7 +15,7 @@ export class SplatTileStream {
  }
  choose(z){
   const distance=t=>z<t.coreZ[0]?t.coreZ[0]-z:z>t.coreZ[1]?z-t.coreZ[1]:0;
-  const near=this.meta.tiles.filter(t=>t.kind==='near').sort((a,b)=>distance(a)-distance(b)).slice(0,this.maxNear).map(t=>this.historicOverride&&this.mode==='dusk'&&(t.historicDuskFile||t.historicDuskMask)?{...t,id:t.id+'-historic',file:t.historicDuskMask?t.file:t.historicDuskFile,keepMask:t.historicDuskMask??null}:t);
+  const near=this.meta.tiles.filter(t=>t.kind==='near').sort((a,b)=>distance(a)-distance(b)).slice(0,this.maxNear).map(t=>this.historicOverride&&this.mode==='dusk'&&(t.historicDuskFile||t.historicDuskMask)?{...t,id:t.id+'-historic',file:t.historicDuskMask?t.file:t.historicDuskFile,keepMask:t.historicDuskMask??null,keepPoints:t.historicDuskPoints}:t.baseKeepMask?{...t,keepMask:t.baseKeepMask,keepPoints:t.baseKeptPoints}:t);
   const shared=this.meta.tiles.filter(t=>t.kind==='shared'&&(!t.lightingModes||t.lightingModes.includes(this.mode))).map(t=>this.farFile&&t.id==='shared-far'?{...t,id:'shared-far-'+this.mode,file:this.farFile}:t);return [...shared,...near];
  }
  async update(z){
@@ -30,7 +30,7 @@ export class SplatTileStream {
   if(this.loaded.has(t.id))return;
   if(this.pending.has(t.id))return this.pending.get(t.id);
   const job=(async()=>{
-   let bytes=await this.read(t.file);if(t.keepMask){const mask=await this.read(t.keepMask);bytes=filterVertexPLY(bytes,mask,t.historicDuskPoints)}if(t.colorPatch)bytes=patchVertexPLYColor(bytes,await this.read(t.colorPatch),t.restColorScale);
+   let bytes=await this.read(t.file);if(t.keepMask){const mask=await this.read(t.keepMask);bytes=filterVertexPLY(bytes,mask,t.keepPoints??t.historicDuskPoints)}if(t.colorPatch)bytes=patchVertexPLYColor(bytes,await this.read(t.colorPatch),t.restColorScale);
    if(!this.wanted.has(t.id))return;
    const mesh=new SplatMesh({fileBytes:bytes,fileName:t.file,extSplats:true,enableLod:false});
    mesh.position.set(...t.originM).sub(this.origin);mesh.maxSh=2;mesh.userData.kind=t.kind;mesh.userData.lightingTints=t.lightingTints??null;if(t.kind==='near')mesh.recolor.copy(this.nearTint);else if(t.lightingTints?.[this.mode])mesh.recolor.setRGB(...t.lightingTints[this.mode]);
