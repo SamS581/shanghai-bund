@@ -1,0 +1,75 @@
+{
+  "views": [
+    {
+      "photoId": "1130031850037058",
+      "heading": 0,
+      "pixels": 8211,
+      "strict": 0.02380118304977288,
+      "relaxed": 0.02357597407334205,
+      "soft": 0.02207350064083099
+    },
+    {
+      "photoId": "1130031850037058",
+      "heading": 60,
+      "pixels": 25906,
+      "strict": 0.041800623917909285,
+      "relaxed": 0.0395856975624767,
+      "soft": 0.038606290435557654
+    },
+    {
+      "photoId": "1130031850037058",
+      "heading": 120,
+      "pixels": 19093,
+      "strict": 0.04602299884917923,
+      "relaxed": 0.04322508620241631,
+      "soft": 0.04232214408293398
+    },
+    {
+      "photoId": "1130031850037058",
+      "heading": 180,
+      "pixels": 4082,
+      "strict": 0.03475259874457212,
+      "relaxed": 0.029609034427182403,
+      "soft": 0.028743417626759294
+    },
+    {
+      "photoId": "29988865140803532",
+      "heading": 0,
+      "pixels": 8403,
+      "strict": 0.026877430160700447,
+      "relaxed": 0.02653102113389887,
+      "soft": 0.024748171116786073
+    },
+    {
+      "photoId": "29988865140803532",
+      "heading": 60,
+      "pixels": 26286,
+      "strict": 0.039969840377727585,
+      "relaxed": 0.034769798244634754,
+      "soft": 0.03337961919588817
+    },
+    {
+      "photoId": "29988865140803532",
+      "heading": 120,
+      "pixels": 18667,
+      "strict": 0.04626903869266591,
+      "relaxed": 0.0383176801266666,
+      "soft": 0.037416287821326846
+    },
+    {
+      "photoId": "29988865140803532",
+      "heading": 180,
+      "pixels": 3692,
+      "strict": 0.034629913144512366,
+      "relaxed": 0.026978393221472413,
+      "soft": 0.026737161619572323
+    }
+  ],
+  "weightedMAE": {
+    "strict": 0.03994185549026249,
+    "relaxed": 0.036006904875887785,
+    "soft": 0.03488985830899903
+  },
+  "eligiblePixels": 114340,
+  "limits": "Only approximate physical river rays 38\u2013450m east, heldout semantic static eligibility. Does not measure reflections dynamics or full surface."
+}

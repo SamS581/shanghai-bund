@@ -1,0 +1,28 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; training stereo only",
+  "rawSupportedSamples": 86336,
+  "uniqueVoxels": 49793,
+  "multiCameraVoxels": 11824,
+  "selected": 11597,
+  "voxelM": 1.0,
+  "minimumDistanceToRouteM": 95,
+  "trainingCameras": 144,
+  "worldOriginM": [
+    58.79286488137843,
+    2.0385003113340723,
+    226.02270036709996
+  ],
+  "boundsXYZ": [
+    [
+      -262.799662930166,
+      2.051331587494699,
+      -304.6554897124245
+    ],
+    [
+      41.37174699410754,
+      97.21146897550454,
+      507.15856854816553
+    ]
+  ],
+  "limits": "Far west label building, >=2 direct stereo reference support and >=2 source cameras per voxel, local neighbor pruning. Candidate only; may overlap historic facades and may contain erroneous distant geometry."
+}

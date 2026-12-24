@@ -1,0 +1,37 @@
+{
+  "fullSeedCount": 325435,
+  "budget": 380000,
+  "selected": 298925,
+  "distanceBandsM": [
+    0,
+    8,
+    20,
+    45,
+    null
+  ],
+  "originalBandCounts": [
+    76484,
+    47912,
+    58923,
+    142116
+  ],
+  "selectedBandCounts": [
+    76484,
+    36748,
+    50401,
+    135292
+  ],
+  "voxelM": [
+    0.055,
+    0.085,
+    0.145,
+    0.23
+  ],
+  "trainPanoramas": 13,
+  "holdoutsExcluded": 3,
+  "limits": "Deterministic representative subsampling of existing measured points; near-field priority. No heldout data accessed.",
+  "trainingImages": 130,
+  "heldoutImages": 30,
+  "trainingArchiveSha256": "0676cb9d1970914cb4353b17ea9399771964da1bf40fb91d6617b5fce0a24910",
+  "holdoutArchiveSha256": "0f85d0692b6d1b3d558e8cac70a2afd8356b21d1ace21c75f06e75681116bceb"
+}

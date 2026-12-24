@@ -1,0 +1,36 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; original privacy-blurred 7680x3840 images",
+  "worldOriginM": [
+    75.15421218629425,
+    1.992883855395032,
+    272.0182003007168
+  ],
+  "size": 1536,
+  "fovDegrees": 88,
+  "trainingPanoramas": 13,
+  "holdoutPanoramas": 3,
+  "trainingViews": 130,
+  "holdoutViews": 30,
+  "seedPoints": 325435,
+  "limits": "Parallel export only; train-only stereo seeds; no stored holdout depth. Identical source-role and projection conventions to serial exporter.",
+  "trainIds": [
+    "1089986510761214",
+    "1123358220742060",
+    "1167988822895120",
+    "1173939752127758",
+    "1466762694952558",
+    "1507092711309987",
+    "1747066830369897",
+    "1962217078494372",
+    "2034660850554606",
+    "2152348192153605",
+    "2203577783567159",
+    "2711812675937169",
+    "3593972624100849"
+  ],
+  "holdoutIds": [
+    "1128468699951242",
+    "1136015399224441",
+    "2325584874649345"
+  ]
+}

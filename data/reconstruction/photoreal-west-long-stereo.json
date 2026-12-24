@@ -1,0 +1,92 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; 144 training poses, complete holdouts excluded",
+  "referenceViews": [
+    {
+      "id": "2711812675937169",
+      "crossSupportedPixels": 12174,
+      "twoReferencePixels": 1840,
+      "candidatePixels": 42202
+    },
+    {
+      "id": "1122956364069058",
+      "crossSupportedPixels": 29732,
+      "twoReferencePixels": 6231,
+      "candidatePixels": 54738
+    },
+    {
+      "id": "1635162527840747",
+      "crossSupportedPixels": 37406,
+      "twoReferencePixels": 8144,
+      "candidatePixels": 61432
+    },
+    {
+      "id": "1691614472316161",
+      "crossSupportedPixels": 31411,
+      "twoReferencePixels": 7260,
+      "candidatePixels": 59453
+    },
+    {
+      "id": "1642779030957543",
+      "crossSupportedPixels": 8286,
+      "twoReferencePixels": 2217,
+      "candidatePixels": 17658
+    },
+    {
+      "id": "1186351197145028",
+      "crossSupportedPixels": 6699,
+      "twoReferencePixels": 2481,
+      "candidatePixels": 14250
+    },
+    {
+      "id": "4880907875478379",
+      "crossSupportedPixels": 350,
+      "twoReferencePixels": 26,
+      "candidatePixels": 27330
+    },
+    {
+      "id": "1810028933628478",
+      "crossSupportedPixels": 14,
+      "twoReferencePixels": 0,
+      "candidatePixels": 3584
+    },
+    {
+      "id": "2344813279635492",
+      "crossSupportedPixels": 0,
+      "twoReferencePixels": 0,
+      "candidatePixels": 0
+    },
+    {
+      "id": "1944946243157100",
+      "crossSupportedPixels": 14159,
+      "twoReferencePixels": 0,
+      "candidatePixels": 45138
+    },
+    {
+      "id": "29403800289283898",
+      "crossSupportedPixels": 13821,
+      "twoReferencePixels": 0,
+      "candidatePixels": 50459
+    },
+    {
+      "id": "1563523262274270",
+      "crossSupportedPixels": 1370,
+      "twoReferencePixels": 0,
+      "candidatePixels": 10780
+    }
+  ],
+  "resolution": [
+    768,
+    512
+  ],
+  "depthRangeM": [
+    75,
+    550
+  ],
+  "longBaselineRangeM": [
+    12,
+    48
+  ],
+  "crossSupportedSamples": 155422,
+  "multiReferenceSamples": 28199,
+  "limits": "Measured static skyline stereo on same training capture, not survey; fuzzy distant reflections and sky excluded by semantic class and consistency."
+}
