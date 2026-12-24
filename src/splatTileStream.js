@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 import {SplatMesh} from '@sparkjsdev/spark';
 import {filterVertexPLY} from './plyMask.js';
+import {patchVertexPLYColor} from './plyColorPatch.js';
 export class SplatTileStream {
  constructor({scene,manifest,read,maxNear=3,onChange=()=>{}}){
   this.scene=scene;this.meta=manifest;this.read=read;this.maxNear=maxNear;this.onChange=onChange;
@@ -15,7 +16,7 @@ export class SplatTileStream {
  choose(z){
   const distance=t=>z<t.coreZ[0]?t.coreZ[0]-z:z>t.coreZ[1]?z-t.coreZ[1]:0;
   const near=this.meta.tiles.filter(t=>t.kind==='near').sort((a,b)=>distance(a)-distance(b)).slice(0,this.maxNear).map(t=>this.historicOverride&&this.mode==='dusk'&&(t.historicDuskFile||t.historicDuskMask)?{...t,id:t.id+'-historic',file:t.historicDuskMask?t.file:t.historicDuskFile,keepMask:t.historicDuskMask??null}:t);
-  const shared=this.meta.tiles.filter(t=>t.kind==='shared').map(t=>this.farFile&&t.id==='shared-far'?{...t,id:'shared-far-'+this.mode,file:this.farFile}:t);return [...shared,...near];
+  const shared=this.meta.tiles.filter(t=>t.kind==='shared'&&(!t.lightingModes||t.lightingModes.includes(this.mode))).map(t=>this.farFile&&t.id==='shared-far'?{...t,id:'shared-far-'+this.mode,file:this.farFile}:t);return [...shared,...near];
  }
  async update(z){
   const selected=this.choose(z);const signature=selected.map(t=>t.id).sort().join('|');
@@ -29,10 +30,10 @@ export class SplatTileStream {
   if(this.loaded.has(t.id))return;
   if(this.pending.has(t.id))return this.pending.get(t.id);
   const job=(async()=>{
-   let bytes=await this.read(t.file);if(t.keepMask){const mask=await this.read(t.keepMask);bytes=filterVertexPLY(bytes,mask,t.historicDuskPoints)}
+   let bytes=await this.read(t.file);if(t.keepMask){const mask=await this.read(t.keepMask);bytes=filterVertexPLY(bytes,mask,t.historicDuskPoints)}if(t.colorPatch)bytes=patchVertexPLYColor(bytes,await this.read(t.colorPatch),t.restColorScale);
    if(!this.wanted.has(t.id))return;
    const mesh=new SplatMesh({fileBytes:bytes,fileName:t.file,extSplats:true,enableLod:false});
-   mesh.position.set(...t.originM).sub(this.origin);mesh.maxSh=2;mesh.userData.kind=t.kind;if(t.kind==='near')mesh.recolor.copy(this.nearTint);
+   mesh.position.set(...t.originM).sub(this.origin);mesh.maxSh=2;mesh.userData.kind=t.kind;mesh.userData.lightingTints=t.lightingTints??null;if(t.kind==='near')mesh.recolor.copy(this.nearTint);else if(t.lightingTints?.[this.mode])mesh.recolor.setRGB(...t.lightingTints[this.mode]);
    await mesh.initialized;
    if(!this.wanted.has(t.id)){mesh.dispose();return}
    this.scene.add(mesh);this.loaded.set(t.id,mesh);
@@ -40,7 +41,7 @@ export class SplatTileStream {
   this.pending.set(t.id,job);return job;
  }
  async setHistoricOverride(enabled,z){this.historicOverride=!!enabled;await this.update(z)}
- async setLighting(mode,farFile,tint,z){this.mode=mode;this.farFile=farFile??null;this.nearTint.setRGB(...(tint??[1,1,1]));for(const m of this.loaded.values())if(m.userData.kind==='near')m.recolor.copy(this.nearTint);await this.update(z)}
+ async setLighting(mode,farFile,tint,z){this.mode=mode;this.farFile=farFile??null;this.nearTint.setRGB(...(tint??[1,1,1]));for(const m of this.loaded.values()){if(m.userData.kind==='near')m.recolor.copy(this.nearTint);else if(m.userData.lightingTints)m.recolor.setRGB(...(m.userData.lightingTints[mode]??[1,1,1]))}await this.update(z)}
  stats(){let points=0;for(const mesh of this.loaded.values())points+=mesh.extSplats?.numSplats??mesh.packedSplats?.numSplats??0;return {ids:[...this.loaded.keys()].sort(),near:[...this.loaded.keys()].filter(id=>this.loaded.get(id)?.userData.kind==='near').length,points,pending:this.pending.size}}
  dispose(){this.wanted.clear();++this.epoch;for(const mesh of this.loaded.values()){this.scene.remove(mesh);mesh.dispose()}this.loaded.clear()}
 }

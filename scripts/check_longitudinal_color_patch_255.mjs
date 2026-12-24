@@ -1,0 +1,3 @@
+import {readFile} from 'node:fs/promises';import {patchVertexPLYColor} from './bund-progress/src/plyColorPatch.js';
+const root='longitudinal-native-252',base=new Uint8Array(await readFile(root+'/constrained/shared-longitudinal-dusk.ply'));
+for(const [mode,scale] of [['day',.35],['night',.55]]){const patch=new Uint8Array(await readFile(root+'/relit/longitudinal-'+mode+'-dc.bin')),expected=await readFile(root+'/relit/shared-longitudinal-'+mode+'.ply'),actual=patchVertexPLYColor(base,patch,scale);if(!Buffer.from(actual).equals(expected))throw Error('Color patch differs '+mode);console.log(mode,'byte-identical',actual.length)}
