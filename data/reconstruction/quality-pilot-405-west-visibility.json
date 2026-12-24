@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "key": "west-0",
+      "mode": "dusk",
+      "syntheticHits": 93714,
+      "photoAndVisibilityPixels": 7910,
+      "coveredPhysicalObjects": 4
+    },
+    {
+      "key": "west-1",
+      "mode": "dusk",
+      "syntheticHits": 92935,
+      "photoAndVisibilityPixels": 68335,
+      "coveredPhysicalObjects": 9
+    },
+    {
+      "key": "west-2",
+      "mode": "dusk",
+      "syntheticHits": 65568,
+      "photoAndVisibilityPixels": 21907,
+      "coveredPhysicalObjects": 12
+    },
+    {
+      "key": "west-3",
+      "mode": "dusk",
+      "syntheticHits": 73880,
+      "photoAndVisibilityPixels": 40804,
+      "coveredPhysicalObjects": 15
+    },
+    {
+      "key": "west-4",
+      "mode": "dusk",
+      "syntheticHits": 86043,
+      "photoAndVisibilityPixels": 9150,
+      "coveredPhysicalObjects": 2
+    },
+    {
+      "key": "west-5",
+      "mode": "dusk",
+      "syntheticHits": 75400,
+      "photoAndVisibilityPixels": 53737,
+      "coveredPhysicalObjects": 11
+    },
+    {
+      "key": "west-6",
+      "mode": "dusk",
+      "syntheticHits": 56398,
+      "photoAndVisibilityPixels": 45216,
+      "coveredPhysicalObjects": 11
+    }
+  ],
+  "buildingTintCounts": {
+    "day": 0,
+    "dusk": 40,
+    "night": 0
+  },
+  "limits": "Depth and object-ID from exact authored city mesh ray casting. Color mask from real licensed source photos. Gating tests physical model visibility, not completeness/accuracy of actual city geometry."
+}
