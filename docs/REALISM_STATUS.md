@@ -911,3 +911,15 @@ lamp center. Do not invent uniform spacing through this interval. The
 fit is a provider-relative 3D measurement; the shade sizes include bright
 glow and the heights depend on the fitted floor datum. Automatic holdout
 centroid matches are a diagnostic, not manually labeled ground truth.
+
+### Checkpoint 115 — visible-depth compositor and measured lamp placement
+Integrate the six fitted lamp shade locations. Remove the arbitrary
+repeating lamp lattice, use tapered 3D shades with glow and reduced
+solid dimensions (the apparent photograph includes optical bloom).
+The rail and remaining pier placements are still estimates. Resolve the
+depth of the same surface selected by the streamed 3-source compositor,
+preferring multi-camera agreement while preserving high-confidence
+near occluders. This resolves a mismatch where the Gaussian overlay
+previously used a different depth texture from the displayed surface.
+The verified 81 m route, 813 sampled steps, bounded six-node cache,
+six station screenshots and measured-only offline render passed.

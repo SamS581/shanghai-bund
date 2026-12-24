@@ -3,7 +3,7 @@ import meta from '../data/reconstruction/mapillary-route.json' with {type:'json'
 import {assetUrl} from './assets.js';
 import {createGaussianRadianceLayer} from './gaussianRadianceLayer.js';
 import skyMeta from '../data/reconstruction/mapillary-skyline-gaussian-browser.json' with {type:'json'};
-import lampData from '../data/reconstruction/mapillary-pilot-lamps.json' with {type:'json'};
+import lampData from '../data/reconstruction/mapillary-route-lamps.json' with {type:'json'};
 // Stream calibrated source neighborhoods: no 23-view synchronous texture load.
 // Every source's cross-supported geometry is in the same local metric frame.
 const params=new URLSearchParams(location.search),capture=params.has('capture'),loader=new THREE.TextureLoader();
@@ -28,11 +28,24 @@ const railGeo=new THREE.CylinderGeometry(.025,.025,1,8),postGeo=new THREE.Cylind
 function beam(A,B,geo,mat){const a=new THREE.Vector3(...A),b=new THREE.Vector3(...B),d=b.clone().sub(a),m=new THREE.Mesh(geo,mat);m.position.copy(a).add(b).multiplyScalar(.5);m.scale.y=d.length();m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());rail.add(m)}
 for(let z=zmin;z<zmax;z+=1.4){const zz=Math.min(zmax,z+1.4),x=edge(z),xx=edge(zz),y=gy(x,z),yy=gy(xx,zz);for(const h of [.36,.54,.72,1.03])beam([x,y+h,z],[xx,yy+h,zz],railGeo,dark);beam([x-.20,y+.12,z],[x,y+1.04,z],postGeo,dark)}
 for(let z=-108;z<-19;z+=10.4){const x=edge(z),y=gy(x,z);for(const [g,off] of [[plinthGeo,.465],[capGeo,.96]]){const m=new THREE.Mesh(g,granite);m.position.set(x,y+off,z);rail.add(m)}}
-// Replace floating incomplete lamp fragments at previously measured or
-// visibly present, estimated fixtures with complete physical assemblies.
-const fixtures=[{x:13.584,z:-22.734,h:4.05,w:.48},{...lampData.fixtures[0],x:lampData.fixtures[0].centerWorldM[0],z:lampData.fixtures[0].centerWorldM[2],h:lampData.fixtures[0].heightAboveFittedGroundM,w:Math.min(.55,lampData.fixtures[0].diameterEstimateM)},{...lampData.fixtures[1],x:lampData.fixtures[1].centerWorldM[0],z:lampData.fixtures[1].centerWorldM[2],h:lampData.fixtures[1].heightAboveFittedGroundM,w:Math.min(.55,lampData.fixtures[1].diameterEstimateM)},{x:12.22,z:-53.6,h:4.05,w:.48},...[-63.9,-74.2,-84.5,-94.8,-105.1].map(z=>({x:edge(z),z,h:4.05,w:.48}))];
-const lampMat=new THREE.MeshBasicMaterial({color:0xffebb7,toneMapped:false}),lampFrame=new THREE.MeshBasicMaterial({color:0x514c43});
-for(const f of fixtures){const y=gy(f.x,f.z),h=f.h;beam([f.x,y+.95,f.z],[f.x,y+h-.31,f.z],postGeo,dark);const m=new THREE.Mesh(new THREE.CylinderGeometry(f.w/2,f.w*.31,.62,12),lampMat);m.position.set(f.x,y+h,f.z);rail.add(m);for(const [dy,r] of [[.31,f.w*.51],[-.31,f.w*.32]]){const q=new THREE.Mesh(new THREE.CylinderGeometry(r,r,.035,12),lampFrame);q.position.set(f.x,y+h+dy,f.z);rail.add(q)}}
+// Six triangulated shade centers, not an extrapolated repeating lattice.
+const fixtures=lampData.fixtures.map(f=>({x:f.centerWorldM[0],z:f.centerWorldM[2],h:f.heightAboveFittedGroundM,w:THREE.MathUtils.clamp(f.diameterEstimateM*.76,.34,.68),shadeHeight:THREE.MathUtils.clamp(f.luminousHeightEstimateM*.80,.44,.76)}));
+// The measured luminous outline includes a halo, so use a smaller
+// tapered solid shade, with a restrained screen-space optical glow.
+const lampFrame=new THREE.MeshBasicMaterial({color:0x514c43});
+const haloCanvas=document.createElement('canvas');haloCanvas.width=haloCanvas.height=128;
+const hc=haloCanvas.getContext('2d'),hg=hc.createRadialGradient(64,64,4,64,64,64);
+hg.addColorStop(0,'rgba(255,219,148,0.28)');hg.addColorStop(.28,'rgba(255,205,109,0.14)');hg.addColorStop(1,'rgba(255,190,80,0)');hc.fillStyle=hg;hc.fillRect(0,0,128,128);
+const haloTex=new THREE.CanvasTexture(haloCanvas);haloTex.colorSpace=THREE.SRGBColorSpace;
+const shadeMaterial=new THREE.ShaderMaterial({toneMapped:false,vertexShader:'varying vec2 uv0;void main(){uv0=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec2 uv0;void main(){float t=smoothstep(0.,.17,uv0.y)*(1.-smoothstep(.83,1.,uv0.y));vec3 c=mix(vec3(.72,.46,.17),vec3(1.,.91,.66),t);gl_FragColor=vec4(c,1.);}'});
+for(const f of fixtures){
+ const y=gy(f.x,f.z),h=f.h,H=f.shadeHeight,r=f.w/2;
+ beam([f.x,y+.04,f.z],[f.x,y+h-H*.5,f.z],postGeo,dark);
+ const profile=[[0,-H*.50],[r*.55,-H*.50],[r*.67,-H*.38],[r*.88,-H*.08],[r,.32*H],[r*.93,.48*H],[0,.50*H]].map(q=>new THREE.Vector2(...q));
+ const m=new THREE.Mesh(new THREE.LatheGeometry(profile,24),shadeMaterial);m.position.set(f.x,y+h,f.z);rail.add(m);
+ for(const [dy,rr] of [[.49*H,r*.98],[-.49*H,r*.61]]){const q=new THREE.Mesh(new THREE.CylinderGeometry(rr,rr,.024,24),lampFrame);q.position.set(f.x,y+h+dy,f.z);rail.add(q)}
+ const halo=new THREE.Sprite(new THREE.SpriteMaterial({map:haloTex,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,opacity:.75,toneMapped:false}));halo.position.set(f.x,y+h,f.z);halo.scale.setScalar(f.w*2.3);rail.add(halo);
+}
 
 // The lower river elevation and physical rail are approximate. The shared
 // measured floor is the authoritative walkable height function.
@@ -93,20 +106,33 @@ function ensure(i){if(cache.has(i)){let v=cache.get(i);cache.delete(i);cache.set
 async function prepare(){const selected=rank().slice(0,3);await Promise.all(selected.map(q=>ensure(q.i)));trim();return selected}
 function requestNear(){for(const q of rank().slice(0,4))if(!cache.has(q.i)&&!pending.has(q.i)&&pending.size<3)ensure(q.i).catch(console.error)}
 function target(){const d=renderer.getDrawingBufferSize(new THREE.Vector2()),t=new THREE.WebGLRenderTarget(d.x,d.y,{depthBuffer:true});t.depthTexture=new THREE.DepthTexture(t.width,t.height,THREE.UnsignedIntType);return t}
-const slots=[target(),target(),target()],fallback=target(),screen=new THREE.Scene(),ortho=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
-const un={t0:{value:slots[0].texture},t1:{value:slots[1].texture},t2:{value:slots[2].texture},z0:{value:slots[0].depthTexture},z1:{value:slots[1].depthTexture},z2:{value:slots[2].depthTexture},fb:{value:fallback.texture},weights:{value:new THREE.Vector3()},near:{value:camera.near},far:{value:camera.far},mode:{value:0}};
-const composite=new THREE.ShaderMaterial({uniforms:un,depthTest:false,depthWrite:false,vertexShader:`varying vec2 uv0;void main(){uv0=uv;gl_Position=vec4(position,1.);}`,fragmentShader:`
- varying vec2 uv0;uniform sampler2D t0,t1,t2,z0,z1,z2,fb;uniform vec3 weights;uniform float near,far;uniform int mode;
+const slots=[target(),target(),target()],fallback=target(),resolved=target(),screen=new THREE.Scene(),present=new THREE.Scene(),ortho=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
+const un={t0:{value:slots[0].texture},t1:{value:slots[1].texture},t2:{value:slots[2].texture},z0:{value:slots[0].depthTexture},z1:{value:slots[1].depthTexture},z2:{value:slots[2].depthTexture},fb:{value:fallback.texture},weights:{value:new THREE.Vector3()},near:{value:camera.near},far:{value:camera.far},mode:{value:0},consensus:{value:true}};
+const composite=new THREE.ShaderMaterial({uniforms:un,depthTest:true,depthFunc:THREE.AlwaysDepth,depthWrite:true,vertexShader:`varying vec2 uv0;void main(){uv0=uv;gl_Position=vec4(position,1.);}`,fragmentShader:`
+ varying vec2 uv0;uniform sampler2D t0,t1,t2,z0,z1,z2,fb;uniform vec3 weights;uniform float near,far;uniform int mode;uniform bool consensus;
  float meters(float z){return near*far/(far-z*(far-near));}
  void main(){vec3 col[3];col[0]=texture2D(t0,uv0).rgb;col[1]=texture2D(t1,uv0).rgb;col[2]=texture2D(t2,uv0).rgb;
  float ds[3];ds[0]=texture2D(z0,uv0).r;ds[1]=texture2D(z1,uv0).r;ds[2]=texture2D(z2,uv0).r;
  int best=0;float wb=-1.;for(int i=0;i<3;i++){if(ds[i]<.9999999&&weights[i]>0.00001&&weights[i]>wb){best=i;wb=weights[i];}}
+ // Prefer a depth supported by another nearby camera when available.
+ // A lone foreground outlier must not replace a coherent visible surface.
+ if(consensus&&wb>=0.){float sc=-1.;int candidate=best;
+  for(int i=0;i<3;i++){if(ds[i]>=.9999999||weights[i]<=.00001)continue;
+   float d=meters(ds[i]),support=weights[i];int n=1;
+   for(int j=0;j<3;j++){if(j==i||ds[j]>=.9999999||weights[j]<=.00001)continue;
+    if(abs(meters(ds[j])-d)<max(.22,.037*d)){support+=weights[j];n++;}}
+   if(n>=2&&support>sc){candidate=i;sc=support;}
+  }
+  if(sc>0.&&!(meters(ds[best])<meters(ds[candidate])*.65&&wb>sc*.65)){best=candidate;wb=weights[best];}
+ }
  vec3 outcol=mode==1?vec3(.035,.04,.055):texture2D(fb,uv0).rgb;
  if(wb>=0.){outcol=col[best];float d=meters(ds[best]),den=wb;vec3 sum=outcol*wb;
   for(int i=0;i<3;i++){if(i==best||ds[i]>=.9999999||weights[i]<=.00001)continue;float dd=abs(meters(ds[i])-d);if(dd<max(.22,.037*d)&&length(col[i]-col[best])<.18){sum+=col[i]*weights[i];den+=weights[i];}}outcol=sum/den;}
- gl_FragColor=vec4(outcol,1.);
+ gl_FragDepth=wb>=0.?ds[best]:1.;gl_FragColor=vec4(outcol,1.);
  #include <colorspace_fragment>
  }`});screen.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),composite));
+const presentMat=new THREE.MeshBasicMaterial({map:resolved.texture,depthTest:false,depthWrite:false,toneMapped:false});present.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),presentMat));
+let consensusEnabled=true;
 let measuredOnly=false,eyeHeight=true;
 function direction(x,y,z){camera.up.set(0,1,0);camera.lookAt(camera.position.clone().add(new THREE.Vector3(x,y,z)))}
 function place(x,y,z){camera.position.set(x,y,z)}
@@ -116,7 +142,7 @@ function render(){
  if(!capture)requestNear();const active=rank().filter(q=>cache.has(q.i)).slice(0,3);if(!active.length)return;
  const wt=active.map(q=>1/Math.pow(.65+q.d,2.5));while(wt.length<3)wt.push(0);un.weights.value.set(...wt);un.mode.value=measuredOnly?1:0;
  for(let j=0;j<3;j++){renderer.setRenderTarget(slots[j]);renderer.clear();if(active[j]){let v=cache.get(active[j].i);renderer.render(measuredOnly?v.measured:v.scene,camera)}}
- renderer.setRenderTarget(fallback);renderer.clear();if(!measuredOnly)renderer.render(cache.get(active[0].i).fallback,camera);renderer.setRenderTarget(null);renderer.render(screen,ortho);if(skylineEnabled&&!measuredOnly)skyline.composite(slots[0].depthTexture);
+ renderer.setRenderTarget(fallback);renderer.clear();if(!measuredOnly)renderer.render(cache.get(active[0].i).fallback,camera);un.consensus.value=consensusEnabled;renderer.setRenderTarget(resolved);renderer.clear();renderer.render(screen,ortho);renderer.setRenderTarget(null);renderer.render(present,ortho);if(skylineEnabled&&!measuredOnly)skyline.composite(consensusEnabled?resolved.depthTexture:slots[0].depthTexture);
  document.querySelector('#status').textContent=(measuredOnly?'Measured surfaces only':skylineEnabled?'Streamed capture + trained Pudong skyline':'Streamed photographic reconstruction')+' · '+(anchors[0].z-camera.position.z).toFixed(1)+' / '+span.toFixed(1)+' m · '+cache.size+'/'+limit+' source nodes cached'+(loadError?' · source load failed':'');
 }
 select(7);await prepare();
@@ -134,7 +160,7 @@ document.querySelector('#guide p').textContent='WASD / arrows · mouse look · b
 const keys=new Set();addEventListener('keydown',e=>keys.add(e.code));addEventListener('keyup',e=>keys.delete(e.code));addEventListener('blur',()=>keys.clear());
 addEventListener('mousemove',e=>{if(document.pointerLockElement!==renderer.domElement)return;camera.rotateOnWorldAxis(new THREE.Vector3(0,1,0),-e.movementX*.002);const q=camera.quaternion.clone();camera.rotateX(-e.movementY*.002);if(Math.abs(camera.getWorldDirection(new THREE.Vector3()).y)>.98)camera.quaternion.copy(q)});
 document.addEventListener('pointerlockchange',()=>{document.querySelector('#guide').style.visibility=document.pointerLockElement?'hidden':'visible';document.body.classList.toggle('immersive',!!document.pointerLockElement);keys.clear()});
-addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();const d=renderer.getDrawingBufferSize(new THREE.Vector2());[...slots,fallback].forEach(t=>t.setSize(d.x,d.y));render()});
+addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();const d=renderer.getDrawingBufferSize(new THREE.Vector2());[...slots,fallback,resolved].forEach(t=>t.setSize(d.x,d.y));render()});
 let last=performance.now();function frame(now){const dt=Math.min(.05,Math.max(0,(now-last)/1000));last=now;const f=+(keys.has('KeyW')||keys.has('ArrowUp'))-+(keys.has('KeyS')||keys.has('ArrowDown')),s=+(keys.has('KeyD')||keys.has('ArrowRight'))-+(keys.has('KeyA')||keys.has('ArrowLeft'));const d=camera.getWorldDirection(new THREE.Vector3());d.y=0;d.normalize();if(f||s){const q=camera.position.clone().addScaledVector(d,f*dt*1.55).addScaledVector(new THREE.Vector3(-d.z,0,d.x),s*dt*1.55),p=clampWalk(q.x,q.z);if(!eyeHeight)p.y=camera.position.y;camera.position.copy(p)}render();if(!capture)requestAnimationFrame(frame)}
-window.__bundRoute={skylineCount:skyline.count,skyline:v=>{skylineEnabled=!!v;skylineOnly=false},skylineOnly:v=>{skylineOnly=!!v},camera,renderer,anchors,span,place,direction,select,clampWalk,groundY:gy,prepare,render,eye:v=>eyeHeight=v,measured:v=>measuredOnly=v,stats:()=>({resident:cache.size,limit,maxResident,loadCount:loadedTotal,evictions:evictedTotal,pending:pending.size,trainIds:meta.views.map(q=>q.id),cachedIds:[...cache.keys()].map(i=>meta.views[i].id),triangles:[...cache.values()].map(v=>v.triangles),error:loadError})};
+window.__bundRoute={consensus:v=>{consensusEnabled=!!v},skylineCount:skyline.count,skyline:v=>{skylineEnabled=!!v;skylineOnly=false},skylineOnly:v=>{skylineOnly=!!v},camera,renderer,anchors,span,place,direction,select,clampWalk,groundY:gy,prepare,render,eye:v=>eyeHeight=v,measured:v=>measuredOnly=v,stats:()=>({resident:cache.size,limit,maxResident,loadCount:loadedTotal,evictions:evictedTotal,pending:pending.size,trainIds:meta.views.map(q=>q.id),cachedIds:[...cache.keys()].map(i=>meta.views[i].id),triangles:[...cache.values()].map(v=>v.triangles),error:loadError})};
 frame(last+1);
