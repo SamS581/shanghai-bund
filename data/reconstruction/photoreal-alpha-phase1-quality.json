@@ -1,0 +1,366 @@
+{
+  "checkpoint": 194,
+  "foreground": {
+    "initial": {
+      "coveredColorMAE": 0.10041424371302128,
+      "staticCoverage": 0.8398924211511407,
+      "alphaIoU": 0.2290503108337055,
+      "alphaMAE": 0.1932767353951931,
+      "opaqueLeakage": 0.19771395549178122,
+      "premultMAE": 0.09303926695138216
+    },
+    "phase1_2000": {
+      "coveredColorMAE": 0.18390048798173667,
+      "staticCoverage": 0.6799168936708802,
+      "alphaIoU": 0.3911552758753841,
+      "alphaMAE": 0.05701235570013523,
+      "opaqueLeakage": 0.04843830289319158,
+      "premultMAE": 0.017645479418570177
+    },
+    "phase1_ground_pruned": {
+      "coveredColorMAE": 0.18210019785910844,
+      "staticCoverage": 0.643618335132252,
+      "alphaIoU": 0.41224658085801025,
+      "alphaMAE": 0.0475973030552268,
+      "opaqueLeakage": 0.03487970745190978,
+      "premultMAE": 0.018425010319333524
+    },
+    "pruning": {
+      "input": 811569,
+      "kept": 635841,
+      "weakOpacity": 84954,
+      "trainingSeedDistance": 9438,
+      "flatGround": 70444,
+      "belowGroundNearRoute": 13733,
+      "unsupportedDarkSlivers": 13207,
+      "limits": "Candidate heuristics, not semantic ground truth. Overlapping counts. Validate independent photos before defaulting."
+    },
+    "layered_phase1_far10000": {
+      "mae": 0.06860306654125452,
+      "psnr": 18.26098394393921,
+      "coverage": 0.7030794337391854,
+      "ssim": 0.6129537135362625
+    },
+    "layered_previous": {
+      "mae": 0.06577073372900485,
+      "psnr": 18.95285201072693,
+      "coverage": 0.704012556374073,
+      "ssim": 0.6195633560419083
+    },
+    "status": "Alpha-aware training reduces unwanted opacity but loses coverage and increases foreground color error. No default change."
+  },
+  "farSkyline": {
+    "8000": {
+      "coveredColorMAE": 0.09743328765034676,
+      "staticCoverage": 0.9569525654469911,
+      "alphaIoU": 0.8960790615812311,
+      "alphaMAE": 0.01331488329118916,
+      "opaqueLeakage": 0.009245252719015948,
+      "premultMAE": 0.016586019092106392
+    },
+    "10000": {
+      "coveredColorMAE": 0.09785738986517702,
+      "staticCoverage": 0.9576238622393912,
+      "alphaIoU": 0.8965040806744337,
+      "alphaMAE": 0.013238927016833,
+      "opaqueLeakage": 0.009274154286166387,
+      "premultMAE": 0.016574577262092913
+    },
+    "status": "10000 iterations nearly unchanged on independent support-conditioned masks; longer run plateaued."
+  },
+  "water": {
+    "cpu": {
+      "views": [
+        {
+          "photoId": "1130031850037058",
+          "heading": 0,
+          "pixels": 8211,
+          "strict": 0.02380118304977288,
+          "relaxed": 0.02357597407334205,
+          "soft": 0.02207350064083099
+        },
+        {
+          "photoId": "1130031850037058",
+          "heading": 60,
+          "pixels": 25906,
+          "strict": 0.041800623917909285,
+          "relaxed": 0.0395856975624767,
+          "soft": 0.038606290435557654
+        },
+        {
+          "photoId": "1130031850037058",
+          "heading": 120,
+          "pixels": 19093,
+          "strict": 0.04602299884917923,
+          "relaxed": 0.04322508620241631,
+          "soft": 0.04232214408293398
+        },
+        {
+          "photoId": "1130031850037058",
+          "heading": 180,
+          "pixels": 4082,
+          "strict": 0.03475259874457212,
+          "relaxed": 0.029609034427182403,
+          "soft": 0.028743417626759294
+        },
+        {
+          "photoId": "29988865140803532",
+          "heading": 0,
+          "pixels": 8403,
+          "strict": 0.026877430160700447,
+          "relaxed": 0.02653102113389887,
+          "soft": 0.024748171116786073
+        },
+        {
+          "photoId": "29988865140803532",
+          "heading": 60,
+          "pixels": 26286,
+          "strict": 0.039969840377727585,
+          "relaxed": 0.034769798244634754,
+          "soft": 0.03337961919588817
+        },
+        {
+          "photoId": "29988865140803532",
+          "heading": 120,
+          "pixels": 18667,
+          "strict": 0.04626903869266591,
+          "relaxed": 0.0383176801266666,
+          "soft": 0.037416287821326846
+        },
+        {
+          "photoId": "29988865140803532",
+          "heading": 180,
+          "pixels": 3692,
+          "strict": 0.034629913144512366,
+          "relaxed": 0.026978393221472413,
+          "soft": 0.026737161619572323
+        }
+      ],
+      "weightedMAE": {
+        "strict": 0.03994185549026249,
+        "relaxed": 0.036006904875887785,
+        "soft": 0.03488985830899903
+      },
+      "eligiblePixels": 114340,
+      "limits": "Only approximate physical river rays 38\u2013450m east, heldout semantic static eligibility. Does not measure reflections dynamics or full surface."
+    },
+    "webgl": {
+      "results": [
+        {
+          "view": "1130031850037058_60_0.jpg",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scene": {
+            "loaded": true,
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "2232857470970513",
+                "1159697976767790",
+                "1180507424337624"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 7,
+              "beamInstances": 176,
+              "postInstances": 51,
+              "pierInstances": 6
+            },
+            "ground": {
+              "ids": [
+                "tile-09",
+                "tile-10",
+                "tile-11",
+                "tile-12"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "pilot-near-0",
+              "pilot-near-1",
+              "shared-far"
+            ],
+            "near": 2,
+            "points": 54000,
+            "pending": 0
+          }
+        },
+        {
+          "view": "1130031850037058_240_0.jpg",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scene": {
+            "loaded": true,
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "2232857470970513",
+                "1159697976767790",
+                "1180507424337624"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 7,
+              "beamInstances": 176,
+              "postInstances": 51,
+              "pierInstances": 6
+            },
+            "ground": {
+              "ids": [
+                "tile-09",
+                "tile-10",
+                "tile-11",
+                "tile-12"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "pilot-near-0",
+              "pilot-near-1",
+              "shared-far"
+            ],
+            "near": 2,
+            "points": 54000,
+            "pending": 0
+          }
+        },
+        {
+          "view": "29988865140803532_60_0.jpg",
+          "offset": [
+            0,
+            0,
+            -1.25
+          ],
+          "scene": {
+            "loaded": true,
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1395148252532445",
+                "1167369245836536",
+                "1731231188340769"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 7,
+              "beamInstances": 176,
+              "postInstances": 51,
+              "pierInstances": 6
+            },
+            "ground": {
+              "ids": [
+                "tile-09",
+                "tile-10",
+                "tile-11",
+                "tile-12"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "pilot-near-0",
+              "pilot-near-1",
+              "shared-far"
+            ],
+            "near": 2,
+            "points": 54000,
+            "pending": 0
+          }
+        },
+        {
+          "view": "29988865140803532_0_0.jpg",
+          "offset": [
+            0,
+            0,
+            1.5
+          ],
+          "scene": {
+            "loaded": true,
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1395148252532445",
+                "1731231188340769",
+                "1140670538808441"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 7,
+              "beamInstances": 176,
+              "postInstances": 51,
+              "pierInstances": 6
+            },
+            "ground": {
+              "ids": [
+                "tile-09",
+                "tile-10",
+                "tile-11",
+                "tile-12"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "pilot-near-0",
+              "pilot-near-1",
+              "shared-far"
+            ],
+            "near": 2,
+            "points": 54000,
+            "pending": 0
+          }
+        }
+      ],
+      "errors": [],
+      "network": [],
+      "subsetTest": true,
+      "points": 54000
+    },
+    "status": "Relaxed mask with soft blending passes four offline subset views; full field validation pending."
+  },
+  "limits": "No photorealism claim. Reference alpha masks support-conditioned; comprehensive composited error and visual QA both required."
+}

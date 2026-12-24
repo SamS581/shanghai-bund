@@ -42,7 +42,9 @@ const waterFragment=`
   vec3 actual=((a.rgb+b.rgb)*ab+(a.rgb+c.rgb)*ac+(b.rgb+c.rgb)*bc)/max(den,1.e-5);
   float support=max(ab,max(ac,bc));
   float blend=smoothstep(.08,.65,support)*smoothstep(24.,65.,distance);
-  gl_FragColor=vec4(mix(fallback,actual,blend),1.);
+  vec3 single=(a.rgb*a.a+b.rgb*b.a+c.rgb*c.a)/max(a.a+b.a+c.a,1.e-5);
+  float singleWeight=.35*clamp(a.a+b.a+c.a,0.,1.)*(1.-blend);
+  gl_FragColor=vec4(mix(mix(fallback,actual,blend),single,singleWeight),1.);
  }`;
 export class PhotoWaterLayer{
  constructor({scene,origin,edge,zmin,zmax,sources,read,waterTile,skyTex}){
