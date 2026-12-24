@@ -293,3 +293,15 @@ coverage, merged measured pavement of 2,062 m². The extended region
 uses measured stereo geometry and separate appearance fallback; neither
 learned field is claimed as trained on the new south block. The rail,
 unobserved parts and dynamic population still need further reconstruction.
+
+### 2026 extended connected capture (v0.134)
+From the connected route, **Explore trained 127 m capture** opens the
+shared 245,116-Gaussian foreground and independent trained 105,000-Gaussian
+skyline. Toggle the learned foreground to compare it against measured
+meshes, or inspect either learned model alone.
+**Explore extended 208 m capture** opens 59 streaming training source nodes
+and three merged ground regions. Only the earlier 127 m interval contains
+the jointly trained fields. The extra 81 m uses measured static stereo
+and a separate inferred appearance layer, with an approximate lamp-guided
+rail. It is not yet fully photorealistic; the full 490 m mapped walkthrough
+remains distinct.

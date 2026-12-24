@@ -417,3 +417,18 @@ stereo sweep, semantic masks, depth checks, vertex covariance,
 optimization, photo resampling, observed pavement fusion, separate
 inferred appearance fallback. No held-out image pixels, provider raw
 mesh or cluster, owner-original photograph or API access token included.
+
+### 127 m learned field and further 208 m static capture
+`public/mapillaryGaussian127/` and `public/mapillarySkyline127/`
+contain shared 245,116-point near and 105,000-point far optimized
+radiance parameters. Their 37 training panorama IDs and nine excluded
+whole-photo IDs are recorded in the corresponding reconstruction split
+manifests. `public/mapillaryRouteFarSouth/` holds 22 new source-view
+static texture/depth derivatives and the third observed ground atlas.
+Source andreymaznyak / Mapillary, 20 November 2026, CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/), credited via
+https://www.mapillary.com/app/?pKey=IMAGE_ID. Modifications include
+segmentation, measured stereo, resampling, inferred separate fallback,
+pavement registration, and learned radiance. Derivatives CC BY-SA 4.0.
+No raw provider cluster, API token, private owner originals, or withheld
+image pixels are included.

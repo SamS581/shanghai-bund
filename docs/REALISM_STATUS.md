@@ -1123,3 +1123,18 @@ passed. The learned foreground remains optional: it improves the
 recognizable architecture and foliage but has incomplete lower surfaces
 and halo/floating artifacts. The longer skyline and route extension
 are integrated separately.
+
+### Checkpoint 134 — the connected 208.2 m walkway is playable
+The 59 training-camera cache includes 22 newly packed far-south measured
+RGB-D layers, 742,882 directly supported depth pixels, and the third
+observed pavement band. The 127 m learned foreground and skyline are
+available together; both are restricted to their original trained
+interval when compositing into the expanded route. Ten triangulated
+southern lamp shades guide the approximate physical rail, maintaining
+at least 1.92 m sampled rail clearance. 2,082 route navigation samples
+passed (maximum displacement 0.1141 m), seven walking-height WebGL
+views and measured-only mode passed, maximum six resident source
+nodes and 19 evictions, no browser errors or external requests.
+Three newly added skyline holdout WebGL renders agree with the
+training renderer within 0.00460 mean RGB error. The 208 m route
+has not yet been jointly trained for its new 81 m section.
