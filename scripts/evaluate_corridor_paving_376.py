@@ -7,7 +7,7 @@ from PIL import Image,ImageDraw
 from pathlib import Path
 from scipy.spatial.transform import Rotation
 cv2.setNumThreads(1);tile=sys.argv[1] if len(sys.argv)>1 else 'tile-09';root=Path('release372/Full-scene');o=Path('corridor-paving-376-'+tile);m=json.load(open(root/'scene-manifest.json'));r=json.load(open(o/'report.json'));spec=next(t for t in m['coherentPavement']['tiles'] if t['tile']==tile);old=np.array(Image.open(root/spec['file']).convert('RGBA'),'f4')/255;new=[np.array(Image.open(o/f).convert('RGBA'),'f4')/255 for f in ['paving-15mm-consensus.png','paving-15mm-sharp.png']];g=m['pavement'];poses=json.load(open('capture/poses.json'))['poses'];x0,z0,x1,z1=r['boundsXZ'];available=[q for q in poses if q['role']=='holdout' and z0-2<q['cameraLocalM'][2]<z1+2];assert len(available)>=2,len(available);views=[]
-for frac in [.10,.50,.90]:
+for frac in ([.10,.50,.90] if len(available)>=3 else [.28,.72]):
  z=z0+(z1-z0)*frac;q=min([v for v in available if v not in views],key=lambda p:abs(p['cameraLocalM'][2]-z));views.append(q)
 S=640;fov=75.;f=S/2/np.tan(np.radians(fov/2));Y,X=np.mgrid[:S,:S].astype('f4');fw=np.array([1.,-.55,0.]);fw/=np.linalg.norm(fw);right=np.cross(fw,[0,1,0]);right/=np.linalg.norm(right);up=np.cross(right,fw);R=np.stack([right,-up,fw]);d=np.stack([(X+.5-S/2)/f,(Y+.5-S/2)/f,np.ones_like(X)],-1)@R;quat=Rotation.from_matrix(R).as_quat()[[3,0,1,2]]
 def ground(x,z):
@@ -19,7 +19,7 @@ def project(v,w,h):
  nn=np.linalg.norm(v,axis=-1);return ((np.arctan2(v[...,0],-v[...,2])%(2*np.pi))*w/(2*np.pi)-.5).astype('f4'),((.5-np.arcsin(np.clip(v[...,1]/nn,-1,1))/np.pi)*h-.5).astype('f4')
 def sample(im,bounds,tex,P):
  a,b,*_=bounds;u=((P[...,0]-a)/tex-.5).astype('f4');v=((P[...,2]-b)/tex-.5).astype('f4');return cv2.remap(im,u,v,cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT)
-res=[];grid=Image.new('RGB',(1200,3*325),'#222');dr=ImageDraw.Draw(grid);cases=[]
+res=[];grid=Image.new('RGB',(1200,len(views)*325),'#222');dr=ImageDraw.Draw(grid);cases=[]
 for i,q in enumerate(views):
  C=np.array(q['cameraLocalM']);t=(ground(C[0],C[2])-C[1])/np.minimum(-1e-4,d[...,1]);t=np.clip(t,0,30)
  for _ in range(6):
@@ -31,4 +31,4 @@ for i,q in enumerate(views):
  for j,(rgb,label) in enumerate(zip([ref,oldp[...,:3],p[0][...,:3],p[1][...,:3]],['Withheld photo','Prior 2.5cm','15mm consensus','15mm sharp'])):
   im=Image.fromarray(np.uint8(np.clip(np.where(mask[...,None],rgb,.16),0,1)*255)).resize((300,300),Image.Resampling.LANCZOS);grid.paste(im,(j*300,i*325+24));dr.text((j*300+4,i*325+4),label,fill='white')
  print(i,int(mask.sum()),metrics,flush=True)
-grid.save(o/'appearance-holdout.jpg',quality=94);(o/'cases.json').write_text(json.dumps(cases,indent=2));report={'views':res,'meanMAE':[float(np.mean([q['oldConsensusSharp'][j]['MAE'] for q in res])) for j in range(3)],'meanGradientMAE':[float(np.mean([q['oldConsensusSharp'][j]['gradientMAE'] for q in res])) for j in range(3)],'limits':'Three independently withheld whole photos selected geometrically only, fixed supported pavement mask; CPU evaluation not actual browser.'};(o/'appearance-report.json').write_text(json.dumps(report,indent=2));print(report)
+grid.save(o/'appearance-holdout.jpg',quality=94);(o/'cases.json').write_text(json.dumps(cases,indent=2));report={'views':res,'meanMAE':[float(np.mean([q['oldConsensusSharp'][j]['MAE'] for q in res])) for j in range(3)],'meanGradientMAE':[float(np.mean([q['oldConsensusSharp'][j]['gradientMAE'] for q in res])) for j in range(3)],'limits':f'{len(views)} independently withheld whole photos selected geometrically only, fixed supported pavement mask; CPU evaluation not actual browser.'};(o/'appearance-report.json').write_text(json.dumps(report,indent=2));print(report)
