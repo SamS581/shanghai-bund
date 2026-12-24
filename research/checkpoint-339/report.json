@@ -1,0 +1,52 @@
+{
+  "trainingViews": 7,
+  "positiveSamples": 2887,
+  "negativeSamples": 10024,
+  "featureCount": 62,
+  "leaveOneTrainingViewOut": [
+    {
+      "trainViewExcluded": 0,
+      "samples": 1119,
+      "ROC_AUC": 0.9935074500028327,
+      "averagePrecision": 0.9742115454584217
+    },
+    {
+      "trainViewExcluded": 1,
+      "samples": 2078,
+      "ROC_AUC": 0.9807506779307469,
+      "averagePrecision": 0.9620670515103652
+    },
+    {
+      "trainViewExcluded": 2,
+      "samples": 2025,
+      "ROC_AUC": 0.9646660518529497,
+      "averagePrecision": 0.9191094766831077
+    },
+    {
+      "trainViewExcluded": 3,
+      "samples": 1885,
+      "ROC_AUC": 0.997918747918748,
+      "averagePrecision": 0.9927672240619563
+    },
+    {
+      "trainViewExcluded": 4,
+      "samples": 2014,
+      "ROC_AUC": 0.9572063389276615,
+      "averagePrecision": 0.9395138136454527
+    },
+    {
+      "trainViewExcluded": 5,
+      "samples": 1869,
+      "ROC_AUC": 0.9976436726535977,
+      "averagePrecision": 0.9939922164551594
+    },
+    {
+      "trainViewExcluded": 6,
+      "samples": 1921,
+      "ROC_AUC": 0.9930266636452905,
+      "averagePrecision": 0.9883977352936397
+    }
+  ],
+  "meanHeldTrainingViewAUC": 0.9835313718474038,
+  "limits": "Classifier trained only on manually traced top rail from seven public training panoramas and displaced negatives. Held-training-view checks are not whole-photo evaluation. Requires actual independent geometric validation before use."
+}

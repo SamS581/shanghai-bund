@@ -14,7 +14,7 @@ import {GroundTileStream} from './groundTileStream.js';
 import {applyGroundLampLight} from './groundLampLight.js';
 import {createRouteCrowd} from './routeCrowd.js';
 import {createSky,readTexture,PhotoWaterLayer} from './routeEnvironment.js';
-import {createRouteFixtures,centerX,groundY,edgeX,routeZ} from './routeFixtures.js';
+import {createRouteFixtures,centerX,groundY,edgeX,routeZ,setRailDetail} from './routeFixtures.js';
 
 import groundRoute from '../data/reconstruction/mapillary-route-490.json';
 import pilot from '../data/reconstruction/mapillary-highres-pilot-manifest.json';
@@ -99,7 +99,7 @@ async function loadFolder(files){
  const index=new Map(Array.from(files).map(f=>[f.name,f]));
  const mf=index.get('scene-manifest.json')??index.get('tile-manifest.json');if(!mf)throw Error('Folder must contain scene-manifest.json or tile-manifest.json');
  const doc=JSON.parse(await mf.text()),meta=doc.splat??doc;for(const t of meta.tiles)if(!index.has(t.file))throw Error('Missing '+t.file);
- clearEnvironment();if(doc.splat){clearAtlas();sceneMeta=doc;overcastDay=!!doc.environment?.overcastDaySky?.default;el('overcastDay').disabled=!doc.environment?.overcastDaySky;el('overcastDay').checked=overcastDay;displayRGB=!!doc.displayRGB;el('lightingMode').disabled=true;}
+ clearEnvironment();if(doc.splat){clearAtlas();sceneMeta=doc;setRailDetail(doc.railDetail??null);overcastDay=!!doc.environment?.overcastDaySky?.default;el('overcastDay').disabled=!doc.environment?.overcastDaySky;el('overcastDay').checked=overcastDay;displayRGB=!!doc.displayRGB;el('lightingMode').disabled=true;}
 
  if(model){scene.remove(model);model.dispose();model=null}if(stream)stream.dispose();
  origin=new THREE.Vector3(...meta.sceneOriginM);groundStream?.setOrigin(origin);path=meta.routePointsM.map(v=>new THREE.Vector3(...v).sub(origin)).sort((a,b)=>a.z-b.z);refreshStations();
@@ -127,7 +127,8 @@ async function loadFolder(files){
   if(doc.floorFallbackFile)fallbackFloor=createFallbackFloor(await readTexture(read,doc.floorFallbackFile),origin);
   if(doc.fixtures?.enabled){
    const stone=await readTexture(read,doc.fixtures.stoneFile,{repeat:true}),seawall=doc.fixtures.seawallFile?await readTexture(read,doc.fixtures.seawallFile,{repeat:true}):null;
-   fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
+   const railFront=doc.railDetail?await readTexture(read,doc.railDetail.stoneFrontFile):null,railCurb=doc.railDetail?await readTexture(read,doc.railDetail.stoneCurbFile,{repeat:true}):null;
+   fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,railFront,railCurb,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
   }
   if(doc.eastFacadeLandmarks)eastFacadeLandmark=await createPearlLandmark({scene,origin,read,meta:doc.eastFacadeLandmarks});await eastFacadeLandmark?.update(camera);
   if(doc.upperLandmarks)upperLandmark=await createPearlLandmark({scene,origin,read,meta:doc.upperLandmarks});syncUpper('dusk');await upperLandmark?.update(camera);
@@ -147,7 +148,7 @@ function createFallbackFloor(tex,o){
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(P,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));geo.setIndex(I);
  applyGroundLampLight(geo,o,null);const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,vertexColors:true,side:THREE.DoubleSide,toneMapped:false}));mesh.renderOrder=-11;scene.add(mesh);return {setTint(t,fit=null){applyGroundLampLight(geo,o,fit);mesh.material.color.setRGB(...(fit?[1,1,1]:(t??[1,1,1])))},dispose(){scene.remove(mesh);geo.dispose();mesh.material.dispose();tex.dispose();tex.userData.bitmap?.close()}};
 }
-function clearEnvironment(){eastFacadeLandmark?.dispose();eastFacadeLandmark=null;upperLandmark?.dispose();upperLandmark=null;pearlLandmark?.dispose();pearlLandmark=null;foliageBacking?.dispose();foliageBacking=null;routeContext?.dispose();routeContext=null;longitudinalLayers.forEach(l=>l.dispose());longitudinalLayers=[];overcastDay=false;el('overcastDay').disabled=true;el('overcastDay').checked=false;historicConsensus?.dispose();historicConsensus=null;el('historicConsensus').disabled=true;el('historicConsensus').checked=false;el('nightAtlas').disabled=true;el('nightAtlas').checked=false;ownerWestDay?.dispose();ownerWestDay=null;el('ownerWestDay').disabled=true;el('ownerWestDay').checked=false;historicLayer?.dispose();historicLayer=null;el('historicFacade').disabled=true;el('historicFacade').checked=false;eastLayer?.dispose();eastLayer=null;el('eastPhoto').disabled=true;el('eastPhoto').checked=false;westLayer?.dispose();westLayer=null;westBorder?.dispose();westBorder=null;el('westPhoto').disabled=true;el('westBorder').disabled=true;el('westPhoto').checked=false;el('westBorder').checked=false;crowdLayer?.dispose();crowdLayer=null;el('crowd').checked=false;el('crowd').disabled=true;sceneLoadComplete=false;lightingMode='dusk';el('lightingMode').value='dusk';el('lightingMode').disabled=true;sceneRead=null;detailLayer?.dispose();detailLayer=null;detailEnabled=false;el('farDetail').checked=false;el('farDetail').disabled=true;waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null}
+function clearEnvironment(){eastFacadeLandmark?.dispose();eastFacadeLandmark=null;upperLandmark?.dispose();upperLandmark=null;pearlLandmark?.dispose();pearlLandmark=null;foliageBacking?.dispose();foliageBacking=null;routeContext?.dispose();routeContext=null;longitudinalLayers.forEach(l=>l.dispose());longitudinalLayers=[];overcastDay=false;el('overcastDay').disabled=true;el('overcastDay').checked=false;historicConsensus?.dispose();historicConsensus=null;el('historicConsensus').disabled=true;el('historicConsensus').checked=false;el('nightAtlas').disabled=true;el('nightAtlas').checked=false;ownerWestDay?.dispose();ownerWestDay=null;el('ownerWestDay').disabled=true;el('ownerWestDay').checked=false;historicLayer?.dispose();historicLayer=null;el('historicFacade').disabled=true;el('historicFacade').checked=false;eastLayer?.dispose();eastLayer=null;el('eastPhoto').disabled=true;el('eastPhoto').checked=false;westLayer?.dispose();westLayer=null;westBorder?.dispose();westBorder=null;el('westPhoto').disabled=true;el('westBorder').disabled=true;el('westPhoto').checked=false;el('westBorder').checked=false;crowdLayer?.dispose();crowdLayer=null;el('crowd').checked=false;el('crowd').disabled=true;sceneLoadComplete=false;lightingMode='dusk';el('lightingMode').value='dusk';el('lightingMode').disabled=true;sceneRead=null;detailLayer?.dispose();detailLayer=null;detailEnabled=false;el('farDetail').checked=false;el('farDetail').disabled=true;waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null;setRailDetail(null)}
 // Optional fitted pavement, single pilot or full route tile manifest.
 let groundStream=null;
 function clearAtlas(){groundStream?.dispose();groundStream=null;el('coherentGround').checked=false;el('coherentGround').disabled=true}

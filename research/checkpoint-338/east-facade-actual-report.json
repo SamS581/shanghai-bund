@@ -1,0 +1,62 @@
+{
+  "views": [
+    {
+      "holdout": 5,
+      "maskPixels": 942,
+      "baselineMaskRegionWhole": [
+        0.07557692574552821,
+        0.07839244459112951,
+        0.11367374993617237
+      ],
+      "candidateMaskRegionWhole": [
+        0.07446678600668859,
+        0.07816677527002745,
+        0.1136577930325776
+      ]
+    },
+    {
+      "holdout": 15,
+      "maskPixels": 1264,
+      "baselineMaskRegionWhole": [
+        0.09175767353354844,
+        0.10977009012121736,
+        0.06332784415849674
+      ],
+      "candidateMaskRegionWhole": [
+        0.0898527343426822,
+        0.10932812185079613,
+        0.06329110338796977
+      ]
+    },
+    {
+      "holdout": 25,
+      "maskPixels": 1418,
+      "baselineMaskRegionWhole": [
+        0.07804788111765627,
+        0.11587276830645236,
+        0.07604567583869486
+      ],
+      "candidateMaskRegionWhole": [
+        0.07544087686790747,
+        0.1151187948154991,
+        0.07598926818448733
+      ]
+    }
+  ],
+  "meanBaseline": [
+    0.08179416013224432,
+    0.10134510100626641,
+    0.08434908997778799
+  ],
+  "meanCandidate": [
+    0.07992013240575942,
+    0.10087123064544089,
+    0.08431272153501157
+  ],
+  "relativeImprovement": [
+    0.022911510106039153,
+    0.004675809250969348,
+    0.0004311657990145318
+  ],
+  "limits": "Actual fully sorted WebGL renders at 256px, static selected region fixed before comparison. Small improvement; no geometry replacement mask applied, existing skyline remains."
+}
