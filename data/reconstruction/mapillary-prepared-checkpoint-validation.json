@@ -1,0 +1,11 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0, November 2026",
+  "restoredPanoramas": 46,
+  "trainingPhotos": 37,
+  "wholeHoldoutPhotos": 9,
+  "restoredDirectDepthSamples": 1433844,
+  "validatedExactDepthMasksAndAgreementCounts": true,
+  "maxDepthRepackingAbsErrorM": 6.1e-05,
+  "depthPrecision": "float32; old decoded packed stereo was float64, all new fine stereo already float32",
+  "limits": "Working checkpoint stored privately, not in GitHub. Training/holdout photos labeled separately, no holdout depth."
+}
