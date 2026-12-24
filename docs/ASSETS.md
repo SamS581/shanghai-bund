@@ -400,3 +400,20 @@ sample fusion, anisotropic covariance, learned position/opacity and
 first-order view-dependent RGB. Derived parameters distributed under
 CC BY-SA 4.0; no heldout image, token, raw provider mesh/cluster or owner
 original photo is embedded in this component.
+
+### Connected 81 m trained foreground and south extension
+`public/mapillaryRouteGaussian/` contains 155,116 trained anisotropic
+Gaussian parameters, derived from the 23 training panoramas named in
+`data/reconstruction/mapillary-route-gaussian-split.json`.
+`public/mapillaryRouteSouth/` contains 14 additional dynamic-masked source
+texture and measured depth derivatives, plus the merged observed and
+display-only ground atlases. Photo IDs occur in
+`data/reconstruction/mapillary-route-south.json`.
+The source is andreymaznyak / Mapillary, November 20, 2026,
+https://www.mapillary.com/app/?pKey=IMAGE_ID, CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/). All image and learned
+parameter derivatives distributed under CC BY-SA 4.0. Modifications:
+stereo sweep, semantic masks, depth checks, vertex covariance,
+optimization, photo resampling, observed pavement fusion, separate
+inferred appearance fallback. No held-out image pixels, provider raw
+mesh or cluster, owner-original photograph or API access token included.

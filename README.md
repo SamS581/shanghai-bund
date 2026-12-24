@@ -278,3 +278,18 @@ inspect its actual partial 3D coverage. The same skyline is available in
 the 35 m trained hybrid. This is not full 360-degree coverage of Pudong
 building backs; it reconstructs the visible eastern sector over the
 captured corridor.
+
+### 2026 connected capture (v0.122)
+In **2026 connected 81 m capture**, choose **Show trained 81 m foreground**
+to compare the shared trained 155,116-Gaussian field against measured
+photo meshes. **Inspect learned foreground only** displays actual
+partial radiance coverage against gray. The dedicated 65,000-Gaussian
+skyline still handles the eastern city independently.
+
+Choose **Explore extended 127 m capture** within the connected route
+to walk the additional southern block; 37 training cameras and nine
+whole-photo holdouts, approximately 127.4 m continuous calibrated
+coverage, merged measured pavement of 2,062 m². The extended region
+uses measured stereo geometry and separate appearance fallback; neither
+learned field is claimed as trained on the new south block. The rail,
+unobserved parts and dynamic population still need further reconstruction.

@@ -995,3 +995,17 @@ occlusion; keep the separate far skyline field, clipping duplicate far
 points from the near field only when compositing. Learned foreground
 is optional because halo, blur, missing lower architecture and
 floating fragments remain; photographic mesh detail can be sharper.
+
+### Checkpoint 122 — 127.4 m connected route playable
+The 37 training-camera source cache now includes 14 new measured-only
+south RGB-D layers with 490,387 packed observed depth pixels. Existing
+north objects and all nine whole-photo holdouts retain their identities.
+The merged ground uses continuous interpolation between the independently
+fitted planes. The connected route passed 1,275 walking samples, a
+maximum sampled displacement of 0.1141 m, seven actual eye-height
+browser views, measured-only mode, maximum six resident source nodes
+and 19 cache evictions, with no external network requests or browser
+errors. The 81 m learned field remains optional and is applied only
+inside its original trained interval; the new south block is untrained
+stereo, approximate physical geometry and explicitly inferred appearance
+fallback. The 490 m mapped walk remains playable separately.
