@@ -899,3 +899,15 @@ floating lamp fragments are replaced by complete approximate fixtures
 informed by the previously fitted lamp locations and extrapolated spacing.
 The full 490 m mapped walk remains available, and the full photolike
 goal is explicitly unfinished.
+
+### Checkpoint 114 — measured lamp positions across the connected route
+Reproject the published B=255 stereo depth for all 23 training panoramas,
+without using inferred depth or any held-out geometry. Seven elevated point
+clusters are found near the river rail; six lamp shade centers triangulate
+from 5–10 original training photographs, with median per-fixture residuals
+0.49–3.93 pixels at 3840×1920. The -103 m candidate did not pass the
+cross-view fit, and the wide interval around -64 to -84 m has no validated
+lamp center. Do not invent uniform spacing through this interval. The
+fit is a provider-relative 3D measurement; the shade sizes include bright
+glow and the heights depend on the fitted floor datum. Automatic holdout
+centroid matches are a diagnostic, not manually labeled ground truth.
