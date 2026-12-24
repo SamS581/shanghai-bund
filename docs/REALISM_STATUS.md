@@ -1158,3 +1158,13 @@ supported by multiple source captures. The route-aware seed filter
 uses all three continuously joined measured ground bands. Training
 package excludes all heldout colors. This checkpoint prepares the
 next optimization, not an already optimized 208 m model.
+
+### Checkpoint 146 — the 208 m learned foreground browser integration
+Joint 365,116-Gaussian optimization: 1,552 steps, 448 px. In four new
+whole-photo holdouts, supported-region RGB MAE 0.1893 → 0.0932, all-static
+coverage 33.48% → 56.12%. All thirteen holdouts improve in aggregate.
+Six offline WebGL withheld renders match training-renderer images within
+0.00466 mean RGB, and six walking-height comparisons render. The learned
+foreground remains optional: nearby foliage, occlusion holes and halos
+are visible. The western stone seating strip is an estimated profile
+supported by 20 low wall/vegetation stereo clusters over 76 m.
