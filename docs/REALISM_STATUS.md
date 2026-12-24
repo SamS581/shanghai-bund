@@ -1277,3 +1277,25 @@ translated eye-height camera motion with fallback disabled. Assess actual
 foreground coverage, holes, halos and parallax, not a single best screenshot.
 No GPU training of this new pilot was attempted after the owner closed
 the laptop. Photorealism is not guaranteed by geographic coverage alone.
+
+### Adaptive native CPU reconstruction (overnight preparation)
+The previous fragment renderer remains available but is not the quality target. The
+new `scripts/train_photoreal_adaptive.py` uses oriented anisotropic Gaussian
+covariance, perspective EWA, depth-sorted alpha compositing, degree-2 spherical
+harmonics, masked RGB and coarse structural loss, and adaptive splitting/cloning
+and pruning with per-parameter Adam moment preservation. A native OpenMP tiled
+CPU rasterizer provides analytic gradients without a CUDA dependency; the
+optional gsplat adapter uses the same parameter convention. The native CPU
+backend is a reference implementation, not a claim of equal throughput or
+quality to optimized CUDA kernels. Interior finite-difference checks across
+18 parameters have maximum normalized disagreement 0.00816; direct compositing
+agrees within 3e-8, and optimizer-state surgery passed. The actual 252,026-seed,
+110-view pilot is training at 512 px on cloud CPU. The twenty independently
+withheld crops are not loaded by the training command. Fixed gray background
+indicates incomplete reconstruction, not inferred photography. The full
+native-resolution data remain available (quality pilot, checkpoint 170).
+The released Brush 0.3.0 binary provides an additional practical native GPU
+alternative; Linux CLI help worked, but the cloud has no Vulkan adapter, so
+GPU optimization remains untested. Windows release archive checksum verified.
+See [Brush source and license](https://github.com/ArthurBrussee/brush/tree/v0.3.0)
+and [gsplat](https://docs.gsplat.studio/main/).

@@ -1,0 +1,10 @@
+{
+  "backend": "native C++ OpenMP CPU tile bins, depth-ordered alpha compositing, analytic backward",
+  "torch": "2.16.0+cpu",
+  "gradient_check": {"interior_parameter_max_normalized_absolute_error": 0.008150202836338279, "parameters": 18, "note": "Finite differences exclude discrete support and visibility boundaries."},
+  "compositing_max_absolute_error": 2.9802322387695312e-08,
+  "adaptive_optimizer_state": {"before": 20, "pruned": 0, "added": 4, "after": 24},
+  "pilot_started": {"seed_count": 252026, "training_crops": 110, "holdout_crops_excluded": 20, "resolution": 512},
+  "gpu_backend": "gsplat adapter implemented but not executed, CUDA unavailable",
+  "brush_release": {"version": "v0.3.0", "linux_cli_help": "passed", "linux_one_step": "no Vulkan adapter available; no training", "windows_zip_sha256": "b68e3e9cf052d51bf3ee30776fa5a364de7f2ba13b58443128ff797bb7bcfcd6"}
+}
