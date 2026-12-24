@@ -1,0 +1,207 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; only frozen 144 train positions eligible",
+  "worldOriginM": [
+    58.79286488137843,
+    2.0385003113340723,
+    226.02270036709996
+  ],
+  "size": [
+    1536,
+    1024
+  ],
+  "intrinsics": [
+    1300.0,
+    1300.0,
+    767.5,
+    511.5
+  ],
+  "initialGaussians": 105887,
+  "actualBankSeeds": 24885,
+  "inferredColumnSeeds": 81002,
+  "directions": {
+    "north": {
+      "crossSupported": 52242,
+      "actualSeeds": 13454
+    },
+    "south": {
+      "crossSupported": 55771,
+      "actualSeeds": 11431
+    }
+  },
+  "trainingViews": 56,
+  "limits": "Separate lower city field; source masks include static lower-bank semantics and true depth-supported occlusion. Inferred columns explicitly not measured. Existing trained upper skyline unchanged.",
+  "measuredNorth": {
+    "source": "andreymaznyak / Mapillary CC BY-SA 4.0, 144 training cameras; all 28 whole-photo holdouts excluded",
+    "heading": 0,
+    "staticClasses": "building, wall, fence, road, sidewalk, vegetation and terrain near horizon",
+    "referenceViews": [
+      {
+        "id": "2711812675937169",
+        "crossSupportedPixels": 3683,
+        "multiReferencePixels": 1438
+      },
+      {
+        "id": "1122956364069058",
+        "crossSupportedPixels": 2527,
+        "multiReferencePixels": 903
+      },
+      {
+        "id": "1635162527840747",
+        "crossSupportedPixels": 1973,
+        "multiReferencePixels": 913
+      },
+      {
+        "id": "1691614472316161",
+        "crossSupportedPixels": 1434,
+        "multiReferencePixels": 567
+      },
+      {
+        "id": "1642779030957543",
+        "crossSupportedPixels": 2599,
+        "multiReferencePixels": 991
+      },
+      {
+        "id": "1186351197145028",
+        "crossSupportedPixels": 2315,
+        "multiReferencePixels": 727
+      },
+      {
+        "id": "4880907875478379",
+        "crossSupportedPixels": 2152,
+        "multiReferencePixels": 896
+      },
+      {
+        "id": "1810028933628478",
+        "crossSupportedPixels": 2643,
+        "multiReferencePixels": 1259
+      },
+      {
+        "id": "2344813279635492",
+        "crossSupportedPixels": 4566,
+        "multiReferencePixels": 2058
+      },
+      {
+        "id": "1944946243157100",
+        "crossSupportedPixels": 5503,
+        "multiReferencePixels": 2699
+      },
+      {
+        "id": "29403800289283898",
+        "crossSupportedPixels": 9941,
+        "multiReferencePixels": 5181
+      },
+      {
+        "id": "1563523262274270",
+        "crossSupportedPixels": 13236,
+        "multiReferencePixels": 6565
+      }
+    ],
+    "resolution": [
+      768,
+      512
+    ],
+    "depthRangeM": [
+      50,
+      1800
+    ],
+    "crossSupportedSamples": 52572,
+    "multiReferenceSamples": 24197,
+    "limits": "Lower horizon stereo may measure some vegetation motion. Axial stereo has weak depth around epipoles; low parallax and ambiguous matches rejected."
+  },
+  "measuredSouth": {
+    "source": "andreymaznyak / Mapillary CC BY-SA 4.0, 144 training cameras; all 28 whole-photo holdouts excluded",
+    "heading": 180,
+    "staticClasses": "building, wall, fence, road, sidewalk, vegetation and terrain near horizon",
+    "referenceViews": [
+      {
+        "id": "2711812675937169",
+        "crossSupportedPixels": 8045,
+        "multiReferencePixels": 3711
+      },
+      {
+        "id": "1122956364069058",
+        "crossSupportedPixels": 7242,
+        "multiReferencePixels": 2802
+      },
+      {
+        "id": "1635162527840747",
+        "crossSupportedPixels": 8867,
+        "multiReferencePixels": 4162
+      },
+      {
+        "id": "1691614472316161",
+        "crossSupportedPixels": 7526,
+        "multiReferencePixels": 2858
+      },
+      {
+        "id": "1642779030957543",
+        "crossSupportedPixels": 5496,
+        "multiReferencePixels": 2557
+      },
+      {
+        "id": "1186351197145028",
+        "crossSupportedPixels": 6194,
+        "multiReferencePixels": 2280
+      },
+      {
+        "id": "4880907875478379",
+        "crossSupportedPixels": 2378,
+        "multiReferencePixels": 780
+      },
+      {
+        "id": "1810028933628478",
+        "crossSupportedPixels": 1248,
+        "multiReferencePixels": 456
+      },
+      {
+        "id": "2344813279635492",
+        "crossSupportedPixels": 2839,
+        "multiReferencePixels": 1008
+      },
+      {
+        "id": "1944946243157100",
+        "crossSupportedPixels": 1888,
+        "multiReferencePixels": 678
+      },
+      {
+        "id": "29403800289283898",
+        "crossSupportedPixels": 1759,
+        "multiReferencePixels": 636
+      },
+      {
+        "id": "1563523262274270",
+        "crossSupportedPixels": 2513,
+        "multiReferencePixels": 885
+      }
+    ],
+    "resolution": [
+      768,
+      512
+    ],
+    "depthRangeM": [
+      50,
+      1800
+    ],
+    "crossSupportedSamples": 55995,
+    "multiReferenceSamples": 22813,
+    "limits": "Lower horizon stereo may measure some vegetation motion. Axial stereo has weak depth around epipoles; low parallax and ambiguous matches rejected."
+  },
+  "inferredCompletion": {
+    "columns": {
+      "north": {
+        "rawMeasuredColumns": 6719,
+        "proposedPoints": 164524
+      },
+      "south": {
+        "rawMeasuredColumns": 5593,
+        "proposedPoints": 132144
+      }
+    },
+    "eligibleAfterProximity": 279807,
+    "acceptedInferredPoints": 83279,
+    "trainingViews": 24,
+    "medianTrainingSupport": 9.0,
+    "minElevationM": -4.300000190734863,
+    "limits": "Measured xz columns extended downward/infilled; their vertical completion is inferred, only retained where 3+ actual training view semantic color samples agree. Whole-photo holdouts untouched, no sky/dynamic people/vehicles copied."
+  }
+}
