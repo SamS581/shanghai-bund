@@ -96,3 +96,28 @@ extern "C" void raster_backward(void* v,const float*p,const float*out,const floa
  for(int i=0;i<10*n;++i){float s=0;for(int t=0;t<threads;++t)s+=local[(size_t)t*n*10+i];gp[i]=s;}
 }
 extern "C" void raster_free(void*v){delete (Raster*)v;}
+// Depth-aware compositing against an independently fitted opaque pavement.
+// The metric camera depth of the ground limits actual ray occlusion; a per-pixel
+// color behind all closer splats replaces the background only at observed texels.
+extern "C" void raster_forward_surface(void* v,const float* p,const float* surface,const float* depth,float* out,float* trans,int threads){
+ auto *r=(Raster*)v;int w=r->w,h=r->h;
+ std::fill(out,out+3*w*h,0.f);std::fill(trans,trans+w*h,1.f);
+ #pragma omp parallel for schedule(dynamic,1) num_threads(threads)
+ for(int t=0;t<(int)r->tiles.size();++t){
+  for(auto &e:r->tiles[t]){
+   const float*s=p+10*e.i;
+   for(int y=e.y0;y<=e.y1;++y)for(int x=e.x0;x<=e.x1;++x){
+    int k=y*w+x;float T=trans[k];if(T<1.e-4f||s[9]>=depth[k])continue;
+    float ex=0,a=opacity(s,x-s[0],y-s[1],ex);if(a==0)continue;
+    float wt=T*a;float*o=out+3*k;
+    for(int c=0;c<3;++c)o[c]+=wt*s[6+c];trans[k]=T*(1-a);
+   }
+  }
+  int tx=t%r->nx,ty=t/r->nx;
+  for(int y=ty*r->tile;y<std::min(h,(ty+1)*r->tile);++y)
+   for(int x=tx*r->tile;x<std::min(w,(tx+1)*r->tile);++x){
+    int k=y*w+x;for(int c=0;c<3;++c)out[3*k+c]+=trans[k]*surface[3*k+c];
+    if(std::isfinite(depth[k]))trans[k]=0;
+   }
+ }
+}
