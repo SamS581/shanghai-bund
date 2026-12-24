@@ -1442,3 +1442,15 @@ validator accepted the real Brush preflight and 1000-step exports.
 Selective restore of only requested tile depth records was tested on
 38 training and 5 held-out images from tiles 07 and 09; whole-photo
 holdout depth remains absent.
+
+The neighboring native-resolution tile 07 has 18 training and 2 wholly
+withheld panoramas (180/20 rectified 1536 crops) and 587,734 measured
+initial points. A 380,000-point budget retains 167,656 within 8 m.
+Verified all train masks and archive memberships. Complete original
+panoramas for tiles 07 and 09 were acquired (43 unique original-resolution
+photos). The parallel export path was exercised on a 4-panorama subset:
+107,918 seeds, all 92 generated files exactly byte-identical to serial
+export (manifest explanatory text excepted). The packaging fixture also
+verified a separate train-only/holdout archive pair. This is a queue of
+real capture to use as higher-quality optimization becomes validated,
+not newly trained geometry.

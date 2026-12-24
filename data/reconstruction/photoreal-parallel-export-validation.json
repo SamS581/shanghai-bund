@@ -1,0 +1,52 @@
+{
+  "verifiedOriginalPanoramasTiles07And09": 43,
+  "rawArchiveSha256": "fd6192e7d9f546869a356cb38351db1bed04baf290ef9cf9b26067fdddec4578",
+  "parallelFixture": {
+    "trainCameras": 3,
+    "heldoutCameras": 1,
+    "resolution": 512,
+    "seedPoints": 107918,
+    "identicalFiles": 92,
+    "totalComparedFiles": 92,
+    "serialSecondsUnderConcurrentWork": 13,
+    "parallelSecondsUnderConcurrentWork": 10
+  },
+  "packagingFixture": {
+    "fullSeedCount": 107918,
+    "budget": 80000,
+    "selected": 80000,
+    "distanceBandsM": [
+      0,
+      8,
+      20,
+      45,
+      null
+    ],
+    "originalBandCounts": [
+      25119,
+      18563,
+      17212,
+      47024
+    ],
+    "selectedBandCounts": [
+      24961,
+      14016,
+      12031,
+      28992
+    ],
+    "voxelM": [
+      0.055,
+      0.085,
+      0.145,
+      0.23
+    ],
+    "trainPanoramas": 3,
+    "holdoutsExcluded": 1,
+    "limits": "Deterministic representative subsampling of existing measured points; near-field priority. No heldout data accessed.",
+    "trainingImages": 30,
+    "heldoutImages": 10,
+    "trainingArchiveSha256": "77abafc0e49645002d77b2da04f76f614ce9f5d42108c447ce657861a86979a3",
+    "holdoutArchiveSha256": "04ea0fca0e9d896d0b10057b63ab7f74c0e3f15c7f455b9784952cbaeaf90241"
+  },
+  "limits": "Parallel fixture is byte-identical except manifest explanatory text. Timings under contention are illustrative, not a benchmark."
+}
