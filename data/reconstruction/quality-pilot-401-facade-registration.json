@@ -1,0 +1,102 @@
+{
+  "results": [
+    {
+      "id": "178407325",
+      "part": 1,
+      "matches": 70,
+      "inliers": 47,
+      "inlierMedianPx": 1.6349842548370361,
+      "inlierSpan": [
+        0.8661007645610814,
+        0.7610042217334262
+      ],
+      "maximumNormalizedCornerShift": 0.12380855137579272,
+      "accepted": true,
+      "homography": [
+        [
+          0.9567814571397929,
+          0.06154423187178162,
+          -134.40912973436375
+        ],
+        [
+          -0.003885560092565341,
+          1.0593735348109505,
+          -38.11065655290297
+        ],
+        [
+          -9.810706538112061e-06,
+          5.499164583489457e-05,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "178407325",
+      "part": 5,
+      "matches": 4,
+      "accepted": false,
+      "reason": "too few reciprocal"
+    },
+    {
+      "id": "178408810",
+      "part": 4,
+      "matches": 55,
+      "inliers": 32,
+      "inlierMedianPx": 1.274179220199585,
+      "inlierSpan": [
+        0.7911750460485354,
+        0.7462470862780994
+      ],
+      "maximumNormalizedCornerShift": 0.15000490401681177,
+      "accepted": true,
+      "homography": [
+        [
+          0.9776272712293786,
+          0.02083019974398011,
+          -59.50922814785857
+        ],
+        [
+          -0.01531547456004374,
+          1.0375483467997244,
+          -45.1684390469775
+        ],
+        [
+          -6.245997228894024e-05,
+          6.91772712384534e-05,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "178408820",
+      "part": 4,
+      "matches": 23,
+      "inliers": 13,
+      "inlierMedianPx": 0.9261768460273743,
+      "inlierSpan": [
+        0.4826911315129401,
+        0.6598294902051616
+      ],
+      "maximumNormalizedCornerShift": 0.20993664960836564,
+      "accepted": false,
+      "homography": [
+        [
+          0.9679927484728155,
+          -0.01663918244353028,
+          -61.748691575019876
+        ],
+        [
+          0.011752456476142955,
+          0.9581189298674557,
+          -26.730428190309425
+        ],
+        [
+          3.156768972708988e-05,
+          -7.252349714353047e-06,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "limits": "Cross-source registration from existing licensed native texture and actual frozen train dusk projection; no benchmark image used. Accepted only if inlier spread and corner displacement plausible."
+}
