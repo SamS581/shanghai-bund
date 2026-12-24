@@ -1,0 +1,38 @@
+{
+  "registeredViews": 9,
+  "sfmPointRecords": 3099,
+  "sfmReprojectionPx": 0.6421857787583752,
+  "gpsMedianM": 3.436351914556008,
+  "maxGpsResidualM": 4.249474641457757,
+  "trainingLandmarkMedianRMSPx": 6.382025278194897,
+  "independentPoseLandmarkMedianRMSPx": 7.1517196791189726,
+  "limits": "Global Sim3 retains relative SfM geometry and intrinsics, nominal landmarks and approximate water-relative vertical datum. No color holdout used in landmark optimization. Private camera coordinates stay local.",
+  "trainViews": 7,
+  "holdoutViews": 2,
+  "initialPoints": 269253,
+  "ownerObservedColors": 54600,
+  "daylightColorStudy": {
+    "ownerColorHoldout": {
+      "baseline": {
+        "supportedPixels": 57478,
+        "colorMAE": 0.11663074046373367
+      },
+      "candidate": {
+        "supportedPixels": 57478,
+        "colorMAE": 0.1034104973077774
+      }
+    },
+    "allOwnerReplacementIndependentDaylightTest": {
+      "baselineMAE": 0.09824189001134076,
+      "candidateMAE": 0.10850346916778514
+    },
+    "inferredOnlyFillIndependentDaylightTest": {
+      "baselineMAE": 0.09824189001134076,
+      "candidateMAE": 0.09858324495621
+    },
+    "priorObservedColors": 54681,
+    "additionalOwnerObservedPreviouslyInferred": 29039,
+    "combinedDirectlyObserved": 83720,
+    "limits": "Different captures and weather; full owner replacement harms independent daylight views. Prefer observed-only fill candidate; remain private."
+  }
+}
