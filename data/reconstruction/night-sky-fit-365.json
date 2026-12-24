@@ -1,0 +1,30 @@
+{
+  "trainingViews": 7,
+  "trainingSkySamples": 221787,
+  "angularBinsTwoOrMoreSources": 773,
+  "supportedAzElDeg": [
+    64.0,
+    142.0,
+    10.0,
+    54.0
+  ],
+  "holdouts": [
+    {
+      "skySamples": 34896,
+      "fixedSupportedSamples": 34896,
+      "baselineMAE": 0.17321719229221344,
+      "candidateMAE": 0.013008826412260532,
+      "wholeSkyBaselineMAE": 0.17321719229221344,
+      "wholeSkyCandidateMAE": 0.013008826412260532
+    },
+    {
+      "skySamples": 43446,
+      "fixedSupportedSamples": 43446,
+      "baselineMAE": 0.18605074286460876,
+      "candidateMAE": 0.022185593843460083,
+      "wholeSkyBaselineMAE": 0.18605074286460876,
+      "wholeSkyCandidateMAE": 0.022185593843460083
+    }
+  ],
+  "limits": "Only low-frequency image-radiance sky haze where corroborated by owner training frames; smoothly blends to prior outside supported angular directions. Not a complete sky measurement or physical exposure calibration."
+}

@@ -1,0 +1,37 @@
+{
+  "views": [
+    {
+      "holdoutOrdinal": 0,
+      "pixels": 2318,
+      "reference": {
+        "fixedMAE": 0.0,
+        "wholeMAE": 0.0
+      },
+      "baseline": {
+        "fixedMAE": 0.24981699883937836,
+        "wholeMAE": 0.2523348331451416
+      },
+      "candidate": {
+        "fixedMAE": 0.17896541953086853,
+        "wholeMAE": 0.24928496778011322
+      }
+    },
+    {
+      "holdoutOrdinal": 1,
+      "pixels": 2584,
+      "reference": {
+        "fixedMAE": 0.0,
+        "wholeMAE": 0.0
+      },
+      "baseline": {
+        "fixedMAE": 0.21072310209274292,
+        "wholeMAE": 0.2352742701768875
+      },
+      "candidate": {
+        "fixedMAE": 0.17104151844978333,
+        "wholeMAE": 0.2329670637845993
+      }
+    }
+  ],
+  "limits": "Actual browser same fixed reference mask, independent owner night photos. Night lighting phase differs; lower skyline and sky incomplete."
+}
