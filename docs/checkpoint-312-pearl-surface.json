@@ -1,0 +1,28 @@
+{
+  "vertices": 41184,
+  "triangles": 81280,
+  "trainingViews": 24,
+  "observedColorVertices": 19632,
+  "inferredColorVertices": 21552,
+  "holdouts": [
+    {
+      "holdoutOrdinal": 3,
+      "renderPixels": 11714,
+      "interiorPixels": 10542,
+      "interiorRGBMAE": 0.08617521822452545
+    },
+    {
+      "holdoutOrdinal": 12,
+      "renderPixels": 11039,
+      "interiorPixels": 9907,
+      "interiorRGBMAE": 0.11501782387495041
+    },
+    {
+      "holdoutOrdinal": 23,
+      "renderPixels": 10251,
+      "interiorPixels": 9159,
+      "interiorRGBMAE": 0.09060455858707428
+    }
+  ],
+  "limits": "Training-only original photo color, manually triangulated center heights, estimated radii and simple shaft, inferred unseen back colors, no lower building/leg complex. Isolated CPU diagnostics, not yet integrated browser."
+}
