@@ -37,6 +37,15 @@ export function createRouteContext({scene,origin,stone,wall,atlas=[],walkwayFill
   for(const h of [.35,.54,.73,1.02])rails.push(beam([e,y+h,z],[ee,yy+h,zz],h===1.02?.05:.019));
   posts.push(beam([e-.14,y,z],[e,y+1.03,z],.04));
  }
+ // The fixture mesh ends at the first/last capture, but the fallback
+ // terrain ends several metres farther away. Bridge these non-walkable seam
+ // intervals explicitly, so the shoreline and rails never end abruptly.
+ const seamBands=[[bounds[0],routeZ[0]],[routeZ[1],bounds[1]]];let seamSegments=0;
+ for(const [lo,hi] of seamBands)for(let z=lo;z<hi;z+=1.4){const zz=Math.min(hi,z+1.4),e=contextEdge(z),ee=contextEdge(zz),y=contextY(e,z)-.03,yy=contextY(ee,zz)-.03;
+  seawall.push([[e,y,z],[ee,yy,zz],[e+.1,-5.61,z],[ee+.1,-5.61,zz]]);
+  for(const h of [.35,.54,.73,1.02])rails.push(beam([e,y+h,z],[ee,yy+h,zz],h===1.02?.05:.019));
+  posts.push(beam([e-.14,y,z],[e,y+1.03,z],.04));seamSegments++;
+ }
  geo('inferred-west-land',land,landMat);
  const infill=[];
  if(walkwayFill?.nodes?.length){
@@ -48,5 +57,5 @@ export function createRouteContext({scene,origin,stone,wall,atlas=[],walkwayFill
   geo('inferred-unobserved-pavement-backing',infill,walkwayMat);
  }if(atlas.length){for(let i=0;i<atlas.length;i++){const a=atlas[i],segment=top.filter(r=>a.direction==='north'?r[0][2]<bounds[0]:r[0][2]>=bounds[1]);geo('osm-context-promenade-'+a.direction,segment,atlasMaterials[i],a.boundsXZ)}}else geo('osm-context-promenade',top,topMat);geo('inferred-seawall',seawall,wallMat);geo('inferred-lower-terrace',border,landMat);
  for(const list of [rails,posts]){const m=new THREE.InstancedMesh(new THREE.CylinderGeometry(1,1,1,8),railMat,list.length);list.forEach((a,i)=>m.setMatrixAt(i,a));group.add(m)}
- return {setMode(mode){const day=mode==='day',night=mode==='night';landMat.color.setRGB(day?.38:night?.055:.22,day?.38:night?.052:.21,day?.35:night?.049:.19);topMat.color.setRGB(day?.78:night?.21:.58,day?.77:night?.19:.56,day?.74:night?.15:.53);walkwayMat.color.setRGB(day?.82:night?.23:.60,day?.81:night?.21:.58,day?.79:night?.18:.55);for(const m of atlasMaterials)m.color.setRGB(day?1.12:night?.28:1,day?1.12:night?.24:1,day?1.10:night?.20:1);wallMat.color.setRGB(day?.74:night?.16:.51,day?.73:night?.15:.50,day?.70:night?.12:.48);railMat.color.setRGB(day?.16:night?.035:.12,day?.17:night?.038:.13,day?.17:night?.042:.13)},stats:()=>({landQuads:land.length,topQuads:top.length,wallQuads:seawall.length,infillQuads:infill.length,nonWalkable:true}),dispose(){scene.remove(group);group.traverse(o=>o.geometry?.dispose());for(const m of [landMat,topMat,walkwayMat,wallMat,railMat,...atlasMaterials])m.dispose();for(const t of [stone,wall,...atlas.map(q=>q.texture)]){t?.dispose();t?.userData?.bitmap?.close()}}};
+ return {setMode(mode){const day=mode==='day',night=mode==='night';landMat.color.setRGB(day?.38:night?.055:.22,day?.38:night?.052:.21,day?.35:night?.049:.19);topMat.color.setRGB(day?.78:night?.21:.58,day?.77:night?.19:.56,day?.74:night?.15:.53);walkwayMat.color.setRGB(day?.82:night?.23:.60,day?.81:night?.21:.58,day?.79:night?.18:.55);for(const m of atlasMaterials)m.color.setRGB(day?1.12:night?.28:1,day?1.12:night?.24:1,day?1.10:night?.20:1);wallMat.color.setRGB(day?.74:night?.16:.51,day?.73:night?.15:.50,day?.70:night?.12:.48);railMat.color.setRGB(day?.16:night?.035:.12,day?.17:night?.038:.13,day?.17:night?.042:.13)},stats:()=>({landQuads:land.length,topQuads:top.length,wallQuads:seawall.length,infillQuads:infill.length,railSeamSegments:seamSegments,nonWalkable:true}),dispose(){scene.remove(group);group.traverse(o=>o.geometry?.dispose());for(const m of [landMat,topMat,walkwayMat,wallMat,railMat,...atlasMaterials])m.dispose();for(const t of [stone,wall,...atlas.map(q=>q.texture)]){t?.dispose();t?.userData?.bitmap?.close()}}};
 }
