@@ -14,7 +14,7 @@ import {GroundTileStream} from './groundTileStream.js';
 import {applyGroundLampLight} from './groundLampLight.js';
 import {createRouteCrowd} from './routeCrowd.js';
 import {createSky,readTexture,PhotoWaterLayer} from './routeEnvironment.js';
-import {createRouteFixtures,centerX,groundY,edgeX,routeZ,setRailDetail} from './routeFixtures.js';
+import {createRouteFixtures,centerX,groundY,edgeX,routeZ,setRailDetail,clipRailGroundX} from './routeFixtures.js';
 
 import groundRoute from '../data/reconstruction/mapillary-route-490.json';
 import pilot from '../data/reconstruction/mapillary-highres-pilot-manifest.json';
@@ -108,10 +108,10 @@ async function loadFolder(files){
  await stream.update(camera.position.z+origin.z);
  if(doc.splat){
   const read=async n=>{const f=index.get(n);if(!f)throw Error('Missing scene asset '+n);return f};sceneRead=read;
-  if(doc.pavement){const cp=doc.coherentPavement,stoneTexture=cp?await readTexture(read,cp.stoneFile,{repeat:true}):null,grainTexture=cp?.grainFile?await readTexture(read,cp.grainFile,{repeat:true}):null;groundStream=new GroundTileStream({scene,meta:doc.pavement,read,origin,maxNear:4,coherentMeta:cp,stoneTexture,grainTexture});el('coherentGround').disabled=!cp;el('coherentGround').checked=!!cp?.default;await groundStream.update(camera.position.z+origin.z)}
+  if(doc.pavement){const cp=doc.coherentPavement,stoneTexture=cp?await readTexture(read,cp.stoneFile,{repeat:true}):null,grainTexture=cp?.grainFile?await readTexture(read,cp.grainFile,{repeat:true}):null;groundStream=new GroundTileStream({scene,meta:doc.pavement,read,origin,maxNear:4,coherentMeta:cp,stoneTexture,grainTexture,clipEdge:doc.railDetail?.version>=2?clipRailGroundX:null});el('coherentGround').disabled=!cp;el('coherentGround').checked=!!cp?.default;await groundStream.update(camera.position.z+origin.z)}
   if(doc.environment?.skyFile){
    const skyTex=await readTexture(read,doc.environment.skyFile);skyLayer=createSky(scene,skyTex);
-   if(doc.environment?.waterTileFile){const waterTile=await readTexture(read,doc.environment.waterTileFile,{repeat:true});waterLayer=new PhotoWaterLayer({scene,origin,edge:doc.routeContext?contextEdge:edgeX,zmin:routeZ[0],zmax:routeZ[1],contextEdge:!!doc.routeContext,sources:doc.environment.waterSources??[],read,waterTile,skyTex,oppositeBankProfile:doc.environment.oppositeBankProfile,nearWaterFit:doc.environment.nearWaterFit});await waterLayer.update(camera,0)}
+   if(doc.environment?.waterTileFile){const waterTile=await readTexture(read,doc.environment.waterTileFile,{repeat:true});waterLayer=new PhotoWaterLayer({scene,origin,edge:doc.routeContext?contextEdge:edgeX,zmin:routeZ[0],zmax:routeZ[1],contextEdge:!!doc.routeContext,sources:doc.environment.waterSources??[],read,waterTile,skyTex,oppositeBankProfile:doc.environment.oppositeBankProfile,nearWaterFit:doc.environment.nearWaterFit,duskDirectionalMix:doc.environment.duskDirectionalReflectionMix??0,detailedEdgeRange:doc.railDetail?.version>=2?doc.railDetail.rangeZ:null});await waterLayer.update(camera,0)}
   }
   if(doc.farPhotoDetail){
    detailLayer=new FarPhotoDetail({scene:detailScene,meta:doc.farPhotoDetail,origin,read});await detailLayer.update(camera);el('farDetail').disabled=false;
@@ -127,8 +127,8 @@ async function loadFolder(files){
   if(doc.floorFallbackFile)fallbackFloor=createFallbackFloor(await readTexture(read,doc.floorFallbackFile),origin);
   if(doc.fixtures?.enabled){
    const stone=await readTexture(read,doc.fixtures.stoneFile,{repeat:true}),seawall=doc.fixtures.seawallFile?await readTexture(read,doc.fixtures.seawallFile,{repeat:true}):null;
-   const railFront=doc.railDetail?await readTexture(read,doc.railDetail.stoneFrontFile):null,railCurb=doc.railDetail?await readTexture(read,doc.railDetail.stoneCurbFile,{repeat:true}):null;
-   fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,railFront,railCurb,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
+   const railFront=doc.railDetail?await readTexture(read,doc.railDetail.stoneFrontFile):null,railCurb=doc.railDetail?await readTexture(read,doc.railDetail.stoneCurbFile,{repeat:true}):null,railBin=doc.railDetail?.bin?await readTexture(read,doc.railDetail.bin.frontFile):null;
+   fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,railFront,railCurb,railBin,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
   }
   if(doc.eastFacadeLandmarks)eastFacadeLandmark=await createPearlLandmark({scene,origin,read,meta:doc.eastFacadeLandmarks});await eastFacadeLandmark?.update(camera);
   if(doc.upperLandmarks)upperLandmark=await createPearlLandmark({scene,origin,read,meta:doc.upperLandmarks});syncUpper('dusk');await upperLandmark?.update(camera);

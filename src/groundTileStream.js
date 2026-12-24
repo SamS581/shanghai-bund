@@ -8,8 +8,8 @@ function terrainY(x,z,meta){
  return y;
 }
 export class GroundTileStream{
- constructor({scene,meta,read,origin,maxNear=4,onChange=()=>{},coherentMeta=null,stoneTexture=null,grainTexture=null}){
-  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);this.lampFit=null;this.coherentMeta=coherentMeta;this.stoneTexture=stoneTexture;this.grainTexture=grainTexture;this.coherent=!!coherentMeta?.default;this.coherentTiles=new Map((coherentMeta?.tiles??[]).map(t=>[t.tile,t]));this.groundMode='dusk';
+ constructor({scene,meta,read,origin,maxNear=4,onChange=()=>{},coherentMeta=null,stoneTexture=null,grainTexture=null,clipEdge=null}){
+  this.scene=scene;this.clipEdge=clipEdge;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);this.lampFit=null;this.coherentMeta=coherentMeta;this.stoneTexture=stoneTexture;this.grainTexture=grainTexture;this.coherent=!!coherentMeta?.default;this.coherentTiles=new Map((coherentMeta?.tiles??[]).map(t=>[t.tile,t]));this.groundMode='dusk';
   this.tiles=[...(meta.tiles??[{tile:'pilot',file:'ground-native.png',boundsXZ:meta.boundsXZ,dimensions:meta.dimensions}])].sort((a,b)=>a.boundsXZ[1]-b.boundsXZ[1]);
   if(!this.tiles.length)throw Error('No pavement tiles');
   for(const tile of this.tiles){const [x0,z0,x1,z1]=tile.boundsXZ;if(![x0,z0,x1,z1].every(Number.isFinite)||x1<=x0||z1<=z0)throw Error('Invalid observed pavement bounds')}
@@ -31,7 +31,7 @@ export class GroundTileStream{
    const tex=new THREE.Texture(bitmap);tex.colorSpace=THREE.NoColorSpace;tex.minFilter=THREE.LinearMipmapLinearFilter;tex.magFilter=THREE.LinearFilter;tex.needsUpdate=true;
    const [x0,z0,x1,z1]=t.boundsXZ,nx=Math.max(1,Math.ceil((x1-x0)/.5)),nz=Math.max(1,Math.ceil((z1-z0)/.5));
    const positions=[],uv=[],ind=[];
-   for(let j=0;j<=nz;j++)for(let i=0;i<=nx;i++){const u=i/nx,v=j/nz,x=THREE.MathUtils.lerp(x0,x1,u),z=THREE.MathUtils.lerp(z0,z1,v);positions.push(x,terrainY(x,z,this.meta)+.002,z);uv.push(u,1-v)}
+   for(let j=0;j<=nz;j++)for(let i=0;i<=nx;i++){const v=j/nz,z=THREE.MathUtils.lerp(z0,z1,v),bound=this.clipEdge?Math.max(x0,this.clipEdge(z,x1)):x1,x=THREE.MathUtils.lerp(x0,bound,i/nx),u=(x-x0)/(x1-x0);positions.push(x,terrainY(x,z,this.meta)+.002,z);uv.push(u,1-v)}
    for(let j=0;j<nz;j++)for(let i=0;i<nx;i++){const a=j*(nx+1)+i,b=a+1,c=a+nx+1,d=c+1;ind.push(a,c,b,b,c,d)}
    const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);
    applyGroundLampLight(geo,new THREE.Vector3(),this.lampFit);
