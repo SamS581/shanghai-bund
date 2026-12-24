@@ -1401,3 +1401,19 @@ optimization, and uses a masked local SSIM term. The structural loss has
 passed identity and excluded-region invariance checks. Retain the original
 augmented seed package as a production GPU control; do not assume an early
 CPU model is a better GPU warm-start until independently compared.
+
+### Production GPU training works
+The official Brush v0.3.0 Windows binary completed a real one-step
+preflight using the RTX 500 Ada's Vulkan adapter, 110 verified training
+images, 0 evaluation images and 480,130 augmented starting splats.
+The exported PLY has finite parameters and coordinate ranges matching
+the input. The 1024 px, 650k-budget optimization reached 1,000 steps.
+On the same twenty wholly withheld crops, rendered at 768 px using the
+same bounded standard-Gaussian CPU evaluator, mean all-static RGB error
+decreased from 0.17457 at Brush step 1 to 0.06726 at step 1000 (61.5%);
+eligible opacity coverage rose from 14.6% to 98.3%, and mean SSIM increased
+from 0.566 to 0.655. This is a real learned radiance field, with substantially
+better sky, real pavement pattern and architecture than the former CPU
+experiment. Rail and horizon geometry are still visibly smeared and
+people are excluded. It is not yet photorealistic; further optimization,
+higher-resolution detail and translated eye-height checks are necessary.
