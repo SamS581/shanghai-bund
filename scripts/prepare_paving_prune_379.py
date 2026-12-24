@@ -1,0 +1,20 @@
+"""Integrate selected local pavement after actual independent checks with
+already validated night-only sky-prune on v374. Only accepted candidate
+tiles carry forward; previous native tile10 and all other geometry stay."""
+import json,os,shutil,numpy as np
+from pathlib import Path
+from PIL import Image
+base=Path('release374');out=Path('paving-prune-browser-379');src=Path('paving-browser-375');qa=Path('paving-qa-375');out.mkdir(exist_ok=True);report=json.load(open(src/'candidate-results/report.json'));assert len(report['results'])==3 and not report['errors'] and not report['network'] and report['navigation']['violations']==0
+for q in report['results']:
+ s=q['sort'];assert not s['dirty'] and not s['sorting'] and s['displayVersion']==s['currentVersion'];assert q['scene']['ground']['nativePavingActive']
+p=json.load(open('night-pruned-rail-377/results/report.json'));assert len(p['results'])==1 and not p['errors'] and not p['network'] and p['navigation']['violations']==0 and p['results'][0]['scene']['lightingMode']=='night';r=json.load(open('night-pruned-browser-368/actual-report.json'));assert all(q['candidate']['wholeMAE']<q['baseline']['wholeMAE'] and q['candidate']['upperMAE']<=q['baseline']['upperMAE'] and q['candidate']['lowerMAE']<=q['baseline']['lowerMAE'] and q['candidate']['skyMAE']<q['baseline']['skyMAE'] for q in r['views']);rows=[];grid=Image.new('RGB',(576,648),'#222');from PIL import ImageDraw;dr=ImageDraw.Draw(grid)
+for j,tag in enumerate('ABF'):
+ name=f'extended-held-{tag}';ref=np.array(Image.open(qa/(name+'-ref.png')).convert('RGB'),dtype='f4')/255;mask=np.array(Image.open(qa/(name+'-mask.png')))>0;folder=src/'baseline-results' if tag=='B' else Path('selected-rail-browser-361/settled-results');mae=[]
+ for i,(p,l) in enumerate([(qa/(name+'-ref.png'),'Withheld'),(folder/(name+'.png'),'Prior'),(src/'candidate-results'/(name+'.png'),'Native 1cm')]):
+  im=Image.open(p).convert('RGB');a=np.array(im,dtype='f4')/255;de=abs(a-ref);mae.append({'wholeMAE':float(de.mean()),'pavingMAE':float(de[mask].mean())});grid.paste(im,(i*192,j*216+24));dr.text((i*192+4,j*216+4),f'{tag}: {l}',fill='white')
+ accepted=mae[2]['wholeMAE']<mae[1]['wholeMAE'] and mae[2]['pavingMAE']<mae[1]['pavingMAE'];rows.append({'segment':tag,'fixedPixels':int(mask.sum()),'baseline':mae[1],'candidate':mae[2],'accepted':accepted})
+accepted={q['segment'] for q in rows if q['accepted']};assert accepted,rows;grid.save(out/'actual-paving-grid.jpg',quality=95);m=json.load(open(base/'Full-scene/scene-manifest.json'));n=json.load(open(src/'candidate/Full-scene/scene-manifest.json'));prior=m['nativePavingDetail'];tiles={'A':'tile-06','B':'tile-07','F':'tile-12'};new=[q for q in n['nativePavingDetail'] if q['tile'] in {tiles[t] for t in accepted}];assert len(new)==len(accepted);m['nativePavingDetail']=[prior]+new;prune=json.load(open('night-pruned-rail-377/candidate/Full-scene/scene-manifest.json'));m['splat']=prune['splat'];m['version']='0.379-candidate';fs=out/'candidate/Full-scene';fs.mkdir(parents=True,exist_ok=True)
+for p in (base/'Full-scene').iterdir():
+ if p.is_file() and not(fs/p.name).exists():os.link(p,fs/p.name)
+for q in new:shutil.copyfile(src/'candidate/Full-scene'/q['file'],fs/q['file'])
+mask=Path('night-sky-prune-368/night-sky-prune-368.bin');shutil.copyfile(mask,fs/mask.name);p=fs/'scene-manifest.json';tmp=fs/'manifest.tmp';tmp.write_text(json.dumps(m,separators=(',',':')));tmp.replace(p);shutil.copyfile(src/'candidate/Bund-quality-viewer.html',out/'candidate/Bund-quality-viewer.html');c=[next(x for x in json.load(open(qa/'cases.json')) if x['label']=='extended-held-B')]+[x for x in json.load(open('night-rail-browser-373/cases.json')) if x['mode'] in ['day','night']];(out/'cases.json').write_text(json.dumps(c,indent=2));res={'pavingViews':rows,'acceptedSegments':sorted(accepted),'addedAreaM2':sum(q['observedAreaM2'] for q in new),'nightPruneActual':r,'newAssets':1+len(new),'limits':'Actual matched independent A/B/F validation; integrated dusk/day/night exact checks required. Night prune not complete geometry.'};(out/'selection-report.json').write_text(json.dumps(res,indent=2));print(res)

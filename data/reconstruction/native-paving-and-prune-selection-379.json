@@ -1,0 +1,104 @@
+{
+  "pavingViews": [
+    {
+      "segment": "A",
+      "fixedPixels": 3359,
+      "baseline": {
+        "wholeMAE": 0.11504300683736801,
+        "pavingMAE": 0.057107724249362946
+      },
+      "candidate": {
+        "wholeMAE": 0.11040501296520233,
+        "pavingMAE": 0.0386907123029232
+      },
+      "accepted": true
+    },
+    {
+      "segment": "B",
+      "fixedPixels": 10288,
+      "baseline": {
+        "wholeMAE": 0.08547893911600113,
+        "pavingMAE": 0.0444582998752594
+      },
+      "candidate": {
+        "wholeMAE": 0.08065272122621536,
+        "pavingMAE": 0.031679145991802216
+      },
+      "accepted": true
+    },
+    {
+      "segment": "F",
+      "fixedPixels": 10249,
+      "baseline": {
+        "wholeMAE": 0.0827532485127449,
+        "pavingMAE": 0.050651974976062775
+      },
+      "candidate": {
+        "wholeMAE": 0.0782238319516182,
+        "pavingMAE": 0.036324284970760345
+      },
+      "accepted": true
+    }
+  ],
+  "acceptedSegments": [
+    "A",
+    "B",
+    "F"
+  ],
+  "addedAreaM2": 295.8403,
+  "nightPruneActual": {
+    "views": [
+      {
+        "holdoutOrdinal": 0,
+        "upperPixels": 2318,
+        "lowerPixels": 2831,
+        "skyPixels": 39262,
+        "reference": {
+          "wholeMAE": 0.0,
+          "upperMAE": 0.0,
+          "lowerMAE": 0.0,
+          "skyMAE": 0.0
+        },
+        "baseline": {
+          "wholeMAE": 0.09654823690652847,
+          "upperMAE": 0.17892931401729584,
+          "lowerMAE": 0.19398720562458038,
+          "skyMAE": 0.025632593780755997
+        },
+        "candidate": {
+          "wholeMAE": 0.09522563219070435,
+          "upperMAE": 0.1789264976978302,
+          "lowerMAE": 0.19398720562458038,
+          "skyMAE": 0.02390080690383911
+        }
+      },
+      {
+        "holdoutOrdinal": 1,
+        "upperPixels": 2584,
+        "lowerPixels": 3538,
+        "skyPixels": 39082,
+        "reference": {
+          "wholeMAE": 0.0,
+          "upperMAE": 0.0,
+          "lowerMAE": 0.0,
+          "skyMAE": 0.0
+        },
+        "baseline": {
+          "wholeMAE": 0.0832931250333786,
+          "upperMAE": 0.16964122653007507,
+          "lowerMAE": 0.18243496119976044,
+          "skyMAE": 0.019880371168255806
+        },
+        "candidate": {
+          "wholeMAE": 0.08029350638389587,
+          "upperMAE": 0.1693432629108429,
+          "lowerMAE": 0.18238840997219086,
+          "skyMAE": 0.015416822396218777
+        }
+      }
+    ],
+    "limits": "Actual independent fixed night masks, cleanup candidate compared to already improved night combined. Small incremental effect, no claim of full realism."
+  },
+  "newAssets": 4,
+  "limits": "Actual matched independent A/B/F validation; integrated dusk/day/night exact checks required. Night prune not complete geometry."
+}
