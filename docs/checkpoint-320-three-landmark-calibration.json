@@ -1,0 +1,44 @@
+{
+  "landmarks": [
+    {
+      "tower": "ShanghaiRoof",
+      "originalAxisXZ": [
+        1446.49533333,
+        462.26766667
+      ],
+      "correctedAxisXZ": [
+        1449.2581495901632,
+        453.854439966249
+      ],
+      "heightKnot": 639.6152004344583,
+      "oldHeight": 632
+    },
+    {
+      "tower": "SWFCroof",
+      "originalAxisXZ": [
+        1607.05285714,
+        347.28857143
+      ],
+      "correctedAxisXZ": [
+        1647.0633197205877,
+        341.4848492851639
+      ],
+      "heightKnot": 498.84140503032836,
+      "oldHeight": 492
+    },
+    {
+      "tower": "JinMaoTip",
+      "originalAxisXZ": [
+        1453.86185185,
+        271.00222222
+      ],
+      "correctedAxisXZ": [
+        1520.4867706260507,
+        269.6925888964793
+      ],
+      "heightKnot": 428.97165497491585,
+      "oldHeight": 420.5
+    }
+  ],
+  "limits": "Training ray triangulation of approximate roof/aperture/spire points; visual verification across three entire withheld panoramas. Parametric profiles approximate, no integrated render yet."
+}

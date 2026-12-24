@@ -1,0 +1,57 @@
+{
+  "ShanghaiRoof": {
+    "worldM": [
+      1449.2581495901632,
+      639.6152004344583,
+      453.854439966249
+    ],
+    "trainingViews": 6,
+    "fitMedianPixels": 2.4190504270241378,
+    "leaveOneOutMedianPixels": 3.1440164834579925,
+    "leaveOneOutMaxPixels": 6.518346994255017
+  },
+  "ShanghaiDarkBelt": {
+    "worldM": [
+      1450.1307482525428,
+      580.9723135405678,
+      453.4278801418706
+    ],
+    "trainingViews": 6,
+    "fitMedianPixels": 2.0160287586718226,
+    "leaveOneOutMedianPixels": 2.710853343019193,
+    "leaveOneOutMaxPixels": 5.389692358712458
+  },
+  "SWFCroof": {
+    "worldM": [
+      1647.0633197205877,
+      498.84140503032836,
+      341.4848492851639
+    ],
+    "trainingViews": 6,
+    "fitMedianPixels": 1.9748134657870486,
+    "leaveOneOutMedianPixels": 2.564056686319121,
+    "leaveOneOutMaxPixels": 6.180170556316991
+  },
+  "SWFCAperture": {
+    "worldM": [
+      1651.6905260221945,
+      463.88316119516537,
+      340.1844913576071
+    ],
+    "trainingViews": 6,
+    "fitMedianPixels": 1.9475633711176688,
+    "leaveOneOutMedianPixels": 2.687306389297182,
+    "leaveOneOutMaxPixels": 5.463311593081452
+  },
+  "JinMaoTip": {
+    "worldM": [
+      1520.4867706260507,
+      428.97165497491585,
+      269.6925888964793
+    ],
+    "trainingViews": 4,
+    "fitMedianPixels": 3.385003674404555,
+    "leaveOneOutMedianPixels": 7.807247847207639,
+    "leaveOneOutMaxPixels": 11.8832212162665
+  }
+}

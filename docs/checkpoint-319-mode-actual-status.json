@@ -1,0 +1,27 @@
+{
+  "dusk": {
+    "towerMAE": {
+      "baseline": 0.1023638399722377,
+      "precise": 0.07180723979874326
+    },
+    "regionMAE": {
+      "baseline": 0.07555615621430685,
+      "precise": 0.07668486499335327
+    },
+    "wholeFrameMAE": {
+      "baseline": 0.06364734273821411,
+      "precise": 0.06371806137096042
+    }
+  },
+  "day": {
+    "actualSingleHoldoutMask": {
+      "baseline": 0.10926535338300045,
+      "precise": 0.17332525861937625
+    },
+    "decision": "visually more recognizable but registered public holdout worsened; not promoted"
+  },
+  "night": {
+    "decision": "actual browser mode works; public holdout reference does not contain intended visible tower (black crop/other building) and is not valid color evaluation. User-authorized training colors only, require better independent holdout. Not promoted."
+  },
+  "selected": "v0.307 unchanged; dusk candidate awaits wider walking view and alternate mode regression checks."
+}
