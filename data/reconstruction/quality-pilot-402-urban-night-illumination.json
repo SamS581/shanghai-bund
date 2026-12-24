@@ -1,0 +1,20 @@
+{
+  "actualSameStationRenders": [
+    {
+      "image": "route398--170-east-night-512.png",
+      "medianForegroundLuma": 0.03330745258592069,
+      "meanForegroundLuma": 0.038705434083525864
+    },
+    {
+      "image": "light400--170-east-night-512.png",
+      "medianForegroundLuma": 0.04086745213530958,
+      "meanForegroundLuma": 0.06767976371398024
+    },
+    {
+      "image": "urban402--170-east-night-512.png",
+      "medianForegroundLuma": 0.08710823755264281,
+      "meanForegroundLuma": 0.12087867412106276
+    }
+  ],
+  "limits": "Relative displayed luminance in fixed foreground patch, not photometric accuracy; 20\u201332 samples CPU noise visible, nighttime ground still too dark. Need actual night reference and denoise."
+}
