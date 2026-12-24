@@ -1,0 +1,1716 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0, 20 November 2026",
+  "device": "NVIDIA RTX 500 Ada Generation Laptop GPU",
+  "trainingSteps": 2600,
+  "renderResolution": 640,
+  "wholeHeldoutPhotos": [
+    "1019422607875359",
+    "1196814119565135",
+    "1354079706773316",
+    "1515658460441551",
+    "1784066359317934",
+    "2507512109657329",
+    "29712271535075107"
+  ],
+  "meanAllDirections": {
+    "prior": {
+      "seedSupported": {
+        "MAE": 0.22123704611190728,
+        "PSNR": 11.931567430496216,
+        "alphaCoverage35": 0.46560175424256917
+      },
+      "allStatic": {
+        "MAE": 0.22990047452705248,
+        "PSNR": 11.417363405227661,
+        "alphaCoverage35": 0.26597432737847265
+      }
+    },
+    "initial": {
+      "seedSupported": {
+        "MAE": 0.155437934877617,
+        "PSNR": 14.03348275593349,
+        "alphaCoverage35": 0.817005266703319
+      },
+      "allStatic": {
+        "MAE": 0.20609294277216708,
+        "PSNR": 12.051259006772723,
+        "alphaCoverage35": 0.3962105795034714
+      }
+    },
+    "optimized": {
+      "seedSupported": {
+        "MAE": 0.10118597320147923,
+        "PSNR": 16.457753487995692,
+        "alphaCoverage35": 0.934053026355379
+      },
+      "allStatic": {
+        "MAE": 0.1750679346067565,
+        "PSNR": 12.88847633770534,
+        "alphaCoverage35": 0.4596131658495382
+      }
+    }
+  },
+  "bySector": {
+    "west": {
+      "prior": {
+        "seedSupported": {
+          "MAE": 0.20446936573301042,
+          "PSNR": 12.451588358197894,
+          "alphaCoverage35": 0.6454711705277226
+        },
+        "allStatic": {
+          "MAE": 0.22214206201689585,
+          "PSNR": 11.77621078491211,
+          "alphaCoverage35": 0.4745282479427912
+        }
+      },
+      "initial": {
+        "seedSupported": {
+          "MAE": 0.163878504719053,
+          "PSNR": 13.701235498700823,
+          "alphaCoverage35": 0.8811912113785805
+        },
+        "allStatic": {
+          "MAE": 0.19517745609794343,
+          "PSNR": 12.476628984723773,
+          "alphaCoverage35": 0.6324009964891062
+        }
+      },
+      "optimized": {
+        "seedSupported": {
+          "MAE": 0.09212338498660497,
+          "PSNR": 16.725316320146835,
+          "alphaCoverage35": 0.9572072580519176
+        },
+        "allStatic": {
+          "MAE": 0.14284247585705348,
+          "PSNR": 13.962193761553083,
+          "alphaCoverage35": 0.7049252049313826
+        }
+      }
+    },
+    "north": {
+      "prior": {
+        "seedSupported": {
+          "MAE": 0.21886626950332097,
+          "PSNR": 12.277734756469727,
+          "alphaCoverage35": 0.29718837180215407
+        },
+        "allStatic": {
+          "MAE": 0.23127055168151855,
+          "PSNR": 11.468414987836566,
+          "alphaCoverage35": 0.16652559528687005
+        }
+      },
+      "initial": {
+        "seedSupported": {
+          "MAE": 0.148948250072343,
+          "PSNR": 14.541813441685267,
+          "alphaCoverage35": 0.7681521930905382
+        },
+        "allStatic": {
+          "MAE": 0.20268350626741136,
+          "PSNR": 12.20558684212821,
+          "alphaCoverage35": 0.3452697852563468
+        }
+      },
+      "optimized": {
+        "seedSupported": {
+          "MAE": 0.08026438099997384,
+          "PSNR": 17.772098541259766,
+          "alphaCoverage35": 0.94748028773001
+        },
+        "allStatic": {
+          "MAE": 0.1702281470809664,
+          "PSNR": 13.021749360220772,
+          "alphaCoverage35": 0.42896363020525585
+        }
+      }
+    },
+    "east": {
+      "prior": {
+        "seedSupported": {
+          "MAE": 0.265962085553578,
+          "PSNR": 10.494955880301339,
+          "alphaCoverage35": 0.24120632097707692
+        },
+        "allStatic": {
+          "MAE": 0.24335314972060068,
+          "PSNR": 11.043133463178362,
+          "alphaCoverage35": 0.0539738340589392
+        }
+      },
+      "initial": {
+        "seedSupported": {
+          "MAE": 0.1572446290935789,
+          "PSNR": 14.064381735665458,
+          "alphaCoverage35": 0.7501477407487133
+        },
+        "allStatic": {
+          "MAE": 0.22624717865671432,
+          "PSNR": 11.532261167253766,
+          "alphaCoverage35": 0.13893816189259128
+        }
+      },
+      "optimized": {
+        "seedSupported": {
+          "MAE": 0.1429366735475404,
+          "PSNR": 14.576083864484515,
+          "alphaCoverage35": 0.8686465645217297
+        },
+        "allStatic": {
+          "MAE": 0.22188477431024825,
+          "PSNR": 11.632249559674944,
+          "alphaCoverage35": 0.17370434576735247
+        }
+      }
+    },
+    "south": {
+      "prior": {
+        "seedSupported": {
+          "MAE": 0.19565046365771974,
+          "PSNR": 12.501990727015905,
+          "alphaCoverage35": 0.6785411536633229
+        },
+        "allStatic": {
+          "MAE": 0.2228361346891948,
+          "PSNR": 11.381694384983607,
+          "alphaCoverage35": 0.3688696322252902
+        }
+      },
+      "initial": {
+        "seedSupported": {
+          "MAE": 0.15168035562549317,
+          "PSNR": 13.826500347682408,
+          "alphaCoverage35": 0.8685299215954435
+        },
+        "allStatic": {
+          "MAE": 0.20026363006659917,
+          "PSNR": 11.990559032985143,
+          "alphaCoverage35": 0.4682333743758412
+        }
+      },
+      "optimized": {
+        "seedSupported": {
+          "MAE": 0.08941945327179772,
+          "PSNR": 16.75751522609166,
+          "alphaCoverage35": 0.962877995117859
+        },
+        "allStatic": {
+          "MAE": 0.1653163411787578,
+          "PSNR": 12.937712669372559,
+          "alphaCoverage35": 0.530859482494162
+        }
+      }
+    }
+  },
+  "byBlock": {
+    "north": {
+      "prior": {
+        "seedSupported": {
+          "MAE": 0.22123704611190728,
+          "PSNR": 11.931567430496216,
+          "alphaCoverage35": 0.46560175424256917
+        },
+        "allStatic": {
+          "MAE": 0.22990047452705248,
+          "PSNR": 11.417363405227661,
+          "alphaCoverage35": 0.26597432737847265
+        }
+      },
+      "initial": {
+        "seedSupported": {
+          "MAE": 0.155437934877617,
+          "PSNR": 14.03348275593349,
+          "alphaCoverage35": 0.817005266703319
+        },
+        "allStatic": {
+          "MAE": 0.20609294277216708,
+          "PSNR": 12.051259006772723,
+          "alphaCoverage35": 0.3962105795034714
+        }
+      },
+      "optimized": {
+        "seedSupported": {
+          "MAE": 0.10118597320147923,
+          "PSNR": 16.457753487995692,
+          "alphaCoverage35": 0.934053026355379
+        },
+        "allStatic": {
+          "MAE": 0.1750679346067565,
+          "PSNR": 12.88847633770534,
+          "alphaCoverage35": 0.4596131658495382
+        }
+      }
+    }
+  },
+  "views": [
+    {
+      "id": "1354079706773316-west",
+      "photoId": "1354079706773316",
+      "sector": "west",
+      "cameraZ": -82.52379608154297,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 172818,
+            "MAE": 0.1101178303360939,
+            "PSNR": 15.591422080993652,
+            "alphaCoverage35": 0.9095233135437281
+          },
+          "allStatic": {
+            "pixels": 192266,
+            "MAE": 0.1235744059085846,
+            "PSNR": 14.803998947143555,
+            "alphaCoverage35": 0.8181269699270802
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 172818,
+            "MAE": 0.10900260508060455,
+            "PSNR": 15.569257736206055,
+            "alphaCoverage35": 0.9453124095869643
+          },
+          "allStatic": {
+            "pixels": 192266,
+            "MAE": 0.12257228046655655,
+            "PSNR": 14.787355422973633,
+            "alphaCoverage35": 0.8503323520539253
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 172818,
+            "MAE": 0.09453052282333374,
+            "PSNR": 16.02603530883789,
+            "alphaCoverage35": 0.9645233714080709
+          },
+          "allStatic": {
+            "pixels": 192266,
+            "MAE": 0.10897581279277802,
+            "PSNR": 15.165547370910645,
+            "alphaCoverage35": 0.8754850051491163
+          }
+        }
+      }
+    },
+    {
+      "id": "1354079706773316-north",
+      "photoId": "1354079706773316",
+      "sector": "north",
+      "cameraZ": -82.52379608154297,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 78700,
+            "MAE": 0.10712234675884247,
+            "PSNR": 16.148208618164062,
+            "alphaCoverage35": 0.8697712833545108
+          },
+          "allStatic": {
+            "pixels": 123192,
+            "MAE": 0.1577375829219818,
+            "PSNR": 13.55888843536377,
+            "alphaCoverage35": 0.5575362036495877
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 78700,
+            "MAE": 0.10459806025028229,
+            "PSNR": 16.203083038330078,
+            "alphaCoverage35": 0.9249809402795426
+          },
+          "allStatic": {
+            "pixels": 123192,
+            "MAE": 0.15609347820281982,
+            "PSNR": 13.579910278320312,
+            "alphaCoverage35": 0.5928469381128645
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 78700,
+            "MAE": 0.09400363266468048,
+            "PSNR": 16.77749252319336,
+            "alphaCoverage35": 0.9532655654383736
+          },
+          "allStatic": {
+            "pixels": 123192,
+            "MAE": 0.1484059989452362,
+            "PSNR": 13.816900253295898,
+            "alphaCoverage35": 0.619812974868498
+          }
+        }
+      }
+    },
+    {
+      "id": "1354079706773316-east",
+      "photoId": "1354079706773316",
+      "sector": "east",
+      "cameraZ": -82.52379608154297,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 17167,
+            "MAE": 0.16428662836551666,
+            "PSNR": 13.552898406982422,
+            "alphaCoverage35": 0.7315780276111143
+          },
+          "allStatic": {
+            "pixels": 97330,
+            "MAE": 0.23521171510219574,
+            "PSNR": 11.222967147827148,
+            "alphaCoverage35": 0.12944621391143532
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 17167,
+            "MAE": 0.15755140781402588,
+            "PSNR": 13.886746406555176,
+            "alphaCoverage35": 0.7971107357138696
+          },
+          "allStatic": {
+            "pixels": 97330,
+            "MAE": 0.2339593768119812,
+            "PSNR": 11.258886337280273,
+            "alphaCoverage35": 0.14105620055481352
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 17167,
+            "MAE": 0.1523975133895874,
+            "PSNR": 13.783031463623047,
+            "alphaCoverage35": 0.8585658530902313
+          },
+          "allStatic": {
+            "pixels": 97330,
+            "MAE": 0.23241718113422394,
+            "PSNR": 11.260017395019531,
+            "alphaCoverage35": 0.16125552244939895
+          }
+        }
+      }
+    },
+    {
+      "id": "1354079706773316-south",
+      "photoId": "1354079706773316",
+      "sector": "south",
+      "cameraZ": -82.52379608154297,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 57762,
+            "MAE": 0.10614551603794098,
+            "PSNR": 15.794404983520508,
+            "alphaCoverage35": 0.90718811675496
+          },
+          "allStatic": {
+            "pixels": 117630,
+            "MAE": 0.1697310507297516,
+            "PSNR": 12.92004680633545,
+            "alphaCoverage35": 0.44644223412394796
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 57762,
+            "MAE": 0.10572492331266403,
+            "PSNR": 15.829401969909668,
+            "alphaCoverage35": 0.9104947889616011
+          },
+          "allStatic": {
+            "pixels": 117630,
+            "MAE": 0.16952022910118103,
+            "PSNR": 12.929095268249512,
+            "alphaCoverage35": 0.44806596956558703
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 57762,
+            "MAE": 0.0916435644030571,
+            "PSNR": 16.5798397064209,
+            "alphaCoverage35": 0.9784633496070081
+          },
+          "allStatic": {
+            "pixels": 117630,
+            "MAE": 0.16156406700611115,
+            "PSNR": 13.151898384094238,
+            "alphaCoverage35": 0.4909291847317861
+          }
+        }
+      }
+    },
+    {
+      "id": "1784066359317934-west",
+      "photoId": "1784066359317934",
+      "sector": "west",
+      "cameraZ": -98.22023010253906,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 171417,
+            "MAE": 0.10432692617177963,
+            "PSNR": 16.525102615356445,
+            "alphaCoverage35": 0.8558952729309228
+          },
+          "allStatic": {
+            "pixels": 218744,
+            "MAE": 0.13465167582035065,
+            "PSNR": 14.658771514892578,
+            "alphaCoverage35": 0.6729144570822514
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 171417,
+            "MAE": 0.09902411699295044,
+            "PSNR": 16.843385696411133,
+            "alphaCoverage35": 0.9360623508753507
+          },
+          "allStatic": {
+            "pixels": 218744,
+            "MAE": 0.13041751086711884,
+            "PSNR": 14.824313163757324,
+            "alphaCoverage35": 0.7359424715649343
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 171417,
+            "MAE": 0.07638610899448395,
+            "PSNR": 18.290002822875977,
+            "alphaCoverage35": 0.9601906462019519
+          },
+          "allStatic": {
+            "pixels": 218744,
+            "MAE": 0.11018961668014526,
+            "PSNR": 15.659818649291992,
+            "alphaCoverage35": 0.7729354862304795
+          }
+        }
+      }
+    },
+    {
+      "id": "1784066359317934-north",
+      "photoId": "1784066359317934",
+      "sector": "north",
+      "cameraZ": -98.22023010253906,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 62405,
+            "MAE": 0.12519571185112,
+            "PSNR": 15.381928443908691,
+            "alphaCoverage35": 0.7335309670699464
+          },
+          "allStatic": {
+            "pixels": 119572,
+            "MAE": 0.1762494444847107,
+            "PSNR": 13.025742530822754,
+            "alphaCoverage35": 0.3842538386913324
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 62405,
+            "MAE": 0.10672503709793091,
+            "PSNR": 16.465709686279297,
+            "alphaCoverage35": 0.8751862831503886
+          },
+          "allStatic": {
+            "pixels": 119572,
+            "MAE": 0.16654682159423828,
+            "PSNR": 13.329848289489746,
+            "alphaCoverage35": 0.4582761850600475
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 62405,
+            "MAE": 0.07908925414085388,
+            "PSNR": 18.010141372680664,
+            "alphaCoverage35": 0.9373768127553882
+          },
+          "allStatic": {
+            "pixels": 119572,
+            "MAE": 0.1506897658109665,
+            "PSNR": 13.74051570892334,
+            "alphaCoverage35": 0.501279563777473
+          }
+        }
+      }
+    },
+    {
+      "id": "1784066359317934-east",
+      "photoId": "1784066359317934",
+      "sector": "east",
+      "cameraZ": -98.22023010253906,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 29700,
+            "MAE": 0.17426703870296478,
+            "PSNR": 12.750385284423828,
+            "alphaCoverage35": 0.6750168350168351
+          },
+          "allStatic": {
+            "pixels": 105357,
+            "MAE": 0.20432037115097046,
+            "PSNR": 12.133193969726562,
+            "alphaCoverage35": 0.19171958199265354
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 29700,
+            "MAE": 0.17188289761543274,
+            "PSNR": 12.83441162109375,
+            "alphaCoverage35": 0.7872727272727272
+          },
+          "allStatic": {
+            "pixels": 105357,
+            "MAE": 0.20360636711120605,
+            "PSNR": 12.154654502868652,
+            "alphaCoverage35": 0.22353521835283843
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 29700,
+            "MAE": 0.1620774269104004,
+            "PSNR": 13.166427612304688,
+            "alphaCoverage35": 0.8375084175084175
+          },
+          "allStatic": {
+            "pixels": 105357,
+            "MAE": 0.19972941279411316,
+            "PSNR": 12.25584602355957,
+            "alphaCoverage35": 0.2545250908814792
+          }
+        }
+      }
+    },
+    {
+      "id": "1784066359317934-south",
+      "photoId": "1784066359317934",
+      "sector": "south",
+      "cameraZ": -98.22023010253906,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 70227,
+            "MAE": 0.09867169708013535,
+            "PSNR": 16.138458251953125,
+            "alphaCoverage35": 0.9158016147635525
+          },
+          "allStatic": {
+            "pixels": 117761,
+            "MAE": 0.16203635931015015,
+            "PSNR": 13.014190673828125,
+            "alphaCoverage35": 0.5470486833501753
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 70227,
+            "MAE": 0.09563508629798889,
+            "PSNR": 16.35919952392578,
+            "alphaCoverage35": 0.9303686616258704
+          },
+          "allStatic": {
+            "pixels": 117761,
+            "MAE": 0.16018517315387726,
+            "PSNR": 13.07937240600586,
+            "alphaCoverage35": 0.5558376712154278
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 70227,
+            "MAE": 0.086837999522686,
+            "PSNR": 16.795642852783203,
+            "alphaCoverage35": 0.9642445213379469
+          },
+          "allStatic": {
+            "pixels": 117761,
+            "MAE": 0.15399102866649628,
+            "PSNR": 13.24006462097168,
+            "alphaCoverage35": 0.5845993155628774
+          }
+        }
+      }
+    },
+    {
+      "id": "1019422607875359-west",
+      "photoId": "1019422607875359",
+      "sector": "west",
+      "cameraZ": -116.80300903320312,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 136423,
+            "MAE": 0.15974418818950653,
+            "PSNR": 13.443023681640625,
+            "alphaCoverage35": 0.6551168058172009
+          },
+          "allStatic": {
+            "pixels": 186840,
+            "MAE": 0.18510250747203827,
+            "PSNR": 12.561542510986328,
+            "alphaCoverage35": 0.4789980732177264
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 136423,
+            "MAE": 0.13162460923194885,
+            "PSNR": 14.948315620422363,
+            "alphaCoverage35": 0.8731298974513095
+          },
+          "allStatic": {
+            "pixels": 186840,
+            "MAE": 0.16430318355560303,
+            "PSNR": 13.41179084777832,
+            "alphaCoverage35": 0.6383001498608435
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 136423,
+            "MAE": 0.07826995849609375,
+            "PSNR": 18.137052536010742,
+            "alphaCoverage35": 0.951342515558227
+          },
+          "allStatic": {
+            "pixels": 186840,
+            "MAE": 0.11980393528938293,
+            "PSNR": 15.12609577178955,
+            "alphaCoverage35": 0.7243684435880968
+          }
+        }
+      }
+    },
+    {
+      "id": "1019422607875359-north",
+      "photoId": "1019422607875359",
+      "sector": "north",
+      "cameraZ": -116.80300903320312,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 44656,
+            "MAE": 0.22046290338039398,
+            "PSNR": 11.548131942749023,
+            "alphaCoverage35": 0.3884136510211394
+          },
+          "allStatic": {
+            "pixels": 95328,
+            "MAE": 0.23164217174053192,
+            "PSNR": 11.317767143249512,
+            "alphaCoverage35": 0.18199269889224573
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 44656,
+            "MAE": 0.140904039144516,
+            "PSNR": 14.452104568481445,
+            "alphaCoverage35": 0.8032067359369401
+          },
+          "allStatic": {
+            "pixels": 95328,
+            "MAE": 0.19422286748886108,
+            "PSNR": 12.385330200195312,
+            "alphaCoverage35": 0.3763532225579053
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 44656,
+            "MAE": 0.07690522819757462,
+            "PSNR": 17.66668128967285,
+            "alphaCoverage35": 0.9383285560730921
+          },
+          "allStatic": {
+            "pixels": 95328,
+            "MAE": 0.16063019633293152,
+            "PSNR": 13.269235610961914,
+            "alphaCoverage35": 0.45579472977509233
+          }
+        }
+      }
+    },
+    {
+      "id": "1019422607875359-east",
+      "photoId": "1019422607875359",
+      "sector": "east",
+      "cameraZ": -116.80300903320312,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 9906,
+            "MAE": 0.2216581106185913,
+            "PSNR": 11.511992454528809,
+            "alphaCoverage35": 0.28184938421158895
+          },
+          "allStatic": {
+            "pixels": 49496,
+            "MAE": 0.22597627341747284,
+            "PSNR": 11.639151573181152,
+            "alphaCoverage35": 0.05665104250848554
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 9906,
+            "MAE": 0.17814555764198303,
+            "PSNR": 13.011046409606934,
+            "alphaCoverage35": 0.7051282051282052
+          },
+          "allStatic": {
+            "pixels": 49496,
+            "MAE": 0.2171608805656433,
+            "PSNR": 11.91210651397705,
+            "alphaCoverage35": 0.1414659770486504
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 9906,
+            "MAE": 0.15269164741039276,
+            "PSNR": 13.930243492126465,
+            "alphaCoverage35": 0.8619018776499091
+          },
+          "allStatic": {
+            "pixels": 49496,
+            "MAE": 0.2101641148328781,
+            "PSNR": 12.095075607299805,
+            "alphaCoverage35": 0.19015678034588654
+          }
+        }
+      }
+    },
+    {
+      "id": "1019422607875359-south",
+      "photoId": "1019422607875359",
+      "sector": "south",
+      "cameraZ": -116.80300903320312,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 56684,
+            "MAE": 0.1510956585407257,
+            "PSNR": 13.455101013183594,
+            "alphaCoverage35": 0.7866593747794792
+          },
+          "allStatic": {
+            "pixels": 97934,
+            "MAE": 0.19197969138622284,
+            "PSNR": 12.164594650268555,
+            "alphaCoverage35": 0.45641962954642923
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 56684,
+            "MAE": 0.13586418330669403,
+            "PSNR": 14.186138153076172,
+            "alphaCoverage35": 0.8766847787735517
+          },
+          "allStatic": {
+            "pixels": 97934,
+            "MAE": 0.18305613100528717,
+            "PSNR": 12.469388008117676,
+            "alphaCoverage35": 0.5086691036820716
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 56684,
+            "MAE": 0.09404180198907852,
+            "PSNR": 16.329376220703125,
+            "alphaCoverage35": 0.9429645049749489
+          },
+          "allStatic": {
+            "pixels": 97934,
+            "MAE": 0.1565234363079071,
+            "PSNR": 13.2872953414917,
+            "alphaCoverage35": 0.5662384871444034
+          }
+        }
+      }
+    },
+    {
+      "id": "1196814119565135-west",
+      "photoId": "1196814119565135",
+      "sector": "west",
+      "cameraZ": -139.3692626953125,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 113990,
+            "MAE": 0.16829334199428558,
+            "PSNR": 13.02108383178711,
+            "alphaCoverage35": 0.7289411351872971
+          },
+          "allStatic": {
+            "pixels": 180539,
+            "MAE": 0.21412229537963867,
+            "PSNR": 11.588766098022461,
+            "alphaCoverage35": 0.4605708461883582
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 113990,
+            "MAE": 0.12604551017284393,
+            "PSNR": 14.963884353637695,
+            "alphaCoverage35": 0.9233967891920344
+          },
+          "allStatic": {
+            "pixels": 180539,
+            "MAE": 0.1873333752155304,
+            "PSNR": 12.371026992797852,
+            "alphaCoverage35": 0.5833919540930215
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 113990,
+            "MAE": 0.07505788654088974,
+            "PSNR": 18.43504524230957,
+            "alphaCoverage35": 0.9684621458022633
+          },
+          "allStatic": {
+            "pixels": 180539,
+            "MAE": 0.15241272747516632,
+            "PSNR": 13.427640914916992,
+            "alphaCoverage35": 0.6262524994599504
+          }
+        }
+      }
+    },
+    {
+      "id": "1196814119565135-north",
+      "photoId": "1196814119565135",
+      "sector": "north",
+      "cameraZ": -139.3692626953125,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 49237,
+            "MAE": 0.3480774760246277,
+            "PSNR": 8.722846984863281,
+            "alphaCoverage35": 0.06294047159656356
+          },
+          "allStatic": {
+            "pixels": 99275,
+            "MAE": 0.2980661988258362,
+            "PSNR": 9.693427085876465,
+            "alphaCoverage35": 0.03121631830773105
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 49237,
+            "MAE": 0.21131287515163422,
+            "PSNR": 11.880184173583984,
+            "alphaCoverage35": 0.7321120295712574
+          },
+          "allStatic": {
+            "pixels": 99275,
+            "MAE": 0.2299855798482895,
+            "PSNR": 11.380825996398926,
+            "alphaCoverage35": 0.3631327121631831
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 49237,
+            "MAE": 0.06860872358083725,
+            "PSNR": 17.8175048828125,
+            "alphaCoverage35": 0.9564961309584256
+          },
+          "allStatic": {
+            "pixels": 99275,
+            "MAE": 0.1528869867324829,
+            "PSNR": 13.421327590942383,
+            "alphaCoverage35": 0.49864517753714427
+          }
+        }
+      }
+    },
+    {
+      "id": "1196814119565135-east",
+      "photoId": "1196814119565135",
+      "sector": "east",
+      "cameraZ": -139.3692626953125,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 6431,
+            "MAE": 0.27878403663635254,
+            "PSNR": 9.887409210205078,
+            "alphaCoverage35": 0.0
+          },
+          "allStatic": {
+            "pixels": 42786,
+            "MAE": 0.2343146800994873,
+            "PSNR": 11.291875839233398,
+            "alphaCoverage35": 0.0
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 6431,
+            "MAE": 0.17940126359462738,
+            "PSNR": 13.09363842010498,
+            "alphaCoverage35": 0.6261856631939046
+          },
+          "allStatic": {
+            "pixels": 42786,
+            "MAE": 0.2190813422203064,
+            "PSNR": 11.800420761108398,
+            "alphaCoverage35": 0.09411957182255878
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 6431,
+            "MAE": 0.16625840961933136,
+            "PSNR": 13.414469718933105,
+            "alphaCoverage35": 0.8365728502565697
+          },
+          "allStatic": {
+            "pixels": 42786,
+            "MAE": 0.21517090499401093,
+            "PSNR": 11.892561912536621,
+            "alphaCoverage35": 0.1430140700229047
+          }
+        }
+      }
+    },
+    {
+      "id": "1196814119565135-south",
+      "photoId": "1196814119565135",
+      "sector": "south",
+      "cameraZ": -139.3692626953125,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 43479,
+            "MAE": 0.181746706366539,
+            "PSNR": 12.453754425048828,
+            "alphaCoverage35": 0.6662756733135536
+          },
+          "allStatic": {
+            "pixels": 75820,
+            "MAE": 0.2182173728942871,
+            "PSNR": 11.38149356842041,
+            "alphaCoverage35": 0.38280137166974415
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 43479,
+            "MAE": 0.15503379702568054,
+            "PSNR": 13.463679313659668,
+            "alphaCoverage35": 0.8940638009153844
+          },
+          "allStatic": {
+            "pixels": 75820,
+            "MAE": 0.20284858345985413,
+            "PSNR": 11.807220458984375,
+            "alphaCoverage35": 0.5134397256660512
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 43479,
+            "MAE": 0.09885386377573013,
+            "PSNR": 16.28278350830078,
+            "alphaCoverage35": 0.9761954046781205
+          },
+          "allStatic": {
+            "pixels": 75820,
+            "MAE": 0.16835114359855652,
+            "PSNR": 12.805365562438965,
+            "alphaCoverage35": 0.5726853073067792
+          }
+        }
+      }
+    },
+    {
+      "id": "1515658460441551-west",
+      "photoId": "1515658460441551",
+      "sector": "west",
+      "cameraZ": -159.66845703125,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 129481,
+            "MAE": 0.301127165555954,
+            "PSNR": 9.415358543395996,
+            "alphaCoverage35": 0.5362253921424766
+          },
+          "allStatic": {
+            "pixels": 195028,
+            "MAE": 0.3102532625198364,
+            "PSNR": 9.374372482299805,
+            "alphaCoverage35": 0.356077076112148
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 129481,
+            "MAE": 0.23233529925346375,
+            "PSNR": 10.946746826171875,
+            "alphaCoverage35": 0.863740626037797
+          },
+          "allStatic": {
+            "pixels": 195028,
+            "MAE": 0.2643347680568695,
+            "PSNR": 10.326475143432617,
+            "alphaCoverage35": 0.5736253255942736
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 129481,
+            "MAE": 0.11484210193157196,
+            "PSNR": 14.852665901184082,
+            "alphaCoverage35": 0.9541322665101444
+          },
+          "allStatic": {
+            "pixels": 195028,
+            "MAE": 0.18055643141269684,
+            "PSNR": 12.358893394470215,
+            "alphaCoverage35": 0.6555110035482085
+          }
+        }
+      }
+    },
+    {
+      "id": "1515658460441551-north",
+      "photoId": "1515658460441551",
+      "sector": "north",
+      "cameraZ": -159.66845703125,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 37487,
+            "MAE": 0.33804526925086975,
+            "PSNR": 9.016340255737305,
+            "alphaCoverage35": 0.02566222957291861
+          },
+          "allStatic": {
+            "pixels": 90074,
+            "MAE": 0.2924441397190094,
+            "PSNR": 9.899483680725098,
+            "alphaCoverage35": 0.01068010746719364
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 37487,
+            "MAE": 0.2191184163093567,
+            "PSNR": 11.817968368530273,
+            "alphaCoverage35": 0.6954677621575479
+          },
+          "allStatic": {
+            "pixels": 90074,
+            "MAE": 0.24269656836986542,
+            "PSNR": 11.11546516418457,
+            "alphaCoverage35": 0.28947309989564135
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 37487,
+            "MAE": 0.08228955417871475,
+            "PSNR": 17.061838150024414,
+            "alphaCoverage35": 0.9306959746045296
+          },
+          "allStatic": {
+            "pixels": 90074,
+            "MAE": 0.1798972636461258,
+            "PSNR": 12.587517738342285,
+            "alphaCoverage35": 0.40958545196172036
+          }
+        }
+      }
+    },
+    {
+      "id": "1515658460441551-east",
+      "photoId": "1515658460441551",
+      "sector": "east",
+      "cameraZ": -159.66845703125,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 8761,
+            "MAE": 0.3125231862068176,
+            "PSNR": 9.203466415405273,
+            "alphaCoverage35": 0.0
+          },
+          "allStatic": {
+            "pixels": 37773,
+            "MAE": 0.27875927090644836,
+            "PSNR": 10.100640296936035,
+            "alphaCoverage35": 0.0
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 8761,
+            "MAE": 0.15221872925758362,
+            "PSNR": 14.29627799987793,
+            "alphaCoverage35": 0.7545942244036069
+          },
+          "allStatic": {
+            "pixels": 37773,
+            "MAE": 0.24136501550674438,
+            "PSNR": 11.059762954711914,
+            "alphaCoverage35": 0.17504566754030657
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 8761,
+            "MAE": 0.1273527443408966,
+            "PSNR": 15.535175323486328,
+            "alphaCoverage35": 0.909371076361146
+          },
+          "allStatic": {
+            "pixels": 37773,
+            "MAE": 0.2331143021583557,
+            "PSNR": 11.247631072998047,
+            "alphaCoverage35": 0.22534614671855557
+          }
+        }
+      }
+    },
+    {
+      "id": "1515658460441551-south",
+      "photoId": "1515658460441551",
+      "sector": "south",
+      "cameraZ": -159.66845703125,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 39683,
+            "MAE": 0.20593591034412384,
+            "PSNR": 11.689685821533203,
+            "alphaCoverage35": 0.588035178791926
+          },
+          "allStatic": {
+            "pixels": 75608,
+            "MAE": 0.2392347753047943,
+            "PSNR": 10.888427734375,
+            "alphaCoverage35": 0.3089091101470744
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 39683,
+            "MAE": 0.16770416498184204,
+            "PSNR": 13.090906143188477,
+            "alphaCoverage35": 0.8464833807927828
+          },
+          "allStatic": {
+            "pixels": 75608,
+            "MAE": 0.2190716564655304,
+            "PSNR": 11.448610305786133,
+            "alphaCoverage35": 0.4445825838535605
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 39683,
+            "MAE": 0.08545398712158203,
+            "PSNR": 17.60929298400879,
+            "alphaCoverage35": 0.9626288335055313
+          },
+          "allStatic": {
+            "pixels": 75608,
+            "MAE": 0.17247135937213898,
+            "PSNR": 12.736629486083984,
+            "alphaCoverage35": 0.5205401544810073
+          }
+        }
+      }
+    },
+    {
+      "id": "2507512109657329-west",
+      "photoId": "2507512109657329",
+      "sector": "west",
+      "cameraZ": -179.69125366210938,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 146762,
+            "MAE": 0.3266821503639221,
+            "PSNR": 8.988436698913574,
+            "alphaCoverage35": 0.4093975279704556
+          },
+          "allStatic": {
+            "pixels": 225275,
+            "MAE": 0.3275105059146881,
+            "PSNR": 9.086498260498047,
+            "alphaCoverage35": 0.26682499167683943
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 146762,
+            "MAE": 0.2456989735364914,
+            "PSNR": 10.83675765991211,
+            "alphaCoverage35": 0.7957032474346221
+          },
+          "allStatic": {
+            "pixels": 225275,
+            "MAE": 0.2742532193660736,
+            "PSNR": 10.242574691772461,
+            "alphaCoverage35": 0.5185839529463988
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 146762,
+            "MAE": 0.09976106882095337,
+            "PSNR": 15.913045883178711,
+            "alphaCoverage35": 0.9457352720731524
+          },
+          "allStatic": {
+            "pixels": 225275,
+            "MAE": 0.17079545557498932,
+            "PSNR": 12.728403091430664,
+            "alphaCoverage35": 0.649113305959383
+          }
+        }
+      }
+    },
+    {
+      "id": "2507512109657329-north",
+      "photoId": "2507512109657329",
+      "sector": "north",
+      "cameraZ": -179.69125366210938,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 23499,
+            "MAE": 0.18845213949680328,
+            "PSNR": 12.826005935668945,
+            "alphaCoverage35": 0.0
+          },
+          "allStatic": {
+            "pixels": 79541,
+            "MAE": 0.22229400277137756,
+            "PSNR": 11.60194206237793,
+            "alphaCoverage35": 0.0
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 23499,
+            "MAE": 0.11709028482437134,
+            "PSNR": 16.264957427978516,
+            "alphaCoverage35": 0.7260734499340398
+          },
+          "allStatic": {
+            "pixels": 79541,
+            "MAE": 0.20114335417747498,
+            "PSNR": 12.168848037719727,
+            "alphaCoverage35": 0.21450572660640424
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 23499,
+            "MAE": 0.07417470216751099,
+            "PSNR": 19.1796875,
+            "alphaCoverage35": 0.9751053236307928
+          },
+          "allStatic": {
+            "pixels": 79541,
+            "MAE": 0.18630775809288025,
+            "PSNR": 12.491235733032227,
+            "alphaCoverage35": 0.30738864233539936
+          }
+        }
+      }
+    },
+    {
+      "id": "2507512109657329-east",
+      "photoId": "2507512109657329",
+      "sector": "east",
+      "cameraZ": -179.69125366210938,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 4911,
+            "MAE": 0.35364389419555664,
+            "PSNR": 8.376520156860352,
+            "alphaCoverage35": 0.0
+          },
+          "allStatic": {
+            "pixels": 55306,
+            "MAE": 0.2593786120414734,
+            "PSNR": 10.579526901245117,
+            "alphaCoverage35": 0.0
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 4911,
+            "MAE": 0.12910382449626923,
+            "PSNR": 15.702878952026367,
+            "alphaCoverage35": 0.7937283648951333
+          },
+          "allStatic": {
+            "pixels": 55306,
+            "MAE": 0.23935553431510925,
+            "PSNR": 11.137897491455078,
+            "alphaCoverage35": 0.07048059885003435
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 4911,
+            "MAE": 0.11957604438066483,
+            "PSNR": 15.939935684204102,
+            "alphaCoverage35": 0.8674404398289554
+          },
+          "allStatic": {
+            "pixels": 55306,
+            "MAE": 0.23825474083423615,
+            "PSNR": 11.14732837677002,
+            "alphaCoverage35": 0.08040718909340759
+          }
+        }
+      }
+    },
+    {
+      "id": "2507512109657329-south",
+      "photoId": "2507512109657329",
+      "sector": "south",
+      "cameraZ": -179.69125366210938,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 48174,
+            "MAE": 0.31261104345321655,
+            "PSNR": 8.976428985595703,
+            "alphaCoverage35": 0.42448208577240837
+          },
+          "allStatic": {
+            "pixels": 91575,
+            "MAE": 0.2880173921585083,
+            "PSNR": 9.678946495056152,
+            "alphaCoverage35": 0.2234998634998635
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 48174,
+            "MAE": 0.2110271453857422,
+            "PSNR": 11.527348518371582,
+            "alphaCoverage35": 0.7896375638311122
+          },
+          "allStatic": {
+            "pixels": 91575,
+            "MAE": 0.2343166619539261,
+            "PSNR": 11.083396911621094,
+            "alphaCoverage35": 0.4156920556920557
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 48174,
+            "MAE": 0.09977565705776215,
+            "PSNR": 15.87264633178711,
+            "alphaCoverage35": 0.9484991904346743
+          },
+          "allStatic": {
+            "pixels": 91575,
+            "MAE": 0.17116180062294006,
+            "PSNR": 12.830551147460938,
+            "alphaCoverage35": 0.517007917007917
+          }
+        }
+      }
+    },
+    {
+      "id": "29712271535075107-west",
+      "photoId": "29712271535075107",
+      "sector": "west",
+      "cameraZ": -195.41082763671875,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 122498,
+            "MAE": 0.26099395751953125,
+            "PSNR": 10.176691055297852,
+            "alphaCoverage35": 0.42319874610197716
+          },
+          "allStatic": {
+            "pixels": 193329,
+            "MAE": 0.25977978110313416,
+            "PSNR": 10.359525680541992,
+            "alphaCoverage35": 0.26818532139513473
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 122498,
+            "MAE": 0.20341841876506805,
+            "PSNR": 11.800300598144531,
+            "alphaCoverage35": 0.8309931590719849
+          },
+          "allStatic": {
+            "pixels": 193329,
+            "MAE": 0.22302785515785217,
+            "PSNR": 11.3728666305542,
+            "alphaCoverage35": 0.5266307693103466
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 122498,
+            "MAE": 0.10601604729890823,
+            "PSNR": 15.42336654663086,
+            "alphaCoverage35": 0.9560645888096132
+          },
+          "allStatic": {
+            "pixels": 193329,
+            "MAE": 0.1571633517742157,
+            "PSNR": 13.268957138061523,
+            "alphaCoverage35": 0.6308106905844442
+          }
+        }
+      }
+    },
+    {
+      "id": "29712271535075107-north",
+      "photoId": "29712271535075107",
+      "sector": "north",
+      "cameraZ": -195.41082763671875,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 22018,
+            "MAE": 0.2047080397605896,
+            "PSNR": 12.300681114196777,
+            "alphaCoverage35": 0.0
+          },
+          "allStatic": {
+            "pixels": 111692,
+            "MAE": 0.2404603213071823,
+            "PSNR": 11.18165397644043,
+            "alphaCoverage35": 0.0
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 22018,
+            "MAE": 0.14288903772830963,
+            "PSNR": 14.708686828613281,
+            "alphaCoverage35": 0.6200381506040512
+          },
+          "allStatic": {
+            "pixels": 111692,
+            "MAE": 0.2280958741903305,
+            "PSNR": 11.478879928588867,
+            "alphaCoverage35": 0.12230061239838126
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 22018,
+            "MAE": 0.08677957206964493,
+            "PSNR": 17.89134407043457,
+            "alphaCoverage35": 0.9410936506494686
+          },
+          "allStatic": {
+            "pixels": 111692,
+            "MAE": 0.21277906000614166,
+            "PSNR": 11.825512886047363,
+            "alphaCoverage35": 0.2102388711814633
+          }
+        }
+      }
+    },
+    {
+      "id": "29712271535075107-east",
+      "photoId": "29712271535075107",
+      "sector": "east",
+      "cameraZ": -195.41082763671875,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 6099,
+            "MAE": 0.3565717041492462,
+            "PSNR": 8.182019233703613,
+            "alphaCoverage35": 0.0
+          },
+          "allStatic": {
+            "pixels": 37891,
+            "MAE": 0.2655111253261566,
+            "PSNR": 10.334578514099121,
+            "alphaCoverage35": 0.0
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 6099,
+            "MAE": 0.1324087232351303,
+            "PSNR": 15.625672340393066,
+            "alphaCoverage35": 0.7870142646335465
+          },
+          "allStatic": {
+            "pixels": 37891,
+            "MAE": 0.22920173406600952,
+            "PSNR": 11.402099609375,
+            "alphaCoverage35": 0.12686389907893694
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 6099,
+            "MAE": 0.1202029287815094,
+            "PSNR": 16.263303756713867,
+            "alphaCoverage35": 0.9091654369568781
+          },
+          "allStatic": {
+            "pixels": 37891,
+            "MAE": 0.22434276342391968,
+            "PSNR": 11.527286529541016,
+            "alphaCoverage35": 0.1612256208598348
+          }
+        }
+      }
+    },
+    {
+      "id": "29712271535075107-south",
+      "photoId": "29712271535075107",
+      "sector": "south",
+      "cameraZ": -195.41082763671875,
+      "variants": {
+        "prior": {
+          "seedSupported": {
+            "pixels": 45571,
+            "MAE": 0.3133467137813568,
+            "PSNR": 9.006101608276367,
+            "alphaCoverage35": 0.46134603146738057
+          },
+          "allStatic": {
+            "pixels": 96932,
+            "MAE": 0.2906363010406494,
+            "PSNR": 9.624160766601562,
+            "alphaCoverage35": 0.21696653323979698
+          }
+        },
+        "initial": {
+          "seedSupported": {
+            "pixels": 45571,
+            "MAE": 0.19077318906784058,
+            "PSNR": 12.328828811645508,
+            "alphaCoverage35": 0.8319764762678019
+          },
+          "allStatic": {
+            "pixels": 96932,
+            "MAE": 0.23284697532653809,
+            "PSNR": 11.116829872131348,
+            "alphaCoverage35": 0.3913465109561342
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 45571,
+            "MAE": 0.06932929903268814,
+            "PSNR": 17.833024978637695,
+            "alphaCoverage35": 0.9671501612867832
+          },
+          "allStatic": {
+            "pixels": 96932,
+            "MAE": 0.17315155267715454,
+            "PSNR": 12.512184143066406,
+            "alphaCoverage35": 0.4640160112243635
+          }
+        }
+      }
+    }
+  ],
+  "limits": "Local tile only. Prior is the selected 97,312 frozen warm-start points, not the complete original global field. New north panorama colors entirely withheld. Initial is prior plus 95,000 measured seeds. Optimized local field may still have gray gaps and incomplete foreground. Global merge needs independent seam and previous-view regression.",
+  "byLocalBlock": {
+    "newNorth": {
+      "prior": {
+        "seedSupported": {
+          "MAE": 0.2602251797914505,
+          "alphaCoverage35": 0.32192718438731827
+        },
+        "allStatic": {
+          "MAE": 0.25368503406643866,
+          "alphaCoverage35": 0.18498964919343855
+        }
+      },
+      "initial": {
+        "seedSupported": {
+          "MAE": 0.17010590210556983,
+          "alphaCoverage35": 0.7884679285113306
+        },
+        "allStatic": {
+          "MAE": 0.22138505801558495,
+          "alphaCoverage35": 0.35440016098083793
+        }
+      },
+      "optimized": {
+        "seedSupported": {
+          "MAE": 0.09981206133961677,
+          "alphaCoverage35": 0.9349673100301615
+        },
+        "allStatic": {
+          "MAE": 0.18179696425795555,
+          "alphaCoverage35": 0.4304173250067981
+        }
+      }
+    },
+    "overlapContext": {
+      "prior": {
+        "seedSupported": {
+          "MAE": 0.12376671191304922,
+          "alphaCoverage35": 0.8247881788806963
+        },
+        "allStatic": {
+          "MAE": 0.17043907567858696,
+          "alphaCoverage35": 0.468436022841058
+        }
+      },
+      "initial": {
+        "seedSupported": {
+          "MAE": 0.11876801680773497,
+          "alphaCoverage35": 0.8883486121832893
+        },
+        "allStatic": {
+          "MAE": 0.16786265466362238,
+          "alphaCoverage35": 0.5007366258100547
+        }
+      },
+      "optimized": {
+        "seedSupported": {
+          "MAE": 0.10462075285613537,
+          "alphaCoverage35": 0.9317673171684235
+        },
+        "allStatic": {
+          "MAE": 0.1582453604787588,
+          "alphaCoverage35": 0.5326027679563885
+        }
+      }
+    }
+  }
+}
