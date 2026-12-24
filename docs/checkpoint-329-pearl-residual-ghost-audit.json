@@ -1,0 +1,9 @@
+{
+  "originalFar": 273128,
+  "priorKept": 263196,
+  "targetNeighborhoodCandidates": 14183,
+  "trainingViews": 36,
+  "removed": 0,
+  "newKept": 263196,
+  "criteria": ">=8 strict sky votes across >=3 geographically separated groups, zero actual building votes. 5px erosion; restricted tower angular/physical neighborhood. No holdout color or geometry used."
+}

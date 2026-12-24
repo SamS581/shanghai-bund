@@ -1,0 +1,21 @@
+{
+  "checkpoint": 329,
+  "actualFullGaussianSettled": true,
+  "activeSplatsPrevious": 973328,
+  "activeSplatsSelected": 963396,
+  "holdoutOrdinal": 23,
+  "pixelsTower": 708,
+  "towerMAE": {
+    "previous": 0.14816661127727926,
+    "selected": 0.07119197961670543
+  },
+  "contextMAE": {
+    "previous": 0.14485380359040168,
+    "selected": 0.12036860721300015
+  },
+  "wholeMAE": {
+    "previous": 0.08782829334533293,
+    "selected": 0.08676648108787786
+  },
+  "decision": "Retain v321: fully sorted independent worse-angle dusk comparison confirms real tower improvement and context improvement; visible residual ghosts remain. This is one fully settled comparison, not a three-view aggregate."
+}
