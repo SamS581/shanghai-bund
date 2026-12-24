@@ -1,0 +1,79 @@
+{
+  "lengthM": 4.008149378890107,
+  "widthM": 0.3983976117456419,
+  "heightM": 0.45280561513616413,
+  "centerXZ": [
+    47.977153559034726,
+    230.63954628976632
+  ],
+  "yawRad": 0.33112143220372453,
+  "trainingViews": 5,
+  "trainingMarkedCorners": 28,
+  "medianFitPx": 3.9209724071037626,
+  "medianLOOPx": 4.517080199253592,
+  "candidateCorners": [
+    [
+      48.44030775002287,
+      -1.5751165843769692,
+      232.59951662640552
+    ],
+    [
+      47.137243369360974,
+      -1.5751165843769692,
+      228.80909650940694
+    ],
+    [
+      47.51399936804658,
+      -1.5751165843769692,
+      228.6795759531271
+    ],
+    [
+      48.81706374870848,
+      -1.5751165843769692,
+      232.4699960701257
+    ],
+    [
+      47.51399936804658,
+      -2.024809120130071,
+      228.6795759531271
+    ],
+    [
+      48.81706374870848,
+      -2.0300693218296226,
+      232.4699960701257
+    ]
+  ],
+  "views": [
+    {
+      "trainingOrdinal": 2,
+      "markedCorners": 6,
+      "medianFitPx": 3.9209724071037626,
+      "medianLeaveOneViewOutPx": 7.780456635215794
+    },
+    {
+      "trainingOrdinal": 3,
+      "markedCorners": 6,
+      "medianFitPx": 3.0327197392618834,
+      "medianLeaveOneViewOutPx": 3.676581638748183
+    },
+    {
+      "trainingOrdinal": 4,
+      "markedCorners": 6,
+      "medianFitPx": 4.292134317002536,
+      "medianLeaveOneViewOutPx": 4.517080199253592
+    },
+    {
+      "trainingOrdinal": 5,
+      "markedCorners": 4,
+      "medianFitPx": 2.274828662619742,
+      "medianLeaveOneViewOutPx": 2.504647573239869
+    },
+    {
+      "trainingOrdinal": 6,
+      "markedCorners": 6,
+      "medianFitPx": 6.271445381845183,
+      "medianLeaveOneViewOutPx": 9.96060886309806
+    }
+  ],
+  "limits": "Real manually matched training photo corners; fitted rectangular geometry and actual blended ground, no independently withheld photo used in fit. Stone and timber thickness requires inspection."
+}

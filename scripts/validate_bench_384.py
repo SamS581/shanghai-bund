@@ -1,0 +1,13 @@
+"""Independent heldout bench reprojected using fitted train-only world
+corners. Create fixed geometry and reference frame for actual browser QA.
+No optimization on heldout; mark measured corner error separately."""
+from pathlib import Path
+import json,cv2,numpy as np
+from PIL import Image,ImageDraw
+from scipy.spatial.transform import Rotation
+cv2.setNumThreads(1);o=Path('bench-heldout-384');o.mkdir(exist_ok=True);views=json.load(open('capture/poses.json'))['poses'];q=min([x for x in views if x['role']=='holdout'],key=lambda x:abs(x['cameraLocalM'][2]-229.18));assert abs(q['cameraLocalM'][2]-229.18)<.05;fov=82.;S=1024;f=S/2/np.tan(np.radians(fov/2));Y,X=np.mgrid[:S,:S].astype('f4');fw=np.array([-1.,-.13,0.]);fw/=np.linalg.norm(fw);right=np.cross(fw,[0,1,0]);right/=np.linalg.norm(right);up=np.cross(right,fw);R=np.stack([right,-up,fw]);ray=np.stack([(X+.5-S/2)/f,(Y+.5-S/2)/f,np.ones_like(X)],-1)@R;v=ray@np.array(q['rotationCameraToWorld']);nn=np.linalg.norm(v,axis=-1);I=np.asarray(Image.open('full-originals/'+q['id']+'.jpg').convert('RGB'));u=((np.arctan2(v[...,0],-v[...,2])%(2*np.pi))*I.shape[1]/(2*np.pi)-.5).astype('f4');y=((.5-np.arcsin(np.clip(v[...,1]/nn,-1,1))/np.pi)*I.shape[0]-.5).astype('f4');a=cv2.remap(I,u,y,cv2.INTER_LINEAR,borderMode=cv2.BORDER_WRAP);Image.fromarray(a).save(o/'source-heldout.jpg',quality=96);C=np.array(q['cameraLocalM']);P=np.array(json.load(open('bench-fit-384/report.json'))['candidateCorners']);pc=(P-C)@R.T;pix=pc[:,:2]/pc[:,2,None]*f+S/2-.5;im=Image.fromarray(a);dr=ImageDraw.Draw(im)
+for j,(x,y) in enumerate(pix):dr.ellipse((x-5,y-5,x+5,y+5),outline='#00ff80',width=3);dr.text((x+6,y+2),str(j),fill='yellow')
+dr.line([tuple(x) for x in pix[[0,1,2,3,0]]],fill='#00ff80',width=2);dr.line([tuple(x) for x in pix[[3,2,4,5,3]]],fill='#00ff80',width=2);im.save(o/'projected-fit.jpg',quality=96);box=(max(0,int(pix[:,0].min()-50)),max(0,int(pix[:,1].min()-40)),min(S,int(pix[:,0].max()+50)),min(S,int(pix[:,1].max()+40)));crop=im.crop(box).resize(((box[2]-box[0])*2,(box[3]-box[1])*2));d=ImageDraw.Draw(crop)
+for x in range((box[0]+19)//20*20,box[2],20):d.text(((x-box[0])*2,0),str(x),fill='yellow')
+for y in range((box[1]+19)//20*20,box[3],20):d.text((0,(y-box[1])*2),str(y),fill='yellow')
+crop.save(o/'corner-detail.jpg',quality=97);case={'label':'west-bench-held','mode':'dusk','view':{'name':'west-bench-held','cameraWorldM':C.tolist(),'quatWXYZ':Rotation.from_matrix(R).as_quat()[[3,0,1,2]].tolist()},'fov':fov};(o/'cases.json').write_text(json.dumps([case],indent=2));(o/'projected.json').write_text(json.dumps({'projectedCornersPx':pix.tolist(),'photoId':q['id'],'role':q['role'],'cameraZ':float(C[2]),'fov':fov},indent=2));print(pix)
