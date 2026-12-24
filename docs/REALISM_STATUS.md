@@ -1051,3 +1051,11 @@ at least two independently reconstructed reference depth maps), up from
 213,037 in the 81 m experiment. Actual skyline depth separation is
 preserved, not a panoramic background. Training and novel-view
 evaluation of the extension remain pending.
+
+### Checkpoint 127 — expanded skyline radiance training dataset
+Warm-start the earlier trained 65,000-Gaussian far-city field with
+40,000 newly selected measured seeds from the longer baseline geometry.
+Prepare 37 training views at 640 pixels and nine complete withheld
+views (excluded from fitting). The far skyline is still separated
+from the shared near field. Comparing prior, added-seed initial and
+optimized render at identical holdout poses will quantify the change.
