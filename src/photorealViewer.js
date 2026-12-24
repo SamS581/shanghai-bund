@@ -2,6 +2,9 @@ import * as THREE from 'three';
 import {SparkRenderer,SplatMesh} from '@sparkjsdev/spark';
 import {SplatTileStream} from './splatTileStream.js';
 import {GroundTileStream} from './groundTileStream.js';
+import {createSky,readTexture,PhotoWaterLayer} from './routeEnvironment.js';
+import {createRouteFixtures,centerX,groundY,edgeX,routeZ} from './routeFixtures.js';
+
 import groundRoute from '../data/reconstruction/mapillary-route-490.json';
 import pilot from '../data/reconstruction/mapillary-highres-pilot-manifest.json';
 const el=id=>document.getElementById(id), status=el('status');
@@ -12,6 +15,7 @@ const scene=new THREE.Scene();
 const camera=new THREE.PerspectiveCamera(pilot.fovDegrees,1,.05,6500);
 const spark=new SparkRenderer({renderer,sortRadial:false,preBlurAmount:.3,blurAmount:0,minAlpha:1/255,maxStdDev:Math.sqrt(11.1),accumExtSplats:true,enableLod:false});
 scene.add(spark);
+let skyLayer=null,waterLayer=null,fixturesLayer=null,fallbackFloor=null,sceneMeta=null;
 let model=null,stream=null, selected=pilot.views.find(v=>v.role==='holdout'&&v.heading===270&&v.pitch===0)??pilot.views[0];
 const pilotOrigin=new THREE.Vector3(...pilot.worldOriginM);
 let origin=pilotOrigin.clone();
@@ -31,7 +35,7 @@ function pose(v,offset=[0,0,0]) {
 }
 pose(selected);
 async function load(bytes,name){
- status.textContent='Loading Gaussian field…';
+ status.textContent='Loading Gaussian field…';clearEnvironment();
  if(stream){stream.dispose();stream=null;origin=pilotOrigin.clone();groundStream?.setOrigin(origin);path=pilotPath;pose(selected)}
  if(model){scene.remove(model);model.dispose();model=null}
  const m=new SplatMesh({fileBytes:bytes,fileName:name,extSplats:true,enableLod:false});
@@ -42,15 +46,40 @@ async function load(bytes,name){
 el('file').onchange=async e=>{try{let f=e.target.files[0];if(f)await load(new Uint8Array(await f.arrayBuffer()),f.name)}catch(e){status.textContent='Load failed: '+e.message;console.error(e)}};
 async function loadFolder(files){
  const index=new Map(Array.from(files).map(f=>[f.name,f]));
- const mf=index.get('tile-manifest.json');if(!mf)throw Error('Folder must contain tile-manifest.json');
- const meta=JSON.parse(await mf.text());for(const t of meta.tiles)if(!index.has(t.file))throw Error('Missing '+t.file);
+ const mf=index.get('scene-manifest.json')??index.get('tile-manifest.json');if(!mf)throw Error('Folder must contain scene-manifest.json or tile-manifest.json');
+ const doc=JSON.parse(await mf.text()),meta=doc.splat??doc;for(const t of meta.tiles)if(!index.has(t.file))throw Error('Missing '+t.file);
+ clearEnvironment();if(doc.splat){clearAtlas();sceneMeta=doc;}
+
  if(model){scene.remove(model);model.dispose();model=null}if(stream)stream.dispose();
  origin=new THREE.Vector3(...meta.sceneOriginM);groundStream?.setOrigin(origin);path=meta.routePointsM.map(v=>new THREE.Vector3(...v).sub(origin)).sort((a,b)=>a.z-b.z);
  stream=new SplatTileStream({scene,manifest:meta,read:async n=>new Uint8Array(await index.get(n).arrayBuffer()),maxNear:3,onChange:st=>status.textContent=st.near+' near tile(s) · '+st.points.toLocaleString()+' splats'});
  pose(selected);if(camera.position.z<path[0].z||camera.position.z>path.at(-1).z){camera.position.copy(path[Math.floor(path.length/2)]);camera.position.y=eyeY(camera.position.x,camera.position.z)}
  await stream.update(camera.position.z+origin.z);
+ if(doc.splat){
+  const read=async n=>{const f=index.get(n);if(!f)throw Error('Missing scene asset '+n);return f};
+  if(doc.pavement){groundStream=new GroundTileStream({scene,meta:doc.pavement,read,origin,maxNear:4});await groundStream.update(camera.position.z+origin.z)}
+  if(doc.environment?.skyFile){
+   const skyTex=await readTexture(read,doc.environment.skyFile);skyLayer=createSky(scene,skyTex);
+   if(doc.environment?.waterTileFile){const waterTile=await readTexture(read,doc.environment.waterTileFile,{repeat:true});waterLayer=new PhotoWaterLayer({scene,origin,edge:edgeX,zmin:routeZ[0],zmax:routeZ[1],sources:doc.environment.waterSources??[],read,waterTile,skyTex});await waterLayer.update(camera,0)}
+  }
+  if(doc.floorFallbackFile)fallbackFloor=createFallbackFloor(await readTexture(read,doc.floorFallbackFile),origin);
+  if(doc.fixtures?.enabled){
+   const stone=await readTexture(read,doc.fixtures.stoneFile,{repeat:true}),seawall=doc.fixtures.seawallFile?await readTexture(read,doc.fixtures.seawallFile,{repeat:true}):null;
+   fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
+  }
+  skyLayer?.update(camera);status.textContent=doc.label??'Captured dusk scene loaded';
+ }
 }
 el('folder').onchange=async e=>{try{status.textContent='Loading tile directory…';await loadFolder(e.target.files)}catch(err){status.textContent='Tile folder error: '+err.message;console.error(err)}};
+// Ground completion uses the previously observed/filled atlas only under the
+// actual promenade ribbon. Native observed tiles render above it.
+function createFallbackFloor(tex,o){
+ const g=groundRoute.ground,[xmin,zmin,xmax,zmax]=g.boundsXZ,P=[],UV=[],I=[],N=Math.ceil((zmax-zmin)/.5);
+ for(let i=0;i<=N;i++){const z=THREE.MathUtils.lerp(zmin,zmax,i/N);for(const x of [Math.max(xmin,centerX(z)-12),edgeX(z)+.08]){P.push(x-o.x,groundY(x,z)-.008-o.y,z-o.z);UV.push((x-xmin)/(xmax-xmin),1-(z-zmin)/(zmax-zmin))}if(i<N){let k=i*2;I.push(k,k+2,k+1,k+1,k+2,k+3)}}
+ const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(P,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));geo.setIndex(I);
+ const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,toneMapped:false}));mesh.renderOrder=-11;scene.add(mesh);return {dispose(){scene.remove(mesh);geo.dispose();mesh.material.dispose();tex.dispose();tex.userData.bitmap?.close()}};
+}
+function clearEnvironment(){waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null}
 // Optional fitted pavement, single pilot or full route tile manifest.
 let groundStream=null;
 function clearAtlas(){groundStream?.dispose();groundStream=null}
@@ -83,6 +112,7 @@ function tick(){const now=performance.now(),dt=Math.min(.05,(now-last)/1000);las
  const v=new THREE.Vector3();if(keys.has('KeyW')||keys.has('ArrowUp'))v.add(dir);if(keys.has('KeyS')||keys.has('ArrowDown'))v.sub(dir);if(keys.has('KeyD')||keys.has('ArrowRight'))v.add(right);if(keys.has('KeyA')||keys.has('ArrowLeft'))v.sub(right);if(v.lengthSq()){camera.position.add(v.normalize().multiplyScalar(2*dt));clampToPath(camera.position)}}
  if(stream)stream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Tile load failed: '+e.message;console.error(e)});
  if(groundStream)groundStream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Ground load failed: '+e.message;console.error(e)});
+ skyLayer?.update(camera);if(waterLayer)waterLayer.update(camera,now*.001).catch(e=>{status.textContent='Water load failed: '+e.message;console.error(e)});
  renderer.render(scene,camera);
 }
 renderer.setAnimationLoop(tick);
@@ -90,5 +120,5 @@ renderer.setAnimationLoop(tick);
 window.bundQuality={pose:(name,offset)=>pose(pilot.views.find(v=>v.name===name),offset),
  setDiagnostic:()=>{renderer.setAnimationLoop(null);square=true;resize();renderer.domElement.style.width='512px';renderer.domElement.style.height='512px';el('panel').classList.add('hidden');el('credits').style.display='none'},
  atlasReady:()=>!!groundStream&&groundStream.stats().resident>0, atlasVisible:(v)=>groundStream?.setVisible(v), groundStats:()=>groundStream?.stats(), ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
- tileStats:()=>stream?.stats(), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z)])},
- sorted:()=>!spark.sorting&&!spark.sortDirty, render:()=>renderer.render(scene,camera), tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};
+ tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta,water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0)])},
+ sorted:()=>!spark.sorting&&!spark.sortDirty, render:()=>{skyLayer?.update(camera);renderer.render(scene,camera)}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};
