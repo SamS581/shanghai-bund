@@ -1,0 +1,33 @@
+{
+  "trainer": "Brush v0.3.0 official Windows release",
+  "device": "NVIDIA RTX 500 Ada Generation Laptop GPU",
+  "backend": "Vulkan",
+  "dedicatedMemoryMiB": 4094,
+  "sourceTrainingImages": 110,
+  "sourceHoldoutImagesInTraining": 0,
+  "sourceAugmentedSeeds": 480130,
+  "preflight": {
+    "resolution": 512,
+    "steps": 1,
+    "exitCode": 0,
+    "exportedVertices": 480130,
+    "exportedPlyBytes": 72980786,
+    "allParametersFinite": true,
+    "coordinatePercentilesConsistent": true,
+    "maskFilesRecognized": true
+  },
+  "run1024": {
+    "started": "2026-12-24T07:15:17Z",
+    "stepsLimit": 8000,
+    "minutesLimit": 14,
+    "maximumSplats": 650000,
+    "shDegree": 2,
+    "exportEvery": 250,
+    "firstCheckpoint": "export_0250.ply",
+    "firstCheckpointBytes": 77905586,
+    "refineAt441": 539703,
+    "observedGpuMemoryMiB": 1805,
+    "observedTemperatureC": 57
+  },
+  "limits": "Actual GPU training confirmed, but no visual quality acceptance or independent evaluation yet; no withheld RGB loaded in training."
+}
