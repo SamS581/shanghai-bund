@@ -3,6 +3,7 @@ import {SparkRenderer,SplatMesh} from '@sparkjsdev/spark';
 import {SplatTileStream} from './splatTileStream.js';
 import {FarPhotoDetail} from './farPhotoDetail.js';
 import {GroundTileStream} from './groundTileStream.js';
+import {applyGroundLampLight} from './groundLampLight.js';
 import {createSky,readTexture,PhotoWaterLayer} from './routeEnvironment.js';
 import {createRouteFixtures,centerX,groundY,edgeX,routeZ} from './routeFixtures.js';
 
@@ -106,9 +107,9 @@ el('folder').onchange=async e=>{try{status.textContent='Loading tile directoryâ€
 // actual promenade ribbon. Native observed tiles render above it.
 function createFallbackFloor(tex,o){
  const g=groundRoute.ground,[xmin,zmin,xmax,zmax]=g.boundsXZ,P=[],UV=[],I=[],N=Math.ceil((zmax-zmin)/.5);
- for(let i=0;i<=N;i++){const z=THREE.MathUtils.lerp(zmin,zmax,i/N);for(const x of [Math.max(xmin,centerX(z)-12),edgeX(z)+.08]){P.push(x-o.x,groundY(x,z)-.008-o.y,z-o.z);UV.push((x-xmin)/(xmax-xmin),1-(z-zmin)/(zmax-zmin))}if(i<N){let k=i*2;I.push(k,k+2,k+1,k+1,k+2,k+3)}}
+ const M=36;for(let i=0;i<=N;i++){const z=THREE.MathUtils.lerp(zmin,zmax,i/N);const a=Math.max(xmin,centerX(z)-12),b=edgeX(z)+.08;for(let j=0;j<=M;j++){const x=THREE.MathUtils.lerp(a,b,j/M);P.push(x-o.x,groundY(x,z)-.008-o.y,z-o.z);UV.push((x-xmin)/(xmax-xmin),1-(z-zmin)/(zmax-zmin));if(i<N&&j<M){let k=i*(M+1)+j;I.push(k,k+M+1,k+1,k+1,k+M+1,k+M+2)}}}
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(P,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));geo.setIndex(I);
- const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,toneMapped:false}));mesh.renderOrder=-11;scene.add(mesh);return {setTint(t){mesh.material.color.setRGB(...(t??[1,1,1]))},dispose(){scene.remove(mesh);geo.dispose();mesh.material.dispose();tex.dispose();tex.userData.bitmap?.close()}};
+ applyGroundLampLight(geo,o,null);const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,vertexColors:true,side:THREE.DoubleSide,toneMapped:false}));mesh.renderOrder=-11;scene.add(mesh);return {setTint(t,fit=null){applyGroundLampLight(geo,o,fit);mesh.material.color.setRGB(...(fit?[1,1,1]:(t??[1,1,1])))},dispose(){scene.remove(mesh);geo.dispose();mesh.material.dispose();tex.dispose();tex.userData.bitmap?.close()}};
 }
 function clearEnvironment(){sceneLoadComplete=false;lightingMode='dusk';el('lightingMode').value='dusk';el('lightingMode').disabled=true;sceneRead=null;detailLayer?.dispose();detailLayer=null;detailEnabled=false;el('farDetail').checked=false;el('farDetail').disabled=true;waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null}
 // Optional fitted pavement, single pilot or full route tile manifest.
@@ -144,7 +145,7 @@ async function setSceneLighting(mode){
  el('lightingMode').disabled=true;
  try{
   const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes,v?.reflectionFit);await waterLayer?.update(camera,0);old?.dispose();
-  groundStream?.setTint(v?.groundTint);fallbackFloor?.setTint(v?.groundTint);fixturesLayer?.setLighting(mode,v?.nearTint);
+  groundStream?.setTint(v?.groundTint,v?.groundLampFit);fallbackFloor?.setTint(v?.groundTint,v?.groundLampFit);fixturesLayer?.setLighting(mode,v?.nearTint);
   const detailMeta=mode==='dusk'?sceneMeta.farPhotoDetail:v?.farPhotoDetail;
   detailLayer?.dispose();detailLayer=null;
   if(detailMeta){detailLayer=new FarPhotoDetail({scene:detailScene,meta:detailMeta,origin,read:sceneRead});await detailLayer.update(camera);}

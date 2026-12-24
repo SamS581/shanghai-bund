@@ -1,0 +1,66 @@
+{
+  "warmstart": {
+    "prior": 334575,
+    "crossSupportedMeasured": 119931,
+    "nearSharedGapCandidates": 63928,
+    "newVoxelSeeds": 40000,
+    "total": 374575,
+    "newSeedRangeMedianM": 928.2143924342571,
+    "limits": "Actual measured owner stereo, >=2 independent corroborating depth maps, geographically close to existing shared field and >1.8m gap. No heldout RGB used. New geometry requires novel-view evaluation."
+  },
+  "aggregate": {
+    "owner": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.14624812310403199,
+        "fixedSupportedCompositeMAE": 0.1461469290215389,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.004541391007231182,
+        "staticCompositeMAE": 0.1432348149425644,
+        "skyOpacity": 0.0,
+        "waterOpacity": 4.847860442642997e-05,
+        "selectedArchitectureCoverage": 0.9079043654711011
+      },
+      "pruned-night": {
+        "fixedSupportedColorMAE": 0.10339556421113899,
+        "fixedSupportedCompositeMAE": 0.10195595628073607,
+        "alphaCoverageOnFixed": 0.9960831740334725,
+        "meanOpacityOutsidePrior": 0.3396322243787912,
+        "staticCompositeMAE": 0.10134809126447665,
+        "skyOpacity": 0.0,
+        "waterOpacity": 5.833046854484478e-06,
+        "selectedArchitectureCoverage": 0.9387954295592915
+      },
+      "warmstart": {
+        "fixedSupportedColorMAE": 0.10034428983182674,
+        "fixedSupportedCompositeMAE": 0.09963252500739588,
+        "alphaCoverageOnFixed": 0.9979635625950922,
+        "meanOpacityOutsidePrior": 0.6226512390963673,
+        "staticCompositeMAE": 0.09795346735050037,
+        "skyOpacity": 0.0,
+        "waterOpacity": 5.833046854484478e-06,
+        "selectedArchitectureCoverage": 0.9637341442068832
+      }
+    },
+    "promenade": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.15965756035461315,
+        "fixedSupportedCompositeMAE": 0.15956385896741884,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 4.6649062464955565e-05
+      },
+      "pruned-night": {
+        "fixedSupportedColorMAE": 0.20310525156855075,
+        "fixedSupportedCompositeMAE": 0.20075549242527896,
+        "alphaCoverageOnFixed": 0.9817911182737935,
+        "meanOpacityOutsidePrior": 0.0033295032243631025
+      },
+      "warmstart": {
+        "fixedSupportedColorMAE": 0.20133504116912218,
+        "fixedSupportedCompositeMAE": 0.19942444333721082,
+        "alphaCoverageOnFixed": 0.984779299847793,
+        "meanOpacityOutsidePrior": 0.006820781564259988
+      }
+    }
+  },
+  "limits": "Private owner imagery evaluated without exporting photographs or identifiers; held-out static architecture only."
+}

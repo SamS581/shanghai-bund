@@ -1,6 +1,7 @@
 // Opaque independently observed pavement tiles. Shared fitted terrain in
 // geographic coordinates; each texture occupies its exclusive half-open Z band.
 import * as THREE from 'three';
+import {applyGroundLampLight} from './groundLampLight.js';
 function terrainY(x,z,meta){
  let [a,b,c]=meta.planeYXZ,y=a*x+b*z+c;
  for(const band of meta.planeBands??[]){const [a,b,c]=band.planeYXZ,[lo,hi]=band.blendZ,t=THREE.MathUtils.smoothstep(z,lo,hi);y=THREE.MathUtils.lerp(y,a*x+b*z+c,t)}
@@ -8,7 +9,7 @@ function terrainY(x,z,meta){
 }
 export class GroundTileStream{
  constructor({scene,meta,read,origin,maxNear=4,onChange=()=>{}}){
-  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);
+  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);this.lampFit=null;
   this.tiles=[...(meta.tiles??[{tile:'pilot',file:'ground-native.png',boundsXZ:meta.boundsXZ,dimensions:meta.dimensions}])].sort((a,b)=>a.boundsXZ[1]-b.boundsXZ[1]);
   if(!this.tiles.length)throw Error('No pavement tiles');
   for(const tile of this.tiles){const [x0,z0,x1,z1]=tile.boundsXZ;if(![x0,z0,x1,z1].every(Number.isFinite)||x1<=x0||z1<=z0)throw Error('Invalid observed pavement bounds')}
@@ -28,18 +29,19 @@ export class GroundTileStream{
    if(!this.wanted.has(t.tile)){bitmap.close();return}
    if(bitmap.width!==t.dimensions[0]||bitmap.height!==t.dimensions[1]){bitmap.close();throw Error('Pavement dimensions mismatch')}
    const tex=new THREE.Texture(bitmap);tex.colorSpace=THREE.NoColorSpace;tex.minFilter=THREE.LinearMipmapLinearFilter;tex.magFilter=THREE.LinearFilter;tex.needsUpdate=true;
-   const [x0,z0,x1,z1]=t.boundsXZ,nx=Math.max(1,Math.ceil((x1-x0)/4)),nz=Math.max(1,Math.ceil((z1-z0)/.5));
+   const [x0,z0,x1,z1]=t.boundsXZ,nx=Math.max(1,Math.ceil((x1-x0)/.5)),nz=Math.max(1,Math.ceil((z1-z0)/.5));
    const positions=[],uv=[],ind=[];
    for(let j=0;j<=nz;j++)for(let i=0;i<=nx;i++){const u=i/nx,v=j/nz,x=THREE.MathUtils.lerp(x0,x1,u),z=THREE.MathUtils.lerp(z0,z1,v);positions.push(x,terrainY(x,z,this.meta)+.002,z);uv.push(u,1-v)}
    for(let j=0;j<nz;j++)for(let i=0;i<nx;i++){const a=j*(nx+1)+i,b=a+1,c=a+nx+1,d=c+1;ind.push(a,c,b,b,c,d)}
    const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);
-   const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,alphaTest:.995,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false}));
-   mesh.material.color.copy(this.tint);mesh.position.copy(this.origin).multiplyScalar(-1);mesh.renderOrder=-10;mesh.visible=this.visible;mesh.userData.bitmap=bitmap;
+   applyGroundLampLight(geo,new THREE.Vector3(),this.lampFit);
+   const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,vertexColors:true,alphaTest:.995,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false}));
+   mesh.material.color.copy(this.lampFit?new THREE.Color(1,1,1):this.tint);mesh.position.copy(this.origin).multiplyScalar(-1);mesh.renderOrder=-10;mesh.visible=this.visible;mesh.userData.bitmap=bitmap;
    this.scene.add(mesh);this.loaded.set(t.tile,mesh);
   })().finally(()=>this.pending.delete(t.tile));this.pending.set(t.tile,job);return job
  }
  setOrigin(o){this.origin.copy(o);for(const m of this.loaded.values())m.position.copy(o).multiplyScalar(-1)}
- setTint(t){this.tint.setRGB(...(t??[1,1,1]));for(const m of this.loaded.values())m.material.color.copy(this.tint)}
+ setTint(t,fit=null){this.tint.setRGB(...(t??[1,1,1]));this.lampFit=fit;for(const m of this.loaded.values()){applyGroundLampLight(m.geometry,new THREE.Vector3(),fit);m.material.color.copy(fit?new THREE.Color(1,1,1):this.tint)}}
  setVisible(v){this.visible=v;for(const m of this.loaded.values())m.visible=v}
  remove(m){this.scene.remove(m);m.geometry.dispose();m.material.map.dispose();m.material.dispose();m.userData.bitmap?.close()}
  stats(){return {ids:[...this.loaded.keys()].sort(),resident:this.loaded.size,pending:this.pending.size}}

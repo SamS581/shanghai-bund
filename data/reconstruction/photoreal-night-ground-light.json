@@ -1,0 +1,66 @@
+{
+  "ambientRGB": [
+    0.2651951678910747,
+    0.22947189255183123,
+    0.11579253470868556
+  ],
+  "lampRGB": [
+    0.3775571648958877,
+    0.4249537485156595,
+    0.4077938404742641
+  ],
+  "flatRGB": [
+    0.36190477652209146,
+    0.3308823611587286,
+    0.21212121387096966
+  ],
+  "trainPhotos": 27,
+  "trainSamples": 64120,
+  "holdout": [
+    {
+      "photoId": "1903298120346401",
+      "pixels": 3594,
+      "flatMAE": 0.06006086455933584,
+      "lampMAE": 0.051905773096993506
+    },
+    {
+      "photoId": "760936403628655",
+      "pixels": 3390,
+      "flatMAE": 0.053595453209802045,
+      "lampMAE": 0.044884944318690535
+    },
+    {
+      "photoId": "1176563167197898",
+      "pixels": 3014,
+      "flatMAE": 0.05495923906447473,
+      "lampMAE": 0.0557871703044686
+    },
+    {
+      "photoId": "736334006150390",
+      "pixels": 2287,
+      "flatMAE": 0.09249363911109564,
+      "lampMAE": 0.08310687479330763
+    },
+    {
+      "photoId": "1358733285735838",
+      "pixels": 2228,
+      "flatMAE": 0.0656840841877481,
+      "lampMAE": 0.0673892331218849
+    },
+    {
+      "photoId": "2292808814496485",
+      "pixels": 1533,
+      "flatMAE": 0.10959811615103308,
+      "lampMAE": 0.09201610160303532
+    },
+    {
+      "photoId": "675334278790816",
+      "pixels": 339,
+      "flatMAE": 0.1036285526488085,
+      "lampMAE": 0.09953491541334801
+    }
+  ],
+  "flatMAE": 0.0686124848198149,
+  "lampMAE": 0.06236579158859055,
+  "limits": "Inferred local illumination, actual night RGB sample selection not semantic ground truth. Strong occlusion and approximate absolute alignment, no exposure normalization. Extrapolating across route is approximate."
+}
