@@ -105,6 +105,7 @@ def save_img(out,stem,rgb,acc):
 def evaluate(model,views,meta,device,out,tag,kernel,resize):
     result=[]
     for row,cam,target,mask,static,depth,dm in views:
+        cam=(cam[0].to(device),cam[1].to(device),cam[2],cam[3]);target,mask,static=target.to(device),mask.to(device),static.to(device)
         rgb,acc,d=render(model,cam,kernel)
         result.append({'id':row['id'],**metric(rgb,acc,target,mask,static)})
         if row['id']==views[len(views)//2][0]['id']:save_img(out,'train-'+row['id']+'-'+tag,rgb,acc)

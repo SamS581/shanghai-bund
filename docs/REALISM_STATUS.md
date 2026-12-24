@@ -1029,3 +1029,16 @@ all previous train/holdout assignments and predeclare four new whole
 holdouts. The calibrated network covers about 208 m longitudinally with
 59 training panoramas and 13 whole-photo holdouts. This is capture
 coverage, not yet completed reconstruction; the prior 127 m route is unchanged.
+
+### Checkpoint 125 — route-aware 127 m foreground training dataset
+Use the restored 46-panorama checkpoint, retain the 155,116 previous
+learned Gaussians and select 90,000 additional measured seeds from
+814,163 static stereo input samples. Local voxel density follows distance
+to the actual meandering camera corridor rather than a single old center.
+9,019 added seeds are near the river railing/fixtures; 80,981 cover
+western and longitudinal geometry. 29,147 of the added seeds correspond
+to multiple distinct source cameras. The merged piecewise pavement
+height removes ground points and the busy walking lane is conservatively
+masked. Four 448-pixel headings from 37 training panoramas; nine whole
+holdouts (36 crops) excluded from the training package. CPU-resident
+training images avoid loading the full larger corpus into GPU memory.
