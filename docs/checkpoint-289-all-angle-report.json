@@ -1,0 +1,58 @@
+{
+  "version": "0.288",
+  "gpu": {
+    "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Pro Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1280,
+    "height": 720
+  },
+  "rafTiming": [
+    {
+      "mode": "dusk",
+      "medianMs": 16.699999999999818,
+      "p95Ms": 17.199999999999818,
+      "averageMs": 16.66984126984128,
+      "frames": 63
+    },
+    {
+      "mode": "day",
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.80000000000109,
+      "averageMs": 16.668253968253975,
+      "frames": 63
+    },
+    {
+      "mode": "night",
+      "medianMs": 16.700000000000728,
+      "p95Ms": 17.5,
+      "averageMs": 16.66349206349205,
+      "frames": 63
+    }
+  ],
+  "actualViews": 72,
+  "stations": [
+    0,
+    29,
+    56,
+    82,
+    113,
+    143
+  ],
+  "headings": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "modes": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "nearCacheMin": 3,
+  "nearCacheMax": 3,
+  "minimumPoints": 995916,
+  "maximumPoints": 1434300,
+  "errors": 0,
+  "network": 0,
+  "limits": "Browser requestAnimationFrame callbacks at a static station, not direct GPU frame-present latency or guarantee during travel. Actual 72 viewpoint render smoke test, not photorealism validation."
+}
