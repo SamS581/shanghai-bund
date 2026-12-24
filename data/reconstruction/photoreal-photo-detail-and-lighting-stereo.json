@@ -1,0 +1,861 @@
+{
+  "checkpoint": 201,
+  "farPhotoDetail": {
+    "views": [
+      {
+        "photoId": "2325584874649345",
+        "photoRefinementPixels": 22661,
+        "staticCoveredPixels": 64753,
+        "baselineColorMAE": 0.07138163596391678,
+        "refinedColorMAE": 0.06627489626407623,
+        "baselineRefinedRegionMAE": 0.06585700064897537,
+        "refinedRegionMAE": 0.05138252675533295,
+        "refinementFraction": 0.349960619585193
+      },
+      {
+        "photoId": "1128468699951242",
+        "photoRefinementPixels": 23977,
+        "staticCoveredPixels": 67338,
+        "baselineColorMAE": 0.08780371397733688,
+        "refinedColorMAE": 0.08167865127325058,
+        "baselineRefinedRegionMAE": 0.06567519158124924,
+        "refinedRegionMAE": 0.04860137403011322,
+        "refinementFraction": 0.3560693813300068
+      },
+      {
+        "photoId": "1136015399224441",
+        "photoRefinementPixels": 23770,
+        "staticCoveredPixels": 66600,
+        "baselineColorMAE": 0.09197536110877991,
+        "refinedColorMAE": 0.08793545514345169,
+        "baselineRefinedRegionMAE": 0.08834052085876465,
+        "refinedRegionMAE": 0.07714090496301651,
+        "refinementFraction": 0.3569069069069069
+      },
+      {
+        "photoId": "1130031850037058",
+        "photoRefinementPixels": 23338,
+        "staticCoveredPixels": 67371,
+        "baselineColorMAE": 0.09434087574481964,
+        "refinedColorMAE": 0.09226309508085251,
+        "baselineRefinedRegionMAE": 0.08976759761571884,
+        "refinedRegionMAE": 0.0838729739189148,
+        "refinementFraction": 0.34641017648543143
+      },
+      {
+        "photoId": "29988865140803532",
+        "photoRefinementPixels": 23809,
+        "staticCoveredPixels": 66685,
+        "baselineColorMAE": 0.08380197733640671,
+        "refinedColorMAE": 0.06836585700511932,
+        "baselineRefinedRegionMAE": 0.07846669852733612,
+        "refinedRegionMAE": 0.03543630614876747,
+        "refinementFraction": 0.3570368148759091
+      },
+      {
+        "photoId": "1187590720300691",
+        "photoRefinementPixels": 23322,
+        "staticCoveredPixels": 65023,
+        "baselineColorMAE": 0.09279216825962067,
+        "refinedColorMAE": 0.08473492413759232,
+        "baselineRefinedRegionMAE": 0.0820154920220375,
+        "refinedRegionMAE": 0.059683773666620255,
+        "refinementFraction": 0.35867308490841704
+      },
+      {
+        "photoId": "1879692499832887",
+        "photoRefinementPixels": 23747,
+        "staticCoveredPixels": 65277,
+        "baselineColorMAE": 0.11546802520751953,
+        "refinedColorMAE": 0.10072197020053864,
+        "baselineRefinedRegionMAE": 0.10260317474603653,
+        "refinedRegionMAE": 0.06227795407176018,
+        "refinementFraction": 0.3637881642845106
+      },
+      {
+        "photoId": "995777266525506",
+        "photoRefinementPixels": 24229,
+        "staticCoveredPixels": 64550,
+        "baselineColorMAE": 0.09748233109712601,
+        "refinedColorMAE": 0.07940631359815598,
+        "baselineRefinedRegionMAE": 0.09715811163187027,
+        "refinedRegionMAE": 0.04921712726354599,
+        "refinementFraction": 0.3753524399690163
+      },
+      {
+        "photoId": "2397950514358001",
+        "photoRefinementPixels": 24759,
+        "staticCoveredPixels": 65045,
+        "baselineColorMAE": 0.10456414520740509,
+        "refinedColorMAE": 0.08725888282060623,
+        "baselineRefinedRegionMAE": 0.09979205578565598,
+        "refinedRegionMAE": 0.05456923693418503,
+        "refinementFraction": 0.38064416942116996
+      },
+      {
+        "photoId": "2002292327415115",
+        "photoRefinementPixels": 24702,
+        "staticCoveredPixels": 66169,
+        "baselineColorMAE": 0.10824661701917648,
+        "refinedColorMAE": 0.09934675693511963,
+        "baselineRefinedRegionMAE": 0.1016242653131485,
+        "refinedRegionMAE": 0.07797084748744965,
+        "refinementFraction": 0.3733168099865496
+      },
+      {
+        "photoId": "29582759011373519",
+        "photoRefinementPixels": 25403,
+        "staticCoveredPixels": 66748,
+        "baselineColorMAE": 0.09280404448509216,
+        "refinedColorMAE": 0.07790418714284897,
+        "baselineRefinedRegionMAE": 0.09444664418697357,
+        "refinedRegionMAE": 0.05549310892820358,
+        "refinementFraction": 0.3805806915563013
+      },
+      {
+        "photoId": "1196811086362437",
+        "photoRefinementPixels": 25118,
+        "staticCoveredPixels": 65508,
+        "baselineColorMAE": 0.10292568802833557,
+        "refinedColorMAE": 0.0872541144490242,
+        "baselineRefinedRegionMAE": 0.10294203460216522,
+        "refinedRegionMAE": 0.062260620296001434,
+        "refinementFraction": 0.3834340843866398
+      },
+      {
+        "photoId": "2094745894559860",
+        "photoRefinementPixels": 25879,
+        "staticCoveredPixels": 64903,
+        "baselineColorMAE": 0.09713994711637497,
+        "refinedColorMAE": 0.08066257834434509,
+        "baselineRefinedRegionMAE": 0.08606943488121033,
+        "refinedRegionMAE": 0.04493023082613945,
+        "refinementFraction": 0.3987334945996333
+      },
+      {
+        "photoId": "1829294134881645",
+        "photoRefinementPixels": 25571,
+        "staticCoveredPixels": 64730,
+        "baselineColorMAE": 0.0998513326048851,
+        "refinedColorMAE": 0.08659997582435608,
+        "baselineRefinedRegionMAE": 0.09724195301532745,
+        "refinedRegionMAE": 0.06383658945560455,
+        "refinementFraction": 0.39504093928626605
+      },
+      {
+        "photoId": "29651094894531704",
+        "photoRefinementPixels": 26439,
+        "staticCoveredPixels": 64766,
+        "baselineColorMAE": 0.09576059132814407,
+        "refinedColorMAE": 0.08201464265584946,
+        "baselineRefinedRegionMAE": 0.09188387542963028,
+        "refinedRegionMAE": 0.05837484449148178,
+        "refinementFraction": 0.40822345057591947
+      },
+      {
+        "photoId": "1838754930691866",
+        "photoRefinementPixels": 26065,
+        "staticCoveredPixels": 63254,
+        "baselineColorMAE": 0.09481985121965408,
+        "refinedColorMAE": 0.078250952064991,
+        "baselineRefinedRegionMAE": 0.0928041860461235,
+        "refinedRegionMAE": 0.052774302661418915,
+        "refinementFraction": 0.4120688019729978
+      },
+      {
+        "photoId": "944697141944253",
+        "photoRefinementPixels": 26775,
+        "staticCoveredPixels": 63367,
+        "baselineColorMAE": 0.0912090390920639,
+        "refinedColorMAE": 0.07751209288835526,
+        "baselineRefinedRegionMAE": 0.08997068554162979,
+        "refinedRegionMAE": 0.05769648402929306,
+        "refinementFraction": 0.4225385452996039
+      },
+      {
+        "photoId": "1453959873564265",
+        "photoRefinementPixels": 27845,
+        "staticCoveredPixels": 63516,
+        "baselineColorMAE": 0.08412414789199829,
+        "refinedColorMAE": 0.07298290729522705,
+        "baselineRefinedRegionMAE": 0.08156818151473999,
+        "refinedRegionMAE": 0.0562857910990715,
+        "refinementFraction": 0.4383934756596763
+      },
+      {
+        "photoId": "1875548183573593",
+        "photoRefinementPixels": 26523,
+        "staticCoveredPixels": 62180,
+        "baselineColorMAE": 0.09546132385730743,
+        "refinedColorMAE": 0.08257411420345306,
+        "baselineRefinedRegionMAE": 0.09232978522777557,
+        "refinedRegionMAE": 0.06228533759713173,
+        "refinementFraction": 0.42655194596333224
+      },
+      {
+        "photoId": "1777575847706792",
+        "photoRefinementPixels": 27506,
+        "staticCoveredPixels": 63135,
+        "baselineColorMAE": 0.09373395144939423,
+        "refinedColorMAE": 0.07894184440374374,
+        "baselineRefinedRegionMAE": 0.08901921659708023,
+        "refinedRegionMAE": 0.055231012403964996,
+        "refinementFraction": 0.4356695968955413
+      },
+      {
+        "photoId": "2904491363256981",
+        "photoRefinementPixels": 26800,
+        "staticCoveredPixels": 60130,
+        "baselineColorMAE": 0.09577281028032303,
+        "refinedColorMAE": 0.08473531156778336,
+        "baselineRefinedRegionMAE": 0.08078079670667648,
+        "refinedRegionMAE": 0.05614396929740906,
+        "refinementFraction": 0.445700981207384
+      },
+      {
+        "photoId": "1354079706773316",
+        "photoRefinementPixels": 27153,
+        "staticCoveredPixels": 61569,
+        "baselineColorMAE": 0.09547845274209976,
+        "refinedColorMAE": 0.08085457980632782,
+        "baselineRefinedRegionMAE": 0.08514285832643509,
+        "refinedRegionMAE": 0.05211609601974487,
+        "refinementFraction": 0.44101739511767285
+      },
+      {
+        "photoId": "1784066359317934",
+        "photoRefinementPixels": 28211,
+        "staticCoveredPixels": 61895,
+        "baselineColorMAE": 0.08682194352149963,
+        "refinedColorMAE": 0.06773506850004196,
+        "baselineRefinedRegionMAE": 0.08467639982700348,
+        "refinedRegionMAE": 0.042945221066474915,
+        "refinementFraction": 0.4557880281121254
+      },
+      {
+        "photoId": "1019422607875359",
+        "photoRefinementPixels": 27190,
+        "staticCoveredPixels": 60993,
+        "baselineColorMAE": 0.08859612047672272,
+        "refinedColorMAE": 0.07284902781248093,
+        "baselineRefinedRegionMAE": 0.08116576820611954,
+        "refinedRegionMAE": 0.045972537249326706,
+        "refinementFraction": 0.445788861016838
+      },
+      {
+        "photoId": "1196814119565135",
+        "photoRefinementPixels": 27275,
+        "staticCoveredPixels": 60499,
+        "baselineColorMAE": 0.09220822155475616,
+        "refinedColorMAE": 0.07555592805147171,
+        "baselineRefinedRegionMAE": 0.07986876368522644,
+        "refinedRegionMAE": 0.043102242052555084,
+        "refinementFraction": 0.45083389808096
+      },
+      {
+        "photoId": "1515658460441551",
+        "photoRefinementPixels": 26656,
+        "staticCoveredPixels": 59041,
+        "baselineColorMAE": 0.09223488718271255,
+        "refinedColorMAE": 0.07818270474672318,
+        "baselineRefinedRegionMAE": 0.08605440706014633,
+        "refinedRegionMAE": 0.055088575929403305,
+        "refinementFraction": 0.4514828678376044
+      },
+      {
+        "photoId": "2507512109657329",
+        "photoRefinementPixels": 25814,
+        "staticCoveredPixels": 57019,
+        "baselineColorMAE": 0.07962687313556671,
+        "refinedColorMAE": 0.06233010068535805,
+        "baselineRefinedRegionMAE": 0.07470748573541641,
+        "refinedRegionMAE": 0.036680202931165695,
+        "refinementFraction": 0.4527262842210491
+      },
+      {
+        "photoId": "29712271535075107",
+        "photoRefinementPixels": 26817,
+        "staticCoveredPixels": 57493,
+        "baselineColorMAE": 0.11222407966852188,
+        "refinedColorMAE": 0.10111702978610992,
+        "baselineRefinedRegionMAE": 0.09217003732919693,
+        "refinedRegionMAE": 0.0684829130768776,
+        "refinementFraction": 0.46643939262171047
+      }
+    ],
+    "aggregate": {
+      "baselineColorMAE": 0.09423750559134143,
+      "refinedColorMAE": 0.08128728438168764,
+      "baselineRefinedRegionMAE": 0.08764795080891677,
+      "refinedRegionMAE": 0.05606618230896337,
+      "refinementFraction": 0.40461326079158455
+    },
+    "limits": "Training-only source colors, novel depth and variance from learned Gaussian field. Two agreeing sources required. Not independent surveyed geometry; source masks are support-conditioned. CPU candidate not yet browser-rendered."
+  },
+  "lightingStereo": {
+    "day": {
+      "source": "filipb / Mapillary CC BY-SA 4.0",
+      "lighting": "day",
+      "width": 512,
+      "height": 384,
+      "references": 19,
+      "trainViews": 19,
+      "supportedSamples": 178304,
+      "multiReferenceSamples": 114031,
+      "fusedSeeds": 153506,
+      "views": [
+        {
+          "photoId": "992751422965357",
+          "rawPixels": 9453,
+          "supportedPixels": 294,
+          "multipleReferenceSupport": 84
+        },
+        {
+          "photoId": "1230114052021873",
+          "rawPixels": 11035,
+          "supportedPixels": 227,
+          "multipleReferenceSupport": 85
+        },
+        {
+          "photoId": "1172774121316435",
+          "rawPixels": 14082,
+          "supportedPixels": 287,
+          "multipleReferenceSupport": 139
+        },
+        {
+          "photoId": "1417055902634148",
+          "rawPixels": 13380,
+          "supportedPixels": 265,
+          "multipleReferenceSupport": 120
+        },
+        {
+          "photoId": "3550527241743953",
+          "rawPixels": 9338,
+          "supportedPixels": 206,
+          "multipleReferenceSupport": 81
+        },
+        {
+          "photoId": "1535237657390445",
+          "rawPixels": 9292,
+          "supportedPixels": 308,
+          "multipleReferenceSupport": 90
+        },
+        {
+          "photoId": "1420655462271282",
+          "rawPixels": 8676,
+          "supportedPixels": 610,
+          "multipleReferenceSupport": 59
+        },
+        {
+          "photoId": "3112173125618454",
+          "rawPixels": 10891,
+          "supportedPixels": 2908,
+          "multipleReferenceSupport": 1088
+        },
+        {
+          "photoId": "1239128657817516",
+          "rawPixels": 22443,
+          "supportedPixels": 9723,
+          "multipleReferenceSupport": 2502
+        },
+        {
+          "photoId": "1188831352453799",
+          "rawPixels": 21909,
+          "supportedPixels": 13150,
+          "multipleReferenceSupport": 3946
+        },
+        {
+          "photoId": "9662046257172388",
+          "rawPixels": 19197,
+          "supportedPixels": 11127,
+          "multipleReferenceSupport": 6899
+        },
+        {
+          "photoId": "1046842177306845",
+          "rawPixels": 25641,
+          "supportedPixels": 18263,
+          "multipleReferenceSupport": 11474
+        },
+        {
+          "photoId": "612937061775648",
+          "rawPixels": 30201,
+          "supportedPixels": 22485,
+          "multipleReferenceSupport": 14838
+        },
+        {
+          "photoId": "29267790256201064",
+          "rawPixels": 22513,
+          "supportedPixels": 15947,
+          "multipleReferenceSupport": 12476
+        },
+        {
+          "photoId": "1874745073377906",
+          "rawPixels": 23018,
+          "supportedPixels": 15997,
+          "multipleReferenceSupport": 12371
+        },
+        {
+          "photoId": "727481023045182",
+          "rawPixels": 23147,
+          "supportedPixels": 17788,
+          "multipleReferenceSupport": 13228
+        },
+        {
+          "photoId": "1176973337497937",
+          "rawPixels": 28607,
+          "supportedPixels": 21225,
+          "multipleReferenceSupport": 14479
+        },
+        {
+          "photoId": "459553720548463",
+          "rawPixels": 29946,
+          "supportedPixels": 20426,
+          "multipleReferenceSupport": 14971
+        },
+        {
+          "photoId": "4049960355331248",
+          "rawPixels": 19384,
+          "supportedPixels": 7068,
+          "multipleReferenceSupport": 5101
+        }
+      ],
+      "limits": "Perspective depth plane sweep, 64 logarithmic metric planes; dynamic masks and agreement at >=1 independent reference, sparse close detail and sky excluded by confidence. Relative pose accuracy limits depth; no whole-photo holdout used."
+    },
+    "night": {
+      "source": "filipb / Mapillary CC BY-SA 4.0",
+      "lighting": "night",
+      "width": 512,
+      "height": 384,
+      "references": 24,
+      "trainViews": 30,
+      "supportedSamples": 18154,
+      "multiReferenceSamples": 2524,
+      "fusedSeeds": 16074,
+      "views": [
+        {
+          "photoId": "1373530047717994",
+          "rawPixels": 5426,
+          "supportedPixels": 300,
+          "multipleReferenceSupport": 7
+        },
+        {
+          "photoId": "1344490926876075",
+          "rawPixels": 3417,
+          "supportedPixels": 302,
+          "multipleReferenceSupport": 4
+        },
+        {
+          "photoId": "1155924392814429",
+          "rawPixels": 5520,
+          "supportedPixels": 98,
+          "multipleReferenceSupport": 0
+        },
+        {
+          "photoId": "756669994097247",
+          "rawPixels": 6767,
+          "supportedPixels": 223,
+          "multipleReferenceSupport": 4
+        },
+        {
+          "photoId": "1120906800254200",
+          "rawPixels": 8042,
+          "supportedPixels": 260,
+          "multipleReferenceSupport": 26
+        },
+        {
+          "photoId": "2858054007730599",
+          "rawPixels": 8513,
+          "supportedPixels": 1210,
+          "multipleReferenceSupport": 371
+        },
+        {
+          "photoId": "1899745107283180",
+          "rawPixels": 5455,
+          "supportedPixels": 476,
+          "multipleReferenceSupport": 19
+        },
+        {
+          "photoId": "2163448950847415",
+          "rawPixels": 7004,
+          "supportedPixels": 1821,
+          "multipleReferenceSupport": 269
+        },
+        {
+          "photoId": "826295376998399",
+          "rawPixels": 8251,
+          "supportedPixels": 2423,
+          "multipleReferenceSupport": 12
+        },
+        {
+          "photoId": "1600965651085635",
+          "rawPixels": 8180,
+          "supportedPixels": 2342,
+          "multipleReferenceSupport": 137
+        },
+        {
+          "photoId": "1903893560512220",
+          "rawPixels": 7280,
+          "supportedPixels": 1359,
+          "multipleReferenceSupport": 70
+        },
+        {
+          "photoId": "1398408128656921",
+          "rawPixels": 4793,
+          "supportedPixels": 416,
+          "multipleReferenceSupport": 1
+        },
+        {
+          "photoId": "1110417954343739",
+          "rawPixels": 4657,
+          "supportedPixels": 308,
+          "multipleReferenceSupport": 1
+        },
+        {
+          "photoId": "779362301816473",
+          "rawPixels": 5417,
+          "supportedPixels": 835,
+          "multipleReferenceSupport": 208
+        },
+        {
+          "photoId": "1349217826985637",
+          "rawPixels": 9524,
+          "supportedPixels": 3671,
+          "multipleReferenceSupport": 1326
+        },
+        {
+          "photoId": "5148321878725786",
+          "rawPixels": 4382,
+          "supportedPixels": 454,
+          "multipleReferenceSupport": 25
+        },
+        {
+          "photoId": "1348192946683507",
+          "rawPixels": 5753,
+          "supportedPixels": 219,
+          "multipleReferenceSupport": 6
+        },
+        {
+          "photoId": "2010747576170890",
+          "rawPixels": 3926,
+          "supportedPixels": 245,
+          "multipleReferenceSupport": 20
+        },
+        {
+          "photoId": "775162508892393",
+          "rawPixels": 6291,
+          "supportedPixels": 675,
+          "multipleReferenceSupport": 9
+        },
+        {
+          "photoId": "824273117120437",
+          "rawPixels": 4040,
+          "supportedPixels": 108,
+          "multipleReferenceSupport": 0
+        },
+        {
+          "photoId": "1283727263443448",
+          "rawPixels": 2759,
+          "supportedPixels": 90,
+          "multipleReferenceSupport": 2
+        },
+        {
+          "photoId": "1570234890640665",
+          "rawPixels": 2655,
+          "supportedPixels": 114,
+          "multipleReferenceSupport": 5
+        },
+        {
+          "photoId": "4121862021477847",
+          "rawPixels": 2365,
+          "supportedPixels": 99,
+          "multipleReferenceSupport": 0
+        },
+        {
+          "photoId": "1172968080971222",
+          "rawPixels": 1663,
+          "supportedPixels": 106,
+          "multipleReferenceSupport": 2
+        }
+      ],
+      "limits": "Perspective depth plane sweep, 64 logarithmic metric planes; dynamic masks and agreement at >=1 independent reference, sparse close detail and sky excluded by confidence. Relative pose accuracy limits depth; no whole-photo holdout used."
+    }
+  },
+  "crossTimeAlignment": {
+    "results": {
+      "day": {
+        "perPhoto": [
+          {
+            "photoId": "992751422965357",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1230114052021873",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1172774121316435",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1417055902634148",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "3550527241743953",
+            "matches": 1,
+            "inliers": 0
+          },
+          {
+            "photoId": "1535237657390445",
+            "matches": 1,
+            "inliers": 0
+          },
+          {
+            "photoId": "1420655462271282",
+            "matches": 6,
+            "inliers": 6,
+            "priorMedianDeg": 14.454987889804348,
+            "afterMedianDeg": 0.10294396454500467,
+            "rotationDeg": 14.607384801235666
+          },
+          {
+            "photoId": "3112173125618454",
+            "matches": 3,
+            "inliers": 0
+          },
+          {
+            "photoId": "1239128657817516",
+            "matches": 6,
+            "inliers": 5,
+            "priorMedianDeg": 14.69358401451196,
+            "afterMedianDeg": 0.09038835716458465,
+            "rotationDeg": 14.713511264363971
+          },
+          {
+            "photoId": "1188831352453799",
+            "matches": 3,
+            "inliers": 0
+          },
+          {
+            "photoId": "9662046257172388",
+            "matches": 4,
+            "inliers": 0
+          },
+          {
+            "photoId": "1046842177306845",
+            "matches": 5,
+            "inliers": 5,
+            "priorMedianDeg": 14.808109564910989,
+            "afterMedianDeg": 0.054947694309532766,
+            "rotationDeg": 14.828489636758556
+          },
+          {
+            "photoId": "612937061775648",
+            "matches": 4,
+            "inliers": 0
+          },
+          {
+            "photoId": "29267790256201064",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1874745073377906",
+            "matches": 1,
+            "inliers": 0
+          },
+          {
+            "photoId": "727481023045182",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1176973337497937",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "459553720548463",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "4049960355331248",
+            "matches": 0,
+            "inliers": 0
+          }
+        ],
+        "global": {
+          "accepted": false,
+          "reason": "insufficient independently aligned training photos",
+          "alignedTrainingPhotos": 0
+        }
+      },
+      "night": {
+        "perPhoto": [
+          {
+            "photoId": "1373530047717994",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1344490926876075",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1155924392814429",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "756669994097247",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1389014702573605",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1120906800254200",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "2858054007730599",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1899745107283180",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "2163448950847415",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1331234101600820",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "826295376998399",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1600965651085635",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1903893560512220",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1398408128656921",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1548026176123716",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1110417954343739",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "779362301816473",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1349217826985637",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "5148321878725786",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "2271198936714512",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1348192946683507",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "2010747576170890",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "775162508892393",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "824273117120437",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1460661411662192",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1283727263443448",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1570234890640665",
+            "matches": 1,
+            "inliers": 0
+          },
+          {
+            "photoId": "4121862021477847",
+            "matches": 1,
+            "inliers": 0
+          },
+          {
+            "photoId": "1148059940373520",
+            "matches": 0,
+            "inliers": 0
+          },
+          {
+            "photoId": "1172968080971222",
+            "matches": 0,
+            "inliers": 0
+          }
+        ],
+        "global": {
+          "accepted": false,
+          "reason": "insufficient independently aligned training photos",
+          "alignedTrainingPhotos": 0
+        }
+      }
+    },
+    "limits": "Cross-time training-only learned-depth and photograph feature diagnostic. Whole-photo holdouts not accessed. Global correction accepted only when distinct training cameras improve."
+  },
+  "status": "CPU heldout proof of photo detail improves color; actual browser streaming candidate pending. Day/night independent stereo upgrades ready. Cross-time world pose correction not accepted by current diagnostic."
+}
