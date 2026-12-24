@@ -9,7 +9,7 @@ function terrainY(x,z,meta){
 }
 export class GroundTileStream{
  constructor({scene,meta,read,origin,maxNear=4,onChange=()=>{},coherentMeta=null,stoneTexture=null,grainTexture=null}){
-  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);this.lampFit=null;this.coherentMeta=coherentMeta;this.stoneTexture=stoneTexture;this.grainTexture=grainTexture;this.coherent=!!coherentMeta?.default;this.coherentTiles=new Map((coherentMeta?.tiles??[]).map(t=>[t.tile,t]));
+  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);this.lampFit=null;this.coherentMeta=coherentMeta;this.stoneTexture=stoneTexture;this.grainTexture=grainTexture;this.coherent=!!coherentMeta?.default;this.coherentTiles=new Map((coherentMeta?.tiles??[]).map(t=>[t.tile,t]));this.groundMode='dusk';
   this.tiles=[...(meta.tiles??[{tile:'pilot',file:'ground-native.png',boundsXZ:meta.boundsXZ,dimensions:meta.dimensions}])].sort((a,b)=>a.boundsXZ[1]-b.boundsXZ[1]);
   if(!this.tiles.length)throw Error('No pavement tiles');
   for(const tile of this.tiles){const [x0,z0,x1,z1]=tile.boundsXZ;if(![x0,z0,x1,z1].every(Number.isFinite)||x1<=x0||z1<=z0)throw Error('Invalid observed pavement bounds')}
@@ -25,7 +25,7 @@ export class GroundTileStream{
  async load(t){
   if(this.loaded.has(t.tile))return;if(this.pending.has(t.tile))return this.pending.get(t.tile);
   const job=(async()=>{
-   const ct=this.coherent?this.coherentTiles.get(t.tile):null;const bitmap=await createImageBitmap(await this.read(ct?.file??t.file),{imageOrientation:'flipY'});
+   const ct=this.coherent?this.coherentTiles.get(t.tile):null;const bitmap=await createImageBitmap(await this.read((this.groundMode==='day'?ct?.dayFile:null)??ct?.file??t.file),{imageOrientation:'flipY'});
    if(!this.wanted.has(t.tile)){bitmap.close();return}
    if(bitmap.width!==t.dimensions[0]||bitmap.height!==t.dimensions[1]){bitmap.close();throw Error('Pavement dimensions mismatch')}
    const tex=new THREE.Texture(bitmap);tex.colorSpace=THREE.NoColorSpace;tex.minFilter=THREE.LinearMipmapLinearFilter;tex.magFilter=THREE.LinearFilter;tex.needsUpdate=true;
@@ -51,6 +51,7 @@ export class GroundTileStream{
  }
  setOrigin(o){this.origin.copy(o);for(const m of this.loaded.values())m.position.copy(o).multiplyScalar(-1)}
  setTint(t,fit=null){this.tint.setRGB(...(t??[1,1,1]));this.lampFit=fit;for(const m of this.loaded.values()){applyGroundLampLight(m.geometry,new THREE.Vector3(),fit);m.material.color.copy(fit?new THREE.Color(1,1,1):this.tint)}}
+ async setGroundMode(mode,z){const changed=(this.groundMode==='day')!==(mode==='day');this.groundMode=mode;if(!changed||!this.coherent)return;await Promise.allSettled([...this.pending.values()]);for(const [id,m] of this.loaded)if(this.coherentTiles.get(id)?.dayFile){this.remove(m);this.loaded.delete(id)}this.sig=null;await this.update(z)}
  async setCoherent(v,z){const q=!!v&&!!this.coherentMeta;if(q===this.coherent)return;this.coherent=q;await Promise.allSettled([...this.pending.values()]);for(const m of this.loaded.values())this.remove(m);this.loaded.clear();this.sig=null;await this.update(z)}
  setVisible(v){this.visible=v;for(const m of this.loaded.values())m.visible=v}
  remove(m){this.scene.remove(m);m.geometry.dispose();m.material.map.dispose();m.material.dispose();m.userData.bitmap?.close()}

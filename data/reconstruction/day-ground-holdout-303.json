@@ -1,0 +1,46 @@
+{
+  "boundsXZ": [
+    19.0,
+    100.0,
+    34.0,
+    132.0
+  ],
+  "texelM": 0.04,
+  "observedCells": 40519,
+  "observedM2": 64.8304,
+  "trainPhotos": 17,
+  "holdouts": [
+    {
+      "photoId": "public-1024866179636730",
+      "fixedGroundTexelSamples": 10954,
+      "oldTintMAE": 0.13640412825729284,
+      "newRealMAE": 0.03257495557108189,
+      "blendedMAE": 0.1055114910267655
+    },
+    {
+      "photoId": "public-1363901904894128",
+      "fixedGroundTexelSamples": 36393,
+      "oldTintMAE": 0.09972866151570034,
+      "newRealMAE": 0.049718551775572536,
+      "blendedMAE": 0.0747213882326164
+    },
+    {
+      "photoId": "public-1248772726769009",
+      "fixedGroundTexelSamples": 24679,
+      "oldTintMAE": 0.07791440943210956,
+      "newRealMAE": 0.017342999259668156,
+      "blendedMAE": 0.05051273436914426
+    },
+    {
+      "photoId": "public-1014061254034364",
+      "fixedGroundTexelSamples": 29386,
+      "oldTintMAE": 0.08570365125905323,
+      "newRealMAE": 0.025866930227920387,
+      "blendedMAE": 0.05508783482001653
+    }
+  ],
+  "meanOldTintMAE": 0.09993771261603898,
+  "meanNewRealMAE": 0.031375859208560744,
+  "meanBlendedMAE": 0.07145836211213569,
+  "limits": "All evaluated atlas texels were fixed by training support. Day 2025 static source only, low-chroma region may retain persistent clothing. Ground plane similarity still has ~27px median independent lamp error. No automatic merge; compare actual browser views and stripe alignment."
+}

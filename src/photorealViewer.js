@@ -186,7 +186,7 @@ async function setSceneLighting(mode){
  el('lightingMode').disabled=true;
  try{
   const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes,v?.reflectionFit,(mode==='day'&&!overcastDay?v?.sunnyWater??v?.waterAppearance:v?.waterAppearance),mode==='day'&&!overcastDay?v?.sunnyWater:null);await waterLayer?.update(camera,0);old?.dispose();
-  foliageBacking?.setMode(mode);routeContext?.setMode(mode);groundStream?.setTint(v?.groundTint,v?.groundLampFit);fallbackFloor?.setTint(v?.groundTint,v?.groundLampFit);fixturesLayer?.setLighting(mode,v?.nearTint);crowdLayer?.setLighting(mode);
+  foliageBacking?.setMode(mode);routeContext?.setMode(mode);groundStream?.setTint(v?.groundTint,v?.groundLampFit);await groundStream?.setGroundMode(mode,camera.position.z+origin.z);fallbackFloor?.setTint(v?.groundTint,v?.groundLampFit);fixturesLayer?.setLighting(mode,v?.nearTint);crowdLayer?.setLighting(mode);
   const detailMeta=mode==='dusk'?sceneMeta.farPhotoDetail:v?.farPhotoDetail;
   detailLayer?.dispose();detailLayer=null;
   if(detailMeta){detailLayer=new FarPhotoDetail({scene:detailScene,meta:detailMeta,origin,read:sceneRead});await detailLayer.update(camera);}

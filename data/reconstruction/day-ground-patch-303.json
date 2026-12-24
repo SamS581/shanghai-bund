@@ -1,0 +1,26 @@
+{
+  "source": "Mapillary filipb CC BY-SA4.0 April 2025 day, same training-only accepted 64.83m\u00b2 candidate atlas, inward feather",
+  "tiles": [
+    {
+      "tile": "tile-07",
+      "file": "tile-07-day-actual-304.png",
+      "original": "coherent-tile-07.png",
+      "changedCells": 2835,
+      "fullWeightCells": 0,
+      "weightedAreaM2": 0.19912953674793243,
+      "alphaUnchanged": true,
+      "unobservedUnchanged": true
+    },
+    {
+      "tile": "tile-08",
+      "file": "tile-08-day-actual-304.png",
+      "original": "coherent-tile-08.png",
+      "changedCells": 118787,
+      "fullWeightCells": 12657,
+      "weightedAreaM2": 22.93257713317871,
+      "alphaUnchanged": true,
+      "unobservedUnchanged": true
+    }
+  ],
+  "limits": "Day real-color patch precompensated for global tint. Existing granite detail shader still applies. No unobserved pixels or terrain geometry changed. Candidate not selected until actual integrated day and dusk/night regression checks."
+}
