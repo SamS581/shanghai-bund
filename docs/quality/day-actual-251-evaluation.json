@@ -1,0 +1,118 @@
+{
+  "rows": [
+    {
+      "provenance": "public",
+      "id": "public-1024866179636730",
+      "pixels": 1516,
+      "isolated-baseline": 0.2059832364320755,
+      "isolated-candidate": 0.16347286105155945,
+      "integrated-baseline": 0.2059832364320755,
+      "integrated-candidate": 0.16347286105155945
+    },
+    {
+      "provenance": "public",
+      "id": "public-1363901904894128",
+      "pixels": 13151,
+      "isolated-baseline": 0.09149610996246338,
+      "isolated-candidate": 0.08578666299581528,
+      "integrated-baseline": 0.09149610996246338,
+      "integrated-candidate": 0.08578666299581528
+    },
+    {
+      "provenance": "public",
+      "id": "public-1248772726769009",
+      "pixels": 11876,
+      "isolated-baseline": 0.09413855522871017,
+      "isolated-candidate": 0.07860175520181656,
+      "integrated-baseline": 0.09413855522871017,
+      "integrated-candidate": 0.07860175520181656
+    },
+    {
+      "provenance": "public",
+      "id": "public-1014061254034364",
+      "pixels": 7507,
+      "isolated-baseline": 0.11646523326635361,
+      "isolated-candidate": 0.0959620326757431,
+      "integrated-baseline": 0.11646523326635361,
+      "integrated-candidate": 0.0959620326757431
+    },
+    {
+      "provenance": "owner",
+      "id": "owner-private-holdout",
+      "pixels": 37501,
+      "isolated-baseline": 0.12905795872211456,
+      "isolated-candidate": 0.129951611161232,
+      "integrated-baseline": 0.12905795872211456,
+      "integrated-candidate": 0.129951611161232
+    }
+  ],
+  "aggregate": {
+    "public": {
+      "isolated-baseline": 0.12702078372240067,
+      "isolated-candidate": 0.1059558279812336,
+      "integrated-baseline": 0.12702078372240067,
+      "integrated-candidate": 0.1059558279812336
+    },
+    "owner": {
+      "isolated-baseline": 0.12905795872211456,
+      "isolated-candidate": 0.129951611161232,
+      "integrated-baseline": 0.12905795872211456,
+      "integrated-candidate": 0.129951611161232
+    }
+  },
+  "browserFrames": 26,
+  "networkRequests": 0,
+  "pageErrors": 0,
+  "gpuTraining": {
+    "steps": 6000,
+    "seconds": 766.265,
+    "peakMemoryMiB": 1860,
+    "maxTemperatureC": 64,
+    "complete": true
+  },
+  "trainingOnlyPrune": {
+    "rawGaussians": 470722,
+    "rejected": 38681,
+    "covarianceShrunk": 44670,
+    "recoloredTrainingOnly": 5876,
+    "retainedUncoveredLegacy": 88909,
+    "finalPoints": 520950,
+    "trainCount": 21,
+    "limits": "Training-only mask and geometry proximity. Existing actual day field retained outside candidate support; owner pixels private."
+  },
+  "cpuAggregate": {
+    "public": {
+      "old-day": {
+        "fixedColorMAE": 0.0761412475258112,
+        "fixedCompositeMAE": 0.07602934166789055,
+        "allStaticCompositeMAE": 0.07694903947412968,
+        "allStaticCoverage": 0.8849053071766833,
+        "upperSkyOpacity": 0.000943533843383193
+      },
+      "candidate": {
+        "fixedColorMAE": 0.07187935709953308,
+        "fixedCompositeMAE": 0.0718751335516572,
+        "allStaticCompositeMAE": 0.07258803211152554,
+        "allStaticCoverage": 0.942021947319245,
+        "upperSkyOpacity": 0.0015036718541523442
+      }
+    },
+    "owner": {
+      "old-day": {
+        "fixedColorMAE": 0.10998326539993286,
+        "fixedCompositeMAE": 0.10995110869407654,
+        "allStaticCompositeMAE": 0.11229488253593445,
+        "allStaticCoverage": 0.8934451087427433,
+        "upperSkyOpacity": 0.0
+      },
+      "candidate": {
+        "fixedColorMAE": 0.12297855317592621,
+        "fixedCompositeMAE": 0.12235202640295029,
+        "allStaticCompositeMAE": 0.12439978122711182,
+        "allStaticCoverage": 0.9575426739450654,
+        "upperSkyOpacity": 0.0
+      }
+    }
+  },
+  "decision": "Candidate improves all 4 public browser holdouts by 16.6% aggregate in frozen architecture region; one private color-only holdout regresses 0.69%. Candidate not selected yet: white/gray shoreline artifacts and unobserved distant buildings remain. Additional training-only support constraint underway."
+}
