@@ -1,0 +1,32 @@
+{
+  "trainer": "Brush 0.3.0",
+  "device": "NVIDIA RTX 500 Ada",
+  "trainingResolution": 1024,
+  "completedSteps": 8000,
+  "elapsedTrainingSeconds": 600,
+  "wallSeconds": 691.703,
+  "exitCode": 0,
+  "exportedCheckpoints": 32,
+  "finalVertices": 650000,
+  "finalPlyBytes": 98801026,
+  "finalPlySha256": "40bf878bea312e06bf652d859f873b64e8edfce495e0ad4b319f6601408a6007",
+  "warmstart1536": {
+    "sourceStep": 8000,
+    "preflightStep": 8001,
+    "exportVertices": 656130,
+    "plySha256": "b210101aa13605127287b17c84074f10ce04f26e0134e3cf78492475ae5dc81e",
+    "exitCode": 0
+  },
+  "run1536": {
+    "startIter": 8000,
+    "totalStepLimit": 20000,
+    "maxSplats": 850000,
+    "timeLimitMinutes": 24,
+    "exportEvery": 500,
+    "initialRefinement": 705151,
+    "observedMemoryMiB": 2320,
+    "observedTemperatureC": 55,
+    "thermalCapC": 85
+  },
+  "limits": "Actual production training completed; full 8000-step independent visual evaluation pending. No whole-photo holdouts loaded by Brush."
+}
