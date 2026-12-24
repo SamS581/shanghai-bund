@@ -1,0 +1,594 @@
+{
+  "checkpoint": 204,
+  "nightInitial": {
+    "lighting": "night",
+    "step": 0,
+    "points": 846,
+    "views": [
+      {
+        "mae": 0.2660151422023773,
+        "psnr": 10.90433120727539,
+        "coverage": 0.3710552155971527,
+        "ssim": 0.38802361488342285,
+        "covered_mae": 0.1721438467502594,
+        "photoId": "1903298120346401"
+      },
+      {
+        "mae": 0.2744990885257721,
+        "psnr": 10.573653221130371,
+        "coverage": 0.30506113171577454,
+        "ssim": 0.38781458139419556,
+        "covered_mae": 0.15514527261257172,
+        "photoId": "760936403628655"
+      },
+      {
+        "mae": 0.28221872448921204,
+        "psnr": 10.258298873901367,
+        "coverage": 0.3766205906867981,
+        "ssim": 0.3817983865737915,
+        "covered_mae": 0.16688962280750275,
+        "photoId": "1176563167197898"
+      },
+      {
+        "mae": 0.27608174085617065,
+        "psnr": 10.444353103637695,
+        "coverage": 0.6243639588356018,
+        "ssim": 0.4105822443962097,
+        "covered_mae": 0.21392200887203217,
+        "photoId": "736334006150390"
+      },
+      {
+        "mae": 0.28479278087615967,
+        "psnr": 10.207427978515625,
+        "coverage": 0.30346474051475525,
+        "ssim": 0.3973041772842407,
+        "covered_mae": 0.16057293117046356,
+        "photoId": "1358733285735838"
+      },
+      {
+        "mae": 0.27349355816841125,
+        "psnr": 10.502677917480469,
+        "coverage": 0.503534734249115,
+        "ssim": 0.4037647843360901,
+        "covered_mae": 0.1940341293811798,
+        "photoId": "2292808814496485"
+      },
+      {
+        "mae": 0.29082539677619934,
+        "psnr": 10.094943046569824,
+        "coverage": 0.29638567566871643,
+        "ssim": 0.4274044632911682,
+        "covered_mae": 0.19230419397354126,
+        "photoId": "675334278790816"
+      }
+    ],
+    "aggregate": {
+      "mae": 0.2782752045563289,
+      "psnr": 10.426526478358678,
+      "ssim": 0.39952746459415983,
+      "coverage": 0.3972122924668448
+    },
+    "limits": "Actual wholly withheld perspectives from same local capture, provider world alignment not proven. Gray background not reconstructed, dynamic pixels excluded by masks."
+  },
+  "nightDense4500": {
+    "lighting": "night",
+    "step": 0,
+    "points": 216692,
+    "views": [
+      {
+        "mae": 0.2048007845878601,
+        "psnr": 12.375911712646484,
+        "coverage": 0.5221967697143555,
+        "ssim": 0.4463319182395935,
+        "covered_mae": 0.1075751855969429,
+        "photoId": "1903298120346401"
+      },
+      {
+        "mae": 0.18723469972610474,
+        "psnr": 13.017096519470215,
+        "coverage": 0.550527036190033,
+        "ssim": 0.47503751516342163,
+        "covered_mae": 0.09879481792449951,
+        "photoId": "760936403628655"
+      },
+      {
+        "mae": 0.1585349142551422,
+        "psnr": 14.165454864501953,
+        "coverage": 0.6561594009399414,
+        "ssim": 0.5203162431716919,
+        "covered_mae": 0.09188055992126465,
+        "photoId": "1176563167197898"
+      },
+      {
+        "mae": 0.1660633683204651,
+        "psnr": 13.914393424987793,
+        "coverage": 0.6267374157905579,
+        "ssim": 0.534389853477478,
+        "covered_mae": 0.09500154107809067,
+        "photoId": "736334006150390"
+      },
+      {
+        "mae": 0.18436628580093384,
+        "psnr": 13.116998672485352,
+        "coverage": 0.5630714297294617,
+        "ssim": 0.4899601936340332,
+        "covered_mae": 0.09858348220586777,
+        "photoId": "1358733285735838"
+      },
+      {
+        "mae": 0.1630878895521164,
+        "psnr": 13.845806121826172,
+        "coverage": 0.6694046258926392,
+        "ssim": 0.5385429263114929,
+        "covered_mae": 0.0938858687877655,
+        "photoId": "2292808814496485"
+      },
+      {
+        "mae": 0.1757786124944687,
+        "psnr": 13.34110164642334,
+        "coverage": 0.5715156197547913,
+        "ssim": 0.5520553588867188,
+        "covered_mae": 0.08974052220582962,
+        "photoId": "675334278790816"
+      }
+    ],
+    "aggregate": {
+      "mae": 0.17712379353387014,
+      "psnr": 13.396680423191615,
+      "ssim": 0.5080905726977757,
+      "coverage": 0.5942303282873971
+    },
+    "limits": "Actual wholly withheld perspectives from same local capture, provider world alignment not proven. Gray background not reconstructed, dynamic pixels excluded by masks."
+  },
+  "sharedFarColor": {
+    "day": {
+      "lighting": "day",
+      "pointCount": 269253,
+      "observedRecolored": 54681,
+      "inferredRecolored": 214572,
+      "trainViews": 19,
+      "views": [
+        {
+          "photoId": "1024866179636730",
+          "supportedPixels": 6138,
+          "observedSupportedPixels": 2137,
+          "duskBaselineMAE": 0.22479644417762756,
+          "relitMAE": 0.10860998928546906,
+          "duskBaselineMeasuredRegionMAE": 0.20454837381839752,
+          "observedRelitRegionMAE": 0.08042943477630615
+        },
+        {
+          "photoId": "1363901904894128",
+          "supportedPixels": 23895,
+          "observedSupportedPixels": 10540,
+          "duskBaselineMAE": 0.2191622406244278,
+          "relitMAE": 0.0938199833035469,
+          "duskBaselineMeasuredRegionMAE": 0.23033136129379272,
+          "observedRelitRegionMAE": 0.05029817298054695
+        },
+        {
+          "photoId": "1248772726769009",
+          "supportedPixels": 18422,
+          "observedSupportedPixels": 8309,
+          "duskBaselineMAE": 0.20864605903625488,
+          "relitMAE": 0.1024508848786354,
+          "duskBaselineMeasuredRegionMAE": 0.21052488684654236,
+          "observedRelitRegionMAE": 0.06064387783408165
+        },
+        {
+          "photoId": "1014061254034364",
+          "supportedPixels": 19505,
+          "observedSupportedPixels": 8315,
+          "duskBaselineMAE": 0.2499559372663498,
+          "relitMAE": 0.09214004129171371,
+          "duskBaselineMeasuredRegionMAE": 0.2652978301048279,
+          "observedRelitRegionMAE": 0.06371984630823135
+        },
+        {
+          "photoId": "1237911827902884",
+          "supportedPixels": 215,
+          "observedSupportedPixels": 0,
+          "duskBaselineMAE": 0.22962911427021027,
+          "relitMAE": 0.26455429196357727,
+          "duskBaselineMeasuredRegionMAE": null,
+          "observedRelitRegionMAE": null
+        }
+      ],
+      "aggregate": {
+        "duskBaselineMAE": 0.22643795907497405,
+        "relitMAE": 0.13231503814458848,
+        "duskBaselineMeasuredRegionMAE": 0.22767561301589012,
+        "observedRelitRegionMAE": 0.06377283297479153
+      },
+      "trainColorSupport": [
+        {
+          "photoId": "992751422965357",
+          "samples": 0
+        },
+        {
+          "photoId": "1230114052021873",
+          "samples": 336
+        },
+        {
+          "photoId": "1172774121316435",
+          "samples": 4270
+        },
+        {
+          "photoId": "1417055902634148",
+          "samples": 5375
+        },
+        {
+          "photoId": "3550527241743953",
+          "samples": 15288
+        },
+        {
+          "photoId": "1535237657390445",
+          "samples": 29964
+        },
+        {
+          "photoId": "1420655462271282",
+          "samples": 38353
+        },
+        {
+          "photoId": "3112173125618454",
+          "samples": 37586
+        },
+        {
+          "photoId": "1239128657817516",
+          "samples": 35876
+        },
+        {
+          "photoId": "1188831352453799",
+          "samples": 35830
+        },
+        {
+          "photoId": "9662046257172388",
+          "samples": 37114
+        },
+        {
+          "photoId": "1046842177306845",
+          "samples": 37281
+        },
+        {
+          "photoId": "612937061775648",
+          "samples": 37992
+        },
+        {
+          "photoId": "29267790256201064",
+          "samples": 30617
+        },
+        {
+          "photoId": "1874745073377906",
+          "samples": 9651
+        },
+        {
+          "photoId": "727481023045182",
+          "samples": 5475
+        },
+        {
+          "photoId": "1176973337497937",
+          "samples": 5641
+        },
+        {
+          "photoId": "459553720548463",
+          "samples": 134
+        },
+        {
+          "photoId": "4049960355331248",
+          "samples": 0
+        }
+      ],
+      "fallbackAffineRGB": [
+        [
+          0.07666721979460873,
+          0.004541468640819745,
+          -0.05213437448984001
+        ],
+        [
+          -0.10085796217114125,
+          -0.04254972746606209,
+          -0.06274703006228974
+        ],
+        [
+          0.04745274605649347,
+          0.06289099688787654,
+          0.13991255369306443
+        ],
+        [
+          0.4129956095581414,
+          0.43516136705684527,
+          0.4510471249032911
+        ]
+      ],
+      "limits": "Fixed dusk geometry; local day/night training capture colors sampled only when learned depth/visibility and >=2 cameras agree. Unsupported colors are a robust affine approximation, not measured. Static eligible masks plus learned opacity on wholly withheld views; entire skyline completeness and all-angle accuracy not guaranteed."
+    },
+    "night": {
+      "lighting": "night",
+      "pointCount": 269253,
+      "observedRecolored": 56458,
+      "inferredRecolored": 212795,
+      "trainViews": 30,
+      "views": [
+        {
+          "photoId": "1903298120346401",
+          "supportedPixels": 14729,
+          "observedSupportedPixels": 7863,
+          "duskBaselineMAE": 0.29077765345573425,
+          "relitMAE": 0.15247295796871185,
+          "duskBaselineMeasuredRegionMAE": 0.30424073338508606,
+          "observedRelitRegionMAE": 0.12828169763088226
+        },
+        {
+          "photoId": "760936403628655",
+          "supportedPixels": 15592,
+          "observedSupportedPixels": 7267,
+          "duskBaselineMAE": 0.27305862307548523,
+          "relitMAE": 0.1577833592891693,
+          "duskBaselineMeasuredRegionMAE": 0.27489233016967773,
+          "observedRelitRegionMAE": 0.1299339234828949
+        },
+        {
+          "photoId": "1176563167197898",
+          "supportedPixels": 19394,
+          "observedSupportedPixels": 8758,
+          "duskBaselineMAE": 0.26189637184143066,
+          "relitMAE": 0.14568547904491425,
+          "duskBaselineMeasuredRegionMAE": 0.26262688636779785,
+          "observedRelitRegionMAE": 0.10574238747358322
+        },
+        {
+          "photoId": "736334006150390",
+          "supportedPixels": 18292,
+          "observedSupportedPixels": 8306,
+          "duskBaselineMAE": 0.2644349932670593,
+          "relitMAE": 0.1384209841489792,
+          "duskBaselineMeasuredRegionMAE": 0.26598504185676575,
+          "observedRelitRegionMAE": 0.09209232032299042
+        },
+        {
+          "photoId": "1358733285735838",
+          "supportedPixels": 20318,
+          "observedSupportedPixels": 9078,
+          "duskBaselineMAE": 0.26144349575042725,
+          "relitMAE": 0.14410392940044403,
+          "duskBaselineMeasuredRegionMAE": 0.2635159194469452,
+          "observedRelitRegionMAE": 0.09976813942193985
+        },
+        {
+          "photoId": "2292808814496485",
+          "supportedPixels": 18859,
+          "observedSupportedPixels": 8657,
+          "duskBaselineMAE": 0.26582249999046326,
+          "relitMAE": 0.14270952343940735,
+          "duskBaselineMeasuredRegionMAE": 0.2667446732521057,
+          "observedRelitRegionMAE": 0.09925810247659683
+        },
+        {
+          "photoId": "675334278790816",
+          "supportedPixels": 18535,
+          "observedSupportedPixels": 8365,
+          "duskBaselineMAE": 0.2544841468334198,
+          "relitMAE": 0.14047737419605255,
+          "duskBaselineMeasuredRegionMAE": 0.26710033416748047,
+          "observedRelitRegionMAE": 0.10675982385873795
+        }
+      ],
+      "aggregate": {
+        "duskBaselineMAE": 0.26741682631628855,
+        "relitMAE": 0.14595051535538264,
+        "duskBaselineMeasuredRegionMAE": 0.27215798837797983,
+        "observedRelitRegionMAE": 0.10883377066680364
+      },
+      "trainColorSupport": [
+        {
+          "photoId": "1373530047717994",
+          "samples": 27465
+        },
+        {
+          "photoId": "1344490926876075",
+          "samples": 29950
+        },
+        {
+          "photoId": "1155924392814429",
+          "samples": 32840
+        },
+        {
+          "photoId": "756669994097247",
+          "samples": 29569
+        },
+        {
+          "photoId": "1389014702573605",
+          "samples": 26211
+        },
+        {
+          "photoId": "1120906800254200",
+          "samples": 31822
+        },
+        {
+          "photoId": "2858054007730599",
+          "samples": 34005
+        },
+        {
+          "photoId": "1899745107283180",
+          "samples": 34763
+        },
+        {
+          "photoId": "2163448950847415",
+          "samples": 35313
+        },
+        {
+          "photoId": "1331234101600820",
+          "samples": 39628
+        },
+        {
+          "photoId": "826295376998399",
+          "samples": 38453
+        },
+        {
+          "photoId": "1600965651085635",
+          "samples": 38823
+        },
+        {
+          "photoId": "1903893560512220",
+          "samples": 34574
+        },
+        {
+          "photoId": "1398408128656921",
+          "samples": 36210
+        },
+        {
+          "photoId": "1548026176123716",
+          "samples": 37171
+        },
+        {
+          "photoId": "1110417954343739",
+          "samples": 24118
+        },
+        {
+          "photoId": "779362301816473",
+          "samples": 36946
+        },
+        {
+          "photoId": "1349217826985637",
+          "samples": 38235
+        },
+        {
+          "photoId": "5148321878725786",
+          "samples": 39316
+        },
+        {
+          "photoId": "2271198936714512",
+          "samples": 38953
+        },
+        {
+          "photoId": "1348192946683507",
+          "samples": 34655
+        },
+        {
+          "photoId": "2010747576170890",
+          "samples": 33374
+        },
+        {
+          "photoId": "775162508892393",
+          "samples": 38479
+        },
+        {
+          "photoId": "824273117120437",
+          "samples": 33972
+        },
+        {
+          "photoId": "1460661411662192",
+          "samples": 36710
+        },
+        {
+          "photoId": "1283727263443448",
+          "samples": 35147
+        },
+        {
+          "photoId": "1570234890640665",
+          "samples": 36047
+        },
+        {
+          "photoId": "4121862021477847",
+          "samples": 29386
+        },
+        {
+          "photoId": "1148059940373520",
+          "samples": 24789
+        },
+        {
+          "photoId": "1172968080971222",
+          "samples": 22919
+        }
+      ],
+      "fallbackAffineRGB": [
+        [
+          0.17541884711752154,
+          0.049518038709392205,
+          -0.11858970880726905
+        ],
+        [
+          -0.31116277070687115,
+          -0.17267826074420212,
+          0.02034193353346664
+        ],
+        [
+          0.16000485090577055,
+          0.14540155782551334,
+          0.08774768948255252
+        ],
+        [
+          0.4989349162377648,
+          0.46773171329612634,
+          0.41780873268244517
+        ]
+      ],
+      "limits": "Fixed dusk geometry; local day/night training capture colors sampled only when learned depth/visibility and >=2 cameras agree. Unsupported colors are a robust affine approximation, not measured. Static eligible masks plus learned opacity on wholly withheld views; entire skyline completeness and all-angle accuracy not guaranteed."
+    }
+  },
+  "environment": {
+    "day": {
+      "skyFile": "day-sky.png",
+      "farFile": "shared-far-day.ply",
+      "nearTint": [
+        0.8028169070750895,
+        0.7985611581545082,
+        0.7941176556050777
+      ],
+      "groundTint": [
+        0.8028169070750895,
+        0.7985611581545082,
+        0.7941176556050777
+      ],
+      "waterTint": [
+        0.88,
+        0.92,
+        0.97
+      ],
+      "skyObservedUpperFraction": 0.108062744140625,
+      "pavementMedianRGB": [
+        0.4470588266849518,
+        0.43529412150382996,
+        0.42352941632270813
+      ],
+      "duskMedianRGB": [
+        0.5568627450980392,
+        0.5450980392156862,
+        0.5333333333333333
+      ],
+      "lightingStudy": "Approximate relight of fixed full-route geometry; localized source color measured, unobserved appearance inferred."
+    },
+    "night": {
+      "skyFile": "night-sky.png",
+      "farFile": "shared-far-night.ply",
+      "nearTint": [
+        0.3098591632196601,
+        0.27338130600589644,
+        0.18
+      ],
+      "groundTint": [
+        0.3098591632196601,
+        0.27338130600589644,
+        0.18
+      ],
+      "waterTint": [
+        0.32,
+        0.36,
+        0.42
+      ],
+      "skyObservedUpperFraction": 0.07337188720703125,
+      "pavementMedianRGB": [
+        0.1725490242242813,
+        0.14901961386203766,
+        0.0941176488995552
+      ],
+      "duskMedianRGB": [
+        0.5568627450980392,
+        0.5450980392156862,
+        0.5333333333333333
+      ],
+      "lightingStudy": "Approximate relight of fixed full-route geometry; localized source color measured, unobserved appearance inferred."
+    }
+  },
+  "status": "First night trained field retains visible distortion and incomplete near geometry; fixed shared skyline day/night transfer improves local heldout color, mostly inferred outside observed support. Full route approximate lighting UI pending actual GPU test."
+}
