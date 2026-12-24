@@ -1,0 +1,3 @@
+# Selected v0.348 cumulative update
+
+Fully sorted actual WebGL combined dusk, day and night walking views passed. All 4,958 navigation samples retained safe clearance, and 1,279 exact file hashes verified. The selected localized measured railing, dusk water directional mapping and support-gated lower facade patches each improved independent actual tests. New rail geometry applies to a measured 23.55 m portion; unobserved areas retain prior geometry. Day/night share the rail geometry but not the new dusk-only façade/reflection layers. Major photorealistic deficiencies remain, especially near-field detail and nighttime city appearance.

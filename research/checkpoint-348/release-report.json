@@ -1,0 +1,175 @@
+{
+  "version": "0.348",
+  "priorHashes": 1255,
+  "newHashes": 1279,
+  "priorCumulativeAssets": 72,
+  "newAssets": 24,
+  "archiveBytes": 5176780,
+  "archiveSHA256": "01c244a1fec2c90a355fae4b8832c79377ce874a3bb079c30218bf8cc22e1cdd",
+  "combinedActualNavigation": {
+    "count": 4958,
+    "minClearance": 0.7199999999999989,
+    "minWidth": 6.013684499906546,
+    "violations": 0
+  },
+  "rail": {
+    "views": [
+      {
+        "name": "rail-held-0",
+        "fixedPixels": 5670,
+        "baseline": {
+          "railMAE": 0.1826618713328953,
+          "wholeMAE": 0.0924493847017974
+        },
+        "initial": {
+          "railMAE": 0.20416756002812647,
+          "wholeMAE": 0.09033443116830066
+        },
+        "refined": {
+          "railMAE": 0.1795432905672557,
+          "wholeMAE": 0.08036231107026144
+        }
+      },
+      {
+        "name": "rail-held-1",
+        "fixedPixels": 5611,
+        "baseline": {
+          "railMAE": 0.18396893124266875,
+          "wholeMAE": 0.09789994383169934
+        },
+        "initial": {
+          "railMAE": 0.20285130864559928,
+          "wholeMAE": 0.09374694904003268
+        },
+        "refined": {
+          "railMAE": 0.18267502093809662,
+          "wholeMAE": 0.09381057240604575
+        }
+      },
+      {
+        "name": "rail-walk"
+      }
+    ],
+    "navigation": {
+      "count": 4958,
+      "minClearance": 0.7199999999999989,
+      "minWidth": 6.013684499906546,
+      "violations": 0
+    },
+    "fixtureStats": {
+      "lamps": 44,
+      "beamInstances": 1348,
+      "postInstances": 380,
+      "pierInstances": 45,
+      "measuredRailM": 25.550000000000892,
+      "measuredPiers": 2,
+      "detailedPosts": 25,
+      "detailedWireSpans": 24
+    },
+    "selection": "Dusk passes geometry and fixed rail image metrics, actual walking and clearance. Await alternate mode and combined smoke tests before selection."
+  },
+  "water": {
+    "views": [
+      {
+        "name": "water-2",
+        "fixedPixels": 6064,
+        "baselineMaskWhole": [
+          0.046127364754169044,
+          0.12448104160283906
+        ],
+        "candidateMaskWhole": [
+          0.03798933381620018,
+          0.12361262701695262
+        ]
+      },
+      {
+        "name": "water-13",
+        "fixedPixels": 5868,
+        "baselineMaskWhole": [
+          0.03725935727619837,
+          0.13729076510161356
+        ],
+        "candidateMaskWhole": [
+          0.03279424016823271,
+          0.13682542190053104
+        ]
+      },
+      {
+        "name": "water-25",
+        "fixedPixels": 5811,
+        "baselineMaskWhole": [
+          0.034435255201145445,
+          0.10096044602736927
+        ],
+        "candidateMaskWhole": [
+          0.03103827201734821,
+          0.1004864462060866
+        ]
+      }
+    ],
+    "meanMaskBaseline": 0.039273992410504284,
+    "meanMaskCandidate": 0.03394061533392703
+  },
+  "east": {
+    "views": [
+      {
+        "holdout": 5,
+        "maskPixels": 942,
+        "baselineMaskRegionWhole": [
+          0.07557692574552821,
+          0.07839244459112951,
+          0.11367374993617237
+        ],
+        "candidateMaskRegionWhole": [
+          0.07446678600668859,
+          0.07816677527002745,
+          0.1136577930325776
+        ]
+      },
+      {
+        "holdout": 15,
+        "maskPixels": 1264,
+        "baselineMaskRegionWhole": [
+          0.09175767353354844,
+          0.10977009012121736,
+          0.06332784415849674
+        ],
+        "candidateMaskRegionWhole": [
+          0.0898527343426822,
+          0.10932812185079613,
+          0.06329110338796977
+        ]
+      },
+      {
+        "holdout": 25,
+        "maskPixels": 1418,
+        "baselineMaskRegionWhole": [
+          0.07804788111765627,
+          0.11587276830645236,
+          0.07604567583869486
+        ],
+        "candidateMaskRegionWhole": [
+          0.07544087686790747,
+          0.1151187948154991,
+          0.07598926818448733
+        ]
+      }
+    ],
+    "meanBaseline": [
+      0.08179416013224432,
+      0.10134510100626641,
+      0.08434908997778799
+    ],
+    "meanCandidate": [
+      0.07992013240575942,
+      0.10087123064544089,
+      0.08431272153501157
+    ],
+    "relativeImprovement": [
+      0.022911510106039153,
+      0.004675809250969348,
+      0.0004311657990145318
+    ],
+    "limits": "Actual fully sorted WebGL renders at 256px, static selected region fixed before comparison. Small improvement; no geometry replacement mask applied, existing skyline remains."
+  }
+}
