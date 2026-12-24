@@ -1,0 +1,137 @@
+{
+  "source": "Verified near-layer ablation plus route/rail fitted geometry",
+  "rows": [
+    {
+      "id": "near-00",
+      "inputPoints": 269410,
+      "removed": 5897,
+      "baseKeepMask": "near-00-east-wide-mask.bin",
+      "baseKeptPoints": 263513,
+      "historicDuskMask": "near-00-historic-east-wide-mask.bin",
+      "historicDuskPoints": 232055,
+      "removedHistoric": 5897
+    },
+    {
+      "id": "near-01",
+      "inputPoints": 153281,
+      "removed": 328,
+      "baseKeepMask": "near-01-east-wide-mask.bin",
+      "baseKeptPoints": 152949,
+      "historicDuskMask": "near-01-historic-east-wide-mask.bin",
+      "historicDuskPoints": 135724,
+      "removedHistoric": 328
+    },
+    {
+      "id": "near-02",
+      "inputPoints": 23812,
+      "removed": 312,
+      "baseKeepMask": "near-02-east-wide-mask.bin",
+      "baseKeptPoints": 23497,
+      "historicDuskMask": "near-02-historic-east-wide-mask.bin",
+      "historicDuskPoints": 17212,
+      "removedHistoric": 312
+    },
+    {
+      "id": "near-03",
+      "inputPoints": 107079,
+      "removed": 1158,
+      "baseKeepMask": "near-03-east-wide-mask.bin",
+      "baseKeptPoints": 105921,
+      "historicDuskMask": "near-03-historic-east-wide-mask.bin",
+      "historicDuskPoints": 97154,
+      "removedHistoric": 1158
+    },
+    {
+      "id": "near-04",
+      "inputPoints": 75347,
+      "removed": 252,
+      "baseKeepMask": "near-04-east-wide-mask.bin",
+      "baseKeptPoints": 75095,
+      "historicDuskMask": "near-04-historic-east-wide-mask.bin",
+      "historicDuskPoints": 68360,
+      "removedHistoric": 252
+    },
+    {
+      "id": "near-05",
+      "inputPoints": 62320,
+      "removed": 83,
+      "baseKeepMask": "near-05-east-wide-mask.bin",
+      "baseKeptPoints": 62233,
+      "historicDuskMask": "near-05-historic-east-wide-mask.bin",
+      "historicDuskPoints": 57127,
+      "removedHistoric": 83
+    },
+    {
+      "id": "near-06",
+      "inputPoints": 38037,
+      "removed": 19,
+      "baseKeepMask": "near-06-east-wide-mask.bin",
+      "baseKeptPoints": 38018,
+      "historicDuskMask": "near-06-historic-east-wide-mask.bin",
+      "historicDuskPoints": 33287,
+      "removedHistoric": 19
+    },
+    {
+      "id": "near-07",
+      "inputPoints": 65511,
+      "removed": 47,
+      "baseKeepMask": "near-07-east-wide-mask.bin",
+      "baseKeptPoints": 65464,
+      "historicDuskMask": "near-07-historic-east-wide-mask.bin",
+      "historicDuskPoints": 61220,
+      "removedHistoric": 47
+    },
+    {
+      "id": "near-08",
+      "inputPoints": 237730,
+      "removed": 4477,
+      "baseKeepMask": "near-08-east-wide-mask.bin",
+      "baseKeptPoints": 233253,
+      "historicDuskMask": "near-08-historic-east-wide-mask.bin",
+      "historicDuskPoints": 218866,
+      "removedHistoric": 4477
+    },
+    {
+      "id": "near-09",
+      "inputPoints": 127340,
+      "removed": 73,
+      "baseKeepMask": "near-09-east-wide-mask.bin",
+      "baseKeptPoints": 127263,
+      "historicDuskMask": "near-09-historic-east-wide-mask.bin",
+      "historicDuskPoints": 102943,
+      "removedHistoric": 73
+    },
+    {
+      "id": "near-10",
+      "inputPoints": 115491,
+      "removed": 2818,
+      "baseKeepMask": "near-10-east-wide-mask.bin",
+      "baseKeptPoints": 111459,
+      "historicDuskMask": "near-10-historic-east-wide-mask.bin",
+      "historicDuskPoints": 72699,
+      "removedHistoric": 2818
+    },
+    {
+      "id": "near-11",
+      "inputPoints": 80872,
+      "removed": 6903,
+      "baseKeepMask": "near-11-east-wide-mask.bin",
+      "baseKeptPoints": 68053,
+      "historicDuskMask": "near-11-historic-east-wide-mask.bin",
+      "historicDuskPoints": 58511,
+      "removedHistoric": 6903
+    },
+    {
+      "id": "near-12",
+      "inputPoints": 230214,
+      "removed": 702,
+      "baseKeepMask": "near-12-east-wide-mask.bin",
+      "baseKeptPoints": 229457,
+      "historicDuskMask": "near-12-historic-east-wide-mask.bin",
+      "historicDuskPoints": 183201,
+      "removedHistoric": 702
+    }
+  ],
+  "totalRemoved": 23069,
+  "limits": "Removed near splats in open river-side strip; actual photogrammetric points may be discarded, with independently fitted geometry retained and optional simulated crowd. Not a semantic classification claim."
+}
