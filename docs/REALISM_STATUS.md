@@ -1009,3 +1009,15 @@ errors. The 81 m learned field remains optional and is applied only
 inside its original trained interval; the new south block is untrained
 stereo, approximate physical geometry and explicitly inferred appearance
 fallback. The 490 m mapped walk remains playable separately.
+
+### Checkpoint 123 — actual menu and resumable training checkpoint
+The actual mapped scene menu opened the trained 81 m route; learned
+foreground, learned-only, north-end and measured-only controls passed.
+The actual extension button opened the 127 m route, with 37 training
+IDs and no browser errors or external network requests. The private
+prepared-data checkpoint was independently restored: 46 calibrated
+panoramas and 1,433,844 directly supported depth samples; all validity
+masks and agreement counts identical, maximum float32 depth repacking
+error below 0.061 mm. No holdout depth included. The next session can
+resume true reconstruction without re-downloading or segmenting these
+images. This does not meet the final lifelike target yet.
