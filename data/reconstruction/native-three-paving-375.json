@@ -1,0 +1,43 @@
+{
+  "sourceMetrics": [
+    {
+      "segment": "A",
+      "observedAreaM2": 64.6876,
+      "trainViews": 8,
+      "priorMAE": 0.057943250983953476,
+      "consensusMAE": 0.044551629573106766,
+      "priorGradientMAE": 0.09435353256221678,
+      "consensusGradientMAE": 0.10545156536034395,
+      "candidate": true,
+      "fixedPixels192": 3359
+    },
+    {
+      "segment": "B",
+      "observedAreaM2": 94.37219999999999,
+      "trainViews": 9,
+      "priorMAE": 0.04786263778805733,
+      "consensusMAE": 0.04160887748003006,
+      "priorGradientMAE": 0.09590532741219696,
+      "consensusGradientMAE": 0.1107084303836775,
+      "candidate": true,
+      "fixedPixels192": 10288
+    },
+    {
+      "segment": "F",
+      "observedAreaM2": 136.78050000000002,
+      "trainViews": 9,
+      "priorMAE": 0.048299070447683334,
+      "consensusMAE": 0.039379093796014786,
+      "priorGradientMAE": 0.07683107835157556,
+      "consensusGradientMAE": 0.08940795550609665,
+      "candidate": true,
+      "fixedPixels192": 10249
+    }
+  ],
+  "selectedCandidateTiles": [
+    "tile-06",
+    "tile-07",
+    "tile-12"
+  ],
+  "limits": "CPU holdout color improvement, gradient MAE can worsen; actual same-view browser test required, no selection on CPU alone."
+}

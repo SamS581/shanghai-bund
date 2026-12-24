@@ -1,0 +1,36 @@
+{
+  "views": [
+    {
+      "holdoutOrdinal": 0,
+      "fixedPixels": 132978,
+      "oldConsensusSharp": [
+        {
+          "MAE": 0.057943250983953476,
+          "gradientMAE": 0.09435353256221678,
+          "gradientRMS": 0.021572357653760924
+        },
+        {
+          "MAE": 0.044551629573106766,
+          "gradientMAE": 0.10545156536034395,
+          "gradientRMS": 0.08049248018016987
+        },
+        {
+          "MAE": 0.04586361348628998,
+          "gradientMAE": 0.11058840897624135,
+          "gradientRMS": 0.09183232912156315
+        }
+      ]
+    }
+  ],
+  "meanMAE": [
+    0.057943250983953476,
+    0.044551629573106766,
+    0.04586361348628998
+  ],
+  "meanGradientMAE": [
+    0.09435353256221678,
+    0.10545156536034395,
+    0.11058840897624135
+  ],
+  "limits": "Same fixed observed pixels, one fully withheld photograph, CPU projection on fitted terrain. Higher-frequency appearance must not be called better if independent error worsens."
+}
