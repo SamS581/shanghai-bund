@@ -1,0 +1,42 @@
+{
+  "farBankCandidate": {
+    "removedDusk": 1579,
+    "removedDay": 1579,
+    "removedNight": 6981,
+    "pairedRenders": 14,
+    "errors": [],
+    "network": [],
+    "walkingDistanceM": 0.9174,
+    "meanAbsolutePixelDifference8bit": [
+      0.0425,
+      0.0893,
+      0.244,
+      0.1442,
+      0.2559,
+      0.0514,
+      0.2047
+    ],
+    "decision": "Not promoted: changes too small to solve visible detached geometry."
+  },
+  "westDiagnostic": {
+    "renderCount": 3,
+    "stations": [
+      15,
+      70,
+      125
+    ],
+    "errors": [],
+    "network": [],
+    "finding": "Apparent sky through missing near-field west border. Existing facade detail recognizable, but foliage splat artifacts and disconnected foreground break realism. Prioritize coherent photographed border and facade geometry."
+  },
+  "nativeTile06": {
+    "resolution": 1536,
+    "completedSteps": 5000,
+    "elapsedS": 660.36,
+    "peakMemoryMiB": 2091,
+    "maxTemperatureC": 61,
+    "rawPlyBytes": 68401026,
+    "sha256": "ae2a261c6c931fdcdd98e41c36587edb3c040ffbfa4fa732c75c4255bdc362a7",
+    "decision": "Independent evaluation pending."
+  }
+}
