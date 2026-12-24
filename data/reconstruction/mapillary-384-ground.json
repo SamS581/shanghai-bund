@@ -1,0 +1,79 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; two mutually supported observed pavement atlases",
+  "planeYXZ": [
+    0.007828349912357691,
+    0.002682264984843633,
+    -1.6207165983688085
+  ],
+  "southPlaneYXZ": [
+    0.009686835122942283,
+    -0.0005830204619066444,
+    -2.0639074995612656
+  ],
+  "blendZ": [
+    -105.0,
+    -95.0
+  ],
+  "boundsXZ": [
+    -12.0,
+    -208.0,
+    57.08,
+    188.11
+  ],
+  "texelM": 0.055,
+  "dimensions": [
+    1256,
+    7202
+  ],
+  "observedAreaM2": 7582.697925000001,
+  "northObservedResampledM2": 1512.0765,
+  "southObservedResampledM2": 6174.0492,
+  "sharedObservedAreaM2": 103.42777500000001,
+  "limits": "Prepend fitted northern band; transition to existing 286 m plane network without modifying prior southern transitions. Unsupported area transparent; absolute height not surveyed.",
+  "planeBands": [
+    {
+      "planeYXZ": [
+        0.009686835122942283,
+        -0.0005830204619066444,
+        -2.0639074995612656
+      ],
+      "blendZ": [
+        -105.0,
+        -95.0
+      ]
+    },
+    {
+      "planeYXZ": [
+        0.006226030122210201,
+        0.0004476168763919506,
+        -2.0525242879737955
+      ],
+      "blendZ": [
+        -34,
+        -24
+      ]
+    },
+    {
+      "planeYXZ": [
+        0.0015184454387609536,
+        0.0015050496993060708,
+        -2.0050266142543824
+      ],
+      "blendZ": [
+        13.0,
+        23.0
+      ]
+    },
+    {
+      "planeYXZ": [
+        0.0042977233571941005,
+        -0.002808287046517766,
+        -1.651930418029952
+      ],
+      "blendZ": [
+        94.0,
+        103.0
+      ]
+    }
+  ]
+}

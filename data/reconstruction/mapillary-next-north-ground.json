@@ -1,0 +1,250 @@
+{
+  "source": "Mapillary / andreymaznyak, CC BY-SA 4.0",
+  "planeYXZ": [
+    0.007828349912357691,
+    0.002682264984843633,
+    -1.6207165983688085
+  ],
+  "boundsXZ": [
+    -12.0,
+    -208.0,
+    22.049999999999997,
+    -88.0
+  ],
+  "texelM": 0.075,
+  "dimensions": [
+    454,
+    1600
+  ],
+  "initialHeightM": -2.05,
+  "fit": {
+    "points": 187,
+    "trainingPoints": 150,
+    "matchedFeatureHoldout": 37,
+    "heldoutMedianResidualM": 0.07331003308095552,
+    "heldoutP90ResidualM": 0.15990036371804386,
+    "pairs": [
+      {
+        "pair": [
+          "1686856889515606",
+          "4524281761153611"
+        ],
+        "accepted": 9
+      },
+      {
+        "pair": [
+          "1686856889515606",
+          "1944946243157100"
+        ],
+        "accepted": 3
+      },
+      {
+        "pair": [
+          "4524281761153611",
+          "1944946243157100"
+        ],
+        "accepted": 11
+      },
+      {
+        "pair": [
+          "1944946243157100",
+          "2317538629920218"
+        ],
+        "accepted": 8
+      },
+      {
+        "pair": [
+          "2317538629920218",
+          "1510475224303319"
+        ],
+        "accepted": 10
+      },
+      {
+        "pair": [
+          "1510475224303319",
+          "1672571784341876"
+        ],
+        "accepted": 8
+      },
+      {
+        "pair": [
+          "1672571784341876",
+          "2046949106709782"
+        ],
+        "accepted": 10
+      },
+      {
+        "pair": [
+          "2046949106709782",
+          "3288057124722977"
+        ],
+        "accepted": 19
+      },
+      {
+        "pair": [
+          "3288057124722977",
+          "1862847824715877"
+        ],
+        "accepted": 11
+      },
+      {
+        "pair": [
+          "1862847824715877",
+          "1481212556789424"
+        ],
+        "accepted": 9
+      },
+      {
+        "pair": [
+          "1481212556789424",
+          "2253304852258576"
+        ],
+        "accepted": 7
+      },
+      {
+        "pair": [
+          "2253304852258576",
+          "1419897386630702"
+        ],
+        "accepted": 12
+      },
+      {
+        "pair": [
+          "2253304852258576",
+          "1968760364501132"
+        ],
+        "accepted": 2
+      },
+      {
+        "pair": [
+          "1419897386630702",
+          "1968760364501132"
+        ],
+        "accepted": 3
+      },
+      {
+        "pair": [
+          "1182266054141887",
+          "1749432750086085"
+        ],
+        "accepted": 3
+      },
+      {
+        "pair": [
+          "29403800289283898",
+          "2173829040165624"
+        ],
+        "accepted": 3
+      },
+      {
+        "pair": [
+          "29403800289283898",
+          "1624437249706818"
+        ],
+        "accepted": 4
+      },
+      {
+        "pair": [
+          "2173829040165624",
+          "1624437249706818"
+        ],
+        "accepted": 4
+      },
+      {
+        "pair": [
+          "1196980126320401",
+          "1020276857183129"
+        ],
+        "accepted": 4
+      },
+      {
+        "pair": [
+          "1085152791206500",
+          "2622902454852002"
+        ],
+        "accepted": 4
+      },
+      {
+        "pair": [
+          "1895260988325745",
+          "1188961790349966"
+        ],
+        "accepted": 19
+      },
+      {
+        "pair": [
+          "1188961790349966",
+          "1165200766482411"
+        ],
+        "accepted": 4
+      },
+      {
+        "pair": [
+          "1165200766482411",
+          "1169137942234752"
+        ],
+        "accepted": 8
+      },
+      {
+        "pair": [
+          "1496859782510801",
+          "1563523262274270"
+        ],
+        "accepted": 12
+      }
+    ]
+  },
+  "observedAreaM2": 1512.0956249999997,
+  "threeSourceAreaM2": 1152.64125,
+  "heldoutGroundAppearance": [
+    {
+      "id": "1784066359317934",
+      "groundEvalPixels": 561527,
+      "candidateSupportedPixels": 265409,
+      "commonPixels": 233483,
+      "candidateMedianAbsRGB": 0.04575163498520851,
+      "nearestPlaneMedianAbsRGB": 0.062745101749897
+    },
+    {
+      "id": "1019422607875359",
+      "groundEvalPixels": 704066,
+      "candidateSupportedPixels": 679428,
+      "commonPixels": 617172,
+      "candidateMedianAbsRGB": 0.033986929804086685,
+      "nearestPlaneMedianAbsRGB": 0.04444444179534912
+    },
+    {
+      "id": "1196814119565135",
+      "groundEvalPixels": 699172,
+      "candidateSupportedPixels": 682458,
+      "commonPixels": 628489,
+      "candidateMedianAbsRGB": 0.033986929804086685,
+      "nearestPlaneMedianAbsRGB": 0.048366010189056396
+    },
+    {
+      "id": "1515658460441551",
+      "groundEvalPixels": 688134,
+      "candidateSupportedPixels": 661546,
+      "commonPixels": 595425,
+      "candidateMedianAbsRGB": 0.05359477177262306,
+      "nearestPlaneMedianAbsRGB": 0.05098039284348488
+    },
+    {
+      "id": "2507512109657329",
+      "groundEvalPixels": 551846,
+      "candidateSupportedPixels": 478450,
+      "commonPixels": 441062,
+      "candidateMedianAbsRGB": 0.041830066591501236,
+      "nearestPlaneMedianAbsRGB": 0.0470588244497776
+    },
+    {
+      "id": "29712271535075107",
+      "groundEvalPixels": 640514,
+      "candidateSupportedPixels": 593727,
+      "commonPixels": 508980,
+      "candidateMedianAbsRGB": 0.05098039284348488,
+      "nearestPlaneMedianAbsRGB": 0.040522873401641846
+    }
+  ],
+  "limits": "Common plane is fitted from matching ground features; absolute height not surveyed. Texture requires agreement in at least two training views, holes remain transparent. Appearance scores at whole withheld cameras; shared provider pose prior."
+}
