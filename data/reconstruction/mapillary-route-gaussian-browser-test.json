@@ -1,0 +1,173 @@
+{
+  "foregroundGaussians": 155116,
+  "heldout": 9,
+  "routeComparisons": 8,
+  "records": [
+    {
+      "id": "1453959873564265-west",
+      "file": "test-results/route-gaussian/held-1453959873564265-west-optimized.png"
+    },
+    {
+      "id": "1875548183573593-west",
+      "file": "test-results/route-gaussian/held-1875548183573593-west-optimized.png"
+    },
+    {
+      "id": "1777575847706792-west",
+      "file": "test-results/route-gaussian/held-1777575847706792-west-optimized.png"
+    },
+    {
+      "id": "2904491363256981-west",
+      "file": "test-results/route-gaussian/held-2904491363256981-west-optimized.png"
+    },
+    {
+      "id": "2904491363256981-north",
+      "file": "test-results/route-gaussian/held-2904491363256981-north-optimized.png"
+    },
+    {
+      "id": "1354079706773316-west",
+      "file": "test-results/route-gaussian/held-1354079706773316-west-optimized.png"
+    },
+    {
+      "id": "1354079706773316-north",
+      "file": "test-results/route-gaussian/held-1354079706773316-north-optimized.png"
+    },
+    {
+      "id": "1784066359317934-west",
+      "file": "test-results/route-gaussian/held-1784066359317934-west-optimized.png"
+    },
+    {
+      "id": "1784066359317934-north",
+      "file": "test-results/route-gaussian/held-1784066359317934-north-optimized.png"
+    },
+    {
+      "i": 3,
+      "on": false,
+      "file": "test-results/route-gaussian/route-3-fallback.png"
+    },
+    {
+      "i": 3,
+      "on": true,
+      "file": "test-results/route-gaussian/route-3-trained.png"
+    },
+    {
+      "i": 12,
+      "on": false,
+      "file": "test-results/route-gaussian/route-12-fallback.png"
+    },
+    {
+      "i": 12,
+      "on": true,
+      "file": "test-results/route-gaussian/route-12-trained.png"
+    },
+    {
+      "i": 20,
+      "on": false,
+      "file": "test-results/route-gaussian/route-20-fallback.png"
+    },
+    {
+      "i": 20,
+      "on": true,
+      "file": "test-results/route-gaussian/route-20-trained.png"
+    },
+    {
+      "i": 22,
+      "on": false,
+      "file": "test-results/route-gaussian/route-22-fallback.png"
+    },
+    {
+      "i": 22,
+      "on": true,
+      "file": "test-results/route-gaussian/route-22-trained.png"
+    }
+  ],
+  "stats": {
+    "resident": 6,
+    "limit": 6,
+    "maxResident": 6,
+    "loadCount": 13,
+    "evictions": 7,
+    "pending": 0,
+    "trainIds": [
+      "2295010288081784",
+      "1697557095096989",
+      "1864484418230663",
+      "1722904476022279",
+      "1465867939032468",
+      "3338907653165090",
+      "1884260326083547",
+      "4139087819565093",
+      "1165506732644108",
+      "1867284851090037",
+      "2344813279635492",
+      "4315354802089524",
+      "2176669849644964",
+      "1748400520237770",
+      "1145813858257643",
+      "1461039222782797",
+      "2204035123517240",
+      "1827895378428657",
+      "1472970005045349",
+      "3110255709313004",
+      "1109707495462368",
+      "1686856889515606",
+      "4524281761153611"
+    ],
+    "cachedIds": [
+      "1748400520237770",
+      "4315354802089524",
+      "3110255709313004",
+      "4524281761153611",
+      "1686856889515606",
+      "1109707495462368"
+    ],
+    "triangles": [
+      11723,
+      11878,
+      20309,
+      15835,
+      18063,
+      19522
+    ],
+    "error": null
+  },
+  "errors": [],
+  "externalRequests": [],
+  "rendererParity": [
+    {
+      "file": "held-1354079706773316-north-optimized.png",
+      "RGBMAE": 0.004977942444384098
+    },
+    {
+      "file": "held-1354079706773316-west-optimized.png",
+      "RGBMAE": 0.005629098974168301
+    },
+    {
+      "file": "held-1453959873564265-west-optimized.png",
+      "RGBMAE": 0.005091041326522827
+    },
+    {
+      "file": "held-1777575847706792-west-optimized.png",
+      "RGBMAE": 0.005578985437750816
+    },
+    {
+      "file": "held-1784066359317934-north-optimized.png",
+      "RGBMAE": 0.0048146857880055904
+    },
+    {
+      "file": "held-1784066359317934-west-optimized.png",
+      "RGBMAE": 0.006055289879441261
+    },
+    {
+      "file": "held-1875548183573593-west-optimized.png",
+      "RGBMAE": 0.005369311664253473
+    },
+    {
+      "file": "held-2904491363256981-north-optimized.png",
+      "RGBMAE": 0.004656623583287001
+    },
+    {
+      "file": "held-2904491363256981-west-optimized.png",
+      "RGBMAE": 0.005561742931604385
+    }
+  ]
+}

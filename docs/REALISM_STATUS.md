@@ -983,3 +983,15 @@ All nine combined whole-photo holdouts remain excluded. These are
 per-camera samples (not unique vertices, not ground-truth survey).
 Pack only observed depth into the streamed source blocks; dynamic
 subjects, sky, unsupported holes and common ground are handled apart.
+
+### Checkpoint 121 — trained 81 m foreground running offline in WebGL
+Pack the actual 155,116 Gaussian field losslessly, render it in the
+connected walk and optionally inspect the learned coverage alone.
+Nine withheld WebGL renders match the training renderer with maximum
+mean absolute RGB disagreement 0.00606 on [0,1]. Eight translated
+walking-height integrated comparison renders, six-node cache and
+offline request checks passed. Use the same selected visible depth for
+occlusion; keep the separate far skyline field, clipping duplicate far
+points from the near field only when compositing. Learned foreground
+is optional because halo, blur, missing lower architecture and
+floating fragments remain; photographic mesh detail can be sharper.
