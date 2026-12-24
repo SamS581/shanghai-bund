@@ -1,0 +1,40 @@
+{
+  "version": "0.354",
+  "priorHashes": 1279,
+  "newHashes": 1280,
+  "newAssets": 1,
+  "archiveBytes": 8934534,
+  "archiveSHA256": "b5bb4640c243d04003dd50b4cb7a808f717924c5b30cfee6b6f065b5b1146f5c",
+  "duskPavingQA": {
+    "views": [
+      {
+        "name": "rail-held-0",
+        "fixedPixels": 28867,
+        "baseline": {
+          "pavingMAE": 0.048452232245654,
+          "wholeMAE": 0.07932077205882353
+        },
+        "candidate": {
+          "pavingMAE": 0.043858978216752914,
+          "wholeMAE": 0.0776098983864379
+        }
+      },
+      {
+        "name": "rail-held-1",
+        "fixedPixels": 21771,
+        "baseline": {
+          "pavingMAE": 0.04082675190327841,
+          "wholeMAE": 0.09262674887663398
+        },
+        "candidate": {
+          "pavingMAE": 0.0301651504384768,
+          "wholeMAE": 0.09006104473039216
+        }
+      }
+    ],
+    "meanBaselinePavingMAE": 0.04463949207446621,
+    "meanCandidatePavingMAE": 0.037012064327614856,
+    "limits": "Matched fully sorted actual views at 320px; ground-only mask predetermined from independent static true observations and both texture alpha supports. Visually sharper surface, some grout seams blurred. Dusk candidate only; alternate-mode parity pending."
+  },
+  "byteIdenticalDayNight": true
+}
