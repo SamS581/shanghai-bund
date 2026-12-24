@@ -1,0 +1,23 @@
+{
+  "eligiblePixels": 232908,
+  "earlierObservedPixels": 45769,
+  "publicExtensionPixels": 108638,
+  "combinedCoverage": 0.6629527538770673,
+  "results": [
+    {
+      "source": "Shanghai_skyline_at_night.jpg",
+      "credits": "see public source manifest",
+      "pixelsAcceptedThisPass": 76254,
+      "calibrationMedianPx1200": 3.337009890309914,
+      "leaveOneLandmarkOutMedianPx1200": 10.233667311417815
+    },
+    {
+      "source": "Pudong_skyline_at_night_from_Huangpu_River_20260417_(2).jpg",
+      "credits": "see public source manifest",
+      "pixelsAcceptedThisPass": 37029,
+      "calibrationMedianPx1200": 2.7588826701429605,
+      "leaveOneLandmarkOutMedianPx1200": 7.789415018825181
+    }
+  ],
+  "limits": "New public poses approximate; geometric self-occlusion and actual source lit-city mask; no quantitative heldout image validation. Combined texture includes previous private photo derivatives; keep file private."
+}
