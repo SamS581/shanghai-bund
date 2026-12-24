@@ -1,0 +1,675 @@
+{
+  "cpu": {
+    "views": [
+      {
+        "case": "1515658460441551-240",
+        "eligible": 68458,
+        "beforeMAE": 0.11658351838440673,
+        "afterMAE": 0.11658351838440673,
+        "changedPixels": 0
+      },
+      {
+        "case": "1515658460441551-translated",
+        "changedPixels": 436
+      },
+      {
+        "case": "2507512109657329-240",
+        "eligible": 99316,
+        "beforeMAE": 0.08272534439210837,
+        "afterMAE": 0.08288968410502512,
+        "changedPixels": 38564
+      },
+      {
+        "case": "29712271535075107-240",
+        "eligible": 91028,
+        "beforeMAE": 0.09071912396974564,
+        "afterMAE": 0.09105364699482961,
+        "changedPixels": 50650
+      },
+      {
+        "case": "29712271535075107-translated",
+        "changedPixels": 41988
+      }
+    ],
+    "aggregate": {
+      "beforeMAE": 0.09667599558208691,
+      "afterMAE": 0.09684228316142048,
+      "improvedViews": 0,
+      "testedViews": 3
+    },
+    "baselineQA": {
+      "results": [
+        {
+          "case": "1515658460441551-240",
+          "position": [
+            -52.66752902953456,
+            -0.08039093251937501,
+            -385.69115766780294
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        },
+        {
+          "case": "2507512109657329-240",
+          "position": [
+            -52.811935978705804,
+            -0.225910427529751,
+            -405.71395402800965
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        },
+        {
+          "case": "29712271535075107-240",
+          "position": [
+            -52.50865527457459,
+            -0.15799868341201417,
+            -421.43352779337215
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        },
+        {
+          "case": "1515658460441551-translated",
+          "position": [
+            -51.767529029534565,
+            -2.3324932346044918,
+            -385.69115766780294
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        },
+        {
+          "case": "29712271535075107-translated",
+          "position": [
+            -51.608655274574595,
+            -2.42712002312191,
+            -421.43352779337215
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        }
+      ],
+      "errors": [],
+      "network": []
+    },
+    "candidateQA": {
+      "results": [
+        {
+          "case": "1515658460441551-240",
+          "position": [
+            -52.66752902953456,
+            -0.08039093251937501,
+            -385.69115766780294
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        },
+        {
+          "case": "2507512109657329-240",
+          "position": [
+            -52.811935978705804,
+            -0.225910427529751,
+            -405.71395402800965
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        },
+        {
+          "case": "29712271535075107-240",
+          "position": [
+            -52.50865527457459,
+            -0.15799868341201417,
+            -421.43352779337215
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        },
+        {
+          "case": "1515658460441551-translated",
+          "position": [
+            -51.767529029534565,
+            -2.3324932346044918,
+            -385.69115766780294
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        },
+        {
+          "case": "29712271535075107-translated",
+          "position": [
+            -51.608655274574595,
+            -2.42712002312191,
+            -421.43352779337215
+          ],
+          "tiles": {
+            "ids": [
+              "near-00-historic",
+              "near-01-historic",
+              "near-02-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1227896,
+            "pending": 0
+          }
+        }
+      ],
+      "errors": [],
+      "network": []
+    }
+  },
+  "day": {
+    "views": [
+      {
+        "case": "public-1014061254034364",
+        "maxAbsDiff": 0.2549019753932953,
+        "changedPixels": 43857,
+        "eligible": 56519,
+        "beforeMAE": 0.0862603411078453,
+        "afterMAE": 0.059897150844335556
+      },
+      {
+        "case": "public-1024866179636730-walk-eye",
+        "maxAbsDiff": 0.18039217591285706,
+        "changedPixels": 7070
+      },
+      {
+        "case": "public-1024866179636730",
+        "maxAbsDiff": 0.18039217591285706,
+        "changedPixels": 3484,
+        "eligible": 3343,
+        "beforeMAE": 0.1300460249185562,
+        "afterMAE": 0.1188737228512764
+      },
+      {
+        "case": "public-1248772726769009-dusk",
+        "maxAbsDiff": 0.0,
+        "changedPixels": 0,
+        "byteIdentical": true
+      },
+      {
+        "case": "public-1248772726769009-night",
+        "maxAbsDiff": 0.0,
+        "changedPixels": 0,
+        "byteIdentical": true
+      },
+      {
+        "case": "public-1248772726769009",
+        "maxAbsDiff": 0.22352942824363708,
+        "changedPixels": 7916,
+        "eligible": 9997,
+        "beforeMAE": 0.09246422350406647,
+        "afterMAE": 0.06494877487421036
+      },
+      {
+        "case": "public-1363901904894128-walk-eye",
+        "maxAbsDiff": 0.23137256503105164,
+        "changedPixels": 21547
+      },
+      {
+        "case": "public-1363901904894128",
+        "maxAbsDiff": 0.22745099663734436,
+        "changedPixels": 10511,
+        "eligible": 11964,
+        "beforeMAE": 0.10105197876691818,
+        "afterMAE": 0.08220446854829788
+      }
+    ],
+    "aggregate": {
+      "beforeMAE": 0.10245564207434654,
+      "afterMAE": 0.08148102927953005,
+      "improvedViews": 4,
+      "testedViews": 4
+    },
+    "baselineQA": {
+      "results": [
+        {
+          "case": "public-1024866179636730",
+          "position": [
+            -40.48367887103745,
+            -2.073623210784331,
+            -107.11119266447706
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1363901904894128",
+          "position": [
+            -40.39198106650545,
+            -2.0749949070017832,
+            -107.1868089350105
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1248772726769009",
+          "position": [
+            -39.76258292400652,
+            -2.0716106993848102,
+            -104.555560399836
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1014061254034364",
+          "position": [
+            -35.610726081395924,
+            -2.120953190070905,
+            -106.99635690842537
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1024866179636730-walk-eye",
+          "position": [
+            -37.893314868141594,
+            -2.2345478918804638,
+            -107.11119266447706
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1363901904894128-walk-eye",
+          "position": [
+            -37.90939357934081,
+            -2.2344046415400927,
+            -107.1868089350105
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1248772726769009-dusk",
+          "position": [
+            -39.76258292400652,
+            -2.0716106993848102,
+            -104.555560399836
+          ],
+          "tiles": {
+            "ids": [
+              "near-07-historic",
+              "near-08-historic",
+              "near-09-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1220168,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1248772726769009-night",
+          "position": [
+            -39.76258292400652,
+            -2.0716106993848102,
+            -104.555560399836
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-night",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-night"
+            ],
+            "near": 3,
+            "points": 1414555,
+            "pending": 0
+          }
+        }
+      ],
+      "errors": [],
+      "network": []
+    },
+    "candidateQA": {
+      "results": [
+        {
+          "case": "public-1024866179636730",
+          "position": [
+            -40.48367887103745,
+            -2.073623210784331,
+            -107.11119266447706
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1363901904894128",
+          "position": [
+            -40.39198106650545,
+            -2.0749949070017832,
+            -107.1868089350105
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1248772726769009",
+          "position": [
+            -39.76258292400652,
+            -2.0716106993848102,
+            -104.555560399836
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1014061254034364",
+          "position": [
+            -35.610726081395924,
+            -2.120953190070905,
+            -106.99635690842537
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1024866179636730-walk-eye",
+          "position": [
+            -37.893314868141594,
+            -2.2345478918804638,
+            -107.11119266447706
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1363901904894128-walk-eye",
+          "position": [
+            -37.90939357934081,
+            -2.2344046415400927,
+            -107.1868089350105
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-day",
+              "shared-longitudinal-bank-day",
+              "shared-longitudinal-day"
+            ],
+            "near": 3,
+            "points": 1281244,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1248772726769009-dusk",
+          "position": [
+            -39.76258292400652,
+            -2.0716106993848102,
+            -104.555560399836
+          ],
+          "tiles": {
+            "ids": [
+              "near-07-historic",
+              "near-08-historic",
+              "near-09-historic",
+              "shared-far",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-dusk"
+            ],
+            "near": 3,
+            "points": 1220168,
+            "pending": 0
+          }
+        },
+        {
+          "case": "public-1248772726769009-night",
+          "position": [
+            -39.76258292400652,
+            -2.0716106993848102,
+            -104.555560399836
+          ],
+          "tiles": {
+            "ids": [
+              "near-07",
+              "near-08",
+              "near-09",
+              "shared-far-night",
+              "shared-longitudinal-bank",
+              "shared-longitudinal-night"
+            ],
+            "near": 3,
+            "points": 1414555,
+            "pending": 0
+          }
+        }
+      ],
+      "errors": [],
+      "network": []
+    }
+  }
+}
