@@ -1,0 +1,40 @@
+{
+  "boundsXZ": [
+    12,
+    82,
+    48,
+    126
+  ],
+  "texelM": 0.04,
+  "trainingPhotos": 17,
+  "observedCells": 484035,
+  "observedM2": 774.456,
+  "medianTrainingRGBDisagreement": 0.01568627543747425,
+  "heldout": [
+    {
+      "id": "public-1024866179636730",
+      "overlapCells": 99153,
+      "medianRGBError": 0.023529411764705882,
+      "meanRGBError": 0.03258701199156858
+    },
+    {
+      "id": "public-1363901904894128",
+      "overlapCells": 233647,
+      "medianRGBError": 0.03529411764705882,
+      "meanRGBError": 0.04621245708604995
+    },
+    {
+      "id": "public-1248772726769009",
+      "overlapCells": 166279,
+      "medianRGBError": 0.013725490196078431,
+      "meanRGBError": 0.02174503778140897
+    },
+    {
+      "id": "public-1014061254034364",
+      "overlapCells": 188752,
+      "medianRGBError": 0.0196078431372549,
+      "meanRGBError": 0.02499897849846616
+    }
+  ],
+  "limits": "Native same-date day plane rectification. Multi-view color agreement may retain persistent occluders. Absolute world registration and scale not yet validated. No inferred fill."
+}
