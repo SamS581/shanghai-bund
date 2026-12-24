@@ -1,0 +1,59 @@
+{
+  "results": [
+    {
+      "case": "holdout-3",
+      "mask": [
+        0.07018810353495952,
+        0.06861254139144606
+      ],
+      "region": [
+        0.05735585397662994,
+        0.06365126077266252
+      ],
+      "whole": [
+        0.0446246599406545,
+        0.04492163564644607
+      ]
+    },
+    {
+      "case": "holdout-12",
+      "mask": [
+        0.07387154489356262,
+        0.0770876693321649
+      ],
+      "region": [
+        0.05712813351951592,
+        0.07551659802161438
+      ],
+      "whole": [
+        0.060017877050994,
+        0.06085140364015976
+      ]
+    },
+    {
+      "case": "holdout-23",
+      "mask": [
+        0.16303187148819095,
+        0.08622399415572808
+      ],
+      "region": [
+        0.11218448114677469,
+        0.09328807663088087
+      ],
+      "whole": [
+        0.08629949122299382,
+        0.08547702808698711
+      ]
+    }
+  ],
+  "actualImages": 6,
+  "meanTowerMask": [
+    0.1023638399722377,
+    0.077308068293113
+  ],
+  "meanRegion": [
+    0.07555615621430685,
+    0.07748531180838593
+  ],
+  "decision": "Not promoted; improved physical shape and observed antenna, but nearby photo/point clipping causes image regressions. Precise silhouette clip experimental next."
+}

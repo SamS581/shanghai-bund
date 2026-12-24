@@ -1,0 +1,27 @@
+{
+  "dusk": {
+    "original": 273128,
+    "spatialCandidates": 14109,
+    "removed": 9932,
+    "kept": 263196,
+    "nearDuplicateCandidates": 3054,
+    "silhouetteSupportedCandidates": 10720
+  },
+  "day": {
+    "original": 291253,
+    "spatialCandidates": 24230,
+    "removed": 12548,
+    "kept": 278705,
+    "nearDuplicateCandidates": 3469,
+    "silhouetteSupportedCandidates": 13688
+  },
+  "night": {
+    "original": 424564,
+    "spatialCandidates": 45031,
+    "removed": 23536,
+    "kept": 401028,
+    "nearDuplicateCandidates": 5356,
+    "silhouetteSupportedCandidates": 25773
+  },
+  "limits": "Training-only cross-view tower silhouette voting; 11px dilated support; >=9/16 votes and >=68% visible agreement, or within 5.5m actual mesh. No holdout data. Shader ray-profile clip must still undergo actual rendering."
+}

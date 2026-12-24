@@ -37,22 +37,28 @@ export async function createPearlLandmark({scene,origin,read,meta}){
  const U={eye:{value:new THREE.Vector3()},enabled:{value:new THREE.Vector3()},maxD:{value:meta.projection?.maxDepthM??1600}};
  const neutral=new THREE.DataTexture(new Uint8Array([0,0,0,0]),1,1,THREE.RGBAFormat);neutral.needsUpdate=true;
  for(let j=0;j<3;j++){U['c'+j]={value:neutral};U['d'+j]={value:neutral};U['R'+j]={value:new THREE.Matrix3()};U['T'+j]={value:new THREE.Vector3()};U['S'+j]={value:new THREE.Vector3()};U['K'+j]={value:new THREE.Vector4()}}
- const material=meta.projection?new THREE.ShaderMaterial({uniforms:U,vertexShader:vert,fragmentShader:frag,vertexColors:true,side:THREE.DoubleSide,toneMapped:false}):new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide,toneMapped:false});
+ const material=(meta.projection||meta.projectionByVariant)?new THREE.ShaderMaterial({uniforms:U,vertexShader:vert,fragmentShader:frag,vertexColors:true,side:THREE.DoubleSide,toneMapped:false}):new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide,toneMapped:false});
  const mesh=new THREE.Mesh(g,material);mesh.position.copy(origin).multiplyScalar(-1);mesh.renderOrder=-7;scene.add(mesh);
- let enabled=meta.default===true,mode='dusk',epoch=0,signature=null,disposed=false;const cache=new Map(),pending=new Map();const sync=()=>mesh.visible=enabled&&mode===meta.mode;sync();
+ const colors=new Map([['dusk',new Float32Array(g.getAttribute('color').array)]]);
+ for(const [key,file] of Object.entries(meta.colorFiles??{})){const b=await (await read(file)).arrayBuffer();if(b.byteLength!==n*12)throw Error('Invalid alternate landmark RGB');colors.set(key,new Float32Array(b))}
+ let enabled=meta.default===true,mode='dusk',variant='dusk',epoch=0,signature=null,disposed=false;const cache=new Map(),pending=new Map();const sync=()=>mesh.visible=enabled&&(meta.modes?meta.modes.includes(mode):mode===meta.mode);sync();
+ const activeProjection=()=>meta.projectionByVariant?.[variant]??(variant==='dusk'?meta.projection:null);
+ function modeVariant(v,overcast){return v==='day'?(overcast?'dayOvercast':'dayClear'):v==='night'?'nightCyan':'dusk'}
+ function applyColor(){const col=colors.get(variant)??colors.get('dusk');g.getAttribute('color').array.set(col);g.getAttribute('color').needsUpdate=true}
+ 
  async function acquire(q){
   if(cache.has(q.id))return cache.get(q.id);if(pending.has(q.id))return pending.get(q.id);
   const job=(async()=>{const [c,d]=await Promise.all([texture(read,q.colorFile,false),texture(read,q.depthFile,true)]);if(disposed){disposeTexture(c);disposeTexture(d);return null}const o={c,d};cache.set(q.id,o);return o})().finally(()=>pending.delete(q.id));pending.set(q.id,job);return job;
  }
  async function update(camera){
-  if(!meta.projection||disposed)return;U.eye.value.copy(camera.position);if(!mesh.visible){U.enabled.value.set(0,0,0);return;}
-  const eye=camera.position.clone().add(origin),src=meta.projection.sources.slice().sort((a,b)=>eye.distanceTo(new THREE.Vector3(...a.cameraWorldM))-eye.distanceTo(new THREE.Vector3(...b.cameraWorldM))).slice(0,3);
-  const sig=src.map(x=>x.id).join('|');if(sig===signature)return;signature=sig;const e=++epoch;
-  try{const data=await Promise.all(src.map(acquire));if(disposed||e!==epoch||data.some(x=>!x))return;U.enabled.value.set(0,0,0);const delta=origin.clone().sub(new THREE.Vector3(...meta.projection.origin));for(let j=0;j<src.length;j++){const q=src[j],o=data[j],r=q.rotationWorldToCamera;
+  if(disposed)return;U.eye.value.copy(camera.position);const projection=activeProjection();if(!mesh.visible||!projection){U.enabled.value.set(0,0,0);return;}U.maxD.value=projection.maxDepthM??1600;
+  const eye=camera.position.clone().add(origin),src=projection.sources.slice().sort((a,b)=>eye.distanceTo(new THREE.Vector3(...a.cameraWorldM))-eye.distanceTo(new THREE.Vector3(...b.cameraWorldM))).slice(0,3);
+  const sig=variant+'|'+src.map(x=>x.id).join('|');if(sig===signature)return;signature=sig;const e=++epoch;
+  try{const data=await Promise.all(src.map(acquire));if(disposed||e!==epoch||data.some(x=>!x))return;U.enabled.value.set(0,0,0);const delta=origin.clone().sub(new THREE.Vector3(...projection.origin));for(let j=0;j<src.length;j++){const q=src[j],o=data[j],r=q.rotationWorldToCamera;
    U['c'+j].value=o.c;U['d'+j].value=o.d;U['R'+j].value.set(...r[0],...r[1],...r[2]);U['T'+j].value.set(...q.translationLocal).add(delta.clone().applyMatrix3(U['R'+j].value));U['S'+j].value.set(...q.cameraWorldM).sub(origin);U['K'+j].value.set(...q.intrinsicsNormalized);U.enabled.value.setComponent(j,1);
   }
   const want=new Set(src.map(x=>x.id));for(const [id,o] of cache)if(!want.has(id)){disposeTexture(o.c);disposeTexture(o.d);cache.delete(id)}
   }catch(e){signature=null;throw e}
  }
- return {setMode(v){mode=v;signature=null;sync();if(!mesh.visible)U.enabled.value.set(0,0,0)},setEnabled(v){enabled=!!v;sync()},update,stats:()=>({visible:mesh.visible,vertices:n,triangles:i/3,resident:cache.size,pending:pending.size,projected:!!meta.projection}),dispose(){disposed=true;++epoch;scene.remove(mesh);g.dispose();material.dispose();neutral.dispose();for(const o of cache.values()){disposeTexture(o.c);disposeTexture(o.d)}cache.clear()}};
+ return {setMode(v,overcast=true){const next=modeVariant(v,overcast);if(mode!==v||variant!==next){mode=v;variant=next;signature=null;++epoch;U.enabled.value.set(0,0,0);applyColor()}sync();if(!mesh.visible)U.enabled.value.set(0,0,0)},setEnabled(v){enabled=!!v;sync()},update,stats:()=>({visible:mesh.visible,vertices:n,triangles:i/3,resident:cache.size,pending:pending.size,projected:!!activeProjection(),variant}),dispose(){disposed=true;++epoch;scene.remove(mesh);g.dispose();material.dispose();neutral.dispose();for(const o of cache.values()){disposeTexture(o.c);disposeTexture(o.d)}cache.clear()}};
 }

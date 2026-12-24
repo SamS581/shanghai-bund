@@ -38,7 +38,7 @@ spark.onBeforeRender=(...args)=>{sparkBeforeRender(...args);if(displayRGB)spark.
 
 scene.add(spark);
 let routeContext=null,foliageBacking=null,pearlLandmark=null;
-function syncPearl(mode){const meta=sceneMeta?.pearlLandmark;const enabled=!!meta&&meta.default===true&&mode===meta.mode;pearlLandmark?.setMode(mode);detailLayer?.setPearlClip(meta,enabled);eastLayer?.setPearlClip(meta,enabled);for(const layer of longitudinalLayers)layer.setPearlClip(meta,enabled);}
+function syncPearl(mode){const meta=sceneMeta?.pearlLandmark;const enabled=!!meta&&meta.default===true&&(meta.modes?meta.modes.includes(mode):mode===meta.mode);pearlLandmark?.setMode(mode,overcastDay);detailLayer?.setPearlClip(meta,enabled);eastLayer?.setPearlClip(meta,enabled);for(const layer of longitudinalLayers)layer.setPearlClip(meta,enabled);}
 let skyLayer=null,waterLayer=null,fixturesLayer=null,fallbackFloor=null,sceneMeta=null,crowdLayer=null;
 let model=null,stream=null, selected=pilot.views.find(v=>v.role==='holdout'&&v.heading===270&&v.pitch===0)??pilot.views[0];
 const pilotOrigin=new THREE.Vector3(...pilot.worldOriginM);
@@ -199,7 +199,7 @@ async function setSceneLighting(mode){
  }finally{el('lightingMode').disabled=false;}
 }
 async function setOvercastDay(enabled){
- overcastDay=!!enabled;el('overcastDay').checked=overcastDay;
+ overcastDay=!!enabled;el('overcastDay').checked=overcastDay;syncPearl(lightingMode);await pearlLandmark?.update(camera);
  if(lightingMode!=='day'||!sceneMeta?.environment?.overcastDaySky||!sceneRead)return;
  const v=sceneMeta.lightingVariants.day;const name=overcastDay?sceneMeta.environment.overcastDaySky.file:v.skyFile;
  const tex=await readTexture(sceneRead,name),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);if(waterLayer){if(v.sunnyWater){await waterLayer.setLighting('day',tex,v.waterTint,v.reflectionProbes,v.reflectionFit,overcastDay?v.waterAppearance:v.sunnyWater,overcastDay?null:v.sunnyWater);await waterLayer.update(camera,0)}else waterLayer.uniforms.skyTex.value=tex;}old?.dispose();

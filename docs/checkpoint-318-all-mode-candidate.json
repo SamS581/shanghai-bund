@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "dusk": {
+      "sources": 16,
+      "supportedPixels": 86551
+    },
+    "dayOvercast": {
+      "sources": 2,
+      "supportedPixels": 7425
+    },
+    "dayClear": {
+      "sources": 6,
+      "supportedPixels": 28344
+    },
+    "nightCyan": {
+      "sources": 3,
+      "supportedPixels": 15863
+    }
+  },
+  "farMaskCounts": {
+    "day": {
+      "original": 291253,
+      "removed": 16441,
+      "kept": 274812
+    },
+    "night": {
+      "original": 424564,
+      "removed": 27033,
+      "kept": 397531
+    }
+  },
+  "duskRemoved": 9049,
+  "limits": "Private experimental candidate. No alternate-light whole-photo validation yet. One geometry, registered actual photographic color, inferred unsupported fallback."
+}

@@ -19,8 +19,30 @@ vec4 sampleView(sampler2D rgb,sampler2D dep,mat3 R,vec3 T,vec4 K,vec3 C){
  return vec4(c.rgb,a/(1.+length(eye-C)/sourceDistanceScale));
 }
 uniform vec4 pearlClip; uniform vec2 pearlRadius; uniform float pearlClipEnabled;
+uniform float pearlPrecise,pearlOriginY;
+float sphereRadius(float y,float center,float r){float d=(y-center)/r;return abs(d)<1.?r*sqrt(max(0.,1.-d*d)):0.;}
+bool pearlDiscard(vec3 point,vec3 cameraPos){
+ if(pearlClipEnabled<.5||point.y<pearlClip.z)return false;
+ float localRadius=point.y>=pearlClip.w?pearlRadius.y:pearlRadius.x;
+ if(pearlPrecise<.5)return distance(point.xz,pearlClip.xy)<localRadius;
+ // Avoid cutting real adjacent buildings; only the actual projected
+ // tower envelope, at approximately the observed tower distance.
+ if(distance(point.xz,pearlClip.xy)>115.)return false;
+ vec2 ray=point.xz-cameraPos.xz;
+ float t=dot(pearlClip.xy-cameraPos.xz,ray)/max(.01,dot(ray,ray));
+ if(t<.80||t>1.24)return false;
+ float y=mix(cameraPos.y,point.y,t)+pearlOriginY;
+ float rad=max(sphereRadius(y,95.19465,24.),sphereRadius(y,275.05768,21.6));
+ rad=max(rad,sphereRadius(y,346.26758,6.5));
+ if(y>=110.&&y<=261.)rad=max(rad,10.);
+ if(y>=290.&&y<=342.)rad=max(rad,5.6);
+ if(y>=350.&&y<=451.2)rad=max(rad,2.7);
+ if(rad<=0.)return false;
+ return distance(cameraPos.xz+t*ray,pearlClip.xy)<rad+5.;
+}
+
 void main(){
- if(pearlClipEnabled>.5 && pWorld.y>=pearlClip.z && distance(pWorld.xz,pearlClip.xy)<(pWorld.y>=pearlClip.w?pearlRadius.y:pearlRadius.x))discard;
+ if(pearlDiscard(pWorld,eye))discard;
  vec4 a=sampleView(photo0,depth0,rot0,tr0,k0,src0),b=sampleView(photo1,depth1,rot1,tr1,k1,src1),c=sampleView(photo2,depth2,rot2,tr2,k2,src2);
  // The primary view actually owns the mesh. Blending is allowed only for
  // photometrically consistent adjacent observations; otherwise retain primary.
@@ -73,7 +95,7 @@ async function tex(read,name,depth=false){
 function destroy(o){if(!o)return; o.geo.dispose();for(const t of [o.photo,o.depth]){t.dispose();t.userData.bitmap?.close()}}
 export class WestPhotoSurfaces{
  constructor({scene,meta,origin,read}){Object.assign(this,{scene,meta,origin:origin.clone(),read});this.cache=new Map();this.pending=new Map();this.epoch=0;this.enabled=meta.default===true;this.mode='dusk';
- const U={pearlClip:{value:new THREE.Vector4()},pearlRadius:{value:new THREE.Vector2()},pearlClipEnabled:{value:0},sourceDistanceScale:{value:meta.sourceDistanceScale??7},photoDepthBias:{value:meta.photoDepthBias??0},eye:{value:new THREE.Vector3()},tint:{value:new THREE.Color(1,1,1)},minD:{value:meta.minDepthM??2},maxD:{value:meta.maxDepthM??150},baseTol:{value:meta.maxDepthM>1000?18:.45},relativeTol:{value:meta.maxDepthM>1000?.05:.045},multi:{value:meta.maxDepthM>1000||meta.multiSourceFill?1:0},lightingMode:{value:0},secondary:{value:0},nightAtlas:{value:null},nightAtlasReady:{value:0},nightCount:{value:0},nightFront:{value:Array.from({length:16},()=>new THREE.Vector4())},nightBasis:{value:Array.from({length:16},()=>new THREE.Vector4())},nightRect:{value:Array.from({length:16},()=>new THREE.Vector4())},nightHeight:{value:Array.from({length:16},()=>new THREE.Vector2())}};
+ const U={pearlClip:{value:new THREE.Vector4()},pearlRadius:{value:new THREE.Vector2()},pearlClipEnabled:{value:0},pearlPrecise:{value:0},pearlOriginY:{value:0},sourceDistanceScale:{value:meta.sourceDistanceScale??7},photoDepthBias:{value:meta.photoDepthBias??0},eye:{value:new THREE.Vector3()},tint:{value:new THREE.Color(1,1,1)},minD:{value:meta.minDepthM??2},maxD:{value:meta.maxDepthM??150},baseTol:{value:meta.maxDepthM>1000?18:.45},relativeTol:{value:meta.maxDepthM>1000?.05:.045},multi:{value:meta.maxDepthM>1000||meta.multiSourceFill?1:0},lightingMode:{value:0},secondary:{value:0},nightAtlas:{value:null},nightAtlasReady:{value:0},nightCount:{value:0},nightFront:{value:Array.from({length:16},()=>new THREE.Vector4())},nightBasis:{value:Array.from({length:16},()=>new THREE.Vector4())},nightRect:{value:Array.from({length:16},()=>new THREE.Vector4())},nightHeight:{value:Array.from({length:16},()=>new THREE.Vector2())}};
  for(let i=0;i<3;i++){U['photo'+i]={value:null};U['depth'+i]={value:null};U['rot'+i]={value:new THREE.Matrix3()};U['tr'+i]={value:new THREE.Vector3()};U['src'+i]={value:new THREE.Vector3()};U['k'+i]={value:new THREE.Vector4()}}
  this.U=U;this.placeholder=new THREE.BufferGeometry();this.material=new THREE.ShaderMaterial({uniforms:U,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false});this.mesh=new THREE.Mesh(this.placeholder,this.material);this.mesh.visible=false;this.mesh.frustumCulled=false;this.mesh.renderOrder=-4;scene.add(this.mesh);this.extraMeshes=[];if(meta.multiSourceFill&&meta.maxDepthM<1000){this.secondaryMaterial=new THREE.ShaderMaterial({uniforms:{...U,secondary:{value:1}},vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false})}
  if(meta.maxDepthM>1000||meta.multiSourceFill){for(let i=0;i<2;i++){const mesh=new THREE.Mesh(this.placeholder,this.secondaryMaterial??this.material);mesh.frustumCulled=false;mesh.visible=false;mesh.renderOrder=-3+i;scene.add(mesh);this.extraMeshes.push(mesh)}}
@@ -97,7 +119,7 @@ export class WestPhotoSurfaces{
  }catch(e){this.signature=null;throw e}}
  setMode(mode){this.mode=mode;this.U.lightingMode.value=this.meta.sourceLighting===mode?0:mode==='night'?2:mode==='day'?1:0;this.mesh.visible=this.enabled&&this.modeAllowed()&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
  setEnabled(v){this.enabled=!!v;this.mesh.visible=this.enabled&&this.modeAllowed()&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
- setPearlClip(meta,enabled){const u=this.U;u.pearlClipEnabled.value=meta&&enabled?1:0;if(meta){u.pearlClip.value.set(meta.axisXZ[0]-this.origin.x,meta.axisXZ[1]-this.origin.z,meta.lowY-this.origin.y,meta.highY-this.origin.y);u.pearlRadius.value.set(meta.lowRadius,meta.highRadius)}}
+ setPearlClip(meta,enabled){const u=this.U;u.pearlClipEnabled.value=meta&&enabled?1:0;u.pearlPrecise.value=meta?.preciseClip?1:0;u.pearlOriginY.value=this.origin.y;if(meta){u.pearlClip.value.set(meta.axisXZ[0]-this.origin.x,meta.axisXZ[1]-this.origin.z,meta.lowY-this.origin.y,meta.highY-this.origin.y);u.pearlRadius.value.set(meta.lowRadius,meta.highRadius)}}
  stats(){return {enabled:this.enabled,visible:this.mesh.visible,nightAtlasEnabled:this.U.nightAtlasReady.value===1,resident:this.cache.size,pending:this.pending.size,active:this.active??[],triangles:this.mesh.visible?[this.mesh,...this.extraMeshes].reduce((s,m)=>s+(m.geometry.index?.count??0)/3,0):0}}
  dispose(){this.disposed=true;this.epoch++;this.scene.remove(this.mesh);for(const e of this.extraMeshes)this.scene.remove(e);this.placeholder.dispose();this.material.dispose();this.secondaryMaterial?.dispose();if(this.nightAtlasTexture){this.nightAtlasTexture.dispose();this.nightAtlasTexture.userData.bitmap?.close()}for(const o of this.cache.values())destroy(o);this.cache.clear()}
 }
