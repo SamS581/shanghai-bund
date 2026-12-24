@@ -1,0 +1,297 @@
+{
+  "planes": 13,
+  "buildings": 8,
+  "vertices": 2146,
+  "triangles": 3244,
+  "observedAreaM2": 11160.0,
+  "boundedFillAreaM2": 3438.0,
+  "rows": [
+    {
+      "building": "Museum of Art Pudong",
+      "edge": 15,
+      "axisXZ": [
+        537.9276405159522,
+        -97.77846555029927
+      ],
+      "heightBounds": [
+        6.737675634731975,
+        38.0
+      ],
+      "alongBounds": [
+        -30.92385484452497,
+        24.122663578604428
+      ],
+      "observedCells": 82,
+      "boundedFilledCells": 11,
+      "areaM2": 837.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 1719,
+      "heldReferenceMedianM": 2.5314667905776593
+    },
+    {
+      "building": "Two International Finance Center",
+      "edge": 6,
+      "axisXZ": [
+        1096.749297843895,
+        56.54836868832603
+      ],
+      "heightBounds": [
+        135.45101455623728,
+        240.26042458413275
+      ],
+      "alongBounds": [
+        -15.138611837919436,
+        15.138611837919436
+      ],
+      "observedCells": 194,
+      "boundedFilledCells": 36,
+      "areaM2": 2070.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 1149,
+      "heldReferenceMedianM": 3.7988512339239247
+    },
+    {
+      "building": "Two International Finance Center",
+      "edge": 5,
+      "axisXZ": [
+        1101.4343073583257,
+        43.20024929497714
+      ],
+      "heightBounds": [
+        107.8698842782081,
+        240.25426981224504
+      ],
+      "alongBounds": [
+        -11.402050452784643,
+        11.402050452784643
+      ],
+      "observedCells": 163,
+      "boundedFilledCells": 44,
+      "areaM2": 1863.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 1124,
+      "heldReferenceMedianM": 3.979198091619412
+    },
+    {
+      "building": "HSBC Building",
+      "edge": 5,
+      "axisXZ": [
+        1009.2250509159023,
+        125.02640720662781
+      ],
+      "heightBounds": [
+        106.3219399770393,
+        226.1369714358428
+      ],
+      "alongBounds": [
+        -21.582355080024065,
+        15.353439508121085
+      ],
+      "observedCells": 219,
+      "boundedFilledCells": 83,
+      "areaM2": 2718.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 1271,
+      "heldReferenceMedianM": 3.2523396332751098
+    },
+    {
+      "building": "\u9999\u683c\u91cc\u62c9\u9152\u5e97",
+      "edge": 0,
+      "axisXZ": [
+        767.9763230563426,
+        209.4720292966228
+      ],
+      "heightBounds": [
+        65.57704526562944,
+        98.98253668156002
+      ],
+      "alongBounds": [
+        -30.71925397440602,
+        13.980141300636179
+      ],
+      "observedCells": 132,
+      "boundedFilledCells": 20,
+      "areaM2": 1368.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 1233,
+      "heldReferenceMedianM": 3.5502513493736014
+    },
+    {
+      "building": "HSBC Building",
+      "edge": 4,
+      "axisXZ": [
+        1008.2730102140966,
+        111.79759425615293
+      ],
+      "heightBounds": [
+        103.23433283877958,
+        226.1804226860025
+      ],
+      "alongBounds": [
+        -11.179097830589857,
+        11.179097830589857
+      ],
+      "observedCells": 150,
+      "boundedFilledCells": 57,
+      "areaM2": 1863.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 846,
+      "heldReferenceMedianM": 3.4153725213065727
+    },
+    {
+      "building": "\u9999\u683c\u91cc\u62c9\u9152\u5e97",
+      "edge": 1,
+      "axisXZ": [
+        775.2202223907896,
+        229.98059058708952
+      ],
+      "heightBounds": [
+        67.02015124175367,
+        100.95369373654374
+      ],
+      "alongBounds": [
+        -23.44310508021898,
+        13.735753839527293
+      ],
+      "observedCells": 53,
+      "boundedFilledCells": 9,
+      "areaM2": 558.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 594,
+      "heldReferenceMedianM": 3.453102396582091
+    },
+    {
+      "building": "Shangri-La",
+      "edge": 1,
+      "axisXZ": [
+        912.7060432232186,
+        164.24316080531023
+      ],
+      "heightBounds": [
+        86.87178396297597,
+        160.08242514121855
+      ],
+      "alongBounds": [
+        -20.75903708987321,
+        20.75903708987321
+      ],
+      "observedCells": 52,
+      "boundedFilledCells": 22,
+      "areaM2": 666.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 396,
+      "heldReferenceMedianM": 2.7581024823033893
+    },
+    {
+      "building": "Museum of Art Pudong",
+      "edge": 6,
+      "axisXZ": [
+        526.3952457628997,
+        -16.417946749786715
+      ],
+      "heightBounds": [
+        3.1343595366471577,
+        23.440827282781584
+      ],
+      "alongBounds": [
+        -12.379566382925216,
+        12.379566382925216
+      ],
+      "observedCells": 23,
+      "boundedFilledCells": 19,
+      "areaM2": 378.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 269,
+      "heldReferenceMedianM": 2.2905347562324296
+    },
+    {
+      "building": "Foxconn Building",
+      "edge": 0,
+      "axisXZ": [
+        1145.4713420836408,
+        -433.46924528552137
+      ],
+      "heightBounds": [
+        47.894657466474044,
+        85.7
+      ],
+      "alongBounds": [
+        -8.848493825791117,
+        30.43819443512318
+      ],
+      "observedCells": 79,
+      "boundedFilledCells": 33,
+      "areaM2": 1008.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 474,
+      "heldReferenceMedianM": 4.78164622050791
+    },
+    {
+      "building": "DBS Building",
+      "edge": 4,
+      "axisXZ": [
+        1195.3614243579505,
+        -527.8717453767457
+      ],
+      "heightBounds": [
+        53.98363362309658,
+        98.0
+      ],
+      "alongBounds": [
+        -26.578091233142963,
+        20.94606980863355
+      ],
+      "observedCells": 44,
+      "boundedFilledCells": 23,
+      "areaM2": 603.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 211,
+      "heldReferenceMedianM": 5.266043301342673
+    },
+    {
+      "building": "China Merchants Bank Mansion",
+      "edge": 8,
+      "axisXZ": [
+        1490.5842011494512,
+        -541.8942708806151
+      ],
+      "heightBounds": [
+        161.3351028093071,
+        204.63868255668177
+      ],
+      "alongBounds": [
+        -18.324235437727758,
+        18.324235437727758
+      ],
+      "observedCells": 23,
+      "boundedFilledCells": 12,
+      "areaM2": 315.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 156,
+      "heldReferenceMedianM": 4.084029948171059
+    },
+    {
+      "building": "China Merchants Bank Mansion",
+      "edge": 1,
+      "axisXZ": [
+        1490.4674872612272,
+        -508.6225186863364
+      ],
+      "heightBounds": [
+        165.22327338345093,
+        209.57888278357632
+      ],
+      "alongBounds": [
+        -21.096637071140066,
+        10.789405613103387
+      ],
+      "observedCells": 26,
+      "boundedFilledCells": 13,
+      "areaM2": 351.0,
+      "cellSizeM": 3.0,
+      "trainSamples": 134,
+      "heldReferenceMedianM": 4.345729100038725
+    }
+  ],
+  "limits": "Night geometry supported by >=2 distinct fitting maps per cell; bounded nearby holes only. Actual photo checks still required."
+}

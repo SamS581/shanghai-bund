@@ -1,0 +1,646 @@
+{
+  "stereoPoints": 111507,
+  "referenceMaps": 7,
+  "fitReferenceMaps": 5,
+  "heldReferenceOrdinals": [
+    1,
+    4
+  ],
+  "testedPlanes": 23,
+  "acceptedPlanes": 18,
+  "acceptedBuildings": 8,
+  "medianRayPositionAdjustmentM": 18.123423088020846,
+  "accepted": [
+    {
+      "name": "Museum of Art Pudong",
+      "edgeIndex": 15,
+      "centerXZ": [
+        536.725,
+        -100.025
+      ],
+      "normalXZ": [
+        -0.47195913082286023,
+        -0.8816204278673052
+      ],
+      "tangentXZ": [
+        -0.8816204278673052,
+        0.47195913082286023
+      ],
+      "mapLengthM": 51.84770968904994,
+      "mapHeightM": 30.0,
+      "planeShiftM": -2.5481878353649816,
+      "trainDepthSamples": 2380,
+      "testDepthSamples": 591,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -37.89508664835612,
+        21.122663578604428
+      ],
+      "observedHeightRangeM": [
+        9.737675634731975,
+        40.004895121872366
+      ],
+      "fitMedianM": 2.838649271512945,
+      "internalHeldReferenceMedianM": 2.5314667905776593,
+      "priorMedianOnHeldReferenceM": 2.626337748898263,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 6,
+      "centerXZ": [
+        1089.605,
+        52.775000000000006
+      ],
+      "normalXZ": [
+        -0.8842433405399732,
+        -0.4670264603967413
+      ],
+      "tangentXZ": [
+        -0.4670264603967413,
+        0.8842433405399732
+      ],
+      "mapLengthM": 20.277223675838872,
+      "mapHeightM": 259.9,
+      "planeShiftM": -8.07956081357902,
+      "trainDepthSamples": 1791,
+      "testDepthSamples": 497,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -23.736308011730134,
+        14.672290479267755
+      ],
+      "observedHeightRangeM": [
+        138.45101455623728,
+        237.26042458413275
+      ],
+      "fitMedianM": 3.635000497643551,
+      "internalHeldReferenceMedianM": 3.7988512339239247,
+      "priorMedianOnHeldReferenceM": 7.962570385833879,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 5,
+      "centerXZ": [
+        1099.835,
+        40.525000000000006
+      ],
+      "normalXZ": [
+        -0.5131168559552904,
+        -0.8583187590485003
+      ],
+      "tangentXZ": [
+        -0.8583187590485003,
+        0.5131168559552904
+      ],
+      "mapLengthM": 12.804100905569287,
+      "mapHeightM": 259.9,
+      "planeShiftM": -3.1168482184204085,
+      "trainDepthSamples": 1703,
+      "testDepthSamples": 394,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -18.880223311127043,
+        16.099149269681394
+      ],
+      "observedHeightRangeM": [
+        110.8698842782081,
+        237.25426981224504
+      ],
+      "fitMedianM": 3.7333581192099916,
+      "internalHeldReferenceMedianM": 3.979198091619412,
+      "priorMedianOnHeldReferenceM": 3.6793742431638106,
+      "accepted": true
+    },
+    {
+      "name": "HSBC Building",
+      "edgeIndex": 5,
+      "centerXZ": [
+        995.41,
+        125.56
+      ],
+      "normalXZ": [
+        -0.9992549260967794,
+        0.03859524156318196
+      ],
+      "tangentXZ": [
+        0.03859524156318196,
+        0.9992549260967794
+      ],
+      "mapLengthM": 33.16471016004813,
+      "mapHeightM": 249.9,
+      "planeShiftM": -13.825351824749838,
+      "trainDepthSamples": 1683,
+      "testDepthSamples": 544,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -29.901225581068555,
+        12.353439508121085
+      ],
+      "observedHeightRangeM": [
+        109.3219399770393,
+        223.1369714358428
+      ],
+      "fitMedianM": 3.231853206213799,
+      "internalHeldReferenceMedianM": 3.2523396332751098,
+      "priorMedianOnHeldReferenceM": 15.288105621354052,
+      "accepted": true
+    },
+    {
+      "name": "\u9999\u683c\u91cc\u62c9\u9152\u5e97",
+      "edgeIndex": 0,
+      "centerXZ": [
+        769.395,
+        212.31
+      ],
+      "normalXZ": [
+        -0.4471358310565301,
+        -0.8944660689961281
+      ],
+      "tangentXZ": [
+        -0.8944660689961281,
+        0.4471358310565301
+      ],
+      "mapLengthM": 51.43850794881204,
+      "mapHeightM": 166.5,
+      "planeShiftM": 3.1728097931789687,
+      "trainDepthSamples": 1445,
+      "testDepthSamples": 537,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -34.39008620618743,
+        10.980141300636179
+      ],
+      "observedHeightRangeM": [
+        68.57704526562944,
+        95.98253668156002
+      ],
+      "fitMedianM": 2.9924092599928285,
+      "internalHeldReferenceMedianM": 3.5502513493736014,
+      "priorMedianOnHeldReferenceM": 5.424876701049426,
+      "accepted": true
+    },
+    {
+      "name": "HSBC Building",
+      "edgeIndex": 4,
+      "centerXZ": [
+        998.605,
+        104.145
+      ],
+      "normalXZ": [
+        -0.7840950463698186,
+        -0.6206407642576437
+      ],
+      "tangentXZ": [
+        -0.6206407642576437,
+        0.7840950463698186
+      ],
+      "mapLengthM": 12.358195661179712,
+      "mapHeightM": 249.9,
+      "planeShiftM": -12.33015086481841,
+      "trainDepthSamples": 1248,
+      "testDepthSamples": 325,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -19.03467549419855,
+        16.096944594784702
+      ],
+      "observedHeightRangeM": [
+        106.23433283877958,
+        223.1804226860025
+      ],
+      "fitMedianM": 3.587133619783531,
+      "internalHeldReferenceMedianM": 3.4153725213065727,
+      "priorMedianOnHeldReferenceM": 11.41431946504562,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 8,
+      "centerXZ": [
+        1086.81,
+        80.53999999999999
+      ],
+      "normalXZ": [
+        -0.6504666603700795,
+        0.7595348074624333
+      ],
+      "tangentXZ": [
+        0.7595348074624333,
+        0.6504666603700795
+      ],
+      "mapLengthM": 15.219842311929469,
+      "mapHeightM": 259.9,
+      "planeShiftM": -23.489039788750844,
+      "trainDepthSamples": 1077,
+      "testDepthSamples": 372,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -19.21222527880511,
+        19.486597011547858
+      ],
+      "observedHeightRangeM": [
+        119.65351224102584,
+        237.26678699665106
+      ],
+      "fitMedianM": 3.602348258138548,
+      "internalHeldReferenceMedianM": 3.876796146892481,
+      "priorMedianOnHeldReferenceM": 23.381866954102378,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 0,
+      "centerXZ": [
+        1103.3899999999999,
+        90.925
+      ],
+      "normalXZ": [
+        -0.4495279718914942,
+        0.8932662550925787
+      ],
+      "tangentXZ": [
+        0.8932662550925787,
+        0.4495279718914942
+      ],
+      "mapLengthM": 24.180920164460368,
+      "mapHeightM": 259.9,
+      "planeShiftM": -22.968020484192063,
+      "trainDepthSamples": 1057,
+      "testDepthSamples": 307,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -25.842934100144465,
+        23.017069315684907
+      ],
+      "observedHeightRangeM": [
+        125.38495561512902,
+        239.949647728651
+      ],
+      "fitMedianM": 3.6841100441540107,
+      "internalHeldReferenceMedianM": 3.7085083743816476,
+      "priorMedianOnHeldReferenceM": 22.94045171833768,
+      "accepted": true
+    },
+    {
+      "name": "\u9999\u683c\u91cc\u62c9\u9152\u5e97",
+      "edgeIndex": 1,
+      "centerXZ": [
+        754.66,
+        240.295
+      ],
+      "normalXZ": [
+        -0.8938299667164427,
+        0.44840605548953416
+      ],
+      "tangentXZ": [
+        0.44840605548953416,
+        0.8938299667164427
+      ],
+      "mapLengthM": 36.88621016043796,
+      "mapHeightM": 166.5,
+      "planeShiftM": -23.002386534789373,
+      "trainDepthSamples": 866,
+      "testDepthSamples": 328,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -30.867473721962792,
+        10.735753839527293
+      ],
+      "observedHeightRangeM": [
+        70.02015124175367,
+        97.95369373654374
+      ],
+      "fitMedianM": 3.7452437153134106,
+      "internalHeldReferenceMedianM": 3.453102396582091,
+      "priorMedianOnHeldReferenceM": 21.659269803894276,
+      "accepted": true
+    },
+    {
+      "name": "Two International Finance Center",
+      "edgeIndex": 7,
+      "centerXZ": [
+        1082.9499999999998,
+        68.665
+      ],
+      "normalXZ": [
+        -0.9636473821633358,
+        -0.2671773247297567
+      ],
+      "tangentXZ": [
+        -0.2671773247297567,
+        0.9636473821633358
+      ],
+      "mapLengthM": 14.372477169924446,
+      "mapHeightM": 259.9,
+      "planeShiftM": -8.193794198169098,
+      "trainDepthSamples": 833,
+      "testDepthSamples": 284,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -21.425606477393874,
+        2.162247578500078
+      ],
+      "observedHeightRangeM": [
+        120.97235583971232,
+        236.91979737293255
+      ],
+      "fitMedianM": 2.855096220484863,
+      "internalHeldReferenceMedianM": 4.43863047939048,
+      "priorMedianOnHeldReferenceM": 11.401478310307876,
+      "accepted": true
+    },
+    {
+      "name": "HSBC Building",
+      "edgeIndex": 6,
+      "centerXZ": [
+        1006.855,
+        145.53
+      ],
+      "normalXZ": [
+        -0.30015944038121734,
+        0.9538890450938382
+      ],
+      "tangentXZ": [
+        0.9538890450938382,
+        0.30015944038121734
+      ],
+      "mapLengthM": 22.654626459070137,
+      "mapHeightM": 249.9,
+      "planeShiftM": -13.975785714625207,
+      "trainDepthSamples": 790,
+      "testDepthSamples": 223,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -16.36030968011773,
+        21.917706637682283
+      ],
+      "observedHeightRangeM": [
+        118.84706651992556,
+        219.5683692533778
+      ],
+      "fitMedianM": 3.5644366149633786,
+      "internalHeldReferenceMedianM": 3.5395249569823655,
+      "priorMedianOnHeldReferenceM": 13.819628358970727,
+      "accepted": true
+    },
+    {
+      "name": "Shangri-La",
+      "edgeIndex": 1,
+      "centerXZ": [
+        901.115,
+        172.195
+      ],
+      "normalXZ": [
+        -0.8246062196497158,
+        0.5657071526107875
+      ],
+      "tangentXZ": [
+        0.5657071526107875,
+        0.8246062196497158
+      ],
+      "mapLengthM": 31.518074179746417,
+      "mapHeightM": 159.1,
+      "planeShiftM": -14.056458642941545,
+      "trainDepthSamples": 761,
+      "testDepthSamples": 250,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -19.415404479897397,
+        30.084591787196725
+      ],
+      "observedHeightRangeM": [
+        89.87178396297597,
+        157.08242514121855
+      ],
+      "fitMedianM": 3.1111091193272635,
+      "internalHeldReferenceMedianM": 2.7581024823033893,
+      "priorMedianOnHeldReferenceM": 13.42750749846947,
+      "accepted": true
+    },
+    {
+      "name": "Museum of Art Pudong",
+      "edgeIndex": 6,
+      "centerXZ": [
+        522.11,
+        -14.21
+      ],
+      "normalXZ": [
+        -0.888941119247667,
+        0.4580214913196815
+      ],
+      "tangentXZ": [
+        0.4580214913196815,
+        0.888941119247667
+      ],
+      "mapLengthM": 14.759132765850433,
+      "mapHeightM": 30.0,
+      "planeShiftM": -4.820618227815101,
+      "trainDepthSamples": 712,
+      "testDepthSamples": 212,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -21.183540492325744,
+        13.815063701479732
+      ],
+      "observedHeightRangeM": [
+        6.134359536647158,
+        20.440827282781584
+      ],
+      "fitMedianM": 2.2482436734704505,
+      "internalHeldReferenceMedianM": 2.2905347562324296,
+      "priorMedianOnHeldReferenceM": 5.54030822342216,
+      "accepted": true
+    },
+    {
+      "name": "Foxconn Building",
+      "edgeIndex": 0,
+      "centerXZ": [
+        1143.4099999999999,
+        -431.81
+      ],
+      "normalXZ": [
+        -0.7789902189878388,
+        0.6270360744975356
+      ],
+      "tangentXZ": [
+        0.6270360744975356,
+        0.7789902189878388
+      ],
+      "mapLengthM": 66.59903903210615,
+      "mapHeightM": 77.7,
+      "planeShiftM": -2.6461719716061918,
+      "trainDepthSamples": 610,
+      "testDepthSamples": 50,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -5.848493825791116,
+        27.43819443512318
+      ],
+      "observedHeightRangeM": [
+        50.894657466474044,
+        94.24083769611963
+      ],
+      "fitMedianM": 3.703389301671697,
+      "internalHeldReferenceMedianM": 4.78164622050791,
+      "priorMedianOnHeldReferenceM": 6.090143448946492,
+      "accepted": true
+    },
+    {
+      "name": "Shangri-La",
+      "edgeIndex": 0,
+      "centerXZ": [
+        901.345,
+        158.115
+      ],
+      "normalXZ": [
+        -0.11781773987828922,
+        -0.9930352361170129
+      ],
+      "tangentXZ": [
+        -0.9930352361170129,
+        0.11781773987828922
+      ],
+      "mapLengthM": 18.41827896411602,
+      "mapHeightM": 159.1,
+      "planeShiftM": -22.405089203575475,
+      "trainDepthSamples": 318,
+      "testDepthSamples": 106,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -23.462425435903235,
+        1.1188896672578124
+      ],
+      "observedHeightRangeM": [
+        76.99053876440487,
+        154.12617003318485
+      ],
+      "fitMedianM": 3.452737793087202,
+      "internalHeldReferenceMedianM": 3.804688275278288,
+      "priorMedianOnHeldReferenceM": 24.567067263402578,
+      "accepted": true
+    },
+    {
+      "name": "DBS Building",
+      "edgeIndex": 4,
+      "centerXZ": [
+        1202.645,
+        -518.71
+      ],
+      "normalXZ": [
+        -0.6223049981636612,
+        -0.7827748649902637
+      ],
+      "tangentXZ": [
+        -0.7827748649902637,
+        0.6223049981636612
+      ],
+      "mapLengthM": 49.04347561093109,
+      "mapHeightM": 90.0,
+      "planeShiftM": 11.7041895269078,
+      "trainDepthSamples": 293,
+      "testDepthSamples": 53,
+      "trainReferenceViews": 4,
+      "testReferenceViews": 1,
+      "observedAlongRangeM": [
+        -23.578091233142963,
+        17.94606980863355
+      ],
+      "observedHeightRangeM": [
+        56.98363362309658,
+        105.86457565591813
+      ],
+      "fitMedianM": 3.0748502525721637,
+      "internalHeldReferenceMedianM": 5.266043301342673,
+      "priorMedianOnHeldReferenceM": 7.173192353962259,
+      "accepted": true
+    },
+    {
+      "name": "China Merchants Bank Mansion",
+      "edgeIndex": 8,
+      "centerXZ": [
+        1494.6950000000002,
+        -534.905
+      ],
+      "normalXZ": [
+        -0.5069709276431065,
+        -0.8619631538091915
+      ],
+      "tangentXZ": [
+        -0.8619631538091915,
+        0.5069709276431065
+      ],
+      "mapLengthM": 26.64847087545552,
+      "mapHeightM": 230.0,
+      "planeShiftM": 8.108549477698734,
+      "trainDepthSamples": 174,
+      "testDepthSamples": 92,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -18.079533394303628,
+        21.681793790797553
+      ],
+      "observedHeightRangeM": [
+        164.3351028093071,
+        201.63868255668177
+      ],
+      "fitMedianM": 3.8286667943208146,
+      "internalHeldReferenceMedianM": 4.084029948171059,
+      "priorMedianOnHeldReferenceM": 7.610096194394945,
+      "accepted": true
+    },
+    {
+      "name": "China Merchants Bank Mansion",
+      "edgeIndex": 1,
+      "centerXZ": [
+        1488.85,
+        -507.72499999999997
+      ],
+      "normalXZ": [
+        -0.8744062463354718,
+        0.4851945139524044
+      ],
+      "tangentXZ": [
+        0.4851945139524044,
+        0.8744062463354718
+      ],
+      "mapLengthM": 32.19327414228013,
+      "mapHeightM": 230.0,
+      "planeShiftM": -1.8498121073654057,
+      "trainDepthSamples": 167,
+      "testDepthSamples": 57,
+      "trainReferenceViews": 5,
+      "testReferenceViews": 2,
+      "observedAlongRangeM": [
+        -29.818058142816337,
+        7.789405613103387
+      ],
+      "observedHeightRangeM": [
+        168.22327338345093,
+        206.57888278357632
+      ],
+      "fitMedianM": 2.6165180979388802,
+      "internalHeldReferenceMedianM": 4.345729100038725,
+      "priorMedianOnHeldReferenceM": 5.2781675784674515,
+      "accepted": true
+    }
+  ],
+  "limits": "Night owner TRAIN only; ray correction from train roof marks, original stereo depth unchanged. Internal reference depth tests not whole-photo validation. Map-oriented planes are hypotheses."
+}
