@@ -6,7 +6,7 @@ const fragment=`
 varying vec3 pWorld;
 uniform sampler2D photo0,photo1,photo2,depth0,depth1,depth2;
 uniform mat3 rot0,rot1,rot2; uniform vec3 tr0,tr1,tr2,src0,src1,src2,eye,tint;
-uniform vec4 k0,k1,k2; uniform float minD,maxD,baseTol,relativeTol,multi;
+uniform vec4 k0,k1,k2; uniform float minD,maxD,baseTol,relativeTol,multi,lightingMode;
 vec4 sampleView(sampler2D rgb,sampler2D dep,mat3 R,vec3 T,vec4 K,vec3 C){
  vec3 q=R*pWorld+T; if(q.z<minD||q.z>maxD)return vec4(0.);
  vec2 uv=vec2(K.x*q.x/q.z+K.z,1.-(K.y*q.y/q.z+K.w));
@@ -24,6 +24,20 @@ void main(){
  if(a.a<.07){if(multi<.5)discard;if(b.a<c.a){vec4 tmp=b;b=c;c=tmp;}if(b.a<.07)discard;vec4 tmp=a;a=b;b=tmp;}
  float wb=b.a*(1.-smoothstep(.08,.23,length(a.rgb-b.rgb))),wc=c.a*(1.-smoothstep(.08,.23,length(a.rgb-c.rgb)));
  vec3 col=(a.rgb*a.a+b.rgb*wb+c.rgb*wc)/max(.001,a.a+wb+wc);
+ // Approximate exposure/illumination transfer from the actual dusk texture.
+ // Preserve warm bright architectural lights at night instead of globally
+ // suppressing them; the surface comes from a measured/inferred depth mesh.
+ float lum=dot(col,vec3(.299,.587,.114));
+ if(lightingMode>1.5){
+  vec3 ambient=col*vec3(.25,.25,.29);
+  float warm=smoothstep(.025,.24,col.r-col.b);
+  float bright=smoothstep(.43,.83,lum);
+  float preserve=bright*(.52+.36*warm);
+  col=mix(ambient,col*vec3(1.0,.82,.59),preserve);
+ }else if(lightingMode>.5){
+  vec3 neutral=mix(col,vec3(lum),.15);
+  col=clamp(pow(max(neutral,vec3(.0)),vec3(.80))*vec3(1.01,1.02,1.04),0.,1.);
+ }
  gl_FragColor=vec4(col*tint,1.);
 }`;
 async function tex(read,name,depth=false){
@@ -32,21 +46,21 @@ async function tex(read,name,depth=false){
 function destroy(o){if(!o)return; o.geo.dispose();for(const t of [o.photo,o.depth]){t.dispose();t.userData.bitmap?.close()}}
 export class WestPhotoSurfaces{
  constructor({scene,meta,origin,read}){Object.assign(this,{scene,meta,origin:origin.clone(),read});this.cache=new Map();this.pending=new Map();this.epoch=0;this.enabled=meta.default===true;this.mode='dusk';
- const U={eye:{value:new THREE.Vector3()},tint:{value:new THREE.Color(1,1,1)},minD:{value:meta.minDepthM??2},maxD:{value:meta.maxDepthM??150},baseTol:{value:meta.maxDepthM>1000?18:.45},relativeTol:{value:meta.maxDepthM>1000?.05:.045},multi:{value:meta.maxDepthM>1000?1:0}};
+ const U={eye:{value:new THREE.Vector3()},tint:{value:new THREE.Color(1,1,1)},minD:{value:meta.minDepthM??2},maxD:{value:meta.maxDepthM??150},baseTol:{value:meta.maxDepthM>1000?18:.45},relativeTol:{value:meta.maxDepthM>1000?.05:.045},multi:{value:meta.maxDepthM>1000?1:0},lightingMode:{value:0}};
  for(let i=0;i<3;i++){U['photo'+i]={value:null};U['depth'+i]={value:null};U['rot'+i]={value:new THREE.Matrix3()};U['tr'+i]={value:new THREE.Vector3()};U['src'+i]={value:new THREE.Vector3()};U['k'+i]={value:new THREE.Vector4()}}
  this.U=U;this.placeholder=new THREE.BufferGeometry();this.material=new THREE.ShaderMaterial({uniforms:U,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false});this.mesh=new THREE.Mesh(this.placeholder,this.material);this.mesh.visible=false;this.mesh.frustumCulled=false;this.mesh.renderOrder=-4;scene.add(this.mesh);this.extraMeshes=[];if(meta.maxDepthM>1000){for(let i=0;i<2;i++){const mesh=new THREE.Mesh(this.placeholder,this.material);mesh.frustumCulled=false;mesh.visible=false;mesh.renderOrder=-3+i;scene.add(mesh);this.extraMeshes.push(mesh)}}
  }
  async acquire(q){if(this.cache.has(q.id))return this.cache.get(q.id);if(this.pending.has(q.id))return this.pending.get(q.id);
  const job=(async()=>{const [buf,photo,depth]=await Promise.all([(await this.read(q.meshFile)).arrayBuffer(),tex(this.read,q.colorFile),tex(this.read,q.depthFile,true)]);const d=new DataView(buf),nv=d.getUint32(0,true),ni=d.getUint32(4,true);if(nv<=0||ni<=0||8+12*nv+4*ni!==buf.byteLength)throw Error('Invalid west mesh');const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(new Float32Array(buf,8,nv*3),3));geo.setIndex(new THREE.BufferAttribute(new Uint32Array(buf,8+nv*12,ni),1));const o={geo,photo,depth};if(this.disposed){destroy(o);return null}this.cache.set(q.id,o);return o})().finally(()=>this.pending.delete(q.id));this.pending.set(q.id,job);return job;}
  async update(camera){if(this.disposed)return;this.U.eye.value.copy(camera.position);const eye=camera.position.clone().add(this.origin),dist=q=>eye.distanceTo(new THREE.Vector3(...q.cameraWorldM));const S=this.meta.sources.slice().sort((a,b)=>dist(a)-dist(b)).slice(0,3);
- if(!this.enabled||this.mode!=='dusk'||!S.length||dist(S[0])>(this.meta.maxSourceDistanceM??8.5)){this.mesh.visible=false;for(const e of this.extraMeshes)e.visible=false;return}
+ if(!this.enabled||(!this.meta.inferredAlternateLighting&&this.mode!=='dusk')||!S.length||dist(S[0])>(this.meta.maxSourceDistanceM??8.5)){this.mesh.visible=false;for(const e of this.extraMeshes)e.visible=false;return}
  if(S.length<3)return;const sig=S.map(v=>v.id).join('|');if(sig===this.signature){this.mesh.visible=!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible;return}this.signature=sig;const epoch=++this.epoch;
  try{const objs=await Promise.all(S.map(q=>this.acquire(q)));if(this.disposed||epoch!==this.epoch||objs.some(v=>!v))return;
  const delta=this.origin.clone().sub(new THREE.Vector3(...this.meta.origin));this.mesh.position.copy(delta).multiplyScalar(-1);this.mesh.geometry=objs[0].geo;for(let j=0;j<this.extraMeshes.length;j++){const e=this.extraMeshes[j];e.position.copy(this.mesh.position);e.geometry=objs[j+1].geo;}for(let i=0;i<3;i++){const q=S[i],o=objs[i],r=q.rotationWorldToCamera;this.U['photo'+i].value=o.photo;this.U['depth'+i].value=o.depth;this.U['rot'+i].value.set(...r[0],...r[1],...r[2]);this.U['tr'+i].value.set(...q.translationLocal).add(delta.clone().applyMatrix3(this.U['rot'+i].value));this.U['src'+i].value.set(...q.cameraWorldM).sub(this.origin);this.U['k'+i].value.set(...q.intrinsicsNormalized)}
- this.active=S.map(q=>q.id);const want=new Set(this.active);for(const [id,o] of this.cache)if(!want.has(id)){destroy(o);this.cache.delete(id)}this.mesh.visible=this.enabled&&this.mode==='dusk';for(const e of this.extraMeshes)e.visible=this.mesh.visible;
+ this.active=S.map(q=>q.id);const want=new Set(this.active);for(const [id,o] of this.cache)if(!want.has(id)){destroy(o);this.cache.delete(id)}this.mesh.visible=this.enabled&&(this.mode==='dusk'||!!this.meta.inferredAlternateLighting);for(const e of this.extraMeshes)e.visible=this.mesh.visible;
  }catch(e){this.signature=null;throw e}}
- setMode(mode){this.mode=mode;this.mesh.visible=this.enabled&&mode==='dusk'&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
- setEnabled(v){this.enabled=!!v;this.mesh.visible=this.enabled&&this.mode==='dusk'&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
+ setMode(mode){this.mode=mode;this.U.lightingMode.value=mode==='night'?2:mode==='day'?1:0;this.mesh.visible=this.enabled&&(mode==='dusk'||!!this.meta.inferredAlternateLighting)&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
+ setEnabled(v){this.enabled=!!v;this.mesh.visible=this.enabled&&(this.mode==='dusk'||!!this.meta.inferredAlternateLighting)&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
  stats(){return {enabled:this.enabled,visible:this.mesh.visible,resident:this.cache.size,pending:this.pending.size,active:this.active??[],triangles:this.mesh.visible?[this.mesh,...this.extraMeshes].reduce((s,m)=>s+(m.geometry.index?.count??0)/3,0):0}}
  dispose(){this.disposed=true;this.epoch++;this.scene.remove(this.mesh);for(const e of this.extraMeshes)this.scene.remove(e);this.placeholder.dispose();this.material.dispose();for(const o of this.cache.values())destroy(o);this.cache.clear()}
 }
