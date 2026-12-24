@@ -28,7 +28,12 @@ def main():
   vis=np.zeros(n,bool);hit=np.zeros(n,bool);fp=np.zeros(n,np.float32)
   for row in rows:
    R=Rotation.from_quat(np.asarray(row['quatWXYZ'])[[1,2,3,0]]).as_matrix().astype(np.float32);t=np.asarray(row['translation'],np.float32);pc=xyz@R.T+t;z=pc[:,2];u=np.rint(pc[:,0]/np.maximum(z,.05)*fx+size/2-.5).astype(int);v=np.rint(pc[:,1]/np.maximum(z,.05)*fx+size/2-.5).astype(int)
-   ix=np.flatnonzero((z>.4)&(z<160)&(u>=0)&(u<size)&(v>=0)&(v<size));u0=u[ix];v0=v[ix];alpha=np.asarray(Image.open(a.dataset/'train/images'/row['name']).getchannel('A'))>128
+   ix=np.flatnonzero((z>.4)&(z<160)&(u>=0)&(u<size)&(v>=0)&(v<size));u0=u[ix];v0=v[ix];im=Image.open(a.dataset/'train/images'/row['name'])
+   if 'A' in im.getbands():alpha=np.asarray(im.getchannel('A'))>128
+   else:
+    maskpath=a.dataset/'train/masks'/(Path(row['name']).stem+'.png')
+    if not maskpath.exists():maskpath=a.dataset/'train/masks'/(row['name']+'.png')
+    alpha=np.asarray(Image.open(maskpath).convert('L'))>128
    X,Y,Z=pc[ix].T;J=np.zeros((len(ix),2,3),np.float32);J[:,0,0]=fx/Z;J[:,0,2]=-fx*X/Z**2;J[:,1,1]=fx/Z;J[:,1,2]=-fx*Y/Z**2;J=J@R
    A=J@cov[ix]@J.transpose(0,2,1);val,axes=np.linalg.eigh(A);offset=axes*np.sqrt(np.maximum(val,1e-4))[:,None,:]*1.75
    yes=alpha[v0,u0];acc=yes.astype(np.float32)

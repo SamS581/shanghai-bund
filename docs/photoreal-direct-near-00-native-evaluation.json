@@ -1,0 +1,869 @@
+{
+  "gpu": {
+    "elapsed_s": 660.4220000000205,
+    "time_cap": true,
+    "temperature_cap": false,
+    "max_temperature_C": 62,
+    "peak_memory_MiB": 2095,
+    "exit_code": 1,
+    "complete_checkpoints": [
+      "export_0500.ply",
+      "export_1000.ply",
+      "export_1500.ply",
+      "export_2000.ply",
+      "export_2500.ply",
+      "export_3000.ply",
+      "export_3500.ply",
+      "export_4000.ply",
+      "export_4500.ply",
+      "export_5000.ply"
+    ]
+  },
+  "fixtureExclusion": {
+    "tile": "near-00",
+    "coreZ": [
+      -201.74618675486425,
+      -163.6095148068256
+    ],
+    "newFull": 400000,
+    "newOwnedNear": 304848,
+    "previousCore": 32223,
+    "retainedOldOutsideNewSupport": 7437,
+    "newCore": 312285,
+    "baselineLocalNear": 60602,
+    "candidateLocalNear": 340664,
+    "originM": [
+      58.79286488137843,
+      2.0385003113340723,
+      226.02270036709996
+    ],
+    "limits": "Disjoint world longitudinal ownership. Geometry filtered to exclude ground, far sky and physical rail/lamps. Retain old unsupported neighborhoods by center-distance heuristic. Validate actual off-axis views before defaulting."
+  },
+  "trainingOnlySupportFilter": {
+    "input": 312285,
+    "kept": 261856,
+    "removed": 50429,
+    "covarianceCapped": 30023,
+    "covarianceShrunk": 23054,
+    "trainingPanoramas": 12,
+    "nearSeedSupport": 262680,
+    "limits": "Heuristic train-only support. Masks are conditioned on training stereo geometry, potentially omit valid occluded objects. Compare withheld visuals before promotion."
+  },
+  "core": {
+    "tile": "near-00",
+    "trainingSupportFilteredCore": 261856,
+    "retainedLegacyOutsideFilteredSupport": 7885,
+    "finalCore": 269741,
+    "localNeighborhood": 298120
+  },
+  "metrics": {
+    "previous": {
+      "model": "baseline.npz",
+      "side": 640,
+      "points": 60602,
+      "views": [
+        {
+          "name": "1515658460441551_0_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 49728,
+          "coveredColorMAE": 0.06675801426172256,
+          "staticCoverage": 0.7124758687258688,
+          "alphaIoU": 0.6818444247719487,
+          "alphaMAE": 0.04263289272785187,
+          "opaqueLeakage": 0.0057714106515049934,
+          "premultMAE": 0.015558989718556404
+        },
+        {
+          "name": "1515658460441551_180_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 26123,
+          "coveredColorMAE": 0.12760940194129944,
+          "staticCoverage": 0.1247942426214447,
+          "alphaIoU": 0.11206600206256445,
+          "alphaMAE": 0.06394412368535995,
+          "opaqueLeakage": 0.007726316340267658,
+          "premultMAE": 0.027716509997844696
+        },
+        {
+          "name": "1515658460441551_240_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 109856,
+          "coveredColorMAE": 0.07882159948348999,
+          "staticCoverage": 0.6231066122924556,
+          "alphaIoU": 0.48504173575386533,
+          "alphaMAE": 0.17904961109161377,
+          "opaqueLeakage": 0.09978789836168289,
+          "premultMAE": 0.05800512805581093
+        },
+        {
+          "name": "1515658460441551_300_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 152953,
+          "coveredColorMAE": 0.07184698432683945,
+          "staticCoverage": 0.7817303354625277,
+          "alphaIoU": 0.648581796878814,
+          "alphaMAE": 0.1606166660785675,
+          "opaqueLeakage": 0.1152549609541893,
+          "premultMAE": 0.039755791425704956
+        },
+        {
+          "name": "1515658460441551_0_-55.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 11628,
+          "coveredColorMAE": 0.14426420629024506,
+          "staticCoverage": 0.43395252837977294,
+          "alphaIoU": 0.43058281423329636,
+          "alphaMAE": 0.017151949927210808,
+          "opaqueLeakage": 0.0003987324016634375,
+          "premultMAE": 0.005150080192834139
+        },
+        {
+          "name": "1515658460441551_180_-55.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 843,
+          "coveredColorMAE": 0.07330454140901566,
+          "staticCoverage": 0.9442467378410438,
+          "alphaIoU": 0.25636070853462156,
+          "alphaMAE": 0.005529923364520073,
+          "opaqueLeakage": 0.005293720867484808,
+          "premultMAE": 0.0005906776059418917
+        },
+        {
+          "name": "1515658460441551_270_-55.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 43360,
+          "coveredColorMAE": 0.06977856904268265,
+          "staticCoverage": 0.5141143911439114,
+          "alphaIoU": 0.3681950317124736,
+          "alphaMAE": 0.09546662122011185,
+          "opaqueLeakage": 0.045415811240673065,
+          "premultMAE": 0.011128313839435577
+        },
+        {
+          "name": "2507512109657329_0_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 28335,
+          "coveredColorMAE": 0.08691519498825073,
+          "staticCoverage": 0.7412387506617257,
+          "alphaIoU": 0.653667797454172,
+          "alphaMAE": 0.030075237154960632,
+          "opaqueLeakage": 0.010175084695219994,
+          "premultMAE": 0.016121037304401398
+        },
+        {
+          "name": "2507512109657329_120_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 421,
+          "coveredColorMAE": 0.04169076308608055,
+          "staticCoverage": 0.026128266033254157,
+          "alphaIoU": 0.020833333333333332,
+          "alphaMAE": 0.001444215071387589,
+          "opaqueLeakage": 0.00033139385050162673,
+          "premultMAE": 0.0008330231066793203
+        },
+        {
+          "name": "2507512109657329_180_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 49571,
+          "coveredColorMAE": 0.08670637756586075,
+          "staticCoverage": 0.7197756752940228,
+          "alphaIoU": 0.698074816090155,
+          "alphaMAE": 0.040820904076099396,
+          "opaqueLeakage": 0.003993671853095293,
+          "premultMAE": 0.02003110572695732
+        },
+        {
+          "name": "2507512109657329_240_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 157638,
+          "coveredColorMAE": 0.07307551801204681,
+          "staticCoverage": 0.8143594818508227,
+          "alphaIoU": 0.7502776121845449,
+          "alphaMAE": 0.11232244223356247,
+          "opaqueLeakage": 0.050958096981048584,
+          "premultMAE": 0.046844709664583206
+        },
+        {
+          "name": "2507512109657329_300_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 137612,
+          "coveredColorMAE": 0.08513668179512024,
+          "staticCoverage": 0.8404426939511089,
+          "alphaIoU": 0.7420536642328274,
+          "alphaMAE": 0.10801467299461365,
+          "opaqueLeakage": 0.06544680893421173,
+          "premultMAE": 0.04709617421030998
+        },
+        {
+          "name": "2507512109657329_0_-55.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 593,
+          "coveredColorMAE": 0.22004352509975433,
+          "staticCoverage": 0.524451939291737,
+          "alphaIoU": 0.05393687131460284,
+          "alphaMAE": 0.013507354073226452,
+          "opaqueLeakage": 0.012620662339031696,
+          "premultMAE": 0.005413401406258345
+        },
+        {
+          "name": "2507512109657329_180_-55.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 10211,
+          "coveredColorMAE": 0.11026007682085037,
+          "staticCoverage": 0.512682401331897,
+          "alphaIoU": 0.5089441959945558,
+          "alphaMAE": 0.013597304001450539,
+          "opaqueLeakage": 0.0003979238972533494,
+          "premultMAE": 0.0049695661291480064
+        },
+        {
+          "name": "2507512109657329_270_-55.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 55489,
+          "coveredColorMAE": 0.10323653370141983,
+          "staticCoverage": 0.636396402890663,
+          "alphaIoU": 0.5799379218603734,
+          "alphaMAE": 0.06828708201646805,
+          "opaqueLeakage": 0.016227567568421364,
+          "premultMAE": 0.01809358038008213
+        },
+        {
+          "name": "29712271535075107_0_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 37615,
+          "coveredColorMAE": 0.07373985648155212,
+          "staticCoverage": 0.557410607470424,
+          "alphaIoU": 0.5452488687782805,
+          "alphaMAE": 0.045491352677345276,
+          "opaqueLeakage": 0.0020721929613500834,
+          "premultMAE": 0.015277957543730736
+        },
+        {
+          "name": "29712271535075107_120_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 811,
+          "coveredColorMAE": 0.2166156768798828,
+          "staticCoverage": 0.06658446362515413,
+          "alphaIoU": 0.06658446362515413,
+          "alphaMAE": 0.0019236187217757106,
+          "opaqueLeakage": 0.0,
+          "premultMAE": 0.0009244219399988651
+        },
+        {
+          "name": "29712271535075107_180_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 45083,
+          "coveredColorMAE": 0.049757227301597595,
+          "staticCoverage": 0.7908746090544108,
+          "alphaIoU": 0.7580041668438284,
+          "alphaMAE": 0.030630875378847122,
+          "opaqueLeakage": 0.004747327417135239,
+          "premultMAE": 0.012141603976488113
+        },
+        {
+          "name": "29712271535075107_240_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 144713,
+          "coveredColorMAE": 0.10129553079605103,
+          "staticCoverage": 0.8307201149862141,
+          "alphaIoU": 0.7698553991572422,
+          "alphaMAE": 0.09585892409086227,
+          "opaqueLeakage": 0.03960857167840004,
+          "premultMAE": 0.05251225829124451
+        },
+        {
+          "name": "29712271535075107_300_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 115275,
+          "coveredColorMAE": 0.12038850784301758,
+          "staticCoverage": 0.7558620689655172,
+          "alphaIoU": 0.6681953082462289,
+          "alphaMAE": 0.11372331529855728,
+          "opaqueLeakage": 0.04910338670015335,
+          "premultMAE": 0.06047501787543297
+        },
+        {
+          "name": "29712271535075107_0_-55.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 18987,
+          "coveredColorMAE": 0.10722561925649643,
+          "staticCoverage": 0.2770316532364249,
+          "alphaIoU": 0.2673443456162643,
+          "alphaMAE": 0.0355897918343544,
+          "opaqueLeakage": 0.0020187944173812866,
+          "premultMAE": 0.00893172062933445
+        },
+        {
+          "name": "29712271535075107_180_-55.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 1343,
+          "coveredColorMAE": 0.179353266954422,
+          "staticCoverage": 0.19731943410275501,
+          "alphaIoU": 0.11969286359530262,
+          "alphaMAE": 0.004919370636343956,
+          "opaqueLeakage": 0.002121918834745884,
+          "premultMAE": 0.0018048497149720788
+        },
+        {
+          "name": "29712271535075107_270_-55.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 26523,
+          "coveredColorMAE": 0.10200384259223938,
+          "staticCoverage": 0.554726086792595,
+          "alphaIoU": 0.43402460249564884,
+          "alphaMAE": 0.050301551818847656,
+          "opaqueLeakage": 0.0194103866815567,
+          "premultMAE": 0.01887381076812744
+        }
+      ],
+      "aggregate": {
+        "coveredColorMAE": 0.10390554417086684,
+        "staticCoverage": 0.5643663202611197,
+        "alphaIoU": 0.46171081499000427,
+        "alphaMAE": 0.05786520870321471,
+        "opaqueLeakage": 0.02429924520117271,
+        "premultMAE": 0.021228249108864238
+      },
+      "limits": "Reference alpha is derived from actual heldout RGB and the specified silhouette process; geometry-conditioned masks are not independent shape ground truth. Imperfect boundaries and occluded buildings. RGB and opacity metrics not a full realism guarantee."
+    },
+    "raw": {
+      "model": "candidate.npz",
+      "side": 640,
+      "points": 340664,
+      "views": [
+        {
+          "name": "1515658460441551_0_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 49728,
+          "coveredColorMAE": 0.07181579619646072,
+          "staticCoverage": 0.9587556306306306,
+          "alphaIoU": 0.7038961805914399,
+          "alphaMAE": 0.06277621537446976,
+          "opaqueLeakage": 0.06101970374584198,
+          "premultMAE": 0.04148349165916443
+        },
+        {
+          "name": "1515658460441551_180_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 26123,
+          "coveredColorMAE": 0.12760940194129944,
+          "staticCoverage": 0.1247942426214447,
+          "alphaIoU": 0.11206600206256445,
+          "alphaMAE": 0.06394412368535995,
+          "opaqueLeakage": 0.007726316340267658,
+          "premultMAE": 0.027716509997844696
+        },
+        {
+          "name": "1515658460441551_240_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 109856,
+          "coveredColorMAE": 0.08241982012987137,
+          "staticCoverage": 0.6314903145936499,
+          "alphaIoU": 0.48254107368918936,
+          "alphaMAE": 0.1843183934688568,
+          "opaqueLeakage": 0.11115420609712601,
+          "premultMAE": 0.06367529183626175
+        },
+        {
+          "name": "1515658460441551_300_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 152953,
+          "coveredColorMAE": 0.06110893189907074,
+          "staticCoverage": 0.9030224971069544,
+          "alphaIoU": 0.6790126491423852,
+          "alphaMAE": 0.16967521607875824,
+          "opaqueLeakage": 0.1986149251461029,
+          "premultMAE": 0.061641667038202286
+        },
+        {
+          "name": "1515658460441551_0_-55.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 11628,
+          "coveredColorMAE": 0.15912337601184845,
+          "staticCoverage": 0.9301685586515308,
+          "alphaIoU": 0.5037961712236247,
+          "alphaMAE": 0.03709600120782852,
+          "opaqueLeakage": 0.03303874284029007,
+          "premultMAE": 0.01736174337565899
+        },
+        {
+          "name": "1515658460441551_180_-55.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 843,
+          "coveredColorMAE": 0.07330454140901566,
+          "staticCoverage": 0.9442467378410438,
+          "alphaIoU": 0.25636070853462156,
+          "alphaMAE": 0.005529923364520073,
+          "opaqueLeakage": 0.005293720867484808,
+          "premultMAE": 0.0005906776059418917
+        },
+        {
+          "name": "1515658460441551_270_-55.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 43360,
+          "coveredColorMAE": 0.06688308715820312,
+          "staticCoverage": 0.6079335793357934,
+          "alphaIoU": 0.3855435784177502,
+          "alphaMAE": 0.10452702641487122,
+          "opaqueLeakage": 0.06719715148210526,
+          "premultMAE": 0.016284314915537834
+        },
+        {
+          "name": "2507512109657329_0_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 28335,
+          "coveredColorMAE": 0.09195653349161148,
+          "staticCoverage": 0.9740603493912123,
+          "alphaIoU": 0.457370121799652,
+          "alphaMAE": 0.10603942722082138,
+          "opaqueLeakage": 0.10678570717573166,
+          "premultMAE": 0.072870634496212
+        },
+        {
+          "name": "2507512109657329_120_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 421,
+          "coveredColorMAE": 0.0741959661245346,
+          "staticCoverage": 0.3491686460807601,
+          "alphaIoU": 0.08770883054892602,
+          "alphaMAE": 0.01401506643742323,
+          "opaqueLeakage": 0.013331359252333641,
+          "premultMAE": 0.010180911980569363
+        },
+        {
+          "name": "2507512109657329_180_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 49571,
+          "coveredColorMAE": 0.0694829523563385,
+          "staticCoverage": 0.8328256440257409,
+          "alphaIoU": 0.7477359994204158,
+          "alphaMAE": 0.04172636196017265,
+          "opaqueLeakage": 0.02047438733279705,
+          "premultMAE": 0.024456975981593132
+        },
+        {
+          "name": "2507512109657329_240_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 157638,
+          "coveredColorMAE": 0.055849358439445496,
+          "staticCoverage": 0.9313553838541468,
+          "alphaIoU": 0.718177371227315,
+          "alphaMAE": 0.16019366681575775,
+          "opaqueLeakage": 0.19350683689117432,
+          "premultMAE": 0.06378786265850067
+        },
+        {
+          "name": "2507512109657329_300_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 137612,
+          "coveredColorMAE": 0.06198080629110336,
+          "staticCoverage": 0.9755399238438508,
+          "alphaIoU": 0.6342890081644995,
+          "alphaMAE": 0.2082597315311432,
+          "opaqueLeakage": 0.2796223759651184,
+          "premultMAE": 0.11146292090415955
+        },
+        {
+          "name": "2507512109657329_0_-55.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 593,
+          "coveredColorMAE": 0.1918315440416336,
+          "staticCoverage": 0.7925801011804384,
+          "alphaIoU": 0.011690088297475438,
+          "alphaMAE": 0.15038399398326874,
+          "opaqueLeakage": 0.15011994540691376,
+          "premultMAE": 0.08935733139514923
+        },
+        {
+          "name": "2507512109657329_180_-55.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 10211,
+          "coveredColorMAE": 0.0844130590558052,
+          "staticCoverage": 0.8748408578983449,
+          "alphaIoU": 0.38773384261469684,
+          "alphaMAE": 0.0648827850818634,
+          "opaqueLeakage": 0.061540961265563965,
+          "premultMAE": 0.042581088840961456
+        },
+        {
+          "name": "2507512109657329_270_-55.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 55489,
+          "coveredColorMAE": 0.08592061698436737,
+          "staticCoverage": 0.9442592225486133,
+          "alphaIoU": 0.5950236778450322,
+          "alphaMAE": 0.11916719377040863,
+          "opaqueLeakage": 0.11257394403219223,
+          "premultMAE": 0.04144042357802391
+        },
+        {
+          "name": "29712271535075107_0_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 37615,
+          "coveredColorMAE": 0.12076996266841888,
+          "staticCoverage": 0.893367007842616,
+          "alphaIoU": 0.5403875532684731,
+          "alphaMAE": 0.08401040732860565,
+          "opaqueLeakage": 0.07367643713951111,
+          "premultMAE": 0.049807220697402954
+        },
+        {
+          "name": "29712271535075107_120_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 811,
+          "coveredColorMAE": 0.31238853931427,
+          "staticCoverage": 0.5067817509247842,
+          "alphaIoU": 0.39980544747081714,
+          "alphaMAE": 0.00211094762198627,
+          "opaqueLeakage": 0.0010674766963347793,
+          "premultMAE": 0.0014645431656390429
+        },
+        {
+          "name": "29712271535075107_180_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 45083,
+          "coveredColorMAE": 0.05624052509665489,
+          "staticCoverage": 0.9157553845130093,
+          "alphaIoU": 0.7211983579351908,
+          "alphaMAE": 0.054131049662828445,
+          "opaqueLeakage": 0.04848070815205574,
+          "premultMAE": 0.03394137695431709
+        },
+        {
+          "name": "29712271535075107_240_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 144713,
+          "coveredColorMAE": 0.07718954235315323,
+          "staticCoverage": 0.970051066593879,
+          "alphaIoU": 0.7520733327618722,
+          "alphaMAE": 0.13762223720550537,
+          "opaqueLeakage": 0.17294393479824066,
+          "premultMAE": 0.0952138900756836
+        },
+        {
+          "name": "29712271535075107_300_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 115275,
+          "coveredColorMAE": 0.11596998572349548,
+          "staticCoverage": 0.9435176751247017,
+          "alphaIoU": 0.5644360258439503,
+          "alphaMAE": 0.22993354499340057,
+          "opaqueLeakage": 0.27260857820510864,
+          "premultMAE": 0.1515306979417801
+        },
+        {
+          "name": "29712271535075107_0_-55.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 18987,
+          "coveredColorMAE": 0.15259499847888947,
+          "staticCoverage": 0.7388212987833781,
+          "alphaIoU": 0.47465656087162483,
+          "alphaMAE": 0.08535462617874146,
+          "opaqueLeakage": 0.07310932129621506,
+          "premultMAE": 0.04925603047013283
+        },
+        {
+          "name": "29712271535075107_180_-55.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 1343,
+          "coveredColorMAE": 0.16131581366062164,
+          "staticCoverage": 0.7073715562174236,
+          "alphaIoU": 0.06563039723661486,
+          "alphaMAE": 0.04755373299121857,
+          "opaqueLeakage": 0.04664631932973862,
+          "premultMAE": 0.027902161702513695
+        },
+        {
+          "name": "29712271535075107_270_-55.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 26523,
+          "coveredColorMAE": 0.13026049733161926,
+          "staticCoverage": 0.8611016853297139,
+          "alphaIoU": 0.3287748139404321,
+          "alphaMAE": 0.12951131165027618,
+          "opaqueLeakage": 0.1241663470864296,
+          "premultMAE": 0.06814321875572205
+        }
+      ],
+      "aggregate": {
+        "coveredColorMAE": 0.10802720244164052,
+        "staticCoverage": 0.796165613692768,
+        "alphaIoU": 0.4613003388221115,
+        "alphaMAE": 0.09838099930556896,
+        "opaqueLeakage": 0.09716084376281209,
+        "premultMAE": 0.050528303740303156
+      },
+      "limits": "Reference alpha is derived from actual heldout RGB and the specified silhouette process; geometry-conditioned masks are not independent shape ground truth. Imperfect boundaries and occluded buildings. RGB and opacity metrics not a full realism guarantee."
+    },
+    "filtered": {
+      "model": "candidate.npz",
+      "side": 640,
+      "points": 298120,
+      "views": [
+        {
+          "name": "1515658460441551_0_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 49728,
+          "coveredColorMAE": 0.0805375948548317,
+          "staticCoverage": 0.7825571106821106,
+          "alphaIoU": 0.7393931333244665,
+          "alphaMAE": 0.036999136209487915,
+          "opaqueLeakage": 0.008393562398850918,
+          "premultMAE": 0.01592053845524788
+        },
+        {
+          "name": "1515658460441551_180_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 26123,
+          "coveredColorMAE": 0.12760940194129944,
+          "staticCoverage": 0.1247942426214447,
+          "alphaIoU": 0.11206600206256445,
+          "alphaMAE": 0.06394412368535995,
+          "opaqueLeakage": 0.007726316340267658,
+          "premultMAE": 0.027716509997844696
+        },
+        {
+          "name": "1515658460441551_240_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 109856,
+          "coveredColorMAE": 0.078786700963974,
+          "staticCoverage": 0.6235890620448588,
+          "alphaIoU": 0.48541728667998807,
+          "alphaMAE": 0.17902284860610962,
+          "opaqueLeakage": 0.09982399642467499,
+          "premultMAE": 0.05795562267303467
+        },
+        {
+          "name": "1515658460441551_300_0.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 152953,
+          "coveredColorMAE": 0.0799243226647377,
+          "staticCoverage": 0.7966761031166437,
+          "alphaIoU": 0.6585029749198852,
+          "alphaMAE": 0.15698260068893433,
+          "opaqueLeakage": 0.11882171779870987,
+          "premultMAE": 0.04039985314011574
+        },
+        {
+          "name": "1515658460441551_0_-55.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 11628,
+          "coveredColorMAE": 0.1658409833908081,
+          "staticCoverage": 0.5640694874441005,
+          "alphaIoU": 0.5465833333333333,
+          "alphaMAE": 0.015459366142749786,
+          "opaqueLeakage": 0.0021040677092969418,
+          "premultMAE": 0.0049614813178777695
+        },
+        {
+          "name": "1515658460441551_180_-55.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 843,
+          "coveredColorMAE": 0.07330454140901566,
+          "staticCoverage": 0.9442467378410438,
+          "alphaIoU": 0.25636070853462156,
+          "alphaMAE": 0.005529923364520073,
+          "opaqueLeakage": 0.005293720867484808,
+          "premultMAE": 0.0005906776059418917
+        },
+        {
+          "name": "1515658460441551_270_-55.png",
+          "photoId": "1515658460441551",
+          "staticPixels": 43360,
+          "coveredColorMAE": 0.07209433615207672,
+          "staticCoverage": 0.5267066420664207,
+          "alphaIoU": 0.3748604819118902,
+          "alphaMAE": 0.09559335559606552,
+          "opaqueLeakage": 0.04717281833291054,
+          "premultMAE": 0.01145357359200716
+        },
+        {
+          "name": "2507512109657329_0_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 28335,
+          "coveredColorMAE": 0.0813445895910263,
+          "staticCoverage": 0.8125286747838363,
+          "alphaIoU": 0.6951808684099281,
+          "alphaMAE": 0.028296107426285744,
+          "opaqueLeakage": 0.012808814644813538,
+          "premultMAE": 0.014533339999616146
+        },
+        {
+          "name": "2507512109657329_120_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 421,
+          "coveredColorMAE": 0.0692276880145073,
+          "staticCoverage": 0.004750593824228029,
+          "alphaIoU": 0.004,
+          "alphaMAE": 0.0015458010602742434,
+          "opaqueLeakage": 0.0004448102554306388,
+          "premultMAE": 0.0010083910310640931
+        },
+        {
+          "name": "2507512109657329_180_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 49571,
+          "coveredColorMAE": 0.07564033567905426,
+          "staticCoverage": 0.7222569647576204,
+          "alphaIoU": 0.7041597010522175,
+          "alphaMAE": 0.03958049789071083,
+          "opaqueLeakage": 0.003786528017371893,
+          "premultMAE": 0.018802432343363762
+        },
+        {
+          "name": "2507512109657329_240_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 157638,
+          "coveredColorMAE": 0.06730640679597855,
+          "staticCoverage": 0.8112320633349827,
+          "alphaIoU": 0.7474356051971734,
+          "alphaMAE": 0.11469843983650208,
+          "opaqueLeakage": 0.051855336874723434,
+          "premultMAE": 0.04247783496975899
+        },
+        {
+          "name": "2507512109657329_300_0.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 137612,
+          "coveredColorMAE": 0.09281770884990692,
+          "staticCoverage": 0.8454858587913845,
+          "alphaIoU": 0.7432256333601626,
+          "alphaMAE": 0.10935941338539124,
+          "opaqueLeakage": 0.06857815384864807,
+          "premultMAE": 0.04557967185974121
+        },
+        {
+          "name": "2507512109657329_0_-55.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 593,
+          "coveredColorMAE": 0.12516705691814423,
+          "staticCoverage": 0.4822934232715008,
+          "alphaIoU": 0.052,
+          "alphaMAE": 0.013156895525753498,
+          "opaqueLeakage": 0.012262809090316296,
+          "premultMAE": 0.005340783391147852
+        },
+        {
+          "name": "2507512109657329_180_-55.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 10211,
+          "coveredColorMAE": 0.0846356526017189,
+          "staticCoverage": 0.5501909705219861,
+          "alphaIoU": 0.5399846212995002,
+          "alphaMAE": 0.012684661895036697,
+          "opaqueLeakage": 0.0010317041305825114,
+          "premultMAE": 0.004008275922387838
+        },
+        {
+          "name": "2507512109657329_270_-55.png",
+          "photoId": "2507512109657329",
+          "staticPixels": 55489,
+          "coveredColorMAE": 0.08789205551147461,
+          "staticCoverage": 0.6305754293643785,
+          "alphaIoU": 0.5726771305586016,
+          "alphaMAE": 0.0701543390750885,
+          "opaqueLeakage": 0.01852552220225334,
+          "premultMAE": 0.015579679980874062
+        },
+        {
+          "name": "29712271535075107_0_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 37615,
+          "coveredColorMAE": 0.11259635537862778,
+          "staticCoverage": 0.6713279276884222,
+          "alphaIoU": 0.6488347593720291,
+          "alphaMAE": 0.03805415332317352,
+          "opaqueLeakage": 0.0037831622175872326,
+          "premultMAE": 0.01235685870051384
+        },
+        {
+          "name": "29712271535075107_120_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 811,
+          "coveredColorMAE": 0.1478351503610611,
+          "staticCoverage": 0.09124537607891492,
+          "alphaIoU": 0.09124537607891492,
+          "alphaMAE": 0.0018630970735102892,
+          "opaqueLeakage": 1.3989596254759817e-06,
+          "premultMAE": 0.000854864192660898
+        },
+        {
+          "name": "29712271535075107_180_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 45083,
+          "coveredColorMAE": 0.052218325436115265,
+          "staticCoverage": 0.8011001929773972,
+          "alphaIoU": 0.7665336616011545,
+          "alphaMAE": 0.029282396659255028,
+          "opaqueLeakage": 0.0051074884831905365,
+          "premultMAE": 0.012052631005644798
+        },
+        {
+          "name": "29712271535075107_240_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 144713,
+          "coveredColorMAE": 0.0772455483675003,
+          "staticCoverage": 0.8424122228134308,
+          "alphaIoU": 0.7771473741919855,
+          "alphaMAE": 0.09815860539674759,
+          "opaqueLeakage": 0.042990170419216156,
+          "premultMAE": 0.041357267647981644
+        },
+        {
+          "name": "29712271535075107_300_0.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 115275,
+          "coveredColorMAE": 0.10454261302947998,
+          "staticCoverage": 0.8116157015831706,
+          "alphaIoU": 0.7092423851903513,
+          "alphaMAE": 0.10769163072109222,
+          "opaqueLeakage": 0.0559907890856266,
+          "premultMAE": 0.04837864264845848
+        },
+        {
+          "name": "29712271535075107_0_-55.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 18987,
+          "coveredColorMAE": 0.1680452972650528,
+          "staticCoverage": 0.39700847948596407,
+          "alphaIoU": 0.38421937917325044,
+          "alphaMAE": 0.030572321265935898,
+          "opaqueLeakage": 0.0021626970265060663,
+          "premultMAE": 0.007065528072416782
+        },
+        {
+          "name": "29712271535075107_180_-55.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 1343,
+          "coveredColorMAE": 0.23578502237796783,
+          "staticCoverage": 0.26209977661950856,
+          "alphaIoU": 0.14877430262045646,
+          "alphaMAE": 0.005059216637164354,
+          "opaqueLeakage": 0.00246847583912313,
+          "premultMAE": 0.0019569904543459415
+        },
+        {
+          "name": "29712271535075107_270_-55.png",
+          "photoId": "29712271535075107",
+          "staticPixels": 26523,
+          "coveredColorMAE": 0.09470569342374802,
+          "staticCoverage": 0.6107152282924254,
+          "alphaIoU": 0.4637938439513243,
+          "alphaMAE": 0.0509716160595417,
+          "opaqueLeakage": 0.023137379437685013,
+          "premultMAE": 0.019899647682905197
+        }
+      ],
+      "aggregate": {
+        "coveredColorMAE": 0.1023957991729612,
+        "staticCoverage": 0.5960642726089467,
+        "alphaIoU": 0.487897328818426,
+        "alphaMAE": 0.056724371631508286,
+        "opaqueLeakage": 0.025837888713256332,
+        "premultMAE": 0.019576134638476145
+      },
+      "limits": "Reference alpha is derived from actual heldout RGB and the specified silhouette process; geometry-conditioned masks are not independent shape ground truth. Imperfect boundaries and occluded buildings. RGB and opacity metrics not a full realism guarantee."
+    }
+  },
+  "limits": "Native near-only source masks and strict measured seed selection. Raw model has less opacity error than earlier joint-field raw models, but the final strict filter is still necessary. Modest improvement in supported color and premult MAE; translated GPU walkthrough QA pending."
+}
