@@ -1,0 +1,90 @@
+{
+  "method": "Independent road rectification vs selected dusk atlas, unconstrained similarity diagnostic not calibration",
+  "rows": [
+    {
+      "facade": "177993356",
+      "name": "Industrial and Commercial Bank of China",
+      "candidateRoadViews": 14,
+      "matches": []
+    },
+    {
+      "facade": "177995050",
+      "name": "Bank of China Building",
+      "candidateRoadViews": 17,
+      "matches": []
+    },
+    {
+      "facade": "177998982",
+      "name": "Peace Hotel South Building",
+      "candidateRoadViews": 24,
+      "matches": []
+    },
+    {
+      "facade": "177998986",
+      "name": "Fairmont Peace Hotel",
+      "candidateRoadViews": 20,
+      "matches": []
+    },
+    {
+      "facade": "178405872",
+      "name": "Shanghai Council of Trade Unions",
+      "candidateRoadViews": 13,
+      "matches": []
+    },
+    {
+      "facade": "178405875",
+      "name": "Shanghai Foreign Exchange",
+      "candidateRoadViews": 13,
+      "matches": []
+    },
+    {
+      "facade": "178407318",
+      "name": "Shanghai Customs",
+      "candidateRoadViews": 18,
+      "matches": []
+    },
+    {
+      "facade": "178407325",
+      "name": "Shanghai Pudong Development Bank",
+      "candidateRoadViews": 24,
+      "matches": []
+    },
+    {
+      "facade": "178408810",
+      "name": "Bangkok Bank",
+      "candidateRoadViews": 10,
+      "matches": []
+    },
+    {
+      "facade": "178408820",
+      "name": "\u8f6e\u8239\u62db\u5546\u5c40\u5927\u697c",
+      "candidateRoadViews": 16,
+      "matches": []
+    },
+    {
+      "facade": "178408827",
+      "name": "Bund6",
+      "candidateRoadViews": 6,
+      "matches": []
+    },
+    {
+      "facade": "1196704496",
+      "name": "China Merchants Bank",
+      "candidateRoadViews": 11,
+      "matches": []
+    },
+    {
+      "facade": "1196704497",
+      "name": "American International Assurance Building",
+      "candidateRoadViews": 13,
+      "matches": []
+    },
+    {
+      "facade": "1196704498",
+      "name": "Bund18",
+      "candidateRoadViews": 20,
+      "matches": []
+    }
+  ],
+  "limits": "Uses fitted facade planes, with missing depth and source occlusion. Held-out roads never used to fit a global transform; similarity fits are diagnostic only and not evidence of independent image prediction."
+}
