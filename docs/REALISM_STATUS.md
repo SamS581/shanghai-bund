@@ -1383,3 +1383,21 @@ This is a GPU-ready input, not a trained tile. Ten separate cross-time
 day/night-to-dusk PnP diagnostics were all rejected due to insufficient
 depth-supported feature matches. No unvalidated cross-time correction
 was adopted. More robust ground/skyline landmark alignment is needed.
+
+### Native adaptive CPU training at 768 pixels
+The cloud-only 14-minute run grew the augmented 480,130 seeds to 528,143
+and completed 158 Adam steps. At step 150, all twenty frozen held-out
+crops were evaluated at 768 pixels, with baseline and evaluation using the
+same bounded projection. Mean eligible-static RGB error fell from 0.12204
+to 0.07807 (36.0%); mean PSNR improved by 2.10 dB. However opacity coverage
+fell from 75.4% to 68.5% and masked SSIM barely changed (0.6095 to 0.6120).
+The actual renders show bright sky ringing and colorful floor artifacts,
+even as far architectural appearance improves. The result is **not** accepted
+as photorealistic or a default playable scene. Its value is a recovered
+CPU checkpoint, real adaptive growth and a reproducible benchmark.
+The next native run lowers SH learning rate, begins with DC colors, progressively
+enables higher-order SH, isolates the directional sky prior from geometric
+optimization, and uses a masked local SSIM term. The structural loss has
+passed identity and excluded-region invariance checks. Retain the original
+augmented seed package as a production GPU control; do not assume an early
+CPU model is a better GPU warm-start until independently compared.

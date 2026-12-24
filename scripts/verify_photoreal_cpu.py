@@ -33,3 +33,9 @@ for k in new:
  assert torch.all(no.state[new[k]]['exp_avg'][-4:]==0)
  assert torch.allclose(new[k][0],model[k][0])
 print({'interior_gradient_max_relative_error':max(errs),'compositing_max_abs_error':float(np.max(np.abs(out.detach().numpy()[y,x]-expected))),'adaptive_state':stat})
+from train_photoreal_adaptive import masked_dssim
+a=torch.rand(64,64,3);mask=torch.ones(64,64,dtype=torch.bool);mask[20:40,20:40]=False;b=a.clone();b[~mask]=1-b[~mask]
+assert abs(float(masked_dssim(a,a,mask)))<1e-7
+assert abs(float(masked_dssim(a,b,mask)))<1e-7
+assert float(masked_dssim(a,1-a,mask))>.1
+print('masked structural loss identity and dynamic-pixel isolation passed')
