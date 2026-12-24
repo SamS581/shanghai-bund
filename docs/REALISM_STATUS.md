@@ -1021,3 +1021,11 @@ masks and agreement counts identical, maximum float32 depth repacking
 error below 0.061 mm. No holdout depth included. The next session can
 resume true reconstruction without re-downloading or segmenting these
 images. This does not meet the final lifelike target yet.
+
+### Checkpoint 124 — additional southern capture network
+Acquire 32 original-resolution 360-degree panoramas, including 26 new
+ones in the same Mapillary sequence and six exact overlap poses. Preserve
+all previous train/holdout assignments and predeclare four new whole
+holdouts. The calibrated network covers about 208 m longitudinally with
+59 training panoramas and 13 whole-photo holdouts. This is capture
+coverage, not yet completed reconstruction; the prior 127 m route is unchanged.
