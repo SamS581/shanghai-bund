@@ -1,0 +1,36 @@
+{
+  "views": [
+    {
+      "name": "extended-held-A",
+      "pixels": 4304,
+      "Withheld reference": {
+        "fixedMAE": 0.0,
+        "wholeMAE": 0.0
+      },
+      "Prior rail": {
+        "fixedMAE": 0.27668987049590593,
+        "wholeMAE": 0.12431092106438929
+      },
+      "Measured candidate": {
+        "fixedMAE": 0.19095961804796271,
+        "wholeMAE": 0.11697128395629086
+      }
+    },
+    {
+      "name": "extended-held-B",
+      "pixels": 4032,
+      "Withheld reference": {
+        "fixedMAE": 0.0,
+        "wholeMAE": 0.0
+      },
+      "Prior rail": {
+        "fixedMAE": 0.2903471573814711,
+        "wholeMAE": 0.09675827525020425
+      },
+      "Measured candidate": {
+        "fixedMAE": 0.19738756613756614,
+        "wholeMAE": 0.08787518669577206
+      }
+    }
+  ]
+}

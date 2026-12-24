@@ -38,7 +38,7 @@ spark.onBeforeRender=(...args)=>{sparkBeforeRender(...args);if(displayRGB)spark.
 
 scene.add(spark);
 let routeContext=null,foliageBacking=null,pearlLandmark=null,upperLandmark=null,eastFacadeLandmark=null;
-function syncUpper(mode){const meta=sceneMeta?.upperLandmarks;const enabled=!!meta&&meta.default===true&&mode==='dusk';upperLandmark?.setMode(mode,overcastDay);detailLayer?.setUpperClip(meta,enabled);eastLayer?.setUpperClip(meta,enabled);for(const layer of longitudinalLayers)layer.setUpperClip(meta,enabled);}
+function syncUpper(mode){const meta=sceneMeta?.upperLandmarks;const enabled=!!meta&&meta.default===true&&(meta.modes?meta.modes.includes(mode):mode===meta.mode);upperLandmark?.setMode(mode,overcastDay);detailLayer?.setUpperClip(meta,enabled);eastLayer?.setUpperClip(meta,enabled);for(const layer of longitudinalLayers)layer.setUpperClip(meta,enabled);}
 function syncPearl(mode){const meta=sceneMeta?.pearlLandmark;const enabled=!!meta&&meta.default===true&&(meta.modes?meta.modes.includes(mode):mode===meta.mode);pearlLandmark?.setMode(mode,overcastDay);detailLayer?.setPearlClip(meta,enabled);eastLayer?.setPearlClip(meta,enabled);for(const layer of longitudinalLayers)layer.setPearlClip(meta,enabled);}
 let skyLayer=null,waterLayer=null,fixturesLayer=null,fallbackFloor=null,sceneMeta=null,crowdLayer=null;
 let model=null,stream=null, selected=pilot.views.find(v=>v.role==='holdout'&&v.heading===270&&v.pitch===0)??pilot.views[0];
