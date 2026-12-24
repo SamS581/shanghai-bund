@@ -1,0 +1,85 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; direct stereo fence pixels only",
+  "samples": 6928,
+  "fenceSamples": 304,
+  "observedBins": 0,
+  "nodes": [
+    {
+      "zM": 12.0,
+      "offsetM": 6.366035309075798,
+      "measured": false
+    },
+    {
+      "zM": 19.423336471145184,
+      "offsetM": 5.773723507842039,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 8
+    },
+    {
+      "zM": 29.38322466215507,
+      "offsetM": 5.061012142458894,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 12
+    },
+    {
+      "zM": 40.00656443143287,
+      "offsetM": 3.9167167542621044,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 11
+    },
+    {
+      "zM": 49.972497711159654,
+      "offsetM": 4.596953970686494,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 13
+    },
+    {
+      "zM": 60.5651710542492,
+      "offsetM": 5.25000296634272,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 14
+    },
+    {
+      "zM": 70.42863037198754,
+      "offsetM": 5.805360825024611,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 12
+    },
+    {
+      "zM": 80.90713914890436,
+      "offsetM": 5.6447327787538555,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 12
+    },
+    {
+      "zM": 90.73199536996184,
+      "offsetM": 5.620021981881617,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 7
+    },
+    {
+      "zM": 101.04429838692725,
+      "offsetM": 5.982263417594922,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 7
+    },
+    {
+      "zM": 110.63564670243316,
+      "offsetM": 7.28038699276928,
+      "measured": false,
+      "lampAnchored": true,
+      "lampFitViews": 6
+    }
+  ],
+  "limits": "Source-balanced estimate, not survey; unobserved bins interpolated, no claim of exact fence position. Offset from center of training camera track, no road surface inference. No fence bin met the validation threshold. Approximate railing is now guided by independently triangulated lamp centers, not presented as measured fence geometry.",
+  "lampAnchorCount": 10
+}

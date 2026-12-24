@@ -12,20 +12,29 @@ from scipy.optimize import least_squares
 from prepare_mapillary_pilot import rays,project
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('cache',type=Path);p.add_argument('report',type=Path);p.add_argument('--figure',type=Path);a=p.parse_args();cv2.setNumThreads(2)
- meta=json.load(open('data/reconstruction/mapillary-route.json'));pa,pb,pc=meta['ground']['planeYXZ']
+ p=argparse.ArgumentParser();p.add_argument('cache',type=Path);p.add_argument('report',type=Path);p.add_argument('--figure',type=Path);p.add_argument('--prepared',type=Path);p.add_argument('--fine',type=Path);p.add_argument('--ground',type=Path);p.add_argument('--min-z',type=float,default=-115);p.add_argument('--max-z',type=float,default=-13);a=p.parse_args();cv2.setNumThreads(2)
+ if a.prepared:
+    poses=json.load(open(a.prepared/'poses.json'))['poses'];train=[q for q in poses if q['role']=='train'];hold={q['id']:q for q in poses if q['role']=='holdout'}
+    pa,pb,pc=json.load(open(a.ground))['planeYXZ'];track=np.array(sorted([q['cameraLocalM'] for q in train],key=lambda q:q[2]))
+ else:
+    meta=json.load(open('data/reconstruction/mapillary-route.json'));pa,pb,pc=meta['ground']['planeYXZ']
+    train=[q['pose'] for q in meta['views']];hold={q['id']:q for file in ['mapillary-pilot-split.json','mapillary-north-poses.json'] for q in json.load(open('data/reconstruction/'+file))['poses'] if q['role']=='holdout'}
+    assert set(hold)==set(meta['wholeHoldoutIds'])
+ assert not set(hold)&{q['id'] for q in train}
  def gy(x,z):return pa*x+pb*z+pc
- train=[q['pose'] for q in meta['views']];hold={q['id']:q for file in ['mapillary-pilot-split.json','mapillary-north-poses.json'] for q in json.load(open('data/reconstruction/'+file))['poses'] if q['role']=='holdout'}
- assert set(hold)==set(meta['wholeHoldoutIds']);assert not set(hold)&{q['id'] for q in train}
  P=[];S=[]
- for i,q in enumerate(meta['views']):
-    D=np.array(Image.open(Path('public')/(q['assetBase']+'-depth.webp')).convert('RGB'));v=D[...,2]==255
-    dep=.4*np.exp((D[...,0].astype(np.float32)*256+D[...,1])/65535*np.log(1800/.4));p0=q['pose'];x=np.asarray(p0['cameraLocalM'])+(rays(D.shape[1],D.shape[0])@np.array(p0['rotationCameraToWorld']).T)*dep[...,None]
-    x=x[v];h=x[:,1]-gy(x[:,0],x[:,2]);edge=11.8+(x[:,2]+64)*.045
-    k=(abs(x[:,0]-edge)<1.3)&(x[:,2]>-115)&(x[:,2]<-13)&(h>3.5)&(h<4.7)
+ for i,p0 in enumerate(train):
+    if a.prepared:
+        f=np.load(a.fine/(p0['id']+'-fine.npz'));x=f['world'][f['valid']]
+        cx=np.interp(x[:,2],track[:,2],track[:,0]);edge=cx+6.3;tolerance=3.6
+    else:
+        q=meta['views'][i];D=np.array(Image.open(Path('public')/(q['assetBase']+'-depth.webp')).convert('RGB'));v=D[...,2]==255
+        dep=.4*np.exp((D[...,0].astype(np.float32)*256+D[...,1])/65535*np.log(1800/.4));x=(np.asarray(p0['cameraLocalM'])+(rays(D.shape[1],D.shape[0])@np.array(p0['rotationCameraToWorld']).T)*dep[...,None])[v]
+        edge=11.8+(x[:,2]+64)*.045;tolerance=1.3
+    h=x[:,1]-gy(x[:,0],x[:,2]);k=(abs(x[:,0]-edge)<tolerance)&(x[:,2]>a.min_z)&(x[:,2]<a.max_z)&(h>3.5)&(h<4.7)
     P.append(x[k]);S.append(np.full(k.sum(),i))
  P=np.concatenate(P);S=np.concatenate(S)
- hist,b=np.histogram(P[:,2],bins=np.arange(-116,-10,.15));peaks,_=find_peaks(gaussian_filter1d(hist.astype(float),1),height=2.2,distance=35,prominence=1)
+ hist,b=np.histogram(P[:,2],bins=np.arange(a.min_z-1,a.max_z+3,.15));peaks,_=find_peaks(gaussian_filter1d(hist.astype(float),1),height=2.2,distance=35,prominence=1)
  seeds=[]
  for i in peaks:
     z=(b[i]+b[i+1])/2;sel=abs(P[:,2]-z)<.5;n=len(np.unique(S[sel]))
@@ -91,11 +100,11 @@ def main():
  if a.figure:
     im=Image.new('RGB',(1280,400),'#f8fafc');draw=ImageDraw.Draw(im);draw.text((22,13),'Actual stereo measurements and triangulated lamp centers along the waterfront',fill='#111827')
     for x,y,z in P:
-     u=64+(-z-10)*11;v=340-(y-gy(x,z))*57;draw.point((u,v),fill='#64748b')
-    for z in range(-110,-10,10):
-     u=64+(-z-10)*11;draw.line((u,50,u,340),fill='#d1d5db');draw.text((u-10,352),str(z)+'m',fill='#111827')
+     u=64+(a.max_z-z)*1150/(a.max_z-a.min_z);v=340-(y-gy(x,z))*57;draw.point((u,v),fill='#64748b')
+    for z in range(int(np.ceil(a.min_z/10)*10),int(a.max_z),10):
+     u=64+(a.max_z-z)*1150/(a.max_z-a.min_z);draw.line((u,50,u,340),fill='#d1d5db');draw.text((u-10,352),str(z)+'m',fill='#111827')
     for f in fixtures:
-     x,y,z=f['centerWorldM'];u=64+(-z-10)*11;v=340-f['heightAboveFittedGroundM']*57;draw.ellipse((u-7,v-7,u+7,v+7),outline='#b91c1c',width=3);draw.text((u-19,v-27),str(f['fitViews'])+' views',fill='#b91c1c')
+     x,y,z=f['centerWorldM'];u=64+(a.max_z-z)*1150/(a.max_z-a.min_z);v=340-f['heightAboveFittedGroundM']*57;draw.ellipse((u-7,v-7,u+7,v+7),outline='#b91c1c',width=3);draw.text((u-19,v-27),str(f['fitViews'])+' views',fill='#b91c1c')
     draw.text((20,375),'Red: triangulated from training photos; gray: direct stereo. Unobserved interval not inferred.',fill='#334155');im.save(a.figure)
  print('Fitted',len(fixtures),'of',len(seeds),flush=True)
 if __name__=='__main__':main()

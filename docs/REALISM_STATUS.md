@@ -1088,3 +1088,18 @@ Gaussians yielded byte-identical framebuffers with the previous
 attribute renderer. The sort upload changes from 15,511,600 to
 620,464 bytes (96% reduction); this is a byte-count reduction, not
 a measured frame-rate claim. New larger fields use this option.
+
+### Checkpoint 131 — dense stereo over the next 81 m
+The 22 new training positions yield 1,387,774 refined mutually supported
+static depth samples, including 950,510 within 20 m of a source camera,
+and 939,406 supported by at least two neighboring depth maps. These are
+per-view depth observations, not unique vertices or independently
+surveyed positions. The tentative river-side fence fit found insufficient
+multi-camera fence support, so its path-relative rail is explicitly
+approximate and constrained outside the walking corridor.
+Ten actual illuminated lamp shades were independently triangulated
+across six to fourteen distinct training photographs, with per-fixture
+median reprojection errors 1.18–4.76 px at 3840×1920. The added
+approximate rail follows these actual lamp positions rather than an
+invented straight extrapolation; proximity of a lamp to a fence is a
+modeling assumption, not a measured fence centerline.

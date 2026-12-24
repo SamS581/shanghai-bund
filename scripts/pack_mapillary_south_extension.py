@@ -12,10 +12,10 @@ from dense_mapillary_pilot import remap
 from pack_mapillary_route import save_limited
 W,H=1024,512
 def main():
- p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('fine',type=Path);p.add_argument('coarse',type=Path);p.add_argument('ground',type=Path);p.add_argument('previous',type=Path);p.add_argument('out',type=Path);p.add_argument('report',type=Path);a=p.parse_args();cv2.setNumThreads(2)
+ p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('fine',type=Path);p.add_argument('coarse',type=Path);p.add_argument('ground',type=Path);p.add_argument('previous',type=Path);p.add_argument('out',type=Path);p.add_argument('report',type=Path);p.add_argument('--new',type=int,default=14);p.add_argument('--train',type=int,default=18);p.add_argument('--held',type=int,default=4);p.add_argument('--total-train',type=int,default=37);p.add_argument('--total-held',type=int,default=9);p.add_argument('--prefix',default='mapillaryRouteSouth/');p.add_argument('--block',default='south');p.add_argument('--rail',type=Path);a=p.parse_args();cv2.setNumThreads(2)
  a.out.mkdir(parents=True,exist_ok=True);old=json.load(open(a.previous));g=json.load(open(a.ground));pa,pb,pc=g['southPlaneYXZ']
  poses=json.load(open(a.prepared/'poses.json'))['poses'];train=[q for q in poses if q['role']=='train'];held=[q['id'] for q in poses if q['role']=='holdout'];oldIds={q['id'] for q in old['views']}
- new=[q for q in train if q['id'] not in oldIds];assert len(new)==14 and len(train)==18 and len(held)==4
+ new=[q for q in train if q['id'] not in oldIds];assert len(new)==a.new and len(train)==a.train and len(held)==a.held
  rows=[];views=[]
  for p0 in new:
     id=p0['id'];C=np.asarray(p0['cameraLocalM'],np.float32);R=np.asarray(p0['rotationCameraToWorld'],np.float32)
@@ -30,7 +30,7 @@ def main():
     valid&=~(np.isin(label,[0,1,9])&(abs(P[...,1]-(pa*P[...,0]+pb*P[...,2]+pc))<.16))
     q=np.rint(np.log(np.clip(dep,.4,1800)/.4)/np.log(1800/.4)*65535).astype(np.uint16)
     encoded=np.stack([q>>8,q&255,valid.astype(np.uint8)*255],axis=-1).astype(np.uint8)
-    base='south-'+id;save_limited(Image.fromarray(encoded),a.out/(base+'-depth.webp'),lossless=True)
+    base=a.block+'-'+id;save_limited(Image.fromarray(encoded),a.out/(base+'-depth.webp'),lossless=True)
     small=cv2.resize(rgb,(3072,1536),interpolation=cv2.INTER_AREA);alpha=cv2.resize(np.uint8(dynamic==0)*255,(3072,1536),interpolation=cv2.INTER_NEAREST);alpha[int(.94*len(alpha)):]=0
     save_limited(Image.fromarray(np.dstack([small,alpha])),a.out/(base+'-photo.webp'),quality=89)
     bw,bh=2048,1024;back=cv2.resize(rgb,(bw,bh),interpolation=cv2.INTER_AREA);blab=cv2.resize(lab,(bw,bh),interpolation=cv2.INTER_NEAREST);bwld=rays(bw,bh)@R.T
@@ -39,7 +39,7 @@ def main():
     clean&=((~bv)|(bd>20)|(blab==10));clean&=(bwld[...,1]>-.14)|(bwld[...,0]>.25);clean[int(.94*bh):]=False
     proxy=np.where(bwld[...,0]>.25,900.,np.where(bv,np.clip(bd,24,450),75.)).astype(np.float32)
     water=(bwld[...,0]>.25)&(bwld[...,1]<-.025);proxy=np.where(water,np.clip((-5.6-C[1])/np.minimum(bwld[...,1],-.001),16,900),proxy);proxy=np.where(blab==10,1600.,proxy)
-    row={'id':id,'pose':p0,'assetBase':'mapillaryRouteSouth/'+base,'fallbackSuffix':'-fallback.webp','block':'south','measuredDepthPixels':int(valid.sum()),'fineSupportedPixels':int(vf.sum())}
+    row={'id':id,'pose':p0,'assetBase':a.prefix+base,'fallbackSuffix':'-fallback.webp','block':a.block,'measuredDepthPixels':int(valid.sum()),'fineSupportedPixels':int(vf.sum())}
     views.append({'row':row,'rgb':back,'clean':clean,'proxy':proxy,'world':bwld,'C':C,'R':R});print('packed',id,int(valid.sum()),flush=True)
  for i,v in enumerate(views):
     result=v['rgb'].copy();valid=v['clean'].copy();initial=valid.copy();P=v['C']+v['world']*v['proxy'][...,None]
@@ -49,10 +49,10 @@ def main():
         if sel.any():result[sel]=remap(o['rgb'],u,w)[sel];valid|=sel
     dist,ix=distance_transform_edt(~valid,return_indices=True);nearest=result[tuple(ix)];blur=cv2.GaussianBlur(nearest,(0,0),10);result[~valid]=blur[~valid];result[(~valid)&(dist<4)]=nearest[(~valid)&(dist<4)]
     row=v['row'];row.update({'fallbackDirectPixels':int(initial.sum()),'fallbackNeighborPixels':int((valid&~initial).sum()),'fallbackInferredPixels':int((~valid).sum())});rows.append(row)
-    save_limited(Image.fromarray(result),a.out/('south-'+row['id']+'-fallback.webp'),quality=86)
- allrows=sorted(old['views']+rows,key=lambda q:-q['pose']['cameraLocalM'][2]);assert len(allrows)==37
- fullheld=sorted(set(old['wholeHoldoutIds'])|set(held));assert len(fullheld)==9 and not set(fullheld)&{q['id'] for q in allrows}
+    save_limited(Image.fromarray(result),a.out/(a.block+'-'+row['id']+'-fallback.webp'),quality=86)
+ allrows=sorted(old['views']+rows,key=lambda q:-q['pose']['cameraLocalM'][2]);assert len(allrows)==a.total_train
+ fullheld=sorted(set(old['wholeHoldoutIds'])|set(held));assert len(fullheld)==a.total_held and not set(fullheld)&{q['id'] for q in allrows}
  route=np.array([q['pose']['cameraLocalM'] for q in allrows]);length=float(route[0,2]-route[-1,2]);gaps=np.linalg.norm(np.diff(route[:,[0,2]],axis=0),axis=1)
- report={'source':old['source'],'views':allrows,'ground':g,'groundAssetPrefix':'mapillaryRouteSouth/','rail':old['rail'],'walkLengthM':length,'maximumTrainingCameraGapM':float(gaps.max()),'newTrainingViews':len(rows),'totalTrainingViews':len(allrows),'wholeHoldoutIds':fullheld,'limits':'New south stereo is measured only; physical rail and height interpolation approximate. Appearance fallback is inferred, separate from observed mesh. Prior trained foreground and separate skyline only cover the original 81m calibrated training positions.'}
+ report={'source':old['source'],'views':allrows,'ground':g,'groundAssetPrefix':a.prefix,'rail':old['rail'],'railExtension':json.load(open(a.rail)) if a.rail else old.get('railExtension'),'walkLengthM':length,'maximumTrainingCameraGapM':float(gaps.max()),'newTrainingViews':len(rows),'totalTrainingViews':len(allrows),'wholeHoldoutIds':fullheld,'limits':'New south stereo is measured only; physical rail and height interpolation approximate. Appearance fallback is inferred, separate from observed mesh. Prior trained foreground and separate skyline only cover the original 81m calibrated training positions.'}
  a.report.write_text(json.dumps(report,indent=2)+'\n');print('route',length,'new measured pixels',sum(v['measuredDepthPixels'] for v in rows),flush=True)
 if __name__=='__main__':main()

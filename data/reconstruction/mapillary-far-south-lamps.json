@@ -1,0 +1,282 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0, modified static measurements",
+  "candidatePeaks": 10,
+  "fixtures": [
+    {
+      "centerWorldM": [
+        29.014641827774685,
+        2.229810639556819,
+        110.63564670243316
+      ],
+      "heightAboveFittedGroundM": 4.024267956468504,
+      "diameterEstimateM": 0.7525753648295073,
+      "luminousHeightEstimateM": 0.698114841695199,
+      "seedStereoPixels": 27,
+      "seedViews": 6,
+      "fitViews": 6,
+      "medianReprojectionPxAt3840": 1.5126240987671302,
+      "holdoutCentroids": [
+        {
+          "id": "29582759011373519",
+          "reprojectionPxAt3840": 17.521742671211054,
+          "within10px": false
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        27.328273760351824,
+        2.224049465733307,
+        101.04429838692725
+      ],
+      "heightAboveFittedGroundM": 4.035502896443235,
+      "diameterEstimateM": 1.114516172652342,
+      "luminousHeightEstimateM": 0.7964160912087611,
+      "seedStereoPixels": 1445,
+      "seedViews": 9,
+      "fitViews": 7,
+      "medianReprojectionPxAt3840": 4.7599590881857425,
+      "holdoutCentroids": [
+        {
+          "id": "29582759011373519",
+          "reprojectionPxAt3840": 8.249503211525981,
+          "within10px": true
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        25.773086081168003,
+        2.289945183356186,
+        90.73199536996184
+      ],
+      "heightAboveFittedGroundM": 4.119280610258825,
+      "diameterEstimateM": 0.7412408993338887,
+      "luminousHeightEstimateM": 0.8004239236164351,
+      "seedStereoPixels": 1627,
+      "seedViews": 12,
+      "fitViews": 7,
+      "medianReprojectionPxAt3840": 4.564548646103952,
+      "holdoutCentroids": [
+        {
+          "id": "29582759011373519",
+          "reprojectionPxAt3840": 8.198371184217791,
+          "within10px": true
+        },
+        {
+          "id": "1196811086362437",
+          "reprojectionPxAt3840": 4.152289788684214,
+          "within10px": true
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        24.29291705055777,
+        2.1715440825148598,
+        80.90713914890436
+      ],
+      "heightAboveFittedGroundM": 4.017913962231852,
+      "diameterEstimateM": 0.528622297723945,
+      "luminousHeightEstimateM": 0.6533132110881897,
+      "seedStereoPixels": 1784,
+      "seedViews": 15,
+      "fitViews": 12,
+      "medianReprojectionPxAt3840": 2.620122002672963,
+      "holdoutCentroids": [
+        {
+          "id": "29582759011373519",
+          "reprojectionPxAt3840": 2.632469415667242,
+          "within10px": true
+        },
+        {
+          "id": "1196811086362437",
+          "reprojectionPxAt3840": 4.673446378621981,
+          "within10px": true
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        22.57145532065104,
+        2.2916400150371583,
+        70.42863037198754
+      ],
+      "heightAboveFittedGroundM": 4.1563945169498036,
+      "diameterEstimateM": 0.5834383139116472,
+      "luminousHeightEstimateM": 0.6763734017543996,
+      "seedStereoPixels": 2063,
+      "seedViews": 15,
+      "fitViews": 12,
+      "medianReprojectionPxAt3840": 3.455693986819189,
+      "holdoutCentroids": [
+        {
+          "id": "29582759011373519",
+          "reprojectionPxAt3840": 1.4162580883424454,
+          "within10px": true
+        },
+        {
+          "id": "1196811086362437",
+          "reprojectionPxAt3840": 14.426587889722226,
+          "within10px": false
+        },
+        {
+          "id": "2094745894559860",
+          "reprojectionPxAt3840": 1.8129248483427287,
+          "within10px": true
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        21.338584046974088,
+        2.258989550442729,
+        60.5651710542492
+      ],
+      "heightAboveFittedGroundM": 4.140461096597748,
+      "diameterEstimateM": 0.9860124983724643,
+      "luminousHeightEstimateM": 0.7252197310097812,
+      "seedStereoPixels": 1678,
+      "seedViews": 14,
+      "fitViews": 14,
+      "medianReprojectionPxAt3840": 2.391842138610645,
+      "holdoutCentroids": [
+        {
+          "id": "1196811086362437",
+          "reprojectionPxAt3840": 5.119221365747418,
+          "within10px": true
+        },
+        {
+          "id": "2094745894559860",
+          "reprojectionPxAt3840": 2.41550857409657,
+          "within10px": true
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        20.02977907575496,
+        2.250961991128146,
+        49.972497711159654
+      ],
+      "heightAboveFittedGroundM": 4.150363386051804,
+      "diameterEstimateM": 0.6596642747354954,
+      "luminousHeightEstimateM": 0.7055269295580827,
+      "seedStereoPixels": 2621,
+      "seedViews": 13,
+      "fitViews": 13,
+      "medianReprojectionPxAt3840": 2.9097707784749667,
+      "holdoutCentroids": [
+        {
+          "id": "1196811086362437",
+          "reprojectionPxAt3840": 3.5353147713398685,
+          "within10px": true
+        },
+        {
+          "id": "2094745894559860",
+          "reprojectionPxAt3840": 5.338466690743861,
+          "within10px": true
+        },
+        {
+          "id": "1829294134881645",
+          "reprojectionPxAt3840": 2.584027584113295,
+          "within10px": true
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        19.05767076369095,
+        2.2153253138438265,
+        40.00656443143287
+      ],
+      "heightAboveFittedGroundM": 4.131202027085878,
+      "diameterEstimateM": 0.6032285955464791,
+      "luminousHeightEstimateM": 0.70446922237643,
+      "seedStereoPixels": 2941,
+      "seedViews": 13,
+      "fitViews": 11,
+      "medianReprojectionPxAt3840": 1.4501096120695176,
+      "holdoutCentroids": [
+        {
+          "id": "2094745894559860",
+          "reprojectionPxAt3840": 0.5268664234333699,
+          "within10px": true
+        },
+        {
+          "id": "1829294134881645",
+          "reprojectionPxAt3840": 2.5768185435095443,
+          "within10px": true
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        18.155234804762056,
+        2.259164145718243,
+        29.38322466215507
+      ],
+      "heightAboveFittedGroundM": 4.192399813051281,
+      "diameterEstimateM": 0.722054708354634,
+      "luminousHeightEstimateM": 0.762377437272773,
+      "seedStereoPixels": 2287,
+      "seedViews": 14,
+      "fitViews": 12,
+      "medianReprojectionPxAt3840": 1.5903336202537215,
+      "holdoutCentroids": [
+        {
+          "id": "2094745894559860",
+          "reprojectionPxAt3840": 1.858773193578356,
+          "within10px": true
+        },
+        {
+          "id": "1829294134881645",
+          "reprojectionPxAt3840": 12.617738734560287,
+          "within10px": false
+        },
+        {
+          "id": "29651094894531704",
+          "reprojectionPxAt3840": 2.078015316897545,
+          "within10px": true
+        },
+        {
+          "id": "1838754930691866",
+          "reprojectionPxAt3840": 1.1740926644476346,
+          "within10px": true
+        }
+      ]
+    },
+    {
+      "centerWorldM": [
+        17.11203930239238,
+        2.1967428210507176,
+        19.423336471145184
+      ],
+      "heightAboveFittedGroundM": 4.146552650563066,
+      "diameterEstimateM": 0.6363445291694941,
+      "luminousHeightEstimateM": 0.7083857536552411,
+      "seedStereoPixels": 1825,
+      "seedViews": 10,
+      "fitViews": 8,
+      "medianReprojectionPxAt3840": 1.17851804402547,
+      "holdoutCentroids": [
+        {
+          "id": "1829294134881645",
+          "reprojectionPxAt3840": 1.0244026010017169,
+          "within10px": true
+        },
+        {
+          "id": "29651094894531704",
+          "reprojectionPxAt3840": 7.064998819040493,
+          "within10px": true
+        },
+        {
+          "id": "1838754930691866",
+          "reprojectionPxAt3840": 3.49212176640562,
+          "within10px": true
+        }
+      ]
+    }
+  ],
+  "limits": "Measured stereo and multi-view bright shade centroids; no extrapolated lamps. Unmatched intervals are unverified, not confirmed absent. Shape and pole materials remain modeled. Holdout centroids are automatic proximity-based diagnostics only."
+}
