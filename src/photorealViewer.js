@@ -4,6 +4,7 @@ import {SplatTileStream} from './splatTileStream.js';
 import {FarPhotoDetail} from './farPhotoDetail.js';
 import {GroundTileStream} from './groundTileStream.js';
 import {applyGroundLampLight} from './groundLampLight.js';
+import {createRouteCrowd} from './routeCrowd.js';
 import {createSky,readTexture,PhotoWaterLayer} from './routeEnvironment.js';
 import {createRouteFixtures,centerX,groundY,edgeX,routeZ} from './routeFixtures.js';
 
@@ -18,7 +19,7 @@ let detailLayer=null,detailEnabled=false,lightingMode='dusk',sceneRead=null,scen
 const camera=new THREE.PerspectiveCamera(pilot.fovDegrees,1,.05,6500);
 const spark=new SparkRenderer({renderer,sortRadial:false,preBlurAmount:.3,blurAmount:0,minAlpha:1/255,maxStdDev:Math.sqrt(11.1),accumExtSplats:true,enableLod:false});
 scene.add(spark);
-let skyLayer=null,waterLayer=null,fixturesLayer=null,fallbackFloor=null,sceneMeta=null;
+let skyLayer=null,waterLayer=null,fixturesLayer=null,fallbackFloor=null,sceneMeta=null,crowdLayer=null;
 let model=null,stream=null, selected=pilot.views.find(v=>v.role==='holdout'&&v.heading===270&&v.pitch===0)??pilot.views[0];
 const pilotOrigin=new THREE.Vector3(...pilot.worldOriginM);
 let origin=pilotOrigin.clone();
@@ -86,7 +87,7 @@ async function loadFolder(files){
  await stream.update(camera.position.z+origin.z);
  if(doc.splat){
   const read=async n=>{const f=index.get(n);if(!f)throw Error('Missing scene asset '+n);return f};sceneRead=read;
-  if(doc.pavement){groundStream=new GroundTileStream({scene,meta:doc.pavement,read,origin,maxNear:4});await groundStream.update(camera.position.z+origin.z)}
+  if(doc.pavement){const cp=doc.coherentPavement,stoneTexture=cp?await readTexture(read,cp.stoneFile,{repeat:true}):null;groundStream=new GroundTileStream({scene,meta:doc.pavement,read,origin,maxNear:4,coherentMeta:cp,stoneTexture});el('coherentGround').disabled=!cp;el('coherentGround').checked=!!cp?.default;await groundStream.update(camera.position.z+origin.z)}
   if(doc.environment?.skyFile){
    const skyTex=await readTexture(read,doc.environment.skyFile);skyLayer=createSky(scene,skyTex);
    if(doc.environment?.waterTileFile){const waterTile=await readTexture(read,doc.environment.waterTileFile,{repeat:true});waterLayer=new PhotoWaterLayer({scene,origin,edge:edgeX,zmin:routeZ[0],zmax:routeZ[1],sources:doc.environment.waterSources??[],read,waterTile,skyTex,oppositeBankProfile:doc.environment.oppositeBankProfile});await waterLayer.update(camera,0)}
@@ -99,6 +100,7 @@ async function loadFolder(files){
    const stone=await readTexture(read,doc.fixtures.stoneFile,{repeat:true}),seawall=doc.fixtures.seawallFile?await readTexture(read,doc.fixtures.seawallFile,{repeat:true}):null;
    fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
   }
+  if(doc.crowd){try{crowdLayer=await createRouteCrowd({scene,renderer,origin,read,meta:doc.crowd});el('crowd').disabled=false;el('crowd').checked=!!doc.crowd.default;crowdLayer.update(camera,0)}catch(e){console.error('Crowd assets: '+e.message);el('crowd').disabled=true}}
   skyLayer?.update(camera);sceneLoadComplete=true;el('lightingMode').disabled=!doc.lightingVariants;status.textContent=doc.label??'Captured dusk scene loaded';
  }
 }
@@ -111,10 +113,10 @@ function createFallbackFloor(tex,o){
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(P,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));geo.setIndex(I);
  applyGroundLampLight(geo,o,null);const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,vertexColors:true,side:THREE.DoubleSide,toneMapped:false}));mesh.renderOrder=-11;scene.add(mesh);return {setTint(t,fit=null){applyGroundLampLight(geo,o,fit);mesh.material.color.setRGB(...(fit?[1,1,1]:(t??[1,1,1])))},dispose(){scene.remove(mesh);geo.dispose();mesh.material.dispose();tex.dispose();tex.userData.bitmap?.close()}};
 }
-function clearEnvironment(){sceneLoadComplete=false;lightingMode='dusk';el('lightingMode').value='dusk';el('lightingMode').disabled=true;sceneRead=null;detailLayer?.dispose();detailLayer=null;detailEnabled=false;el('farDetail').checked=false;el('farDetail').disabled=true;waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null}
+function clearEnvironment(){crowdLayer?.dispose();crowdLayer=null;el('crowd').checked=false;el('crowd').disabled=true;sceneLoadComplete=false;lightingMode='dusk';el('lightingMode').value='dusk';el('lightingMode').disabled=true;sceneRead=null;detailLayer?.dispose();detailLayer=null;detailEnabled=false;el('farDetail').checked=false;el('farDetail').disabled=true;waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null}
 // Optional fitted pavement, single pilot or full route tile manifest.
 let groundStream=null;
-function clearAtlas(){groundStream?.dispose();groundStream=null}
+function clearAtlas(){groundStream?.dispose();groundStream=null;el('coherentGround').checked=false;el('coherentGround').disabled=true}
 async function loadAtlas(files){
  const index=new Map(Array.from(files).map(f=>[f.name,f]));const mf=index.get('manifest.json')??index.get('ground-manifest.json');
  if(!mf)throw Error('Choose the observed pavement folder containing its manifest');
@@ -145,7 +147,7 @@ async function setSceneLighting(mode){
  el('lightingMode').disabled=true;
  try{
   const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes,v?.reflectionFit);await waterLayer?.update(camera,0);old?.dispose();
-  groundStream?.setTint(v?.groundTint,v?.groundLampFit);fallbackFloor?.setTint(v?.groundTint,v?.groundLampFit);fixturesLayer?.setLighting(mode,v?.nearTint);
+  groundStream?.setTint(v?.groundTint,v?.groundLampFit);fallbackFloor?.setTint(v?.groundTint,v?.groundLampFit);fixturesLayer?.setLighting(mode,v?.nearTint);crowdLayer?.setLighting(mode);
   const detailMeta=mode==='dusk'?sceneMeta.farPhotoDetail:v?.farPhotoDetail;
   detailLayer?.dispose();detailLayer=null;
   if(detailMeta){detailLayer=new FarPhotoDetail({scene:detailScene,meta:detailMeta,origin,read:sceneRead});await detailLayer.update(camera);}
@@ -157,7 +159,9 @@ async function setSceneLighting(mode){
 el('lightingMode').onchange=()=>setSceneLighting(el('lightingMode').value).catch(e=>{status.textContent='Lighting switch failed: '+e.message;console.error(e)});
 
 el('farDetail').onchange=()=>{detailEnabled=el('farDetail').checked};
-function drawScene(){renderer.render(scene,camera);if(detailEnabled&&detailLayer?.stats().ready){renderer.autoClear=false;renderer.render(detailScene,camera);renderer.autoClear=true}}
+el('crowd').onchange=()=>{crowdLayer?.setEnabled(el('crowd').checked);crowdLayer?.update(camera,0)};
+el('coherentGround').onchange=()=>groundStream?.setCoherent(el('coherentGround').checked,camera.position.z+origin.z).catch(e=>{status.textContent=e.message});
+function drawScene(){crowdLayer?.update(camera,0);renderer.render(scene,camera);if(detailEnabled&&detailLayer?.stats().ready){renderer.autoClear=false;renderer.render(detailScene,camera);renderer.autoClear=true}}
 let last=performance.now();
 function tick(){const now=performance.now(),dt=Math.min(.05,(now-last)/1000);last=now;
  if((model||stream)&&keys.size){let dir=new THREE.Vector3(0,0,-1).applyQuaternion(camera.quaternion);dir.y=0;dir.normalize();const right=new THREE.Vector3(-dir.z,0,dir.x);
@@ -165,12 +169,12 @@ function tick(){const now=performance.now(),dt=Math.min(.05,(now-last)/1000);las
  if(stream)stream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Tile load failed: '+e.message;console.error(e)});
  if(groundStream)groundStream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Ground load failed: '+e.message;console.error(e)});
  skyLayer?.update(camera);if(waterLayer)waterLayer.update(camera,now*.001).catch(e=>{status.textContent='Water load failed: '+e.message;console.error(e)});
- if(detailLayer)detailLayer.update(camera).catch(e=>{status.textContent='Detail layer: '+e.message;console.error(e)});updateProgress();drawScene();
+ if(detailLayer)detailLayer.update(camera).catch(e=>{status.textContent='Detail layer: '+e.message;console.error(e)});crowdLayer?.update(camera,dt);updateProgress();drawScene();
 }
 renderer.setAnimationLoop(tick);
 // Deterministic diagnostic API for actual independent camera comparisons.
 window.bundQuality={pose:(name,offset)=>pose(pilot.views.find(v=>v.name===name),offset),
  setDiagnostic:()=>{renderer.setAnimationLoop(null);square=true;resize();renderer.domElement.style.width='512px';renderer.domElement.style.height='512px';el('panel').classList.add('hidden');el('credits').style.display='none'},
  atlasReady:()=>!!groundStream&&groundStream.stats().resident>0, atlasVisible:(v)=>groundStream?.setVisible(v), groundStats:()=>groundStream?.stats(), ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
- poseCalibrated:(v,fov)=>{pose(v);camera.fov=fov;camera.updateProjectionMatrix();return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},station:(i)=>setStation(i), routePath:()=>path.map(p=>p.toArray()),routeDistances:()=>routeDistances.slice(),tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta&&sceneLoadComplete,lightingMode,photoDetail:detailLayer?.stats(),water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},
- sorted:()=>!spark.sorting&&!spark.sortDirty, setLighting:mode=>setSceneLighting(mode),setPhotoDetail:(v)=>{detailEnabled=!!detailLayer&&!!v;el('farDetail').checked=detailEnabled},render:()=>{skyLayer?.update(camera);drawScene()}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};
+ poseCalibrated:(v,fov)=>{pose(v);camera.fov=fov;camera.updateProjectionMatrix();return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},station:(i)=>setStation(i), routePath:()=>path.map(p=>p.toArray()),routeDistances:()=>routeDistances.slice(),tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta&&sceneLoadComplete,lightingMode,photoDetail:detailLayer?.stats(),water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats(),crowd:crowdLayer?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},
+ sorted:()=>!spark.sorting&&!spark.sortDirty, setLighting:mode=>setSceneLighting(mode),setCrowd:v=>{crowdLayer?.setEnabled(v);el('crowd').checked=v;crowdLayer?.update(camera,0)},advanceCrowd:dt=>crowdLayer?.update(camera,dt),setCoherentGround:async v=>{await groundStream?.setCoherent(v,camera.position.z+origin.z);el('coherentGround').checked=v},setPhotoDetail:(v)=>{detailEnabled=!!detailLayer&&!!v;el('farDetail').checked=detailEnabled},render:()=>{skyLayer?.update(camera);drawScene()}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};
