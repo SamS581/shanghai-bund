@@ -1,0 +1,57 @@
+{
+  "triangles": 160026,
+  "measuredPixels": 74309,
+  "inferredPixels": 306810,
+  "geometryEvaluation": {
+    "fixedPixels": 60236,
+    "eligiblePixels": 74276,
+    "coveredByPhotoMesh": 14300,
+    "twoViewPixels": 14300,
+    "baselineFixedMAE": 0.10734083503484726,
+    "meshFixedMAE": 0.10365962982177734,
+    "baselineAllStaticMAE": 0.11249834299087524,
+    "meshAllStaticMAE": 0.10940428078174591,
+    "baselineChangedMAE": 0.08512147516012192,
+    "meshChangedMAE": 0.06905049830675125,
+    "sourceVotes": [
+      {
+        "sourceOrdinal": 2,
+        "two": 8411,
+        "single": 0
+      },
+      {
+        "sourceOrdinal": 3,
+        "two": 2948,
+        "single": 0
+      },
+      {
+        "sourceOrdinal": 1,
+        "two": 2269,
+        "single": 0
+      },
+      {
+        "sourceOrdinal": 0,
+        "two": 1097,
+        "single": 0
+      }
+    ],
+    "limits": "Direct geometry raster, same independent color holdout and prior calibrated pose. Inferred depth remains; static mask manually traced. Single source bounded to 95 m, multi-view support elsewhere."
+  },
+  "sourceProjectionEvaluation": {
+    "baselineMAE": 0.10733243823051453,
+    "refinedMAE": 0.10328766750861908,
+    "baselineChangedMAE": 0.0900508463382721,
+    "refinedChangedMAE": 0.06190509419992524
+  },
+  "skyFit": {
+    "trainSamples": 50695,
+    "holdout": [
+      {
+        "pixels": 12796,
+        "MAE": 0.04347828743371779
+      }
+    ],
+    "limits": "Observed clear sky angular samples from four owner training images, smoothly extrapolated outside captured angular range. Not a measured full-sphere sky."
+  },
+  "limits": "All owner images private. Four training views; independent holdout used for scoring only. Fitted sky extrapolated. Inferred surfaces not surveyed. Actual WebGL QA pending."
+}

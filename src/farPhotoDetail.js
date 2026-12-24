@@ -11,7 +11,7 @@ const fragment=`
  uniform sampler2D color0,color1,color2,color3,depth0,depth1,depth2,depth3;
  uniform mat3 rot0,rot1,rot2,rot3;
  uniform vec3 tr0,tr1,tr2,tr3,eyeLocal,src0,src1,src2,src3;
- uniform vec4 k0,k1,k2,k3;
+ uniform vec4 k0,k1,k2,k3; uniform float singleViewMaxDistance;
  vec4 source(sampler2D photo,sampler2D depthTex,mat3 R,vec3 T,vec4 K,vec3 src){
   vec3 p=R*worldLocal+T; float z=p.z;
   if(z<120.||z>2048.)return vec4(0.);
@@ -31,7 +31,16 @@ const fragment=`
   vec4 a=source(color0,depth0,rot0,tr0,k0,src0),b=source(color1,depth1,rot1,tr1,k1,src1),c=source(color2,depth2,rot2,tr2,k2,src2),d=source(color3,depth3,rot3,tr3,k3,src3);
   float ab=agree(a,b),ac=agree(a,c),ad=agree(a,d),bc=agree(b,c),bd=agree(b,d),cd=agree(c,d);
   float den=2.*(ab+ac+ad+bc+bd+cd);
-  if(den<.19)discard;
+  if(den<.19){
+    // A bounded owner-photo surface close to its actual source position.
+    // Never falls back to a flat panorama: require depth and mask agreement.
+    vec4 best=a;float bestDist=length(eyeLocal-src0);
+    if(b.a>best.a){best=b;bestDist=length(eyeLocal-src1);}
+    if(c.a>best.a){best=c;bestDist=length(eyeLocal-src2);}
+    if(d.a>best.a){best=d;bestDist=length(eyeLocal-src3);}
+    if(singleViewMaxDistance<=0.||bestDist>singleViewMaxDistance||best.a<.09)discard;
+    gl_FragColor=vec4(best.rgb,mix(.70,.95,1.-smoothstep(8.,singleViewMaxDistance,bestDist)));return;
+  }
   vec3 rgb=((a.rgb+b.rgb)*ab+(a.rgb+c.rgb)*ac+(a.rgb+d.rgb)*ad+(b.rgb+c.rgb)*bc+(b.rgb+d.rgb)*bd+(c.rgb+d.rgb)*cd)/max(den,1.e-5);
   float strength=smoothstep(.10,.55,den);
   gl_FragColor=vec4(rgb,strength*.92);
@@ -45,7 +54,7 @@ function destroy(o){if(!o)return;o.geo.dispose();o.photo.dispose();o.depth.dispo
 export class FarPhotoDetail{
  constructor({scene,meta,origin,read}){
   this.scene=scene;this.meta=meta;this.origin=origin.clone();this.read=read;this.cache=new Map;this.pending=new Map;this.epoch=0;
-  const uniforms={eyeLocal:{value:new THREE.Vector3()}};
+  const uniforms={eyeLocal:{value:new THREE.Vector3()},singleViewMaxDistance:{value:this.meta.singleViewDistanceM??0}};
   for(let i=0;i<4;i++){uniforms['color'+i]={value:null};uniforms['depth'+i]={value:null};uniforms['rot'+i]={value:new THREE.Matrix3()};uniforms['tr'+i]={value:new THREE.Vector3()};uniforms['src'+i]={value:new THREE.Vector3()};uniforms['k'+i]={value:new THREE.Vector4()}}
   this.uniforms=uniforms;
   this.material=new THREE.ShaderMaterial({uniforms,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,transparent:true,depthTest:true,depthWrite:false,toneMapped:false,stencilWrite:true,stencilRef:1,stencilFunc:THREE.NotEqualStencilFunc,stencilFail:THREE.KeepStencilOp,stencilZFail:THREE.KeepStencilOp,stencilZPass:THREE.ReplaceStencilOp});
