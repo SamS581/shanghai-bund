@@ -257,7 +257,7 @@ const neuralReliefButton=document.querySelector('#neural-relief');neuralReliefBu
 document.querySelector('#neural-row').onclick=()=>{location.search='?neuralStudy=1'};
 document.querySelector('#mapillary-gaussian').onclick=()=>{location.search='?mapillaryGaussian=1'+(capture?'&capture=1':'')};
 document.querySelector('#mapillary-gaussian360').onclick=()=>{location.search='?mapillaryPilot=1&gaussian360=1'+(capture?'&capture=1':'')};
-document.querySelector('#mapillary-route').onclick=()=>{location.search='?mapillaryRoute=1'+(capture?'&capture=1':'')};
+document.querySelector('#mapillary-route').onclick=()=>{location.search='?mapillaryRoute=1&fullRoute=1'+(capture?'&capture=1':'')};
 document.querySelector('#mapillary-pilot').onclick=()=>{location.search='?mapillaryPilot=1'+(capture?'&capture=1':'')};
 document.querySelector('#mapillary-corridor').onclick=()=>{location.search='?mapillaryCorridor=1&groundStable=1'+(capture?'&capture=1':'')};
 document.querySelector('#mapillary-study').onclick=()=>{location.search='?mapillaryStudy=1'};
