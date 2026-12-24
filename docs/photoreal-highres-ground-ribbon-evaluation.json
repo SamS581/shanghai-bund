@@ -1,0 +1,125 @@
+{
+  "tile": "tile-10",
+  "file": "ribbon-tile-10.png",
+  "boundsXZ": [
+    37.776,
+    179.62053272552237,
+    58.11200000000001,
+    217.76453272552237
+  ],
+  "dimensions": [
+    2542,
+    4768
+  ],
+  "texelM": 0.008,
+  "observedAreaM2": 191.235136,
+  "threePlusAreaM2": 131.869888,
+  "views": [
+    {
+      "photoId": "29988865140803532",
+      "heading": 0,
+      "supported": 510626,
+      "oldMAE": 0.05101318284869194,
+      "fineMAE": 0.05453570559620857,
+      "oldHighFrequencyMAE": 0.02580384351313114,
+      "fineHighFrequencyMAE": 0.030461665242910385
+    },
+    {
+      "photoId": "29988865140803532",
+      "heading": 90,
+      "supported": 444750,
+      "oldMAE": 0.044096753001213074,
+      "fineMAE": 0.046892520040273666,
+      "oldHighFrequencyMAE": 0.024763859808444977,
+      "fineHighFrequencyMAE": 0.029024582356214523
+    },
+    {
+      "photoId": "29988865140803532",
+      "heading": 180,
+      "supported": 430650,
+      "oldMAE": 0.0456954687833786,
+      "fineMAE": 0.0476783886551857,
+      "oldHighFrequencyMAE": 0.026759527623653412,
+      "fineHighFrequencyMAE": 0.030374178662896156
+    },
+    {
+      "photoId": "29988865140803532",
+      "heading": 270,
+      "supported": 453454,
+      "oldMAE": 0.045752767473459244,
+      "fineMAE": 0.04840174317359924,
+      "oldHighFrequencyMAE": 0.026449428871273994,
+      "fineHighFrequencyMAE": 0.030625054612755775
+    },
+    {
+      "photoId": "1187590720300691",
+      "heading": 0,
+      "supported": 478019,
+      "oldMAE": 0.05389764904975891,
+      "fineMAE": 0.058813560754060745,
+      "oldHighFrequencyMAE": 0.027312997728586197,
+      "fineHighFrequencyMAE": 0.03179798647761345
+    },
+    {
+      "photoId": "1187590720300691",
+      "heading": 90,
+      "supported": 405398,
+      "oldMAE": 0.0610089972615242,
+      "fineMAE": 0.06464800238609314,
+      "oldHighFrequencyMAE": 0.028997115790843964,
+      "fineHighFrequencyMAE": 0.03330034017562866
+    },
+    {
+      "photoId": "1187590720300691",
+      "heading": 180,
+      "supported": 463343,
+      "oldMAE": 0.0578419528901577,
+      "fineMAE": 0.061329230666160583,
+      "oldHighFrequencyMAE": 0.0298731941729784,
+      "fineHighFrequencyMAE": 0.034401558339595795
+    },
+    {
+      "photoId": "1187590720300691",
+      "heading": 270,
+      "supported": 458649,
+      "oldMAE": 0.055493954569101334,
+      "fineMAE": 0.05976168438792229,
+      "oldHighFrequencyMAE": 0.027638105675578117,
+      "fineHighFrequencyMAE": 0.031724896281957626
+    },
+    {
+      "photoId": "1879692499832887",
+      "heading": 90,
+      "supported": 162758,
+      "oldMAE": 0.07814116775989532,
+      "fineMAE": 0.08147923648357391,
+      "oldHighFrequencyMAE": 0.02531810849905014,
+      "fineHighFrequencyMAE": 0.03100973553955555
+    },
+    {
+      "photoId": "1879692499832887",
+      "heading": 180,
+      "supported": 229050,
+      "oldMAE": 0.09482385218143463,
+      "fineMAE": 0.09810774773359299,
+      "oldHighFrequencyMAE": 0.02995944581925869,
+      "fineHighFrequencyMAE": 0.036047857254743576
+    },
+    {
+      "photoId": "1879692499832887",
+      "heading": 270,
+      "supported": 128800,
+      "oldMAE": 0.07719442993402481,
+      "fineMAE": 0.0836828425526619,
+      "oldHighFrequencyMAE": 0.024552080780267715,
+      "fineHighFrequencyMAE": 0.030235523357987404
+    }
+  ],
+  "aggregate": {
+    "oldMAE": 0.05598762886543308,
+    "fineMAE": 0.05949903788302666,
+    "oldHighFrequencyMAE": 0.027171284304570924,
+    "fineHighFrequencyMAE": 0.03164552049601405
+  },
+  "limits": "Original training-only high incidence photo ribbon. Fitted plane, not relief; two agreeing source photos required. Old coarse atlas fallback, independent calibration holdouts used only for scoring."
+}
