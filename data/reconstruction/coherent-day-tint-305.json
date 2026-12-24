@@ -1,0 +1,56 @@
+{
+  "boundsXZ": [
+    19.0,
+    100.0,
+    34.0,
+    132.0
+  ],
+  "texelM": 0.04,
+  "observedCells": 40519,
+  "observedM2": 64.8304,
+  "trainPhotos": 17,
+  "holdouts": [
+    {
+      "photoId": "public-1024866179636730",
+      "fixedGroundTexelSamples": 10954,
+      "oldTintMAE": 0.13640412825729284,
+      "newRealMAE": 0.03257495557108189,
+      "coherentTintMAE": 0.07148455624919849
+    },
+    {
+      "photoId": "public-1363901904894128",
+      "fixedGroundTexelSamples": 36393,
+      "oldTintMAE": 0.09972866151570034,
+      "newRealMAE": 0.049718551775572536,
+      "coherentTintMAE": 0.05985934455965341
+    },
+    {
+      "photoId": "public-1248772726769009",
+      "fixedGroundTexelSamples": 24679,
+      "oldTintMAE": 0.07791440943210956,
+      "newRealMAE": 0.017342999259668156,
+      "coherentTintMAE": 0.04952609596773974
+    },
+    {
+      "photoId": "public-1014061254034364",
+      "fixedGroundTexelSamples": 29386,
+      "oldTintMAE": 0.08570365125905323,
+      "newRealMAE": 0.025866930227920387,
+      "coherentTintMAE": 0.05396454142846143
+    }
+  ],
+  "meanOldTintMAE": 0.09993771261603898,
+  "meanNewRealMAE": 0.031375859208560744,
+  "meanCoherentTintMAE": 0.05870863455126327,
+  "priorGroundTint": [
+    0.8028169274330139,
+    0.798561155796051,
+    0.7941176295280457
+  ],
+  "proposedGroundTint": [
+    0.9027777910232544,
+    0.9621211886405945,
+    0.9763779640197754
+  ],
+  "limits": "All evaluated atlas texels were fixed by training support. Day 2025 static source only, low-chroma region may retain persistent clothing. Ground plane similarity still has ~27px median independent lamp error. No automatic merge; compare actual browser views and stripe alignment."
+}
