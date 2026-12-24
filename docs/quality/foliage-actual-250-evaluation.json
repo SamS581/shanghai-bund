@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "id": "29582759011373519_180_0.png",
+      "pixels": 13786,
+      "isolated-baseline": 0.08517962694168091,
+      "isolated-candidate": 0.08517962694168091,
+      "integrated-baseline": 0.07740163058042526,
+      "integrated-candidate": 0.07740163058042526
+    },
+    {
+      "id": "29582759011373519_240_0.png",
+      "pixels": 53654,
+      "isolated-baseline": 0.0853956788778305,
+      "isolated-candidate": 0.08196980506181717,
+      "integrated-baseline": 0.07126965373754501,
+      "integrated-candidate": 0.07392922788858414
+    },
+    {
+      "id": "29582759011373519_300_0.png",
+      "pixels": 45615,
+      "isolated-baseline": 0.11979470402002335,
+      "isolated-candidate": 0.11669198423624039,
+      "integrated-baseline": 0.103847935795784,
+      "integrated-candidate": 0.10855929553508759
+    },
+    {
+      "id": "1196811086362437_180_0.png",
+      "pixels": 20588,
+      "isolated-baseline": 0.11507420986890793,
+      "isolated-candidate": 0.10958925634622574,
+      "integrated-baseline": 0.10469377040863037,
+      "integrated-candidate": 0.10537079721689224
+    },
+    {
+      "id": "1196811086362437_240_0.png",
+      "pixels": 63178,
+      "isolated-baseline": 0.10841576009988785,
+      "isolated-candidate": 0.10294821113348007,
+      "integrated-baseline": 0.09681098163127899,
+      "integrated-candidate": 0.09884603321552277
+    },
+    {
+      "id": "1196811086362437_300_0.png",
+      "pixels": 39735,
+      "isolated-baseline": 0.14427076280117035,
+      "isolated-candidate": 0.14145736396312714,
+      "integrated-baseline": 0.13099358975887299,
+      "integrated-candidate": 0.1331554651260376
+    }
+  ],
+  "aggregate": {
+    "isolated-baseline": 0.10968845710158348,
+    "isolated-candidate": 0.10630604128042857,
+    "integrated-baseline": 0.09750292698542277,
+    "integrated-candidate": 0.09954374159375827
+  },
+  "browserFrames": 26,
+  "networkRequests": 0,
+  "pageErrors": 0,
+  "decision": "Rejected for default integration: isolated masked error improved 3.08%, but integrated masked error increased 2.09%; more silhouette halos in actual translated/integrated renders. Keep previous core."
+}
