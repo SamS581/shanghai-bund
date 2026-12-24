@@ -1,0 +1,53 @@
+{
+  "views": [
+    {
+      "holdoutOrdinal": 0,
+      "upperPixels": 2318,
+      "lowerPixels": 2831,
+      "skyPixels": 39262,
+      "reference": {
+        "wholeMAE": 0.0,
+        "upperMAE": 0.0,
+        "lowerMAE": 0.0,
+        "skyMAE": 0.0
+      },
+      "baseline": {
+        "wholeMAE": 0.09654823690652847,
+        "upperMAE": 0.17892931401729584,
+        "lowerMAE": 0.19398720562458038,
+        "skyMAE": 0.025632593780755997
+      },
+      "candidate": {
+        "wholeMAE": 0.09522563219070435,
+        "upperMAE": 0.1789264976978302,
+        "lowerMAE": 0.19398720562458038,
+        "skyMAE": 0.02390080690383911
+      }
+    },
+    {
+      "holdoutOrdinal": 1,
+      "upperPixels": 2584,
+      "lowerPixels": 3538,
+      "skyPixels": 39082,
+      "reference": {
+        "wholeMAE": 0.0,
+        "upperMAE": 0.0,
+        "lowerMAE": 0.0,
+        "skyMAE": 0.0
+      },
+      "baseline": {
+        "wholeMAE": 0.0832931250333786,
+        "upperMAE": 0.16964122653007507,
+        "lowerMAE": 0.18243496119976044,
+        "skyMAE": 0.019880371168255806
+      },
+      "candidate": {
+        "wholeMAE": 0.08029350638389587,
+        "upperMAE": 0.1693432629108429,
+        "lowerMAE": 0.18238840997219086,
+        "skyMAE": 0.015416822396218777
+      }
+    }
+  ],
+  "limits": "Actual independent fixed night masks, cleanup candidate compared to already improved night combined. Small incremental effect, no claim of full realism."
+}
