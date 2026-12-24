@@ -1,0 +1,10 @@
+{
+  "source": "OSM ODbL + original Mapillary CC BY-SA4.0 source image silhouettes, existing learned depth",
+  "sources": 48,
+  "facesInMap": 2857,
+  "constrained": 281303,
+  "overlap": 554704,
+  "supported": 854650,
+  "triangles": 717157,
+  "limits": "Learned depth plus explicitly inferred silhouette completion. No independent measured depth claim. Bounded near capture path; retain original learned model for comparison. V4 adds edge-aware source-only silhouette recovery to strict masks; old geometry depths unchanged. OSM footprint face depth is an inferred regularization, only where the existing learned depth agrees within 9%, with original photo silhouette unchanged."
+}
