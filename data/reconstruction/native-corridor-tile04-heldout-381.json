@@ -1,0 +1,81 @@
+{
+  "views": [
+    {
+      "holdoutOrdinal": 0,
+      "cameraZ": -40.70001819274397,
+      "fixedPixels": 79285,
+      "oldConsensusSharp": [
+        {
+          "MAE": 0.0760001465678215,
+          "gradientMAE": 0.06691589457614057,
+          "gradientRMS": 0.004421935007278028
+        },
+        {
+          "MAE": 0.0762663334608078,
+          "gradientMAE": 0.07762028866252636,
+          "gradientRMS": 0.04772386228352331
+        },
+        {
+          "MAE": 0.07717884331941605,
+          "gradientMAE": 0.08072014212348538,
+          "gradientRMS": 0.05706772007205772
+        }
+      ]
+    },
+    {
+      "holdoutOrdinal": 1,
+      "cameraZ": -31.09613134466322,
+      "fixedPixels": 86145,
+      "oldConsensusSharp": [
+        {
+          "MAE": 0.05863064527511597,
+          "gradientMAE": 0.06465386456551886,
+          "gradientRMS": 0.00492429035432624
+        },
+        {
+          "MAE": 0.04162067174911499,
+          "gradientMAE": 0.07580855403012732,
+          "gradientRMS": 0.06000560947940836
+        },
+        {
+          "MAE": 0.042643483728170395,
+          "gradientMAE": 0.07943646021797926,
+          "gradientRMS": 0.069181844127144
+        }
+      ]
+    },
+    {
+      "holdoutOrdinal": 2,
+      "cameraZ": -12.200866607210642,
+      "fixedPixels": 68866,
+      "oldConsensusSharp": [
+        {
+          "MAE": 0.08569902181625366,
+          "gradientMAE": 0.10220741509183014,
+          "gradientRMS": 0.008472718675740955
+        },
+        {
+          "MAE": 0.05450147017836571,
+          "gradientMAE": 0.10688983037354176,
+          "gradientRMS": 0.06631450104875818
+        },
+        {
+          "MAE": 0.055483750998973846,
+          "gradientMAE": 0.11071470158537697,
+          "gradientRMS": 0.07631710774455991
+        }
+      ]
+    }
+  ],
+  "meanMAE": [
+    0.07344327121973038,
+    0.0574628251294295,
+    0.05843535934885343
+  ],
+  "meanGradientMAE": [
+    0.07792572474449651,
+    0.08677289102206515,
+    0.09029043464228054
+  ],
+  "limits": "3 independently withheld whole photos selected geometrically only, fixed supported pavement mask; CPU evaluation not actual browser."
+}
