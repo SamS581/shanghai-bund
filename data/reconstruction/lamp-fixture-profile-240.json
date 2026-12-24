@@ -1,0 +1,67 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; four visually inspected training-only rectified native panoramic crops",
+  "measurements": [
+    {
+      "id": "1563523262274270",
+      "index": 0,
+      "zM": -201.48099677410966,
+      "glassWidthM": 0.42408376963350786,
+      "glassHeightM": 0.5575916230366492,
+      "centerYCorrectionM": -0.12958115183246074,
+      "boundsXYXY": [
+        67,
+        77,
+        121,
+        148
+      ]
+    },
+    {
+      "id": "1453794156416039",
+      "index": 17,
+      "zM": 40.00656443143287,
+      "glassWidthM": 0.3769633507853403,
+      "glassHeightM": 0.5654450261780105,
+      "centerYCorrectionM": -0.09424083769633508,
+      "boundsXYXY": [
+        73,
+        72,
+        121,
+        144
+      ]
+    },
+    {
+      "id": "1635162527840747",
+      "index": 35,
+      "zM": 196.8729927487258,
+      "glassWidthM": 0.38481675392670156,
+      "glassHeightM": 0.5654450261780105,
+      "centerYCorrectionM": -0.09424083769633508,
+      "boundsXYXY": [
+        103,
+        72,
+        152,
+        144
+      ]
+    },
+    {
+      "id": "1123358220742060",
+      "index": 40,
+      "zM": 244.98924556842098,
+      "glassWidthM": 0.36910994764397903,
+      "glassHeightM": 0.581151832460733,
+      "centerYCorrectionM": -0.007853403141361256,
+      "boundsXYXY": [
+        77,
+        60,
+        124,
+        134
+      ]
+    }
+  ],
+  "modelGlassWidthM": 0.39,
+  "modelGlassHeightM": 0.56,
+  "modelCapHeightM": 0.13,
+  "modelCollarHeightM": 0.15,
+  "centerYCorrectionM": -0.085,
+  "limits": "Single-view tangent projection, rounded dimensions. A shared lamp profile is an estimate, not individual fixture scans; triangulated shade centers retained in X/Z."
+}
