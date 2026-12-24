@@ -1,0 +1,25 @@
+{
+  "trainViews": 7,
+  "vertices": 2327,
+  "triangles": 3612,
+  "actualSupportedPixels": 35974,
+  "closerStereoExcluded": 7210,
+  "observedVertices": 871,
+  "holdouts": [
+    {
+      "holdoutOrdinal": 0,
+      "fixedInteriorPixels": 8379,
+      "bakedMAE": 0.13900485634803772,
+      "projectedMAE": 0.10794572532176971,
+      "photoSupportFraction": 0.4995440196422308
+    },
+    {
+      "holdoutOrdinal": 1,
+      "fixedInteriorPixels": 17428,
+      "bakedMAE": 0.118705615401268,
+      "projectedMAE": 0.08897283673286438,
+      "photoSupportFraction": 0.5428919641453058
+    }
+  ],
+  "limits": "CPU mesh diagnostic only; independent camera color holdouts. Does not demonstrate full browser scene quality or night geometry accuracy."
+}
