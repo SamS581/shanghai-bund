@@ -315,3 +315,12 @@ and default 155,000-Gaussian skyline cover the first 208.2 m; the newer
 southern 78 m is untrained measured stereo plus explicitly inferred fallback.
 The 490 m mapped experience remains separate. None of these modes is yet a
 complete lifelike reconstruction.
+
+### Connected 384 m photographic capture (checkpoint 159)
+Select the 81 m capture, then the 127 m, 208 m and trained 286 m routes,
+then **Explore extended 384 m capture**. The connected capture now contains
+111 training nodes with 22 independently held-out panoramas. The trained
+465,116-Gaussian foreground and 205,000-Gaussian skyline cover the original
+286 m interval; the additional northern 97 m is untrained measured stereo.
+The river appearance samples corroborating photographic reflections, not a
+dynamic water reconstruction. Full-route lifelike realism remains incomplete.

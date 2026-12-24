@@ -1189,3 +1189,32 @@ approximate physical rail, while measured-only preserves validated
 triangles. It is a stability tradeoff, not evidence of more measured
 geometry. Crowds, fine near foliage, water, disocclusion and higher
 resolution remain the main visual limitations.
+
+### Checkpoint 159 — connected northern 383.7 m capture
+Thirty-two additional original panoramas, four exact overlap poses and
+five new whole-photo holdouts yield 111 training cameras and 22 holdouts.
+The 27 new training sources recovered 843,888 supported stereo samples
+(353,338 within 20 m) and 782,372 packed measured pixels. Five joined
+pavement bands cover 7,582.7 m² directly observed area. Nine independently
+fitted northern lamp shade centers guide the provisional railing.
+
+Joint 286 m foreground: 465,116 Gaussians, 1,548 steps at 448 px.
+In four newly held-out photos, supported-region RGB MAE 0.1957 → 0.1073,
+all-static coverage 22.53% → 47.07%. Six actual WebGL holdout renders
+agree with training renderer within 0.00463 mean RGB. Six translated
+views passed, and the learned foreground remains optional.
+Joint 286 m skyline: 205,000 Gaussians, 674 steps at 640 px. New whole
+holdouts supported-region MAE 0.1527 → 0.08635, all-static coverage
+85.57% → 90.20%. Both learned fields remain bounded to the original
+286 m interval.
+The cross-view water appearance uses actual corroborated nearby source
+photographs over an approximate river plane. Three completely withheld
+source photos have approximately 71.8% lower mean RGB error in the
+predefined water-only region. Reflections are appearance samples, not
+dynamically simulated or reconstructed surfaces.
+
+A local northern warm-start tile selects 97,312 exact prior Gaussian
+indices plus measured new seeds, allowing 640 px optimization while
+retaining the remaining global field unchanged. Future merge replaces
+these retained indices and appends new points after independent validation.
+This is a preparation for higher-resolution training, not yet a trained tile.

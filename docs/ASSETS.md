@@ -445,3 +445,13 @@ CC BY-SA 4.0. Full-resolution originals, heldout colors/depth, provider
 cluster files and API credentials are not distributed. The eight lamp
 shade locations are triangulated; the approximate rail geometry and
 western seating profile are not surveyed.
+
+### Northern 384 m extension and trained 286 m fields
+`public/mapillaryRoute384/` adds 27 calibrated source nodes, masked reduced
+photography, packed measured depths, inferred fallback and the joined five
+pavement atlas. `public/mapillaryGaussian286/` and
+`public/mapillarySkyline286/` contain optimized view-dependent 3D parameters
+derived from [andreymaznyak / Mapillary November 20, 2026 imagery](https://www.mapillary.com/app/?pKey=1563523262274270),
+CC BY-SA 4.0. Raw originals, holdout colors/depths, provider reconstruction
+clusters and credentials are not included. Northern rail positions are
+photo-informed from independently triangulated lamps, not surveyed.
