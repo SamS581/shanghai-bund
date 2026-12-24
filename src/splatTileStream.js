@@ -2,6 +2,7 @@
 // Each near tile has a half-open core in global metric Z and its own local origin.
 import * as THREE from 'three';
 import {SplatMesh} from '@sparkjsdev/spark';
+import {filterVertexPLY} from './plyMask.js';
 export class SplatTileStream {
  constructor({scene,manifest,read,maxNear=3,onChange=()=>{}}){
   this.scene=scene;this.meta=manifest;this.read=read;this.maxNear=maxNear;this.onChange=onChange;
@@ -13,7 +14,7 @@ export class SplatTileStream {
  }
  choose(z){
   const distance=t=>z<t.coreZ[0]?t.coreZ[0]-z:z>t.coreZ[1]?z-t.coreZ[1]:0;
-  const near=this.meta.tiles.filter(t=>t.kind==='near').sort((a,b)=>distance(a)-distance(b)).slice(0,this.maxNear).map(t=>this.historicOverride&&this.mode==='dusk'&&t.historicDuskFile?{...t,id:t.id+'-historic',file:t.historicDuskFile}:t);
+  const near=this.meta.tiles.filter(t=>t.kind==='near').sort((a,b)=>distance(a)-distance(b)).slice(0,this.maxNear).map(t=>this.historicOverride&&this.mode==='dusk'&&(t.historicDuskFile||t.historicDuskMask)?{...t,id:t.id+'-historic',file:t.historicDuskMask?t.file:t.historicDuskFile,keepMask:t.historicDuskMask??null}:t);
   const shared=this.meta.tiles.filter(t=>t.kind==='shared').map(t=>this.farFile&&t.id==='shared-far'?{...t,id:'shared-far-'+this.mode,file:this.farFile}:t);return [...shared,...near];
  }
  async update(z){
@@ -28,7 +29,7 @@ export class SplatTileStream {
   if(this.loaded.has(t.id))return;
   if(this.pending.has(t.id))return this.pending.get(t.id);
   const job=(async()=>{
-   const bytes=await this.read(t.file);
+   let bytes=await this.read(t.file);if(t.keepMask){const mask=await this.read(t.keepMask);bytes=filterVertexPLY(bytes,mask,t.historicDuskPoints)}
    if(!this.wanted.has(t.id))return;
    const mesh=new SplatMesh({fileBytes:bytes,fileName:t.file,extSplats:true,enableLod:false});
    mesh.position.set(...t.originM).sub(this.origin);mesh.maxSh=2;mesh.userData.kind=t.kind;if(t.kind==='near')mesh.recolor.copy(this.nearTint);

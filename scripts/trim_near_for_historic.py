@@ -21,6 +21,6 @@ for t in scene['splat']['tiles']:
   a=cv2.erode(np.uint8(tex[:,:,3]>128),np.ones((7,7),np.uint8));valid=a[V[ix],U[ix]]>0;ix=ix[valid];dist=tree.query(P[ix],workers=3)[0];ix=ix[dist<1.9];removed[ix]=True
   if len(ix):used.append({'facade':q['id'],'points':len(ix)})
  if removed.sum()<25:continue
- keep=~removed;np.savez_compressed(out/(i+'-clip.npz'),**{k:f[k][keep] for k in ['means','scales','quats','opacities','sh']},step=np.array(0));name=i+'-historic-dusk.ply';export_ply(out/(i+'-clip.npz'),out/name);report.append({'id':i,'file':name,'prior':len(P),'points':int(keep.sum()),'removed':int(removed.sum()),'facades':used})
+ keep=~removed;np.uint8(keep).tofile(out/(i+'-historic-keep.bin'));np.savez_compressed(out/(i+'-clip.npz'),**{k:f[k][keep] for k in ['means','scales','quats','opacities','sh']},step=np.array(0));name=i+'-historic-dusk.ply';export_ply(out/(i+'-clip.npz'),out/name);report.append({'id':i,'file':name,'maskFile':i+'-historic-keep.bin','prior':len(P),'points':int(keep.sum()),'removed':int(removed.sum()),'facades':used})
  print(report[-1],flush=True)
 json.dump({'rows':report,'limits':'Training-only proximity to real world atlas cells and actual building stereo. Dusk only; optional separate tile binding; no holdout colors used.'},open(out/'report.json','w'),indent=2)
