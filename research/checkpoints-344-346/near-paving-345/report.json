@@ -1,0 +1,167 @@
+{
+  "boundsXZ": [
+    44.0,
+    192.0,
+    57.0,
+    214.0
+  ],
+  "texelM": 0.01,
+  "dimensions": [
+    1300,
+    2200
+  ],
+  "trainViews": 14,
+  "alignedViews": 2,
+  "observedAreaM2": 216.2143,
+  "sourceDiagnostics": [
+    {
+      "trainZ": 182.77886962890625,
+      "validTexels": 66811,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 183.11338806152344,
+      "validTexels": 74418,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 184.9471435546875,
+      "validTexels": 210558,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 188.25857543945312,
+      "validTexels": 412267,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 191.1859130859375,
+      "validTexels": 519125,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 196.55810546875,
+      "validTexels": 1272254,
+      "anchor": false,
+      "alignmentAccepted": true,
+      "inliers": 39,
+      "medianInlierM": 0.012535673914462682,
+      "affine": [
+        [
+          1.00180808711285,
+          -0.0017631400129124826,
+          -15.590589665107135
+        ],
+        [
+          0.0017631400129124826,
+          1.00180808711285,
+          1.0379665969018024
+        ]
+      ]
+    },
+    {
+      "trainZ": 199.102783203125,
+      "validTexels": 1549121,
+      "anchor": false,
+      "alignmentAccepted": true,
+      "inliers": 60,
+      "medianInlierM": 0.01369001627605483,
+      "affine": [
+        [
+          1.004099593597257,
+          0.003868973207103637,
+          -17.55260524487354
+        ],
+        [
+          -0.003868973207103637,
+          1.004099593597257,
+          4.739705698423756
+        ]
+      ]
+    },
+    {
+      "trainZ": 201.91818237304688,
+      "validTexels": 1869618,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 97,
+      "medianInlierM": 0.01303062801599594,
+      "affine": null
+    },
+    {
+      "trainZ": 204.4479522705078,
+      "validTexels": 1830600,
+      "anchor": true,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 207.449951171875,
+      "validTexels": 1660806,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 89,
+      "medianInlierM": 0.012237373043954588,
+      "affine": null
+    },
+    {
+      "trainZ": 213.50833129882812,
+      "validTexels": 1166427,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 14,
+      "medianInlierM": 0.017896237133161814,
+      "affine": null
+    },
+    {
+      "trainZ": 216.39141845703125,
+      "validTexels": 919166,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 6,
+      "medianInlierM": 0.015759810862373755,
+      "affine": null
+    },
+    {
+      "trainZ": 219.81668090820312,
+      "validTexels": 370140,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 222.67645263671875,
+      "validTexels": 191952,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    }
+  ],
+  "limits": "Fixed measured plane and previous observed footprint; top four original-photo projections and color agreement >=2. Small training-only ortho affine corrections accepted only under tight bounds. No missing ground invented. Independent appearance QA still required."
+}

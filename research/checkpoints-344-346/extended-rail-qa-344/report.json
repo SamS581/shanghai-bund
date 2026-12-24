@@ -1,0 +1,53 @@
+{
+  "views": [
+    {
+      "holdoutZ": 29.966851592726115,
+      "block": "15-120",
+      "fixedTraceSamples": 374,
+      "priorMedianPixels": 16.797728659387076,
+      "candidateMedianPixels": 2.2260179652449783,
+      "priorMeanPixels": 21.97491634998006,
+      "candidateMeanPixels": 2.7203306152864246
+    },
+    {
+      "holdoutZ": 69.37667332666152,
+      "block": "15-120",
+      "fixedTraceSamples": 306,
+      "priorMedianPixels": 10.057996419250863,
+      "candidateMedianPixels": 3.176554052687563,
+      "priorMeanPixels": 12.036104813434118,
+      "candidateMeanPixels": 3.8923422085549135
+    },
+    {
+      "holdoutZ": 121.38968304146255,
+      "block": "115-180",
+      "fixedTraceSamples": 168,
+      "priorMedianPixels": 13.57199082958457,
+      "candidateMedianPixels": 4.616445304752338,
+      "priorMeanPixels": 17.611944548342503,
+      "candidateMeanPixels": 5.988318081433341
+    },
+    {
+      "holdoutZ": 163.87768752095553,
+      "block": "115-180",
+      "fixedTraceSamples": 322,
+      "priorMedianPixels": 24.237617323247484,
+      "candidateMedianPixels": 3.4836554920122786,
+      "priorMeanPixels": 26.236045785148587,
+      "candidateMeanPixels": 6.405600559520185
+    },
+    {
+      "holdoutZ": 281.91936264910646,
+      "block": "274-294",
+      "fixedTraceSamples": 395,
+      "priorMedianPixels": 3.2996922046606905,
+      "candidateMedianPixels": 5.583579381229019,
+      "priorMeanPixels": 9.751899886817414,
+      "candidateMeanPixels": 9.704839701631986
+    }
+  ],
+  "meanMedianPriorPixels": 13.593005087226135,
+  "meanMedianCandidatePixels": 3.8172504391852358,
+  "northernRejected": "Few strong training supports due severe crowd occlusion; no selected full-route reconstruction.",
+  "limits": "Geometry-only manual static trace evaluation on additional independent whole photos. Mixed evidence segments must not be selected wholesale."
+}

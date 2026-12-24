@@ -1,0 +1,32 @@
+{
+  "tiles": [
+    {
+      "tile": "near-10",
+      "historicKept": 73590,
+      "openWaterCenters": 0,
+      "medianWaterGapM": null,
+      "medianY": null,
+      "projectedViews": [
+        {
+          "case": "rail-held-0",
+          "visibleCenters": 0
+        }
+      ]
+    },
+    {
+      "tile": "near-11",
+      "historicKept": 60075,
+      "openWaterCenters": 0,
+      "medianWaterGapM": null,
+      "medianY": null,
+      "projectedViews": [
+        {
+          "case": "rail-held-1",
+          "visibleCenters": 0
+        }
+      ]
+    }
+  ],
+  "totalOpenWaterCenters": 0,
+  "limits": "Only inferred Gaussian centers in mapped open water inside measured local rail interval. Prior historic dusk keep masks applied. Not proof of alpha contribution; compare actual masked render before selecting."
+}

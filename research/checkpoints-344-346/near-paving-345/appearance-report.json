@@ -1,0 +1,57 @@
+{
+  "views": [
+    {
+      "holdoutOrdinal": 0,
+      "fixedPixels": 238150,
+      "oldConsensusSharp": [
+        {
+          "MAE": 0.05180862545967102,
+          "gradientMAE": 0.11941713001869729,
+          "gradientRMS": 0.013544333109599604
+        },
+        {
+          "MAE": 0.05027616396546364,
+          "gradientMAE": 0.13689873477055345,
+          "gradientRMS": 0.08063147131896403
+        },
+        {
+          "MAE": 0.05229457467794418,
+          "gradientMAE": 0.14369423137927081,
+          "gradientRMS": 0.09538104886246375
+        }
+      ]
+    },
+    {
+      "holdoutOrdinal": 1,
+      "fixedPixels": 158449,
+      "oldConsensusSharp": [
+        {
+          "MAE": 0.04217669740319252,
+          "gradientMAE": 0.10303429488511205,
+          "gradientRMS": 0.015775071788648252
+        },
+        {
+          "MAE": 0.03432389721274376,
+          "gradientMAE": 0.11087889378135964,
+          "gradientRMS": 0.0736228350365144
+        },
+        {
+          "MAE": 0.034604862332344055,
+          "gradientMAE": 0.1161768978069282,
+          "gradientRMS": 0.0892319556254176
+        }
+      ]
+    }
+  ],
+  "meanMAE": [
+    0.04699266143143177,
+    0.0423000305891037,
+    0.04344971850514412
+  ],
+  "meanGradientMAE": [
+    0.11122571245190467,
+    0.12388881427595655,
+    0.12993556459309952
+  ],
+  "limits": "Same fixed observed pixels, two fully withheld photos, CPU projection on fitted terrain. Higher-frequency appearance must not be called better if independent error worsens."
+}

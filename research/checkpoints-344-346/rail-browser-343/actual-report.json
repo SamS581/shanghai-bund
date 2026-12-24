@@ -1,0 +1,56 @@
+{
+  "views": [
+    {
+      "name": "rail-held-0",
+      "fixedPixels": 5670,
+      "baseline": {
+        "railMAE": 0.1826618713328953,
+        "wholeMAE": 0.0924493847017974
+      },
+      "initial": {
+        "railMAE": 0.20416756002812647,
+        "wholeMAE": 0.09033443116830066
+      },
+      "refined": {
+        "railMAE": 0.1795432905672557,
+        "wholeMAE": 0.08036231107026144
+      }
+    },
+    {
+      "name": "rail-held-1",
+      "fixedPixels": 5611,
+      "baseline": {
+        "railMAE": 0.18396893124266875,
+        "wholeMAE": 0.09789994383169934
+      },
+      "initial": {
+        "railMAE": 0.20285130864559928,
+        "wholeMAE": 0.09374694904003268
+      },
+      "refined": {
+        "railMAE": 0.18267502093809662,
+        "wholeMAE": 0.09381057240604575
+      }
+    },
+    {
+      "name": "rail-walk"
+    }
+  ],
+  "navigation": {
+    "count": 4958,
+    "minClearance": 0.7199999999999989,
+    "minWidth": 6.013684499906546,
+    "violations": 0
+  },
+  "fixtureStats": {
+    "lamps": 44,
+    "beamInstances": 1348,
+    "postInstances": 380,
+    "pierInstances": 45,
+    "measuredRailM": 25.550000000000892,
+    "measuredPiers": 2,
+    "detailedPosts": 25,
+    "detailedWireSpans": 24
+  },
+  "selection": "Dusk passes geometry and fixed rail image metrics, actual walking and clearance. Await alternate mode and combined smoke tests before selection."
+}

@@ -1,0 +1,32 @@
+{
+  "trainViews": 37,
+  "heightM": 1.0,
+  "heightScores": [
+    {
+      "h": 1.0,
+      "score": 0.4875690144069582
+    },
+    {
+      "h": 1.1,
+      "score": 0.4863543559701018
+    },
+    {
+      "h": 1.22,
+      "score": 0.437516331528135
+    },
+    {
+      "h": 1.34,
+      "score": 0.3611994496643687
+    }
+  ],
+  "gridZ": 351,
+  "gridOffsets": 41,
+  "strongRouteCells": 153,
+  "routeCellCount": 351,
+  "meanClassifierAtChosen": 0.5710192918777466,
+  "meanClassifierAtPrior": 0.19011172652244568,
+  "meanSupportingViewsChosen": 2.01424503326416,
+  "meanSupportingViewsPrior": 0.5299145579338074,
+  "medianAbsOffsetM": 0.2999999999999985,
+  "limits": "Automated training-only photometric path hypothesis, one common height, smoothness, near-ground and lateral bounds. Independent whole-photo holdouts must approve local segments. Classification likelihood is not physical accuracy."
+}
