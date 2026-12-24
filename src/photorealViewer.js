@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {SparkRenderer,SplatMesh} from '@sparkjsdev/spark';
 import {SplatTileStream} from './splatTileStream.js';
+import {FarPhotoDetail} from './farPhotoDetail.js';
 import {GroundTileStream} from './groundTileStream.js';
 import {createSky,readTexture,PhotoWaterLayer} from './routeEnvironment.js';
 import {createRouteFixtures,centerX,groundY,edgeX,routeZ} from './routeFixtures.js';
@@ -11,7 +12,8 @@ const el=id=>document.getElementById(id), status=el('status');
 const renderer=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true});
 renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.LinearSRGBColorSpace;renderer.toneMapping=THREE.NoToneMapping;
 renderer.setClearColor(new THREE.Color(.42,.44,.47),1);document.body.prepend(renderer.domElement);
-const scene=new THREE.Scene();
+const scene=new THREE.Scene(),detailScene=new THREE.Scene();
+let detailLayer=null,detailEnabled=false;
 const camera=new THREE.PerspectiveCamera(pilot.fovDegrees,1,.05,6500);
 const spark=new SparkRenderer({renderer,sortRadial:false,preBlurAmount:.3,blurAmount:0,minAlpha:1/255,maxStdDev:Math.sqrt(11.1),accumExtSplats:true,enableLod:false});
 scene.add(spark);
@@ -36,7 +38,7 @@ function setStation(i){
  camera.position.copy(path[i]);camera.position.y=eyeY(camera.position.x,camera.position.z);
  camera.quaternion.setFromAxisAngle(new THREE.Vector3(0,1,0),-Math.PI/2);
  camera.updateMatrixWorld(true);skyLayer?.update(camera);
- return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0)]);
+ return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)]);
 }
 function updateProgress(){
  if(!path.length||!routeDistances.length)return;
@@ -88,6 +90,9 @@ async function loadFolder(files){
    const skyTex=await readTexture(read,doc.environment.skyFile);skyLayer=createSky(scene,skyTex);
    if(doc.environment?.waterTileFile){const waterTile=await readTexture(read,doc.environment.waterTileFile,{repeat:true});waterLayer=new PhotoWaterLayer({scene,origin,edge:edgeX,zmin:routeZ[0],zmax:routeZ[1],sources:doc.environment.waterSources??[],read,waterTile,skyTex});await waterLayer.update(camera,0)}
   }
+  if(doc.farPhotoDetail){
+   detailLayer=new FarPhotoDetail({scene:detailScene,meta:doc.farPhotoDetail,origin,read});await detailLayer.update(camera);el('farDetail').disabled=false;
+  }
   if(doc.floorFallbackFile)fallbackFloor=createFallbackFloor(await readTexture(read,doc.floorFallbackFile),origin);
   if(doc.fixtures?.enabled){
    const stone=await readTexture(read,doc.fixtures.stoneFile,{repeat:true}),seawall=doc.fixtures.seawallFile?await readTexture(read,doc.fixtures.seawallFile,{repeat:true}):null;
@@ -105,7 +110,7 @@ function createFallbackFloor(tex,o){
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(P,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));geo.setIndex(I);
  const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,toneMapped:false}));mesh.renderOrder=-11;scene.add(mesh);return {dispose(){scene.remove(mesh);geo.dispose();mesh.material.dispose();tex.dispose();tex.userData.bitmap?.close()}};
 }
-function clearEnvironment(){waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null}
+function clearEnvironment(){detailLayer?.dispose();detailLayer=null;detailEnabled=false;el('farDetail').checked=false;el('farDetail').disabled=true;waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null}
 // Optional fitted pavement, single pilot or full route tile manifest.
 let groundStream=null;
 function clearAtlas(){groundStream?.dispose();groundStream=null}
@@ -132,6 +137,8 @@ function clampToPath(p){
  for(let i=1;i<path.length;i++){const a=path[i-1],b=path[i],d=b.clone().sub(a);d.y=0;const delta=p.clone().sub(a);delta.y=0;const t=THREE.MathUtils.clamp(delta.dot(d)/Math.max(1e-8,d.lengthSq()),0,1);const c=a.clone().lerp(b,t);const dd=(p.x-c.x)**2+(p.z-c.z)**2;if(dd<dist){dist=dd;best=c}}
  if(best){if(dist>1.5**2){const k=1.5/Math.sqrt(dist);p.x=best.x+(p.x-best.x)*k;p.z=best.z+(p.z-best.z)*k}p.y=eyeY(p.x,p.z)}
 }
+el('farDetail').onchange=()=>{detailEnabled=el('farDetail').checked};
+function drawScene(){renderer.render(scene,camera);if(detailEnabled&&detailLayer?.stats().ready){renderer.autoClear=false;renderer.render(detailScene,camera);renderer.autoClear=true}}
 let last=performance.now();
 function tick(){const now=performance.now(),dt=Math.min(.05,(now-last)/1000);last=now;
  if((model||stream)&&keys.size){let dir=new THREE.Vector3(0,0,-1).applyQuaternion(camera.quaternion);dir.y=0;dir.normalize();const right=new THREE.Vector3(-dir.z,0,dir.x);
@@ -139,12 +146,12 @@ function tick(){const now=performance.now(),dt=Math.min(.05,(now-last)/1000);las
  if(stream)stream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Tile load failed: '+e.message;console.error(e)});
  if(groundStream)groundStream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Ground load failed: '+e.message;console.error(e)});
  skyLayer?.update(camera);if(waterLayer)waterLayer.update(camera,now*.001).catch(e=>{status.textContent='Water load failed: '+e.message;console.error(e)});
- updateProgress();renderer.render(scene,camera);
+ if(detailLayer)detailLayer.update(camera).catch(e=>{status.textContent='Detail layer: '+e.message;console.error(e)});updateProgress();drawScene();
 }
 renderer.setAnimationLoop(tick);
 // Deterministic diagnostic API for actual independent camera comparisons.
 window.bundQuality={pose:(name,offset)=>pose(pilot.views.find(v=>v.name===name),offset),
  setDiagnostic:()=>{renderer.setAnimationLoop(null);square=true;resize();renderer.domElement.style.width='512px';renderer.domElement.style.height='512px';el('panel').classList.add('hidden');el('credits').style.display='none'},
  atlasReady:()=>!!groundStream&&groundStream.stats().resident>0, atlasVisible:(v)=>groundStream?.setVisible(v), groundStats:()=>groundStream?.stats(), ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
- station:(i)=>setStation(i), routePath:()=>path.map(p=>p.toArray()),routeDistances:()=>routeDistances.slice(),tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta,water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0)])},
- sorted:()=>!spark.sorting&&!spark.sortDirty, render:()=>{skyLayer?.update(camera);renderer.render(scene,camera)}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};
+ poseCalibrated:(v,fov)=>{pose(v);camera.fov=fov;camera.updateProjectionMatrix();return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},station:(i)=>setStation(i), routePath:()=>path.map(p=>p.toArray()),routeDistances:()=>routeDistances.slice(),tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta,photoDetail:detailLayer?.stats(),water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},
+ sorted:()=>!spark.sorting&&!spark.sortDirty, setPhotoDetail:(v)=>{detailEnabled=!!v;el('farDetail').checked=!!v},render:()=>{skyLayer?.update(camera);drawScene()}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};

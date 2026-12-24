@@ -1,0 +1,234 @@
+{
+  "views": [
+    {
+      "id": "2325584874649345",
+      "maskedPixels": 28554,
+      "changedPixels": 6264,
+      "baselineMAE": 0.14218325912952423,
+      "detailMAE": 0.11765071004629135,
+      "baselineChangedAreaMAE": 0.1488180309534073,
+      "detailChangedAreaMAE": 0.03701428696513176
+    },
+    {
+      "id": "29651094894531704",
+      "maskedPixels": 29121,
+      "changedPixels": 4796,
+      "baselineMAE": 0.15051722526550293,
+      "detailMAE": 0.13338235020637512,
+      "baselineChangedAreaMAE": 0.14802123606204987,
+      "detailChangedAreaMAE": 0.044031791388988495
+    },
+    {
+      "id": "29712271535075107",
+      "maskedPixels": 25388,
+      "changedPixels": 7029,
+      "baselineMAE": 0.1797402799129486,
+      "detailMAE": 0.15061795711517334,
+      "baselineChangedAreaMAE": 0.1649431735277176,
+      "detailChangedAreaMAE": 0.05978239327669144
+    }
+  ],
+  "aggregate": {
+    "baselineMAE": 0.15748025476932526,
+    "detailMAE": 0.1338836724559466,
+    "baselineChangedAreaMAE": 0.15392748018105826,
+    "detailChangedAreaMAE": 0.04694282387693723
+  },
+  "qa": {
+    "results": [
+      {
+        "id": "2325584874649345",
+        "stats": {
+          "scene": {
+            "loaded": true,
+            "photoDetail": {
+              "resident": 4,
+              "pending": 0,
+              "active": [
+                "1747066830369897",
+                "1089986510761214",
+                "1167988822895120",
+                "1507092711309987"
+              ],
+              "ready": true,
+              "triangles": 3654
+            },
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1089986510761214",
+                "1747066830369897",
+                "1167988822895120"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 44,
+              "beamInstances": 1420,
+              "postInstances": 399,
+              "pierInstances": 48
+            },
+            "ground": {
+              "ids": [
+                "tile-09",
+                "tile-10",
+                "tile-11",
+                "tile-12"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "near-10",
+              "near-11",
+              "near-12",
+              "shared-far"
+            ],
+            "near": 3,
+            "points": 565775,
+            "pending": 0
+          },
+          "sorted": true
+        }
+      },
+      {
+        "id": "29651094894531704",
+        "stats": {
+          "scene": {
+            "loaded": true,
+            "photoDetail": {
+              "resident": 4,
+              "pending": 0,
+              "active": [
+                "1438545318120304",
+                "1665430238660150",
+                "1224135073272502",
+                "1026575037180615"
+              ],
+              "ready": true,
+              "triangles": 2784
+            },
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1665430238660150",
+                "1224135073272502",
+                "1438545318120304"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 44,
+              "beamInstances": 1420,
+              "postInstances": 399,
+              "pierInstances": 48
+            },
+            "ground": {
+              "ids": [
+                "tile-04",
+                "tile-05",
+                "tile-06",
+                "tile-07"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "near-04",
+              "near-05",
+              "near-06",
+              "shared-far"
+            ],
+            "near": 3,
+            "points": 445090,
+            "pending": 0
+          },
+          "sorted": true
+        }
+      },
+      {
+        "id": "29712271535075107",
+        "stats": {
+          "scene": {
+            "loaded": true,
+            "photoDetail": {
+              "resident": 4,
+              "pending": 0,
+              "active": [
+                "1169137942234752",
+                "1496859782510801",
+                "1563523262274270",
+                "1165200766482411"
+              ],
+              "ready": true,
+              "triangles": 3897
+            },
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1496859782510801",
+                "1169137942234752",
+                "1563523262274270"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 44,
+              "beamInstances": 1420,
+              "postInstances": 399,
+              "pierInstances": 48
+            },
+            "ground": {
+              "ids": [
+                "tile-00",
+                "tile-01",
+                "tile-02",
+                "tile-03"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "near-00",
+              "near-01",
+              "near-02",
+              "shared-far"
+            ],
+            "near": 3,
+            "points": 353741,
+            "pending": 0
+          },
+          "sorted": true
+        }
+      }
+    ],
+    "errors": [],
+    "network": [],
+    "method": "Actual GPU, full integrated scene, exact wholly withheld calibrated cameras; same geometry and source camera before/after"
+  },
+  "limits": "Full GPU screenshots; exact calibrated holdouts with same composited environment and proxy geometry. Support-conditioned alpha mask may include occluded fixtures and is not independent physical silhouette."
+}
