@@ -1113,3 +1113,13 @@ The three newly added southern views improve supported MAE
 Previous six views also improve in aggregate. The physically separated
 far field is still incomplete; no river, sky or unobserved buildings
 are claimed reconstructed. Both bounded GPU runs are complete.
+
+### Checkpoint 133 — 127 m foreground runtime verified
+The 245,116-point near field runs using the indexed WebGL path.
+Six wholly withheld camera render comparisons agree with the training
+renderer at small mean absolute RGB error, and six walking-height
+before/after comparisons, source cache and no-external-network checks
+passed. The learned foreground remains optional: it improves the
+recognizable architecture and foliage but has incomplete lower surfaces
+and halo/floating artifacts. The longer skyline and route extension
+are integrated separately.

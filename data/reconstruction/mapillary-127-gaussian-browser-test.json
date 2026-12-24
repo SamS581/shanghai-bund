@@ -1,0 +1,153 @@
+{
+  "foregroundGaussians": 245116,
+  "heldout": 6,
+  "routeComparisons": 6,
+  "records": [
+    {
+      "id": "29651094894531704-west",
+      "file": "test-results/127-gaussian/held-29651094894531704-west-optimized.png"
+    },
+    {
+      "id": "29651094894531704-south",
+      "file": "test-results/127-gaussian/held-29651094894531704-south-optimized.png"
+    },
+    {
+      "id": "1838754930691866-west",
+      "file": "test-results/127-gaussian/held-1838754930691866-west-optimized.png"
+    },
+    {
+      "id": "1838754930691866-south",
+      "file": "test-results/127-gaussian/held-1838754930691866-south-optimized.png"
+    },
+    {
+      "id": "944697141944253-west",
+      "file": "test-results/127-gaussian/held-944697141944253-west-optimized.png"
+    },
+    {
+      "id": "1784066359317934-north",
+      "file": "test-results/127-gaussian/held-1784066359317934-north-optimized.png"
+    },
+    {
+      "i": 3,
+      "on": false,
+      "file": "test-results/127-gaussian/route-3-fallback.png"
+    },
+    {
+      "i": 3,
+      "on": true,
+      "file": "test-results/127-gaussian/route-3-trained.png"
+    },
+    {
+      "i": 9,
+      "on": false,
+      "file": "test-results/127-gaussian/route-9-fallback.png"
+    },
+    {
+      "i": 9,
+      "on": true,
+      "file": "test-results/127-gaussian/route-9-trained.png"
+    },
+    {
+      "i": 30,
+      "on": false,
+      "file": "test-results/127-gaussian/route-30-fallback.png"
+    },
+    {
+      "i": 30,
+      "on": true,
+      "file": "test-results/127-gaussian/route-30-trained.png"
+    }
+  ],
+  "stats": {
+    "resident": 6,
+    "limit": 6,
+    "maxResident": 6,
+    "loadCount": 11,
+    "evictions": 5,
+    "pending": 0,
+    "trainIds": [
+      "1438545318120304",
+      "1665430238660150",
+      "1224135073272502",
+      "1813114223314332",
+      "1888609395834269",
+      "1711232787134265",
+      "1631186428690159",
+      "1923943142310508",
+      "1619003929977744",
+      "1656266088674759",
+      "1148021491293071",
+      "1810028933628478",
+      "1739238057769156",
+      "1150666751089515",
+      "2295010288081784",
+      "1697557095096989",
+      "1864484418230663",
+      "1722904476022279",
+      "1465867939032468",
+      "3338907653165090",
+      "1884260326083547",
+      "4139087819565093",
+      "1165506732644108",
+      "1867284851090037",
+      "2344813279635492",
+      "4315354802089524",
+      "2176669849644964",
+      "1748400520237770",
+      "1145813858257643",
+      "1461039222782797",
+      "2204035123517240",
+      "1827895378428657",
+      "1472970005045349",
+      "3110255709313004",
+      "1109707495462368",
+      "1686856889515606",
+      "4524281761153611"
+    ],
+    "cachedIds": [
+      "1656266088674759",
+      "1148021491293071",
+      "1619003929977744",
+      "2204035123517240",
+      "1461039222782797",
+      "1827895378428657"
+    ],
+    "triangles": [
+      15041,
+      13163,
+      16101,
+      11931,
+      13903,
+      17169
+    ],
+    "error": null
+  },
+  "errors": [],
+  "externalRequests": [],
+  "rendererParity": [
+    {
+      "file": "held-1784066359317934-north-optimized.png",
+      "RGBMAE": 0.005006442777812481
+    },
+    {
+      "file": "held-1838754930691866-south-optimized.png",
+      "RGBMAE": 0.00444036303088069
+    },
+    {
+      "file": "held-1838754930691866-west-optimized.png",
+      "RGBMAE": 0.005267080385237932
+    },
+    {
+      "file": "held-29651094894531704-south-optimized.png",
+      "RGBMAE": 0.004471990745514631
+    },
+    {
+      "file": "held-29651094894531704-west-optimized.png",
+      "RGBMAE": 0.004933672957122326
+    },
+    {
+      "file": "held-944697141944253-west-optimized.png",
+      "RGBMAE": 0.005013822112232447
+    }
+  ]
+}
