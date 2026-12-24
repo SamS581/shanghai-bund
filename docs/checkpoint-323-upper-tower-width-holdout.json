@@ -1,0 +1,34 @@
+[
+  {
+    "tower": "ShanghaiRoof",
+    "candidateScale": 0.86,
+    "wholePhotoHoldouts": 3,
+    "eligibleRows": 315,
+    "rowsPerView": [
+      105,
+      105,
+      105
+    ],
+    "baselineMeanPx": 3.646031746031746,
+    "candidateMeanPx": 4.303174603174603,
+    "baselineMedianPx": 3.0,
+    "candidateMedianPx": 4.0,
+    "accepted": false
+  },
+  {
+    "tower": "SWFCroof",
+    "candidateScale": 1.1,
+    "wholePhotoHoldouts": 3,
+    "eligibleRows": 34,
+    "rowsPerView": [
+      13,
+      8,
+      13
+    ],
+    "baselineMeanPx": 6.338235294117647,
+    "candidateMeanPx": 4.235294117647059,
+    "baselineMedianPx": 6.0,
+    "candidateMedianPx": 4.0,
+    "accepted": true
+  }
+]

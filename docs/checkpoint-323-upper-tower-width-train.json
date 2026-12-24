@@ -1,0 +1,29 @@
+[
+  {
+    "tower": "ShanghaiRoof",
+    "scale": 0.86,
+    "trainViews": 6,
+    "trainingRows": 642,
+    "medianEdgeErrorPxBefore": 3.0,
+    "medianEdgeErrorPxAfter": 3.0,
+    "limits": "Upper silhouette inferred from sky-bracketed actual training color. Roof axis fixed; Jin Mao scale not optimized due occlusion."
+  },
+  {
+    "tower": "SWFCroof",
+    "scale": 1.1,
+    "trainViews": 6,
+    "trainingRows": 80,
+    "medianEdgeErrorPxBefore": 6.0,
+    "medianEdgeErrorPxAfter": 3.5,
+    "limits": "Upper silhouette inferred from sky-bracketed actual training color. Roof axis fixed; Jin Mao scale not optimized due occlusion."
+  },
+  {
+    "tower": "JinMaoTip",
+    "scale": 1.0,
+    "trainViews": 0,
+    "trainingRows": 0,
+    "medianEdgeErrorPxBefore": null,
+    "medianEdgeErrorPxAfter": null,
+    "limits": "Upper silhouette inferred from sky-bracketed actual training color. Roof axis fixed; Jin Mao scale not optimized due occlusion."
+  }
+]

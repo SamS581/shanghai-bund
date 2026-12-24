@@ -1,0 +1,85 @@
+{
+  "rawCorners": [
+    {
+      "corner": "topLeft",
+      "worldM": [
+        1654.3767026977068,
+        476.18962717845926,
+        318.7091250494536
+      ],
+      "medianFitPx": 4.28479316795892,
+      "medianLeaveOneOutPx": 5.391484778174885
+    },
+    {
+      "corner": "topRight",
+      "worldM": [
+        1637.7982636855277,
+        478.8865863608318,
+        362.04834846286076
+      ],
+      "medianFitPx": 2.7101506010480483,
+      "medianLeaveOneOutPx": 3.490934642737859
+    },
+    {
+      "corner": "bottomRight",
+      "worldM": [
+        1629.2367623016157,
+        446.6135991960803,
+        354.0532159553267
+      ],
+      "medianFitPx": 2.0322335724904814,
+      "medianLeaveOneOutPx": 2.926274862457433
+    },
+    {
+      "corner": "bottomLeft",
+      "worldM": [
+        1654.6207883440193,
+        448.04546783272394,
+        326.8530031472075
+      ],
+      "medianFitPx": 3.0167546773926013,
+      "medianLeaveOneOutPx": 4.1248434251816075
+    }
+  ],
+  "planarCornersM": [
+    [
+      1656.2560072580452,
+      477.53810676964554,
+      319.8270848201053
+    ],
+    [
+      1632.8799452764897,
+      477.53810676964554,
+      359.12254163165187
+    ],
+    [
+      1634.155080710654,
+      447.3295335144021,
+      356.97902278653567
+    ],
+    [
+      1652.741483783681,
+      447.3295335144021,
+      325.73504337655584
+    ]
+  ],
+  "centerXZ": [
+    1644.0081292572174,
+    340.4159231537122
+  ],
+  "tangentXZ": [
+    -0.5112562860200581,
+    0.8594283041679373
+  ],
+  "outwardDepthXZ": [
+    0.8594283041679373,
+    0.5112562860200581
+  ],
+  "topY": 477.53810676964554,
+  "bottomY": 447.3295335144021,
+  "topWidthM": 45.72278643951665,
+  "bottomWidthM": 36.35437564536456,
+  "heightM": 30.208573255243437,
+  "planarMedianFitPx": 3.3182947846162154,
+  "limits": "Approximate front rim corners, apparent feature centers depend on viewing angle. Vertical plane and level edges imposed; true backside geometry not surveyed. No holdout labels used."
+}
