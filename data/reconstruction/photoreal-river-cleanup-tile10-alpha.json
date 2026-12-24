@@ -1,0 +1,148 @@
+{
+  "checkpoint": 198,
+  "riverCleanupCandidate": {
+    "tiles": [
+      {
+        "tile": "near-00",
+        "input": 36452,
+        "kept": 32223,
+        "eastOfFence": 4146,
+        "riverLightHalo": 3459
+      },
+      {
+        "tile": "near-01",
+        "input": 31756,
+        "kept": 28379,
+        "eastOfFence": 3304,
+        "riverLightHalo": 3030
+      },
+      {
+        "tile": "near-02",
+        "input": 31834,
+        "kept": 23886,
+        "eastOfFence": 7892,
+        "riverLightHalo": 4832
+      },
+      {
+        "tile": "near-03",
+        "input": 112466,
+        "kept": 107257,
+        "eastOfFence": 2744,
+        "riverLightHalo": 3834
+      },
+      {
+        "tile": "near-04",
+        "input": 81936,
+        "kept": 75347,
+        "eastOfFence": 6545,
+        "riverLightHalo": 5575
+      },
+      {
+        "tile": "near-05",
+        "input": 66644,
+        "kept": 62320,
+        "eastOfFence": 4294,
+        "riverLightHalo": 3865
+      },
+      {
+        "tile": "near-06",
+        "input": 44023,
+        "kept": 38170,
+        "eastOfFence": 5805,
+        "riverLightHalo": 4423
+      },
+      {
+        "tile": "near-07",
+        "input": 71029,
+        "kept": 65511,
+        "eastOfFence": 5514,
+        "riverLightHalo": 4229
+      },
+      {
+        "tile": "near-08",
+        "input": 108768,
+        "kept": 102692,
+        "eastOfFence": 5755,
+        "riverLightHalo": 4287
+      },
+      {
+        "tile": "near-09",
+        "input": 67038,
+        "kept": 61321,
+        "eastOfFence": 5707,
+        "riverLightHalo": 2700
+      },
+      {
+        "tile": "near-10",
+        "input": 75487,
+        "kept": 68175,
+        "eastOfFence": 7290,
+        "riverLightHalo": 2593
+      },
+      {
+        "tile": "near-11",
+        "input": 111271,
+        "kept": 92000,
+        "eastOfFence": 15885,
+        "riverLightHalo": 4516
+      },
+      {
+        "tile": "near-12",
+        "input": 144934,
+        "kept": 136347,
+        "eastOfFence": 7572,
+        "riverLightHalo": 3536
+      }
+    ],
+    "removed": 90010,
+    "limits": "Inferred rail and independent fixtures, not semantic ground truth. Compare before/after actual views."
+  },
+  "riverCleanupArchiveSHA256": "4b811d0c3ee87d57a4b92cddc3562067b56857717bd90212658c5c676d88eeb3",
+  "tile10NearAlpha": {
+    "source": "andreymaznyak / Mapillary CC BY-SA 4.0; original privacy-blurred 7680x3840 images",
+    "worldOriginM": [
+      46.72421465218421,
+      2.0610341610446663,
+      196.5581095799488
+    ],
+    "size": 1536,
+    "fovDegrees": 88,
+    "trainingPanoramas": 19,
+    "holdoutPanoramas": 3,
+    "trainingViews": 174,
+    "holdoutViews": 30,
+    "seedPoints": 344887,
+    "limits": "Native near alpha targets, existing strict foreground masks intersect broad training-only measured seed support; connected sky-color false labels removed. Holdout masks conditioned on prior support and actual heldout color for scoring only, not independent shape ground truth. Dynamic objects and incomplete stereo remain limitations.",
+    "sourceSeedPoints": 431703,
+    "semanticForegroundRefinement": {
+      "eastRayThreshold": 0.25,
+      "maximumCorroboratedDepthM": 35,
+      "minimumDepthM": 1,
+      "supportDilationPixels": 7,
+      "priorTrainEligiblePixels": 54539116,
+      "refinedTrainEligiblePixels": 43582716,
+      "zeroMaskCrops": [
+        "992829860212910_60_0.jpg",
+        "1188034557068140_0_-55.jpg",
+        "2435472960555549_120_0.jpg",
+        "2227294904884813_120_0.jpg"
+      ],
+      "holdoutMasks": "Independent semantic masks unchanged; no withheld depth used."
+    }
+  },
+  "tile10Archives": {
+    "train": {
+      "archive": "Bund-Tile10-Near-1536-Alpha-GPU-Training.zip",
+      "entries": 174,
+      "sha256": "a3d894a068d8f15dd643404daa384bd9936a0f717c72a3eb15e2313d2282aa52",
+      "bytes": 76744192
+    },
+    "holdout": {
+      "archive": "Bund-Tile10-Near-1536-Alpha-Holdout.zip",
+      "entries": 30,
+      "sha256": "e10b7788ac854ba1201d52cb816a58948b1bac77ee7f48aff111b76071fb297f",
+      "bytes": 77725877
+    }
+  },
+  "status": "Candidate cleanup prepared, not yet evaluated in actual full GPU browser; training dataset 174 crop / 30 holdout ready. Original full route kept unchanged."
+}
