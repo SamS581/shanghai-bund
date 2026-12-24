@@ -1,0 +1,86 @@
+{
+  "trainImages": 11,
+  "holdoutImages": 1,
+  "crossSupported": 105357,
+  "twoOtherDepthMaps": 80032,
+  "records": [
+    {
+      "sourceOrdinal": 0,
+      "selectedPixels": 53459,
+      "supported": 13600,
+      "twoIndependentDepthMaps": 10270,
+      "medianDepthM": 791.4097900390625
+    },
+    {
+      "sourceOrdinal": 1,
+      "selectedPixels": 55852,
+      "supported": 15746,
+      "twoIndependentDepthMaps": 12114,
+      "medianDepthM": 766.0352172851562
+    },
+    {
+      "sourceOrdinal": 2,
+      "selectedPixels": 49845,
+      "supported": 6486,
+      "twoIndependentDepthMaps": 3646,
+      "medianDepthM": 978.1234741210938
+    },
+    {
+      "sourceOrdinal": 3,
+      "selectedPixels": 52558,
+      "supported": 5819,
+      "twoIndependentDepthMaps": 3351,
+      "medianDepthM": 858.5845336914062
+    },
+    {
+      "sourceOrdinal": 4,
+      "selectedPixels": 29131,
+      "supported": 2081,
+      "twoIndependentDepthMaps": 1305,
+      "medianDepthM": 501.49224853515625
+    },
+    {
+      "sourceOrdinal": 5,
+      "selectedPixels": 26806,
+      "supported": 5553,
+      "twoIndependentDepthMaps": 4079,
+      "medianDepthM": 694.6895751953125
+    },
+    {
+      "sourceOrdinal": 6,
+      "selectedPixels": 28105,
+      "supported": 6801,
+      "twoIndependentDepthMaps": 5165,
+      "medianDepthM": 729.49072265625
+    },
+    {
+      "sourceOrdinal": 7,
+      "selectedPixels": 27919,
+      "supported": 7659,
+      "twoIndependentDepthMaps": 5977,
+      "medianDepthM": 706.1014404296875
+    },
+    {
+      "sourceOrdinal": 8,
+      "selectedPixels": 67178,
+      "supported": 15931,
+      "twoIndependentDepthMaps": 13132,
+      "medianDepthM": 729.49072265625
+    },
+    {
+      "sourceOrdinal": 9,
+      "selectedPixels": 65854,
+      "supported": 13150,
+      "twoIndependentDepthMaps": 10956,
+      "medianDepthM": 599.9345092773438
+    },
+    {
+      "sourceOrdinal": 10,
+      "selectedPixels": 66363,
+      "supported": 12531,
+      "twoIndependentDepthMaps": 10037,
+      "medianDepthM": 661.5486450195312
+    }
+  ],
+  "limits": "Owner daylight expanded training camera network with per-image intrinsics; approximate camera elevation and geographic alignment. Cross-depth consistency, not surveyed geometry. Moving water and dynamic sources excluded. Raw owner data stays private."
+}
