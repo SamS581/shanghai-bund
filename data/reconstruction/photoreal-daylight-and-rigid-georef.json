@@ -1,0 +1,757 @@
+{
+  "checkpoint": 202,
+  "daylight": {
+    "initial": {
+      "lighting": "day",
+      "step": 0,
+      "points": 1401,
+      "views": [
+        {
+          "mae": 0.22722914814949036,
+          "psnr": 10.717557907104492,
+          "coverage": 0.4315858781337738,
+          "ssim": 0.6552366018295288,
+          "covered_mae": 0.1252628117799759,
+          "photoId": "1024866179636730"
+        },
+        {
+          "mae": 0.22452864050865173,
+          "psnr": 10.929145812988281,
+          "coverage": 0.43219631910324097,
+          "ssim": 0.6808115243911743,
+          "covered_mae": 0.10903056710958481,
+          "photoId": "1363901904894128"
+        },
+        {
+          "mae": 0.22862067818641663,
+          "psnr": 10.85168743133545,
+          "coverage": 0.36873671412467957,
+          "ssim": 0.702591598033905,
+          "covered_mae": 0.060702431946992874,
+          "photoId": "1248772726769009"
+        },
+        {
+          "mae": 0.21712124347686768,
+          "psnr": 11.131049156188965,
+          "coverage": 0.3240438401699066,
+          "ssim": 0.6610972881317139,
+          "covered_mae": 0.061281781643629074,
+          "photoId": "1014061254034364"
+        },
+        {
+          "mae": 0.24357733130455017,
+          "psnr": 10.451374053955078,
+          "coverage": 0.4051683843135834,
+          "ssim": 0.6521422863006592,
+          "covered_mae": 0.08096469193696976,
+          "photoId": "1237911827902884"
+        }
+      ],
+      "aggregate": {
+        "mae": 0.22821540832519532,
+        "psnr": 10.816162872314454,
+        "ssim": 0.6703758597373962,
+        "coverage": 0.3923462271690369
+      },
+      "limits": "Actual wholly withheld perspectives from same local capture, provider world alignment not proven. Gray background not reconstructed, dynamic pixels excluded by masks."
+    },
+    "trained3500": {
+      "lighting": "day",
+      "step": 0,
+      "points": 250000,
+      "views": [
+        {
+          "mae": 0.029248077422380447,
+          "psnr": 26.55449867248535,
+          "coverage": 0.9999909996986389,
+          "ssim": 0.7937013506889343,
+          "covered_mae": 0.029246455058455467,
+          "photoId": "1024866179636730"
+        },
+        {
+          "mae": 0.036515314131975174,
+          "psnr": 25.05649185180664,
+          "coverage": 0.9812979102134705,
+          "ssim": 0.7972286939620972,
+          "covered_mae": 0.034075602889060974,
+          "photoId": "1363901904894128"
+        },
+        {
+          "mae": 0.05953366681933403,
+          "psnr": 21.481103897094727,
+          "coverage": 0.9855583310127258,
+          "ssim": 0.8061873912811279,
+          "covered_mae": 0.05792906880378723,
+          "photoId": "1248772726769009"
+        },
+        {
+          "mae": 0.04486863315105438,
+          "psnr": 23.667211532592773,
+          "coverage": 0.9768849015235901,
+          "ssim": 0.7687676548957825,
+          "covered_mae": 0.042397383600473404,
+          "photoId": "1014061254034364"
+        },
+        {
+          "mae": 0.04215811938047409,
+          "psnr": 24.22236442565918,
+          "coverage": 1.0,
+          "ssim": 0.7867186665534973,
+          "covered_mae": 0.04215811938047409,
+          "photoId": "1237911827902884"
+        }
+      ],
+      "aggregate": {
+        "mae": 0.04246476218104363,
+        "psnr": 24.196334075927734,
+        "ssim": 0.7905207514762879,
+        "coverage": 0.9887464284896851
+      },
+      "limits": "Actual wholly withheld perspectives from same local capture, provider world alignment not proven. Gray background not reconstructed, dynamic pixels excluded by masks."
+    },
+    "denseWarmstart": {
+      "initialTrained": 250000,
+      "measuredSeeds": 153506,
+      "added": 105000,
+      "total": 355000,
+      "limits": "Measured seed augmentation, preserving all old parameters. Optimization and wholly withheld evaluation required."
+    }
+  },
+  "lightingManualAnchors": {
+    "results": {
+      "day": {
+        "trainingPhotoIds": [
+          "1420655462271282",
+          "1239128657817516",
+          "1188831352453799",
+          "1046842177306845"
+        ],
+        "approximateWorldLandmarkXYZ": [
+          [
+            817.2718,
+            468.0,
+            -218.8545
+          ],
+          [
+            1607.0528571428572,
+            492.0,
+            347.2885714285714
+          ],
+          [
+            1446.4953333333333,
+            632.0,
+            462.2676666666666
+          ]
+        ],
+        "marks768x576": {
+          "1420655462271282": [
+            [
+              351,
+              154
+            ],
+            [
+              524,
+              207
+            ],
+            [
+              557,
+              158
+            ]
+          ],
+          "1239128657817516": [
+            [
+              201,
+              128
+            ],
+            [
+              385,
+              203
+            ],
+            [
+              411,
+              161
+            ]
+          ],
+          "1188831352453799": [
+            [
+              134,
+              120
+            ],
+            [
+              337,
+              209
+            ],
+            [
+              364,
+              169
+            ]
+          ],
+          "1046842177306845": [
+            [
+              319,
+              171
+            ],
+            [
+              487,
+              216
+            ],
+            [
+              515,
+              169
+            ]
+          ]
+        },
+        "priorMedianDeg": 14.547224178619754,
+        "leaveOneTrainingPhotoOutMedianDeg": 0.37004299772074045,
+        "maxAfterDegrees": 1.2876688484267738,
+        "fitFocalScale": 0.9990823264973538,
+        "worldCorrection": [
+          [
+            0.9742147548208216,
+            -0.0008507424793953357,
+            0.22562111542725768
+          ],
+          [
+            -0.02557556700536104,
+            0.9931310329439125,
+            0.1141781142606222
+          ],
+          [
+            -0.22416846759024892,
+            -0.11700439154574994,
+            0.967501147543117
+          ]
+        ],
+        "angleDeg": 14.664800059357788,
+        "perPhoto": [
+          {
+            "photoId": "1420655462271282",
+            "beforeDegrees": [
+              14.411419058348397,
+              14.475574146698413,
+              14.349652423296062
+            ],
+            "afterDegrees": [
+              1.2876688484267738,
+              0.13669112298403788,
+              0.5036555146580771
+            ],
+            "fitFocalScale": 0.9927737449822612
+          },
+          {
+            "photoId": "1239128657817516",
+            "beforeDegrees": [
+              14.608414197879524,
+              14.4037003145617,
+              14.440441666813813
+            ],
+            "afterDegrees": [
+              0.7058545515181756,
+              0.25490866450128524,
+              0.2542670930958141
+            ],
+            "fitFocalScale": 1.0008405150474684
+          },
+          {
+            "photoId": "1188831352453799",
+            "beforeDegrees": [
+              14.519166133586538,
+              14.819436276798815,
+              14.575282223652968
+            ],
+            "afterDegrees": [
+              0.10536324279859066,
+              0.45238186354098314,
+              0.11007839911252466
+            ],
+            "fitFocalScale": 0.9980296385034394
+          },
+          {
+            "photoId": "1046842177306845",
+            "beforeDegrees": [
+              14.670323381773933,
+              14.817953715207173,
+              14.725469836037265
+            ],
+            "afterDegrees": [
+              0.40070670830203303,
+              0.4913155161010677,
+              0.33937928713944787
+            ],
+            "fitFocalScale": 1.0040278543283583
+          }
+        ],
+        "acceptedApproximate": true
+      },
+      "night": {
+        "trainingPhotoIds": [
+          "1373530047717994",
+          "1548026176123716",
+          "2010747576170890",
+          "1148059940373520"
+        ],
+        "approximateWorldLandmarkXYZ": [
+          [
+            817.2718,
+            468.0,
+            -218.8545
+          ],
+          [
+            1607.0528571428572,
+            492.0,
+            347.2885714285714
+          ],
+          [
+            1446.4953333333333,
+            632.0,
+            462.2676666666666
+          ]
+        ],
+        "marks768x576": {
+          "1373530047717994": [
+            [
+              461,
+              199
+            ],
+            [
+              684,
+              221
+            ],
+            [
+              726,
+              161
+            ]
+          ],
+          "1548026176123716": [
+            [
+              385,
+              219
+            ],
+            [
+              560,
+              254
+            ],
+            [
+              591,
+              213
+            ]
+          ],
+          "2010747576170890": [
+            [
+              351,
+              189
+            ],
+            [
+              520,
+              233
+            ],
+            [
+              551,
+              192
+            ]
+          ],
+          "1148059940373520": [
+            [
+              359,
+              230
+            ],
+            [
+              528,
+              263
+            ],
+            [
+              556,
+              224
+            ]
+          ]
+        },
+        "priorMedianDeg": 42.72407502721755,
+        "leaveOneTrainingPhotoOutMedianDeg": 0.5577602756828776,
+        "maxAfterDegrees": 1.1085185905334338,
+        "fitFocalScale": 0.9660093540370609,
+        "worldCorrection": [
+          [
+            0.6794703512827127,
+            0.21655166899615352,
+            -0.7010174151779166
+          ],
+          [
+            -0.18226924841237163,
+            0.9753193754089388,
+            0.1246195692301448
+          ],
+          [
+            0.7107024432284837,
+            0.04309861490695548,
+            0.7021713085723211
+          ]
+        ],
+        "angleDeg": 47.27498086458508,
+        "perPhoto": [
+          {
+            "photoId": "1373530047717994",
+            "beforeDegrees": [
+              43.00995704436996,
+              42.69713846995395,
+              39.98811254089657
+            ],
+            "afterDegrees": [
+              0.3357275099219537,
+              0.5803387011857073,
+              0.412688610258174
+            ],
+            "fitFocalScale": 0.97105606978205
+          },
+          {
+            "photoId": "1548026176123716",
+            "beforeDegrees": [
+              43.156637340816566,
+              42.631384499317384,
+              40.606082069651876
+            ],
+            "afterDegrees": [
+              0.22777948975110837,
+              0.6165128328302011,
+              0.5554843154853019
+            ],
+            "fitFocalScale": 0.9674810099513357
+          },
+          {
+            "photoId": "2010747576170890",
+            "beforeDegrees": [
+              43.03206426255207,
+              42.75101158448115,
+              40.694903927510744
+            ],
+            "afterDegrees": [
+              0.6568834257244832,
+              0.5600362358804533,
+              0.33426760565708835
+            ],
+            "fitFocalScale": 0.9603451174643163
+          },
+          {
+            "photoId": "1148059940373520",
+            "beforeDegrees": [
+              43.582676469043,
+              42.98178502212298,
+              41.02561059960486
+            ],
+            "afterDegrees": [
+              0.7419456673983573,
+              0.14068211472870298,
+              1.1085185905334338
+            ],
+            "fitFocalScale": 0.9647194348925378
+          }
+        ],
+        "acceptedApproximate": true
+      }
+    },
+    "limits": "Nominal OSM landmark positions/heights and manually marked training apexes; estimated global rotation and focal scale, not survey accuracy. No whole-photo evaluation data used. Keep original poses for independent relative-field reconstruction; candidate cross-time georeferencing only."
+  },
+  "rigidAlignment": {
+    "results": {
+      "day": {
+        "lighting": "day",
+        "pivotWorldM": [
+          12.475225754084933,
+          2.045658582154161,
+          119.56716106007286
+        ],
+        "worldFromRelativeModel": [
+          [
+            0.9742087510936366,
+            -0.025845790474637545,
+            -0.22416356619066835
+          ],
+          [
+            -0.0005298705520988458,
+            0.9931538735411041,
+            -0.11681225409818455
+          ],
+          [
+            0.2256480191133417,
+            0.11391829785000279,
+            0.9675254998630182
+          ]
+        ],
+        "angleDeg": 14.66013838367611,
+        "priorMedianDegrees": 14.547224178619741,
+        "leaveOneTrainingPhotoOutMedianDegrees": 0.28198563368173146,
+        "maxCameraPositionShiftM": 3.2278961280642764,
+        "perPhoto": [
+          {
+            "photoId": "1420655462271282",
+            "priorDegrees": [
+              14.411419058348397,
+              14.475574146698413,
+              14.349652423296114
+            ],
+            "afterDegrees": [
+              1.2415686935957035,
+              0.07291559982281344,
+              0.31147152639048037
+            ]
+          },
+          {
+            "photoId": "1239128657817516",
+            "priorDegrees": [
+              14.6084141978795,
+              14.4037003145617,
+              14.440441666813838
+            ],
+            "afterDegrees": [
+              0.6962793508398404,
+              0.2524997409729826,
+              0.2353100814812533
+            ]
+          },
+          {
+            "photoId": "1188831352453799",
+            "priorDegrees": [
+              14.519166133586564,
+              14.819436276798815,
+              14.575282223652918
+            ],
+            "afterDegrees": [
+              0.11721304094212807,
+              0.43400364078210496,
+              0.105924851882977
+            ]
+          },
+          {
+            "photoId": "1046842177306845",
+            "priorDegrees": [
+              14.670323381773933,
+              14.81795371520722,
+              14.725469836037313
+            ],
+            "afterDegrees": [
+              0.3559027943147553,
+              0.3460813848350932,
+              0.24682443173612065
+            ]
+          }
+        ],
+        "acceptedApproximate": true,
+        "limits": "Relative field/cameras and original focal lengths preserved. Geographic pivot estimated; actual shifted camera centers not surveyed. Uses nominal skyline landmark coordinates and manual training marks."
+      },
+      "night": {
+        "lighting": "night",
+        "pivotWorldM": [
+          17.949084259254622,
+          1.9918752352679376,
+          122.3265118823418
+        ],
+        "worldFromRelativeModel": [
+          [
+            0.6852808312671939,
+            -0.18839769648741356,
+            0.7034887989555912
+          ],
+          [
+            0.22472262621172778,
+            0.973525442338508,
+            0.04180854443910238
+          ],
+          [
+            -0.6927408776492462,
+            0.12943925632453512,
+            0.7094755495123869
+          ]
+        ],
+        "angleDeg": 46.831917887207524,
+        "priorMedianDegrees": 42.72407502721755,
+        "leaveOneTrainingPhotoOutMedianDegrees": 0.6373505267789945,
+        "maxCameraPositionShiftM": 6.815618611099106,
+        "perPhoto": [
+          {
+            "photoId": "1373530047717994",
+            "priorDegrees": [
+              43.00995704436996,
+              42.69713846995396,
+              39.98811254089657
+            ],
+            "afterDegrees": [
+              0.6352503262283585,
+              0.7710813256545399,
+              0.656628821888798
+            ]
+          },
+          {
+            "photoId": "1548026176123716",
+            "priorDegrees": [
+              43.15663734081657,
+              42.631384499317384,
+              40.606082069651876
+            ],
+            "afterDegrees": [
+              0.628392757959511,
+              0.9191967660761361,
+              0.4455033294514203
+            ]
+          },
+          {
+            "photoId": "2010747576170890",
+            "priorDegrees": [
+              43.03206426255207,
+              42.75101158448115,
+              40.69490392751074
+            ],
+            "afterDegrees": [
+              0.5646257129976244,
+              0.6394507273296306,
+              0.41821900928263883
+            ]
+          },
+          {
+            "photoId": "1148059940373520",
+            "priorDegrees": [
+              43.582676469043,
+              42.98178502212298,
+              41.02561059960486
+            ],
+            "afterDegrees": [
+              0.8883558223961208,
+              0.45000414055771804,
+              0.8214428437713323
+            ]
+          }
+        ],
+        "acceptedApproximate": true,
+        "limits": "Relative field/cameras and original focal lengths preserved. Geographic pivot estimated; actual shifted camera centers not surveyed. Uses nominal skyline landmark coordinates and manual training marks."
+      }
+    },
+    "limits": "Rigid geographic candidate for the independent local captures, not a surveyed alignment."
+  },
+  "orientationOnlyStereo": {
+    "source": "filipb / Mapillary CC BY-SA 4.0",
+    "lighting": "day",
+    "width": 512,
+    "height": 384,
+    "references": 19,
+    "trainViews": 19,
+    "supportedSamples": 33407,
+    "multiReferenceSamples": 9222,
+    "fusedSeeds": 28266,
+    "views": [
+      {
+        "photoId": "992751422965357",
+        "rawPixels": 10514,
+        "supportedPixels": 88,
+        "multipleReferenceSupport": 3
+      },
+      {
+        "photoId": "1230114052021873",
+        "rawPixels": 11032,
+        "supportedPixels": 59,
+        "multipleReferenceSupport": 10
+      },
+      {
+        "photoId": "1172774121316435",
+        "rawPixels": 14169,
+        "supportedPixels": 49,
+        "multipleReferenceSupport": 4
+      },
+      {
+        "photoId": "1417055902634148",
+        "rawPixels": 18637,
+        "supportedPixels": 35,
+        "multipleReferenceSupport": 0
+      },
+      {
+        "photoId": "3550527241743953",
+        "rawPixels": 16634,
+        "supportedPixels": 57,
+        "multipleReferenceSupport": 3
+      },
+      {
+        "photoId": "1535237657390445",
+        "rawPixels": 18223,
+        "supportedPixels": 341,
+        "multipleReferenceSupport": 2
+      },
+      {
+        "photoId": "1420655462271282",
+        "rawPixels": 9557,
+        "supportedPixels": 894,
+        "multipleReferenceSupport": 50
+      },
+      {
+        "photoId": "3112173125618454",
+        "rawPixels": 12329,
+        "supportedPixels": 758,
+        "multipleReferenceSupport": 44
+      },
+      {
+        "photoId": "1239128657817516",
+        "rawPixels": 9681,
+        "supportedPixels": 1760,
+        "multipleReferenceSupport": 115
+      },
+      {
+        "photoId": "1188831352453799",
+        "rawPixels": 10530,
+        "supportedPixels": 2003,
+        "multipleReferenceSupport": 68
+      },
+      {
+        "photoId": "9662046257172388",
+        "rawPixels": 10626,
+        "supportedPixels": 1443,
+        "multipleReferenceSupport": 65
+      },
+      {
+        "photoId": "1046842177306845",
+        "rawPixels": 10700,
+        "supportedPixels": 3453,
+        "multipleReferenceSupport": 718
+      },
+      {
+        "photoId": "612937061775648",
+        "rawPixels": 11468,
+        "supportedPixels": 3388,
+        "multipleReferenceSupport": 651
+      },
+      {
+        "photoId": "29267790256201064",
+        "rawPixels": 9537,
+        "supportedPixels": 1928,
+        "multipleReferenceSupport": 869
+      },
+      {
+        "photoId": "1874745073377906",
+        "rawPixels": 12623,
+        "supportedPixels": 4342,
+        "multipleReferenceSupport": 1997
+      },
+      {
+        "photoId": "727481023045182",
+        "rawPixels": 11102,
+        "supportedPixels": 4604,
+        "multipleReferenceSupport": 2008
+      },
+      {
+        "photoId": "1176973337497937",
+        "rawPixels": 11184,
+        "supportedPixels": 3246,
+        "multipleReferenceSupport": 923
+      },
+      {
+        "photoId": "459553720548463",
+        "rawPixels": 12380,
+        "supportedPixels": 3928,
+        "multipleReferenceSupport": 1556
+      },
+      {
+        "photoId": "4049960355331248",
+        "rawPixels": 10941,
+        "supportedPixels": 1031,
+        "multipleReferenceSupport": 136
+      }
+    ],
+    "limits": "Perspective depth plane sweep, 64 logarithmic metric planes; dynamic masks and agreement at >=1 independent reference, sparse close detail and sky excluded by confidence. Relative pose accuracy limits depth; no whole-photo holdout used."
+  },
+  "status": "The original relative daylight reconstruction shows a meaningful near pavement/rail result, distant skyline blurred. Tower anchors reveal large systematic pose rotations. Rotation-only corrections degrade relative stereo, so rigid scene/camera alignment is preferred, preserving original relative geometry."
+}
