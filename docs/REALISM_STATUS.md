@@ -1059,3 +1059,12 @@ Prepare 37 training views at 640 pixels and nine complete withheld
 views (excluded from fitting). The far skyline is still separated
 from the shared near field. Comparing prior, added-seed initial and
 optimized render at identical holdout poses will quantify the change.
+
+### Checkpoint 128 — three-band measured pavement
+The independently fitted far-south ground plane has 2.93 cm median
+held-out matched-feature vertical residual. Merge the observed atlas
+with the existing two bands over a ten-metre overlap, retaining both
+prior plane transitions rather than replacing the existing ground.
+4,238.8 m² directly observed union; 361.7 m² new overlap support.
+The display-only completion is separate and unsupported holes remain
+explicitly unobserved. Geometry and static source packing follow.
