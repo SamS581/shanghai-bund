@@ -1,0 +1,25 @@
+{
+  "west": {
+    "triangles": 1316517,
+    "measuredDepthPixels": 1915465,
+    "regularizedDepthPixels": 1747112,
+    "inferredLowerRoadPixels": 304199
+  },
+  "east": {
+    "triangles": 717506,
+    "priorDepthPixels": 736120,
+    "inferredDepthPixels": 912033,
+    "trimmedSkyPixels": 2029404
+  },
+  "walk": {
+    "selected": [
+      "near-00",
+      "near-10",
+      "near-11",
+      "near-12"
+    ],
+    "removed": 8064,
+    "shrunk": 566,
+    "limits": "Train-only static geometric support; review actual render before promotion"
+  }
+}
