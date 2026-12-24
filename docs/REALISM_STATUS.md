@@ -1347,3 +1347,28 @@ not pixel-identical, and large nearby splats remain a defect; the new CPU
 training run also limits scale based on distance to training cameras.
 This viewer is an optional diagnostic, not a replacement for the full
 shoreline build or evidence of photorealism.
+
+### Actual alternate lighting capture and geographic tile plan
+The Mapillary archive has two original 4032×3024 perspective walks by
+[filipb](https://www.mapillary.com/app/user/filipb), CC BY-SA 4.0, around
+the same plaza (day April 24, 2025, and night November 15, 2025). All
+24 daylight and 37 night files decoded at original resolution, with
+separate frozen whole-image holdouts (19/5 and 30/7 train/test). The
+provider camera parameters include radial distortion; rectification to
+1536×1152 preserves calibrated focal length. Training-only multi-view SIFT
+triangulation, filtering by positive depth and reprojection, recovered
+1,401 day tracks (367 three or more views; median 0.295 px at 1024 width)
+and 846 night tracks (260 three or more views; median 0.744 px). Neither
+provider sparse point colors nor withheld RGB were used for those tracks.
+Provider geographic/compass consistency is not independent accuracy.
+There is genuine local coverage (approximately 19.3 m and 13.6 m
+camera-center spans), but not full-route day/night coverage. Cross-time
+registration to the dusk surface and dense reconstruction remain necessary.
+
+A 13-tile core ownership plan spans all 172 calibrated dusk camera centers,
+with ~38 m cores and 10 m training overlap on either side. Every camera
+has exactly one core owner; each tile has at least one independently
+held-out panorama. The entire row of globally frozen roles stays fixed.
+Tile 08 covers the alternate-lighting plaza and is the next preparation
+priority. Far skyline/sky should be shared once in the final scene, not
+duplicated across overlapping local fields.

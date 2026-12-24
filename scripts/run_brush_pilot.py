@@ -24,9 +24,10 @@ def main():
     ap.add_argument('--minutes',type=float,default=12);ap.add_argument('--resolution',type=int,default=1024)
     ap.add_argument('--steps',type=int,default=8000);ap.add_argument('--max-splats',type=int,default=600000)
     a=ap.parse_args();exe=Path(a.executable).resolve();root=Path(a.training_directory).resolve();out=Path(a.output).resolve();out.mkdir(parents=True,exist_ok=True)
-    assert (root/'images').is_dir() and (root/'masks').is_dir() and len(list((root/'images').iterdir()))==110
+    assert (root/'images').is_dir() and (root/'masks').is_dir() 
+    n=len(list((root/'images').iterdir()));assert n>0 and n==len(list((root/'masks').iterdir()))
     args=[str(exe),'--total-steps',str(a.steps),'--max-resolution',str(a.resolution),'--max-splats',str(a.max_splats),
-        '--refine-every','110','--growth-stop-iter',str(int(a.steps*.75)),'--sh-degree','2','--export-every','250',
+        '--refine-every',str(max(20,n)),'--growth-stop-iter',str(int(a.steps*.75)),'--sh-degree','2','--export-every','250',
         '--export-path',str(out),'--export-name','export_{iter}.ply',str(root)]
     print(args,flush=True);started=time.monotonic();timed=False
     with (out/'brush-training.log').open('wb') as log:

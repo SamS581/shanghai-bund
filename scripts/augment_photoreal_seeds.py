@@ -43,7 +43,9 @@ def main():
         r,c,xx,zv=[q[near] for q in [r,c,xx,zv]]
         if len(r)>90000:
             sel=rng.choice(len(r),90000,replace=False);r,c,xx,zv=[q[sel] for q in [r,c,xx,zv]]
-        ay,bz0,k=g['southPlaneYXZ'];yy=ay*xx+bz0*zv+k
+        ay,bz0,k=g['planeYXZ'];yy=ay*xx+bz0*zv+k
+        for band in g.get('planeBands',[{'planeYXZ':g['southPlaneYXZ'],'blendZ':g['blendZ']}]):
+            a0,b0,c0=band['planeYXZ'];l,h=band['blendZ'];t=np.clip((zv-l)/(h-l),0,1);t=t*t*(3-2*t);yy=yy*(1-t)+(a0*xx+b0*zv+c0)*t
         ground=np.column_stack([xx,yy,zv])-o;ground_color=im[r,c,:3]
         # Long-baseline depth measurements and earlier train-only optimized centers.
         oldsel=rng.choice(len(old['xyz']),60000,replace=False)
