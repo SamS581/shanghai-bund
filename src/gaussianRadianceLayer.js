@@ -67,19 +67,42 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
  }`,transparent:true,depthTest:false,depthWrite:false,side:THREE.DoubleSide,blending:THREE.NormalBlending,toneMapped:false});
  const obj=new THREE.Mesh(g,material);obj.frustumCulled=false;scene.add(obj);
  const order=Array.from({length:count},(_,i)=>i),depth=new Float32Array(count),oldDir=new THREE.Vector3(),d=new THREE.Vector3();
- let ready=false;
+ let ready=false,cullEnabled=indexed&&meta.cpuCull===true,visibleCount=count,dirtyCull=true;
+ const oldCamera=new THREE.Vector3(),oldProjection=new THREE.Matrix4(),oldMax={value:Infinity};
  function sort(){
   camera.getWorldDirection(d);if(ready&&oldDir.dot(d)>.99995)return;
-  oldDir.copy(d);ready=true;
+  oldDir.copy(d);ready=true;dirtyCull=true;
   // Camera translation changes every projected depth by the same offset,
   // so order needs refreshing only when heading/pitch changes.
   for(let i=0;i<count;i++)depth[i]=data[25*i]*d.x+data[25*i+1]*d.y+data[25*i+2]*d.z;
   order.sort((i,j)=>depth[j]-depth[i]);
-  if(indexed){for(let i=0;i<count;i++)indices.array[i]=order[i];indices.needsUpdate=true;}
+  if(indexed&&!cullEnabled){for(let i=0;i<count;i++)indices.array[i]=order[i];indices.needsUpdate=true;}
   for(const {attr,num,offset} of attrs){const dst=attr.array;for(let i=0;i<count;i++){const k=25*order[i]+offset,ofs=i*num;for(let j=0;j<num;j++)dst[ofs+j]=data[k+j]}attr.needsUpdate=true}
  }
  function resize(){renderer.getDrawingBufferSize(viewport);u.kernelScale.value=viewport.y/trainingSize*Math.tan(THREE.MathUtils.degToRad((meta.trainingFovDeg??88)/2))/Math.tan(THREE.MathUtils.degToRad(camera.fov/2));u.near.value=camera.near;u.far.value=camera.far;}
- function draw(depthTexture=null,clear=false,maxCenterX=1e6){camera.updateMatrixWorld(true);sort();resize();u.maxCenterX.value=maxCenterX;u.physicalDepth.value=depthTexture;u.usePhysicalDepth.value=!!depthTexture;const old=renderer.autoClear;renderer.autoClear=clear;renderer.render(scene,camera);renderer.autoClear=old;}
+ // The vertex shader caps the projected covariance eigenvalue. A
+ // whole splat fits within this conservative pixel radius, independently
+ // of source depth, so off-frustum centers can be rejected exactly.
+ function visibility(maxCenterX){
+  if(!indexed)return;
+  if(!cullEnabled){if(dirtyCull||g.instanceCount!==count){for(let i=0;i<count;i++)indices.array[i]=order[i];indices.clearUpdateRanges();indices.needsUpdate=true;g.instanceCount=count;visibleCount=count;dirtyCull=false;}return;}
+  if(!dirtyCull&&oldCamera.equals(camera.position)&&oldProjection.equals(camera.projectionMatrix)&&oldMax.value===maxCenterX)return;
+  const v=camera.matrixWorldInverse.elements,p=camera.projectionMatrix.elements;
+  // Three.js perspective camera used by this route has no skew. If
+  // film offset/view offsets are applied, include the projection terms.
+  const radius=Math.sqrt(10)*Math.sqrt((meta.kernel*.62*u.kernelScale.value)**2+.2*u.kernelScale.value**2)+2;
+  const mx=1+2*radius/viewport.x,my=1+2*radius/viewport.y;
+  let n=0;
+  for(let j=0;j<count;j++){const i=order[j],o=i*25,x=data[o],y=data[o+1],z=data[o+2];if(x>maxCenterX)continue;
+   const vx=v[0]*x+v[4]*y+v[8]*z+v[12],vy=v[1]*x+v[5]*y+v[9]*z+v[13],vz=v[2]*x+v[6]*y+v[10]*z+v[14],w=-vz;
+   if(w<=.25||w>camera.far)continue;
+   const cx=p[0]*vx+p[8]*vz+p[12],cy=p[5]*vy+p[9]*vz+p[13];
+   if(Math.abs(cx)>mx*w||Math.abs(cy)>my*w)continue;indices.array[n++]=i;
+  }
+  indices.clearUpdateRanges();if(n)indices.addUpdateRange(0,n);indices.needsUpdate=true;g.instanceCount=n;visibleCount=n;
+  oldCamera.copy(camera.position);oldProjection.copy(camera.projectionMatrix);oldMax.value=maxCenterX;dirtyCull=false;
+ }
+ function draw(depthTexture=null,clear=false,maxCenterX=1e6){camera.updateMatrixWorld(true);sort();resize();visibility(maxCenterX);u.maxCenterX.value=maxCenterX;u.physicalDepth.value=depthTexture;u.usePhysicalDepth.value=!!depthTexture;const old=renderer.autoClear;renderer.autoClear=clear;renderer.render(scene,camera);renderer.autoClear=old;}
  const overlay=new THREE.WebGLRenderTarget(viewport.x,viewport.y,{depthBuffer:false});
  const screenScene=new THREE.Scene(),ortho=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
  const screenMat=new THREE.ShaderMaterial({uniforms:{radiance:{value:overlay.texture}},transparent:true,depthTest:false,depthWrite:false,toneMapped:false,vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position,1.);}',fragmentShader:`varying vec2 vUv;uniform sampler2D radiance;void main(){vec4 q=texture2D(radiance,vUv);if(q.a<.02)discard;float strength=q.a*smoothstep(.35,.84,q.a);gl_FragColor=vec4(q.rgb/max(q.a,.001),strength);}`});
@@ -90,5 +113,5 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
   renderer.setRenderTarget(overlay);renderer.setClearColor(0x000000,0);renderer.clear();draw(depthTexture,false,maxCenterX);
   renderer.setRenderTarget(target);renderer.setClearColor(color,alpha);renderer.autoClear=false;renderer.render(screenScene,ortho);renderer.autoClear=old;
  }
- resize();return {count,draw,composite,resize,scene,indexed,sortUploadBytes:count*(indexed?4:100)};
+ resize();return {count,draw,composite,resize,scene,indexed,sortUploadBytes:count*(indexed?4:100),setCull:v=>{cullEnabled=indexed&&!!v;dirtyCull=true},visibleCount:()=>visibleCount};
 }

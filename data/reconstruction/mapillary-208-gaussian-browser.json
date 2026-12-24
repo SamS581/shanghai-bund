@@ -82,5 +82,6 @@
   "assetPrefix": "mapillaryGaussian208/",
   "depthMaskMax": 2800,
   "limits": "Single shared 3D field across four headings; no original photos or provider resource bytes in this asset. No complete scene claim.",
-  "indexedTexture": true
+  "indexedTexture": true,
+  "cpuCull": true
 }
