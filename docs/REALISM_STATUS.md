@@ -1372,3 +1372,14 @@ held-out panorama. The entire row of globally frozen roles stays fixed.
 Tile 08 covers the alternate-lighting plaza and is the next preparation
 priority. Far skyline/sky should be shared once in the final scene, not
 duplicated across overlapping local fields.
+
+The second native-resolution tile (08, z93.35–151.48 m training overlap)
+was exported from 22 original 7680×3840 captures: 200 calibrated 1536-square
+training crops from 20 panoramas, with 20 crops from 2 whole-photo holdouts.
+711,675 measured seeds were recovered; a 380,000-seed near-field-prioritized
+voxel budget retains 173,543 points within 8 m for the low-VRAM trainer.
+All 200 Brush masks and both archive split memberships were checked.
+This is a GPU-ready input, not a trained tile. Ten separate cross-time
+day/night-to-dusk PnP diagnostics were all rejected due to insufficient
+depth-supported feature matches. No unvalidated cross-time correction
+was adopted. More robust ground/skyline landmark alignment is needed.
