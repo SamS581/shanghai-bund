@@ -1,0 +1,48 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0",
+  "views": [
+    {
+      "id": "1879692499832887-east",
+      "eligibleWaterPixels": 10127,
+      "metrics": {
+        "old": {
+          "MAE": 0.128261536359787,
+          "medianAbsRGB": 0.06666667014360428
+        },
+        "captured": {
+          "MAE": 0.039246924221515656,
+          "medianAbsRGB": 0.018300652503967285
+        }
+      }
+    },
+    {
+      "id": "995777266525506-east",
+      "eligibleWaterPixels": 8849,
+      "metrics": {
+        "old": {
+          "MAE": 0.11645907908678055,
+          "medianAbsRGB": 0.06143790856003761
+        },
+        "captured": {
+          "MAE": 0.025829143822193146,
+          "medianAbsRGB": 0.014379085041582584
+        }
+      }
+    },
+    {
+      "id": "2397950514358001-east",
+      "eligibleWaterPixels": 10129,
+      "metrics": {
+        "old": {
+          "MAE": 0.12173911184072495,
+          "medianAbsRGB": 0.054901961237192154
+        },
+        "captured": {
+          "MAE": 0.03793895244598389,
+          "medianAbsRGB": 0.0117647061124444
+        }
+      }
+    }
+  ],
+  "limits": "Entire source photo withheld from training and rendering. Image-based appearance comparison only; water plane and lamp/rail dimensions estimated; reflection changes with time and view."
+}

@@ -82,9 +82,24 @@ for(const f of fixtures){
 // The lower river elevation and physical rail are approximate. The shared
 // measured floor is the authoritative walkable height function.
 const waterGeo=new THREE.PlaneGeometry(1100,Math.max(340,zmax-zmin+60)),waterX=550;waterGeo.rotateX(-Math.PI/2);waterGeo.translate(waterX,-5.6,(zmin+zmax)/2);
-function projectedWater(tex,pose){
+let capturedRiver=true;
+function projectedWater(tex,pose,raw){
  const R=pose.rotationCameraToWorld,m=new THREE.Matrix3().set(R[0][0],R[1][0],R[2][0],R[0][1],R[1][1],R[2][1],R[0][2],R[1][2],R[2][2]);
- const mat=new THREE.ShaderMaterial({uniforms:{photo:{value:tex},source:{value:new THREE.Vector3(...pose.cameraLocalM)},rot:{value:m},tile:{value:waterTile}},side:THREE.DoubleSide,vertexShader:`varying vec3 p0;void main(){p0=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(p0,1.);}`,fragmentShader:`varying vec3 p0;uniform sampler2D photo,tile;uniform vec3 source;uniform mat3 rot;void main(){vec3 r=normalize(rot*(p0-source));float u=fract(atan(r.x,-r.z)/6.28318530718+1.),v=.5+asin(clamp(r.y,-1.,1.))/3.14159265;vec3 c=texture2D(photo,vec2(u,v)).rgb;c=mix(texture2D(tile,p0.xz/6.5).rgb,c,smoothstep(24.,65.,length(p0.xz-source.xz)));gl_FragColor=vec4(c,1.);
+ const mat=new THREE.ShaderMaterial({uniforms:{photo:{value:tex},rawPhoto:{value:raw},rawPhoto1:{value:raw},rawPhoto2:{value:raw},source1:{value:new THREE.Vector3(...pose.cameraLocalM)},source2:{value:new THREE.Vector3(...pose.cameraLocalM)},rot1:{value:m.clone()},rot2:{value:m.clone()},available:{value:new THREE.Vector2()},captured:{value:1},source:{value:new THREE.Vector3(...pose.cameraLocalM)},rot:{value:m},tile:{value:waterTile}},side:THREE.DoubleSide,vertexShader:`varying vec3 p0;void main(){p0=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(p0,1.);}`,fragmentShader:`varying vec3 p0;uniform sampler2D photo,tile,rawPhoto,rawPhoto1,rawPhoto2;uniform float captured;uniform vec2 available;uniform vec3 source,source1,source2;uniform mat3 rot,rot1,rot2;
+ vec4 riverSample(sampler2D image,vec3 center,mat3 rotation){
+  vec3 w=normalize(p0-center);vec3 r=rotation*w;float u=fract(atan(r.x,-r.z)/6.28318530718+1.),v=.5+asin(clamp(r.y,-1.,1.))/3.14159265;
+  vec4 q=texture2D(image,vec2(u,v));float dist=length(p0.xz-center.xz);
+  q.a=smoothstep(38.,65.,dist)*(1.-smoothstep(480.,610.,dist))*smoothstep(.20,.45,w.x)*smoothstep(.006,.016,-w.y)*smoothstep(.85,.98,q.a);return q;
+ }
+ float agreeColor(vec4 a,vec4 b){vec3 diff=abs(a.rgb-b.rgb);return min(a.a,b.a)*(1.-smoothstep(.035,.13,max(max(diff.r,diff.g),diff.b)));}
+ void main(){vec3 r=normalize(rot*(p0-source));float u=fract(atan(r.x,-r.z)/6.28318530718+1.),v=.5+asin(clamp(r.y,-1.,1.))/3.14159265;vec3 c=texture2D(photo,vec2(u,v)).rgb;float dist=length(p0.xz-source.xz);vec4 a=riverSample(rawPhoto,source,rot),b=riverSample(rawPhoto1,source1,rot1),e=riverSample(rawPhoto2,source2,rot2);b.a*=available.x;e.a*=available.y;
+ // Accept actual water color where at least two independent nearby
+ // sources agree. A passing boat or masked person is not static surface.
+ float ab=agreeColor(a,b),ae=agreeColor(a,e),be=agreeColor(b,e);
+ vec3 sum=(a.rgb+b.rgb)*ab+(a.rgb+e.rgb)*ae+(b.rgb+e.rgb)*be;float den=2.*(ab+ae+be);
+ vec3 actual=sum/max(den,1e-5);float safe=max(max(ab,ae),be);
+ c=mix(c,actual,captured*smoothstep(.10,.75,safe));
+ vec3 rip=texture2D(tile,p0.xz/6.5).rgb;c=mix(rip,c,smoothstep(24.,65.,dist));gl_FragColor=vec4(c,1.);
 #include <colorspace_fragment>
 }`});
  return new THREE.Mesh(waterGeo,mat)
@@ -137,7 +152,7 @@ async function loadSource(i){
  const mat=new THREE.MeshBasicMaterial({map:rgb,side:THREE.DoubleSide,alphaTest:.65,toneMapped:false}),mesh=new THREE.Mesh(displayGeom,mat);mesh.frustumCulled=false;
  const scene=new THREE.Scene();scene.add(mesh,displayFloor.clone(),rail.clone(),westBorder.clone());
  const measured=new THREE.Scene();const measuredMesh=new THREE.Mesh(geom,mat);measuredMesh.frustumCulled=false;measured.add(measuredMesh,floor.clone());
- const sky=sphere(C,R,back),water=projectedWater(back,q.pose),fallback=new THREE.Scene();fallback.add(sky,water);
+ const sky=sphere(C,R,back),water=projectedWater(back,q.pose,rgb),fallback=new THREE.Scene();fallback.add(sky,water);
  return {scene,measured,fallback,geom,displayGeom,mat,rgb,back,sky,water,triangles:ix.length/3,displayTriangles:displayIx.length/3}
 }
 function ensure(i){if(cache.has(i)){let v=cache.get(i);cache.delete(i);cache.set(i,v);return Promise.resolve(v)}if(pending.has(i))return pending.get(i);
@@ -182,7 +197,7 @@ function render(){
  if(!capture)requestNear();const active=rank().filter(q=>cache.has(q.i)).slice(0,3);if(!active.length)return;
  const wt=active.map(q=>1/Math.pow(.65+q.d,2.5));while(wt.length<3)wt.push(0);un.weights.value.set(...wt);un.mode.value=measuredOnly?1:0;
  for(let j=0;j<3;j++){renderer.setRenderTarget(slots[j]);renderer.clear();if(active[j]){let v=cache.get(active[j].i);renderer.render(measuredOnly?v.measured:v.scene,camera)}}
- renderer.setRenderTarget(fallback);renderer.clear();if(!measuredOnly)renderer.render(cache.get(active[0].i).fallback,camera);un.consensus.value=consensusEnabled;renderer.setRenderTarget(resolved);renderer.clear();renderer.render(screen,ortho);renderer.setRenderTarget(null);renderer.render(present,ortho);if(skylineEnabled&&!measuredOnly&&camera.position.z<=skyTrainedSouthZ)skyline.composite(consensusEnabled?resolved.depthTexture:slots[0].depthTexture);if(foregroundEnabled&&!measuredOnly&&camera.position.z<=trainedSouthZ)foreground.composite(resolved.depthTexture,300);
+ renderer.setRenderTarget(fallback);renderer.clear();if(!measuredOnly){const v=cache.get(active[0].i),u=v.water.material.uniforms;u.captured.value=capturedRiver?1:0;u.available.value.set(active.length>1?1:0,active.length>2?1:0);for(let j=1;j<=2;j++){const w=cache.get(active[Math.min(j,active.length-1)].i);u['rawPhoto'+j].value=w.rgb;u['source'+j].value.copy(w.water.material.uniforms.source.value);u['rot'+j].value.copy(w.water.material.uniforms.rot.value)}renderer.render(v.fallback,camera);}un.consensus.value=consensusEnabled;renderer.setRenderTarget(resolved);renderer.clear();renderer.render(screen,ortho);renderer.setRenderTarget(null);renderer.render(present,ortho);if(skylineEnabled&&!measuredOnly&&camera.position.z<=skyTrainedSouthZ)skyline.composite(consensusEnabled?resolved.depthTexture:slots[0].depthTexture);if(foregroundEnabled&&!measuredOnly&&camera.position.z<=trainedSouthZ)foreground.composite(resolved.depthTexture,300);
  document.querySelector('#status').textContent=(measuredOnly?'Measured surfaces only':camera.position.z>trainedSouthZ?'New southern stereo capture (untrained)':foregroundEnabled?'Connected capture + trained foreground':skylineEnabled?'Streamed capture + trained Pudong skyline':'Streamed photographic reconstruction')+' · '+(anchors[0].z-camera.position.z).toFixed(1)+' / '+span.toFixed(1)+' m · '+cache.size+'/'+limit+' source nodes cached'+(loadError?' · source load failed':'');
 }
 select(7);await prepare();
@@ -206,5 +221,5 @@ addEventListener('mousemove',e=>{if(document.pointerLockElement!==renderer.domEl
 document.addEventListener('pointerlockchange',()=>{document.querySelector('#guide').style.visibility=document.pointerLockElement?'hidden':'visible';document.body.classList.toggle('immersive',!!document.pointerLockElement);keys.clear()});
 addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();const d=renderer.getDrawingBufferSize(new THREE.Vector2());[...slots,fallback,resolved].forEach(t=>t.setSize(d.x,d.y));render()});
 let last=performance.now();function frame(now){const dt=Math.min(.05,Math.max(0,(now-last)/1000));last=now;const f=+(keys.has('KeyW')||keys.has('ArrowUp'))-+(keys.has('KeyS')||keys.has('ArrowDown')),s=+(keys.has('KeyD')||keys.has('ArrowRight'))-+(keys.has('KeyA')||keys.has('ArrowLeft'));const d=camera.getWorldDirection(new THREE.Vector3());d.y=0;d.normalize();if(f||s){const q=camera.position.clone().addScaledVector(d,f*dt*1.55).addScaledVector(new THREE.Vector3(-d.z,0,d.x),s*dt*1.55),p=clampWalk(q.x,q.z);if(!eyeHeight)p.y=camera.position.y;camera.position.copy(p)}render();if(!capture)requestAnimationFrame(frame)}
-window.__bundRoute={extended,farSouth,nextSouth,edgeX:edge,westBorderAt,westFloor,foregroundIndexed:foreground.indexed,foregroundSortUploadBytes:foreground.sortUploadBytes,foregroundCount:foreground.count,foreground:v=>{foregroundEnabled=!!v;foregroundOnly=false},foregroundOnly:v=>{foregroundOnly=!!v;skylineOnly=false},consensus:v=>{consensusEnabled=!!v},skylineCount:skyline.count,skyline:v=>{skylineEnabled=!!v;skylineOnly=false},skylineOnly:v=>{skylineOnly=!!v},camera,renderer,anchors,span,place,direction,select,clampWalk,groundY:gy,prepare,render,eye:v=>eyeHeight=v,measured:v=>measuredOnly=v,stats:()=>({resident:cache.size,limit,maxResident,loadCount:loadedTotal,evictions:evictedTotal,pending:pending.size,trainIds:meta.views.map(q=>q.id),cachedIds:[...cache.keys()].map(i=>meta.views[i].id),triangles:[...cache.values()].map(v=>v.triangles),displayTriangles:[...cache.values()].map(v=>v.displayTriangles),error:loadError})};
+window.__bundRoute={extended,farSouth,nextSouth,capturedRiver:v=>capturedRiver=!!v,edgeX:edge,westBorderAt,westFloor,foregroundIndexed:foreground.indexed,foregroundSortUploadBytes:foreground.sortUploadBytes,foregroundCount:foreground.count,foreground:v=>{foregroundEnabled=!!v;foregroundOnly=false},foregroundOnly:v=>{foregroundOnly=!!v;skylineOnly=false},consensus:v=>{consensusEnabled=!!v},skylineCount:skyline.count,skyline:v=>{skylineEnabled=!!v;skylineOnly=false},skylineOnly:v=>{skylineOnly=!!v},camera,renderer,anchors,span,place,direction,select,clampWalk,groundY:gy,prepare,render,eye:v=>eyeHeight=v,measured:v=>measuredOnly=v,stats:()=>({resident:cache.size,limit,maxResident,loadCount:loadedTotal,evictions:evictedTotal,pending:pending.size,trainIds:meta.views.map(q=>q.id),cachedIds:[...cache.keys()].map(i=>meta.views[i].id),triangles:[...cache.values()].map(v=>v.triangles),displayTriangles:[...cache.values()].map(v=>v.displayTriangles),error:loadError})};
 frame(last+1);
