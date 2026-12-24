@@ -1,11 +1,15 @@
 import * as THREE from 'three';
 import meta from '../data/reconstruction/mapillary-route.json' with {type:'json'};
 import {assetUrl} from './assets.js';
+import {createGaussianRadianceLayer} from './gaussianRadianceLayer.js';
+import skyMeta from '../data/reconstruction/mapillary-skyline-gaussian-browser.json' with {type:'json'};
+import lampData from '../data/reconstruction/mapillary-pilot-lamps.json' with {type:'json'};
 // Stream calibrated source neighborhoods: no 23-view synchronous texture load.
 // Every source's cross-supported geometry is in the same local metric frame.
 const params=new URLSearchParams(location.search),capture=params.has('capture'),loader=new THREE.TextureLoader();
 const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.06,2800);camera.rotation.order='YXZ';
 const renderer=new THREE.WebGLRenderer({antialias:false});renderer.setPixelRatio(Math.min(devicePixelRatio,1.25));renderer.setSize(innerWidth,innerHeight);renderer.setClearColor(0x10151d,1);document.querySelector('#view').append(renderer.domElement);
+const skyline=await createGaussianRadianceLayer(renderer,camera,skyMeta.model,skyMeta);let skylineEnabled=true,skylineOnly=false;
 const anchors=meta.views.map(q=>new THREE.Vector3(...q.pose.cameraLocalM)),[pa,pb,pc]=meta.ground.planeYXZ,[xmin,zmin,xmax,zmax]=meta.ground.boundsXZ;
 const gy=(x,z)=>pa*x+pb*z+pc,span=anchors[0].z-anchors.at(-1).z;
 function centerX(z){for(let i=0;i<anchors.length-1;i++){const a=anchors[i],b=anchors[i+1];if(z<=a.z&&z>=b.z)return THREE.MathUtils.lerp(a.x,b.x,(z-a.z)/(b.z-a.z))}return z>anchors[0].z?anchors[0].x:anchors.at(-1).x}
@@ -24,6 +28,12 @@ const railGeo=new THREE.CylinderGeometry(.025,.025,1,8),postGeo=new THREE.Cylind
 function beam(A,B,geo,mat){const a=new THREE.Vector3(...A),b=new THREE.Vector3(...B),d=b.clone().sub(a),m=new THREE.Mesh(geo,mat);m.position.copy(a).add(b).multiplyScalar(.5);m.scale.y=d.length();m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());rail.add(m)}
 for(let z=zmin;z<zmax;z+=1.4){const zz=Math.min(zmax,z+1.4),x=edge(z),xx=edge(zz),y=gy(x,z),yy=gy(xx,zz);for(const h of [.36,.54,.72,1.03])beam([x,y+h,z],[xx,yy+h,zz],railGeo,dark);beam([x-.20,y+.12,z],[x,y+1.04,z],postGeo,dark)}
 for(let z=-108;z<-19;z+=10.4){const x=edge(z),y=gy(x,z);for(const [g,off] of [[plinthGeo,.465],[capGeo,.96]]){const m=new THREE.Mesh(g,granite);m.position.set(x,y+off,z);rail.add(m)}}
+// Replace floating incomplete lamp fragments at previously measured or
+// visibly present, estimated fixtures with complete physical assemblies.
+const fixtures=[{x:13.584,z:-22.734,h:4.05,w:.48},{...lampData.fixtures[0],x:lampData.fixtures[0].centerWorldM[0],z:lampData.fixtures[0].centerWorldM[2],h:lampData.fixtures[0].heightAboveFittedGroundM,w:Math.min(.55,lampData.fixtures[0].diameterEstimateM)},{...lampData.fixtures[1],x:lampData.fixtures[1].centerWorldM[0],z:lampData.fixtures[1].centerWorldM[2],h:lampData.fixtures[1].heightAboveFittedGroundM,w:Math.min(.55,lampData.fixtures[1].diameterEstimateM)},{x:12.22,z:-53.6,h:4.05,w:.48},...[-63.9,-74.2,-84.5,-94.8,-105.1].map(z=>({x:edge(z),z,h:4.05,w:.48}))];
+const lampMat=new THREE.MeshBasicMaterial({color:0xffebb7,toneMapped:false}),lampFrame=new THREE.MeshBasicMaterial({color:0x514c43});
+for(const f of fixtures){const y=gy(f.x,f.z),h=f.h;beam([f.x,y+.95,f.z],[f.x,y+h-.31,f.z],postGeo,dark);const m=new THREE.Mesh(new THREE.CylinderGeometry(f.w/2,f.w*.31,.62,12),lampMat);m.position.set(f.x,y+h,f.z);rail.add(m);for(const [dy,r] of [[.31,f.w*.51],[-.31,f.w*.32]]){const q=new THREE.Mesh(new THREE.CylinderGeometry(r,r,.035,12),lampFrame);q.position.set(f.x,y+h+dy,f.z);rail.add(q)}}
+
 // The lower river elevation and physical rail are approximate. The shared
 // measured floor is the authoritative walkable height function.
 const waterGeo=new THREE.PlaneGeometry(1100,340),waterX=550;waterGeo.rotateX(-Math.PI/2);waterGeo.translate(waterX,-5.6,-65);
@@ -64,6 +74,7 @@ async function loadSource(i){
   // Open Huangpu water has no static architecture between the near rail
   // and the opposite bank. Reject cross-match islands in that volume.
   if(cx>edge(cz)+1.3&&cx<300)return;
+  if(h>1.1&&h<5.8&&fixtures.some(f=>Math.hypot(cx-f.x,cz-f.z)<1.5))return;
   if(cx>centerX(cz)-1.5&&cx<edge(cz)+1.3&&h>5.6)return;
   if(Math.abs(cx-centerX(cz))<2.4&&h>.20&&h<2.6)return;
   if(cx>300&&(cy< -6||cy>450))return;
@@ -101,18 +112,21 @@ function direction(x,y,z){camera.up.set(0,1,0);camera.lookAt(camera.position.clo
 function place(x,y,z){camera.position.set(x,y,z)}
 function select(i){const p=anchors[i];place(p.x,eyeHeight?gy(p.x,p.z)+1.68:p.y,p.z);direction(-1,-.06,0)}
 function render(){
+ if(skylineOnly){renderer.setRenderTarget(null);renderer.setClearColor(new THREE.Color().setRGB(.43,.43,.43,THREE.SRGBColorSpace),1);skyline.draw(null,true);renderer.setClearColor(0x10151d,1);document.querySelector('#status').textContent='Learned Pudong skyline only · '+skyline.count.toLocaleString()+' Gaussians · gray = missing geometry';return;}
  if(!capture)requestNear();const active=rank().filter(q=>cache.has(q.i)).slice(0,3);if(!active.length)return;
  const wt=active.map(q=>1/Math.pow(.65+q.d,2.5));while(wt.length<3)wt.push(0);un.weights.value.set(...wt);un.mode.value=measuredOnly?1:0;
  for(let j=0;j<3;j++){renderer.setRenderTarget(slots[j]);renderer.clear();if(active[j]){let v=cache.get(active[j].i);renderer.render(measuredOnly?v.measured:v.scene,camera)}}
- renderer.setRenderTarget(fallback);renderer.clear();if(!measuredOnly)renderer.render(cache.get(active[0].i).fallback,camera);renderer.setRenderTarget(null);renderer.render(screen,ortho);
- document.querySelector('#status').textContent=(measuredOnly?'Measured surfaces only':'Streamed photographic reconstruction')+' · '+(anchors[0].z-camera.position.z).toFixed(1)+' / '+span.toFixed(1)+' m · '+cache.size+'/'+limit+' source nodes cached'+(loadError?' · source load failed':'');
+ renderer.setRenderTarget(fallback);renderer.clear();if(!measuredOnly)renderer.render(cache.get(active[0].i).fallback,camera);renderer.setRenderTarget(null);renderer.render(screen,ortho);if(skylineEnabled&&!measuredOnly)skyline.composite(slots[0].depthTexture);
+ document.querySelector('#status').textContent=(measuredOnly?'Measured surfaces only':skylineEnabled?'Streamed capture + trained Pudong skyline':'Streamed photographic reconstruction')+' · '+(anchors[0].z-camera.position.z).toFixed(1)+' / '+span.toFixed(1)+' m · '+cache.size+'/'+limit+' source nodes cached'+(loadError?' · source load failed':'');
 }
 select(7);await prepare();
 const buttons=Object.fromEntries([...document.querySelectorAll('button')].map(b=>[b.id,b]));Object.values(buttons).forEach(b=>b.hidden=true);
 function button(id,label,fn){const b=buttons[id];b.hidden=false;b.textContent=label;b.onclick=async()=>{fn();await prepare();render()}}
 button('start','Walk connected capture route',()=>renderer.domElement.requestPointerLock());
 button('east','Face Pudong',()=>direction(1,-.04,0));button('west','Face historic Bund',()=>direction(-1,-.04,0));button('north','Northern end',()=>select(anchors.length-1));button('south','Southern end',()=>select(0));button('geo-skyline','Look along north promenade',()=>direction(0,-.06,-1));button('owner-skyline','Look along south promenade',()=>direction(0,-.06,1));
-button('photo','Show measured surfaces only',()=>{measuredOnly=!measuredOnly;buttons.photo.textContent=measuredOnly?'Show photographic fallback':'Show measured surfaces only'});
+button('skyline-capture','Hide trained Pudong skyline',()=>{skylineOnly=false;skylineEnabled=!skylineEnabled;buttons['skyline-capture'].textContent=skylineEnabled?'Hide trained Pudong skyline':'Show trained Pudong skyline'});
+button('daylight','Inspect learned skyline only',()=>{skylineOnly=!skylineOnly;buttons.daylight.textContent=skylineOnly?'Return to connected scene':'Inspect learned skyline only'});
+button('photo','Show measured surfaces only',()=>{skylineOnly=false;measuredOnly=!measuredOnly;buttons.photo.textContent=measuredOnly?'Show photographic fallback':'Show measured surfaces only'});
 button('plaza','Capture-height inspection',()=>{eyeHeight=!eyeHeight;const p=anchors[rank()[0].i];camera.position.y=eyeHeight?gy(camera.position.x,camera.position.z)+1.68:p.y;buttons.plaza.textContent=eyeHeight?'Capture-height inspection':'Return to eye height'});
 button('mapillary-gaussian360','Return to trained 35 m pilot',()=>location.search='?mapillaryPilot=1&gaussian360=1'+(capture?'&capture=1':''));button('connected-elevation','Return to mapped waterfront',()=>location.search='?realism=1&elevation=connected&plaza=1');
 document.querySelector('#studies').hidden=true;document.querySelector('header h1').textContent='The Bund · connected capture';document.querySelector('header p').textContent=span.toFixed(0)+' m · streamed measured stereo + fused ground · appearance fallback';
@@ -122,5 +136,5 @@ addEventListener('mousemove',e=>{if(document.pointerLockElement!==renderer.domEl
 document.addEventListener('pointerlockchange',()=>{document.querySelector('#guide').style.visibility=document.pointerLockElement?'hidden':'visible';document.body.classList.toggle('immersive',!!document.pointerLockElement);keys.clear()});
 addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();const d=renderer.getDrawingBufferSize(new THREE.Vector2());[...slots,fallback].forEach(t=>t.setSize(d.x,d.y));render()});
 let last=performance.now();function frame(now){const dt=Math.min(.05,Math.max(0,(now-last)/1000));last=now;const f=+(keys.has('KeyW')||keys.has('ArrowUp'))-+(keys.has('KeyS')||keys.has('ArrowDown')),s=+(keys.has('KeyD')||keys.has('ArrowRight'))-+(keys.has('KeyA')||keys.has('ArrowLeft'));const d=camera.getWorldDirection(new THREE.Vector3());d.y=0;d.normalize();if(f||s){const q=camera.position.clone().addScaledVector(d,f*dt*1.55).addScaledVector(new THREE.Vector3(-d.z,0,d.x),s*dt*1.55),p=clampWalk(q.x,q.z);if(!eyeHeight)p.y=camera.position.y;camera.position.copy(p)}render();if(!capture)requestAnimationFrame(frame)}
-window.__bundRoute={camera,renderer,anchors,span,place,direction,select,clampWalk,groundY:gy,prepare,render,eye:v=>eyeHeight=v,measured:v=>measuredOnly=v,stats:()=>({resident:cache.size,limit,maxResident,loadCount:loadedTotal,evictions:evictedTotal,pending:pending.size,trainIds:meta.views.map(q=>q.id),cachedIds:[...cache.keys()].map(i=>meta.views[i].id),triangles:[...cache.values()].map(v=>v.triangles),error:loadError})};
+window.__bundRoute={skylineCount:skyline.count,skyline:v=>{skylineEnabled=!!v;skylineOnly=false},skylineOnly:v=>{skylineOnly=!!v},camera,renderer,anchors,span,place,direction,select,clampWalk,groundY:gy,prepare,render,eye:v=>eyeHeight=v,measured:v=>measuredOnly=v,stats:()=>({resident:cache.size,limit,maxResident,loadCount:loadedTotal,evictions:evictedTotal,pending:pending.size,trainIds:meta.views.map(q=>q.id),cachedIds:[...cache.keys()].map(i=>meta.views[i].id),triangles:[...cache.values()].map(v=>v.triangles),error:loadError})};
 frame(last+1);

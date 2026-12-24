@@ -884,3 +884,18 @@ previously unsupported areas), MAE 0.16449 → 0.12274 (25.4%) and coverage
 radiance field at independent viewpoints over the longer corridor.
 Remaining silhouette halos, hidden building sides, incomplete shoreline
 and foreground remain unresolved. Water and sky are not learned.
+
+### Checkpoint 113 — integrated learned skyline and offline navigation
+The independently trained 65,000-splat skyline is now composited into
+the connected 81.2 m route and 35 m hybrid, using near-depth occlusion
+and confidence-weighted opacity. All six actual heldout WebGL renders
+match the training renderer within 0.00450 normalized mean RGB error.
+Six integrated before/after real browser renders across three positions
+passed, without external requests or JavaScript errors. The connected
+viewer retains the six-node source cache. Isolated learned-skyline and
+measured-surface modes expose missing coverage rather than hiding it.
+The nearest rail and ground retain estimated physical completion; several
+floating lamp fragments are replaced by complete approximate fixtures
+informed by the previously fitted lamp locations and extrapolated spacing.
+The full 490 m mapped walk remains available, and the full photolike
+goal is explicitly unfinished.

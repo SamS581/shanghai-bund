@@ -7,7 +7,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
  const viewport=renderer.getDrawingBufferSize(new THREE.Vector2());
  const trainingSize=meta.trainingResolution*meta.trainingResolutionScale;
  const chunks=await Promise.all(spec.parts.map(async p=>{
-  const r=await fetch(assetUrl('mapillaryGaussian360/'+p));if(!r.ok)throw Error('Missing Gaussian chunk '+p);return r.arrayBuffer();
+  const r=await fetch(assetUrl((meta.assetPrefix??'mapillaryGaussian360/')+p));if(!r.ok)throw Error('Missing Gaussian chunk '+p);return r.arrayBuffer();
  }));
  const buf=await new Response(new Blob(chunks).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
  const count=new DataView(buf).getUint32(0,true),data=new Float32Array(buf,4);
@@ -16,7 +16,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
  g.setAttribute('position',new THREE.Float32BufferAttribute([-1,-1,0,1,-1,0,1,1,0,-1,1,0],3));g.setIndex([0,1,2,0,2,3]);g.instanceCount=count;
  const fields=[['center',3,0],['axis0',3,3],['axis1',3,6],['axis2',3,9],['dc',3,12],['shR',3,15],['shG',3,18],['shB',3,21],['opacity',1,24]];
  const attrs=fields.map(([name,num,offset])=>{const attr=new THREE.InstancedBufferAttribute(new Float32Array(count*num),num).setUsage(THREE.DynamicDrawUsage);g.setAttribute(name,attr);return {attr,num,offset}});
- const u={viewport:{value:viewport},kernelScale:{value:1},kernelRadius:{value:meta.kernel},physicalDepth:{value:null},usePhysicalDepth:{value:false},near:{value:camera.near},far:{value:camera.far}};
+ const u={viewport:{value:viewport},kernelScale:{value:1},kernelRadius:{value:meta.kernel},physicalDepth:{value:null},usePhysicalDepth:{value:false},near:{value:camera.near},far:{value:camera.far},depthMaskMax:{value:meta.depthMaskMax??2800}};
  const material=new THREE.ShaderMaterial({uniforms:u,vertexShader:`
  attribute vec3 center;attribute vec3 axis0;attribute vec3 axis1;attribute vec3 axis2;attribute vec3 dc;attribute vec3 shR;attribute vec3 shG;attribute vec3 shB;attribute float opacity;
  uniform vec2 viewport;uniform float kernelScale;uniform float kernelRadius;
@@ -40,14 +40,14 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
   tint=1./(1.+exp(-clamp(logits,vec3(-12.),vec3(12.))));alpha0=opacity;
  }`,fragmentShader:`
  varying vec2 q0;varying vec3 tint;varying float alpha0;varying float centerDepth;
- uniform vec2 viewport;uniform sampler2D physicalDepth;uniform bool usePhysicalDepth;uniform float near,far;
+ uniform vec2 viewport;uniform sampler2D physicalDepth;uniform bool usePhysicalDepth;uniform float near,far,depthMaskMax;
  void main(){
   float mahal=dot(q0,q0);if(mahal>10.)discard;float a=min(.985,alpha0*exp(-.5*mahal));if(a<.0008)discard;
   if(usePhysicalDepth){float d=texture2D(physicalDepth,gl_FragCoord.xy/viewport).r;if(d<.9999999){
     float z=near*far/(far-d*(far-near));
     // A small tolerance permits measured radiance on a near-coplanar fixture,
     // but obscured building and vegetation splats do not leak through ground.
-    if(centerDepth>z+max(.12,.018*z))discard;
+    if(z<depthMaskMax&&centerDepth>z+max(.12,.018*z))discard;
   }}
   gl_FragColor=vec4(tint,a);
  }`,transparent:true,depthTest:false,depthWrite:false,side:THREE.DoubleSide,blending:THREE.NormalBlending,toneMapped:false});
@@ -63,7 +63,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
   order.sort((i,j)=>depth[j]-depth[i]);
   for(const {attr,num,offset} of attrs){const dst=attr.array;for(let i=0;i<count;i++){const k=25*order[i]+offset,ofs=i*num;for(let j=0;j<num;j++)dst[ofs+j]=data[k+j]}attr.needsUpdate=true}
  }
- function resize(){renderer.getDrawingBufferSize(viewport);u.kernelScale.value=viewport.y/trainingSize*Math.tan(THREE.MathUtils.degToRad(44))/Math.tan(THREE.MathUtils.degToRad(camera.fov/2));u.near.value=camera.near;u.far.value=camera.far;}
+ function resize(){renderer.getDrawingBufferSize(viewport);u.kernelScale.value=viewport.y/trainingSize*Math.tan(THREE.MathUtils.degToRad((meta.trainingFovDeg??88)/2))/Math.tan(THREE.MathUtils.degToRad(camera.fov/2));u.near.value=camera.near;u.far.value=camera.far;}
  function draw(depthTexture=null,clear=false){camera.updateMatrixWorld(true);sort();resize();u.physicalDepth.value=depthTexture;u.usePhysicalDepth.value=!!depthTexture;const old=renderer.autoClear;renderer.autoClear=clear;renderer.render(scene,camera);renderer.autoClear=old;}
  const overlay=new THREE.WebGLRenderTarget(viewport.x,viewport.y,{depthBuffer:false});
  const screenScene=new THREE.Scene(),ortho=new THREE.OrthographicCamera(-1,1,1,-1,0,1);

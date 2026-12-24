@@ -1,0 +1,30 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; derived geographic radiance field",
+  "model": {
+    "count": 65000,
+    "bytes": 6214523,
+    "parts": [
+      "shared-part-00.gz",
+      "shared-part-01.gz",
+      "shared-part-02.gz",
+      "shared-part-03.gz",
+      "shared-part-04.gz",
+      "shared-part-05.gz",
+      "shared-part-06.gz",
+      "shared-part-07.gz",
+      "shared-part-08.gz",
+      "shared-part-09.gz",
+      "shared-part-10.gz",
+      "shared-part-11.gz"
+    ]
+  },
+  "strideFloats": 25,
+  "trainingSteps": 1300,
+  "trainingResolution": 640,
+  "trainingResolutionScale": 1,
+  "kernel": 4,
+  "trainingFovDeg": 72.0,
+  "assetPrefix": "mapillarySkylineGaussian/",
+  "depthMaskMax": 250.0,
+  "limits": "Shared trained east skyline field from long-baseline stereo; no original photos or provider resource bytes. No complete scene claim."
+}

@@ -270,3 +270,11 @@ move continuously within the bounded corridor; the local source cache
 holds no more than six nodes. Measured-only mode omits the appearance
 fallback and inferred ground completion. This longer version is still a
 partial reconstruction, not a full lifelike 490 m environment.
+
+The connected 81 m route now also includes a separately optimized,
+65,000-Gaussian long-baseline Pudong skyline. Toggle it off to compare
+the original photographic fallback or select learned-skyline-only to
+inspect its actual partial 3D coverage. The same skyline is available in
+the 35 m trained hybrid. This is not full 360-degree coverage of Pudong
+building backs; it reconstructs the visible eastern sector over the
+captured corridor.

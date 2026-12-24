@@ -6,8 +6,8 @@ import {createPilotCoherence} from './pilotCoherence.js';
 const params=new URLSearchParams(location.search),capture=params.has('capture'),loader=new THREE.TextureLoader(),withGaussian=params.get('gaussian360')==='1';
 const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.06,2800);camera.rotation.order='YXZ';
 const renderer=new THREE.WebGLRenderer({antialias:false});renderer.setPixelRatio(Math.min(devicePixelRatio,1.25));renderer.setSize(innerWidth,innerHeight);renderer.setClearColor(0x000000,0);document.querySelector('#view').append(renderer.domElement);
-let gaussianLayer=null,gaussianMode=withGaussian?1:0;
-if(withGaussian){const [{createGaussianRadianceLayer},{default:gaussMeta}]=await Promise.all([import('./gaussianRadianceLayer.js'),import('../data/reconstruction/mapillary-gaussian-360-browser.json',{with:{type:'json'}})]);gaussianLayer=await createGaussianRadianceLayer(renderer,camera,gaussMeta.model,gaussMeta);}
+let gaussianLayer=null,skylineLayer=null,gaussianMode=withGaussian?1:0;
+if(withGaussian){const [{createGaussianRadianceLayer},{default:gaussMeta}]=await Promise.all([import('./gaussianRadianceLayer.js'),import('../data/reconstruction/mapillary-gaussian-360-browser.json',{with:{type:'json'}})]);gaussianLayer=await createGaussianRadianceLayer(renderer,camera,gaussMeta.model,gaussMeta);const {default:skyMeta}=await import('../data/reconstruction/mapillary-skyline-gaussian-browser.json',{with:{type:'json'}});skylineLayer=await createGaussianRadianceLayer(renderer,camera,skyMeta.model,skyMeta);}
 const anchors=meta.views.map(v=>new THREE.Vector3(...v.pose.cameraLocalM));
 const [pa,pb,pc]=ground.planeYXZ,[xmin,zmin,xmax,zmax]=ground.boundsXZ;
 const groundY=(x,z)=>pa*x+pb*z+pc;
@@ -116,8 +116,8 @@ function select(i){const q=anchors[i];place(q.x,eyeHeight?groundY(q.x,q.z)+1.68:
 function render(){
  if(gaussianLayer&&gaussianMode===2){
   renderer.setRenderTarget(null);renderer.setClearColor(new THREE.Color().setRGB(.43,.43,.43,THREE.SRGBColorSpace),1);
-  gaussianLayer.draw(null,true);renderer.setClearColor(0x000000,0);
-  document.querySelector('#status').textContent='Learned 3D only · '+gaussianLayer.count.toLocaleString()+' Gaussians · gray = missing capture';
+  if(skylineLayer){skylineLayer.draw(null,true);gaussianLayer.draw(null,false)}else gaussianLayer.draw(null,true);renderer.setClearColor(0x000000,0);
+  document.querySelector('#status').textContent='Learned 3D only · '+(gaussianLayer.count+(skylineLayer?.count??0)).toLocaleString()+' Gaussians · gray = missing capture';
   return;
  }
  const active=anchors.map((p,i)=>({d:p.distanceTo(camera.position),i})).sort((a,b)=>a.d-b.d).slice(0,3),nearest=active[0].i;
@@ -126,7 +126,7 @@ function render(){
  for(let j=0;j<3;j++){renderer.setRenderTarget(slots[j]);renderer.clear();if(weights[j]>0){const s=sources[active[j].i];renderer.render(coherent?(diagnostic?(measuredOnly?s.coherentMeasuredDiag:s.coherentDiag):(measuredOnly?s.coherentMeasured:s.coherent)):(diagnostic?(measuredOnly?s.measuredDiag:s.diag):(measuredOnly?s.measured:s.scene)),camera)}}
  renderer.setRenderTarget(fallback);renderer.clear();if(!measuredOnly&&!diagnostic)renderer.render(coherent?sources[nearest].cleanFallback:sources[nearest].fallbackScene,camera);
  renderer.setRenderTarget(null);renderer.render(screen,ortho);
- if(gaussianLayer&&gaussianMode===1){renderer.setRenderTarget(physicalDepth);renderer.clear();renderer.render(sources[nearest].physical,camera);renderer.setRenderTarget(null);gaussianLayer.composite(physicalDepth.depthTexture);document.querySelector('#status').textContent='360° trained hybrid · '+gaussianLayer.count.toLocaleString()+' Gaussians · '+(anchors[0].z-camera.position.z).toFixed(1)+' m · '+(eyeHeight?'eye-height':'capture-height');return;}
+ if(gaussianLayer&&gaussianMode===1){renderer.setRenderTarget(physicalDepth);renderer.clear();renderer.render(sources[nearest].physical,camera);renderer.setRenderTarget(null);if(skylineLayer)skylineLayer.composite(physicalDepth.depthTexture);gaussianLayer.composite(physicalDepth.depthTexture);document.querySelector('#status').textContent='360° trained hybrid · '+(gaussianLayer.count+(skylineLayer?.count??0)).toLocaleString()+' Gaussians · '+(anchors[0].z-camera.position.z).toFixed(1)+' m · '+(eyeHeight?'eye-height':'capture-height');return;}
  document.querySelector('#status').textContent=(diagnostic?'Support: green measured, blue inferred, orange fallback':measuredOnly?'Observed stereo + shared ground only':nearestOnly?'Single nearest RGB-D view':coherent?'Coherent static reconstruction':'Raw RGB-D experiment')+' · '+(anchors[0].z-camera.position.z).toFixed(1)+' m / '+(anchors[0].z-anchors.at(-1).z).toFixed(1)+' m · '+(eyeHeight?'1.68 m walk-height':'capture-height inspection');
 }
 select(4);
@@ -153,5 +153,5 @@ addEventListener('mousemove',e=>{if(document.pointerLockElement!==renderer.domEl
 document.addEventListener('pointerlockchange',()=>{document.querySelector('#guide').style.visibility=document.pointerLockElement?'hidden':'visible';document.body.classList.toggle('immersive',!!document.pointerLockElement);keys.clear()});
 addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();const d=renderer.getDrawingBufferSize(new THREE.Vector2());coherence.pointScale.value=d.y/Math.tan(THREE.MathUtils.degToRad(68/2));[...slots,fallback,...(physicalDepth?[physicalDepth]:[])].forEach(t=>t.setSize(d.x,d.y));render()});
 let last=performance.now();function frame(now){const dt=Math.min(.05,Math.max(0,(now-last)/1000));last=now;const f=+(keys.has('KeyW')||keys.has('ArrowUp'))-+(keys.has('KeyS')||keys.has('ArrowDown')),s=+(keys.has('KeyD')||keys.has('ArrowRight'))-+(keys.has('KeyA')||keys.has('ArrowLeft'));const d=camera.getWorldDirection(new THREE.Vector3());d.y=0;d.normalize();const r=new THREE.Vector3(-d.z,0,d.x);if(f||s){const next=camera.position.clone().addScaledVector(d,f*dt*1.55).addScaledVector(r,s*dt*1.55);const q=clampWalk(next.x,next.z);if(!eyeHeight)q.y=camera.position.y;camera.position.copy(q)}render();if(!capture)requestAnimationFrame(frame)}
-window.__bundPilot={gaussianCount:gaussianLayer?.count??0,gaussian:v=>{gaussianMode=Number(v);},gaussianMode:()=>gaussianMode,camera,renderer,anchors,place,direction,select,render,clampWalk,groundY,measured:v=>{measuredOnly=v},diagnostic:v=>{diagnostic=v},nearest:v=>{nearestOnly=v},panorama:v=>{panoramaOnly=v},eye:v=>{eyeHeight=v},coherent:v=>{coherent=v},coherenceStats:{surfels:coherence.surfels,fixtures:coherence.fixtures},stats:sources.map(s=>({observedTriangles:s.observed,inferredTriangles:s.inferred,farObservedTriangles:s.farObserved})),groundStats:ground,trainIds:meta.views.map(v=>v.id)};
+window.__bundPilot={skylineCount:skylineLayer?.count??0,gaussianCount:gaussianLayer?.count??0,gaussian:v=>{gaussianMode=Number(v);},gaussianMode:()=>gaussianMode,camera,renderer,anchors,place,direction,select,render,clampWalk,groundY,measured:v=>{measuredOnly=v},diagnostic:v=>{diagnostic=v},nearest:v=>{nearestOnly=v},panorama:v=>{panoramaOnly=v},eye:v=>{eyeHeight=v},coherent:v=>{coherent=v},coherenceStats:{surfels:coherence.surfels,fixtures:coherence.fixtures},stats:sources.map(s=>({observedTriangles:s.observed,inferredTriangles:s.inferred,farObservedTriangles:s.farObserved})),groundStats:ground,trainIds:meta.views.map(v=>v.id)};
 frame(last+1);

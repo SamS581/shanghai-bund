@@ -387,3 +387,16 @@ access token or owner-original images are included in these new assets.
   atlas remains available without fill. The route's approximate rail
   model and water plane are not surveyed. No withheld images, access
   token, provider raw cluster or owner-original images included.
+
+### Trained long-baseline skyline
+`public/mapillarySkylineGaussian/` contains 65,000 optimized Gaussian
+parameters initialized from cross-supported long-baseline stereo of the
+Mapillary November 2026 capture, andreymaznyak, CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/). The 23 training IDs and
+six excluded original-camera IDs are recorded in
+`mapillary-skyline-gaussian-split.json`; photos can be credited via
+https://www.mapillary.com/app/?pKey=IMAGE_ID. Modifications are geographic
+sample fusion, anisotropic covariance, learned position/opacity and
+first-order view-dependent RGB. Derived parameters distributed under
+CC BY-SA 4.0; no heldout image, token, raw provider mesh/cluster or owner
+original photo is embedded in this component.

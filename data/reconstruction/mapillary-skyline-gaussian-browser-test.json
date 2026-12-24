@@ -1,0 +1,144 @@
+{
+  "skylineGaussians": 65000,
+  "heldout": 6,
+  "routeComparisons": 6,
+  "records": [
+    {
+      "id": "1453959873564265",
+      "file": "test-results/skyline-gaussian/held-1453959873564265-optimized.png"
+    },
+    {
+      "id": "1875548183573593",
+      "file": "test-results/skyline-gaussian/held-1875548183573593-optimized.png"
+    },
+    {
+      "id": "1777575847706792",
+      "file": "test-results/skyline-gaussian/held-1777575847706792-optimized.png"
+    },
+    {
+      "id": "2904491363256981",
+      "file": "test-results/skyline-gaussian/held-2904491363256981-optimized.png"
+    },
+    {
+      "id": "1354079706773316",
+      "file": "test-results/skyline-gaussian/held-1354079706773316-optimized.png"
+    },
+    {
+      "id": "1784066359317934",
+      "file": "test-results/skyline-gaussian/held-1784066359317934-optimized.png"
+    },
+    {
+      "i": 0,
+      "on": false,
+      "file": "test-results/skyline-gaussian/route-0-fallback.png"
+    },
+    {
+      "i": 0,
+      "on": true,
+      "file": "test-results/skyline-gaussian/route-0-trained.png"
+    },
+    {
+      "i": 10,
+      "on": false,
+      "file": "test-results/skyline-gaussian/route-10-fallback.png"
+    },
+    {
+      "i": 10,
+      "on": true,
+      "file": "test-results/skyline-gaussian/route-10-trained.png"
+    },
+    {
+      "i": 22,
+      "on": false,
+      "file": "test-results/skyline-gaussian/route-22-fallback.png"
+    },
+    {
+      "i": 22,
+      "on": true,
+      "file": "test-results/skyline-gaussian/route-22-trained.png"
+    }
+  ],
+  "stats": {
+    "resident": 6,
+    "limit": 6,
+    "maxResident": 6,
+    "loadCount": 12,
+    "evictions": 6,
+    "pending": 0,
+    "trainIds": [
+      "2295010288081784",
+      "1697557095096989",
+      "1864484418230663",
+      "1722904476022279",
+      "1465867939032468",
+      "3338907653165090",
+      "1884260326083547",
+      "4139087819565093",
+      "1165506732644108",
+      "1867284851090037",
+      "2344813279635492",
+      "4315354802089524",
+      "2176669849644964",
+      "1748400520237770",
+      "1145813858257643",
+      "1461039222782797",
+      "2204035123517240",
+      "1827895378428657",
+      "1472970005045349",
+      "3110255709313004",
+      "1109707495462368",
+      "1686856889515606",
+      "4524281761153611"
+    ],
+    "cachedIds": [
+      "2344813279635492",
+      "4315354802089524",
+      "1867284851090037",
+      "4524281761153611",
+      "1686856889515606",
+      "1109707495462368"
+    ],
+    "triangles": [
+      11916,
+      12072,
+      8928,
+      15906,
+      18165,
+      19645
+    ],
+    "error": null
+  },
+  "errors": [],
+  "externalRequests": [],
+  "renderParity": [
+    {
+      "file": "held-1354079706773316-optimized.png",
+      "meanRGBErrorVsTrainer": 0.004456756791258169
+    },
+    {
+      "file": "held-1453959873564265-optimized.png",
+      "meanRGBErrorVsTrainer": 0.0044572897518382355
+    },
+    {
+      "file": "held-1777575847706792-optimized.png",
+      "meanRGBErrorVsTrainer": 0.0044473039215686275
+    },
+    {
+      "file": "held-1784066359317934-optimized.png",
+      "meanRGBErrorVsTrainer": 0.004492031122344772
+    },
+    {
+      "file": "held-1875548183573593-optimized.png",
+      "meanRGBErrorVsTrainer": 0.004445143356821896
+    },
+    {
+      "file": "held-2904491363256981-optimized.png",
+      "meanRGBErrorVsTrainer": 0.004455004723243464
+    }
+  ],
+  "finalFixtureEndpoints": [
+    "final-south-east.png",
+    "final-north-east.png"
+  ],
+  "actualMenuTestPassed": true
+}
