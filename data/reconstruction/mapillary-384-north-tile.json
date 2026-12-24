@@ -1,0 +1,10 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0",
+  "globalGaussians": 465116,
+  "localWarmStartGaussians": 97312,
+  "modelMaxZ": -55.0,
+  "trainingPhotos": 36,
+  "heldoutPhotos": 7,
+  "contextPhotos": 7,
+  "limits": "Local 3D tile optimizes retained prior indices and adds measured seeds. No whole-photo holdout leakage. Future merge must replace original selected indices and append new points, not duplicate the overlap. Field excludes far skyline."
+}
