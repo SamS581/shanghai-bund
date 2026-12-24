@@ -1,0 +1,282 @@
+{
+  "historicClip": {
+    "rows": [
+      {
+        "id": "2507512109657329",
+        "eligiblePixels": 184586,
+        "off": 0.10553323746077514,
+        "offChangedPixels": 0,
+        "clip": 0.10436140116136242,
+        "clipChangedPixels": 4626
+      },
+      {
+        "id": "1784066359317934",
+        "eligiblePixels": 167400,
+        "off": 0.13805080391375985,
+        "offChangedPixels": 0,
+        "clip": 0.1331859738718267,
+        "clipChangedPixels": 11449
+      },
+      {
+        "id": "1875548183573593",
+        "eligiblePixels": 116370,
+        "off": 0.18724714554264316,
+        "offChangedPixels": 0,
+        "clip": 0.1814164533792091,
+        "clipChangedPixels": 9048
+      },
+      {
+        "id": "29651094894531704",
+        "eligiblePixels": 105942,
+        "off": 0.13358756048907264,
+        "offChangedPixels": 0,
+        "clip": 0.12849710712348095,
+        "clipChangedPixels": 8447
+      },
+      {
+        "id": "29582759011373519",
+        "eligiblePixels": 103478,
+        "off": 0.10752705857593171,
+        "offChangedPixels": 0,
+        "clip": 0.10664274317031425,
+        "clipChangedPixels": 2927
+      },
+      {
+        "id": "1879692499832887",
+        "eligiblePixels": 114348,
+        "off": 0.17105241858873188,
+        "offChangedPixels": 0,
+        "clip": 0.16074601760341267,
+        "clipChangedPixels": 19020
+      },
+      {
+        "id": "1128468699951242",
+        "eligiblePixels": 85706,
+        "off": 0.1564073350619972,
+        "offChangedPixels": 0,
+        "clip": 0.15313348917846373,
+        "clipChangedPixels": 7529
+      }
+    ],
+    "aggregate": {
+      "off": 0.14277222280470164,
+      "clip": 0.1382833122125814
+    }
+  },
+  "qa246": {
+    "tests": 20,
+    "errors": [],
+    "network": []
+  },
+  "decision": "Clip override improves all seven actual heldouts 3.14%; dusk-specific only, restores unchanged prior at daytime/night. Retain as selected coupled facade/near variant; still incomplete and visibly distorted.",
+  "clip": {
+    "rows": [
+      {
+        "id": "near-00",
+        "file": "near-00-historic-dusk.ply",
+        "prior": 269410,
+        "points": 237952,
+        "removed": 31458,
+        "facades": [
+          {
+            "facade": "177993356",
+            "points": 10923
+          },
+          {
+            "facade": "177995050",
+            "points": 19535
+          },
+          {
+            "facade": "177998986",
+            "points": 1000
+          }
+        ]
+      },
+      {
+        "id": "near-01",
+        "file": "near-01-historic-dusk.ply",
+        "prior": 153281,
+        "points": 136056,
+        "removed": 17225,
+        "facades": [
+          {
+            "facade": "177998986",
+            "points": 17225
+          }
+        ]
+      },
+      {
+        "id": "near-02",
+        "file": "near-02-historic-dusk.ply",
+        "prior": 23812,
+        "points": 17527,
+        "removed": 6285,
+        "facades": [
+          {
+            "facade": "177998982",
+            "points": 4695
+          },
+          {
+            "facade": "1196704498",
+            "points": 1590
+          }
+        ]
+      },
+      {
+        "id": "near-03",
+        "file": "near-03-historic-dusk.ply",
+        "prior": 107079,
+        "points": 98312,
+        "removed": 8767,
+        "facades": [
+          {
+            "facade": "1196704497",
+            "points": 5122
+          },
+          {
+            "facade": "1196704498",
+            "points": 3645
+          }
+        ]
+      },
+      {
+        "id": "near-04",
+        "file": "near-04-historic-dusk.ply",
+        "prior": 75347,
+        "points": 68612,
+        "removed": 6735,
+        "facades": [
+          {
+            "facade": "1196704496",
+            "points": 3326
+          },
+          {
+            "facade": "1196704497",
+            "points": 3409
+          }
+        ]
+      },
+      {
+        "id": "near-05",
+        "file": "near-05-historic-dusk.ply",
+        "prior": 62320,
+        "points": 57214,
+        "removed": 5106,
+        "facades": [
+          {
+            "facade": "178405875",
+            "points": 5106
+          }
+        ]
+      },
+      {
+        "id": "near-06",
+        "file": "near-06-historic-dusk.ply",
+        "prior": 38037,
+        "points": 33306,
+        "removed": 4731,
+        "facades": [
+          {
+            "facade": "178405872",
+            "points": 4731
+          }
+        ]
+      },
+      {
+        "id": "near-07",
+        "file": "near-07-historic-dusk.ply",
+        "prior": 65511,
+        "points": 61267,
+        "removed": 4244,
+        "facades": [
+          {
+            "facade": "178405872",
+            "points": 3312
+          },
+          {
+            "facade": "178407318",
+            "points": 932
+          }
+        ]
+      },
+      {
+        "id": "near-08",
+        "file": "near-08-historic-dusk.ply",
+        "prior": 237730,
+        "points": 223343,
+        "removed": 14387,
+        "facades": [
+          {
+            "facade": "178407318",
+            "points": 14387
+          }
+        ]
+      },
+      {
+        "id": "near-09",
+        "file": "near-09-historic-dusk.ply",
+        "prior": 127340,
+        "points": 103020,
+        "removed": 24320,
+        "facades": [
+          {
+            "facade": "178407325",
+            "points": 24320
+          }
+        ]
+      },
+      {
+        "id": "near-10",
+        "file": "near-10-historic-dusk.ply",
+        "prior": 115491,
+        "points": 76731,
+        "removed": 38760,
+        "facades": [
+          {
+            "facade": "178407325",
+            "points": 38760
+          }
+        ]
+      },
+      {
+        "id": "near-11",
+        "file": "near-11-historic-dusk.ply",
+        "prior": 80872,
+        "points": 71330,
+        "removed": 9542,
+        "facades": [
+          {
+            "facade": "178407325",
+            "points": 7081
+          },
+          {
+            "facade": "178408820",
+            "points": 2461
+          }
+        ]
+      },
+      {
+        "id": "near-12",
+        "file": "near-12-historic-dusk.ply",
+        "prior": 230214,
+        "points": 183958,
+        "removed": 46256,
+        "facades": [
+          {
+            "facade": "178408810",
+            "points": 19477
+          },
+          {
+            "facade": "178408820",
+            "points": 2634
+          },
+          {
+            "facade": "178408827",
+            "points": 24145
+          }
+        ]
+      }
+    ],
+    "limits": "Training-only proximity to real world atlas cells and actual building stereo. Dusk only; optional separate tile binding; no holdout colors used."
+  }
+}

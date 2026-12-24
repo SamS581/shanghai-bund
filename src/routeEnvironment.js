@@ -19,6 +19,7 @@ const waterFragment=`
  uniform vec3 source0,source1,source2,origin,eyeLocal;
  uniform mat3 rot0,rot1,rot2;uniform vec3 available;
  uniform float elapsed,alternateLighting,reflectionReady,reflectionMix,reflectionFitReady;
+ uniform vec3 nearWaterCoeff[8],nearWaterTileMean; uniform float nearWaterFitReady;
  uniform vec3 fittedAmbient,fittedIncidence;uniform mat3 fittedColorMatrix;uniform vec3 alternateWaterTint;
  vec2 panoUV(vec3 r){return vec2(fract(atan(r.x,-r.z)/6.28318530718+1.),.5+asin(clamp(r.y,-1.,1.))/3.14159265);}
  vec4 riverSample(sampler2D image,vec3 source,mat3 R){
@@ -36,6 +37,13 @@ const waterFragment=`
   vec3 refl=texture2D(skyTex,panoUV(reflected)).rgb;
   // Smooth fallback at the horizon (not a literal captured reflection).
   vec3 fallback=mix(rip, mix(rip*.75,refl*.67,.42),smoothstep(55.,300.,distance));
+  if(nearWaterFitReady>.5){
+   float n=clamp(abs(d.y),0.,1.),v=d.z,z=clamp((eyeLocal.z+origin.z-40.)/260.,-1.,1.);
+   vec3 fit=nearWaterCoeff[0]+nearWaterCoeff[1]*n+nearWaterCoeff[2]*n*n+nearWaterCoeff[3]*v+nearWaterCoeff[4]*v*v+nearWaterCoeff[5]*n*v+nearWaterCoeff[6]*z+nearWaterCoeff[7]*n*z;
+   fit=clamp(fit+(rip-nearWaterTileMean)*.65,0.,1.);
+   float w=smoothstep(13.,18.,distance)*(1.-smoothstep(54.,90.,distance))*smoothstep(.38,.55,d.x);
+   fallback=mix(fallback,fit,w);
+  }
   if(alternateLighting>.5){
    vec3 alt=mix(rip*alternateWaterTint,refl*.65,smoothstep(35.,400.,distance)*.32);
    if(reflectionReady>.5){
@@ -90,13 +98,13 @@ const waterFragment=`
   gl_FragColor=vec4(mix(mix(fallback,actual,blend),single,singleWeight),1.);
  }`;
 export class PhotoWaterLayer{
- constructor({scene,origin,edge,zmin,zmax,sources,read,waterTile,skyTex,oppositeBankProfile}){
+ constructor({scene,origin,edge,zmin,zmax,sources,read,waterTile,skyTex,oppositeBankProfile,nearWaterFit}){
   this.scene=scene;this.origin=origin.clone();this.sources=sources;this.read=read;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.epoch=0;this.waterTile=waterTile;this.reflectionProbes=[];this.activeReflectionMode=0;
   const vertices=[],indices=[],landVertices=[],lo=zmin-700,hi=zmax+700,N=Math.ceil((hi-lo)/5);
   const bank=(z)=>{if(!oppositeBankProfile?.length)return 1600;let i=0;while(i<oppositeBankProfile.length-2&&oppositeBankProfile[i+1][0]<z)i++;const a=oppositeBankProfile[i],b=oppositeBankProfile[i+1];return THREE.MathUtils.lerp(a[1],b[1],THREE.MathUtils.clamp((z-a[0])/(b[0]-a[0]),0,1))};
   for(let i=0;i<=N;i++){const z=THREE.MathUtils.lerp(lo,hi,i/N),x=edge(THREE.MathUtils.clamp(z,zmin,zmax))-.12,far=Math.max(x+20,bank(z));vertices.push(x-origin.x,-5.6-origin.y,z-origin.z,far-origin.x,-5.6-origin.y,z-origin.z);landVertices.push(far-origin.x,-5.61-origin.y,z-origin.z,2500-origin.x,-5.61-origin.y,z-origin.z);if(i<N){let k=2*i;indices.push(k,k+2,k+1,k+1,k+2,k+3)}}
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));geo.setIndex(indices);
-  this.uniforms={raw0:{value:waterTile},raw1:{value:waterTile},raw2:{value:waterTile},source0:{value:new THREE.Vector3()},source1:{value:new THREE.Vector3()},source2:{value:new THREE.Vector3()},rot0:{value:new THREE.Matrix3()},rot1:{value:new THREE.Matrix3()},rot2:{value:new THREE.Matrix3()},available:{value:new THREE.Vector3()},tile:{value:waterTile},skyTex:{value:skyTex},origin:{value:origin.clone()},eyeLocal:{value:new THREE.Vector3()},elapsed:{value:0},alternateLighting:{value:0},alternateWaterTint:{value:new THREE.Vector3(1,1,1)},reflection0:{value:waterTile},reflection1:{value:waterTile},reflectionReady:{value:0},reflectionMix:{value:0},reflectionFitReady:{value:0},fittedAmbient:{value:new THREE.Vector3()},fittedIncidence:{value:new THREE.Vector3()},fittedColorMatrix:{value:new THREE.Matrix3()}};
+  this.nearWaterFit=nearWaterFit;this.uniforms={nearWaterCoeff:{value:Array.from({length:8},(_,i)=>new THREE.Vector3(...(nearWaterFit?.coefficients?.[i]??[0,0,0])))},nearWaterTileMean:{value:new THREE.Vector3(...(nearWaterFit?.tileMeanRGB??[0,0,0]))},nearWaterFitReady:{value:nearWaterFit?.default===true?1:0},raw0:{value:waterTile},raw1:{value:waterTile},raw2:{value:waterTile},source0:{value:new THREE.Vector3()},source1:{value:new THREE.Vector3()},source2:{value:new THREE.Vector3()},rot0:{value:new THREE.Matrix3()},rot1:{value:new THREE.Matrix3()},rot2:{value:new THREE.Matrix3()},available:{value:new THREE.Vector3()},tile:{value:waterTile},skyTex:{value:skyTex},origin:{value:origin.clone()},eyeLocal:{value:new THREE.Vector3()},elapsed:{value:0},alternateLighting:{value:0},alternateWaterTint:{value:new THREE.Vector3(1,1,1)},reflection0:{value:waterTile},reflection1:{value:waterTile},reflectionReady:{value:0},reflectionMix:{value:0},reflectionFitReady:{value:0},fittedAmbient:{value:new THREE.Vector3()},fittedIncidence:{value:new THREE.Vector3()},fittedColorMatrix:{value:new THREE.Matrix3()}};
   this.mesh=new THREE.Mesh(geo,new THREE.ShaderMaterial({uniforms:this.uniforms,vertexShader:'varying vec3 worldLocal;void main(){worldLocal=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(worldLocal,1.);}',fragmentShader:waterFragment,side:THREE.DoubleSide,depthWrite:true,toneMapped:false}));
   this.mesh.renderOrder=-8;scene.add(this.mesh);
   if(oppositeBankProfile?.length){const lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(landVertices,3));lg.setIndex(indices);this.land=new THREE.Mesh(lg,new THREE.MeshBasicMaterial({color:new THREE.Color(.15,.15,.16),side:THREE.DoubleSide,toneMapped:false}));this.land.renderOrder=-9;scene.add(this.land)}
@@ -125,6 +133,7 @@ export class PhotoWaterLayer{
   const job=(async()=>{const tex=await readTexture(this.read,q.file);if(!this.wanted.has(q.id)){tex.dispose();tex.userData.bitmap?.close();return null}this.loaded.set(q.id,tex);return tex})().finally(()=>this.pending.delete(q.id));
   this.pending.set(q.id,job);return job;
  }
+ setNearWaterFit(v){this.uniforms.nearWaterFitReady.value=v&&this.nearWaterFit?1:0}
  async setLighting(mode,tex,tint,probes,fit){
   this.uniforms.skyTex.value=tex;this.uniforms.alternateLighting.value=mode==='dusk'?0:1;this.uniforms.alternateWaterTint.value.set(...(tint??[1,1,1]));
   this.uniforms.reflectionReady.value=0;this.uniforms.reflectionFitReady.value=0;
