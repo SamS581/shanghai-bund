@@ -1,0 +1,41 @@
+{
+  "version": "0.335",
+  "previousVerifiedHashes": 1217,
+  "newHashes": 1255,
+  "newAssets": 38,
+  "priorCumulativeAssets": 34,
+  "actualHoldouts": [
+    {
+      "name": "upper-5",
+      "fixedPixels": 2448,
+      "baseline": [
+        0.06113514033064205,
+        0.05334561470376488,
+        0.04933196423100491
+      ],
+      "candidate": [
+        0.057062454611474224,
+        0.049964943980952116,
+        0.04904535829631332
+      ]
+    },
+    {
+      "name": "upper-25",
+      "fixedPixels": 2954,
+      "baseline": [
+        0.06317256760524113,
+        0.07921715168923703,
+        0.07644719142539828
+      ],
+      "candidate": [
+        0.06147375221810683,
+        0.07603007268655075,
+        0.07612659728604983
+      ]
+    }
+  ],
+  "actualWalkViews": 2,
+  "dayNightByteIdentical": true,
+  "archiveBytes": 4806574,
+  "archiveSHA256": "da0056831fdb2335ca30eee5161d6984a8335d22865e44d6a6965065ffdb7f7a"
+}

@@ -1,0 +1,3 @@
+# Selected v0.335 cumulative update
+
+The high sections of Shanghai Tower, SWFC and Jin Mao are rendered with coherent approximate geometry and actual training-photo textures in dusk. Two completely withheld perspectives improve both fixed upper-structure mask and surrounding region errors with all Gaussians explicitly settled. A translated eye-level walk comparison passes. Day/night framebuffer parity is exact at the tested view. The cumulative update applies to the exact v0.292 base and verifies 1,255 file hashes. Existing lower structures and near-field deficiencies remain; this is not photorealistic completion.
