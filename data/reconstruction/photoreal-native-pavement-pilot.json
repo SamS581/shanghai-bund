@@ -1,0 +1,172 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; original privacy-blurred 7680x3840 images",
+  "planeYXZ": [
+    0.00186623843612237,
+    -0.0020293345576625917,
+    -1.6494142058913055
+  ],
+  "boundsXZ": [
+    37.15,
+    197.425,
+    76.125,
+    254.275
+  ],
+  "dimensions": [
+    1559,
+    2274
+  ],
+  "texelM": 0.025,
+  "trainPanoramas": 11,
+  "holdoutPanoramas": 2,
+  "observedAreaM2": 1346.0962500000003,
+  "observedTexels": 2153754,
+  "threePlusAreaM2": 1009.8987500000002,
+  "views": [
+    {
+      "name": "1130031850037058_0_0.jpg",
+      "groundEligible": 177539,
+      "supported": 146111,
+      "atlasMAE": 0.058712881058454514,
+      "gpuMAE": 0.057928893715143204
+    },
+    {
+      "name": "1130031850037058_60_0.jpg",
+      "groundEligible": 239221,
+      "supported": 152827,
+      "atlasMAE": 0.06207873299717903,
+      "gpuMAE": 0.07269202172756195
+    },
+    {
+      "name": "1130031850037058_120_0.jpg",
+      "groundEligible": 171446,
+      "supported": 118346,
+      "atlasMAE": 0.054213520139455795,
+      "gpuMAE": 0.06210687384009361
+    },
+    {
+      "name": "1130031850037058_180_0.jpg",
+      "groundEligible": 135585,
+      "supported": 121910,
+      "atlasMAE": 0.06209501996636391,
+      "gpuMAE": 0.05785725265741348
+    },
+    {
+      "name": "1130031850037058_240_0.jpg",
+      "groundEligible": 154249,
+      "supported": 142934,
+      "atlasMAE": 0.05612729489803314,
+      "gpuMAE": 0.06406714022159576
+    },
+    {
+      "name": "1130031850037058_300_0.jpg",
+      "groundEligible": 142121,
+      "supported": 133071,
+      "atlasMAE": 0.050114504992961884,
+      "gpuMAE": 0.05384518951177597
+    },
+    {
+      "name": "1130031850037058_0_-55.jpg",
+      "groundEligible": 456431,
+      "supported": 428695,
+      "atlasMAE": 0.057544808834791183,
+      "gpuMAE": 0.06688576936721802
+    },
+    {
+      "name": "1130031850037058_90_-55.jpg",
+      "groundEligible": 481867,
+      "supported": 430178,
+      "atlasMAE": 0.0547352135181427,
+      "gpuMAE": 0.06333472579717636
+    },
+    {
+      "name": "1130031850037058_180_-55.jpg",
+      "groundEligible": 418358,
+      "supported": 409340,
+      "atlasMAE": 0.05062654986977577,
+      "gpuMAE": 0.060782384127378464
+    },
+    {
+      "name": "1130031850037058_270_-55.jpg",
+      "groundEligible": 436853,
+      "supported": 416709,
+      "atlasMAE": 0.052693359553813934,
+      "gpuMAE": 0.06324415653944016
+    },
+    {
+      "name": "29988865140803532_0_0.jpg",
+      "groundEligible": 223275,
+      "supported": 115288,
+      "atlasMAE": 0.036364585161209106,
+      "gpuMAE": 0.035601530224084854
+    },
+    {
+      "name": "29988865140803532_60_0.jpg",
+      "groundEligible": 253951,
+      "supported": 140999,
+      "atlasMAE": 0.04917943477630615,
+      "gpuMAE": 0.054798416793346405
+    },
+    {
+      "name": "29988865140803532_120_0.jpg",
+      "groundEligible": 179209,
+      "supported": 130747,
+      "atlasMAE": 0.053595636039972305,
+      "gpuMAE": 0.052403468638658524
+    },
+    {
+      "name": "29988865140803532_180_0.jpg",
+      "groundEligible": 144938,
+      "supported": 134595,
+      "atlasMAE": 0.035109397023916245,
+      "gpuMAE": 0.034504152834415436
+    },
+    {
+      "name": "29988865140803532_240_0.jpg",
+      "groundEligible": 162366,
+      "supported": 157414,
+      "atlasMAE": 0.023886647075414658,
+      "gpuMAE": 0.027925239875912666
+    },
+    {
+      "name": "29988865140803532_300_0.jpg",
+      "groundEligible": 179137,
+      "supported": 135771,
+      "atlasMAE": 0.038949254900217056,
+      "gpuMAE": 0.039977848529815674
+    },
+    {
+      "name": "29988865140803532_0_-55.jpg",
+      "groundEligible": 508813,
+      "supported": 388648,
+      "atlasMAE": 0.04070180281996727,
+      "gpuMAE": 0.04901256039738655
+    },
+    {
+      "name": "29988865140803532_90_-55.jpg",
+      "groundEligible": 500207,
+      "supported": 421194,
+      "atlasMAE": 0.0404786579310894,
+      "gpuMAE": 0.0473158024251461
+    },
+    {
+      "name": "29988865140803532_180_-55.jpg",
+      "groundEligible": 417490,
+      "supported": 403028,
+      "atlasMAE": 0.034870695322752,
+      "gpuMAE": 0.04568265751004219
+    },
+    {
+      "name": "29988865140803532_270_-55.jpg",
+      "groundEligible": 458573,
+      "supported": 396372,
+      "atlasMAE": 0.036094531416893005,
+      "gpuMAE": 0.04551859200000763
+    }
+  ],
+  "limits": "Photograph-derived fitted plane, not new measured relief. Two distinct training panoramas must agree; unobserved areas transparent. Holdout pixels evaluation-only.",
+  "atlasWeightedMAE": 0.04686594017349037,
+  "gaussianWeightedMAE": 0.05402629676847987,
+  "improvedViews": 15,
+  "eligibleCoverage": 0.8429458632172635,
+  "evaluationLimits": "Reference and Gaussian render use same eligible static ground mask, Gaussian comparison is JPEG output. Texture only; not integrated into scene."
+}
