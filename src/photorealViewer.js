@@ -88,7 +88,7 @@ async function loadFolder(files){
   if(doc.pavement){groundStream=new GroundTileStream({scene,meta:doc.pavement,read,origin,maxNear:4});await groundStream.update(camera.position.z+origin.z)}
   if(doc.environment?.skyFile){
    const skyTex=await readTexture(read,doc.environment.skyFile);skyLayer=createSky(scene,skyTex);
-   if(doc.environment?.waterTileFile){const waterTile=await readTexture(read,doc.environment.waterTileFile,{repeat:true});waterLayer=new PhotoWaterLayer({scene,origin,edge:edgeX,zmin:routeZ[0],zmax:routeZ[1],sources:doc.environment.waterSources??[],read,waterTile,skyTex});await waterLayer.update(camera,0)}
+   if(doc.environment?.waterTileFile){const waterTile=await readTexture(read,doc.environment.waterTileFile,{repeat:true});waterLayer=new PhotoWaterLayer({scene,origin,edge:edgeX,zmin:routeZ[0],zmax:routeZ[1],sources:doc.environment.waterSources??[],read,waterTile,skyTex,oppositeBankProfile:doc.environment.oppositeBankProfile});await waterLayer.update(camera,0)}
   }
   if(doc.farPhotoDetail){
    detailLayer=new FarPhotoDetail({scene:detailScene,meta:doc.farPhotoDetail,origin,read});await detailLayer.update(camera);el('farDetail').disabled=false;
@@ -143,7 +143,7 @@ async function setSceneLighting(mode){
  const v=sceneMeta.lightingVariants[mode];const skyFile=v?.skyFile??sceneMeta.environment.skyFile;
  el('lightingMode').disabled=true;
  try{
-  const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes);await waterLayer?.update(camera,0);old?.dispose();
+  const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes,v?.reflectionFit);await waterLayer?.update(camera,0);old?.dispose();
   groundStream?.setTint(v?.groundTint);fallbackFloor?.setTint(v?.groundTint);fixturesLayer?.setLighting(mode,v?.nearTint);
   const detailMeta=mode==='dusk'?sceneMeta.farPhotoDetail:v?.farPhotoDetail;
   detailLayer?.dispose();detailLayer=null;

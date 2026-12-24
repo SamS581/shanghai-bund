@@ -1,0 +1,29 @@
+{
+  "views": [
+    {
+      "id": "IMG_4576",
+      "eligible": 51087,
+      "changed": 2731,
+      "baselineMAE": 0.09902919828891754,
+      "refinedMAE": 0.09729529059679343,
+      "baselineChangedMAE": 0.08630643039941788,
+      "refinedChangedMAE": 0.05420121584465502
+    },
+    {
+      "id": "IMG_4581",
+      "eligible": 80037,
+      "changed": 2401,
+      "baselineMAE": 0.10631590336561203,
+      "refinedMAE": 0.10687195483033024,
+      "baselineChangedMAE": 0.09481287747621536,
+      "refinedChangedMAE": 0.1142745023757532
+    }
+  ],
+  "aggregate": {
+    "baselineMAE": 0.10347694251745997,
+    "refinedMAE": 0.10314080686581806,
+    "baselineChangedMAE": 0.09028616138760781,
+    "refinedChangedMAE": 0.08230643037333131
+  },
+  "limits": "Seven actual training photo textures and independently measured source stereo, two completely withheld owner color photos. Target depth from learned field. Pose SfM previously calibrated all frames; this is color/novel-view validation, not surveyed geometry."
+}

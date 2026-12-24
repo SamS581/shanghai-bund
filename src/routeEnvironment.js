@@ -18,7 +18,8 @@ const waterFragment=`
  uniform sampler2D raw0,raw1,raw2,tile,skyTex,reflection0,reflection1;
  uniform vec3 source0,source1,source2,origin,eyeLocal;
  uniform mat3 rot0,rot1,rot2;uniform vec3 available;
- uniform float elapsed,alternateLighting,reflectionReady,reflectionMix;uniform vec3 alternateWaterTint;
+ uniform float elapsed,alternateLighting,reflectionReady,reflectionMix,reflectionFitReady;
+ uniform vec3 fittedAmbient,fittedIncidence;uniform mat3 fittedColorMatrix;uniform vec3 alternateWaterTint;
  vec2 panoUV(vec3 r){return vec2(fract(atan(r.x,-r.z)/6.28318530718+1.),.5+asin(clamp(r.y,-1.,1.))/3.14159265);}
  vec4 riverSample(sampler2D image,vec3 source,mat3 R){
   vec3 delta=worldLocal-source,w=normalize(delta),r=R*w;vec4 q=texture2D(image,panoUV(r));
@@ -53,7 +54,27 @@ const waterFragment=`
     q=q*.7+sm*.3;
     float fresnel=.10+.9*pow(1.-clamp(abs(d.y),0.,1.),5.);
     float strength=fresnel*smoothstep(20.,75.,distance)*(1.-smoothstep(460.,700.,distance));
-    alt=alt*(1.-strength*q.a*.45)+q.rgb*strength*.55;
+    if(reflectionFitReady>.5){
+     // Owner-verified low-frequency reflectance fit. Probe stores
+     // premultiplied skyline radiance; no moving-water photo is embedded.
+     vec4 ax0=texture2D(reflection0,uv+vec2(.003,0.)),ax1=texture2D(reflection1,uv+vec2(.003,0.));
+     vec4 bx0=texture2D(reflection0,uv-vec2(.003,0.)),bx1=texture2D(reflection1,uv-vec2(.003,0.));
+     vec4 ay0=texture2D(reflection0,uv+vec2(0.,.006)),ay1=texture2D(reflection1,uv+vec2(0.,.006));
+     vec4 by0=texture2D(reflection0,uv-vec2(0.,.006)),by1=texture2D(reflection1,uv-vec2(0.,.006));
+     vec3 blurred=q.rgb*.4+
+       mix(ax0.rgb*ax0.a,ax1.rgb*ax1.a,reflectionMix)*.1+
+       mix(bx0.rgb*bx0.a,bx1.rgb*bx1.a,reflectionMix)*.1+
+       mix(ay0.rgb*ay0.a,ay1.rgb*ay1.a,reflectionMix)*.2+
+       mix(by0.rgb*by0.a,by1.rgb*by1.a,reflectionMix)*.2;
+     float n=clamp(abs(d.y),0.,1.);float f0=.02+.98*pow(1.-n,5.);
+     vec3 fitted=fittedAmbient+fittedIncidence*n+fittedColorMatrix*(blurred*f0);
+     // Small actual-water ripple brightness modulation; smooth photometric
+     // model predicts low-frequency radiance, not moving wave samples.
+     float ripple=clamp((rip.r+rip.g+rip.b)/3.,.15,.9);
+     alt=clamp(fitted*(.80+.42*ripple),0.,1.);
+    }else{
+     alt=alt*(1.-strength*q.a*.45)+q.rgb*strength*.55;
+    }
    }
    gl_FragColor=vec4(clamp(alt,0.,1.),1.);return;
   }
@@ -69,14 +90,16 @@ const waterFragment=`
   gl_FragColor=vec4(mix(mix(fallback,actual,blend),single,singleWeight),1.);
  }`;
 export class PhotoWaterLayer{
- constructor({scene,origin,edge,zmin,zmax,sources,read,waterTile,skyTex}){
+ constructor({scene,origin,edge,zmin,zmax,sources,read,waterTile,skyTex,oppositeBankProfile}){
   this.scene=scene;this.origin=origin.clone();this.sources=sources;this.read=read;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.epoch=0;this.waterTile=waterTile;this.reflectionProbes=[];this.activeReflectionMode=0;
-  const vertices=[],indices=[],lo=zmin-700,hi=zmax+700,N=Math.ceil((hi-lo)/5);
-  for(let i=0;i<=N;i++){const z=THREE.MathUtils.lerp(lo,hi,i/N),x=edge(THREE.MathUtils.clamp(z,zmin,zmax))-.12;vertices.push(x-origin.x,-5.6-origin.y,z-origin.z,1600-origin.x,-5.6-origin.y,z-origin.z);if(i<N){let k=2*i;indices.push(k,k+2,k+1,k+1,k+2,k+3)}}
+  const vertices=[],indices=[],landVertices=[],lo=zmin-700,hi=zmax+700,N=Math.ceil((hi-lo)/5);
+  const bank=(z)=>{if(!oppositeBankProfile?.length)return 1600;let i=0;while(i<oppositeBankProfile.length-2&&oppositeBankProfile[i+1][0]<z)i++;const a=oppositeBankProfile[i],b=oppositeBankProfile[i+1];return THREE.MathUtils.lerp(a[1],b[1],THREE.MathUtils.clamp((z-a[0])/(b[0]-a[0]),0,1))};
+  for(let i=0;i<=N;i++){const z=THREE.MathUtils.lerp(lo,hi,i/N),x=edge(THREE.MathUtils.clamp(z,zmin,zmax))-.12,far=Math.max(x+20,bank(z));vertices.push(x-origin.x,-5.6-origin.y,z-origin.z,far-origin.x,-5.6-origin.y,z-origin.z);landVertices.push(far-origin.x,-5.61-origin.y,z-origin.z,2500-origin.x,-5.61-origin.y,z-origin.z);if(i<N){let k=2*i;indices.push(k,k+2,k+1,k+1,k+2,k+3)}}
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));geo.setIndex(indices);
-  this.uniforms={raw0:{value:waterTile},raw1:{value:waterTile},raw2:{value:waterTile},source0:{value:new THREE.Vector3()},source1:{value:new THREE.Vector3()},source2:{value:new THREE.Vector3()},rot0:{value:new THREE.Matrix3()},rot1:{value:new THREE.Matrix3()},rot2:{value:new THREE.Matrix3()},available:{value:new THREE.Vector3()},tile:{value:waterTile},skyTex:{value:skyTex},origin:{value:origin.clone()},eyeLocal:{value:new THREE.Vector3()},elapsed:{value:0},alternateLighting:{value:0},alternateWaterTint:{value:new THREE.Vector3(1,1,1)},reflection0:{value:waterTile},reflection1:{value:waterTile},reflectionReady:{value:0},reflectionMix:{value:0}};
+  this.uniforms={raw0:{value:waterTile},raw1:{value:waterTile},raw2:{value:waterTile},source0:{value:new THREE.Vector3()},source1:{value:new THREE.Vector3()},source2:{value:new THREE.Vector3()},rot0:{value:new THREE.Matrix3()},rot1:{value:new THREE.Matrix3()},rot2:{value:new THREE.Matrix3()},available:{value:new THREE.Vector3()},tile:{value:waterTile},skyTex:{value:skyTex},origin:{value:origin.clone()},eyeLocal:{value:new THREE.Vector3()},elapsed:{value:0},alternateLighting:{value:0},alternateWaterTint:{value:new THREE.Vector3(1,1,1)},reflection0:{value:waterTile},reflection1:{value:waterTile},reflectionReady:{value:0},reflectionMix:{value:0},reflectionFitReady:{value:0},fittedAmbient:{value:new THREE.Vector3()},fittedIncidence:{value:new THREE.Vector3()},fittedColorMatrix:{value:new THREE.Matrix3()}};
   this.mesh=new THREE.Mesh(geo,new THREE.ShaderMaterial({uniforms:this.uniforms,vertexShader:'varying vec3 worldLocal;void main(){worldLocal=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(worldLocal,1.);}',fragmentShader:waterFragment,side:THREE.DoubleSide,depthWrite:true,toneMapped:false}));
   this.mesh.renderOrder=-8;scene.add(this.mesh);
+  if(oppositeBankProfile?.length){const lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(landVertices,3));lg.setIndex(indices);this.land=new THREE.Mesh(lg,new THREE.MeshBasicMaterial({color:new THREE.Color(.15,.15,.16),side:THREE.DoubleSide,toneMapped:false}));this.land.renderOrder=-9;scene.add(this.land)}
  }
  async update(camera,t){
   this.uniforms.eyeLocal.value.copy(camera.position);this.uniforms.elapsed.value=t;
@@ -102,9 +125,12 @@ export class PhotoWaterLayer{
   const job=(async()=>{const tex=await readTexture(this.read,q.file);if(!this.wanted.has(q.id)){tex.dispose();tex.userData.bitmap?.close();return null}this.loaded.set(q.id,tex);return tex})().finally(()=>this.pending.delete(q.id));
   this.pending.set(q.id,job);return job;
  }
- async setLighting(mode,tex,tint,probes){
+ async setLighting(mode,tex,tint,probes,fit){
   this.uniforms.skyTex.value=tex;this.uniforms.alternateLighting.value=mode==='dusk'?0:1;this.uniforms.alternateWaterTint.value.set(...(tint??[1,1,1]));
-  this.uniforms.reflectionReady.value=0;const epoch=++this.activeReflectionMode;
+  this.uniforms.reflectionReady.value=0;this.uniforms.reflectionFitReady.value=0;
+  if(this.land)this.land.material.color.setRGB(...(mode==='night'?[.055,.047,.044]:mode==='day'?[.22,.23,.23]:[.15,.15,.16]));
+  if(fit){this.uniforms.fittedAmbient.value.set(...fit.ambientRGB);this.uniforms.fittedIncidence.value.set(...fit.incidenceRGB);const m=fit.reflectionColorMatrix;this.uniforms.fittedColorMatrix.value.set(m[0][0],m[1][0],m[2][0],m[0][1],m[1][1],m[2][1],m[0][2],m[1][2],m[2][2]);this.uniforms.reflectionFitReady.value=1;}
+  const epoch=++this.activeReflectionMode;
   const current=this.reflectionProbes;this.reflectionProbes=[];for(const p of current){p.tex.dispose();p.tex.userData.bitmap?.close();}
   if(mode!=='dusk'&&probes?.length){
    const settled=await Promise.allSettled(probes.map(async p=>({...p,tex:await readTexture(this.read,p.file)})));
@@ -113,6 +139,6 @@ export class PhotoWaterLayer{
    this.reflectionProbes=loaded.sort((a,b)=>a.cameraWorldM[2]-b.cameraWorldM[2]);
   }
  }
- stats(){return {resident:this.loaded.size,pending:this.pending.size,ids:[...this.loaded.keys()],ready:this.uniforms.available.value.toArray(),reflectionProbes:this.reflectionProbes.length,reflectionReady:this.uniforms.reflectionReady.value}}
- dispose(){this.activeReflectionMode++;for(const p of this.reflectionProbes){p.tex.dispose();p.tex.userData.bitmap?.close()}this.reflectionProbes=[];this.wanted.clear();++this.epoch;this.scene.remove(this.mesh);this.mesh.geometry.dispose();this.mesh.material.dispose();for(const t of this.loaded.values()){t.dispose();t.userData.bitmap?.close()}this.loaded.clear();this.waterTile.dispose();this.waterTile.userData.bitmap?.close()}
+ stats(){return {resident:this.loaded.size,pending:this.pending.size,ids:[...this.loaded.keys()],ready:this.uniforms.available.value.toArray(),reflectionProbes:this.reflectionProbes.length,reflectionReady:this.uniforms.reflectionReady.value,reflectionFitReady:this.uniforms.reflectionFitReady.value,oppositeBankMapped:!!this.land}}
+ dispose(){this.activeReflectionMode++;for(const p of this.reflectionProbes){p.tex.dispose();p.tex.userData.bitmap?.close()}this.reflectionProbes=[];this.wanted.clear();++this.epoch;this.scene.remove(this.mesh);this.mesh.geometry.dispose();this.mesh.material.dispose();if(this.land){this.scene.remove(this.land);this.land.geometry.dispose();this.land.material.dispose()}for(const t of this.loaded.values()){t.dispose();t.userData.bitmap?.close()}this.loaded.clear();this.waterTile.dispose();this.waterTile.userData.bitmap?.close()}
 }

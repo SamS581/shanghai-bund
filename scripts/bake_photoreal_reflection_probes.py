@@ -8,11 +8,11 @@ from PIL import Image
 import train_photoreal_adaptive as base
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('scene',type=Path);p.add_argument('far',type=Path);p.add_argument('out',type=Path);p.add_argument('--stations',type=int,default=6);p.add_argument('--side',type=int,default=640);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True);cv2.setNumThreads(1);torch.set_num_threads(4);S=a.side
+ p=argparse.ArgumentParser();p.add_argument('scene',type=Path);p.add_argument('far',type=Path);p.add_argument('out',type=Path);p.add_argument('--stations',type=int,default=6);p.add_argument('--side',type=int,default=640);p.add_argument('--mode',choices=['day','night','both'],default='both');a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True);cv2.setNumThreads(1);torch.set_num_threads(4);S=a.side
  m=json.load(open(a.scene/'scene-manifest.json'));O=np.array(m['splat']['sceneOriginM']);path=np.array(m['splat']['routePointsM']);ix=np.linspace(0,len(path)-1,a.stations).round().astype(int)
  N,H=1024,512;uu,vv=np.meshgrid((np.arange(N,dtype=np.float32)+.5)/N,(np.arange(H,dtype=np.float32)+.5)/H);az=uu*2*np.pi;el=(.5-vv)*np.pi;ray=np.stack([np.sin(az)*np.cos(el),np.sin(el),-np.cos(az)*np.cos(el)],-1)
  fov=100.;f=S/2/np.tan(np.deg2rad(fov/2));K=np.array([[f,0,S/2-.5],[0,f,S/2-.5],[0,0,1]],np.float32);bg=np.array([.42,.44,.47],np.float32);report={}
- for mode in ['day','night']:
+ for mode in (['day','night'] if a.mode=='both' else [a.mode]):
   d,_=base.load(a.far/mode/'far-completed.npz','cpu');res=[]
   for j in ix:
    cam=path[j].copy();cam[1]=-11.2-cam[1];C=cam-O

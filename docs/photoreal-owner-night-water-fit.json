@@ -1,0 +1,65 @@
+{
+  "trainingPhotos": 7,
+  "heldoutPhotos": 2,
+  "baselineTrainMAE": 0.08082377948740976,
+  "fittedTrainMAE": 0.05215830826879222,
+  "sigmaPixelX": 7.0,
+  "sigmaPixelY": 7.0,
+  "side": 640,
+  "ambientRGB": [
+    0.10233856628007232,
+    0.07394189186656522,
+    0.07745567567439063
+  ],
+  "incidenceRGB": [
+    0.040703897370881245,
+    0.10961647181855358,
+    -0.026006409137659003
+  ],
+  "reflectionColorMatrix": [
+    [
+      0.8423390810627897,
+      -0.19626655836379323,
+      -0.3272921643146745
+    ],
+    [
+      0.5340952949108544,
+      1.0508549775256277,
+      -0.2681555539438744
+    ],
+    [
+      -0.48443231648928997,
+      -0.007206918776947415,
+      1.6192708917784149
+    ]
+  ],
+  "flatAmbientRGB": [
+    0.30720491964219915,
+    0.24384906879364307,
+    0.2358094766279981
+  ],
+  "flatIncidenceRGB": [
+    -0.43523788327943197,
+    -0.2846278856727338,
+    -0.39287521585940155
+  ],
+  "views": [
+    {
+      "id": "IMG_4576",
+      "waterPixels": 72450,
+      "baselineMAE": 0.10609783793730376,
+      "mirrorMAE": 0.07110785456269145
+    },
+    {
+      "id": "IMG_4581",
+      "waterPixels": 43700,
+      "baselineMAE": 0.10013949468595194,
+      "mirrorMAE": 0.09102937907392573
+    }
+  ],
+  "aggregate": {
+    "baselineMAE": 0.10385608503085456,
+    "mirrorMAE": 0.07860308160652217
+  },
+  "limits": "Fitted from blurry low-frequency actual moving-water colors and physically mirrored learned skyline. Approximate water height, dynamic ripples not captured or reproduced, test from the same boat sequence only."
+}
