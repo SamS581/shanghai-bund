@@ -1218,3 +1218,40 @@ indices plus measured new seeds, allowing 640 px optimization while
 retaining the remaining global field unchanged. Future merge replaces
 these retained indices and appends new points after independent validation.
 This is a preparation for higher-resolution training, not yet a trained tile.
+
+### Checkpoints 161–168 — entire target interval captured and playable
+The verified November 2026 camera network now spans 495.78 m, exceeding
+our intended 490 m longitudinal extent. There are 144 training panoramas
+and 28 fully withheld panoramas. Two nearly stationary low camera centers
+were excluded at a sequence junction. The 33 new training sources recover
+1,406,829 supported refined depth samples (702,766 within 20 m). Six
+pavement regions contribute 10,798.9 m² observed area; the new plane
+agrees within 3.5–4.7 cm across the predecessor overlap. Twelve new lamp
+shade locations triangulate with ten extending the approximate rail path.
+The full route has a direct menu entry; 4,958 navigation samples and seven
+walking-height views passed, along with learned and measured-only renders.
+
+The independently trained 640 px northern tile replaces exact indices in
+the existing global field and adds 95,000 points. The combined field has
+560,116 Gaussians over the previous 384 m; browser delta streaming keeps
+unchanged global assets in place. Three new west-facing whole-photo views
+show substantial RGB error improvements; two overlap views are nearly
+unchanged, and two earlier southern views were byte-identical. The
+205,000-Gaussian skyline remains trained over 286 m. New full-length
+skyline stereo recovers 746,017 points, with 593,976 multi-reference.
+
+**Quality is not yet near-lifelike.** Close ground patches are visibly
+blurred, rail details are estimated, many trees and disocclusions tear,
+and crowds remain missing. Prioritize high-resolution local pavement tiles
+and geometry/appearance fusion, avoiding the current blurry semantic
+fallback. There is a single continuous *dusk* capture; the day and night
+appearance goals are not equivalent to changing the global brightness.
+
+For a future cross-lighting pilot, the official Mapillary catalog yielded
+an actual April 2025 daytime pedestrian plaza sequence (24 views, about
+14 m longitudinal span) and November 2025 illuminated night pedestrian
+sequence (37 views, about 10 m) in a nearby central/southern plaza area.
+Their source images show the actual skyline and paving; pose alignment
+remains unverified. No additional full-route spherical day/night sequence
+was found in the queried footprint. The owner-authorized iPhone media and
+older licensed photographs remain useful supplemental appearance sources.
