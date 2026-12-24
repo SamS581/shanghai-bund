@@ -1,0 +1,42 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; training-only Western perspective texture crop",
+  "materialSamples": [
+    {
+      "role": "face",
+      "sourceId": "1556278626649219",
+      "nativeRectXYXY": [
+        525,
+        962,
+        775,
+        990
+      ],
+      "file": "hedge-face.webp",
+      "validAlphaFraction": 1.0
+    },
+    {
+      "role": "top",
+      "sourceId": "1556278626649219",
+      "nativeRectXYXY": [
+        755,
+        920,
+        970,
+        941
+      ],
+      "file": "hedge-top.webp",
+      "validAlphaFraction": 1.0
+    },
+    {
+      "role": "face2",
+      "sourceId": "1395148252532445",
+      "nativeRectXYXY": [
+        292,
+        953,
+        650,
+        970
+      ],
+      "file": "hedge-face2.webp",
+      "validAlphaFraction": 0.9728885967794939
+    }
+  ],
+  "limits": "Repeated photographic material; physical hedge backing profile is fitted from stereo but individual leaves and exact shape are not measured."
+}

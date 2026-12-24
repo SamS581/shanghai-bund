@@ -1,0 +1,38 @@
+diff --git a/src/routeEnvironment.js b/src/routeEnvironment.js
+index b6a7a51..8085463 100644
+--- a/src/routeEnvironment.js
++++ b/src/routeEnvironment.js
+@@ -22,17 +22,17 @@ const waterFragment=`
+  uniform vec3 fittedAmbient,fittedIncidence;uniform mat3 fittedColorMatrix;uniform vec3 alternateWaterTint;
+  vec2 panoUV(vec3 r){return vec2(fract(atan(r.x,-r.z)/6.28318530718+1.),.5+asin(clamp(r.y,-1.,1.))/3.14159265);}
+  vec4 riverSample(sampler2D image,vec3 source,mat3 R){
+-  vec3 delta=worldLocal-source,w=normalize(delta),r=R*w;vec4 q=texture2D(image,panoUV(r));
++  vec3 delta=worldLocal-source,w=normalize(delta),r=R*w;vec4 q=texture2D(image,panoUV(r),1.15);q.rgb/=max(q.a,.7);
+   float dist=length(delta.xz);
+-  q.a=smoothstep(38.,65.,dist)*(1.-smoothstep(480.,610.,dist))*smoothstep(.20,.45,w.x)*smoothstep(.006,.016,-w.y)*smoothstep(.95,.995,q.a);
++  q.a=smoothstep(38.,65.,dist)*(1.-smoothstep(480.,610.,dist))*smoothstep(.20,.45,w.x)*smoothstep(.006,.016,-w.y)*smoothstep(.64,.99,q.a);
+   return q;
+  }
+- float agreement(vec4 a,vec4 b){vec3 d=abs(a.rgb-b.rgb);return min(a.a,b.a)*(1.-smoothstep(.035,.13,max(max(d.r,d.g),d.b)));}
++ float agreement(vec4 a,vec4 b){vec3 d=abs(a.rgb-b.rgb);return min(a.a,b.a)*(1.-smoothstep(.04,.20,max(max(d.r,d.g),d.b)));}
+  void main(){
+   vec3 p=worldLocal+origin;vec3 d=normalize(worldLocal-eyeLocal);float distance=length((worldLocal-eyeLocal).xz);
+   vec3 reflected=vec3(d.x,abs(d.y),d.z);
+-  vec2 rippleUV=p.xz/6.5+vec2(elapsed*.006,-elapsed*.003);
+-  vec3 rip=texture2D(tile,rippleUV).rgb;
++  vec2 rippleUV=p.xz/10.+vec2(elapsed*.008,-elapsed*.005);
++  vec3 rip=texture2D(tile,rippleUV).rgb;vec3 lowRip=texture2D(tile,rippleUV,3.0).rgb;float detail=dot(rip-lowRip,vec3(.299,.587,.114));
+   vec3 refl=texture2D(skyTex,panoUV(reflected)).rgb;
+   // Smooth fallback at the horizon (not a literal captured reflection).
+   vec3 fallback=mix(rip, mix(rip*.75,refl*.67,.42),smoothstep(55.,300.,distance));
+@@ -86,8 +86,8 @@ const waterFragment=`
+   float support=max(ab,max(ac,bc));
+   float blend=smoothstep(.08,.65,support)*smoothstep(24.,65.,distance);
+   vec3 single=(a.rgb*a.a+b.rgb*b.a+c.rgb*c.a)/max(a.a+b.a+c.a,1.e-5);
+-  float singleWeight=.35*clamp(a.a+b.a+c.a,0.,1.)*(1.-blend);
+-  gl_FragColor=vec4(mix(mix(fallback,actual,blend),single,singleWeight),1.);
++  float singleWeight=.18*clamp(a.a+b.a+c.a,0.,1.)*(1.-blend);
++  vec3 water=mix(mix(fallback,actual,blend),single,singleWeight);water+=vec3(detail)*(.55+.65*blend)*(1.-smoothstep(280.,650.,distance));gl_FragColor=vec4(clamp(water,0.,1.),1.);
+  }`;
+ export class PhotoWaterLayer{
+  constructor({scene,origin,edge,zmin,zmax,sources,read,waterTile,skyTex,oppositeBankProfile}){
