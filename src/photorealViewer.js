@@ -21,6 +21,32 @@ const pilotOrigin=new THREE.Vector3(...pilot.worldOriginM);
 let origin=pilotOrigin.clone();
 const pilotPath=pilot.views.filter(v=>v.role==='train'&&v.heading===0&&v.pitch===0).map(v=>new THREE.Vector3(...v.cameraWorldM).sub(origin)).sort((a,b)=>a.z-b.z);
 let path=pilotPath;
+const station=el('routeStation'),progress=el('routeProgress');
+let routeDistances=[];
+function refreshStations(){
+ station.replaceChildren();routeDistances=[0];
+ for(let i=1;i<path.length;i++)routeDistances.push(routeDistances[i-1]+Math.hypot(path[i].x-path[i-1].x,path[i].z-path[i-1].z));
+ if(!path.length)return;
+ const total=routeDistances.at(-1), targets=[0];for(let v=50;v<total-10;v+=50)targets.push(v);if(total>0)targets.push(total);
+ for(const t of targets){let i=0;while(i<routeDistances.length-1&&routeDistances[i]<t)i++;const o=document.createElement('option');o.value=String(i);o.textContent=Math.round(routeDistances[i])+' m / '+Math.round(total)+' m';station.append(o)}
+ station.disabled=path.length<2;
+}
+function setStation(i){
+ if(!Number.isInteger(i)||i<0||i>=path.length)return;
+ camera.position.copy(path[i]);camera.position.y=eyeY(camera.position.x,camera.position.z);
+ camera.quaternion.setFromAxisAngle(new THREE.Vector3(0,1,0),-Math.PI/2);
+ camera.updateMatrixWorld(true);skyLayer?.update(camera);
+ return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0)]);
+}
+function updateProgress(){
+ if(!path.length||!routeDistances.length)return;
+ let best=0,dist=Infinity;for(let i=0;i<path.length;i++){const d=(path[i].x-camera.position.x)**2+(path[i].z-camera.position.z)**2;if(d<dist){best=i;dist=d}}
+ let text=Math.round(routeDistances[best])+' / '+Math.round(routeDistances.at(-1))+' m';
+ if(sceneMeta?.splat){const z=camera.position.z+origin.z;const t=sceneMeta.splat.tiles.find(t=>t.kind==='near'&&z>=t.coreZ[0]&&z<=t.coreZ[1]);if(t?.qualityCountsFull){const q=t.qualityCountsFull;text+=' · '+(q.adaptivePilot>q.convertedLegacy+q.measuredUntrained?'Adaptive pilot':q.convertedLegacy>q.measuredUntrained?'Converted learned field':'Measured seeds');}}
+ progress.textContent=text;
+}
+station.onchange=()=>setStation(Number(station.value)).catch(e=>{status.textContent=e.message});
+refreshStations();
 const views=el('views');
 for(const v of pilot.views.filter(v=>v.role==='holdout'||(v.heading===0&&v.pitch===0))){const op=document.createElement('option');op.value=v.name;op.textContent=`${v.role==='holdout'?'Withheld':'Training'} · ${v.photoId.slice(-5)} · ${v.heading}° / ${v.pitch}°`;views.append(op)}
 let square=false;
@@ -36,7 +62,7 @@ function pose(v,offset=[0,0,0]) {
 pose(selected);
 async function load(bytes,name){
  status.textContent='Loading Gaussian field…';clearEnvironment();
- if(stream){stream.dispose();stream=null;origin=pilotOrigin.clone();groundStream?.setOrigin(origin);path=pilotPath;pose(selected)}
+ if(stream){stream.dispose();stream=null;origin=pilotOrigin.clone();groundStream?.setOrigin(origin);path=pilotPath;refreshStations();pose(selected)}
  if(model){scene.remove(model);model.dispose();model=null}
  const m=new SplatMesh({fileBytes:bytes,fileName:name,extSplats:true,enableLod:false});
  scene.add(m);await m.initialized;model=m;model.maxSh=2;
@@ -51,7 +77,7 @@ async function loadFolder(files){
  clearEnvironment();if(doc.splat){clearAtlas();sceneMeta=doc;}
 
  if(model){scene.remove(model);model.dispose();model=null}if(stream)stream.dispose();
- origin=new THREE.Vector3(...meta.sceneOriginM);groundStream?.setOrigin(origin);path=meta.routePointsM.map(v=>new THREE.Vector3(...v).sub(origin)).sort((a,b)=>a.z-b.z);
+ origin=new THREE.Vector3(...meta.sceneOriginM);groundStream?.setOrigin(origin);path=meta.routePointsM.map(v=>new THREE.Vector3(...v).sub(origin)).sort((a,b)=>a.z-b.z);refreshStations();
  stream=new SplatTileStream({scene,manifest:meta,read:async n=>new Uint8Array(await index.get(n).arrayBuffer()),maxNear:3,onChange:st=>status.textContent=st.near+' near tile(s) · '+st.points.toLocaleString()+' splats'});
  pose(selected);if(camera.position.z<path[0].z||camera.position.z>path.at(-1).z){camera.position.copy(path[Math.floor(path.length/2)]);camera.position.y=eyeY(camera.position.x,camera.position.z)}
  await stream.update(camera.position.z+origin.z);
@@ -92,7 +118,7 @@ async function loadAtlas(files){
 }
 el('atlas').onchange=async e=>{try{await loadAtlas(e.target.files)}catch(err){status.textContent='Pavement failed: '+err.message;console.error(err)}};
 views.onchange=()=>pose(pilot.views.find(v=>v.name===views.value));
-el('reset').onclick=()=>pose(selected);
+el('reset').onclick=()=>sceneMeta?setStation(Number(station.value)):pose(selected);
 el('start').onclick=()=>{clampToPath(camera.position);renderer.domElement.requestPointerLock?.()};
 const keys=new Set();window.addEventListener('keydown',e=>{if(['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code)){keys.add(e.code);e.preventDefault()}});window.addEventListener('keyup',e=>keys.delete(e.code));window.addEventListener('blur',()=>keys.clear());
 document.addEventListener('mousemove',e=>{if(document.pointerLockElement!==renderer.domElement)return;const eu=new THREE.Euler().setFromQuaternion(camera.quaternion,'YXZ');eu.y-=e.movementX*.002;eu.x=THREE.MathUtils.clamp(eu.x-e.movementY*.002,-1.4,1.4);eu.z=0;camera.quaternion.setFromEuler(eu)});
@@ -113,12 +139,12 @@ function tick(){const now=performance.now(),dt=Math.min(.05,(now-last)/1000);las
  if(stream)stream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Tile load failed: '+e.message;console.error(e)});
  if(groundStream)groundStream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Ground load failed: '+e.message;console.error(e)});
  skyLayer?.update(camera);if(waterLayer)waterLayer.update(camera,now*.001).catch(e=>{status.textContent='Water load failed: '+e.message;console.error(e)});
- renderer.render(scene,camera);
+ updateProgress();renderer.render(scene,camera);
 }
 renderer.setAnimationLoop(tick);
 // Deterministic diagnostic API for actual independent camera comparisons.
 window.bundQuality={pose:(name,offset)=>pose(pilot.views.find(v=>v.name===name),offset),
  setDiagnostic:()=>{renderer.setAnimationLoop(null);square=true;resize();renderer.domElement.style.width='512px';renderer.domElement.style.height='512px';el('panel').classList.add('hidden');el('credits').style.display='none'},
  atlasReady:()=>!!groundStream&&groundStream.stats().resident>0, atlasVisible:(v)=>groundStream?.setVisible(v), groundStats:()=>groundStream?.stats(), ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
- tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta,water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0)])},
+ station:(i)=>setStation(i), routePath:()=>path.map(p=>p.toArray()),routeDistances:()=>routeDistances.slice(),tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta,water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0)])},
  sorted:()=>!spark.sorting&&!spark.sortDirty, render:()=>{skyLayer?.update(camera);renderer.render(scene,camera)}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};

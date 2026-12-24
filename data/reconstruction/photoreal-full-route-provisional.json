@@ -1,0 +1,625 @@
+{
+  "checkpoint": 196,
+  "fullPointsTotal": 1252891,
+  "modelCounts": {
+    "convertedLegacy": 552521,
+    "adaptivePilot": 131117,
+    "measuredUntrained": 300000
+  },
+  "routeCenters": 144,
+  "fullNearTiles": [
+    {
+      "id": "near-00",
+      "kind": "near",
+      "coreZ": [
+        -201.74618675486425,
+        -163.6095148068256
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-00.ply",
+      "points": 36452,
+      "qualityCountsFull": {
+        "convertedLegacy": 36452,
+        "adaptivePilot": 0,
+        "measuredUntrained": 0
+      }
+    },
+    {
+      "id": "near-01",
+      "kind": "near",
+      "coreZ": [
+        -163.6095148068256,
+        -125.47284285878693
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-01.ply",
+      "points": 31756,
+      "qualityCountsFull": {
+        "convertedLegacy": 31756,
+        "adaptivePilot": 0,
+        "measuredUntrained": 0
+      }
+    },
+    {
+      "id": "near-02",
+      "kind": "near",
+      "coreZ": [
+        -125.47284285878693,
+        -87.33617091074828
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-02.ply",
+      "points": 31834,
+      "qualityCountsFull": {
+        "convertedLegacy": 31834,
+        "adaptivePilot": 0,
+        "measuredUntrained": 0
+      }
+    },
+    {
+      "id": "near-03",
+      "kind": "near",
+      "coreZ": [
+        -87.33617091074828,
+        -49.19949896270961
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-03.ply",
+      "points": 112466,
+      "qualityCountsFull": {
+        "convertedLegacy": 112466,
+        "adaptivePilot": 0,
+        "measuredUntrained": 0
+      }
+    },
+    {
+      "id": "near-04",
+      "kind": "near",
+      "coreZ": [
+        -49.19949896270961,
+        -11.062827014670944
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-04.ply",
+      "points": 81936,
+      "qualityCountsFull": {
+        "convertedLegacy": 81936,
+        "adaptivePilot": 0,
+        "measuredUntrained": 0
+      }
+    },
+    {
+      "id": "near-05",
+      "kind": "near",
+      "coreZ": [
+        -11.062827014670944,
+        27.073844933367695
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-05.ply",
+      "points": 66644,
+      "qualityCountsFull": {
+        "convertedLegacy": 66644,
+        "adaptivePilot": 0,
+        "measuredUntrained": 0
+      }
+    },
+    {
+      "id": "near-06",
+      "kind": "near",
+      "coreZ": [
+        27.073844933367695,
+        65.21051688140636
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-06.ply",
+      "points": 44023,
+      "qualityCountsFull": {
+        "convertedLegacy": 44023,
+        "adaptivePilot": 0,
+        "measuredUntrained": 0
+      }
+    },
+    {
+      "id": "near-07",
+      "kind": "near",
+      "coreZ": [
+        65.21051688140636,
+        103.34718882944503
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-07.ply",
+      "points": 71029,
+      "qualityCountsFull": {
+        "convertedLegacy": 71029,
+        "adaptivePilot": 0,
+        "measuredUntrained": 0
+      }
+    },
+    {
+      "id": "near-08",
+      "kind": "near",
+      "coreZ": [
+        103.34718882944503,
+        141.4838607774837
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-08.ply",
+      "points": 108768,
+      "qualityCountsFull": {
+        "convertedLegacy": 52742,
+        "adaptivePilot": 0,
+        "measuredUntrained": 56026
+      }
+    },
+    {
+      "id": "near-09",
+      "kind": "near",
+      "coreZ": [
+        141.4838607774837,
+        179.62053272552237
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-09.ply",
+      "points": 67038,
+      "qualityCountsFull": {
+        "convertedLegacy": 15387,
+        "adaptivePilot": 0,
+        "measuredUntrained": 51651
+      }
+    },
+    {
+      "id": "near-10",
+      "kind": "near",
+      "coreZ": [
+        179.62053272552237,
+        217.75720467356103
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-10.ply",
+      "points": 75487,
+      "qualityCountsFull": {
+        "convertedLegacy": 7544,
+        "adaptivePilot": 31208,
+        "measuredUntrained": 36735
+      }
+    },
+    {
+      "id": "near-11",
+      "kind": "near",
+      "coreZ": [
+        217.75720467356103,
+        255.89387662159965
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-11.ply",
+      "points": 111271,
+      "qualityCountsFull": {
+        "convertedLegacy": 286,
+        "adaptivePilot": 99909,
+        "measuredUntrained": 11076
+      }
+    },
+    {
+      "id": "near-12",
+      "kind": "near",
+      "coreZ": [
+        255.89387662159965,
+        294.0305485696383
+      ],
+      "originM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "file": "near-12.ply",
+      "points": 144934,
+      "qualityCountsFull": {
+        "convertedLegacy": 422,
+        "adaptivePilot": 0,
+        "measuredUntrained": 144512
+      }
+    }
+  ],
+  "far": {
+    "id": "shared-far",
+    "kind": "shared",
+    "coreZ": null,
+    "originM": [
+      58.79286488137843,
+      2.0385003113340723,
+      226.02270036709996
+    ],
+    "file": "shared-far.ply",
+    "points": 269253,
+    "quality": "trained 1536px long-baseline field"
+  },
+  "groundTiles": 13,
+  "waterSources": 144,
+  "archiveBytes": 144995135,
+  "archiveSha256": "9dcd23e481a38239e7d97116ab678daf9da166d76921144ed1dcfafa48572fde",
+  "subsetQA": {
+    "subsetTest": true,
+    "stations": [
+      {
+        "i": 0,
+        "position": [
+          -52.51275978161261,
+          -2.4511907820538283,
+          -427.7688871219642
+        ],
+        "distanceM": 0,
+        "scene": {
+          "loaded": true,
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1563523262274270",
+              "1169137942234752",
+              "1496859782510801"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ]
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-00",
+              "tile-01",
+              "tile-02",
+              "tile-03"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-00",
+            "near-01",
+            "near-02",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 33000,
+          "pending": 0
+        }
+      },
+      {
+        "i": 29,
+        "position": [
+          -57.468391407949895,
+          -2.3341649515984386,
+          -321.0585988301465
+        ],
+        "distanceM": 109.13231753096431,
+        "scene": {
+          "loaded": true,
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1109707495462368",
+              "3110255709313004",
+              "1686856889515606"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ]
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-01",
+              "tile-02",
+              "tile-03",
+              "tile-04"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-01",
+            "near-02",
+            "near-03",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 33000,
+          "pending": 0
+        }
+      },
+      {
+        "i": 58,
+        "position": [
+          -50.5662655927739,
+          -2.3377707351461314,
+          -221.4768280042581
+        ],
+        "distanceM": 210.7341756578992,
+        "scene": {
+          "loaded": true,
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1888609395834269",
+              "1711232787134265",
+              "1631186428690159"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ]
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-03",
+              "tile-04",
+              "tile-05",
+              "tile-06"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-04",
+            "near-05",
+            "near-06",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 33000,
+          "pending": 0
+        }
+      },
+      {
+        "i": 86,
+        "position": [
+          -37.052274457267984,
+          -2.191298340049238,
+          -121.22477584046223
+        ],
+        "distanceM": 312.57149167121247,
+        "scene": {
+          "loaded": true,
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1734382111589451",
+              "1831376091437502",
+              "1657749672761192"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ]
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-06",
+              "tile-07",
+              "tile-08",
+              "tile-09"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-07",
+            "near-08",
+            "near-09",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 33000,
+          "pending": 0
+        }
+      },
+      {
+        "i": 115,
+        "position": [
+          -15.015657472845398,
+          -2.294195979655698,
+          -34.83679262347724
+        ],
+        "distanceM": 402.81350873064525,
+        "scene": {
+          "loaded": true,
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1838344587441858",
+              "1126736613732994",
+              "1188034557068140"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ]
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-08",
+              "tile-09",
+              "tile-10",
+              "tile-11"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-09",
+            "near-10",
+            "near-11",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 33000,
+          "pending": 0
+        }
+      },
+      {
+        "i": 143,
+        "position": [
+          23.355387838383358,
+          -2.4312926437603206,
+          68.00784820253836
+        ],
+        "distanceM": 513.672764932486,
+        "scene": {
+          "loaded": true,
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1167988822895120",
+              "2711812675937169",
+              "1466762694952558"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ]
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-09",
+              "tile-10",
+              "tile-11",
+              "tile-12"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-10",
+            "near-11",
+            "near-12",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 33000,
+          "pending": 0
+        }
+      }
+    ],
+    "routeLengthM": 513.672764932486,
+    "longitudinalSpanM": 495.77673532450257,
+    "stationMenuOptions": 12,
+    "errors": [],
+    "network": []
+  },
+  "limits": "496m path; high-res adaptive pilot only in one 37m interval; older learned field approximately converted, and south measured seeds untrained. No holdout RGB included. Dusk only, no lifelike claim.",
+  "status": "Full package built and checksum verified. Six actual offline WebGL correctness views used explicitly reduced 33k splat subset; full GPU test pending."
+}
