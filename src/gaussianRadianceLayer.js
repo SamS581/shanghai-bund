@@ -14,15 +14,29 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
  if(data.length!==count*25||count!==spec.count)throw Error('Invalid shared Gaussian model');
  const scene=new THREE.Scene(),g=new THREE.InstancedBufferGeometry();
  g.setAttribute('position',new THREE.Float32BufferAttribute([-1,-1,0,1,-1,0,1,1,0,-1,1,0],3));g.setIndex([0,1,2,0,2,3]);g.instanceCount=count;
+ // Immutable float texture plus one sorted instance index per Gaussian.
+ // The expanded model otherwise uploads 25 floats per point every turn.
+ const indexed=meta.indexedTexture===true;
  const fields=[['center',3,0],['axis0',3,3],['axis1',3,6],['axis2',3,9],['dc',3,12],['shR',3,15],['shG',3,18],['shB',3,21],['opacity',1,24]];
- const attrs=fields.map(([name,num,offset])=>{const attr=new THREE.InstancedBufferAttribute(new Float32Array(count*num),num).setUsage(THREE.DynamicDrawUsage);g.setAttribute(name,attr);return {attr,num,offset}});
- const u={viewport:{value:viewport},kernelScale:{value:1},kernelRadius:{value:meta.kernel},physicalDepth:{value:null},usePhysicalDepth:{value:false},near:{value:camera.near},far:{value:camera.far},depthMaskMax:{value:meta.depthMaskMax??2800},maxCenterX:{value:1e6}};
+ const attrs=indexed?[]:fields.map(([name,num,offset])=>{const attr=new THREE.InstancedBufferAttribute(new Float32Array(count*num),num).setUsage(THREE.DynamicDrawUsage);g.setAttribute(name,attr);return {attr,num,offset}});
+ let indices=null,packed=null,texWidth=1024;
+ if(indexed){
+   const height=Math.ceil(count*7/texWidth);
+   if(height>renderer.capabilities.maxTextureSize)throw Error('Gaussian field exceeds texture limits');
+   const values=new Float32Array(texWidth*height*4);
+   for(let i=0;i<count;i++)values.set(data.subarray(i*25,i*25+25),i*28);
+   packed=new THREE.DataTexture(values,texWidth,height,THREE.RGBAFormat,THREE.FloatType);
+   packed.minFilter=packed.magFilter=THREE.NearestFilter;packed.generateMipmaps=false;packed.needsUpdate=true;
+   indices=new THREE.InstancedBufferAttribute(new Float32Array(count),1).setUsage(THREE.DynamicDrawUsage);g.setAttribute('instanceIndex',indices);
+ }
+ const u={viewport:{value:viewport},kernelScale:{value:1},kernelRadius:{value:meta.kernel},physicalDepth:{value:null},usePhysicalDepth:{value:false},near:{value:camera.near},far:{value:camera.far},depthMaskMax:{value:meta.depthMaskMax??2800},maxCenterX:{value:1e6},gaussianData:{value:packed},texWidth:{value:texWidth}};
  const material=new THREE.ShaderMaterial({uniforms:u,vertexShader:`
- attribute vec3 center;attribute vec3 axis0;attribute vec3 axis1;attribute vec3 axis2;attribute vec3 dc;attribute vec3 shR;attribute vec3 shG;attribute vec3 shB;attribute float opacity;
+ ${indexed?'attribute float instanceIndex;uniform sampler2D gaussianData;uniform int texWidth;vec4 readData(int i){return texelFetch(gaussianData,ivec2(i%texWidth,i/texWidth),0);}':'attribute vec3 center;attribute vec3 axis0;attribute vec3 axis1;attribute vec3 axis2;attribute vec3 dc;attribute vec3 shR;attribute vec3 shG;attribute vec3 shB;attribute float opacity;'}
  uniform vec2 viewport;uniform float kernelScale;uniform float kernelRadius;uniform float maxCenterX;
  varying vec2 q0;varying vec3 tint;varying float alpha0;varying float centerDepth;
  vec2 projectedAxis(vec3 a,vec3 v,float z,vec2 f){return f*(a.xy/z+v.xy*a.z/(z*z));}
  void main(){
+  ${indexed?'int i=int(instanceIndex)*7;vec4 a0=readData(i),a1=readData(i+1),a2=readData(i+2),a3=readData(i+3),a4=readData(i+4),a5=readData(i+5),a6=readData(i+6);vec3 center=a0.xyz,axis0=vec3(a0.w,a1.xy),axis1=vec3(a1.zw,a2.x),axis2=a2.yzw,dc=a3.xyz,shR=vec3(a3.w,a4.xy),shG=vec3(a4.zw,a5.x),shB=a5.yzw;float opacity=a6.x;':''}
   vec3 v=(viewMatrix*vec4(center,1.)).xyz;float z=-v.z;centerDepth=z;
   if(z<=.25||center.x>maxCenterX){gl_Position=vec4(2.,2.,2.,1.);q0=vec2(5.);alpha0=0.;tint=vec3(0.);return;}
   vec2 f=vec2(projectionMatrix[0][0]*viewport.x*.5,projectionMatrix[1][1]*viewport.y*.5);
@@ -61,6 +75,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
   // so order needs refreshing only when heading/pitch changes.
   for(let i=0;i<count;i++)depth[i]=data[25*i]*d.x+data[25*i+1]*d.y+data[25*i+2]*d.z;
   order.sort((i,j)=>depth[j]-depth[i]);
+  if(indexed){for(let i=0;i<count;i++)indices.array[i]=order[i];indices.needsUpdate=true;}
   for(const {attr,num,offset} of attrs){const dst=attr.array;for(let i=0;i<count;i++){const k=25*order[i]+offset,ofs=i*num;for(let j=0;j<num;j++)dst[ofs+j]=data[k+j]}attr.needsUpdate=true}
  }
  function resize(){renderer.getDrawingBufferSize(viewport);u.kernelScale.value=viewport.y/trainingSize*Math.tan(THREE.MathUtils.degToRad((meta.trainingFovDeg??88)/2))/Math.tan(THREE.MathUtils.degToRad(camera.fov/2));u.near.value=camera.near;u.far.value=camera.far;}
@@ -75,5 +90,5 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
   renderer.setRenderTarget(overlay);renderer.setClearColor(0x000000,0);renderer.clear();draw(depthTexture,false,maxCenterX);
   renderer.setRenderTarget(target);renderer.setClearColor(color,alpha);renderer.autoClear=false;renderer.render(screenScene,ortho);renderer.autoClear=old;
  }
- resize();return {count,draw,composite,resize,scene};
+ resize();return {count,draw,composite,resize,scene,indexed,sortUploadBytes:count*(indexed?4:100)};
 }

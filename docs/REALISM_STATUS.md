@@ -1079,3 +1079,12 @@ all-static MAE 0.2039 to 0.1513, and coverage 35.7% to 56.2%.
 Previous six holdouts also improve rather than regress in aggregate.
 Nearby incomplete foliage, silhouette halos, and omitted moving people
 remain; separate skyline optimization improves the far east sector.
+
+### Checkpoint 130 — indexed Gaussian rendering
+A single immutable float texture stores Gaussian parameters, and a
+sorted instance index is the only attribute re-uploaded on a heading
+change. Four actual WebGL reference comparisons on the same 155,116
+Gaussians yielded byte-identical framebuffers with the previous
+attribute renderer. The sort upload changes from 15,511,600 to
+620,464 bytes (96% reduction); this is a byte-count reduction, not
+a measured frame-rate claim. New larger fields use this option.
