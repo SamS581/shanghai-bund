@@ -1,0 +1,57 @@
+{
+  "checkpoint": 309,
+  "decision": "Keep v0.307 selected; do not promote either directly tested candidate",
+  "fixedNear11": {
+    "actualWebGLViews": 24,
+    "wholePhotoHoldouts": 4,
+    "staticCrops": 8,
+    "translatedCrops": 4,
+    "MAE": {
+      "baseline": 0.14600027969649254,
+      "candidate": 0.1458040623731342
+    },
+    "improvementPercent": 0.13439516949298863,
+    "improvedCrops": 6,
+    "visual": "Negligible; foreground still fragmented"
+  },
+  "wideDayMesh": {
+    "actualWebGLViews": 18,
+    "publicWholePhotoHoldouts": 4,
+    "publicMAE": {
+      "baseline": 0.07816250075530798,
+      "candidate": 0.08169372932170713
+    },
+    "publicRegressionPercent": 4.5178039754048465,
+    "ownerColorOnly": {
+      "baseline": 0.12393600658666531,
+      "candidate": 0.12027475345755485
+    },
+    "duskNightByteIdentical": true,
+    "visual": "More floating fragments in unsupported skyline areas; reject"
+  },
+  "finalNativeDay": {
+    "steps": 6500,
+    "elapsedSeconds": 461.719,
+    "maxTemperatureC": 61,
+    "peakMemoryMiB": 2001,
+    "rawCount": 425000,
+    "oldPreserved": 291253,
+    "newAccepted": 68495,
+    "total": 359748,
+    "publicFixedColorMAE": {
+      "baseline": 0.07614119723439217,
+      "candidate": 0.06878519803285599
+    },
+    "publicCoverage": {
+      "baseline": 0.8849053071766833,
+      "candidate": 0.9392631485970102
+    },
+    "ownerColorOnlyMAE": {
+      "baseline": 0.10998326539993286,
+      "candidate": 0.10596328973770142
+    },
+    "status": "Integrated software WebGL evaluation pending. Not selected."
+  },
+  "device": "Final laptop session has ended; GPU idle and original local viewer and manifest hashes restored. Continue cloud CPU only.",
+  "privateSources": "No source photographs, private camera observations, or credentials in this aggregate report."
+}
