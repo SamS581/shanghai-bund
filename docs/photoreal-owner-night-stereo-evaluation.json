@@ -1,0 +1,136 @@
+{
+  "trainImages": 7,
+  "holdoutImages": 2,
+  "crossSupported": 119931,
+  "twoOtherDepthMaps": 111507,
+  "records": [
+    {
+      "sourceOrdinal": 0,
+      "selectedPixels": 18912,
+      "supported": 12459,
+      "twoIndependentDepthMaps": 11500,
+      "medianDepthM": 818.9671020507812
+    },
+    {
+      "sourceOrdinal": 1,
+      "selectedPixels": 19409,
+      "supported": 12198,
+      "twoIndependentDepthMaps": 11361,
+      "medianDepthM": 782.4601440429688
+    },
+    {
+      "sourceOrdinal": 2,
+      "selectedPixels": 26880,
+      "supported": 16674,
+      "twoIndependentDepthMaps": 15719,
+      "medianDepthM": 770.6564331054688
+    },
+    {
+      "sourceOrdinal": 3,
+      "selectedPixels": 26442,
+      "supported": 17009,
+      "twoIndependentDepthMaps": 15836,
+      "medianDepthM": 770.6564331054688
+    },
+    {
+      "sourceOrdinal": 4,
+      "selectedPixels": 34529,
+      "supported": 13933,
+      "twoIndependentDepthMaps": 12565,
+      "medianDepthM": 818.9671020507812
+    },
+    {
+      "sourceOrdinal": 5,
+      "selectedPixels": 52463,
+      "supported": 27487,
+      "twoIndependentDepthMaps": 26178,
+      "medianDepthM": 770.6564331054688
+    },
+    {
+      "sourceOrdinal": 6,
+      "selectedPixels": 69498,
+      "supported": 20171,
+      "twoIndependentDepthMaps": 18348,
+      "medianDepthM": 806.6126708984375
+    }
+  ],
+  "limits": "Relative calibrated SfM poses, global alignment estimated via GPS and landmark marks. Cross-depth consistency, not surveyed geometry. Moving water and dynamic sources excluded. Raw owner data stays private.",
+  "ownerColorHoldoutBeforeTraining": {
+    "far-completed.npz": {
+      "points": 269253,
+      "views": [
+        {
+          "mae": 0.14767195284366608,
+          "psnr": 14.421324729919434,
+          "coverage": 0.9599382281303406,
+          "ssim": 0.127020001411438,
+          "covered_mae": 0.1490776240825653,
+          "name": "IMG_4576.jpg"
+        },
+        {
+          "mae": 0.14034248888492584,
+          "psnr": 14.924520492553711,
+          "coverage": 0.8739863634109497,
+          "ssim": 0.17087209224700928,
+          "covered_mae": 0.14379416406154633,
+          "name": "IMG_4581.jpg"
+        }
+      ],
+      "aggregate": {
+        "mae": 0.14400722086429596,
+        "psnr": 14.672922611236572,
+        "coverage": 0.9169622957706451,
+        "covered_mae": 0.14643589407205582,
+        "ssim": 0.14894604682922363
+      }
+    },
+    "initial.npz": {
+      "points": 269253,
+      "views": [
+        {
+          "mae": 0.11912273615598679,
+          "psnr": 16.11383628845215,
+          "coverage": 0.9599382281303406,
+          "ssim": 0.24558532238006592,
+          "covered_mae": 0.11937110126018524,
+          "name": "IMG_4576.jpg"
+        },
+        {
+          "mae": 0.12667717039585114,
+          "psnr": 15.805521965026855,
+          "coverage": 0.8739863634109497,
+          "ssim": 0.22930753231048584,
+          "covered_mae": 0.12831486761569977,
+          "name": "IMG_4581.jpg"
+        }
+      ],
+      "aggregate": {
+        "mae": 0.12289995327591896,
+        "psnr": 15.959679126739502,
+        "coverage": 0.9169622957706451,
+        "covered_mae": 0.1238429844379425,
+        "ssim": 0.23744642734527588
+      }
+    }
+  },
+  "nearestExistingSharedFieldDistanceMQuantiles": [
+    0.0402,
+    1.3439,
+    2.2688,
+    4.3663,
+    9.0262,
+    17.6211,
+    25.9049,
+    89.4755
+  ],
+  "nearestExistingSharedFieldDistanceQuantilesPercentiles": [
+    0,
+    10,
+    25,
+    50,
+    75,
+    90,
+    95,
+    99
+  ]
+}
