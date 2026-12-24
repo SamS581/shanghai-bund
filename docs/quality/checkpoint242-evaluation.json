@@ -1,0 +1,192 @@
+{
+  "west": {
+    "rows": [
+      {
+        "id": "2507512109657329",
+        "staticPixels": 184586,
+        "before": 0.11873449497901292,
+        "after": 0.10553323746077514
+      },
+      {
+        "id": "1784066359317934",
+        "staticPixels": 167400,
+        "before": 0.14986650892933834,
+        "after": 0.13805080391375985
+      },
+      {
+        "id": "1875548183573593",
+        "staticPixels": 116370,
+        "before": 0.19331901119990835,
+        "after": 0.18724714554264316
+      },
+      {
+        "id": "29651094894531704",
+        "staticPixels": 105942,
+        "before": 0.13795212647492527,
+        "after": 0.13358756048907264
+      },
+      {
+        "id": "29582759011373519",
+        "staticPixels": 103478,
+        "before": 0.11532473133438613,
+        "after": 0.10752493630991247
+      },
+      {
+        "id": "1879692499832887",
+        "staticPixels": 114348,
+        "before": 0.18277200363710275,
+        "after": 0.1711815393943634
+      },
+      {
+        "id": "1128468699951242",
+        "staticPixels": 85706,
+        "before": 0.17007273230312045,
+        "after": 0.1565489043025793
+      }
+    ],
+    "aggregate": {
+      "before": 0.1525773726939706,
+      "after": 0.1428105896304437
+    },
+    "improvementPercent": 6.4012001852440035
+  },
+  "east": {
+    "rows": [
+      {
+        "id": "2507512109657329",
+        "staticPixels": 15006,
+        "before": 0.1346028037586708,
+        "after": 0.12779837955885184
+      },
+      {
+        "id": "1784066359317934",
+        "staticPixels": 31866,
+        "before": 0.08690172778247472,
+        "after": 0.08418204663400539
+      },
+      {
+        "id": "1875548183573593",
+        "staticPixels": 24568,
+        "before": 0.09521504140568633,
+        "after": 0.09163852016438832
+      },
+      {
+        "id": "29651094894531704",
+        "staticPixels": 23206,
+        "before": 0.11328324486736865,
+        "after": 0.11211941468822297
+      },
+      {
+        "id": "29582759011373519",
+        "staticPixels": 18520,
+        "before": 0.11190333008653426,
+        "after": 0.1084771100664888
+      },
+      {
+        "id": "1879692499832887",
+        "staticPixels": 16299,
+        "before": 0.1525368852574058,
+        "after": 0.1493931020267894
+      },
+      {
+        "id": "1128468699951242",
+        "staticPixels": 39807,
+        "before": 0.0844255559217013,
+        "after": 0.08172468106325438
+      }
+    ],
+    "aggregate": {
+      "before": 0.11126694129712027,
+      "after": 0.10790475060028586
+    },
+    "improvementPercent": 3.0217337311863615
+  },
+  "limits": "Actual camera height calibrated poses, excludes dynamic and sky; appearance and geometry remain incomplete. Translated views independent visual inspection.",
+  "eastSky": {
+    "views": [
+      {
+        "id": "2507512109657329",
+        "staticPixels": 15006,
+        "baseline": 0.1346028037586708,
+        "baselineSky": 0.023899548741011255,
+        "baselineSkyChangedPixels": 0,
+        "v4": 0.12779837955885184,
+        "v4Sky": 0.023868736506466245,
+        "v4SkyChangedPixels": 45
+      },
+      {
+        "id": "1784066359317934",
+        "staticPixels": 31866,
+        "baseline": 0.08690172778247472,
+        "baselineSky": 0.03241256135931955,
+        "baselineSkyChangedPixels": 0,
+        "v4": 0.08418204663400539,
+        "v4Sky": 0.03241022533371671,
+        "v4SkyChangedPixels": 11
+      },
+      {
+        "id": "1875548183573593",
+        "staticPixels": 24568,
+        "baseline": 0.09521504140568633,
+        "baselineSky": 0.032752772221240976,
+        "baselineSkyChangedPixels": 0,
+        "v4": 0.09163852016438832,
+        "v4Sky": 0.03275479174282659,
+        "v4SkyChangedPixels": 88
+      },
+      {
+        "id": "29651094894531704",
+        "staticPixels": 23206,
+        "baseline": 0.11328324486736865,
+        "baselineSky": 0.03467767953305695,
+        "baselineSkyChangedPixels": 0,
+        "v4": 0.11211941468822297,
+        "v4Sky": 0.03467767953305695,
+        "v4SkyChangedPixels": 0
+      },
+      {
+        "id": "29582759011373519",
+        "staticPixels": 18520,
+        "baseline": 0.11190333008653426,
+        "baselineSky": 0.008916616541967154,
+        "baselineSkyChangedPixels": 0,
+        "v4": 0.1084771100664888,
+        "v4Sky": 0.008915844962655007,
+        "v4SkyChangedPixels": 1
+      },
+      {
+        "id": "1879692499832887",
+        "staticPixels": 16299,
+        "baseline": 0.1525368852574058,
+        "baselineSky": 0.04391056384631972,
+        "baselineSkyChangedPixels": 0,
+        "v4": 0.1493931020267894,
+        "v4Sky": 0.04391382907221355,
+        "v4SkyChangedPixels": 20
+      },
+      {
+        "id": "1128468699951242",
+        "staticPixels": 39807,
+        "baseline": 0.0844255559217013,
+        "baselineSky": 0.05928491279300654,
+        "baselineSkyChangedPixels": 0,
+        "v4": 0.08172468106325438,
+        "v4Sky": 0.05925871943192514,
+        "v4SkyChangedPixels": 24
+      }
+    ],
+    "aggregate": {
+      "baseline": 0.11126694129712027,
+      "v4": 0.10790475060028586,
+      "baselineSky": 0.03369352214798888,
+      "v4Sky": 0.033685689511837175
+    }
+  },
+  "offlineCases": {
+    "ownerDayNight": 22,
+    "eastWest": 40,
+    "errors": 0,
+    "networkRequests": 0
+  },
+  "decision": "V4 east and multi-source west retained; real local daytime and night atlas optional because visually patchy; wider lower street atlas pending actual WebGL QA."
+}

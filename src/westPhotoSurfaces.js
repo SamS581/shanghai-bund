@@ -6,6 +6,7 @@ const fragment=`
 varying vec3 pWorld;
 uniform sampler2D photo0,photo1,photo2,depth0,depth1,depth2;
 uniform mat3 rot0,rot1,rot2; uniform vec3 tr0,tr1,tr2,src0,src1,src2,eye,tint;
+uniform sampler2D nightAtlas; uniform vec4 nightFront[16],nightBasis[16],nightRect[16]; uniform vec2 nightHeight[16];uniform float nightAtlasReady;uniform int nightCount;
 uniform vec4 k0,k1,k2; uniform float minD,maxD,baseTol,relativeTol,multi,lightingMode,secondary;
 vec4 sampleView(sampler2D rgb,sampler2D dep,mat3 R,vec3 T,vec4 K,vec3 C){
  vec3 q=R*pWorld+T; if(q.z<minD||q.z>maxD)return vec4(0.);
@@ -46,6 +47,22 @@ void main(){
   vec3 neutral=mix(col,vec3(lum),.15);
   col=clamp(pow(max(neutral,vec3(.0)),vec3(.80))*vec3(1.01,1.02,1.04),0.,1.);
  }
+ if(lightingMode>1.5&&nightAtlasReady>.5){
+  float best=0.;vec3 bestColor=col;
+  for(int j=0;j<16;j++){
+   if(j>=nightCount)break;
+   vec4 f=nightFront[j],b=nightBasis[j],r=nightRect[j];vec2 v=pWorld.xz-f.xy;
+   float u=.5-dot(v,b.xy)/f.z;
+   float vv=(pWorld.y-nightHeight[j].x)/max(.1,nightHeight[j].y);
+   float dist=abs(dot(v,b.zw));
+   if(u<0.||u>1.||vv<0.||vv>1.||dist>f.w)continue;
+   vec4 tex=texture2D(nightAtlas,r.xy+r.zw*clamp(vec2(u,vv),.025,.975),3.0);
+   float edge=smoothstep(.015,.08,u)*(1.-smoothstep(.92,.985,u))*smoothstep(.015,.08,vv)*(1.-smoothstep(.92,.985,vv));
+   float strength=edge*smoothstep(.6,.99,tex.a)*(1.-smoothstep(f.w*.18,f.w,dist));
+   if(strength>best){best=strength;bestColor=tex.rgb*(.66+.64*lum);}
+  }
+  col=mix(col,bestColor,clamp(best*.72,0.,.72));
+ }
  gl_FragColor=vec4(col*tint,1.);
 }`;
 async function tex(read,name,depth=false){
@@ -54,11 +71,18 @@ async function tex(read,name,depth=false){
 function destroy(o){if(!o)return; o.geo.dispose();for(const t of [o.photo,o.depth]){t.dispose();t.userData.bitmap?.close()}}
 export class WestPhotoSurfaces{
  constructor({scene,meta,origin,read}){Object.assign(this,{scene,meta,origin:origin.clone(),read});this.cache=new Map();this.pending=new Map();this.epoch=0;this.enabled=meta.default===true;this.mode='dusk';
- const U={eye:{value:new THREE.Vector3()},tint:{value:new THREE.Color(1,1,1)},minD:{value:meta.minDepthM??2},maxD:{value:meta.maxDepthM??150},baseTol:{value:meta.maxDepthM>1000?18:.45},relativeTol:{value:meta.maxDepthM>1000?.05:.045},multi:{value:meta.maxDepthM>1000||meta.multiSourceFill?1:0},lightingMode:{value:0},secondary:{value:0}};
+ const U={eye:{value:new THREE.Vector3()},tint:{value:new THREE.Color(1,1,1)},minD:{value:meta.minDepthM??2},maxD:{value:meta.maxDepthM??150},baseTol:{value:meta.maxDepthM>1000?18:.45},relativeTol:{value:meta.maxDepthM>1000?.05:.045},multi:{value:meta.maxDepthM>1000||meta.multiSourceFill?1:0},lightingMode:{value:0},secondary:{value:0},nightAtlas:{value:null},nightAtlasReady:{value:0},nightCount:{value:0},nightFront:{value:Array.from({length:16},()=>new THREE.Vector4())},nightBasis:{value:Array.from({length:16},()=>new THREE.Vector4())},nightRect:{value:Array.from({length:16},()=>new THREE.Vector4())},nightHeight:{value:Array.from({length:16},()=>new THREE.Vector2())}};
  for(let i=0;i<3;i++){U['photo'+i]={value:null};U['depth'+i]={value:null};U['rot'+i]={value:new THREE.Matrix3()};U['tr'+i]={value:new THREE.Vector3()};U['src'+i]={value:new THREE.Vector3()};U['k'+i]={value:new THREE.Vector4()}}
  this.U=U;this.placeholder=new THREE.BufferGeometry();this.material=new THREE.ShaderMaterial({uniforms:U,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false});this.mesh=new THREE.Mesh(this.placeholder,this.material);this.mesh.visible=false;this.mesh.frustumCulled=false;this.mesh.renderOrder=-4;scene.add(this.mesh);this.extraMeshes=[];if(meta.multiSourceFill&&meta.maxDepthM<1000){this.secondaryMaterial=new THREE.ShaderMaterial({uniforms:{...U,secondary:{value:1}},vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false})}
  if(meta.maxDepthM>1000||meta.multiSourceFill){for(let i=0;i<2;i++){const mesh=new THREE.Mesh(this.placeholder,this.secondaryMaterial??this.material);mesh.frustumCulled=false;mesh.visible=false;mesh.renderOrder=-3+i;scene.add(mesh);this.extraMeshes.push(mesh)}}
  }
+ async prepareNightAtlas(meta){
+  if(!meta)return;this.nightAtlasMeta=meta;this.nightAtlasTexture=await tex(this.read,meta.atlasFile);if(this.disposed){this.nightAtlasTexture.dispose();this.nightAtlasTexture.userData.bitmap?.close();return}
+  this.U.nightAtlas.value=this.nightAtlasTexture;const rows=meta.rows.slice(0,16);this.U.nightCount.value=rows.length;
+  rows.forEach((q,i)=>{this.U.nightFront.value[i].set(q.frontXZ[0]-this.origin.x,q.frontXZ[1]-this.origin.z,q.widthM,q.planeToleranceM);this.U.nightBasis.value[i].set(...q.tangentXZ,...q.eastNormalXZ);this.U.nightRect.value[i].set(...q.rect);this.U.nightHeight.value[i].set(q.baseY-this.origin.y,q.topY-q.baseY)});
+  this.setNightAtlas(meta.default===true);
+ }
+ setNightAtlas(v){this.U.nightAtlasReady.value=v&&this.nightAtlasTexture?1:0}
  async acquire(q){if(this.cache.has(q.id))return this.cache.get(q.id);if(this.pending.has(q.id))return this.pending.get(q.id);
  const job=(async()=>{const [buf,photo,depth]=await Promise.all([(await this.read(q.meshFile)).arrayBuffer(),tex(this.read,q.colorFile),tex(this.read,q.depthFile,true)]);const d=new DataView(buf),nv=d.getUint32(0,true),ni=d.getUint32(4,true);if(nv<=0||ni<=0||8+12*nv+4*ni!==buf.byteLength)throw Error('Invalid west mesh');const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(new Float32Array(buf,8,nv*3),3));geo.setIndex(new THREE.BufferAttribute(new Uint32Array(buf,8+nv*12,ni),1));const o={geo,photo,depth};if(this.disposed){destroy(o);return null}this.cache.set(q.id,o);return o})().finally(()=>this.pending.delete(q.id));this.pending.set(q.id,job);return job;}
  async update(camera){if(this.disposed)return;this.U.eye.value.copy(camera.position);const eye=camera.position.clone().add(this.origin),dist=q=>eye.distanceTo(new THREE.Vector3(...q.cameraWorldM));const S=this.meta.sources.slice().sort((a,b)=>dist(a)-dist(b)).slice(0,3);
@@ -70,6 +94,6 @@ export class WestPhotoSurfaces{
  }catch(e){this.signature=null;throw e}}
  setMode(mode){this.mode=mode;this.U.lightingMode.value=mode==='night'?2:mode==='day'?1:0;this.mesh.visible=this.enabled&&(mode==='dusk'||!!this.meta.inferredAlternateLighting)&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
  setEnabled(v){this.enabled=!!v;this.mesh.visible=this.enabled&&(this.mode==='dusk'||!!this.meta.inferredAlternateLighting)&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
- stats(){return {enabled:this.enabled,visible:this.mesh.visible,resident:this.cache.size,pending:this.pending.size,active:this.active??[],triangles:this.mesh.visible?[this.mesh,...this.extraMeshes].reduce((s,m)=>s+(m.geometry.index?.count??0)/3,0):0}}
- dispose(){this.disposed=true;this.epoch++;this.scene.remove(this.mesh);for(const e of this.extraMeshes)this.scene.remove(e);this.placeholder.dispose();this.material.dispose();this.secondaryMaterial?.dispose();for(const o of this.cache.values())destroy(o);this.cache.clear()}
+ stats(){return {enabled:this.enabled,visible:this.mesh.visible,nightAtlasEnabled:this.U.nightAtlasReady.value===1,resident:this.cache.size,pending:this.pending.size,active:this.active??[],triangles:this.mesh.visible?[this.mesh,...this.extraMeshes].reduce((s,m)=>s+(m.geometry.index?.count??0)/3,0):0}}
+ dispose(){this.disposed=true;this.epoch++;this.scene.remove(this.mesh);for(const e of this.extraMeshes)this.scene.remove(e);this.placeholder.dispose();this.material.dispose();this.secondaryMaterial?.dispose();if(this.nightAtlasTexture){this.nightAtlasTexture.dispose();this.nightAtlasTexture.userData.bitmap?.close()}for(const o of this.cache.values())destroy(o);this.cache.clear()}
 }
