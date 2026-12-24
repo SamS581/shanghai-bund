@@ -1,0 +1,70 @@
+{
+  "inputPoints": 424564,
+  "priorKept": 420799,
+  "eligible": 362979,
+  "additionalRemoved": 9583,
+  "kept": 411216,
+  "trainingViews": 7,
+  "minSkyVotes": 4,
+  "training": [
+    {
+      "ordinal": 0,
+      "skyCentres": 19427,
+      "architectureCentres": 271974,
+      "inFrameCentres": 362979
+    },
+    {
+      "ordinal": 1,
+      "skyCentres": 26748,
+      "architectureCentres": 260834,
+      "inFrameCentres": 362979
+    },
+    {
+      "ordinal": 2,
+      "skyCentres": 18898,
+      "architectureCentres": 279014,
+      "inFrameCentres": 362919
+    },
+    {
+      "ordinal": 3,
+      "skyCentres": 13295,
+      "architectureCentres": 282513,
+      "inFrameCentres": 362907
+    },
+    {
+      "ordinal": 4,
+      "skyCentres": 11229,
+      "architectureCentres": 303440,
+      "inFrameCentres": 362979
+    },
+    {
+      "ordinal": 5,
+      "skyCentres": 30172,
+      "architectureCentres": 273160,
+      "inFrameCentres": 362903
+    },
+    {
+      "ordinal": 6,
+      "skyCentres": 12874,
+      "architectureCentres": 310542,
+      "inFrameCentres": 361970
+    }
+  ],
+  "holdouts": [
+    {
+      "ordinal": 0,
+      "removedInFrame": 9583,
+      "removedSafeSky": 9169,
+      "removedInteriorArchitecture": 0,
+      "removedUnclassified": 414
+    },
+    {
+      "ordinal": 1,
+      "removedInFrame": 9583,
+      "removedSafeSky": 5892,
+      "removedInteriorArchitecture": 263,
+      "removedUnclassified": 3428
+    }
+  ],
+  "limits": "Actual points projected into two independent owner photo masks; green indicates conservatively classified sky, not actual render. Center rejection only; broad silhouettes can miss objects, so actual browser QA is required."
+}
