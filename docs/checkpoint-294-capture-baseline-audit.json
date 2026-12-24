@@ -1,0 +1,1133 @@
+{
+  "cameraCount": 144,
+  "localWindows": 140,
+  "windowRadiusM": 15,
+  "medianCrossTrack90m": 1.1253631210994157,
+  "p90CrossTrack90m": 1.8179015624307093,
+  "medianAlongTrack90m": 23.082491454385767,
+  "medianCrossTrackRMSm": 0.4101397727757554,
+  "source": "Frozen training camera centers only",
+  "limits": "PCA local tangent residual includes route curvature and registration uncertainty; it is not actual designed lateral lane separation. Captures are single longitudinal pass. A separate lateral pass is likely useful for close-range disocclusions; no promised quality threshold.",
+  "rows": [
+    {
+      "stationIndex": 2,
+      "pathM": 9.40870318306552,
+      "cameraCount": 6,
+      "crossTrack90m": 1.1855898611259459,
+      "alongTrack90m": 17.129773122599573,
+      "crossTrackRMSm": 0.4497873514220188
+    },
+    {
+      "stationIndex": 3,
+      "pathM": 12.969134005671009,
+      "cameraCount": 7,
+      "crossTrack90m": 1.9070288653730056,
+      "alongTrack90m": 22.358852315869886,
+      "crossTrackRMSm": 0.7118514638131838
+    },
+    {
+      "stationIndex": 4,
+      "pathM": 16.463991325362322,
+      "cameraCount": 7,
+      "crossTrack90m": 1.9723036226493604,
+      "alongTrack90m": 22.13005332714001,
+      "crossTrackRMSm": 0.7475409714897786
+    },
+    {
+      "stationIndex": 5,
+      "pathM": 19.00538254926769,
+      "cameraCount": 7,
+      "crossTrack90m": 2.091943201378258,
+      "alongTrack90m": 20.160703012321193,
+      "crossTrackRMSm": 0.7503497869257302
+    },
+    {
+      "stationIndex": 6,
+      "pathM": 26.055496693589323,
+      "cameraCount": 8,
+      "crossTrack90m": 1.3298636044353955,
+      "alongTrack90m": 23.98011909126584,
+      "crossTrackRMSm": 0.5337824746166296
+    },
+    {
+      "stationIndex": 7,
+      "pathM": 28.60927612357085,
+      "cameraCount": 7,
+      "crossTrack90m": 1.2646901533022068,
+      "alongTrack90m": 21.320363905451543,
+      "crossTrackRMSm": 0.4976263114504696
+    },
+    {
+      "stationIndex": 8,
+      "pathM": 32.21063272686985,
+      "cameraCount": 7,
+      "crossTrack90m": 2.4979892161665935,
+      "alongTrack90m": 22.753151677932095,
+      "crossTrackRMSm": 0.9589807163532577
+    },
+    {
+      "stationIndex": 9,
+      "pathM": 36.11813823315025,
+      "cameraCount": 7,
+      "crossTrack90m": 1.7482453366822153,
+      "alongTrack90m": 21.514068344841377,
+      "crossTrackRMSm": 0.6729923190626159
+    },
+    {
+      "stationIndex": 10,
+      "pathM": 39.82245536496108,
+      "cameraCount": 8,
+      "crossTrack90m": 1.7262486957109964,
+      "alongTrack90m": 24.47580735440844,
+      "crossTrackRMSm": 0.6847255462177854
+    },
+    {
+      "stationIndex": 11,
+      "pathM": 46.22396972089419,
+      "cameraCount": 9,
+      "crossTrack90m": 1.8157909690502256,
+      "alongTrack90m": 25.422318951578944,
+      "crossTrackRMSm": 0.639598998681853
+    },
+    {
+      "stationIndex": 12,
+      "pathM": 49.74694602191743,
+      "cameraCount": 8,
+      "crossTrack90m": 1.83689690285506,
+      "alongTrack90m": 21.93448528122952,
+      "crossTrackRMSm": 0.6763892377421539
+    },
+    {
+      "stationIndex": 13,
+      "pathM": 53.10842818947874,
+      "cameraCount": 8,
+      "crossTrack90m": 1.6503563605567022,
+      "alongTrack90m": 22.181585048049342,
+      "crossTrackRMSm": 0.6096153460185252
+    },
+    {
+      "stationIndex": 14,
+      "pathM": 55.05495895844701,
+      "cameraCount": 8,
+      "crossTrack90m": 1.386187104298891,
+      "alongTrack90m": 20.835018795409077,
+      "crossTrackRMSm": 0.5256914128670134
+    },
+    {
+      "stationIndex": 15,
+      "pathM": 58.17141189866639,
+      "cameraCount": 9,
+      "crossTrack90m": 1.394643407581941,
+      "alongTrack90m": 23.365535055731613,
+      "crossTrackRMSm": 0.5048646392497625
+    },
+    {
+      "stationIndex": 16,
+      "pathM": 60.7988429614019,
+      "cameraCount": 10,
+      "crossTrack90m": 1.3841630611940583,
+      "alongTrack90m": 25.804316588144218,
+      "crossTrackRMSm": 0.4807377015112503
+    },
+    {
+      "stationIndex": 17,
+      "pathM": 66.81056352019931,
+      "cameraCount": 10,
+      "crossTrack90m": 1.1996449232069057,
+      "alongTrack90m": 25.289258169439528,
+      "crossTrackRMSm": 0.4390686701998422
+    },
+    {
+      "stationIndex": 18,
+      "pathM": 69.62592171220031,
+      "cameraCount": 10,
+      "crossTrack90m": 1.8963756277456654,
+      "alongTrack90m": 25.51294238170363,
+      "crossTrackRMSm": 0.6959343343326438
+    },
+    {
+      "stationIndex": 19,
+      "pathM": 72.54357462898768,
+      "cameraCount": 9,
+      "crossTrack90m": 1.9472247341532842,
+      "alongTrack90m": 22.909404852568166,
+      "crossTrackRMSm": 0.7317975562384369
+    },
+    {
+      "stationIndex": 20,
+      "pathM": 75.18739736095172,
+      "cameraCount": 9,
+      "crossTrack90m": 2.2016745003308715,
+      "alongTrack90m": 23.728440272026003,
+      "crossTrackRMSm": 0.8759530451955099
+    },
+    {
+      "stationIndex": 21,
+      "pathM": 78.19735187899107,
+      "cameraCount": 8,
+      "crossTrack90m": 2.078986619455023,
+      "alongTrack90m": 19.501010313575378,
+      "crossTrackRMSm": 0.789919057260223
+    },
+    {
+      "stationIndex": 22,
+      "pathM": 80.75486144122718,
+      "cameraCount": 9,
+      "crossTrack90m": 2.080114852543833,
+      "alongTrack90m": 23.507718031223277,
+      "crossTrackRMSm": 0.7609060769492114
+    },
+    {
+      "stationIndex": 23,
+      "pathM": 83.91353659880468,
+      "cameraCount": 9,
+      "crossTrack90m": 1.5083555600737353,
+      "alongTrack90m": 24.24427944854203,
+      "crossTrackRMSm": 0.5109451534480037
+    },
+    {
+      "stationIndex": 24,
+      "pathM": 89.93740037349365,
+      "cameraCount": 9,
+      "crossTrack90m": 0.9694635614795738,
+      "alongTrack90m": 24.931743228954716,
+      "crossTrackRMSm": 0.3393777801485461
+    },
+    {
+      "stationIndex": 25,
+      "pathM": 93.33008873959682,
+      "cameraCount": 7,
+      "crossTrack90m": 0.6879850679790359,
+      "alongTrack90m": 20.051085250062645,
+      "crossTrackRMSm": 0.24804808712934298
+    },
+    {
+      "stationIndex": 26,
+      "pathM": 96.77159796305533,
+      "cameraCount": 7,
+      "crossTrack90m": 1.3393542996085217,
+      "alongTrack90m": 21.346451625292097,
+      "crossTrackRMSm": 0.4854224084005283
+    },
+    {
+      "stationIndex": 27,
+      "pathM": 99.5155599450969,
+      "cameraCount": 7,
+      "crossTrack90m": 1.4455656049178112,
+      "alongTrack90m": 20.536357917057998,
+      "crossTrackRMSm": 0.5575917552091432
+    },
+    {
+      "stationIndex": 28,
+      "pathM": 102.87526708860692,
+      "cameraCount": 8,
+      "crossTrack90m": 1.461020099062385,
+      "alongTrack90m": 23.473797626883005,
+      "crossTrackRMSm": 0.546342556266589
+    },
+    {
+      "stationIndex": 29,
+      "pathM": 109.1323175309643,
+      "cameraCount": 7,
+      "crossTrack90m": 1.0393467694053435,
+      "alongTrack90m": 20.380661317603426,
+      "crossTrackRMSm": 0.3710039592068742
+    },
+    {
+      "stationIndex": 30,
+      "pathM": 112.84652702548125,
+      "cameraCount": 8,
+      "crossTrack90m": 0.8581671711631336,
+      "alongTrack90m": 25.317206510556588,
+      "crossTrackRMSm": 0.31815257466650604
+    },
+    {
+      "stationIndex": 31,
+      "pathM": 115.91906547964682,
+      "cameraCount": 8,
+      "crossTrack90m": 1.0907158147420413,
+      "alongTrack90m": 23.483160521125228,
+      "crossTrackRMSm": 0.41318244364644335
+    },
+    {
+      "stationIndex": 32,
+      "pathM": 119.11898606670755,
+      "cameraCount": 8,
+      "crossTrack90m": 1.220337095096251,
+      "alongTrack90m": 20.901154612500093,
+      "crossTrackRMSm": 0.43472051410369306
+    },
+    {
+      "stationIndex": 33,
+      "pathM": 124.57815526424332,
+      "cameraCount": 8,
+      "crossTrack90m": 1.8884096194549334,
+      "alongTrack90m": 20.616696372231566,
+      "crossTrackRMSm": 0.6471666561702816
+    },
+    {
+      "stationIndex": 34,
+      "pathM": 126.94083164889716,
+      "cameraCount": 9,
+      "crossTrack90m": 1.8538460950863658,
+      "alongTrack90m": 24.184427118656526,
+      "crossTrackRMSm": 0.629334395539407
+    },
+    {
+      "stationIndex": 35,
+      "pathM": 129.81057993755022,
+      "cameraCount": 9,
+      "crossTrack90m": 1.6849170211620912,
+      "alongTrack90m": 24.33722711034448,
+      "crossTrackRMSm": 0.5926479576889833
+    },
+    {
+      "stationIndex": 36,
+      "pathM": 132.66224235591278,
+      "cameraCount": 9,
+      "crossTrack90m": 1.5982512850284025,
+      "alongTrack90m": 23.10728626175122,
+      "crossTrackRMSm": 0.5573965098098654
+    },
+    {
+      "stationIndex": 37,
+      "pathM": 136.2368680026293,
+      "cameraCount": 9,
+      "crossTrack90m": 1.5110886372803023,
+      "alongTrack90m": 21.815319900162937,
+      "crossTrackRMSm": 0.5394688220734246
+    },
+    {
+      "stationIndex": 38,
+      "pathM": 140.76644880153154,
+      "cameraCount": 9,
+      "crossTrack90m": 1.5499833362958642,
+      "alongTrack90m": 24.160979658880553,
+      "crossTrackRMSm": 0.5429266317193852
+    },
+    {
+      "stationIndex": 39,
+      "pathM": 143.49531747275287,
+      "cameraCount": 8,
+      "crossTrack90m": 1.3728307330947036,
+      "alongTrack90m": 21.86366569520649,
+      "crossTrackRMSm": 0.47461927991214314
+    },
+    {
+      "stationIndex": 40,
+      "pathM": 146.48276101855748,
+      "cameraCount": 9,
+      "crossTrack90m": 1.698377769328561,
+      "alongTrack90m": 25.19960028882894,
+      "crossTrackRMSm": 0.5976392294351928
+    },
+    {
+      "stationIndex": 41,
+      "pathM": 149.35374512403652,
+      "cameraCount": 8,
+      "crossTrack90m": 1.7264215934034366,
+      "alongTrack90m": 21.773328633714534,
+      "crossTrackRMSm": 0.6303236213427753
+    },
+    {
+      "stationIndex": 42,
+      "pathM": 155.53631974982363,
+      "cameraCount": 8,
+      "crossTrack90m": 1.5668188667410672,
+      "alongTrack90m": 23.730587347850165,
+      "crossTrackRMSm": 0.5665741917879862
+    },
+    {
+      "stationIndex": 43,
+      "pathM": 159.0029125108932,
+      "cameraCount": 7,
+      "crossTrack90m": 1.4955728138464424,
+      "alongTrack90m": 23.082491454385767,
+      "crossTrackRMSm": 0.5857237813722181
+    },
+    {
+      "stationIndex": 44,
+      "pathM": 160.85820600220063,
+      "cameraCount": 7,
+      "crossTrack90m": 1.4955728138464424,
+      "alongTrack90m": 23.082491454385767,
+      "crossTrackRMSm": 0.5857237813722181
+    },
+    {
+      "stationIndex": 45,
+      "pathM": 168.73412806726162,
+      "cameraCount": 8,
+      "crossTrack90m": 1.5393135389195858,
+      "alongTrack90m": 24.515851204579306,
+      "crossTrackRMSm": 0.5712558874883015
+    },
+    {
+      "stationIndex": 46,
+      "pathM": 171.90136204822372,
+      "cameraCount": 8,
+      "crossTrack90m": 1.609731732014148,
+      "alongTrack90m": 24.386524557857985,
+      "crossTrackRMSm": 0.5652142326410526
+    },
+    {
+      "stationIndex": 47,
+      "pathM": 177.67837961024975,
+      "cameraCount": 8,
+      "crossTrack90m": 0.5181369871405669,
+      "alongTrack90m": 20.068158367018164,
+      "crossTrackRMSm": 0.19741436224527462
+    },
+    {
+      "stationIndex": 48,
+      "pathM": 180.0935123964362,
+      "cameraCount": 8,
+      "crossTrack90m": 0.5181369871405669,
+      "alongTrack90m": 20.068158367018164,
+      "crossTrackRMSm": 0.19741436224527462
+    },
+    {
+      "stationIndex": 49,
+      "pathM": 182.6742883361313,
+      "cameraCount": 9,
+      "crossTrack90m": 0.5169622578740177,
+      "alongTrack90m": 24.399573630848753,
+      "crossTrackRMSm": 0.19665406350845632
+    },
+    {
+      "stationIndex": 50,
+      "pathM": 185.4055913768611,
+      "cameraCount": 9,
+      "crossTrack90m": 0.6291574798657966,
+      "alongTrack90m": 24.3305281112143,
+      "crossTrackRMSm": 0.218387436175973
+    },
+    {
+      "stationIndex": 51,
+      "pathM": 188.28064488216384,
+      "cameraCount": 9,
+      "crossTrack90m": 0.5930451823754046,
+      "alongTrack90m": 22.84989867426021,
+      "crossTrackRMSm": 0.2061534915785665
+    },
+    {
+      "stationIndex": 52,
+      "pathM": 190.9051946786258,
+      "cameraCount": 10,
+      "crossTrack90m": 0.8259567397205531,
+      "alongTrack90m": 25.122552329603568,
+      "crossTrackRMSm": 0.2892376162268163
+    },
+    {
+      "stationIndex": 53,
+      "pathM": 196.8596300078798,
+      "cameraCount": 10,
+      "crossTrack90m": 1.1420329560757079,
+      "alongTrack90m": 25.424601224962643,
+      "crossTrackRMSm": 0.3824030528148824
+    },
+    {
+      "stationIndex": 54,
+      "pathM": 199.79696780925923,
+      "cameraCount": 10,
+      "crossTrack90m": 1.0625867037700563,
+      "alongTrack90m": 25.35823760579569,
+      "crossTrackRMSm": 0.3901557849382275
+    },
+    {
+      "stationIndex": 55,
+      "pathM": 202.7508052818102,
+      "cameraCount": 9,
+      "crossTrack90m": 1.0525620619186706,
+      "alongTrack90m": 22.873162298957403,
+      "crossTrackRMSm": 0.3761902728986469
+    },
+    {
+      "stationIndex": 56,
+      "pathM": 205.01170490050512,
+      "cameraCount": 9,
+      "crossTrack90m": 0.7535768709900847,
+      "alongTrack90m": 23.23458784224081,
+      "crossTrackRMSm": 0.287037746355052
+    },
+    {
+      "stationIndex": 57,
+      "pathM": 207.87836935493814,
+      "cameraCount": 9,
+      "crossTrack90m": 1.3769661439765581,
+      "alongTrack90m": 22.2134700069898,
+      "crossTrackRMSm": 0.4824013948078789
+    },
+    {
+      "stationIndex": 58,
+      "pathM": 210.7341756578992,
+      "cameraCount": 10,
+      "crossTrack90m": 1.7434813448122357,
+      "alongTrack90m": 24.462040406608015,
+      "crossTrackRMSm": 0.6329387369727559
+    },
+    {
+      "stationIndex": 59,
+      "pathM": 213.36646753693591,
+      "cameraCount": 9,
+      "crossTrack90m": 1.6909033767097559,
+      "alongTrack90m": 21.80260820097309,
+      "crossTrackRMSm": 0.6210372059851418
+    },
+    {
+      "stationIndex": 60,
+      "pathM": 218.77024081567689,
+      "cameraCount": 9,
+      "crossTrack90m": 1.659533172722099,
+      "alongTrack90m": 24.957960473072355,
+      "crossTrackRMSm": 0.5995585284303993
+    },
+    {
+      "stationIndex": 61,
+      "pathM": 221.61476279503523,
+      "cameraCount": 8,
+      "crossTrack90m": 1.4486027092245874,
+      "alongTrack90m": 22.438238157824696,
+      "crossTrackRMSm": 0.5076036995003929
+    },
+    {
+      "stationIndex": 62,
+      "pathM": 224.14869623817472,
+      "cameraCount": 7,
+      "crossTrack90m": 0.9309678100040069,
+      "alongTrack90m": 20.042704567761653,
+      "crossTrackRMSm": 0.3410606271897051
+    },
+    {
+      "stationIndex": 63,
+      "pathM": 229.67004447760857,
+      "cameraCount": 7,
+      "crossTrack90m": 0.9615854346596522,
+      "alongTrack90m": 22.723463753798022,
+      "crossTrackRMSm": 0.37152031849047906
+    },
+    {
+      "stationIndex": 64,
+      "pathM": 232.6233736902369,
+      "cameraCount": 8,
+      "crossTrack90m": 0.953436624784099,
+      "alongTrack90m": 24.799360004157393,
+      "crossTrackRMSm": 0.34975407016840465
+    },
+    {
+      "stationIndex": 65,
+      "pathM": 240.84334222328874,
+      "cameraCount": 8,
+      "crossTrack90m": 0.6626196094098552,
+      "alongTrack90m": 22.58200589022496,
+      "crossTrackRMSm": 0.24196777176019274
+    },
+    {
+      "stationIndex": 66,
+      "pathM": 243.1591902715979,
+      "cameraCount": 8,
+      "crossTrack90m": 0.6626196094098552,
+      "alongTrack90m": 22.58200589022496,
+      "crossTrackRMSm": 0.24196777176019274
+    },
+    {
+      "stationIndex": 67,
+      "pathM": 245.5037897446568,
+      "cameraCount": 8,
+      "crossTrack90m": 1.237164978085719,
+      "alongTrack90m": 22.173462728043564,
+      "crossTrackRMSm": 0.46163207150762636
+    },
+    {
+      "stationIndex": 68,
+      "pathM": 248.78398632407863,
+      "cameraCount": 8,
+      "crossTrack90m": 1.1904578479004198,
+      "alongTrack90m": 19.75952322866219,
+      "crossTrackRMSm": 0.4314681912183594
+    },
+    {
+      "stationIndex": 69,
+      "pathM": 251.55168837790293,
+      "cameraCount": 9,
+      "crossTrack90m": 1.1810798138072007,
+      "alongTrack90m": 22.606651300239747,
+      "crossTrackRMSm": 0.4101397727757554
+    },
+    {
+      "stationIndex": 70,
+      "pathM": 254.35875767887245,
+      "cameraCount": 9,
+      "crossTrack90m": 1.1810798138072007,
+      "alongTrack90m": 22.606651300239747,
+      "crossTrackRMSm": 0.4101397727757554
+    },
+    {
+      "stationIndex": 71,
+      "pathM": 259.7049451972986,
+      "cameraCount": 9,
+      "crossTrack90m": 0.6711240064345252,
+      "alongTrack90m": 24.944675484463303,
+      "crossTrackRMSm": 0.2347842714523135
+    },
+    {
+      "stationIndex": 72,
+      "pathM": 262.57577240430936,
+      "cameraCount": 8,
+      "crossTrack90m": 0.6298228614565595,
+      "alongTrack90m": 22.217169669726935,
+      "crossTrackRMSm": 0.21950605388422845
+    },
+    {
+      "stationIndex": 73,
+      "pathM": 265.838966041968,
+      "cameraCount": 8,
+      "crossTrack90m": 0.6860477655945901,
+      "alongTrack90m": 25.225324796126248,
+      "crossTrackRMSm": 0.2368931828772852
+    },
+    {
+      "stationIndex": 74,
+      "pathM": 269.6096800309719,
+      "cameraCount": 7,
+      "crossTrack90m": 0.39627259866322284,
+      "alongTrack90m": 21.994121182653604,
+      "crossTrackRMSm": 0.14546435993617465
+    },
+    {
+      "stationIndex": 75,
+      "pathM": 273.33696905867987,
+      "cameraCount": 8,
+      "crossTrack90m": 0.7881167104472873,
+      "alongTrack90m": 25.04592318133053,
+      "crossTrackRMSm": 0.28057398967442365
+    },
+    {
+      "stationIndex": 76,
+      "pathM": 280.22351958615803,
+      "cameraCount": 8,
+      "crossTrack90m": 0.7585883932802205,
+      "alongTrack90m": 25.433721558517618,
+      "crossTrackRMSm": 0.2707227447531363
+    },
+    {
+      "stationIndex": 77,
+      "pathM": 283.6085468271128,
+      "cameraCount": 8,
+      "crossTrack90m": 0.6817521868267211,
+      "alongTrack90m": 25.57732587781613,
+      "crossTrackRMSm": 0.26008054673803743
+    },
+    {
+      "stationIndex": 78,
+      "pathM": 287.03014624185624,
+      "cameraCount": 7,
+      "crossTrack90m": 0.6415189040913412,
+      "alongTrack90m": 21.30559595504107,
+      "crossTrackRMSm": 0.24389353634757585
+    },
+    {
+      "stationIndex": 79,
+      "pathM": 290.45243975193324,
+      "cameraCount": 8,
+      "crossTrack90m": 0.7919744544466139,
+      "alongTrack90m": 22.803051324315007,
+      "crossTrackRMSm": 0.28486076821809414
+    },
+    {
+      "stationIndex": 80,
+      "pathM": 293.933452557096,
+      "cameraCount": 9,
+      "crossTrack90m": 0.7836877987645461,
+      "alongTrack90m": 25.13260907277408,
+      "crossTrackRMSm": 0.2720850015795533
+    },
+    {
+      "stationIndex": 81,
+      "pathM": 298.06300702998243,
+      "cameraCount": 10,
+      "crossTrack90m": 0.634074938100587,
+      "alongTrack90m": 26.737655160392293,
+      "crossTrackRMSm": 0.2249761108699269
+    },
+    {
+      "stationIndex": 82,
+      "pathM": 303.0529757755342,
+      "cameraCount": 10,
+      "crossTrack90m": 0.6030161054162759,
+      "alongTrack90m": 24.332957585603253,
+      "crossTrackRMSm": 0.2009184095417768
+    },
+    {
+      "stationIndex": 83,
+      "pathM": 305.05235184730464,
+      "cameraCount": 10,
+      "crossTrack90m": 0.6030161054162759,
+      "alongTrack90m": 24.332957585603253,
+      "crossTrackRMSm": 0.2009184095417768
+    },
+    {
+      "stationIndex": 84,
+      "pathM": 308.0888770756291,
+      "cameraCount": 10,
+      "crossTrack90m": 0.6123644450596487,
+      "alongTrack90m": 23.7633113131,
+      "crossTrackRMSm": 0.20549072177310787
+    },
+    {
+      "stationIndex": 85,
+      "pathM": 311.40148122429224,
+      "cameraCount": 10,
+      "crossTrack90m": 0.6128215713158586,
+      "alongTrack90m": 22.194938927608774,
+      "crossTrackRMSm": 0.2053483517966942
+    },
+    {
+      "stationIndex": 86,
+      "pathM": 312.5714916712124,
+      "cameraCount": 11,
+      "crossTrack90m": 0.5896062966431932,
+      "alongTrack90m": 24.85164225940366,
+      "crossTrackRMSm": 0.20799275942419435
+    },
+    {
+      "stationIndex": 87,
+      "pathM": 314.7326458878814,
+      "cameraCount": 10,
+      "crossTrack90m": 0.46280882817498614,
+      "alongTrack90m": 21.649694277748864,
+      "crossTrackRMSm": 0.16375596905392834
+    },
+    {
+      "stationIndex": 88,
+      "pathM": 317.9018785256552,
+      "cameraCount": 11,
+      "crossTrack90m": 0.6295123600852943,
+      "alongTrack90m": 25.840619223175036,
+      "crossTrackRMSm": 0.22281560211345208
+    },
+    {
+      "stationIndex": 89,
+      "pathM": 321.12952696531914,
+      "cameraCount": 10,
+      "crossTrack90m": 0.7780395415465216,
+      "alongTrack90m": 24.407517972475432,
+      "crossTrackRMSm": 0.2844899426708878
+    },
+    {
+      "stationIndex": 90,
+      "pathM": 323.8173330811944,
+      "cameraCount": 10,
+      "crossTrack90m": 0.7353811504756931,
+      "alongTrack90m": 24.813739995505426,
+      "crossTrackRMSm": 0.28762640207250617
+    },
+    {
+      "stationIndex": 91,
+      "pathM": 327.22174088443046,
+      "cameraCount": 10,
+      "crossTrack90m": 0.7066313414450751,
+      "alongTrack90m": 26.076482995374324,
+      "crossTrackRMSm": 0.2621907072549259
+    },
+    {
+      "stationIndex": 92,
+      "pathM": 332.76554486960435,
+      "cameraCount": 10,
+      "crossTrack90m": 0.5178670551143276,
+      "alongTrack90m": 25.757003021990315,
+      "crossTrackRMSm": 0.18709052872540075
+    },
+    {
+      "stationIndex": 93,
+      "pathM": 335.14363956297774,
+      "cameraCount": 10,
+      "crossTrack90m": 0.7669888346750012,
+      "alongTrack90m": 25.397653148642533,
+      "crossTrackRMSm": 0.2596614126573272
+    },
+    {
+      "stationIndex": 94,
+      "pathM": 338.1968492036905,
+      "cameraCount": 9,
+      "crossTrack90m": 0.7795774942263586,
+      "alongTrack90m": 22.70410107379329,
+      "crossTrackRMSm": 0.2673344725965571
+    },
+    {
+      "stationIndex": 95,
+      "pathM": 340.9114265530407,
+      "cameraCount": 9,
+      "crossTrack90m": 0.9065003355878434,
+      "alongTrack90m": 22.84245600392034,
+      "crossTrackRMSm": 0.32965046075697674
+    },
+    {
+      "stationIndex": 96,
+      "pathM": 343.8911845613408,
+      "cameraCount": 9,
+      "crossTrack90m": 1.1330313481792256,
+      "alongTrack90m": 22.458740436960458,
+      "crossTrackRMSm": 0.40865809905954625
+    },
+    {
+      "stationIndex": 97,
+      "pathM": 346.2294799044029,
+      "cameraCount": 10,
+      "crossTrack90m": 1.5288110379939326,
+      "alongTrack90m": 24.93287439856427,
+      "crossTrackRMSm": 0.5433909032764271
+    },
+    {
+      "stationIndex": 98,
+      "pathM": 349.1613090762856,
+      "cameraCount": 10,
+      "crossTrack90m": 1.3893239954321817,
+      "alongTrack90m": 24.80748523337486,
+      "crossTrackRMSm": 0.4987691103687854
+    },
+    {
+      "stationIndex": 99,
+      "pathM": 354.5654334218373,
+      "cameraCount": 10,
+      "crossTrack90m": 0.9309589921127328,
+      "alongTrack90m": 24.947349757446233,
+      "crossTrackRMSm": 0.34012629113437365
+    },
+    {
+      "stationIndex": 100,
+      "pathM": 357.5153516441673,
+      "cameraCount": 10,
+      "crossTrack90m": 0.9341650426592459,
+      "alongTrack90m": 25.110982649186845,
+      "crossTrackRMSm": 0.34180794112061375
+    },
+    {
+      "stationIndex": 101,
+      "pathM": 360.26288618896035,
+      "cameraCount": 9,
+      "crossTrack90m": 0.948955294347466,
+      "alongTrack90m": 22.79613633481133,
+      "crossTrackRMSm": 0.34556620555467177
+    },
+    {
+      "stationIndex": 102,
+      "pathM": 362.7644802456796,
+      "cameraCount": 8,
+      "crossTrack90m": 0.9884337999950745,
+      "alongTrack90m": 19.292387306589163,
+      "crossTrackRMSm": 0.3540101141573809
+    },
+    {
+      "stationIndex": 103,
+      "pathM": 365.9023374906703,
+      "cameraCount": 9,
+      "crossTrack90m": 1.172352693908636,
+      "alongTrack90m": 23.373823336065023,
+      "crossTrackRMSm": 0.42797291279268673
+    },
+    {
+      "stationIndex": 104,
+      "pathM": 368.8279268912236,
+      "cameraCount": 10,
+      "crossTrack90m": 1.2327504930071338,
+      "alongTrack90m": 25.54949681889138,
+      "crossTrackRMSm": 0.4444272166591613
+    },
+    {
+      "stationIndex": 105,
+      "pathM": 371.5808384730788,
+      "cameraCount": 10,
+      "crossTrack90m": 1.2612709990437567,
+      "alongTrack90m": 25.67065362835746,
+      "crossTrackRMSm": 0.45251965134179256
+    },
+    {
+      "stationIndex": 106,
+      "pathM": 377.8221167203443,
+      "cameraCount": 7,
+      "crossTrack90m": 0.9618124288047469,
+      "alongTrack90m": 18.30567172945989,
+      "crossTrackRMSm": 0.4017620137664307
+    },
+    {
+      "stationIndex": 107,
+      "pathM": 380.4892257309234,
+      "cameraCount": 10,
+      "crossTrack90m": 1.3012786250921624,
+      "alongTrack90m": 26.4990168804823,
+      "crossTrackRMSm": 0.45457775819089996
+    },
+    {
+      "stationIndex": 108,
+      "pathM": 382.79784721910386,
+      "cameraCount": 10,
+      "crossTrack90m": 0.88161422792101,
+      "alongTrack90m": 24.944371934905543,
+      "crossTrackRMSm": 0.3050783467412934
+    },
+    {
+      "stationIndex": 109,
+      "pathM": 386.2752791669426,
+      "cameraCount": 10,
+      "crossTrack90m": 0.9106573362503548,
+      "alongTrack90m": 23.3790167033087,
+      "crossTrackRMSm": 0.32624848459908395
+    },
+    {
+      "stationIndex": 110,
+      "pathM": 392.89914170529266,
+      "cameraCount": 9,
+      "crossTrack90m": 1.1253631210994157,
+      "alongTrack90m": 19.749978302102015,
+      "crossTrackRMSm": 0.4305029171674719
+    },
+    {
+      "stationIndex": 111,
+      "pathM": 393.7320881943546,
+      "cameraCount": 9,
+      "crossTrack90m": 1.1253631210994157,
+      "alongTrack90m": 19.749978302102015,
+      "crossTrackRMSm": 0.4305029171674719
+    },
+    {
+      "stationIndex": 112,
+      "pathM": 394.3749996964986,
+      "cameraCount": 10,
+      "crossTrack90m": 2.0040870955896835,
+      "alongTrack90m": 24.092350546853396,
+      "crossTrackRMSm": 0.7391379508037464
+    },
+    {
+      "stationIndex": 113,
+      "pathM": 396.2492422853755,
+      "cameraCount": 9,
+      "crossTrack90m": 1.8839916750091164,
+      "alongTrack90m": 21.785481121896076,
+      "crossTrackRMSm": 0.6826054909743938
+    },
+    {
+      "stationIndex": 114,
+      "pathM": 399.7453865118732,
+      "cameraCount": 9,
+      "crossTrack90m": 1.4718371732528803,
+      "alongTrack90m": 21.27776470475193,
+      "crossTrackRMSm": 0.5437882126624697
+    },
+    {
+      "stationIndex": 115,
+      "pathM": 402.8135087306452,
+      "cameraCount": 10,
+      "crossTrack90m": 0.9866423603939525,
+      "alongTrack90m": 22.76442308683397,
+      "crossTrackRMSm": 0.33991404805571646
+    },
+    {
+      "stationIndex": 116,
+      "pathM": 408.94093920877856,
+      "cameraCount": 9,
+      "crossTrack90m": 0.9313860466401717,
+      "alongTrack90m": 24.200816692405937,
+      "crossTrackRMSm": 0.3275255078878456
+    },
+    {
+      "stationIndex": 117,
+      "pathM": 411.8056237649842,
+      "cameraCount": 7,
+      "crossTrack90m": 0.7968451437695974,
+      "alongTrack90m": 19.022528647640286,
+      "crossTrackRMSm": 0.3060785541408035
+    },
+    {
+      "stationIndex": 118,
+      "pathM": 415.0313480979073,
+      "cameraCount": 7,
+      "crossTrack90m": 1.088712375456521,
+      "alongTrack90m": 20.50959319647392,
+      "crossTrackRMSm": 0.3892479902051174
+    },
+    {
+      "stationIndex": 119,
+      "pathM": 417.57895387281906,
+      "cameraCount": 8,
+      "crossTrack90m": 1.073483282794002,
+      "alongTrack90m": 24.227754861472633,
+      "crossTrackRMSm": 0.366793095653377
+    },
+    {
+      "stationIndex": 120,
+      "pathM": 420.83393693963734,
+      "cameraCount": 8,
+      "crossTrack90m": 0.63444082028724,
+      "alongTrack90m": 22.799980833205815,
+      "crossTrackRMSm": 0.2327972931707664
+    },
+    {
+      "stationIndex": 121,
+      "pathM": 427.24534193540313,
+      "cameraCount": 8,
+      "crossTrack90m": 0.6733967796231497,
+      "alongTrack90m": 23.642816139682196,
+      "crossTrackRMSm": 0.23285379803855955
+    },
+    {
+      "stationIndex": 122,
+      "pathM": 430.4926970402327,
+      "cameraCount": 7,
+      "crossTrack90m": 0.2992685100124533,
+      "alongTrack90m": 21.250173491191234,
+      "crossTrackRMSm": 0.11663566789331352
+    },
+    {
+      "stationIndex": 123,
+      "pathM": 434.18144929928184,
+      "cameraCount": 7,
+      "crossTrack90m": 1.3478364058015848,
+      "alongTrack90m": 22.13432568085551,
+      "crossTrackRMSm": 0.5010366023922949
+    },
+    {
+      "stationIndex": 124,
+      "pathM": 437.25481696597495,
+      "cameraCount": 7,
+      "crossTrack90m": 1.316430431584798,
+      "alongTrack90m": 20.852728301912784,
+      "crossTrackRMSm": 0.49376783169227817
+    },
+    {
+      "stationIndex": 125,
+      "pathM": 440.93514358372676,
+      "cameraCount": 8,
+      "crossTrack90m": 1.4418443447298885,
+      "alongTrack90m": 23.88692977029995,
+      "crossTrackRMSm": 0.5170065859800291
+    },
+    {
+      "stationIndex": 126,
+      "pathM": 446.885547765171,
+      "cameraCount": 8,
+      "crossTrack90m": 0.9589346784311168,
+      "alongTrack90m": 23.01258205168741,
+      "crossTrackRMSm": 0.3565265245657419
+    },
+    {
+      "stationIndex": 127,
+      "pathM": 450.3905716675677,
+      "cameraCount": 7,
+      "crossTrack90m": 0.8020905778689011,
+      "alongTrack90m": 20.11124204244878,
+      "crossTrackRMSm": 0.3102081634306521
+    },
+    {
+      "stationIndex": 128,
+      "pathM": 453.7536871487695,
+      "cameraCount": 7,
+      "crossTrack90m": 1.5169326627043018,
+      "alongTrack90m": 20.914671757602186,
+      "crossTrackRMSm": 0.5706848257665208
+    },
+    {
+      "stationIndex": 129,
+      "pathM": 456.4960234760668,
+      "cameraCount": 7,
+      "crossTrack90m": 1.2570938098902786,
+      "alongTrack90m": 20.32120583801752,
+      "crossTrackRMSm": 0.48605895348714745
+    },
+    {
+      "stationIndex": 130,
+      "pathM": 459.67380445670517,
+      "cameraCount": 8,
+      "crossTrack90m": 1.2475592472126467,
+      "alongTrack90m": 23.579955874083943,
+      "crossTrackRMSm": 0.47636631699557763
+    },
+    {
+      "stationIndex": 131,
+      "pathM": 465.86635812619363,
+      "cameraCount": 8,
+      "crossTrack90m": 1.3019673847019746,
+      "alongTrack90m": 23.73050356989,
+      "crossTrackRMSm": 0.4695478218017692
+    },
+    {
+      "stationIndex": 132,
+      "pathM": 469.7325929970305,
+      "cameraCount": 7,
+      "crossTrack90m": 1.1062380803231633,
+      "alongTrack90m": 21.245226296108164,
+      "crossTrackRMSm": 0.415669024773002
+    },
+    {
+      "stationIndex": 133,
+      "pathM": 473.23401361094045,
+      "cameraCount": 7,
+      "crossTrack90m": 0.7486396040407628,
+      "alongTrack90m": 23.630117289075976,
+      "crossTrackRMSm": 0.27133040928557817
+    },
+    {
+      "stationIndex": 134,
+      "pathM": 476.39236557967473,
+      "cameraCount": 7,
+      "crossTrack90m": 0.968329200886322,
+      "alongTrack90m": 22.44873113191317,
+      "crossTrackRMSm": 0.35330121047169405
+    },
+    {
+      "stationIndex": 135,
+      "pathM": 480.0435001343875,
+      "cameraCount": 8,
+      "crossTrack90m": 1.0965858100898298,
+      "alongTrack90m": 25.15612254002279,
+      "crossTrackRMSm": 0.3934873552269394
+    },
+    {
+      "stationIndex": 136,
+      "pathM": 487.52418110716667,
+      "cameraCount": 7,
+      "crossTrack90m": 1.3345767051448862,
+      "alongTrack90m": 21.772095835459613,
+      "crossTrackRMSm": 0.4938507512870484
+    },
+    {
+      "stationIndex": 137,
+      "pathM": 490.5453284910986,
+      "cameraCount": 7,
+      "crossTrack90m": 1.1397639740092633,
+      "alongTrack90m": 24.54504121319177,
+      "crossTrackRMSm": 0.42574483006290265
+    },
+    {
+      "stationIndex": 138,
+      "pathM": 493.6537786183001,
+      "cameraCount": 7,
+      "crossTrack90m": 0.5285113658057481,
+      "alongTrack90m": 24.199053454972816,
+      "crossTrackRMSm": 0.18995008689477647
+    },
+    {
+      "stationIndex": 139,
+      "pathM": 497.2299201493402,
+      "cameraCount": 7,
+      "crossTrack90m": 0.25046185531310106,
+      "alongTrack90m": 20.97052184302064,
+      "crossTrackRMSm": 0.10108390189843539
+    },
+    {
+      "stationIndex": 140,
+      "pathM": 504.298718917699,
+      "cameraCount": 7,
+      "crossTrack90m": 0.471003166553936,
+      "alongTrack90m": 21.14261678753089,
+      "crossTrackRMSm": 0.16824163912208223
+    },
+    {
+      "stationIndex": 141,
+      "pathM": 507.47271488667786,
+      "cameraCount": 6,
+      "crossTrack90m": 0.4789667018155213,
+      "alongTrack90m": 18.245280102260423,
+      "crossTrackRMSm": 0.18048824303697744
+    }
+  ]
+}
