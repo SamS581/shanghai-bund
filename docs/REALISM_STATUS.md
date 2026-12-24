@@ -870,3 +870,17 @@ with actual learned-only mode and depth-aware compositing against fixed
 physical ground and fixtures; the prior coherent scene remains exposed
 as a comparison. These separate experiments do not claim a complete
 photolike walk or a trained northern Gaussian field.
+
+### Checkpoint 112 — trained long-baseline 3D skyline
+The 213k cross-supported measurements were voxel-fused to initialize
+65,000 Gaussian primitives. Twenty-three training panoramas supply actual
+640×640 east-facing crops; six complete original panoramas are withheld.
+The owner-approved RTX 500 Ada completed 1,300 gradient steps (about
+three minutes, peak 822 MiB, then verified idle). Heldout seed-supported
+mean MAE 0.11062 → 0.05369 (51.5% reduction), PSNR 16.00 → 21.65 dB,
+coverage 81.1% → 99.5%. Across all eligible static pixels (including
+previously unsupported areas), MAE 0.16449 → 0.12274 (25.4%) and coverage
+50.0% → 64.8%. The skyline now forms a coherent recognizable learned
+radiance field at independent viewpoints over the longer corridor.
+Remaining silhouette halos, hidden building sides, incomplete shoreline
+and foreground remain unresolved. Water and sky are not learned.

@@ -1,0 +1,261 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0",
+  "device": "NVIDIA RTX 500 Ada Generation Laptop GPU",
+  "trainingSteps": 1300,
+  "resolution": 640,
+  "views": [
+    {
+      "id": "1453959873564265",
+      "C": [
+        5.745936393737793,
+        1.8497146368026733,
+        -31.096132278442383
+      ],
+      "variants": {
+        "initial": {
+          "seedSupported": {
+            "pixels": 32086,
+            "MAE": 0.11929203569889069,
+            "PSNR": 15.590509414672852,
+            "alphaCoverage35": 0.7868229134201833
+          },
+          "allStatic": {
+            "pixels": 49377,
+            "MAE": 0.16119927167892456,
+            "PSNR": 13.480962753295898,
+            "alphaCoverage35": 0.5112906818964296
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 32086,
+            "MAE": 0.054775260388851166,
+            "PSNR": 21.438581466674805,
+            "alphaCoverage35": 0.9939849155394876
+          },
+          "allStatic": {
+            "pixels": 49377,
+            "MAE": 0.11252299696207047,
+            "PSNR": 15.449423789978027,
+            "alphaCoverage35": 0.6860481600745286
+          }
+        }
+      }
+    },
+    {
+      "id": "1875548183573593",
+      "C": [
+        4.786796569824219,
+        1.7329567670822144,
+        -40.70001983642578
+      ],
+      "variants": {
+        "initial": {
+          "seedSupported": {
+            "pixels": 27080,
+            "MAE": 0.09753724187612534,
+            "PSNR": 16.960817337036133,
+            "alphaCoverage35": 0.8200886262924668
+          },
+          "allStatic": {
+            "pixels": 43829,
+            "MAE": 0.15824459493160248,
+            "PSNR": 13.377220153808594,
+            "alphaCoverage35": 0.5066964794998745
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 27080,
+            "MAE": 0.041533585637807846,
+            "PSNR": 24.25335693359375,
+            "alphaCoverage35": 0.9963810930576071
+          },
+          "allStatic": {
+            "pixels": 43829,
+            "MAE": 0.11630864441394806,
+            "PSNR": 14.864690780639648,
+            "alphaCoverage35": 0.6499121586164411
+          }
+        }
+      }
+    },
+    {
+      "id": "1777575847706792",
+      "C": [
+        3.9766499996185303,
+        1.7913416624069214,
+        -52.82238006591797
+      ],
+      "variants": {
+        "initial": {
+          "seedSupported": {
+            "pixels": 30855,
+            "MAE": 0.1052170917391777,
+            "PSNR": 16.213682174682617,
+            "alphaCoverage35": 0.8127694052827743
+          },
+          "allStatic": {
+            "pixels": 50134,
+            "MAE": 0.15793095529079437,
+            "PSNR": 13.523789405822754,
+            "alphaCoverage35": 0.5002194119759046
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 30855,
+            "MAE": 0.056185513734817505,
+            "PSNR": 20.637718200683594,
+            "alphaCoverage35": 0.9965321665856425
+          },
+          "allStatic": {
+            "pixels": 50134,
+            "MAE": 0.1213746890425682,
+            "PSNR": 14.936408042907715,
+            "alphaCoverage35": 0.6479435113894763
+          }
+        }
+      }
+    },
+    {
+      "id": "2904491363256981",
+      "C": [
+        2.2722530364990234,
+        1.8507403135299683,
+        -66.07830810546875
+      ],
+      "variants": {
+        "initial": {
+          "seedSupported": {
+            "pixels": 15728,
+            "MAE": 0.12273187190294266,
+            "PSNR": 14.891414642333984,
+            "alphaCoverage35": 0.8491225839267549
+          },
+          "allStatic": {
+            "pixels": 25587,
+            "MAE": 0.1847127228975296,
+            "PSNR": 12.038122177124023,
+            "alphaCoverage35": 0.5219447375620432
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 15728,
+            "MAE": 0.06913061439990997,
+            "PSNR": 18.54345703125,
+            "alphaCoverage35": 0.9968845371312309
+          },
+          "allStatic": {
+            "pixels": 25587,
+            "MAE": 0.14560601115226746,
+            "PSNR": 13.181800842285156,
+            "alphaCoverage35": 0.6384101301442139
+          }
+        }
+      }
+    },
+    {
+      "id": "1354079706773316",
+      "C": [
+        0.3585927486419678,
+        1.8595634698867798,
+        -82.52379608154297
+      ],
+      "variants": {
+        "initial": {
+          "seedSupported": {
+            "pixels": 31230,
+            "MAE": 0.10967902839183807,
+            "PSNR": 16.086654663085938,
+            "alphaCoverage35": 0.8006724303554275
+          },
+          "allStatic": {
+            "pixels": 49879,
+            "MAE": 0.16394443809986115,
+            "PSNR": 13.21083927154541,
+            "alphaCoverage35": 0.501313177890495
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 31230,
+            "MAE": 0.04715090990066528,
+            "PSNR": 23.107707977294922,
+            "alphaCoverage35": 0.9942042907460775
+          },
+          "allStatic": {
+            "pixels": 49879,
+            "MAE": 0.11716647446155548,
+            "PSNR": 14.984170913696289,
+            "alphaCoverage35": 0.6621223360532489
+          }
+        }
+      }
+    },
+    {
+      "id": "1784066359317934",
+      "C": [
+        1.4040439128875732,
+        1.995642900466919,
+        -98.22023010253906
+      ],
+      "variants": {
+        "initial": {
+          "seedSupported": {
+            "pixels": 31486,
+            "MAE": 0.10924387723207474,
+            "PSNR": 16.265514373779297,
+            "alphaCoverage35": 0.7955916915454487
+          },
+          "allStatic": {
+            "pixels": 54741,
+            "MAE": 0.16093076765537262,
+            "PSNR": 13.482824325561523,
+            "alphaCoverage35": 0.457627737892987
+          }
+        },
+        "optimized": {
+          "seedSupported": {
+            "pixels": 31486,
+            "MAE": 0.053356096148490906,
+            "PSNR": 21.923316955566406,
+            "alphaCoverage35": 0.9926634059582037
+          },
+          "allStatic": {
+            "pixels": 54741,
+            "MAE": 0.1234784871339798,
+            "PSNR": 14.874667167663574,
+            "alphaCoverage35": 0.6050492318371969
+          }
+        }
+      }
+    }
+  ],
+  "limits": "Entire six original panoramas withheld, evaluated only at camera poses. Far skyline only. Gray indicates missing support, not sky or river.",
+  "seedSupportedMean": {
+    "initial": {
+      "MAE": 0.11061685780684154,
+      "PSNR": 16.001432100931805,
+      "alphaCoverage35": 0.8108446084705093
+    },
+    "optimized": {
+      "MAE": 0.05368866336842378,
+      "PSNR": 21.650689760843914,
+      "alphaCoverage35": 0.9951084015030416
+    }
+  },
+  "allStaticMean": {
+    "initial": {
+      "MAE": 0.16449379175901413,
+      "PSNR": 13.185626347859701,
+      "alphaCoverage35": 0.4998487044529556
+    },
+    "optimized": {
+      "MAE": 0.12274288386106491,
+      "PSNR": 14.715193589528402,
+      "alphaCoverage35": 0.6482475880191844
+    }
+  }
+}
