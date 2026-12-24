@@ -1,0 +1,3 @@
+# Experimental lower east façade integration
+
+Ten geometrically supported patches are projected using three nearby actual training-image sources with depth validation. Unsupported pixels are discarded rather than displaying guessed vertex colors; pre-existing city representation remains behind the measured patch. No change to selected release. Fully sorted actual WebGL holdout comparisons are required before selection. The dusk-only layer is opt-in through the experimental manifest.

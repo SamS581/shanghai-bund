@@ -8,7 +8,7 @@ varying vec3 p,base;
 uniform sampler2D c0,c1,c2,d0,d1,d2;
 uniform mat3 R0,R1,R2;uniform vec3 T0,T1,T2,S0,S1,S2,eye;
 uniform vec4 K0,K1,K2;uniform vec3 enabled;
-uniform float maxD;
+uniform float maxD,requireProjection;
 vec4 sampleP(sampler2D photo,sampler2D dept,mat3 R,vec3 T,vec4 K,vec3 C,float sourceEnabled){
  if(sourceEnabled<.5)return vec4(0.);vec3 q=R*p+T;if(q.z<=1.||q.z>=maxD)return vec4(0.);
  vec2 uv=vec2(K.x*q.x/q.z+K.z,1.-(K.y*q.y/q.z+K.w));
@@ -21,7 +21,7 @@ vec4 sampleP(sampler2D photo,sampler2D dept,mat3 R,vec3 T,vec4 K,vec3 C,float so
 void main(){
  vec4 a=sampleP(c0,d0,R0,T0,K0,S0,enabled.x),b=sampleP(c1,d1,R1,T1,K1,S1,enabled.y),c=sampleP(c2,d2,R2,T2,K2,S2,enabled.z);
  if(b.a>a.a){vec4 t=a;a=b;b=t;}if(c.a>a.a){vec4 t=a;a=c;c=t;}
- if(a.a<.001){gl_FragColor=vec4(base,1.);return;}
+ if(a.a<.001){if(requireProjection>.5)discard;gl_FragColor=vec4(base,1.);return;}
  float db=dot(abs(a.rgb-b.rgb),vec3(.333333)),dc=dot(abs(a.rgb-c.rgb),vec3(.333333));
  float wb=b.a*(1.-smoothstep(.05,.20,db)),wc=c.a*(1.-smoothstep(.05,.20,dc));
  vec3 col=(a.rgb*a.a+b.rgb*wb+c.rgb*wc)/max(.001,a.a+wb+wc);gl_FragColor=vec4(col,1.);
@@ -34,7 +34,7 @@ export async function createPearlLandmark({scene,origin,read,meta}){
  const bytes=await (await read(meta.file)).arrayBuffer(),d=new DataView(bytes),n=d.getUint32(0,true),i=d.getUint32(4,true);
  if(!n||!i||i%3||8+24*n+4*i!==bytes.byteLength)throw Error('Invalid landmark mesh');
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(bytes,8,3*n),3));g.setAttribute('color',new THREE.BufferAttribute(new Float32Array(bytes,8+12*n,3*n),3));g.setIndex(new THREE.BufferAttribute(new Uint32Array(bytes,8+24*n,i),1));g.computeBoundingSphere();
- const U={eye:{value:new THREE.Vector3()},enabled:{value:new THREE.Vector3()},maxD:{value:meta.projection?.maxDepthM??1600}};
+ const U={eye:{value:new THREE.Vector3()},enabled:{value:new THREE.Vector3()},maxD:{value:meta.projection?.maxDepthM??1600},requireProjection:{value:meta.requireProjection?1:0}};
  const neutral=new THREE.DataTexture(new Uint8Array([0,0,0,0]),1,1,THREE.RGBAFormat);neutral.needsUpdate=true;
  for(let j=0;j<3;j++){U['c'+j]={value:neutral};U['d'+j]={value:neutral};U['R'+j]={value:new THREE.Matrix3()};U['T'+j]={value:new THREE.Vector3()};U['S'+j]={value:new THREE.Vector3()};U['K'+j]={value:new THREE.Vector4()}}
  const material=(meta.projection||meta.projectionByVariant)?new THREE.ShaderMaterial({uniforms:U,vertexShader:vert,fragmentShader:frag,vertexColors:true,side:THREE.DoubleSide,toneMapped:false}):new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide,toneMapped:false});
