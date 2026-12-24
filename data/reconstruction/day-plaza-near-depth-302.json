@@ -1,0 +1,156 @@
+{
+  "source": "Mapillary filipb 2025 April public daytime; entire holdout images excluded; licensed CC BY-SA4.0",
+  "train": 17,
+  "holdouts": [
+    "public-1024866179636730",
+    "public-1363901904894128",
+    "public-1248772726769009",
+    "public-1014061254034364"
+  ],
+  "references": 17,
+  "width": 640,
+  "depthLevels": 88,
+  "scale": 0.426637669694398,
+  "totalSamples": 114227,
+  "ground": 86726,
+  "nearRailVolume": 27501,
+  "views": [
+    {
+      "photoId": "public-1230114052021873",
+      "raw": 5832,
+      "supported": 101,
+      "ground": 96,
+      "railVolume": 5,
+      "multipleDepthMaps": 55
+    },
+    {
+      "photoId": "public-1172774121316435",
+      "raw": 6807,
+      "supported": 90,
+      "ground": 84,
+      "railVolume": 6,
+      "multipleDepthMaps": 62
+    },
+    {
+      "photoId": "public-1417055902634148",
+      "raw": 6523,
+      "supported": 100,
+      "ground": 90,
+      "railVolume": 10,
+      "multipleDepthMaps": 53
+    },
+    {
+      "photoId": "public-3550527241743953",
+      "raw": 4093,
+      "supported": 117,
+      "ground": 111,
+      "railVolume": 6,
+      "multipleDepthMaps": 88
+    },
+    {
+      "photoId": "public-1535237657390445",
+      "raw": 4428,
+      "supported": 117,
+      "ground": 105,
+      "railVolume": 12,
+      "multipleDepthMaps": 82
+    },
+    {
+      "photoId": "public-1420655462271282",
+      "raw": 5810,
+      "supported": 51,
+      "ground": 34,
+      "railVolume": 17,
+      "multipleDepthMaps": 42
+    },
+    {
+      "photoId": "public-3112173125618454",
+      "raw": 14516,
+      "supported": 3054,
+      "ground": 1564,
+      "railVolume": 1490,
+      "multipleDepthMaps": 2490
+    },
+    {
+      "photoId": "public-1239128657817516",
+      "raw": 17444,
+      "supported": 3969,
+      "ground": 2265,
+      "railVolume": 1704,
+      "multipleDepthMaps": 3235
+    },
+    {
+      "photoId": "public-1188831352453799",
+      "raw": 22812,
+      "supported": 4557,
+      "ground": 2426,
+      "railVolume": 2131,
+      "multipleDepthMaps": 4048
+    },
+    {
+      "photoId": "public-9662046257172388",
+      "raw": 22000,
+      "supported": 9163,
+      "ground": 5284,
+      "railVolume": 3879,
+      "multipleDepthMaps": 7689
+    },
+    {
+      "photoId": "public-1046842177306845",
+      "raw": 30182,
+      "supported": 17468,
+      "ground": 12363,
+      "railVolume": 5105,
+      "multipleDepthMaps": 14330
+    },
+    {
+      "photoId": "public-612937061775648",
+      "raw": 32364,
+      "supported": 18879,
+      "ground": 14699,
+      "railVolume": 4180,
+      "multipleDepthMaps": 14212
+    },
+    {
+      "photoId": "public-29267790256201064",
+      "raw": 32099,
+      "supported": 17006,
+      "ground": 13552,
+      "railVolume": 3454,
+      "multipleDepthMaps": 13680
+    },
+    {
+      "photoId": "public-1874745073377906",
+      "raw": 31864,
+      "supported": 14115,
+      "ground": 12124,
+      "railVolume": 1991,
+      "multipleDepthMaps": 11185
+    },
+    {
+      "photoId": "public-727481023045182",
+      "raw": 22176,
+      "supported": 10883,
+      "ground": 9038,
+      "railVolume": 1845,
+      "multipleDepthMaps": 8895
+    },
+    {
+      "photoId": "public-1176973337497937",
+      "raw": 15030,
+      "supported": 5917,
+      "ground": 4778,
+      "railVolume": 1139,
+      "multipleDepthMaps": 4648
+    },
+    {
+      "photoId": "public-459553720548463",
+      "raw": 23810,
+      "supported": 8640,
+      "ground": 8113,
+      "railVolume": 527,
+      "multipleDepthMaps": 6517
+    }
+  ],
+  "limits": "Depth cross-support in training views and provisional geometric volume; not a complete static segmentation. Stationary people at rails and pose errors can survive. Candidate requires independent appearance/geometry validation; no change to selected scene."
+}
