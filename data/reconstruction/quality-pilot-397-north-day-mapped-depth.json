@@ -1,0 +1,189 @@
+{
+  "source": "OpenStreetMap ODbL 1.0 mapped building rings/heights; public DvTor8303 CC0 source photo; actual tower axes from prior public training imagery",
+  "mapBuildings": 133,
+  "mapSupportedPhotoCells": 41030,
+  "eligiblePhotoCells": 59597,
+  "segments": [
+    {
+      "x1200": [
+        0,
+        125
+      ],
+      "forwardDepthM": 861.6802368164062,
+      "source": "mapped face intersections",
+      "mappedSupport": 335
+    },
+    {
+      "x1200": [
+        125,
+        200
+      ],
+      "forwardDepthM": 1001.8338623046875,
+      "source": "mapped face intersections",
+      "mappedSupport": 1938
+    },
+    {
+      "x1200": [
+        200,
+        265
+      ],
+      "forwardDepthM": 1315.968994140625,
+      "source": "mapped face intersections",
+      "mappedSupport": 3069
+    },
+    {
+      "x1200": [
+        265,
+        344
+      ],
+      "forwardDepthM": 807.9342041015625,
+      "source": "mapped face intersections",
+      "mappedSupport": 2115
+    },
+    {
+      "x1200": [
+        344,
+        395
+      ],
+      "forwardDepthM": 795.3613891601562,
+      "source": "mapped face intersections",
+      "mappedSupport": 5359
+    },
+    {
+      "x1200": [
+        395,
+        455
+      ],
+      "forwardDepthM": 835.396240234375,
+      "source": "mapped face intersections",
+      "mappedSupport": 1885
+    },
+    {
+      "x1200": [
+        455,
+        515
+      ],
+      "forwardDepthM": 506.771484375,
+      "source": "mapped face intersections",
+      "mappedSupport": 946
+    },
+    {
+      "x1200": [
+        515,
+        580
+      ],
+      "forwardDepthM": 538.6693725585938,
+      "source": "mapped face intersections",
+      "mappedSupport": 933
+    },
+    {
+      "x1200": [
+        580,
+        626
+      ],
+      "forwardDepthM": 1116.4150390625,
+      "source": "mapped face intersections",
+      "mappedSupport": 2802
+    },
+    {
+      "x1200": [
+        626,
+        655
+      ],
+      "forwardDepthM": 1068.05078125,
+      "source": "mapped face intersections",
+      "mappedSupport": 1372
+    },
+    {
+      "x1200": [
+        655,
+        710
+      ],
+      "forwardDepthM": 1054.2047119140625,
+      "source": "mapped face intersections",
+      "mappedSupport": 4488
+    },
+    {
+      "x1200": [
+        710,
+        741
+      ],
+      "forwardDepthM": 966.6204833984375,
+      "source": "mapped face intersections",
+      "mappedSupport": 1227
+    },
+    {
+      "x1200": [
+        741,
+        791
+      ],
+      "forwardDepthM": 1351.8201904296875,
+      "source": "mapped face intersections",
+      "mappedSupport": 5677
+    },
+    {
+      "x1200": [
+        791,
+        850
+      ],
+      "forwardDepthM": 840.8688354492188,
+      "source": "mapped face intersections",
+      "mappedSupport": 3311
+    },
+    {
+      "x1200": [
+        850,
+        925
+      ],
+      "forwardDepthM": 978.704833984375,
+      "source": "mapped face intersections",
+      "mappedSupport": 4488
+    },
+    {
+      "x1200": [
+        925,
+        990
+      ],
+      "forwardDepthM": 1031.4217529296875,
+      "source": "mapped face intersections",
+      "mappedSupport": 1039
+    },
+    {
+      "x1200": [
+        990,
+        1080
+      ],
+      "forwardDepthM": 904.2359619140625,
+      "source": "mapped face intersections",
+      "mappedSupport": 46
+    },
+    {
+      "x1200": [
+        1080,
+        1200
+      ],
+      "forwardDepthM": 2044.18359375,
+      "source": "inherited depth",
+      "mappedSupport": 0
+    }
+  ],
+  "towerRegions": [
+    {
+      "name": "Pearl upper structure",
+      "planeForwardDepthM": 818.7105090592725,
+      "pixels": 4287
+    },
+    {
+      "name": "Shanghai Tower upper",
+      "planeForwardDepthM": 1584.569706062804,
+      "pixels": 3405
+    },
+    {
+      "name": "SWFC upper",
+      "planeForwardDepthM": 1735.4774225823312,
+      "pixels": 2650
+    }
+  ],
+  "triangles": 128455,
+  "limits": "Estimated coherent depth surfaces based on mapped real footprints and approximate heights/major tower calibration. Color and alpha unchanged. Not a fully modeled backside or exact survey."
+}
