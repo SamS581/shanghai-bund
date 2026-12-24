@@ -8,8 +8,8 @@ function terrainY(x,z,meta){
  return y;
 }
 export class GroundTileStream{
- constructor({scene,meta,read,origin,maxNear=4,onChange=()=>{},coherentMeta=null,stoneTexture=null}){
-  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);this.lampFit=null;this.coherentMeta=coherentMeta;this.stoneTexture=stoneTexture;this.coherent=!!coherentMeta?.default;this.coherentTiles=new Map((coherentMeta?.tiles??[]).map(t=>[t.tile,t]));
+ constructor({scene,meta,read,origin,maxNear=4,onChange=()=>{},coherentMeta=null,stoneTexture=null,grainTexture=null}){
+  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);this.lampFit=null;this.coherentMeta=coherentMeta;this.stoneTexture=stoneTexture;this.grainTexture=grainTexture;this.coherent=!!coherentMeta?.default;this.coherentTiles=new Map((coherentMeta?.tiles??[]).map(t=>[t.tile,t]));
   this.tiles=[...(meta.tiles??[{tile:'pilot',file:'ground-native.png',boundsXZ:meta.boundsXZ,dimensions:meta.dimensions}])].sort((a,b)=>a.boundsXZ[1]-b.boundsXZ[1]);
   if(!this.tiles.length)throw Error('No pavement tiles');
   for(const tile of this.tiles){const [x0,z0,x1,z1]=tile.boundsXZ;if(![x0,z0,x1,z1].every(Number.isFinite)||x1<=x0||z1<=z0)throw Error('Invalid observed pavement bounds')}
@@ -39,10 +39,11 @@ export class GroundTileStream{
    if(ct&&this.stoneTexture){
     const angle=(ct.stoneAngleDeg??0)*Math.PI/180,cs=Math.cos(angle),sn=Math.sin(angle),stone=this.stoneTexture;
     mesh.material.onBeforeCompile=shader=>{
-     shader.uniforms.stoneMap={value:stone};shader.uniforms.stoneAxis={value:new THREE.Vector2(cs,sn)};
+     shader.uniforms.stoneMap={value:stone};shader.uniforms.stoneAxis={value:new THREE.Vector2(cs,sn)};if(this.grainTexture){shader.uniforms.grainMap={value:this.grainTexture};shader.uniforms.grainScale={value:this.coherentMeta.grainScaleM??.60};shader.uniforms.grainStrength={value:this.coherentMeta.grainStrength??1.5}}
      shader.vertexShader='varying vec2 vStoneXY;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n vStoneXY=position.xz;');
      shader.fragmentShader='varying vec2 vStoneXY; uniform sampler2D stoneMap; uniform vec2 stoneAxis;\n'+shader.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\n vec2 slab=vec2(dot(vStoneXY,stoneAxis),dot(vStoneXY,vec2(-stoneAxis.y,stoneAxis.x)))/1.30; vec3 grain=texture2D(stoneMap,slab).rgb; float stoneLum=dot(grain,vec3(0.333333)); diffuseColor.rgb*=clamp(stoneLum/0.53,0.70,1.16);');
-    };mesh.material.customProgramCacheKey=()=> 'coherent-granite-v1';
+     if(this.grainTexture){shader.fragmentShader='uniform sampler2D grainMap; uniform float grainScale,grainStrength;\n'+shader.fragmentShader.replace('diffuseColor.rgb*=clamp(stoneLum/0.53,0.70,1.16);','diffuseColor.rgb*=clamp(stoneLum/0.53,0.70,1.16); vec2 g=vStoneXY/grainScale; float grain=texture2D(grainMap,g).r-.5; diffuseColor.rgb*=clamp(1.+grain*grainStrength,.72,1.28);');}
+    };mesh.material.customProgramCacheKey=()=> this.grainTexture?'coherent-granite-actual-v2':'coherent-granite-v1';
    }
    mesh.material.color.copy(this.lampFit?new THREE.Color(1,1,1):this.tint);mesh.position.copy(this.origin).multiplyScalar(-1);mesh.renderOrder=-10;mesh.visible=this.visible;mesh.userData.bitmap=bitmap;
    this.scene.add(mesh);this.loaded.set(t.tile,mesh);
@@ -54,5 +55,5 @@ export class GroundTileStream{
  setVisible(v){this.visible=v;for(const m of this.loaded.values())m.visible=v}
  remove(m){this.scene.remove(m);m.geometry.dispose();m.material.map.dispose();m.material.dispose();m.userData.bitmap?.close()}
  stats(){return {ids:[...this.loaded.keys()].sort(),resident:this.loaded.size,pending:this.pending.size,coherent:this.coherent}}
- dispose(){this.wanted.clear();for(const m of this.loaded.values())this.remove(m);this.loaded.clear();this.stoneTexture?.dispose();this.stoneTexture?.userData.bitmap?.close()}
+ dispose(){this.wanted.clear();for(const m of this.loaded.values())this.remove(m);this.loaded.clear();this.stoneTexture?.dispose();this.stoneTexture?.userData.bitmap?.close();this.grainTexture?.dispose();this.grainTexture?.userData.bitmap?.close()}
 }
