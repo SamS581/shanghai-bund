@@ -11,12 +11,15 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
  }));
  const buf=await new Response(new Blob(chunks).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
  const count=new DataView(buf).getUint32(0,true),data=new Float32Array(buf,4);
- if(data.length!==count*25||count!==spec.count)throw Error('Invalid shared Gaussian model');
+ const stride=meta.strideFloats??25;
+ if(![25,26].includes(stride)||data.length!==count*stride||count!==spec.count)throw Error('Invalid shared Gaussian model');
  const scene=new THREE.Scene(),g=new THREE.InstancedBufferGeometry();
  g.setAttribute('position',new THREE.Float32BufferAttribute([-1,-1,0,1,-1,0,1,1,0,-1,1,0],3));g.setIndex([0,1,2,0,2,3]);g.instanceCount=count;
  // Immutable float texture plus one sorted instance index per Gaussian.
  // The expanded model otherwise uploads 25 floats per point every turn.
  const indexed=meta.indexedTexture===true;
+ if(stride===26&&!indexed)throw Error('Mixed-resolution Gaussian field requires indexed texture');
+ if(stride===26)for(let i=0;i<count;i++)if(!(data[i*stride+25]>0&&data[i*stride+25]<=1))throw Error('Invalid per-Gaussian kernel scale');
  const fields=[['center',3,0],['axis0',3,3],['axis1',3,6],['axis2',3,9],['dc',3,12],['shR',3,15],['shG',3,18],['shB',3,21],['opacity',1,24]];
  const attrs=indexed?[]:fields.map(([name,num,offset])=>{const attr=new THREE.InstancedBufferAttribute(new Float32Array(count*num),num).setUsage(THREE.DynamicDrawUsage);g.setAttribute(name,attr);return {attr,num,offset}});
  let indices=null,packed=null,texWidth=1024;
@@ -24,7 +27,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
    const height=Math.ceil(count*7/texWidth);
    if(height>renderer.capabilities.maxTextureSize)throw Error('Gaussian field exceeds texture limits');
    const values=new Float32Array(texWidth*height*4);
-   for(let i=0;i<count;i++)values.set(data.subarray(i*25,i*25+25),i*28);
+   for(let i=0;i<count;i++){values.set(data.subarray(i*stride,i*stride+stride),i*28);if(stride===25)values[i*28+25]=1;}
    packed=new THREE.DataTexture(values,texWidth,height,THREE.RGBAFormat,THREE.FloatType);
    packed.minFilter=packed.magFilter=THREE.NearestFilter;packed.generateMipmaps=false;packed.needsUpdate=true;
    indices=new THREE.InstancedBufferAttribute(new Float32Array(count),1).setUsage(THREE.DynamicDrawUsage);g.setAttribute('instanceIndex',indices);
@@ -36,7 +39,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
  varying vec2 q0;varying vec3 tint;varying float alpha0;varying float centerDepth;
  vec2 projectedAxis(vec3 a,vec3 v,float z,vec2 f){return f*(a.xy/z+v.xy*a.z/(z*z));}
  void main(){
-  ${indexed?'int i=int(instanceIndex)*7;vec4 a0=readData(i),a1=readData(i+1),a2=readData(i+2),a3=readData(i+3),a4=readData(i+4),a5=readData(i+5),a6=readData(i+6);vec3 center=a0.xyz,axis0=vec3(a0.w,a1.xy),axis1=vec3(a1.zw,a2.x),axis2=a2.yzw,dc=a3.xyz,shR=vec3(a3.w,a4.xy),shG=vec3(a4.zw,a5.x),shB=a5.yzw;float opacity=a6.x;':''}
+  ${indexed?'int i=int(instanceIndex)*7;vec4 a0=readData(i),a1=readData(i+1),a2=readData(i+2),a3=readData(i+3),a4=readData(i+4),a5=readData(i+5),a6=readData(i+6);vec3 center=a0.xyz,axis0=vec3(a0.w,a1.xy),axis1=vec3(a1.zw,a2.x),axis2=a2.yzw,dc=a3.xyz,shR=vec3(a3.w,a4.xy),shG=vec3(a4.zw,a5.x),shB=a5.yzw;float opacity=a6.x;float relativeKernelScale=a6.y;':'float relativeKernelScale=1.;'}
   vec3 v=(viewMatrix*vec4(center,1.)).xyz;float z=-v.z;centerDepth=z;
   if(z<=.25||center.x>maxCenterX){gl_Position=vec4(2.,2.,2.,1.);q0=vec2(5.);alpha0=0.;tint=vec3(0.);return;}
   vec2 f=vec2(projectionMatrix[0][0]*viewport.x*.5,projectionMatrix[1][1]*viewport.y*.5);
@@ -45,8 +48,9 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
   vec2 c=projectedAxis(mat3(viewMatrix)*axis2,v,z,f);
   float xx=a.x*a.x+b.x*b.x+c.x*c.x,xy=a.x*a.y+b.x*b.y+c.x*c.y,yy=a.y*a.y+b.y*b.y+c.y*c.y;
   float eig=.5*(xx+yy+sqrt((xx-yy)*(xx-yy)+4.*xy*xy+1e-8));
-  float shrink=min(1.,pow(kernelRadius*.62*kernelScale,2.)/max(1e-6,eig));
-  xx=xx*shrink+.20*kernelScale*kernelScale;xy*=shrink;yy=yy*shrink+.20*kernelScale*kernelScale;
+  float localKernel=kernelScale*relativeKernelScale;
+  float shrink=min(1.,pow(kernelRadius*.62*localKernel,2.)/max(1e-6,eig));
+  xx=xx*shrink+.20*localKernel*localKernel;xy*=shrink;yy=yy*shrink+.20*localKernel*localKernel;
   float l0=sqrt(max(xx,1e-8)),l10=xy/l0,l1=sqrt(max(yy-l10*l10,1e-8));
   q0=position.xy*3.16227766;vec2 offset=vec2(l0*q0.x,l10*q0.x+l1*q0.y);
   vec4 clip=projectionMatrix*vec4(v,1.);clip.xy+=offset*2./viewport*clip.w;gl_Position=clip;
@@ -74,10 +78,10 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
   oldDir.copy(d);ready=true;dirtyCull=true;
   // Camera translation changes every projected depth by the same offset,
   // so order needs refreshing only when heading/pitch changes.
-  for(let i=0;i<count;i++)depth[i]=data[25*i]*d.x+data[25*i+1]*d.y+data[25*i+2]*d.z;
+  for(let i=0;i<count;i++)depth[i]=data[stride*i]*d.x+data[stride*i+1]*d.y+data[stride*i+2]*d.z;
   order.sort((i,j)=>depth[j]-depth[i]);
   if(indexed&&!cullEnabled){for(let i=0;i<count;i++)indices.array[i]=order[i];indices.needsUpdate=true;}
-  for(const {attr,num,offset} of attrs){const dst=attr.array;for(let i=0;i<count;i++){const k=25*order[i]+offset,ofs=i*num;for(let j=0;j<num;j++)dst[ofs+j]=data[k+j]}attr.needsUpdate=true}
+  for(const {attr,num,offset} of attrs){const dst=attr.array;for(let i=0;i<count;i++){const k=stride*order[i]+offset,ofs=i*num;for(let j=0;j<num;j++)dst[ofs+j]=data[k+j]}attr.needsUpdate=true}
  }
  function resize(){renderer.getDrawingBufferSize(viewport);u.kernelScale.value=viewport.y/trainingSize*Math.tan(THREE.MathUtils.degToRad((meta.trainingFovDeg??88)/2))/Math.tan(THREE.MathUtils.degToRad(camera.fov/2));u.near.value=camera.near;u.far.value=camera.far;}
  // The vertex shader caps the projected covariance eigenvalue. A
@@ -93,7 +97,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
   const radius=Math.sqrt(10)*Math.sqrt((meta.kernel*.62*u.kernelScale.value)**2+.2*u.kernelScale.value**2)+2;
   const mx=1+2*radius/viewport.x,my=1+2*radius/viewport.y;
   let n=0;
-  for(let j=0;j<count;j++){const i=order[j],o=i*25,x=data[o],y=data[o+1],z=data[o+2];if(x>maxCenterX)continue;
+  for(let j=0;j<count;j++){const i=order[j],o=i*stride,x=data[o],y=data[o+1],z=data[o+2];if(x>maxCenterX)continue;
    const vx=v[0]*x+v[4]*y+v[8]*z+v[12],vy=v[1]*x+v[5]*y+v[9]*z+v[13],vz=v[2]*x+v[6]*y+v[10]*z+v[14],w=-vz;
    if(w<=.25||w>camera.far)continue;
    const cx=p[0]*vx+p[8]*vz+p[12],cy=p[5]*vy+p[9]*vz+p[13];

@@ -6,10 +6,11 @@ import argparse,json
 from pathlib import Path
 import numpy as np,cv2
 from PIL import Image
-p=argparse.ArgumentParser();p.add_argument('north_meta',type=Path);p.add_argument('north_image',type=Path);p.add_argument('south',type=Path);p.add_argument('out',type=Path);p.add_argument('--blend-z',nargs=2,type=float,default=[-34.,-24.]);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('north_meta',type=Path);p.add_argument('north_image',type=Path);p.add_argument('south',type=Path);p.add_argument('out',type=Path);p.add_argument('--blend-z',nargs=2,type=float,default=[-34.,-24.]);p.add_argument('--texel',type=float,default=.055);a=p.parse_args()
 n=json.load(open(a.north_meta));s=json.load(open(a.south/'ground.json'))
 bounds=[min(n['boundsXZ'][0],s['boundsXZ'][0]),min(n['boundsXZ'][1],s['boundsXZ'][1]),max(n['boundsXZ'][2],s['boundsXZ'][2]),max(n['boundsXZ'][3],s['boundsXZ'][3])]
-step=.055;X,Z=np.meshgrid(np.arange(bounds[0],bounds[2],step,dtype=np.float32),np.arange(bounds[1],bounds[3],step,dtype=np.float32))
+step=a.texel;assert step>0;X,Z=np.meshgrid(np.arange(bounds[0],bounds[2],step,dtype=np.float32),np.arange(bounds[1],bounds[3],step,dtype=np.float32))
+assert max(X.shape)<=8192,'Ground atlas exceeds portable 8192 texel dimension; increase --texel'
 def sample(meta,path):
  im=np.array(Image.open(path).convert('RGBA'));u=(X-meta['boundsXZ'][0])/meta['texelM'];v=(Z-meta['boundsXZ'][1])/meta['texelM']
  rgb=cv2.remap(im[...,:3],u,v,cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT);valid=cv2.remap(im[...,3],u,v,cv2.INTER_NEAREST,borderMode=cv2.BORDER_CONSTANT)>200
