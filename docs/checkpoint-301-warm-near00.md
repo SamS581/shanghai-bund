@@ -1,0 +1,2 @@
+# Checkpoint 301
+Warm GPU near-00 produced 550,000 exported records at step 8500. Training-only support and ownership filtering retained 327,435 new records with 7,939 prior records. The identical 23-view benchmark improves mean error 0.156924 to 0.155401 (0.97%) and coverage 0.607695 to 0.622038, but is worse than the smaller CPU candidate (0.145355, 0.628454). Preserve the GPU export as a training experiment; do not promote this larger replacement. The CPU candidate remains subject to integrated WebGL validation.
