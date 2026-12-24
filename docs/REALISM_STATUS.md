@@ -1138,3 +1138,12 @@ nodes and 19 evictions, no browser errors or external requests.
 Three newly added skyline holdout WebGL renders agree with the
 training renderer within 0.00460 mean RGB error. The 208 m route
 has not yet been jointly trained for its new 81 m section.
+
+### Checkpoint 135 — actual extension menu and prepared-data recovery
+Actual 127 m route menu opened the new 208 m capture; trained foreground
+control, 59 training IDs and offline navigation passed with no errors or
+external requests. Private resumable capture archive validates 72
+calibrated panoramas, 59 training and 13 wholly withheld, and 2,821,618
+direct measured depth samples with exact masks, agreement counts and
+float32 depth values. No holdout depth is present. This allows continuing
+training without re-downloading and re-segmenting source photographs.

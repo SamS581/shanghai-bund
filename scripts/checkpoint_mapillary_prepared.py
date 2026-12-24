@@ -9,8 +9,8 @@ import numpy as np,cv2
 from PIL import Image
 from prepare_mapillary_pilot import rays
 def build(a):
-    old=json.load(open(a.old/'poses.json'))['poses'];new=json.load(open(a.south/'poses.json'))['poses'];od={p['id']:p for p in old};poses=sorted(old+[p for p in new if p['id'] not in od],key=lambda p:-p['cameraLocalM'][2]);assert len(poses)==46
-    meta={'source':'andreymaznyak / Mapillary CC BY-SA 4.0, November 2026','poses':poses,'format':'Sparse measured depth with per-view original resolution and pixel indices. Training data and whole-photo holdouts retained with original roles.'}
+    old=json.load(open(a.old/'poses.json'))['poses'];new=json.load(open(a.south/'poses.json'))['poses'];od={p['id']:p for p in old};poses=sorted(old+[p for p in new if p['id'] not in od],key=lambda p:-p['cameraLocalM'][2]);assert len(poses)==a.expected_poses
+    meta={'source':'andreymaznyak / Mapillary CC BY-SA 4.0, November 2026','poses':poses,'expectedPoses':len(poses),'expectedHoldouts':sum(q['role']=='holdout' for q in poses),'format':'Sparse measured depth with per-view original resolution and pixel indices. Training data and whole-photo holdouts retained with original roles.'}
     with zipfile.ZipFile(a.archive,'w',zipfile.ZIP_DEFLATED,compresslevel=3) as z:
         z.writestr('poses.json',json.dumps(meta,indent=2)+'\n')
         for q in poses:
@@ -23,7 +23,7 @@ def build(a):
 def restore(a):
     a.prepared.mkdir(exist_ok=True,parents=True);a.fine.mkdir(exist_ok=True,parents=True)
     with zipfile.ZipFile(a.archive) as z:
-        meta=json.loads(z.read('poses.json'));poses=meta['poses'];assert len(poses)==46 and sum(q['role']=='holdout' for q in poses)==9
+        meta=json.loads(z.read('poses.json'));poses=meta['poses'];assert len(poses)==meta.get('expectedPoses',46) and sum(q['role']=='holdout' for q in poses)==meta.get('expectedHoldouts',9)
         for q in poses:
             id=q['id'];role=q['role']
             for suffix in ['-rgb.webp','-labels.png']:(a.prepared/(id+suffix)).write_bytes(z.read(role+'/'+id+suffix))
@@ -37,6 +37,7 @@ def restore(a):
 if __name__=='__main__':
  p=argparse.ArgumentParser();subs=p.add_subparsers(dest='action',required=True);b=subs.add_parser('build')
  for name in ['old','oldfine','south','southfine','archive']:b.add_argument(name,type=Path)
+ b.add_argument('--expected-poses',type=int,default=46)
  r=subs.add_parser('restore')
  for name in ['archive','prepared','fine']:r.add_argument(name,type=Path)
  a=p.parse_args();(build if a.action=='build' else restore)(a)
