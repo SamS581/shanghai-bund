@@ -6,7 +6,7 @@ const fragment=`
 varying vec3 pWorld;
 uniform sampler2D photo0,photo1,photo2,depth0,depth1,depth2;
 uniform mat3 rot0,rot1,rot2; uniform vec3 tr0,tr1,tr2,src0,src1,src2,eye,tint;
-uniform vec4 k0,k1,k2; uniform float minD,maxD,baseTol,relativeTol,multi,lightingMode;
+uniform vec4 k0,k1,k2; uniform float minD,maxD,baseTol,relativeTol,multi,lightingMode,secondary;
 vec4 sampleView(sampler2D rgb,sampler2D dep,mat3 R,vec3 T,vec4 K,vec3 C){
  vec3 q=R*pWorld+T; if(q.z<minD||q.z>maxD)return vec4(0.);
  vec2 uv=vec2(K.x*q.x/q.z+K.z,1.-(K.y*q.y/q.z+K.w));
@@ -21,6 +21,14 @@ void main(){
  vec4 a=sampleView(photo0,depth0,rot0,tr0,k0,src0),b=sampleView(photo1,depth1,rot1,tr1,k1,src1),c=sampleView(photo2,depth2,rot2,tr2,k2,src2);
  // The primary view actually owns the mesh. Blending is allowed only for
  // photometrically consistent adjacent observations; otherwise retain primary.
+ if(secondary>.5){
+  // Fill only holes in the closest observation. The second visible view must
+  // provide compatible surface depth and color, or the point is distant
+  // enough for single-source architecture rather than risky close foliage.
+  if(a.a>.07||length(pWorld-eye)<6.)discard;
+  bool confirmed=b.a>.07&&c.a>.07&&length(b.rgb-c.rgb)<.23;
+  if(!confirmed&&(length(pWorld-eye)<18.||max(b.a,c.a)<.13))discard;
+ }
  if(a.a<.07){if(multi<.5)discard;if(b.a<c.a){vec4 tmp=b;b=c;c=tmp;}if(b.a<.07)discard;vec4 tmp=a;a=b;b=tmp;}
  float wb=b.a*(1.-smoothstep(.08,.23,length(a.rgb-b.rgb))),wc=c.a*(1.-smoothstep(.08,.23,length(a.rgb-c.rgb)));
  vec3 col=(a.rgb*a.a+b.rgb*wb+c.rgb*wc)/max(.001,a.a+wb+wc);
@@ -46,9 +54,10 @@ async function tex(read,name,depth=false){
 function destroy(o){if(!o)return; o.geo.dispose();for(const t of [o.photo,o.depth]){t.dispose();t.userData.bitmap?.close()}}
 export class WestPhotoSurfaces{
  constructor({scene,meta,origin,read}){Object.assign(this,{scene,meta,origin:origin.clone(),read});this.cache=new Map();this.pending=new Map();this.epoch=0;this.enabled=meta.default===true;this.mode='dusk';
- const U={eye:{value:new THREE.Vector3()},tint:{value:new THREE.Color(1,1,1)},minD:{value:meta.minDepthM??2},maxD:{value:meta.maxDepthM??150},baseTol:{value:meta.maxDepthM>1000?18:.45},relativeTol:{value:meta.maxDepthM>1000?.05:.045},multi:{value:meta.maxDepthM>1000?1:0},lightingMode:{value:0}};
+ const U={eye:{value:new THREE.Vector3()},tint:{value:new THREE.Color(1,1,1)},minD:{value:meta.minDepthM??2},maxD:{value:meta.maxDepthM??150},baseTol:{value:meta.maxDepthM>1000?18:.45},relativeTol:{value:meta.maxDepthM>1000?.05:.045},multi:{value:meta.maxDepthM>1000||meta.multiSourceFill?1:0},lightingMode:{value:0},secondary:{value:0}};
  for(let i=0;i<3;i++){U['photo'+i]={value:null};U['depth'+i]={value:null};U['rot'+i]={value:new THREE.Matrix3()};U['tr'+i]={value:new THREE.Vector3()};U['src'+i]={value:new THREE.Vector3()};U['k'+i]={value:new THREE.Vector4()}}
- this.U=U;this.placeholder=new THREE.BufferGeometry();this.material=new THREE.ShaderMaterial({uniforms:U,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false});this.mesh=new THREE.Mesh(this.placeholder,this.material);this.mesh.visible=false;this.mesh.frustumCulled=false;this.mesh.renderOrder=-4;scene.add(this.mesh);this.extraMeshes=[];if(meta.maxDepthM>1000){for(let i=0;i<2;i++){const mesh=new THREE.Mesh(this.placeholder,this.material);mesh.frustumCulled=false;mesh.visible=false;mesh.renderOrder=-3+i;scene.add(mesh);this.extraMeshes.push(mesh)}}
+ this.U=U;this.placeholder=new THREE.BufferGeometry();this.material=new THREE.ShaderMaterial({uniforms:U,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false});this.mesh=new THREE.Mesh(this.placeholder,this.material);this.mesh.visible=false;this.mesh.frustumCulled=false;this.mesh.renderOrder=-4;scene.add(this.mesh);this.extraMeshes=[];if(meta.multiSourceFill&&meta.maxDepthM<1000){this.secondaryMaterial=new THREE.ShaderMaterial({uniforms:{...U,secondary:{value:1}},vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false})}
+ if(meta.maxDepthM>1000||meta.multiSourceFill){for(let i=0;i<2;i++){const mesh=new THREE.Mesh(this.placeholder,this.secondaryMaterial??this.material);mesh.frustumCulled=false;mesh.visible=false;mesh.renderOrder=-3+i;scene.add(mesh);this.extraMeshes.push(mesh)}}
  }
  async acquire(q){if(this.cache.has(q.id))return this.cache.get(q.id);if(this.pending.has(q.id))return this.pending.get(q.id);
  const job=(async()=>{const [buf,photo,depth]=await Promise.all([(await this.read(q.meshFile)).arrayBuffer(),tex(this.read,q.colorFile),tex(this.read,q.depthFile,true)]);const d=new DataView(buf),nv=d.getUint32(0,true),ni=d.getUint32(4,true);if(nv<=0||ni<=0||8+12*nv+4*ni!==buf.byteLength)throw Error('Invalid west mesh');const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(new Float32Array(buf,8,nv*3),3));geo.setIndex(new THREE.BufferAttribute(new Uint32Array(buf,8+nv*12,ni),1));const o={geo,photo,depth};if(this.disposed){destroy(o);return null}this.cache.set(q.id,o);return o})().finally(()=>this.pending.delete(q.id));this.pending.set(q.id,job);return job;}
@@ -62,5 +71,5 @@ export class WestPhotoSurfaces{
  setMode(mode){this.mode=mode;this.U.lightingMode.value=mode==='night'?2:mode==='day'?1:0;this.mesh.visible=this.enabled&&(mode==='dusk'||!!this.meta.inferredAlternateLighting)&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
  setEnabled(v){this.enabled=!!v;this.mesh.visible=this.enabled&&(this.mode==='dusk'||!!this.meta.inferredAlternateLighting)&&!!this.active;for(const e of this.extraMeshes)e.visible=this.mesh.visible}
  stats(){return {enabled:this.enabled,visible:this.mesh.visible,resident:this.cache.size,pending:this.pending.size,active:this.active??[],triangles:this.mesh.visible?[this.mesh,...this.extraMeshes].reduce((s,m)=>s+(m.geometry.index?.count??0)/3,0):0}}
- dispose(){this.disposed=true;this.epoch++;this.scene.remove(this.mesh);for(const e of this.extraMeshes)this.scene.remove(e);this.placeholder.dispose();this.material.dispose();for(const o of this.cache.values())destroy(o);this.cache.clear()}
+ dispose(){this.disposed=true;this.epoch++;this.scene.remove(this.mesh);for(const e of this.extraMeshes)this.scene.remove(e);this.placeholder.dispose();this.material.dispose();this.secondaryMaterial?.dispose();for(const o of this.cache.values())destroy(o);this.cache.clear()}
 }

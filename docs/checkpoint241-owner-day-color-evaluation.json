@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "trainingSource": 0,
+      "validationSource": 0,
+      "validationStaticPixels": 38628,
+      "sourceSharedPixels": 23960,
+      "bothMethodsPixels": 23792,
+      "inferredDuskToDayMAE": 0.16448875615713962,
+      "actualDayProjectionMAE": 0.15647606049817372
+    },
+    {
+      "trainingSource": 1,
+      "validationSource": 1,
+      "validationStaticPixels": 38093,
+      "sourceSharedPixels": 17186,
+      "bothMethodsPixels": 16949,
+      "inferredDuskToDayMAE": 0.13141615512981647,
+      "actualDayProjectionMAE": 0.09399617537734309
+    }
+  ],
+  "limits": "Private actual color comparison using fitted poses and corresponding geometry support. Both validation photos have pose correspondences, but their colors excluded from transfer. Geometry depth used in visibility mask; not a full independent reconstruction metric."
+}
