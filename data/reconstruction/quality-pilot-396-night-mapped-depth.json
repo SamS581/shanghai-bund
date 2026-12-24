@@ -1,0 +1,194 @@
+{
+  "source": "OpenStreetMap ODbL 1.0 mapped building rings/heights; public Ernest Jourdier CC BY4.0 source photo; actual tower axes from prior public training imagery",
+  "mapBuildings": 133,
+  "mapSupportedPhotoCells": 43044,
+  "eligiblePhotoCells": 62911,
+  "segments": [
+    {
+      "x1200": [
+        0,
+        150
+      ],
+      "forwardDepthM": 934.37255859375,
+      "source": "mapped face intersections",
+      "mappedSupport": 465
+    },
+    {
+      "x1200": [
+        150,
+        200
+      ],
+      "forwardDepthM": 924.8533325195312,
+      "source": "mapped face intersections",
+      "mappedSupport": 1800
+    },
+    {
+      "x1200": [
+        200,
+        263
+      ],
+      "forwardDepthM": 944.0447387695312,
+      "source": "mapped face intersections",
+      "mappedSupport": 2495
+    },
+    {
+      "x1200": [
+        263,
+        314
+      ],
+      "forwardDepthM": 590.28271484375,
+      "source": "mapped face intersections",
+      "mappedSupport": 275
+    },
+    {
+      "x1200": [
+        314,
+        392
+      ],
+      "forwardDepthM": 773.7548828125,
+      "source": "mapped face intersections",
+      "mappedSupport": 3214
+    },
+    {
+      "x1200": [
+        392,
+        450
+      ],
+      "forwardDepthM": 769.16357421875,
+      "source": "mapped face intersections",
+      "mappedSupport": 6186
+    },
+    {
+      "x1200": [
+        450,
+        500
+      ],
+      "forwardDepthM": 785.0203857421875,
+      "source": "mapped face intersections",
+      "mappedSupport": 1959
+    },
+    {
+      "x1200": [
+        500,
+        550
+      ],
+      "forwardDepthM": 508.5554504394531,
+      "source": "mapped face intersections",
+      "mappedSupport": 821
+    },
+    {
+      "x1200": [
+        550,
+        622
+      ],
+      "forwardDepthM": 510.324951171875,
+      "source": "mapped face intersections",
+      "mappedSupport": 1255
+    },
+    {
+      "x1200": [
+        622,
+        680
+      ],
+      "forwardDepthM": 1117.309814453125,
+      "source": "mapped face intersections",
+      "mappedSupport": 3274
+    },
+    {
+      "x1200": [
+        680,
+        739
+      ],
+      "forwardDepthM": 1081.913330078125,
+      "source": "mapped face intersections",
+      "mappedSupport": 5302
+    },
+    {
+      "x1200": [
+        739,
+        775
+      ],
+      "forwardDepthM": 550.6954956054688,
+      "source": "mapped face intersections",
+      "mappedSupport": 1273
+    },
+    {
+      "x1200": [
+        775,
+        821
+      ],
+      "forwardDepthM": 1602.0882568359375,
+      "source": "mapped face intersections",
+      "mappedSupport": 5705
+    },
+    {
+      "x1200": [
+        821,
+        883
+      ],
+      "forwardDepthM": 698.4081420898438,
+      "source": "mapped face intersections",
+      "mappedSupport": 3788
+    },
+    {
+      "x1200": [
+        883,
+        936
+      ],
+      "forwardDepthM": 895.051513671875,
+      "source": "mapped face intersections",
+      "mappedSupport": 2720
+    },
+    {
+      "x1200": [
+        936,
+        990
+      ],
+      "forwardDepthM": 1050.983154296875,
+      "source": "mapped face intersections",
+      "mappedSupport": 2231
+    },
+    {
+      "x1200": [
+        990,
+        1100
+      ],
+      "forwardDepthM": 872.88671875,
+      "source": "mapped face intersections",
+      "mappedSupport": 281
+    },
+    {
+      "x1200": [
+        1100,
+        1200
+      ],
+      "forwardDepthM": 709.0010375976562,
+      "source": "inherited depth",
+      "mappedSupport": 0
+    }
+  ],
+  "towerRegions": [
+    {
+      "name": "Pearl upper structure",
+      "planeForwardDepthM": 796.9812433746872,
+      "pixels": 4508
+    },
+    {
+      "name": "Shanghai Tower upper",
+      "planeForwardDepthM": 1647.1845002159976,
+      "pixels": 3122
+    },
+    {
+      "name": "SWFC upper",
+      "planeForwardDepthM": 1757.2502955219502,
+      "pixels": 598
+    },
+    {
+      "name": "Jin Mao upper",
+      "planeForwardDepthM": 1617.3598979186,
+      "pixels": 2627
+    }
+  ],
+  "triangles": 134873,
+  "limits": "Estimated coherent depth surfaces based on mapped real footprints and approximate heights/major tower calibration. Color and alpha unchanged. Not a fully modeled backside or exact survey."
+}
