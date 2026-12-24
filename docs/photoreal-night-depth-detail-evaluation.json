@@ -1,0 +1,145 @@
+{
+  "views": [
+    {
+      "photoId": "1903298120346401",
+      "staticCoveredPixels": 21059,
+      "refinementPixels": 12284,
+      "baselineMAE": 0.16643841564655304,
+      "refinedMAE": 0.10928480327129364,
+      "baselineRefinedRegionMAE": 0.15847092866897583,
+      "refinedRegionMAE": 0.06069549173116684,
+      "refinementFraction": 0.5833135476518353,
+      "sources": [
+        "1155924392814429",
+        "1389014702573605",
+        "1344490926876075",
+        "756669994097247",
+        "1120906800254200",
+        "1548026176123716",
+        "1373530047717994"
+      ]
+    },
+    {
+      "photoId": "760936403628655",
+      "staticCoveredPixels": 22150,
+      "refinementPixels": 11475,
+      "baselineMAE": 0.16303177177906036,
+      "refinedMAE": 0.14293614029884338,
+      "baselineRefinedRegionMAE": 0.1422865092754364,
+      "refinedRegionMAE": 0.10361600667238235,
+      "refinementFraction": 0.518058690744921,
+      "sources": [
+        "2858054007730599",
+        "1899745107283180",
+        "2163448950847415",
+        "1331234101600820",
+        "1120906800254200",
+        "826295376998399",
+        "1600965651085635"
+      ]
+    },
+    {
+      "photoId": "1176563167197898",
+      "staticCoveredPixels": 27669,
+      "refinementPixels": 13240,
+      "baselineMAE": 0.16308411955833435,
+      "refinedMAE": 0.11702284216880798,
+      "baselineRefinedRegionMAE": 0.14043548703193665,
+      "refinedRegionMAE": 0.04443801939487457,
+      "refinementFraction": 0.4785138602768441,
+      "sources": [
+        "826295376998399",
+        "1600965651085635",
+        "1331234101600820",
+        "1903893560512220",
+        "2163448950847415",
+        "1899745107283180",
+        "779362301816473"
+      ]
+    },
+    {
+      "photoId": "736334006150390",
+      "staticCoveredPixels": 25656,
+      "refinementPixels": 12960,
+      "baselineMAE": 0.1572228968143463,
+      "refinedMAE": 0.10976279526948929,
+      "baselineRefinedRegionMAE": 0.13488194346427917,
+      "refinedRegionMAE": 0.04109633341431618,
+      "refinementFraction": 0.5051449953227315,
+      "sources": [
+        "1398408128656921",
+        "1548026176123716",
+        "1110417954343739",
+        "1903893560512220",
+        "779362301816473",
+        "2271198936714512",
+        "1348192946683507"
+      ]
+    },
+    {
+      "photoId": "1358733285735838",
+      "staticCoveredPixels": 28911,
+      "refinementPixels": 13738,
+      "baselineMAE": 0.1554025560617447,
+      "refinedMAE": 0.12284447252750397,
+      "baselineRefinedRegionMAE": 0.12790600955486298,
+      "refinedRegionMAE": 0.05955229327082634,
+      "refinementFraction": 0.4751824565044447,
+      "sources": [
+        "5148321878725786",
+        "2271198936714512",
+        "1349217826985637",
+        "1348192946683507",
+        "1331234101600820",
+        "1903893560512220",
+        "1398408128656921"
+      ]
+    },
+    {
+      "photoId": "2292808814496485",
+      "staticCoveredPixels": 26675,
+      "refinementPixels": 13014,
+      "baselineMAE": 0.16002818942070007,
+      "refinedMAE": 0.11454576998949051,
+      "baselineRefinedRegionMAE": 0.1380956918001175,
+      "refinedRegionMAE": 0.04507332295179367,
+      "refinementFraction": 0.48787253983130274,
+      "sources": [
+        "2010747576170890",
+        "775162508892393",
+        "1348192946683507",
+        "824273117120437",
+        "2271198936714512",
+        "1283727263443448",
+        "1460661411662192"
+      ]
+    },
+    {
+      "photoId": "675334278790816",
+      "staticCoveredPixels": 26584,
+      "refinementPixels": 12905,
+      "baselineMAE": 0.1545133888721466,
+      "refinedMAE": 0.10553210228681564,
+      "baselineRefinedRegionMAE": 0.13743846118450165,
+      "refinedRegionMAE": 0.03680199012160301,
+      "refinementFraction": 0.4854423713511887,
+      "sources": [
+        "1570234890640665",
+        "1283727263443448",
+        "4121862021477847",
+        "1460661411662192",
+        "824273117120437",
+        "775162508892393",
+        "1148059940373520"
+      ]
+    }
+  ],
+  "aggregate": {
+    "baselineMAE": 0.15996019116469792,
+    "refinedMAE": 0.11741841797317777,
+    "baselineRefinedRegionMAE": 0.1399307187114443,
+    "refinedRegionMAE": 0.055896208222423284,
+    "refinementFraction": 0.5047897802404668
+  },
+  "limits": "Rigidly aligned local training photographs; fixed shared distant geometry; two distinct photos agree in depth and color. Photographs are from narrow local sweeps, so translated viewpoint validity remains unproven and coverage outside their visible sector is unobserved."
+}
