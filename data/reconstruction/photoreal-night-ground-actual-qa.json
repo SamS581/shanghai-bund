@@ -1,0 +1,766 @@
+{
+  "results": [
+    {
+      "tag": "before",
+      "mode": "dusk",
+      "i": 18,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "dusk",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "2253304852258576",
+              "1419897386630702",
+              "1968760364501132",
+              "2046949106709782"
+            ],
+            "ready": true,
+            "triangles": 3595
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1419897386630702",
+              "2253304852258576",
+              "1481212556789424"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 0,
+            "reflectionReady": 0,
+            "reflectionFitReady": 0,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-00",
+              "tile-01",
+              "tile-02",
+              "tile-03"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-00",
+            "near-01",
+            "near-02",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 353741,
+          "pending": 0
+        },
+        "position": [
+          -52.384545603620985,
+          -2.267240746883302,
+          -359.5629750457015
+        ]
+      }
+    },
+    {
+      "tag": "before",
+      "mode": "dusk",
+      "i": 27,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "dusk",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "4524281761153611",
+              "1686856889515606",
+              "2317538629920218",
+              "1109707495462368"
+            ],
+            "ready": true,
+            "triangles": 3614
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1944946243157100",
+              "1686856889515606",
+              "4524281761153611"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 0,
+            "reflectionReady": 0,
+            "reflectionFitReady": 0,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-01",
+              "tile-02",
+              "tile-03",
+              "tile-04"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-01",
+            "near-02",
+            "near-03",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 428775,
+          "pending": 0
+        },
+        "position": [
+          -57.689166062638826,
+          -2.231596914253322,
+          -330.58482724060065
+        ]
+      }
+    },
+    {
+      "tag": "before",
+      "mode": "night",
+      "i": 15,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "night",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "owner-night-6",
+              "owner-night-4",
+              "owner-night-3",
+              "owner-night-2"
+            ],
+            "ready": true,
+            "triangles": 5338
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1182266054141887",
+              "1749432750086085",
+              "1968760364501132"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 9,
+            "reflectionReady": 1,
+            "reflectionFitReady": 1,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-00",
+              "tile-01",
+              "tile-02",
+              "tile-03"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-00",
+            "near-01",
+            "near-02",
+            "shared-far-night"
+          ],
+          "near": 3,
+          "points": 419063,
+          "pending": 0
+        },
+        "position": [
+          -52.16006537908889,
+          -2.2958739605436063,
+          -370.89314696311845
+        ]
+      }
+    },
+    {
+      "tag": "before",
+      "mode": "night",
+      "i": 70,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "night",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "owner-night-4",
+              "owner-night-6",
+              "owner-night-3",
+              "owner-night-2"
+            ],
+            "ready": true,
+            "triangles": 4223
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1182266054141887",
+              "1749432750086085",
+              "1968760364501132"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 9,
+            "reflectionReady": 1,
+            "reflectionFitReady": 1,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-05",
+              "tile-06",
+              "tile-07",
+              "tile-08"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-05",
+            "near-06",
+            "near-07",
+            "shared-far-night"
+          ],
+          "near": 3,
+          "points": 500576,
+          "pending": 0
+        },
+        "position": [
+          -43.24014005935895,
+          -2.24884879751159,
+          -178.80687484098638
+        ]
+      }
+    },
+    {
+      "tag": "before",
+      "mode": "night",
+      "i": 125,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "night",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "owner-night-4",
+              "owner-night-6",
+              "owner-night-3",
+              "owner-night-2"
+            ],
+            "ready": true,
+            "triangles": 4223
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1182266054141887",
+              "1749432750086085",
+              "1968760364501132"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 9,
+            "reflectionReady": 1,
+            "reflectionFitReady": 1,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-09",
+              "tile-10",
+              "tile-11",
+              "tile-12"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-10",
+            "near-11",
+            "near-12",
+            "shared-far-night"
+          ],
+          "near": 3,
+          "points": 776536,
+          "pending": 0
+        },
+        "position": [
+          0,
+          -2.336868689685174,
+          0
+        ]
+      }
+    },
+    {
+      "tag": "after",
+      "mode": "dusk",
+      "i": 18,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "dusk",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "2253304852258576",
+              "1419897386630702",
+              "1968760364501132",
+              "2046949106709782"
+            ],
+            "ready": true,
+            "triangles": 3595
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1481212556789424",
+              "1419897386630702",
+              "2253304852258576"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 0,
+            "reflectionReady": 0,
+            "reflectionFitReady": 0,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-00",
+              "tile-01",
+              "tile-02",
+              "tile-03"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-00",
+            "near-01",
+            "near-02",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 716156,
+          "pending": 0
+        },
+        "position": [
+          -52.384545603620985,
+          -2.267240746883302,
+          -359.5629750457015
+        ]
+      }
+    },
+    {
+      "tag": "after",
+      "mode": "dusk",
+      "i": 27,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "dusk",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "4524281761153611",
+              "1686856889515606",
+              "2317538629920218",
+              "1109707495462368"
+            ],
+            "ready": true,
+            "triangles": 3614
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1944946243157100",
+              "1686856889515606",
+              "4524281761153611"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 0,
+            "reflectionReady": 0,
+            "reflectionFitReady": 0,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-01",
+              "tile-02",
+              "tile-03",
+              "tile-04"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-01",
+            "near-02",
+            "near-03",
+            "shared-far"
+          ],
+          "near": 3,
+          "points": 553677,
+          "pending": 0
+        },
+        "position": [
+          -57.689166062638826,
+          -2.231596914253322,
+          -330.58482724060065
+        ]
+      }
+    },
+    {
+      "tag": "after",
+      "mode": "night",
+      "i": 15,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "night",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "owner-night-6",
+              "owner-night-4",
+              "owner-night-3",
+              "owner-night-2"
+            ],
+            "ready": true,
+            "triangles": 5338
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1749432750086085",
+              "1182266054141887",
+              "1968760364501132"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 9,
+            "reflectionReady": 1,
+            "reflectionFitReady": 1,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-00",
+              "tile-01",
+              "tile-02",
+              "tile-03"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-00",
+            "near-01",
+            "near-02",
+            "shared-far-night"
+          ],
+          "near": 3,
+          "points": 781478,
+          "pending": 0
+        },
+        "position": [
+          -52.16006537908889,
+          -2.2958739605436063,
+          -370.89314696311845
+        ]
+      }
+    },
+    {
+      "tag": "after",
+      "mode": "night",
+      "i": 70,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "night",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "owner-night-4",
+              "owner-night-6",
+              "owner-night-3",
+              "owner-night-2"
+            ],
+            "ready": true,
+            "triangles": 4223
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1749432750086085",
+              "1182266054141887",
+              "1968760364501132"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 9,
+            "reflectionReady": 1,
+            "reflectionFitReady": 1,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-05",
+              "tile-06",
+              "tile-07",
+              "tile-08"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-05",
+            "near-06",
+            "near-07",
+            "shared-far-night"
+          ],
+          "near": 3,
+          "points": 500576,
+          "pending": 0
+        },
+        "position": [
+          -43.24014005935895,
+          -2.24884879751159,
+          -178.80687484098638
+        ]
+      }
+    },
+    {
+      "tag": "after",
+      "mode": "night",
+      "i": 125,
+      "stats": {
+        "scene": {
+          "loaded": true,
+          "lightingMode": "night",
+          "photoDetail": {
+            "resident": 4,
+            "pending": 0,
+            "active": [
+              "owner-night-4",
+              "owner-night-6",
+              "owner-night-3",
+              "owner-night-2"
+            ],
+            "ready": true,
+            "triangles": 4223
+          },
+          "water": {
+            "resident": 3,
+            "pending": 0,
+            "ids": [
+              "1749432750086085",
+              "1182266054141887",
+              "1968760364501132"
+            ],
+            "ready": [
+              1,
+              1,
+              1
+            ],
+            "reflectionProbes": 9,
+            "reflectionReady": 1,
+            "reflectionFitReady": 1,
+            "oppositeBankMapped": true
+          },
+          "sky": true,
+          "fixtures": {
+            "lamps": 44,
+            "beamInstances": 1420,
+            "postInstances": 399,
+            "pierInstances": 48
+          },
+          "ground": {
+            "ids": [
+              "tile-09",
+              "tile-10",
+              "tile-11",
+              "tile-12"
+            ],
+            "resident": 4,
+            "pending": 0
+          }
+        },
+        "tiles": {
+          "ids": [
+            "near-10",
+            "near-11",
+            "near-12",
+            "shared-far-night"
+          ],
+          "near": 3,
+          "points": 776536,
+          "pending": 0
+        },
+        "position": [
+          0,
+          -2.336868689685174,
+          0
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "limits": "Actual GPU browser, fixed walking height route stations, dusk near tiles and local calibrated nighttime lamp lighting",
+  "nativeTile02": {
+    "baseline": {
+      "coveredColorMAE": 0.12743461710111847,
+      "staticCoverage": 0.6375795460224926,
+      "alphaIoU": 0.3926982324653386,
+      "alphaMAE": 0.07716488008836991,
+      "opaqueLeakage": 0.06067294714940262,
+      "premultMAE": 0.030739255506416846
+    },
+    "candidate": {
+      "coveredColorMAE": 0.13502223892458554,
+      "staticCoverage": 0.5859781136527811,
+      "alphaIoU": 0.37306952192816745,
+      "alphaMAE": 0.08011612311358852,
+      "opaqueLeakage": 0.05393023160286248,
+      "premultMAE": 0.0308977450035384
+    },
+    "decision": "Do not promote this tile: coverage and supported RGB degraded even though false opacity declined."
+  }
+}
