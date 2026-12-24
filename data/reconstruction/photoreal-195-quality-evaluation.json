@@ -1,0 +1,252 @@
+{
+  "checkpoint": 195,
+  "farField": {
+    "unfiltered": {
+      "coveredColorMAE": 0.09785738986517702,
+      "staticCoverage": 0.9576238622393912,
+      "alphaIoU": 0.8965040806744337,
+      "alphaMAE": 0.013238927016833,
+      "opaqueLeakage": 0.009274154286166387,
+      "premultMAE": 0.016574577262092913
+    },
+    "filtered": {
+      "coveredColorMAE": 0.09626718158168453,
+      "staticCoverage": 0.9565526436980779,
+      "alphaIoU": 0.8997170871801259,
+      "alphaMAE": 0.012651770442192043,
+      "opaqueLeakage": 0.008455502052259232,
+      "premultMAE": 0.016918025079316328
+    },
+    "filter": {
+      "input": 275000,
+      "kept": 269253,
+      "removed": 5747,
+      "removedDark": 5740,
+      "darkEdgeCovarianceShrunk": 0,
+      "trainViews": 48,
+      "limits": "Projected sigma-footprint support on training-only, support-conditioned silhouettes. Does not prove physical geometry or occlusion; candidate only."
+    },
+    "filteredPlySHA256": "b0b3dc97c88e7d9dba804f2613321c350ee10712a99366b32ce5752bd87ef691",
+    "limits": "Silhouette holes remain. Filter improves halo appearance and alpha IoU but slightly increases full premultiplied error. Candidate for integrated browser test."
+  },
+  "westField": {
+    "manifest": {
+      "source": "andreymaznyak / Mapillary CC BY-SA 4.0; training stereo only",
+      "worldOriginM": [
+        58.79286488137843,
+        2.0385003113340723,
+        226.02270036709996
+      ],
+      "size": 1536,
+      "fovDegrees": 100,
+      "trainingPanoramas": 72,
+      "holdoutPanoramas": 28,
+      "trainingViews": 72,
+      "holdoutViews": 28,
+      "seedPoints": 11597,
+      "limits": "Support-conditioned west building mask; foreground occlusions and depth are ambiguous. Holdout RGB excluded from training. Candidate distant geometry, not a complete west skyline."
+    },
+    "archives": {
+      "train": {
+        "archive": "Bund-West-Far-1536-Alpha-GPU-Training.zip",
+        "entries": 72,
+        "sha256": "a174bffb8ecb7b76021ae2e88aac02971e965a19259c6405c0ca596ed83b2b6a",
+        "bytes": 15396344
+      },
+      "holdout": {
+        "archive": "Bund-West-Far-1536-Alpha-Holdout.zip",
+        "entries": 28,
+        "sha256": "13f39153bb3a70606ec230ddf3e31645f4bfc6fc9e4f2259cf6c57278ec4ba7f",
+        "bytes": 67261204
+      }
+    }
+  },
+  "smoothSky": {
+    "source": "andreymaznyak / Mapillary CC BY-SA 4.0; original native privacy-blurred captures",
+    "fittedTrainingRays": 32931,
+    "degree": 5,
+    "fitMedianRGBResidual": 0.005622952823167382,
+    "holdouts": [
+      {
+        "photoId": "2325584874649345",
+        "skyPixels": 43929,
+        "previousMAE": 0.04927198961377144,
+        "smoothMAE": 0.049732498824596405
+      },
+      {
+        "photoId": "1128468699951242",
+        "skyPixels": 48194,
+        "previousMAE": 0.0352344810962677,
+        "smoothMAE": 0.03557916730642319
+      },
+      {
+        "photoId": "1136015399224441",
+        "skyPixels": 49606,
+        "previousMAE": 0.036422811448574066,
+        "smoothMAE": 0.036816440522670746
+      },
+      {
+        "photoId": "1130031850037058",
+        "skyPixels": 44981,
+        "previousMAE": 0.03428271785378456,
+        "smoothMAE": 0.03475816547870636
+      },
+      {
+        "photoId": "29988865140803532",
+        "skyPixels": 45937,
+        "previousMAE": 0.03566977009177208,
+        "smoothMAE": 0.03671205788850784
+      },
+      {
+        "photoId": "1187590720300691",
+        "skyPixels": 56322,
+        "previousMAE": 0.03281788155436516,
+        "smoothMAE": 0.034109726548194885
+      },
+      {
+        "photoId": "1879692499832887",
+        "skyPixels": 118988,
+        "previousMAE": 0.0372135303914547,
+        "smoothMAE": 0.036568533629179
+      },
+      {
+        "photoId": "995777266525506",
+        "skyPixels": 97019,
+        "previousMAE": 0.03381001576781273,
+        "smoothMAE": 0.03404921293258667
+      },
+      {
+        "photoId": "2397950514358001",
+        "skyPixels": 64138,
+        "previousMAE": 0.037616074085235596,
+        "smoothMAE": 0.03820342570543289
+      },
+      {
+        "photoId": "2002292327415115",
+        "skyPixels": 109690,
+        "previousMAE": 0.027636192739009857,
+        "smoothMAE": 0.026255248114466667
+      },
+      {
+        "photoId": "29582759011373519",
+        "skyPixels": 43207,
+        "previousMAE": 0.011345808394253254,
+        "smoothMAE": 0.01134351547807455
+      },
+      {
+        "photoId": "1196811086362437",
+        "skyPixels": 42284,
+        "previousMAE": 0.015032614581286907,
+        "smoothMAE": 0.015348061919212341
+      },
+      {
+        "photoId": "2094745894559860",
+        "skyPixels": 43427,
+        "previousMAE": 0.02160608023405075,
+        "smoothMAE": 0.02200186438858509
+      },
+      {
+        "photoId": "1829294134881645",
+        "skyPixels": 43693,
+        "previousMAE": 0.02095872536301613,
+        "smoothMAE": 0.021391266956925392
+      },
+      {
+        "photoId": "29651094894531704",
+        "skyPixels": 46675,
+        "previousMAE": 0.030879128724336624,
+        "smoothMAE": 0.03132513165473938
+      },
+      {
+        "photoId": "1838754930691866",
+        "skyPixels": 44583,
+        "previousMAE": 0.028899332508444786,
+        "smoothMAE": 0.029410645365715027
+      },
+      {
+        "photoId": "944697141944253",
+        "skyPixels": 46356,
+        "previousMAE": 0.020135007798671722,
+        "smoothMAE": 0.020883401855826378
+      },
+      {
+        "photoId": "1453959873564265",
+        "skyPixels": 71593,
+        "previousMAE": 0.017618967220187187,
+        "smoothMAE": 0.017016850411891937
+      },
+      {
+        "photoId": "1875548183573593",
+        "skyPixels": 42980,
+        "previousMAE": 0.02987203374505043,
+        "smoothMAE": 0.030709240585565567
+      },
+      {
+        "photoId": "1777575847706792",
+        "skyPixels": 42537,
+        "previousMAE": 0.021936509758234024,
+        "smoothMAE": 0.02266070619225502
+      },
+      {
+        "photoId": "2904491363256981",
+        "skyPixels": 40514,
+        "previousMAE": 0.044014498591423035,
+        "smoothMAE": 0.04433388635516167
+      },
+      {
+        "photoId": "1354079706773316",
+        "skyPixels": 38420,
+        "previousMAE": 0.022890450432896614,
+        "smoothMAE": 0.02323971316218376
+      },
+      {
+        "photoId": "1784066359317934",
+        "skyPixels": 44218,
+        "previousMAE": 0.027020104229450226,
+        "smoothMAE": 0.02768021449446678
+      },
+      {
+        "photoId": "1019422607875359",
+        "skyPixels": 42672,
+        "previousMAE": 0.015216226689517498,
+        "smoothMAE": 0.016276651993393898
+      },
+      {
+        "photoId": "1196814119565135",
+        "skyPixels": 46510,
+        "previousMAE": 0.01721513457596302,
+        "smoothMAE": 0.01797964982688427
+      },
+      {
+        "photoId": "1515658460441551",
+        "skyPixels": 119916,
+        "previousMAE": 0.03180791810154915,
+        "smoothMAE": 0.03190239891409874
+      },
+      {
+        "photoId": "2507512109657329",
+        "skyPixels": 118899,
+        "previousMAE": 0.03131191059947014,
+        "smoothMAE": 0.031347520649433136
+      },
+      {
+        "photoId": "29712271535075107",
+        "skyPixels": 119823,
+        "previousMAE": 0.06923999637365341,
+        "smoothMAE": 0.0695834755897522
+      }
+    ],
+    "priorMAE": 0.029891996877267957,
+    "smoothMAE": 0.03025780974089035,
+    "limits": "Smooth atmosphere fit from observed training sky; reduced high-frequency skyline leakage; horizon extrapolation clamped to 5 deg and unsupported green tint limited; below-horizon inferred. Not a day/night relight."
+  },
+  "foreground4000": {
+    "coveredColorMAE": 0.19417722169309853,
+    "staticCoverage": 0.6494920459901908,
+    "alphaIoU": 0.4362482945293477,
+    "alphaMAE": 0.04104499276727438,
+    "opaqueLeakage": 0.029505967069417237,
+    "premultMAE": 0.017496758699417116
+  },
+  "limits": "No claim of complete photorealistic environment. Training-only priors and whole-photo holdouts remain separate."
+}
