@@ -1,0 +1,221 @@
+{
+  "landmarks": [
+    {
+      "id": "177930855",
+      "name": "Jardine Matheson Building",
+      "translationM": [
+        0,
+        -3.4,
+        0
+      ],
+      "triangles": 436
+    },
+    {
+      "id": "177931019",
+      "name": "Agricultural Bank of China",
+      "translationM": [
+        0,
+        -3.4,
+        0
+      ],
+      "triangles": 386
+    },
+    {
+      "id": "177993356",
+      "name": "Industrial and Commercial Bank of China",
+      "translationM": [
+        -1.5687385299865326,
+        -3.4,
+        -0.23444883525073124
+      ],
+      "triangles": 13176
+    },
+    {
+      "id": "177995050",
+      "name": "Bank of China Building",
+      "translationM": [
+        -5.072081131111901,
+        -3.4,
+        -0.6173915631766249
+      ],
+      "triangles": 3550
+    },
+    {
+      "id": "177998982",
+      "name": "Peace Hotel South Building",
+      "translationM": [
+        -2.094541288641352,
+        -3.4,
+        0.0504918515133852
+      ],
+      "triangles": 13108
+    },
+    {
+      "id": "177998986",
+      "name": "Fairmont Peace Hotel",
+      "translationM": [
+        -2.620074386056018,
+        -3.4,
+        0.04766178772007379
+      ],
+      "triangles": 176
+    },
+    {
+      "id": "178405872",
+      "name": "Shanghai Council of Trade Unions",
+      "translationM": [
+        2.5708377601649914,
+        -3.4,
+        -0.35796475141538053
+      ],
+      "triangles": 13092
+    },
+    {
+      "id": "178405875",
+      "name": "Shanghai Foreign Exchange",
+      "translationM": [
+        3.313068299799937,
+        -3.4,
+        -0.5638232812489061
+      ],
+      "triangles": 13080
+    },
+    {
+      "id": "178407318",
+      "name": "Shanghai Customs",
+      "translationM": [
+        6.076953387283972,
+        -3.4,
+        -0.6983233296752189
+      ],
+      "triangles": 8976
+    },
+    {
+      "id": "178407325",
+      "name": "Shanghai Pudong Development Bank",
+      "translationM": [
+        2.3884807655757427,
+        -3.4,
+        -0.29903004136158984
+      ],
+      "triangles": 8730
+    },
+    {
+      "id": "178408810",
+      "name": "Bangkok Bank",
+      "translationM": [
+        -0.6021886839784045,
+        -3.4,
+        0.2737631976676198
+      ],
+      "triangles": 3706
+    },
+    {
+      "id": "178408820",
+      "name": "\u8f6e\u8239\u62db\u5546\u5c40\u5927\u697c",
+      "translationM": [
+        0.3381106316632234,
+        -3.4,
+        -0.10967535878083368
+      ],
+      "triangles": 1314
+    },
+    {
+      "id": "178408821",
+      "name": "Five on the Bund",
+      "translationM": [
+        0,
+        -3.4,
+        0
+      ],
+      "triangles": 118
+    },
+    {
+      "id": "178408827",
+      "name": "Bund6",
+      "translationM": [
+        4.212763151701404,
+        -3.4,
+        -1.907964744814933
+      ],
+      "triangles": 39728
+    },
+    {
+      "id": "1196704496",
+      "name": "China Merchants Bank",
+      "translationM": [
+        1.5637823401817599,
+        -3.4,
+        -0.2849676930042584
+      ],
+      "triangles": 13010
+    },
+    {
+      "id": "1196704497",
+      "name": "American International Assurance Building",
+      "translationM": [
+        1.5997919785485664,
+        -3.4,
+        -0.31526692363186015
+      ],
+      "triangles": 13136
+    },
+    {
+      "id": "1196704498",
+      "name": "Bund18",
+      "translationM": [
+        0.39022372751611556,
+        -3.4,
+        -0.031134176047217466
+      ],
+      "triangles": 13044
+    },
+    {
+      "id": "178408816",
+      "name": "Union Building",
+      "translationM": [
+        0,
+        -3.4,
+        0
+      ],
+      "triangles": 642
+    }
+  ],
+  "sourceLimits": "Measured static photo-derived textures contain some baked illumination; geometry from mapped footprints and architectural estimates, not full surveyed scan. Generic context is approximate.",
+  "eastMeasured": [
+    {
+      "layer": "pearlLandmark",
+      "triangles": 105600
+    },
+    {
+      "layer": "upperLandmarks",
+      "triangles": 139570
+    },
+    {
+      "layer": "eastFacadeLandmarks",
+      "triangles": 3612
+    }
+  ],
+  "rail": {
+    "measuredPiers": 6,
+    "measuredLampPositions": 42,
+    "rest": "inferred rails and repeating piers"
+  },
+  "benches": {
+    "measured": 1,
+    "others": "photo-guided estimates"
+  },
+  "vegetation": {
+    "treeSource": "Poly Haven Tree Small 02 CC0 Rico Cilliers, analogue",
+    "shrubSource": "Poly Haven Shrub 04 CC0 Rico Cilliers, analogue",
+    "treeInstances": 14,
+    "hedge": "measured border profile with repeated leaf clusters",
+    "positions": "photo guided, not survey of individual trees"
+  },
+  "crowd": {
+    "models": 4,
+    "optional": true,
+    "defaultHiddenForStaticQA": true,
+    "limits": "Synthetic static people, not real visitors; varied anonymous estimated placement"
+  }
+}
