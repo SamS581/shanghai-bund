@@ -1,0 +1,150 @@
+{
+  "rows": [
+    {
+      "id": "near-00",
+      "inputPoints": 269410,
+      "considered": 10696,
+      "removed": 6,
+      "baseKeepMask": "near-00-ghost-mask.bin",
+      "baseKeptPoints": 269404,
+      "historicDuskMask": "near-00-historic-ghost-mask.bin",
+      "historicDuskPoints": 237946,
+      "additionalRemovedHistoric": 6
+    },
+    {
+      "id": "near-01",
+      "inputPoints": 153281,
+      "considered": 84,
+      "removed": 5,
+      "baseKeepMask": "near-01-ghost-mask.bin",
+      "baseKeptPoints": 153272,
+      "historicDuskMask": "near-01-historic-ghost-mask.bin",
+      "historicDuskPoints": 136047,
+      "additionalRemovedHistoric": 5
+    },
+    {
+      "id": "near-02",
+      "inputPoints": 23812,
+      "considered": 450,
+      "removed": 1,
+      "baseKeepMask": "near-02-ghost-mask.bin",
+      "baseKeptPoints": 23808,
+      "historicDuskMask": "near-02-historic-ghost-mask.bin",
+      "historicDuskPoints": 17523,
+      "additionalRemovedHistoric": 1
+    },
+    {
+      "id": "near-03",
+      "inputPoints": 107079,
+      "considered": 479,
+      "removed": 0,
+      "baseKeepMask": "near-03-ghost-mask.bin",
+      "baseKeptPoints": 107079,
+      "historicDuskMask": "near-03-historic-ghost-mask.bin",
+      "historicDuskPoints": 98312,
+      "additionalRemovedHistoric": 0
+    },
+    {
+      "id": "near-04",
+      "inputPoints": 75347,
+      "considered": 10,
+      "removed": 1,
+      "baseKeepMask": "near-04-ghost-mask.bin",
+      "baseKeptPoints": 75346,
+      "historicDuskMask": "near-04-historic-ghost-mask.bin",
+      "historicDuskPoints": 68611,
+      "additionalRemovedHistoric": 1
+    },
+    {
+      "id": "near-05",
+      "inputPoints": 62320,
+      "considered": 47,
+      "removed": 23,
+      "baseKeepMask": "near-05-ghost-mask.bin",
+      "baseKeptPoints": 62293,
+      "historicDuskMask": "near-05-historic-ghost-mask.bin",
+      "historicDuskPoints": 57187,
+      "additionalRemovedHistoric": 23
+    },
+    {
+      "id": "near-06",
+      "inputPoints": 38037,
+      "considered": 19,
+      "removed": 0,
+      "baseKeepMask": "near-06-ghost-mask.bin",
+      "baseKeptPoints": 38037,
+      "historicDuskMask": "near-06-historic-ghost-mask.bin",
+      "historicDuskPoints": 33306,
+      "additionalRemovedHistoric": 0
+    },
+    {
+      "id": "near-07",
+      "inputPoints": 65511,
+      "considered": 0,
+      "removed": 0,
+      "baseKeepMask": "near-07-ghost-mask.bin",
+      "baseKeptPoints": 65511,
+      "historicDuskMask": "near-07-historic-ghost-mask.bin",
+      "historicDuskPoints": 61267,
+      "additionalRemovedHistoric": 0
+    },
+    {
+      "id": "near-08",
+      "inputPoints": 237730,
+      "considered": 0,
+      "removed": 0,
+      "baseKeepMask": "near-08-ghost-mask.bin",
+      "baseKeptPoints": 237730,
+      "historicDuskMask": "near-08-historic-ghost-mask.bin",
+      "historicDuskPoints": 223343,
+      "additionalRemovedHistoric": 0
+    },
+    {
+      "id": "near-09",
+      "inputPoints": 127340,
+      "considered": 61,
+      "removed": 25,
+      "baseKeepMask": "near-09-ghost-mask.bin",
+      "baseKeptPoints": 127311,
+      "historicDuskMask": "near-09-historic-ghost-mask.bin",
+      "historicDuskPoints": 102991,
+      "additionalRemovedHistoric": 25
+    },
+    {
+      "id": "near-10",
+      "inputPoints": 115491,
+      "considered": 1386,
+      "removed": 635,
+      "baseKeepMask": "near-10-ghost-mask.bin",
+      "baseKeptPoints": 113642,
+      "historicDuskMask": "near-10-historic-ghost-mask.bin",
+      "historicDuskPoints": 74882,
+      "additionalRemovedHistoric": 635
+    },
+    {
+      "id": "near-11",
+      "inputPoints": 80872,
+      "considered": 5403,
+      "removed": 2050,
+      "baseKeepMask": "near-11-ghost-mask.bin",
+      "baseKeptPoints": 72906,
+      "historicDuskMask": "near-11-historic-ghost-mask.bin",
+      "historicDuskPoints": 63364,
+      "additionalRemovedHistoric": 2050
+    },
+    {
+      "id": "near-12",
+      "inputPoints": 230214,
+      "considered": 231,
+      "removed": 176,
+      "baseKeepMask": "near-12-ghost-mask.bin",
+      "baseKeptPoints": 229983,
+      "historicDuskMask": "near-12-historic-ghost-mask.bin",
+      "historicDuskPoints": 183727,
+      "additionalRemovedHistoric": 176
+    }
+  ],
+  "totalRemoved": 2922,
+  "source": "Actual andreymaznyak Mapillary CC BY-SA 4.0 training masks only",
+  "limits": "Central walkable corridor, wider physical bounds and repeated dynamic semantic votes; no source holdouts used. Semantic visibility approximate. Actual browser holdout and walking comparison needed."
+}

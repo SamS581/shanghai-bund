@@ -1,0 +1,52 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA4.0 training-only static pixel projection; OSM ODbL 1.0 boundaries; inferred terrain slope",
+  "rows": [
+    {
+      "direction": "north",
+      "file": "endpoint-north-pavement.webp",
+      "boundsXZ": [
+        -35.0,
+        -450.0,
+        90.0,
+        -208.0
+      ],
+      "measuredTexels": 15359,
+      "candidateTexels": 381771,
+      "textureShape": [
+        625,
+        1210
+      ],
+      "trainViews": 17,
+      "fallbackMedianRGB": [
+        0.5960784554481506,
+        0.572549045085907,
+        0.5960784554481506
+      ],
+      "supportedAreaM2": 614.36
+    },
+    {
+      "direction": "south",
+      "file": "endpoint-south-pavement.webp",
+      "boundsXZ": [
+        61.0,
+        302.075,
+        179.0,
+        450.0
+      ],
+      "measuredTexels": 14111,
+      "candidateTexels": 155485,
+      "textureShape": [
+        590,
+        740
+      ],
+      "trainViews": 17,
+      "fallbackMedianRGB": [
+        0.6784313917160034,
+        0.6509804129600525,
+        0.6352941393852234
+      ],
+      "supportedAreaM2": 564.1539662162162
+    }
+  ],
+  "limits": "Color corroborated in two or more training panoramas. Ground geometry and unsupported texture remain inferred; nonwalkable scenery."
+}
