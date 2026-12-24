@@ -1,0 +1,59 @@
+{
+  "trainingViews": 7,
+  "vertices": 2327,
+  "triangles": 3612,
+  "rows": [
+    {
+      "ordinal": 0,
+      "planePixels": 6084,
+      "directDepthSupported": 1866,
+      "boundedNeighborSupported": 2637,
+      "measuredCloserExcluded": 613
+    },
+    {
+      "ordinal": 1,
+      "planePixels": 6406,
+      "directDepthSupported": 930,
+      "boundedNeighborSupported": 1670,
+      "measuredCloserExcluded": 898
+    },
+    {
+      "ordinal": 2,
+      "planePixels": 9140,
+      "directDepthSupported": 2407,
+      "boundedNeighborSupported": 3864,
+      "measuredCloserExcluded": 1292
+    },
+    {
+      "ordinal": 3,
+      "planePixels": 9295,
+      "directDepthSupported": 2685,
+      "boundedNeighborSupported": 4111,
+      "measuredCloserExcluded": 1266
+    },
+    {
+      "ordinal": 4,
+      "planePixels": 13471,
+      "directDepthSupported": 4961,
+      "boundedNeighborSupported": 6569,
+      "measuredCloserExcluded": 272
+    },
+    {
+      "ordinal": 5,
+      "planePixels": 18455,
+      "directDepthSupported": 4969,
+      "boundedNeighborSupported": 7312,
+      "measuredCloserExcluded": 2543
+    },
+    {
+      "ordinal": 6,
+      "planePixels": 25177,
+      "directDepthSupported": 6752,
+      "boundedNeighborSupported": 9811,
+      "measuredCloserExcluded": 326
+    }
+  ],
+  "totalDirect": 24570,
+  "totalBounded": 35974,
+  "limits": "Independent measured depth support, not a final texture or browser validation. Source private."
+}
