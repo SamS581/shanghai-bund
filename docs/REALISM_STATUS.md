@@ -810,3 +810,17 @@ predeclared at about -66, -83 and -98 m. Both blocks use the same local ENU
 frame and existing provider cluster. The new images are not yet a
 reconstructed surface. This is a material step toward a contiguous
 ~80 m rather than isolated 35 m experience.
+
+### Checkpoint 108 — unified 81 m ground and whole-photo evaluation
+All 20 northern-block poses registered in the same ENU coordinate frame;
+four exact shared positions agree numerically with the earlier block.
+The union is 29 photos (23 training, six whole holdouts) spanning about
+82 m. One robust shared plane fitted from 164 training ground feature
+matches has 2.7 cm median and 8.4 cm P90 residual on forty withheld
+matched features. The 5.5 cm texel atlas has 1,064.2 m² of mutually
+supported photographic pavement, including 747.0 m² with three or more
+supporting observations. On all six whole withheld photos, median RGB
+error on mutually evaluable ground pixels is lower than a single nearest
+photo projection. This does not establish independently surveyed height;
+atlas holes remain transparent. The northern dense surface reconstruction
+is still processing.

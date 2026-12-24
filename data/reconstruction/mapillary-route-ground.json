@@ -1,0 +1,173 @@
+{
+  "source": "Mapillary / andreymaznyak, CC BY-SA 4.0",
+  "planeYXZ": [
+    0.009686835122942283,
+    -0.0005830204619066444,
+    -2.0639074995612656
+  ],
+  "boundsXZ": [
+    -8.0,
+    -110.0,
+    20.05,
+    -19.965000000000003
+  ],
+  "texelM": 0.055,
+  "dimensions": [
+    510,
+    1637
+  ],
+  "initialHeightM": -2.0,
+  "fit": {
+    "points": 204,
+    "trainingPoints": 164,
+    "matchedFeatureHoldout": 40,
+    "heldoutMedianResidualM": 0.027174834765768763,
+    "heldoutP90ResidualM": 0.0838122482411272,
+    "pairs": [
+      {
+        "pair": [
+          "2295010288081784",
+          "1697557095096989"
+        ],
+        "accepted": 47
+      },
+      {
+        "pair": [
+          "2295010288081784",
+          "1864484418230663"
+        ],
+        "accepted": 30
+      },
+      {
+        "pair": [
+          "1697557095096989",
+          "1864484418230663"
+        ],
+        "accepted": 58
+      },
+      {
+        "pair": [
+          "1697557095096989",
+          "1722904476022279"
+        ],
+        "accepted": 11
+      },
+      {
+        "pair": [
+          "1864484418230663",
+          "1722904476022279"
+        ],
+        "accepted": 15
+      },
+      {
+        "pair": [
+          "1722904476022279",
+          "1465867939032468"
+        ],
+        "accepted": 11
+      },
+      {
+        "pair": [
+          "3338907653165090",
+          "1884260326083547"
+        ],
+        "accepted": 2
+      },
+      {
+        "pair": [
+          "3338907653165090",
+          "4139087819565093"
+        ],
+        "accepted": 2
+      },
+      {
+        "pair": [
+          "1884260326083547",
+          "4139087819565093"
+        ],
+        "accepted": 6
+      },
+      {
+        "pair": [
+          "1461039222782797",
+          "2204035123517240"
+        ],
+        "accepted": 5
+      },
+      {
+        "pair": [
+          "1827895378428657",
+          "1472970005045349"
+        ],
+        "accepted": 4
+      },
+      {
+        "pair": [
+          "1472970005045349",
+          "3110255709313004"
+        ],
+        "accepted": 4
+      },
+      {
+        "pair": [
+          "1686856889515606",
+          "4524281761153611"
+        ],
+        "accepted": 9
+      }
+    ]
+  },
+  "observedAreaM2": 1064.1677750000001,
+  "threeSourceAreaM2": 747.044925,
+  "heldoutGroundAppearance": [
+    {
+      "id": "1453959873564265",
+      "groundEvalPixels": 690830,
+      "candidateSupportedPixels": 645843,
+      "commonPixels": 614325,
+      "candidateMedianAbsRGB": 0.03006535954773426,
+      "nearestPlaneMedianAbsRGB": 0.033986929804086685
+    },
+    {
+      "id": "1875548183573593",
+      "groundEvalPixels": 643035,
+      "candidateSupportedPixels": 581043,
+      "commonPixels": 512586,
+      "candidateMedianAbsRGB": 0.07581699639558792,
+      "nearestPlaneMedianAbsRGB": 0.0797385647892952
+    },
+    {
+      "id": "1777575847706792",
+      "groundEvalPixels": 601065,
+      "candidateSupportedPixels": 485288,
+      "commonPixels": 387469,
+      "candidateMedianAbsRGB": 0.054901961237192154,
+      "nearestPlaneMedianAbsRGB": 0.05751634016633034
+    },
+    {
+      "id": "2904491363256981",
+      "groundEvalPixels": 485394,
+      "candidateSupportedPixels": 248960,
+      "commonPixels": 198690,
+      "candidateMedianAbsRGB": 0.125490203499794,
+      "nearestPlaneMedianAbsRGB": 0.1281045824289322
+    },
+    {
+      "id": "1354079706773316",
+      "groundEvalPixels": 525624,
+      "candidateSupportedPixels": 350469,
+      "commonPixels": 171539,
+      "candidateMedianAbsRGB": 0.04444444179534912,
+      "nearestPlaneMedianAbsRGB": 0.062745101749897
+    },
+    {
+      "id": "1784066359317934",
+      "groundEvalPixels": 561770,
+      "candidateSupportedPixels": 430711,
+      "commonPixels": 272796,
+      "candidateMedianAbsRGB": 0.0470588244497776,
+      "nearestPlaneMedianAbsRGB": 0.06666667014360428
+    }
+  ],
+  "limits": "Common plane is fitted from matching ground features; absolute height not surveyed. Texture requires agreement in at least two training views, holes remain transparent. Appearance scores at whole withheld cameras; shared provider pose prior."
+}
