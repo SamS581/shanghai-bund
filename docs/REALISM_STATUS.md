@@ -1068,3 +1068,14 @@ prior plane transitions rather than replacing the existing ground.
 4,238.8 m² directly observed union; 361.7 m² new overlap support.
 The display-only completion is separate and unsupported holes remain
 explicitly unobserved. Geometry and static source packing follow.
+
+### Checkpoint 129 — 127 m shared field trained and independently checked
+245,116 Gaussians, 2,024 optimizer steps at 448 pixels, 7-minute training
+cap, 1,518.4 MiB peak allocated. Nine whole-photo holdouts (36 crops):
+supported MAE 0.1387 to 0.1077; all-static MAE 0.1789 to 0.1584;
+all-static coverage 45.5% to 55.2%. The three newly added southern
+holdouts improve supported MAE 0.1800 to 0.0999 (44.5% reduction),
+all-static MAE 0.2039 to 0.1513, and coverage 35.7% to 56.2%.
+Previous six holdouts also improve rather than regress in aggregate.
+Nearby incomplete foliage, silhouette halos, and omitted moving people
+remain; separate skyline optimization improves the far east sector.
