@@ -1,0 +1,3 @@
+# Checkpoint 235 — integrated measured evaluation
+
+Actual browser GPU validation completed 40 renders with zero browser or network errors, including seven completely withheld panoramas in each direction, six translated walking-height views, and six day/night renders. Static-pixel RGB MAE west 0.19227→0.15498 (19.4% lower); east 0.13397→0.09972 (25.6% lower). West sky MAE approximately unchanged. East average sky MAE slightly improved, but one southern camera revealed 42,442 changed sky pixels above 0.05 RGB, with obvious sky-colored mesh halos. Do not promote east variant globally until these are removed. West lower road remains incomplete. Keep previous playable release intact. Candidate improves architectural detail but is not lifelike.
