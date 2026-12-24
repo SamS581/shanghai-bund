@@ -6,13 +6,27 @@ import {assetUrl} from './assets.js';
 export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
  const viewport=renderer.getDrawingBufferSize(new THREE.Vector2());
  const trainingSize=meta.trainingResolution*meta.trainingResolutionScale;
- const chunks=await Promise.all(spec.parts.map(async p=>{
-  const r=await fetch(assetUrl((meta.assetPrefix??'mapillaryGaussian360/')+p));if(!r.ok)throw Error('Missing Gaussian chunk '+p);return r.arrayBuffer();
- }));
- const buf=await new Response(new Blob(chunks).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
- const count=new DataView(buf).getUint32(0,true),data=new Float32Array(buf,4);
- const stride=meta.strideFloats??25;
- if(![25,26].includes(stride)||data.length!==count*stride||count!==spec.count)throw Error('Invalid shared Gaussian model');
+ const unpack=async(m,sp)=>{
+  const chunks=await Promise.all(sp.parts.map(async p=>{const r=await fetch(assetUrl((m.assetPrefix??'mapillaryGaussian360/')+p));if(!r.ok)throw Error('Missing Gaussian chunk '+p);return r.arrayBuffer()}));
+  const buf=await new Response(new Blob(chunks).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  const count=new DataView(buf).getUint32(0,true),data=new Float32Array(buf,4),stride=m.strideFloats??25;
+  if(![25,26].includes(stride)||data.length!==count*stride||count!==sp.count)throw Error('Invalid shared Gaussian model');return {count,data,stride};
+ };
+ let packedModel;
+ if(spec.base&&spec.tile){
+  // Stream the new independently trained tile, not a second full global field.
+  const baseMeta=spec.base,tileMeta=spec.tile;
+  const [base,tile,indexResponse]=await Promise.all([unpack(baseMeta,baseMeta.model),unpack(tileMeta,tileMeta.model),fetch(assetUrl(meta.assetPrefix+spec.mergeIndex))]);
+  if(!indexResponse.ok)throw Error('Missing merge index');
+  const ix=new Uint32Array(await new Response(indexResponse.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+  const count=base.count+tile.count-ix.length,stride=26;const data=new Float32Array(count*stride),seen=new Uint8Array(base.count);
+  if(count!==spec.count||ix.length>tile.count)throw Error('Invalid tile merge count');
+  for(let i=0;i<base.count;i++){data.set(base.data.subarray(i*base.stride,i*base.stride+25),i*stride);data[i*stride+25]=base.stride===26?base.data[i*base.stride+25]:1;}
+  const scale=trainingSize/(tileMeta.trainingResolution*tileMeta.trainingResolutionScale);
+  for(let i=0;i<tile.count;i++){const dst=i<ix.length?ix[i]:base.count+i-ix.length;if(dst>=count||(i<ix.length&&(dst>=base.count||seen[dst])))throw Error('Invalid duplicated merge index');if(i<ix.length)seen[dst]=1;data.set(tile.data.subarray(i*tile.stride,i*tile.stride+25),dst*stride);data[dst*stride+25]=scale*(tile.stride===26?tile.data[i*tile.stride+25]:1);}
+  packedModel={count,data,stride};
+ }else packedModel=await unpack(meta,spec);
+ const {count,data,stride}=packedModel;
  const scene=new THREE.Scene(),g=new THREE.InstancedBufferGeometry();
  g.setAttribute('position',new THREE.Float32BufferAttribute([-1,-1,0,1,-1,0,1,1,0,-1,1,0],3));g.setIndex([0,1,2,0,2,3]);g.instanceCount=count;
  // Immutable float texture plus one sorted instance index per Gaussian.

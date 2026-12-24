@@ -1,0 +1,179 @@
+{
+  "rows": [
+    {
+      "id": "1019422607875359-west",
+      "photoId": "1019422607875359",
+      "z": -116.80300903320312,
+      "variant": "prior",
+      "count": 465116,
+      "visible": 59060,
+      "file": "test-results/mapillary-north-tile/1019422607875359-west-prior.png"
+    },
+    {
+      "id": "1019422607875359-west",
+      "photoId": "1019422607875359",
+      "z": -116.80300903320312,
+      "variant": "merged",
+      "count": 560116,
+      "visible": 103849,
+      "file": "test-results/mapillary-north-tile/1019422607875359-west-merged.png"
+    },
+    {
+      "id": "1196814119565135-west",
+      "photoId": "1196814119565135",
+      "z": -139.3692626953125,
+      "variant": "prior",
+      "count": 465116,
+      "visible": 33491,
+      "file": "test-results/mapillary-north-tile/1196814119565135-west-prior.png"
+    },
+    {
+      "id": "1196814119565135-west",
+      "photoId": "1196814119565135",
+      "z": -139.3692626953125,
+      "variant": "merged",
+      "count": 560116,
+      "visible": 85017,
+      "file": "test-results/mapillary-north-tile/1196814119565135-west-merged.png"
+    },
+    {
+      "id": "1515658460441551-west",
+      "photoId": "1515658460441551",
+      "z": -159.66845703125,
+      "variant": "prior",
+      "count": 465116,
+      "visible": 16570,
+      "file": "test-results/mapillary-north-tile/1515658460441551-west-prior.png"
+    },
+    {
+      "id": "1515658460441551-west",
+      "photoId": "1515658460441551",
+      "z": -159.66845703125,
+      "variant": "merged",
+      "count": 560116,
+      "visible": 72016,
+      "file": "test-results/mapillary-north-tile/1515658460441551-west-merged.png"
+    },
+    {
+      "id": "1354079706773316-west",
+      "photoId": "1354079706773316",
+      "z": -82.52379608154297,
+      "variant": "prior",
+      "count": 465116,
+      "visible": 98474,
+      "file": "test-results/mapillary-north-tile/1354079706773316-west-prior.png"
+    },
+    {
+      "id": "1354079706773316-west",
+      "photoId": "1354079706773316",
+      "z": -82.52379608154297,
+      "variant": "merged",
+      "count": 560116,
+      "visible": 134139,
+      "file": "test-results/mapillary-north-tile/1354079706773316-west-merged.png"
+    },
+    {
+      "id": "1784066359317934-west",
+      "photoId": "1784066359317934",
+      "z": -98.22023010253906,
+      "variant": "prior",
+      "count": 465116,
+      "visible": 73951,
+      "file": "test-results/mapillary-north-tile/1784066359317934-west-prior.png"
+    },
+    {
+      "id": "1784066359317934-west",
+      "photoId": "1784066359317934",
+      "z": -98.22023010253906,
+      "variant": "merged",
+      "count": 560116,
+      "visible": 115690,
+      "file": "test-results/mapillary-north-tile/1784066359317934-west-merged.png"
+    },
+    {
+      "id": "1879692499832887-west",
+      "photoId": "1879692499832887",
+      "z": 178.7333221435547,
+      "variant": "prior",
+      "count": 465116,
+      "visible": 56228,
+      "file": "test-results/mapillary-north-tile/1879692499832887-west-prior.png"
+    },
+    {
+      "id": "1879692499832887-west",
+      "photoId": "1879692499832887",
+      "z": 178.7333221435547,
+      "variant": "merged",
+      "count": 560116,
+      "visible": 56228,
+      "file": "test-results/mapillary-north-tile/1879692499832887-west-merged.png"
+    },
+    {
+      "id": "995777266525506-west",
+      "photoId": "995777266525506",
+      "z": 163.877685546875,
+      "variant": "prior",
+      "count": 465116,
+      "visible": 63410,
+      "file": "test-results/mapillary-north-tile/995777266525506-west-prior.png"
+    },
+    {
+      "id": "995777266525506-west",
+      "photoId": "995777266525506",
+      "z": 163.877685546875,
+      "variant": "merged",
+      "count": 560116,
+      "visible": 63410,
+      "file": "test-results/mapillary-north-tile/995777266525506-west-merged.png"
+    }
+  ],
+  "errs": [],
+  "limits": "Actual browser render of merged delta and earlier full global field at whole heldouts.",
+  "metrics": [
+    {
+      "id": "1019422607875359-west",
+      "priorStaticMAE": 0.1698700338602066,
+      "mergedStaticMAE": 0.11952603608369827,
+      "priorSupportedMAE": 0.14226935803890228,
+      "mergedSupportedMAE": 0.07919949293136597
+    },
+    {
+      "id": "1196814119565135-west",
+      "priorStaticMAE": 0.20769710838794708,
+      "mergedStaticMAE": 0.15224988758563995,
+      "priorSupportedMAE": 0.1587357074022293,
+      "mergedSupportedMAE": 0.07522067427635193
+    },
+    {
+      "id": "1354079706773316-west",
+      "priorStaticMAE": 0.1057489737868309,
+      "mergedStaticMAE": 0.10682284832000732,
+      "priorSupportedMAE": 0.0918685644865036,
+      "mergedSupportedMAE": 0.09247970581054688
+    },
+    {
+      "id": "1515658460441551-west",
+      "priorStaticMAE": 0.30687403678894043,
+      "mergedStaticMAE": 0.17756599187850952,
+      "priorSupportedMAE": 0.2948487401008606,
+      "mergedSupportedMAE": 0.11136065423488617
+    },
+    {
+      "id": "1784066359317934-west",
+      "priorStaticMAE": 0.10686890780925751,
+      "mergedStaticMAE": 0.1079762727022171,
+      "priorSupportedMAE": 0.07571882754564285,
+      "mergedSupportedMAE": 0.07464691996574402
+    },
+    {
+      "id": "1879692499832887-west",
+      "priorToMergedMAE": 0.0,
+      "maxByteDifference": 0
+    },
+    {
+      "id": "995777266525506-west",
+      "priorToMergedMAE": 0.0,
+      "maxByteDifference": 0
+    }
+  ]
+}
