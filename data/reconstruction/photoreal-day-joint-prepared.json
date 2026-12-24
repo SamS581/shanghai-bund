@@ -1,0 +1,59 @@
+{
+  "trainingImages": 15,
+  "ownerTrainingImages": 4,
+  "localTrainingImages": 11,
+  "maskPixels": 1111048,
+  "limits": "Actual predeclared training photographs only. Local expected-depth support masks restrict optimization to established skyline, no sky/water. Private source images and camera details remain in Library.",
+  "nearGapResults": {
+    "02": {
+      "previous": {
+        "coveredColorMAE": 0.12743461710111847,
+        "staticCoverage": 0.6375795460224926,
+        "alphaIoU": 0.3926982324653386,
+        "alphaMAE": 0.07716488008836991,
+        "opaqueLeakage": 0.06067294714940262,
+        "premultMAE": 0.030739255506416846
+      },
+      "gap": {
+        "coveredColorMAE": 0.12543791930737166,
+        "staticCoverage": 0.650680218743986,
+        "alphaIoU": 0.3974499685364301,
+        "alphaMAE": 0.07690324231275711,
+        "opaqueLeakage": 0.061838097368559705,
+        "premultMAE": 0.030743393978778403
+      },
+      "geometry": {
+        "tile": "near-02",
+        "previousCore": 23886,
+        "newTrainSupportGapPoints": 17760,
+        "totalCore": 41646,
+        "limits": "Original trained field retained; only geometry-supported native gap points added with opacity taper. Independent holdout evaluation required."
+      }
+    },
+    "04": {
+      "previous": {
+        "coveredColorMAE": 0.15788511101688657,
+        "staticCoverage": 0.7492990407780523,
+        "alphaIoU": 0.4761022277190049,
+        "alphaMAE": 0.050803012560520854,
+        "opaqueLeakage": 0.04077284444522645,
+        "premultMAE": 0.026990027353167533
+      },
+      "gap": {
+        "coveredColorMAE": 0.15781873656170708,
+        "staticCoverage": 0.7523204584463413,
+        "alphaIoU": 0.47564530511291553,
+        "alphaMAE": 0.051218127778598244,
+        "opaqueLeakage": 0.04142917628799166,
+        "premultMAE": 0.027278393487046873
+      },
+      "geometry": {
+        "tile": "near-04",
+        "previousCore": 75347,
+        "newTrainSupportGapPoints": 11053,
+        "totalCore": 86400,
+        "limits": "Original trained field retained; only geometry-supported native gap points added with opacity taper. Independent holdout evaluation required."
+      }
+    }
+  }
+}

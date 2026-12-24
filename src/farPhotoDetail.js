@@ -31,7 +31,7 @@ const fragment=`
   vec4 a=source(color0,depth0,rot0,tr0,k0,src0),b=source(color1,depth1,rot1,tr1,k1,src1),c=source(color2,depth2,rot2,tr2,k2,src2),d=source(color3,depth3,rot3,tr3,k3,src3);
   float ab=agree(a,b),ac=agree(a,c),ad=agree(a,d),bc=agree(b,c),bd=agree(b,d),cd=agree(c,d);
   float den=2.*(ab+ac+ad+bc+bd+cd);
-  if(den<.10)discard;
+  if(den<.19)discard;
   vec3 rgb=((a.rgb+b.rgb)*ab+(a.rgb+c.rgb)*ac+(a.rgb+d.rgb)*ad+(b.rgb+c.rgb)*bc+(b.rgb+d.rgb)*bd+(c.rgb+d.rgb)*cd)/max(den,1.e-5);
   float strength=smoothstep(.10,.55,den);
   gl_FragColor=vec4(rgb,strength*.92);
@@ -48,8 +48,8 @@ export class FarPhotoDetail{
   const uniforms={eyeLocal:{value:new THREE.Vector3()}};
   for(let i=0;i<4;i++){uniforms['color'+i]={value:null};uniforms['depth'+i]={value:null};uniforms['rot'+i]={value:new THREE.Matrix3()};uniforms['tr'+i]={value:new THREE.Vector3()};uniforms['src'+i]={value:new THREE.Vector3()};uniforms['k'+i]={value:new THREE.Vector4()}}
   this.uniforms=uniforms;
-  this.material=new THREE.ShaderMaterial({uniforms,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,transparent:true,depthTest:true,depthWrite:false,toneMapped:false});
-  this.placeholder=new THREE.BufferGeometry();this.mesh=new THREE.Mesh(this.placeholder,this.material);this.mesh.visible=false;this.mesh.frustumCulled=false;scene.add(this.mesh);
+  this.material=new THREE.ShaderMaterial({uniforms,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,transparent:true,depthTest:true,depthWrite:false,toneMapped:false,stencilWrite:true,stencilRef:1,stencilFunc:THREE.NotEqualStencilFunc,stencilFail:THREE.KeepStencilOp,stencilZFail:THREE.KeepStencilOp,stencilZPass:THREE.ReplaceStencilOp});
+  this.placeholder=new THREE.BufferGeometry();this.meshes=Array.from({length:4},(_,i)=>{const mesh=new THREE.Mesh(this.placeholder,this.material);mesh.visible=false;mesh.frustumCulled=false;mesh.renderOrder=i;scene.add(mesh);return mesh});this.mesh=this.meshes[0];this.multiSource=this.meta.multiSourceFill===true;
  }
  async acquire(q){
   if(this.cache.has(q.id))return this.cache.get(q.id);
@@ -66,7 +66,7 @@ export class FarPhotoDetail{
   const eye=camera.position.clone().add(this.origin),direction=camera.getWorldDirection(new THREE.Vector3());
   const distance=q=>eye.distanceTo(new THREE.Vector3(...q.cameraWorldM));
   if(this.meta.maxSourceDistanceM&&Math.min(...this.meta.sources.map(distance))>this.meta.maxSourceDistanceM){
-   this.mesh.visible=false;this.signature=null;this.epoch++;return;
+   for(const mesh of this.meshes)mesh.visible=false;this.signature=null;this.epoch++;return;
   }
   const score=q=>this.meta.directionSensitive?distance(q)*.1+15*(1-direction.dot(new THREE.Vector3(...q.rotationWorldToCamera[2]))):distance(q);
   const selected=this.meta.sources.slice().sort((a,b)=>score(a)-score(b)).slice(0,4);
@@ -75,7 +75,7 @@ export class FarPhotoDetail{
    const loaded=await Promise.all(selected.map(q=>this.acquire(q)));if(this.disposed||epoch!==this.epoch||loaded.some(v=>!v))return;
    const sceneDelta=this.origin.clone().sub(new THREE.Vector3(...this.meta.worldOriginM));
    if(this.placeholder){this.placeholder.dispose();this.placeholder=null;}
-   this.mesh.geometry=loaded[0].geo;this.mesh.position.copy(sceneDelta).multiplyScalar(-1);this.mesh.visible=true;
+   for(let i=0;i<this.meshes.length;i++){const mesh=this.meshes[i];mesh.geometry=loaded[i].geo;mesh.position.copy(sceneDelta).multiplyScalar(-1);mesh.visible=i===0||this.multiSource;}
    for(let i=0;i<4;i++){
     const q=selected[i],o=loaded[i],r=q.rotationWorldToCamera;
     this.uniforms['color'+i].value=o.photo;this.uniforms['depth'+i].value=o.depth;this.uniforms['rot'+i].value.set(...r[0],...r[1],...r[2]);
@@ -85,6 +85,7 @@ export class FarPhotoDetail{
    const wanted=new Set(selected.map(q=>q.id));for(const [id,o] of this.cache)if(!wanted.has(id)){destroy(o);this.cache.delete(id)}this.active=selected.map(v=>v.id);
   }catch(e){if(epoch===this.epoch)this.signature=null;throw e}
  }
- stats(){return {resident:this.cache.size,pending:this.pending.size,active:this.active??[],ready:this.mesh.visible,triangles:this.mesh.visible?this.mesh.geometry.index.count/3:0}}
- dispose(){this.disposed=true;this.epoch++;this.scene.remove(this.mesh);this.placeholder?.dispose();for(const o of this.cache.values())destroy(o);this.cache.clear();this.material.dispose();}
+ stats(){return {resident:this.cache.size,pending:this.pending.size,active:this.active??[],ready:this.mesh.visible,triangles:this.meshes.filter(m=>m.visible).reduce((n,m)=>n+m.geometry.index.count/3,0),multiSource:this.multiSource}}
+ setMultiSource(v){this.multiSource=!!v;for(let i=1;i<this.meshes.length;i++)this.meshes[i].visible=this.mesh.visible&&this.multiSource;}
+ dispose(){this.disposed=true;this.epoch++;for(const m of this.meshes)this.scene.remove(m);this.placeholder?.dispose();for(const o of this.cache.values())destroy(o);this.cache.clear();this.material.dispose();}
 }

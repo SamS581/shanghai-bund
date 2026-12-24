@@ -11,7 +11,7 @@ import {createRouteFixtures,centerX,groundY,edgeX,routeZ} from './routeFixtures.
 import groundRoute from '../data/reconstruction/mapillary-route-490.json';
 import pilot from '../data/reconstruction/mapillary-highres-pilot-manifest.json';
 const el=id=>document.getElementById(id), status=el('status');
-const renderer=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true});
+const renderer=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true,stencil:true});
 renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.LinearSRGBColorSpace;renderer.toneMapping=THREE.NoToneMapping;
 renderer.setClearColor(new THREE.Color(.42,.44,.47),1);document.body.prepend(renderer.domElement);
 const scene=new THREE.Scene(),detailScene=new THREE.Scene();
@@ -161,7 +161,7 @@ el('lightingMode').onchange=()=>setSceneLighting(el('lightingMode').value).catch
 el('farDetail').onchange=()=>{detailEnabled=el('farDetail').checked};
 el('crowd').onchange=()=>{crowdLayer?.setEnabled(el('crowd').checked);crowdLayer?.update(camera,0)};
 el('coherentGround').onchange=()=>groundStream?.setCoherent(el('coherentGround').checked,camera.position.z+origin.z).catch(e=>{status.textContent=e.message});
-function drawScene(){crowdLayer?.update(camera,0);renderer.render(scene,camera);if(detailEnabled&&detailLayer?.stats().ready){renderer.autoClear=false;renderer.render(detailScene,camera);renderer.autoClear=true}}
+function drawScene(){crowdLayer?.update(camera,0);renderer.render(scene,camera);if(detailEnabled&&detailLayer?.stats().ready){renderer.autoClear=false;renderer.clearStencil();renderer.render(detailScene,camera);renderer.autoClear=true}}
 let last=performance.now();
 function tick(){const now=performance.now(),dt=Math.min(.05,(now-last)/1000);last=now;
  if((model||stream)&&keys.size){let dir=new THREE.Vector3(0,0,-1).applyQuaternion(camera.quaternion);dir.y=0;dir.normalize();const right=new THREE.Vector3(-dir.z,0,dir.x);
@@ -177,4 +177,4 @@ window.bundQuality={pose:(name,offset)=>pose(pilot.views.find(v=>v.name===name),
  setDiagnostic:()=>{renderer.setAnimationLoop(null);square=true;resize();renderer.domElement.style.width='512px';renderer.domElement.style.height='512px';el('panel').classList.add('hidden');el('credits').style.display='none'},
  atlasReady:()=>!!groundStream&&groundStream.stats().resident>0, atlasVisible:(v)=>groundStream?.setVisible(v), groundStats:()=>groundStream?.stats(), ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
  poseCalibrated:(v,fov)=>{pose(v);camera.fov=fov;camera.updateProjectionMatrix();return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},station:(i)=>setStation(i), routePath:()=>path.map(p=>p.toArray()),routeDistances:()=>routeDistances.slice(),tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta&&sceneLoadComplete,lightingMode,photoDetail:detailLayer?.stats(),water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats(),crowd:crowdLayer?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},
- sorted:()=>!spark.sorting&&!spark.sortDirty, setLighting:mode=>setSceneLighting(mode),setCrowd:v=>{crowdLayer?.setEnabled(v);el('crowd').checked=v;crowdLayer?.update(camera,0)},advanceCrowd:dt=>crowdLayer?.update(camera,dt),setCoherentGround:async v=>{await groundStream?.setCoherent(v,camera.position.z+origin.z);el('coherentGround').checked=v},setPhotoDetail:(v)=>{detailEnabled=!!detailLayer&&!!v;el('farDetail').checked=detailEnabled},render:()=>{skyLayer?.update(camera);drawScene()}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};
+ sorted:()=>!spark.sorting&&!spark.sortDirty, setLighting:mode=>setSceneLighting(mode),setMultiPhotoFill:v=>detailLayer?.setMultiSource(v),setCrowd:v=>{crowdLayer?.setEnabled(v);el('crowd').checked=v;crowdLayer?.update(camera,0)},advanceCrowd:dt=>crowdLayer?.update(camera,dt),setCoherentGround:async v=>{await groundStream?.setCoherent(v,camera.position.z+origin.z);el('coherentGround').checked=v},setPhotoDetail:(v)=>{detailEnabled=!!detailLayer&&!!v;el('farDetail').checked=detailEnabled},render:()=>{skyLayer?.update(camera);drawScene()}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};
