@@ -29,6 +29,22 @@ const fragment=`
  float agree(vec4 a,vec4 b){vec3 d=abs(a.rgb-b.rgb);return min(a.a,b.a)*(1.-smoothstep(.05,.18,max(d.r,max(d.g,d.b))));}
  uniform vec4 pearlClip; uniform vec2 pearlRadius; uniform float pearlClipEnabled;
 uniform float pearlPrecise,pearlOriginY;
+uniform float upperClipEnabled;
+uniform vec4 upperAxis[3];
+uniform vec3 upperRadius[3];
+bool upperDiscard(vec3 point,vec3 cameraPos){
+ if(upperClipEnabled<.5)return false;
+ for(int j=0;j<3;j++){
+  vec4 A=upperAxis[j];vec3 R=upperRadius[j];
+  if(point.y<A.z-2.||point.y>A.w+45.||distance(point.xz,A.xy)>R.z)continue;
+  vec2 ray=point.xz-cameraPos.xz;float t=dot(A.xy-cameraPos.xz,ray)/max(.01,dot(ray,ray));
+  if(t<.82||t>1.20)continue;float y=mix(cameraPos.y,point.y,t);
+  if(y<A.z||y>A.w+2.)continue;float rr=mix(R.x,R.y,clamp((y-A.z)/max(1.,A.w-A.z),0.,1.));
+  if(distance(cameraPos.xz+t*ray,A.xy)<rr+5.)return true;
+ }
+ return false;
+}
+
 float sphereRadius(float y,float center,float r){float d=(y-center)/r;return abs(d)<1.?r*sqrt(max(0.,1.-d*d)):0.;}
 bool pearlDiscard(vec3 point,vec3 cameraPos){
  if(pearlClipEnabled<.5||point.y<pearlClip.z)return false;
@@ -52,6 +68,7 @@ bool pearlDiscard(vec3 point,vec3 cameraPos){
 
 void main(){
  if(pearlDiscard(worldLocal,eyeLocal))discard;
+ if(upperDiscard(worldLocal,eyeLocal))discard;
   vec4 a=source(color0,depth0,rot0,tr0,k0,src0),b=source(color1,depth1,rot1,tr1,k1,src1),c=source(color2,depth2,rot2,tr2,k2,src2),d=source(color3,depth3,rot3,tr3,k3,src3);
   float ab=agree(a,b),ac=agree(a,c),ad=agree(a,d),bc=agree(b,c),bd=agree(b,d),cd=agree(c,d);
   float den=2.*(ab+ac+ad+bc+bd+cd);
@@ -78,7 +95,7 @@ function destroy(o){if(!o)return;o.geo.dispose();o.photo.dispose();o.depth.dispo
 export class FarPhotoDetail{
  constructor({scene,meta,origin,read}){
   this.scene=scene;this.meta=meta;this.origin=origin.clone();this.read=read;this.cache=new Map;this.pending=new Map;this.epoch=0;
-  const uniforms={pearlClip:{value:new THREE.Vector4()},pearlRadius:{value:new THREE.Vector2()},pearlClipEnabled:{value:0},pearlPrecise:{value:0},pearlOriginY:{value:0},eyeLocal:{value:new THREE.Vector3()},singleViewMaxDistance:{value:this.meta.singleViewDistanceM??0}};
+  const uniforms={pearlClip:{value:new THREE.Vector4()},pearlRadius:{value:new THREE.Vector2()},pearlClipEnabled:{value:0},pearlPrecise:{value:0},pearlOriginY:{value:0},upperClipEnabled:{value:0},upperAxis:{value:Array.from({length:3},()=>new THREE.Vector4())},upperRadius:{value:Array.from({length:3},()=>new THREE.Vector3())},eyeLocal:{value:new THREE.Vector3()},singleViewMaxDistance:{value:this.meta.singleViewDistanceM??0}};
   for(let i=0;i<4;i++){uniforms['color'+i]={value:null};uniforms['depth'+i]={value:null};uniforms['rot'+i]={value:new THREE.Matrix3()};uniforms['tr'+i]={value:new THREE.Vector3()};uniforms['src'+i]={value:new THREE.Vector3()};uniforms['k'+i]={value:new THREE.Vector4()}}
   this.uniforms=uniforms;
   this.material=new THREE.ShaderMaterial({uniforms,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,transparent:true,depthTest:true,depthWrite:false,toneMapped:false,stencilWrite:true,stencilRef:1,stencilFunc:THREE.NotEqualStencilFunc,stencilFail:THREE.KeepStencilOp,stencilZFail:THREE.KeepStencilOp,stencilZPass:THREE.ReplaceStencilOp});
@@ -118,6 +135,7 @@ export class FarPhotoDetail{
    const wanted=new Set(selected.map(q=>q.id));for(const [id,o] of this.cache)if(!wanted.has(id)){destroy(o);this.cache.delete(id)}this.active=selected.map(v=>v.id);
   }catch(e){if(epoch===this.epoch)this.signature=null;throw e}
  }
+ setUpperClip(meta,enabled){const u=this.uniforms;u.upperClipEnabled.value=meta&&enabled?1:0;if(meta)meta.axes.slice(0,3).forEach((q,j)=>{u.upperAxis.value[j].set(q.axisXZ[0]-this.origin.x,q.axisXZ[1]-this.origin.z,q.minY-this.origin.y,q.maxY-this.origin.y);u.upperRadius.value[j].set(q.radiusBottom,q.radiusTop,q.spatialExtent)})}
  setPearlClip(meta,enabled){const u=this.uniforms;u.pearlClipEnabled.value=meta&&enabled?1:0;u.pearlPrecise.value=meta?.preciseClip?1:0;u.pearlOriginY.value=this.origin.y;if(meta){u.pearlClip.value.set(meta.axisXZ[0]-this.origin.x,meta.axisXZ[1]-this.origin.z,meta.lowY-this.origin.y,meta.highY-this.origin.y);u.pearlRadius.value.set(meta.lowRadius,meta.highRadius)}}
  stats(){return {resident:this.cache.size,pending:this.pending.size,active:this.active??[],ready:this.mesh.visible,triangles:this.meshes.filter(m=>m.visible).reduce((n,m)=>n+m.geometry.index.count/3,0),multiSource:this.multiSource}}
  setMultiSource(v){this.multiSource=!!v;for(let i=1;i<this.meshes.length;i++)this.meshes[i].visible=this.mesh.visible&&this.multiSource;}

@@ -1,0 +1,25 @@
+{
+  "originalFarPoints": 273128,
+  "priorPearlKept": 263196,
+  "upperCandidates": 16117,
+  "upperRemoved": 13834,
+  "combinedKept": 249362,
+  "perTower": [
+    {
+      "tower": "ShanghaiRoof",
+      "eligible": 6207,
+      "removed": 6138
+    },
+    {
+      "tower": "SWFCroof",
+      "eligible": 4139,
+      "removed": 2939
+    },
+    {
+      "tower": "JinMaoTip",
+      "eligible": 5771,
+      "removed": 4757
+    }
+  ],
+  "limits": "Preserve previous Pearl mask; training silhouette voting or very near duplicate, clip only calibrated upper region. Actual browser validation required."
+}

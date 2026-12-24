@@ -1,0 +1,40 @@
+{
+  "vertices": 104706,
+  "triangles": 139570,
+  "trainViews": 18,
+  "widthScales": {
+    "ShanghaiRoof": 1.0,
+    "SWFCroof": 1.0
+  },
+  "supportedColorPixels": 387210,
+  "closerDepthExcludedPixels": 0,
+  "skyExcludedPixels": 13592,
+  "observedColorVertices": 58676,
+  "inferredColorVertices": 46030,
+  "holdouts": [
+    {
+      "holdoutOrdinal": 5,
+      "fixedInteriorPixels": 20841,
+      "staticMAE": 0.088272325694561,
+      "projectedMAE": 0.056958798319101334,
+      "photoSupportFraction": 0.9507774362683059
+    },
+    {
+      "holdoutOrdinal": 15,
+      "fixedInteriorPixels": 22578,
+      "staticMAE": 0.10228985548019409,
+      "projectedMAE": 0.0736612007021904,
+      "photoSupportFraction": 0.9411569286989743
+    },
+    {
+      "holdoutOrdinal": 25,
+      "fixedInteriorPixels": 25023,
+      "staticMAE": 0.10561586171388626,
+      "projectedMAE": 0.05231552943587303,
+      "photoSupportFraction": 0.9515001127904353
+    }
+  ],
+  "meanStaticMAE": 0.09872601429621379,
+  "meanProjectedMAE": 0.06097850948572159,
+  "limits": "Only upper geometry; nearer actual cross-supported stereo depth excludes foreground color; actual building semantic support; depth consistency predicted from coherent approximate structure, unobserved vertex fallback inferred. No whole-photo holdout used."
+}

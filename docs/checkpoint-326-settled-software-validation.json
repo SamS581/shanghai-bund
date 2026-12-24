@@ -1,0 +1,11 @@
+{
+  "finding": "Cloud automatic asynchronous depth readback/sort was incomplete in previous diagnostic screenshots. Explicit opt-in synchronous readback and awaited Spark update now settle full Gaussian field; normal viewer GPU path unchanged.",
+  "nightWalk1": {
+    "baselineActiveSplats": 1076408,
+    "candidateActiveSplats": 1052872,
+    "frameMeanAbsoluteDifference": 0.0002790419191403413,
+    "changedPixels": 570,
+    "decision": "Night candidate not selected; previously reported off-route night error improvement from incompletely sorted comparison is not reliable."
+  },
+  "dusk": "Rechecking selected v321 with fully sorted field. Previously selected based on photometric/geometry and partial actual render; no new claim until settled."
+}
