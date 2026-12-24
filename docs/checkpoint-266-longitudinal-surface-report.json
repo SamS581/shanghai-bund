@@ -1,0 +1,20 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0 training panoramas only",
+  "directions": [
+    {
+      "heading": 0,
+      "triangles": 156653,
+      "measuredPixels": 155685,
+      "inferredPixels": 506909,
+      "views": 12
+    },
+    {
+      "heading": 180,
+      "triangles": 182848,
+      "measuredPixels": 184781,
+      "inferredPixels": 714021,
+      "views": 12
+    }
+  ],
+  "limits": "Measured source camera meshes with bounded inferred lower bank/edge interpolation. Actual hi-res source color, never fixed panoramic billboard. Novel-view consistency checked by depth projection. No holdout imagery used."
+}
