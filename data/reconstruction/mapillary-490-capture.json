@@ -1,0 +1,23 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; same provider cluster and local ENU frame",
+  "acquiredOriginals": 46,
+  "newOriginals": 41,
+  "acceptedExtensionCameras": 44,
+  "excludedLowCameraPositions": [
+    "1148983401081037",
+    "1418066577072877"
+  ],
+  "reason": "Two consecutive nearly stationary cameras had implausibly low vertical positions relative to the adjoining pedestrian captures; retained only as source references, excluded from reconstruction and benchmark.",
+  "sharedPoseCount": 5,
+  "combinedTraining": 144,
+  "combinedHoldout": 28,
+  "minZ": -201.74618675486425,
+  "maxZ": 294.0305485696383,
+  "longitudinalSpanM": 495.77673532450257,
+  "maxDistanceToTrainingCameraAlongTargetM": 3.9460572681383113,
+  "targetZ": [
+    -200,
+    290
+  ],
+  "limits": "Calculated longitudinal camera-center span only; no claim of complete measured surface or playable route."
+}
