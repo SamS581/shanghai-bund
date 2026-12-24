@@ -1,0 +1,903 @@
+{
+  "near12": {
+    "rows": [
+      {
+        "id": "2325584874649345_180_0.png",
+        "eligiblePixels": 39419,
+        "old": 0.1260827904396324,
+        "oldChangedPixels": 0,
+        "candidate": 0.12486715954467396,
+        "candidateChangedPixels": 13564
+      },
+      {
+        "id": "2325584874649345_240_0.png",
+        "eligiblePixels": 72845,
+        "old": 0.1425318060507201,
+        "oldChangedPixels": 0,
+        "candidate": 0.14053603833369896,
+        "candidateChangedPixels": 31593
+      },
+      {
+        "id": "2325584874649345_300_0.png",
+        "eligiblePixels": 37144,
+        "old": 0.1484495952160748,
+        "oldChangedPixels": 0,
+        "candidate": 0.14796038452713273,
+        "candidateChangedPixels": 17166
+      },
+      {
+        "id": "1128468699951242_180_0.png",
+        "eligiblePixels": 31465,
+        "old": 0.1595430548934442,
+        "oldChangedPixels": 0,
+        "candidate": 0.1591619280266797,
+        "candidateChangedPixels": 14911
+      },
+      {
+        "id": "1128468699951242_240_0.png",
+        "eligiblePixels": 57294,
+        "old": 0.17597159108928126,
+        "oldChangedPixels": 0,
+        "candidate": 0.17367290966374332,
+        "candidateChangedPixels": 26257
+      },
+      {
+        "id": "1128468699951242_300_0.png",
+        "eligiblePixels": 32808,
+        "old": 0.19220646805418093,
+        "oldChangedPixels": 0,
+        "candidate": 0.18683327675539044,
+        "candidateChangedPixels": 10244
+      },
+      {
+        "id": "1136015399224441_180_0.png",
+        "eligiblePixels": 32300,
+        "old": 0.1859407110625468,
+        "oldChangedPixels": 0,
+        "candidate": 0.1818151318318865,
+        "candidateChangedPixels": 16866
+      },
+      {
+        "id": "1136015399224441_240_0.png",
+        "eligiblePixels": 55761,
+        "old": 0.1812320860985487,
+        "oldChangedPixels": 0,
+        "candidate": 0.1821708029588933,
+        "candidateChangedPixels": 18860
+      },
+      {
+        "id": "1136015399224441_300_0.png",
+        "eligiblePixels": 28310,
+        "old": 0.18575837540950677,
+        "oldChangedPixels": 0,
+        "candidate": 0.18630350715583535,
+        "candidateChangedPixels": 1402
+      }
+    ],
+    "aggregate": {
+      "old": 0.16641294203488177,
+      "candidate": 0.16481345986643714
+    }
+  },
+  "highresHistoric": {
+    "rows": [
+      {
+        "id": "2507512109657329",
+        "eligiblePixels": 184586,
+        "off": 0.10553323746077514,
+        "offChangedPixels": 0,
+        "on": 0.10553035519373542,
+        "onChangedPixels": 1755
+      },
+      {
+        "id": "1784066359317934",
+        "eligiblePixels": 167400,
+        "off": 0.13805080391375985,
+        "offChangedPixels": 0,
+        "on": 0.13789991488431294,
+        "onChangedPixels": 1373
+      },
+      {
+        "id": "1875548183573593",
+        "eligiblePixels": 116370,
+        "off": 0.18724714554264316,
+        "offChangedPixels": 0,
+        "on": 0.18626599515518735,
+        "onChangedPixels": 3083
+      },
+      {
+        "id": "29651094894531704",
+        "eligiblePixels": 105942,
+        "off": 0.13358756048907264,
+        "offChangedPixels": 0,
+        "on": 0.1332926402077447,
+        "onChangedPixels": 2693
+      },
+      {
+        "id": "29582759011373519",
+        "eligiblePixels": 103478,
+        "off": 0.10752705857593171,
+        "offChangedPixels": 0,
+        "on": 0.10772767587742753,
+        "onChangedPixels": 1140
+      },
+      {
+        "id": "1879692499832887",
+        "eligiblePixels": 114348,
+        "off": 0.17105241858873188,
+        "offChangedPixels": 0,
+        "on": 0.1709331061630235,
+        "onChangedPixels": 5554
+      },
+      {
+        "id": "1128468699951242",
+        "eligiblePixels": 85706,
+        "off": 0.1564073350619972,
+        "offChangedPixels": 0,
+        "on": 0.15899021872767963,
+        "onChangedPixels": 2218
+      }
+    ],
+    "aggregate": {
+      "off": 0.14277222280470164,
+      "on": 0.142948558029873
+    }
+  },
+  "qa245": {
+    "tests": 41,
+    "errors": [],
+    "network": []
+  },
+  "decision": "Near12 candidate 0.96% better, 7/9, but visible halos and conflicts with 246 variant; retain existing near12 for now. Highres atlas alone slight aggregate regression. Lamp profile has actual captured vertical RGB, visually improved gradient.",
+  "lampSourceRGB": {
+    "source": "Mapillary CC BY-SA4.0 original rectified training lamp crops",
+    "verticalNormalized": [
+      0.08,
+      0.185,
+      0.29000000000000004,
+      0.3950000000000001,
+      0.5,
+      0.605,
+      0.7100000000000001,
+      0.8150000000000001,
+      0.92
+    ],
+    "RGB": [
+      [
+        253.5,
+        255.0,
+        204.0
+      ],
+      [
+        254.0,
+        255.0,
+        189.0
+      ],
+      [
+        253.5,
+        254.5,
+        189.0
+      ],
+      [
+        254.0,
+        255.0,
+        195.5
+      ],
+      [
+        254.0,
+        254.0,
+        215.5
+      ],
+      [
+        254.0,
+        254.0,
+        230.0
+      ],
+      [
+        253.5,
+        254.0,
+        252.5
+      ],
+      [
+        254.0,
+        253.5,
+        254.0
+      ],
+      [
+        253.5,
+        253.5,
+        253.5
+      ]
+    ],
+    "sampleCount": 4,
+    "limits": "Observed camera RGB, not calibrated spectral or physical emission. Saturated highlights still photographic appearance."
+  },
+  "highresSourceEvaluation": [
+    {
+      "photoId": "2325584874649345",
+      "facade": "178407325",
+      "cells": 1433,
+      "nearestMAE": 0.19706452480969125,
+      "consensusMAE": 0.19931493416161533
+    },
+    {
+      "photoId": "2325584874649345",
+      "facade": "178408810",
+      "cells": 61641,
+      "nearestMAE": 0.10956795690161661,
+      "consensusMAE": 0.09736284513967816
+    },
+    {
+      "photoId": "2325584874649345",
+      "facade": "178408820",
+      "cells": 21834,
+      "nearestMAE": 0.10848056727500013,
+      "consensusMAE": 0.1017437276275354
+    },
+    {
+      "photoId": "2325584874649345",
+      "facade": "178408827",
+      "cells": 70102,
+      "nearestMAE": 0.06053392227907682,
+      "consensusMAE": 0.046397210563207336
+    },
+    {
+      "photoId": "1128468699951242",
+      "facade": "178407325",
+      "cells": 63813,
+      "nearestMAE": 0.16727486736419087,
+      "consensusMAE": 0.15679577040308443
+    },
+    {
+      "photoId": "1128468699951242",
+      "facade": "178408810",
+      "cells": 61592,
+      "nearestMAE": 0.10245004656406444,
+      "consensusMAE": 0.09093818524942124
+    },
+    {
+      "photoId": "1128468699951242",
+      "facade": "178408820",
+      "cells": 25001,
+      "nearestMAE": 0.1081373215659609,
+      "consensusMAE": 0.1017343619980691
+    },
+    {
+      "photoId": "1128468699951242",
+      "facade": "178408827",
+      "cells": 67733,
+      "nearestMAE": 0.0823313454240598,
+      "consensusMAE": 0.0734853855715092
+    },
+    {
+      "photoId": "1136015399224441",
+      "facade": "178407325",
+      "cells": 151266,
+      "nearestMAE": 0.1382186027487915,
+      "consensusMAE": 0.12646348911051294
+    },
+    {
+      "photoId": "1136015399224441",
+      "facade": "178408810",
+      "cells": 62255,
+      "nearestMAE": 0.09177648539136159,
+      "consensusMAE": 0.08079408798831288
+    },
+    {
+      "photoId": "1136015399224441",
+      "facade": "178408820",
+      "cells": 33914,
+      "nearestMAE": 0.07807903960074329,
+      "consensusMAE": 0.07255940728201013
+    },
+    {
+      "photoId": "1136015399224441",
+      "facade": "178408827",
+      "cells": 65758,
+      "nearestMAE": 0.09471808594277255,
+      "consensusMAE": 0.0843641679225093
+    },
+    {
+      "photoId": "1130031850037058",
+      "facade": "178407325",
+      "cells": 235245,
+      "nearestMAE": 0.13690835184066896,
+      "consensusMAE": 0.125562761226406
+    },
+    {
+      "photoId": "1130031850037058",
+      "facade": "178408810",
+      "cells": 39700,
+      "nearestMAE": 0.1150354455804152,
+      "consensusMAE": 0.10304305164551127
+    },
+    {
+      "photoId": "1130031850037058",
+      "facade": "178408820",
+      "cells": 33502,
+      "nearestMAE": 0.0975530092243054,
+      "consensusMAE": 0.07975770054504598
+    },
+    {
+      "photoId": "1130031850037058",
+      "facade": "178408827",
+      "cells": 34268,
+      "nearestMAE": 0.09555220633056927,
+      "consensusMAE": 0.09327194867675097
+    },
+    {
+      "photoId": "29988865140803532",
+      "facade": "178407318",
+      "cells": 4023,
+      "nearestMAE": 0.08656499636891793,
+      "consensusMAE": 0.061153758048086246
+    },
+    {
+      "photoId": "29988865140803532",
+      "facade": "178407325",
+      "cells": 235774,
+      "nearestMAE": 0.11134229516678512,
+      "consensusMAE": 0.0976360213344883
+    },
+    {
+      "photoId": "29988865140803532",
+      "facade": "178408810",
+      "cells": 29395,
+      "nearestMAE": 0.13377158313572068,
+      "consensusMAE": 0.12899430453136065
+    },
+    {
+      "photoId": "29988865140803532",
+      "facade": "178408820",
+      "cells": 22426,
+      "nearestMAE": 0.09779620876561927,
+      "consensusMAE": 0.08001901970693447
+    },
+    {
+      "photoId": "1187590720300691",
+      "facade": "178407318",
+      "cells": 95070,
+      "nearestMAE": 0.1213086745164038,
+      "consensusMAE": 0.1081412595191297
+    },
+    {
+      "photoId": "1187590720300691",
+      "facade": "178407325",
+      "cells": 263617,
+      "nearestMAE": 0.10350145280334777,
+      "consensusMAE": 0.0886069538246973
+    },
+    {
+      "photoId": "1187590720300691",
+      "facade": "178408810",
+      "cells": 15615,
+      "nearestMAE": 0.12886126336541662,
+      "consensusMAE": 0.1238360969321019
+    },
+    {
+      "photoId": "1187590720300691",
+      "facade": "178408820",
+      "cells": 17759,
+      "nearestMAE": 0.13667392065221834,
+      "consensusMAE": 0.12855063454891874
+    },
+    {
+      "photoId": "1879692499832887",
+      "facade": "178407318",
+      "cells": 144962,
+      "nearestMAE": 0.13364983728438004,
+      "consensusMAE": 0.12305284332797427
+    },
+    {
+      "photoId": "1879692499832887",
+      "facade": "178407325",
+      "cells": 264511,
+      "nearestMAE": 0.1092361158831429,
+      "consensusMAE": 0.09854782223248164
+    },
+    {
+      "photoId": "1879692499832887",
+      "facade": "178408820",
+      "cells": 26963,
+      "nearestMAE": 0.1863909365993922,
+      "consensusMAE": 0.17773412075953032
+    },
+    {
+      "photoId": "995777266525506",
+      "facade": "178407318",
+      "cells": 102968,
+      "nearestMAE": 0.11582117269252507,
+      "consensusMAE": 0.10721105433860281
+    },
+    {
+      "photoId": "995777266525506",
+      "facade": "178407325",
+      "cells": 243709,
+      "nearestMAE": 0.10499619483506487,
+      "consensusMAE": 0.08951655806586217
+    },
+    {
+      "photoId": "995777266525506",
+      "facade": "178408820",
+      "cells": 3671,
+      "nearestMAE": 0.12307023962767709,
+      "consensusMAE": 0.12201159770182476
+    },
+    {
+      "photoId": "2397950514358001",
+      "facade": "178405872",
+      "cells": 2247,
+      "nearestMAE": 0.15384056010773986,
+      "consensusMAE": 0.17737986160196167
+    },
+    {
+      "photoId": "2397950514358001",
+      "facade": "178407318",
+      "cells": 41274,
+      "nearestMAE": 0.1589000782590822,
+      "consensusMAE": 0.15267897212348783
+    },
+    {
+      "photoId": "2397950514358001",
+      "facade": "178407325",
+      "cells": 273264,
+      "nearestMAE": 0.12108793163029015,
+      "consensusMAE": 0.10958755869972947
+    },
+    {
+      "photoId": "2002292327415115",
+      "facade": "178407318",
+      "cells": 62568,
+      "nearestMAE": 0.09593874544234435,
+      "consensusMAE": 0.08487398390289927
+    },
+    {
+      "photoId": "2002292327415115",
+      "facade": "178407325",
+      "cells": 197479,
+      "nearestMAE": 0.19053222073385348,
+      "consensusMAE": 0.18248460074533612
+    },
+    {
+      "photoId": "29582759011373519",
+      "facade": "178405872",
+      "cells": 1452,
+      "nearestMAE": 0.24226669547525162,
+      "consensusMAE": 0.23074416176020454
+    },
+    {
+      "photoId": "29582759011373519",
+      "facade": "178407318",
+      "cells": 16104,
+      "nearestMAE": 0.09024819068213476,
+      "consensusMAE": 0.08627012653049297
+    },
+    {
+      "photoId": "29582759011373519",
+      "facade": "178407325",
+      "cells": 384,
+      "nearestMAE": 0.4056576797385621,
+      "consensusMAE": 0.40661424291938997
+    },
+    {
+      "photoId": "1196811086362437",
+      "facade": "178405875",
+      "cells": 48735,
+      "nearestMAE": 0.1664736929278055,
+      "consensusMAE": 0.1550376955268958
+    },
+    {
+      "photoId": "1196811086362437",
+      "facade": "178407318",
+      "cells": 41352,
+      "nearestMAE": 0.11325916063207381,
+      "consensusMAE": 0.10127466153805302
+    },
+    {
+      "photoId": "1196811086362437",
+      "facade": "1196704496",
+      "cells": 5073,
+      "nearestMAE": 0.17312492511295866,
+      "consensusMAE": 0.10229756663819348
+    },
+    {
+      "photoId": "2094745894559860",
+      "facade": "178405872",
+      "cells": 44415,
+      "nearestMAE": 0.08872713466789396,
+      "consensusMAE": 0.06443433480563227
+    },
+    {
+      "photoId": "2094745894559860",
+      "facade": "178405875",
+      "cells": 68785,
+      "nearestMAE": 0.12821791496759108,
+      "consensusMAE": 0.10756720880302886
+    },
+    {
+      "photoId": "2094745894559860",
+      "facade": "178407318",
+      "cells": 24123,
+      "nearestMAE": 0.14356309534550463,
+      "consensusMAE": 0.12318490828187456
+    },
+    {
+      "photoId": "2094745894559860",
+      "facade": "1196704496",
+      "cells": 24514,
+      "nearestMAE": 0.159192692877646,
+      "consensusMAE": 0.13189054033949388
+    },
+    {
+      "photoId": "1829294134881645",
+      "facade": "178405872",
+      "cells": 50878,
+      "nearestMAE": 0.1014250159358527,
+      "consensusMAE": 0.07897881822645328
+    },
+    {
+      "photoId": "1829294134881645",
+      "facade": "178405875",
+      "cells": 40610,
+      "nearestMAE": 0.09564497620438638,
+      "consensusMAE": 0.0844469390809759
+    },
+    {
+      "photoId": "1829294134881645",
+      "facade": "178407318",
+      "cells": 110257,
+      "nearestMAE": 0.15373729624328092,
+      "consensusMAE": 0.144261704427819
+    },
+    {
+      "photoId": "1829294134881645",
+      "facade": "1196704496",
+      "cells": 13893,
+      "nearestMAE": 0.14159197112948685,
+      "consensusMAE": 0.11789691427807958
+    },
+    {
+      "photoId": "29651094894531704",
+      "facade": "178405872",
+      "cells": 50760,
+      "nearestMAE": 0.11845287576548875,
+      "consensusMAE": 0.09421133412650587
+    },
+    {
+      "photoId": "29651094894531704",
+      "facade": "178405875",
+      "cells": 34432,
+      "nearestMAE": 0.09990114075369924,
+      "consensusMAE": 0.08860791451028988
+    },
+    {
+      "photoId": "29651094894531704",
+      "facade": "178407318",
+      "cells": 102611,
+      "nearestMAE": 0.14295373930466374,
+      "consensusMAE": 0.13305700576254645
+    },
+    {
+      "photoId": "29651094894531704",
+      "facade": "1196704497",
+      "cells": 357,
+      "nearestMAE": 0.2706614672012596,
+      "consensusMAE": 0.2579593929074898
+    },
+    {
+      "photoId": "1838754930691866",
+      "facade": "178405872",
+      "cells": 53660,
+      "nearestMAE": 0.12110504532288752,
+      "consensusMAE": 0.09163694674043055
+    },
+    {
+      "photoId": "1838754930691866",
+      "facade": "178405875",
+      "cells": 32314,
+      "nearestMAE": 0.08427436498314536,
+      "consensusMAE": 0.07703870638639396
+    },
+    {
+      "photoId": "944697141944253",
+      "facade": "178405872",
+      "cells": 46227,
+      "nearestMAE": 0.17480206726369205,
+      "consensusMAE": 0.1524838707989884
+    },
+    {
+      "photoId": "944697141944253",
+      "facade": "1196704497",
+      "cells": 3013,
+      "nearestMAE": 0.10639386189258312,
+      "consensusMAE": 0.07613934388889974
+    },
+    {
+      "photoId": "944697141944253",
+      "facade": "1196704498",
+      "cells": 36641,
+      "nearestMAE": 0.1915716402551305,
+      "consensusMAE": 0.18083945749546962
+    },
+    {
+      "photoId": "1453959873564265",
+      "facade": "178405872",
+      "cells": 22720,
+      "nearestMAE": 0.22208563472337292,
+      "consensusMAE": 0.1978445756236767
+    },
+    {
+      "photoId": "1453959873564265",
+      "facade": "1196704496",
+      "cells": 36316,
+      "nearestMAE": 0.09788774929144108,
+      "consensusMAE": 0.08688899615358865
+    },
+    {
+      "photoId": "1453959873564265",
+      "facade": "1196704497",
+      "cells": 53665,
+      "nearestMAE": 0.10394464814094215,
+      "consensusMAE": 0.07696500134884228
+    },
+    {
+      "photoId": "1453959873564265",
+      "facade": "1196704498",
+      "cells": 41651,
+      "nearestMAE": 0.1803452058758407,
+      "consensusMAE": 0.16628473482500009
+    },
+    {
+      "photoId": "1875548183573593",
+      "facade": "178405875",
+      "cells": 16127,
+      "nearestMAE": 0.13661739679853258,
+      "consensusMAE": 0.12502307055394862
+    },
+    {
+      "photoId": "1875548183573593",
+      "facade": "1196704496",
+      "cells": 40219,
+      "nearestMAE": 0.10400787713412855,
+      "consensusMAE": 0.08898585798309809
+    },
+    {
+      "photoId": "1875548183573593",
+      "facade": "1196704497",
+      "cells": 43586,
+      "nearestMAE": 0.09464548939231851,
+      "consensusMAE": 0.07069051974175314
+    },
+    {
+      "photoId": "1875548183573593",
+      "facade": "1196704498",
+      "cells": 14268,
+      "nearestMAE": 0.13912645144030886,
+      "consensusMAE": 0.13045454795318742
+    },
+    {
+      "photoId": "1777575847706792",
+      "facade": "178405875",
+      "cells": 27734,
+      "nearestMAE": 0.10113576643849531,
+      "consensusMAE": 0.08995961164206555
+    },
+    {
+      "photoId": "1777575847706792",
+      "facade": "1196704496",
+      "cells": 23597,
+      "nearestMAE": 0.1097660304109778,
+      "consensusMAE": 0.09896184321647179
+    },
+    {
+      "photoId": "1777575847706792",
+      "facade": "1196704497",
+      "cells": 17348,
+      "nearestMAE": 0.10801245100299747,
+      "consensusMAE": 0.11604811012099868
+    },
+    {
+      "photoId": "2904491363256981",
+      "facade": "177998986",
+      "cells": 1914,
+      "nearestMAE": 0.13102423832646956,
+      "consensusMAE": 0.1296098237274708
+    },
+    {
+      "photoId": "2904491363256981",
+      "facade": "178405875",
+      "cells": 61287,
+      "nearestMAE": 0.1341746125136519,
+      "consensusMAE": 0.1258508585609909
+    },
+    {
+      "photoId": "1354079706773316",
+      "facade": "177998982",
+      "cells": 43079,
+      "nearestMAE": 0.14222194305734395,
+      "consensusMAE": 0.13524515758933237
+    },
+    {
+      "photoId": "1354079706773316",
+      "facade": "177998986",
+      "cells": 111933,
+      "nearestMAE": 0.10504565960881478,
+      "consensusMAE": 0.09285370234025969
+    },
+    {
+      "photoId": "1784066359317934",
+      "facade": "177995050",
+      "cells": 25864,
+      "nearestMAE": 0.07562913298116442,
+      "consensusMAE": 0.0511972125689125
+    },
+    {
+      "photoId": "1784066359317934",
+      "facade": "177998982",
+      "cells": 59010,
+      "nearestMAE": 0.07860599676802314,
+      "consensusMAE": 0.06992172590665369
+    },
+    {
+      "photoId": "1784066359317934",
+      "facade": "177998986",
+      "cells": 97129,
+      "nearestMAE": 0.10171371715951907,
+      "consensusMAE": 0.07918351559549167
+    },
+    {
+      "photoId": "1784066359317934",
+      "facade": "1196704497",
+      "cells": 1371,
+      "nearestMAE": 0.15168165977793988,
+      "consensusMAE": 0.14811239351077168
+    },
+    {
+      "photoId": "1784066359317934",
+      "facade": "1196704498",
+      "cells": 67719,
+      "nearestMAE": 0.09468490852288777,
+      "consensusMAE": 0.08271182521158417
+    },
+    {
+      "photoId": "1019422607875359",
+      "facade": "177995050",
+      "cells": 108538,
+      "nearestMAE": 0.12250704159875575,
+      "consensusMAE": 0.09329594755344263
+    },
+    {
+      "photoId": "1019422607875359",
+      "facade": "177998982",
+      "cells": 48951,
+      "nearestMAE": 0.07786473948938935,
+      "consensusMAE": 0.06229235771719432
+    },
+    {
+      "photoId": "1019422607875359",
+      "facade": "177998986",
+      "cells": 110207,
+      "nearestMAE": 0.08970503575831837,
+      "consensusMAE": 0.06624553402803317
+    },
+    {
+      "photoId": "1019422607875359",
+      "facade": "1196704496",
+      "cells": 3931,
+      "nearestMAE": 0.22433946359006587,
+      "consensusMAE": 0.1947669188933947
+    },
+    {
+      "photoId": "1019422607875359",
+      "facade": "1196704497",
+      "cells": 42923,
+      "nearestMAE": 0.153517249843503,
+      "consensusMAE": 0.14506061089176406
+    },
+    {
+      "photoId": "1019422607875359",
+      "facade": "1196704498",
+      "cells": 77672,
+      "nearestMAE": 0.10127378276472809,
+      "consensusMAE": 0.0762972095831844
+    },
+    {
+      "photoId": "1196814119565135",
+      "facade": "177995050",
+      "cells": 102561,
+      "nearestMAE": 0.10184249348052582,
+      "consensusMAE": 0.07832576347199208
+    },
+    {
+      "photoId": "1196814119565135",
+      "facade": "177998982",
+      "cells": 53896,
+      "nearestMAE": 0.09796778787711216,
+      "consensusMAE": 0.08440106387416677
+    },
+    {
+      "photoId": "1196814119565135",
+      "facade": "177998986",
+      "cells": 98183,
+      "nearestMAE": 0.07955789372639421,
+      "consensusMAE": 0.05253359423070125
+    },
+    {
+      "photoId": "1196814119565135",
+      "facade": "1196704497",
+      "cells": 41153,
+      "nearestMAE": 0.14943797329557212,
+      "consensusMAE": 0.14452690414488642
+    },
+    {
+      "photoId": "1196814119565135",
+      "facade": "1196704498",
+      "cells": 88096,
+      "nearestMAE": 0.11955049334178519,
+      "consensusMAE": 0.0976813618654872
+    },
+    {
+      "photoId": "1515658460441551",
+      "facade": "177995050",
+      "cells": 28731,
+      "nearestMAE": 0.13564610929007245,
+      "consensusMAE": 0.11996897978385489
+    },
+    {
+      "photoId": "1515658460441551",
+      "facade": "177998982",
+      "cells": 36755,
+      "nearestMAE": 0.13023381283770027,
+      "consensusMAE": 0.12331095409188025
+    },
+    {
+      "photoId": "1515658460441551",
+      "facade": "1196704498",
+      "cells": 72545,
+      "nearestMAE": 0.14489246025793323,
+      "consensusMAE": 0.1334113827027353
+    },
+    {
+      "photoId": "2507512109657329",
+      "facade": "177993356",
+      "cells": 1789,
+      "nearestMAE": 0.13171998816295663,
+      "consensusMAE": 0.11604832728694235
+    },
+    {
+      "photoId": "2507512109657329",
+      "facade": "177995050",
+      "cells": 38779,
+      "nearestMAE": 0.1015747523211387,
+      "consensusMAE": 0.0893194837782797
+    },
+    {
+      "photoId": "2507512109657329",
+      "facade": "177998986",
+      "cells": 5838,
+      "nearestMAE": 0.19154737834382352,
+      "consensusMAE": 0.22887146865140942
+    },
+    {
+      "photoId": "29712271535075107",
+      "facade": "177993356",
+      "cells": 51628,
+      "nearestMAE": 0.05115661512144953,
+      "consensusMAE": 0.044133471678488294
+    },
+    {
+      "photoId": "29712271535075107",
+      "facade": "177995050",
+      "cells": 147111,
+      "nearestMAE": 0.060360672922136115,
+      "consensusMAE": 0.06940895148179203
+    },
+    {
+      "photoId": "29712271535075107",
+      "facade": "177998986",
+      "cells": 4339,
+      "nearestMAE": 0.13012576314231616,
+      "consensusMAE": 0.15965878707632702
+    }
+  ]
+}
