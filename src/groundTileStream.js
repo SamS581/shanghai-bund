@@ -1,0 +1,46 @@
+// Opaque independently observed pavement tiles. Shared fitted terrain in
+// geographic coordinates; each texture occupies its exclusive half-open Z band.
+import * as THREE from 'three';
+function terrainY(x,z,meta){
+ let [a,b,c]=meta.planeYXZ,y=a*x+b*z+c;
+ for(const band of meta.planeBands??[]){const [a,b,c]=band.planeYXZ,[lo,hi]=band.blendZ,t=THREE.MathUtils.smoothstep(z,lo,hi);y=THREE.MathUtils.lerp(y,a*x+b*z+c,t)}
+ return y;
+}
+export class GroundTileStream{
+ constructor({scene,meta,read,origin,maxNear=4,onChange=()=>{}}){
+  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;
+  this.tiles=[...(meta.tiles??[{tile:'pilot',file:'ground-native.png',boundsXZ:meta.boundsXZ,dimensions:meta.dimensions}])].sort((a,b)=>a.boundsXZ[1]-b.boundsXZ[1]);
+  if(!this.tiles.length)throw Error('No pavement tiles');
+  for(const tile of this.tiles){const [x0,z0,x1,z1]=tile.boundsXZ;if(![x0,z0,x1,z1].every(Number.isFinite)||x1<=x0||z1<=z0)throw Error('Invalid observed pavement bounds')}
+  for(let i=1;i<this.tiles.length;i++)if(this.tiles[i-1].boundsXZ[3]>this.tiles[i].boundsXZ[1]+1e-5)throw Error('Overlapping pavement ownership');
+ }
+ pick(z){const d=t=>Math.max(t.boundsXZ[1]-z,z-t.boundsXZ[3],0);return this.tiles.slice().sort((a,b)=>d(a)-d(b)).slice(0,this.maxNear);}
+ async update(z){
+  const chosen=this.pick(z),sig=chosen.map(t=>t.tile).sort().join('|');if(sig===this.sig)return;
+  this.sig=sig;this.wanted=new Set(chosen.map(t=>t.tile));
+  for(const [id,m] of this.loaded)if(!this.wanted.has(id)){this.remove(m);this.loaded.delete(id)}
+  try{await Promise.all(chosen.map(t=>this.load(t)));this.onChange(this.stats())}catch(e){this.sig=null;throw e;}
+ }
+ async load(t){
+  if(this.loaded.has(t.tile))return;if(this.pending.has(t.tile))return this.pending.get(t.tile);
+  const job=(async()=>{
+   const bitmap=await createImageBitmap(await this.read(t.file),{imageOrientation:'flipY'});
+   if(!this.wanted.has(t.tile)){bitmap.close();return}
+   if(bitmap.width!==t.dimensions[0]||bitmap.height!==t.dimensions[1]){bitmap.close();throw Error('Pavement dimensions mismatch')}
+   const tex=new THREE.Texture(bitmap);tex.colorSpace=THREE.NoColorSpace;tex.minFilter=THREE.LinearMipmapLinearFilter;tex.magFilter=THREE.LinearFilter;tex.needsUpdate=true;
+   const [x0,z0,x1,z1]=t.boundsXZ,nx=Math.max(1,Math.ceil((x1-x0)/4)),nz=Math.max(1,Math.ceil((z1-z0)/.5));
+   const positions=[],uv=[],ind=[];
+   for(let j=0;j<=nz;j++)for(let i=0;i<=nx;i++){const u=i/nx,v=j/nz,x=THREE.MathUtils.lerp(x0,x1,u),z=THREE.MathUtils.lerp(z0,z1,v);positions.push(x,terrainY(x,z,this.meta)+.002,z);uv.push(u,1-v)}
+   for(let j=0;j<nz;j++)for(let i=0;i<nx;i++){const a=j*(nx+1)+i,b=a+1,c=a+nx+1,d=c+1;ind.push(a,c,b,b,c,d)}
+   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);
+   const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,alphaTest:.995,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false}));
+   mesh.position.copy(this.origin).multiplyScalar(-1);mesh.renderOrder=-10;mesh.visible=this.visible;mesh.userData.bitmap=bitmap;
+   this.scene.add(mesh);this.loaded.set(t.tile,mesh);
+  })().finally(()=>this.pending.delete(t.tile));this.pending.set(t.tile,job);return job
+ }
+ setOrigin(o){this.origin.copy(o);for(const m of this.loaded.values())m.position.copy(o).multiplyScalar(-1)}
+ setVisible(v){this.visible=v;for(const m of this.loaded.values())m.visible=v}
+ remove(m){this.scene.remove(m);m.geometry.dispose();m.material.map.dispose();m.material.dispose();m.userData.bitmap?.close()}
+ stats(){return {ids:[...this.loaded.keys()].sort(),resident:this.loaded.size,pending:this.pending.size}}
+ dispose(){this.wanted.clear();for(const m of this.loaded.values())this.remove(m);this.loaded.clear()}
+}

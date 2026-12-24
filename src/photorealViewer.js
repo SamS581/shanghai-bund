@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {SparkRenderer,SplatMesh} from '@sparkjsdev/spark';
 import {SplatTileStream} from './splatTileStream.js';
+import {GroundTileStream} from './groundTileStream.js';
 import groundRoute from '../data/reconstruction/mapillary-route-490.json';
 import pilot from '../data/reconstruction/mapillary-highres-pilot-manifest.json';
 const el=id=>document.getElementById(id), status=el('status');
@@ -31,7 +32,7 @@ function pose(v,offset=[0,0,0]) {
 pose(selected);
 async function load(bytes,name){
  status.textContent='Loading Gaussian field…';
- if(stream){stream.dispose();stream=null;origin=pilotOrigin.clone();path=pilotPath;pose(selected)}
+ if(stream){stream.dispose();stream=null;origin=pilotOrigin.clone();groundStream?.setOrigin(origin);path=pilotPath;pose(selected)}
  if(model){scene.remove(model);model.dispose();model=null}
  const m=new SplatMesh({fileBytes:bytes,fileName:name,extSplats:true,enableLod:false});
  scene.add(m);await m.initialized;model=m;model.maxSh=2;
@@ -44,12 +45,23 @@ async function loadFolder(files){
  const mf=index.get('tile-manifest.json');if(!mf)throw Error('Folder must contain tile-manifest.json');
  const meta=JSON.parse(await mf.text());for(const t of meta.tiles)if(!index.has(t.file))throw Error('Missing '+t.file);
  if(model){scene.remove(model);model.dispose();model=null}if(stream)stream.dispose();
- origin=new THREE.Vector3(...meta.sceneOriginM);path=meta.routePointsM.map(v=>new THREE.Vector3(...v).sub(origin)).sort((a,b)=>a.z-b.z);
+ origin=new THREE.Vector3(...meta.sceneOriginM);groundStream?.setOrigin(origin);path=meta.routePointsM.map(v=>new THREE.Vector3(...v).sub(origin)).sort((a,b)=>a.z-b.z);
  stream=new SplatTileStream({scene,manifest:meta,read:async n=>new Uint8Array(await index.get(n).arrayBuffer()),maxNear:3,onChange:st=>status.textContent=st.near+' near tile(s) · '+st.points.toLocaleString()+' splats'});
  pose(selected);if(camera.position.z<path[0].z||camera.position.z>path.at(-1).z){camera.position.copy(path[Math.floor(path.length/2)]);camera.position.y=eyeY(camera.position.x,camera.position.z)}
  await stream.update(camera.position.z+origin.z);
 }
 el('folder').onchange=async e=>{try{status.textContent='Loading tile directory…';await loadFolder(e.target.files)}catch(err){status.textContent='Tile folder error: '+err.message;console.error(err)}};
+// Optional fitted pavement, single pilot or full route tile manifest.
+let groundStream=null;
+function clearAtlas(){groundStream?.dispose();groundStream=null}
+async function loadAtlas(files){
+ const index=new Map(Array.from(files).map(f=>[f.name,f]));const mf=index.get('manifest.json')??index.get('ground-manifest.json');
+ if(!mf)throw Error('Choose the observed pavement folder containing its manifest');
+ const meta=JSON.parse(await mf.text());clearAtlas();
+ groundStream=new GroundTileStream({scene,meta,origin,read:async n=>{const f=index.get(n);if(!f)throw Error('Missing ground tile '+n);return f},maxNear:4,onChange:st=>status.textContent=st.resident+' observed pavement tile(s) loaded'});
+ await groundStream.update(camera.position.z+origin.z);
+}
+el('atlas').onchange=async e=>{try{await loadAtlas(e.target.files)}catch(err){status.textContent='Pavement failed: '+err.message;console.error(err)}};
 views.onchange=()=>pose(pilot.views.find(v=>v.name===views.value));
 el('reset').onclick=()=>pose(selected);
 el('start').onclick=()=>{clampToPath(camera.position);renderer.domElement.requestPointerLock?.()};
@@ -70,12 +82,13 @@ function tick(){const now=performance.now(),dt=Math.min(.05,(now-last)/1000);las
  if((model||stream)&&keys.size){let dir=new THREE.Vector3(0,0,-1).applyQuaternion(camera.quaternion);dir.y=0;dir.normalize();const right=new THREE.Vector3(-dir.z,0,dir.x);
  const v=new THREE.Vector3();if(keys.has('KeyW')||keys.has('ArrowUp'))v.add(dir);if(keys.has('KeyS')||keys.has('ArrowDown'))v.sub(dir);if(keys.has('KeyD')||keys.has('ArrowRight'))v.add(right);if(keys.has('KeyA')||keys.has('ArrowLeft'))v.sub(right);if(v.lengthSq()){camera.position.add(v.normalize().multiplyScalar(2*dt));clampToPath(camera.position)}}
  if(stream)stream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Tile load failed: '+e.message;console.error(e)});
+ if(groundStream)groundStream.update(camera.position.z+origin.z).catch(e=>{status.textContent='Ground load failed: '+e.message;console.error(e)});
  renderer.render(scene,camera);
 }
 renderer.setAnimationLoop(tick);
 // Deterministic diagnostic API for actual independent camera comparisons.
 window.bundQuality={pose:(name,offset)=>pose(pilot.views.find(v=>v.name===name),offset),
  setDiagnostic:()=>{renderer.setAnimationLoop(null);square=true;resize();renderer.domElement.style.width='512px';renderer.domElement.style.height='512px';el('panel').classList.add('hidden');el('credits').style.display='none'},
- ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
- tileStats:()=>stream?.stats(), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);return stream?.update(camera.position.z+origin.z)},
+ atlasReady:()=>!!groundStream&&groundStream.stats().resident>0, atlasVisible:(v)=>groundStream?.setVisible(v), groundStats:()=>groundStream?.stats(), ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
+ tileStats:()=>stream?.stats(), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z)])},
  sorted:()=>!spark.sorting&&!spark.sortDirty, render:()=>renderer.render(scene,camera), tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};

@@ -1,0 +1,60 @@
+{
+  "states": [
+    {
+      "target": "tile-00",
+      "ids": [
+        "tile-00",
+        "tile-01",
+        "tile-02",
+        "tile-03"
+      ],
+      "resident": 4,
+      "pending": 0
+    },
+    {
+      "target": "tile-03",
+      "ids": [
+        "tile-02",
+        "tile-03",
+        "tile-04",
+        "tile-05"
+      ],
+      "resident": 4,
+      "pending": 0
+    },
+    {
+      "target": "tile-05",
+      "ids": [
+        "tile-02",
+        "tile-03",
+        "tile-04",
+        "tile-05"
+      ],
+      "resident": 4,
+      "pending": 0
+    },
+    {
+      "target": "tile-00",
+      "ids": [
+        "tile-00",
+        "tile-01",
+        "tile-02",
+        "tile-03"
+      ],
+      "resident": 4,
+      "pending": 0
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "actualSubsetBrowser": {
+    "model": "deterministic 48000-point subset of 508302 filtered 17k field",
+    "fullInput": 850000,
+    "removedGroundCenters": 341698,
+    "views": 2,
+    "atlasToggleRenders": 4,
+    "pageErrors": 0,
+    "networkRequests": 0,
+    "limits": "Subset exercise validates browser geometry and texture, not real full-model performance or photorealism."
+  }
+}
