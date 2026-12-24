@@ -1,0 +1,43 @@
+// One SparkRenderer sorts the visible tile SplatMeshes and the shared far layer together.
+// Each near tile has a half-open core in global metric Z and its own local origin.
+import * as THREE from 'three';
+import {SplatMesh} from '@sparkjsdev/spark';
+export class SplatTileStream {
+ constructor({scene,manifest,read,maxNear=3,onChange=()=>{}}){
+  this.scene=scene;this.meta=manifest;this.read=read;this.maxNear=maxNear;this.onChange=onChange;
+  this.origin=new THREE.Vector3(...manifest.sceneOriginM);this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.epoch=0;
+  if(!Array.isArray(manifest.tiles)||!manifest.tiles.length)throw new Error('No tiles in manifest');
+  const ids=new Set();for(const t of manifest.tiles){if(ids.has(t.id))throw new Error('Duplicate tile ID');ids.add(t.id);if(t.kind==='near'&&!(t.coreZ[1]>t.coreZ[0]))throw new Error('Invalid tile core')}
+  const near=manifest.tiles.filter(t=>t.kind==='near').sort((a,b)=>a.coreZ[0]-b.coreZ[0]);
+  for(let i=1;i<near.length;i++)if(near[i-1].coreZ[1]>near[i].coreZ[0]+1e-6)throw new Error('Overlapping near ownership cores');
+ }
+ choose(z){
+  const distance=t=>z<t.coreZ[0]?t.coreZ[0]-z:z>t.coreZ[1]?z-t.coreZ[1]:0;
+  const near=this.meta.tiles.filter(t=>t.kind==='near').sort((a,b)=>distance(a)-distance(b)).slice(0,this.maxNear);
+  return [...this.meta.tiles.filter(t=>t.kind==='shared'),...near];
+ }
+ async update(z){
+  const selected=this.choose(z);const signature=selected.map(t=>t.id).sort().join('|');
+  if(signature===this.signature)return;
+  this.signature=signature;this.wanted=new Set(selected.map(t=>t.id));const epoch=++this.epoch;
+  for(const [id,m] of this.loaded)if(!this.wanted.has(id)){this.scene.remove(m);m.dispose();this.loaded.delete(id)}
+  try{await Promise.all(selected.map(t=>this.load(t)))}catch(e){if(epoch===this.epoch)this.signature=null;throw e}
+  if(epoch===this.epoch)this.onChange(this.stats());
+ }
+ async load(t){
+  if(this.loaded.has(t.id))return;
+  if(this.pending.has(t.id))return this.pending.get(t.id);
+  const job=(async()=>{
+   const bytes=await this.read(t.file);
+   if(!this.wanted.has(t.id))return;
+   const mesh=new SplatMesh({fileBytes:bytes,fileName:t.file,extSplats:true,enableLod:false});
+   mesh.position.set(...t.originM).sub(this.origin);mesh.maxSh=2;
+   await mesh.initialized;
+   if(!this.wanted.has(t.id)){mesh.dispose();return}
+   this.scene.add(mesh);this.loaded.set(t.id,mesh);
+  })().finally(()=>this.pending.delete(t.id));
+  this.pending.set(t.id,job);return job;
+ }
+ stats(){let points=0;for(const mesh of this.loaded.values())points+=mesh.extSplats?.numSplats??mesh.packedSplats?.numSplats??0;return {ids:[...this.loaded.keys()].sort(),near:[...this.loaded.keys()].filter(id=>this.meta.tiles.find(t=>t.id===id).kind==='near').length,points,pending:this.pending.size}}
+ dispose(){this.wanted.clear();++this.epoch;for(const mesh of this.loaded.values()){this.scene.remove(mesh);mesh.dispose()}this.loaded.clear()}
+}

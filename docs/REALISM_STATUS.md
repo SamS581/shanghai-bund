@@ -1417,3 +1417,28 @@ better sky, real pavement pattern and architecture than the former CPU
 experiment. Rail and horizon geometry are still visibly smeared and
 people are excluded. It is not yet photorealistic; further optimization,
 higher-resolution detail and translated eye-height checks are necessary.
+
+### Tiled quality viewer and true walking height
+The Spark viewer can now read a local folder containing a tile manifest
+and disjoint PLY files. One renderer sorts the near and one shared far
+layer together; a bounded three-near-tile cache evicts distant tiles.
+A real 12,000-splat subset of the GPU-trained field was partitioned into
+two near tiles with different local origins plus a shared far layer.
+Actual offline WebGL comparisons loaded exactly 12,000 records in both
+the single and tiled view; mean framebuffer difference 0.002565, not
+pixel-identical. A four-near-tile test retained three adjacent tiles,
+evicted near-00 across the route, loaded near-03 and preserved the shared
+far layer. No browser errors or external requests. Actual keyboard
+movement was 0.30 m horizontal; walking height is now estimated 1.7 m
+above the photograph-derived common pavement rather than the elevated
+survey camera. The far clipping plane is extended to 6.5 km for the
+measured skyline and inferred far sky. This is tested streaming and
+navigation infrastructure, not a claim of seamless independently
+trained tile appearance.
+
+The GPU wrapper now supports a resume iteration and periodic WDDM GPU
+telemetry with a sustained 85°C cap. The exact PLY byte-completeness
+validator accepted the real Brush preflight and 1000-step exports.
+Selective restore of only requested tile depth records was tested on
+38 training and 5 held-out images from tiles 07 and 09; whole-photo
+holdout depth remains absent.

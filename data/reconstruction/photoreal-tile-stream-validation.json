@@ -1,0 +1,48 @@
+{
+  "twoNearPlusShared": {
+    "single": 12000,
+    "tiled": {
+      "ids": [
+        "near-a",
+        "near-b",
+        "shared-far"
+      ],
+      "near": 2,
+      "points": 12000,
+      "pending": 0
+    },
+    "navHorizontalDistance": 0.2999999999999997,
+    "eyeHeightResidual": 0,
+    "errors": [],
+    "networkRequests": []
+  },
+  "fourNearEviction": {
+    "start": {
+      "ids": [
+        "near-00",
+        "near-01",
+        "near-02",
+        "shared-far"
+      ],
+      "near": 3,
+      "points": 8168,
+      "pending": 0
+    },
+    "end": {
+      "ids": [
+        "near-01",
+        "near-02",
+        "near-03",
+        "shared-far"
+      ],
+      "near": 3,
+      "points": 9066,
+      "pending": 0
+    },
+    "errors": [],
+    "networkRequests": []
+  },
+  "sameModelMeanRGBAbsDifference": 0.00256481789983809,
+  "sameModelMaxRGBAbsDifference": 0.3686274588108063,
+  "limits": "12,000 actual sampled trained Brush splats partitioned without changing parameters. Tests verify stream geometry ownership and cached neighboring tiles; not independent model seam realism. Eye height uses photographed ground model, not survey."
+}
