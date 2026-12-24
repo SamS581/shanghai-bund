@@ -1,0 +1,80 @@
+{
+  "rows": [
+    {
+      "id": "1024866179636730",
+      "pixels": 65536,
+      "prior": 0.012335303239524364,
+      "isotropic": 0.01247642282396555
+    },
+    {
+      "id": "1363901904894128",
+      "pixels": 65386,
+      "prior": 0.019377656280994415,
+      "isotropic": 0.01936224102973938
+    },
+    {
+      "id": "1248772726769009",
+      "pixels": 65536,
+      "prior": 0.061799630522727966,
+      "isotropic": 0.0617695152759552
+    },
+    {
+      "id": "1014061254034364",
+      "pixels": 65536,
+      "prior": 0.019322512671351433,
+      "isotropic": 0.01937628723680973
+    },
+    {
+      "id": "1237911827902884",
+      "pixels": 65536,
+      "prior": 0.019201740622520447,
+      "isotropic": 0.019287625327706337
+    }
+  ],
+  "aggregate": {
+    "prior": 0.026407368667423724,
+    "isotropic": 0.026454418338835238
+  },
+  "frames": 16,
+  "networkRequests": 0,
+  "pageErrors": 0,
+  "sourceFit": {
+    "source": "filipb, Mapillary CC BY-SA 4.0 calibrated overcast daytime training sequence",
+    "observedSkyPixels": 153991,
+    "totalSkyPixels": 1048576,
+    "holdout": [
+      {
+        "id": "1024866179636730",
+        "skySamples": 26151,
+        "priorMAE": 0.3890368640422821,
+        "candidateMAE": 0.014211186207830906
+      },
+      {
+        "id": "1363901904894128",
+        "skySamples": 26556,
+        "priorMAE": 0.3377172350883484,
+        "candidateMAE": 0.024742471054196358
+      },
+      {
+        "id": "1248772726769009",
+        "skySamples": 26600,
+        "priorMAE": 0.27325043082237244,
+        "candidateMAE": 0.024276841431856155
+      },
+      {
+        "id": "1014061254034364",
+        "skySamples": 26595,
+        "priorMAE": 0.3634815812110901,
+        "candidateMAE": 0.024005863815546036
+      },
+      {
+        "id": "1237911827902884",
+        "skySamples": 26435,
+        "priorMAE": 0.3678989112377167,
+        "candidateMAE": 0.023727117106318474
+      }
+    ],
+    "limits": "Sky directions observed in east-facing top image quarter. Unseen directions use isotropic triplanar actual cloud residuals and below horizon fitted radiance, not a full sky survey. The public overcast capture differs from owner clear sky."
+  },
+  "decision": "Select isotropic cloud residual extrapolation: actual browser observed-sky mean essentially tied (0.026407 to 0.026454), while conspicuous vertical stretch in unobserved sky is removed. All 16 actual frames passed. Observed camera sky retained unchanged."
+}
