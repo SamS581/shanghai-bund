@@ -1315,3 +1315,20 @@ reports no Vulkan adapter on cloud. Standard 3DGS PLY export/import preserved
 all 252,026 test model positions, scales, quaternions, opacities and SH
 coefficients exactly. The new code is a ready-to-test route, not a claim that
 the GPU-trained result already exists.
+
+### Better seeds, before higher-resolution training
+The original 37 m near-field seed cloud has incomplete pavement and no far
+skyline. On twenty previously frozen whole-photo holdout crops, we rendered
+both the original initialization and a new initialization with 89,358
+cross-observed pavement color samples on the fitted ground plane, 70,000
+new measured far skyline seeds, 60,000 earlier train-only optimized skyline
+centers and 8,746 directional sky appearance seeds at an explicit 3 km
+assumed shell. The resulting 480,130 starting points improve all-static
+mean RGB error from 0.18857 to 0.12100 (35.8%) and opacity coverage from
+22.2% to 77.3%. Neither seed model has been adaptively trained for this
+comparison; skyline prior centers were previously optimized. Sky is not
+measured depth and the pavement plane is not survey data. All 28 global
+holdout IDs were excluded from source selection. The displayed images
+remain very blurred, but filling genuine observed support before training
+is a material improvement. The augmented 1536-pixel train-only package
+and exact initialization are ready for the next bounded training runs.

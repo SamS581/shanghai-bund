@@ -93,7 +93,8 @@ def init(root,device,max_seeds,seed):
     if len(a)>max_seeds:
         ids=np.random.default_rng(seed).choice(len(a),max_seeds,replace=False);a,b=a[ids],b[ids]
     nn=cKDTree(a).query(a,k=4,workers=THREADS)[0][:,1:]
-    scale=np.clip(np.sqrt(np.mean(nn**2,axis=1))*.75,.005,2).astype(np.float32)
+    distance=np.linalg.norm(a,axis=1)
+    scale=np.minimum(np.maximum(np.sqrt(np.mean(nn**2,axis=1))*.75,.005),np.maximum(2,distance*.02)).astype(np.float32)
     rot=np.zeros((len(a),4),np.float32);rot[:,0]=1
     sh=np.zeros((len(a),9,3),np.float32);sh[:,0]=(b-.5)/C0
     return params(dict(means=a,scales=np.repeat(np.log(scale)[:,None],3,1),quats=rot,
@@ -116,12 +117,16 @@ def render(p,row,side,device,backend,degree):
     R=V[:3,:3];t=V[:3,3];pc=p['means']@R.T+t
     with torch.no_grad():
         z=pc[:,2];s=p['scales'].exp().amax(1)
-        keep=(z>.05)&((pc[:,0].abs()<z*1.15+4*s))&((pc[:,1].abs()<z*1.15+4*s))
+        tanx=(side*.5/K[0,0]);tany=(side*.5/K[1,1])
+        keep=(z>.05)&(pc[:,0].abs()<z*1.4*tanx)&(pc[:,1].abs()<z*1.4*tany)
         ids=keep.nonzero().flatten()
     cp=pc[ids];x,y,z=cp.unbind(1);fx,fy=K[0,0],K[1,1]
     uv=torch.stack([fx*x/z+K[0,2],fy*y/z+K[1,2]],-1)
     if uv.requires_grad:uv.retain_grad()
-    zeros=torch.zeros_like(z);J=torch.stack([fx/z,zeros,-fx*x/(z*z),zeros,fy/z,-fy*y/(z*z)],-1).reshape(-1,2,3)
+    zeros=torch.zeros_like(z)
+    # Bound off-axis Jacobian as in production EWA splatting; very near offscreen points otherwise become enormous.
+    jx=(x/z).clamp(-1.3*side*.5/fx,1.3*side*.5/fx);jy=(y/z).clamp(-1.3*side*.5/fy,1.3*side*.5/fy)
+    J=torch.stack([fx/z,zeros,-fx*jx/z,zeros,fy/z,-fy*jy/z],-1).reshape(-1,2,3)
     A=J@R@quat_matrix(p['quats'][ids]);A=A*p['scales'][ids].exp()[:,None,:]
     cov=A@A.transpose(-1,-2)+torch.eye(2,device=device)*.3
     a,b,c=cov[:,0,0],cov[:,0,1],cov[:,1,1];det=(a*c-b*b).clamp_min(1e-10)
@@ -143,7 +148,8 @@ def optim(p):
 @torch.no_grad()
 def densify(p,opt,score,seen,limit,frac):
     n=len(score);op=p['opacities'].sigmoid();scale=p['scales'].exp().amax(1)
-    keep=(op>.012)&torch.isfinite(p['means']).all(1)&(scale<10)
+    max_scale=torch.maximum(torch.full_like(scale,10.),p['means'].norm(dim=-1)*.04)
+    keep=(op>.012)&torch.isfinite(p['means']).all(1)&(scale<max_scale)
     if int(keep.sum())<n*.75:keep=op>=torch.quantile(op,.20)
     ids=keep.nonzero().flatten()
     available=max(0,limit-len(ids));count=min(int(n*frac),available)
@@ -189,6 +195,13 @@ def train(a):
     else:p,step=init(a.dataset,device,a.seed_count,a.seed),0
     opt=optim(p);score=torch.zeros(len(p['means']),device=device);seen=torch.zeros_like(score)
     started=time.monotonic();log=[];order=list(range(len(rows)));random.shuffle(order)
+    centers=torch.as_tensor(np.unique([np.array(r[-1]['cameraWorldM'])-np.array(m['worldOriginM']) for r in rows],axis=0),device=device).float()
+    def scale_limit():
+        with torch.no_grad():
+            closest=torch.cdist(p['means'],centers).amin(1)
+            allowed=torch.minimum(torch.maximum(torch.full_like(closest,5.),p['means'].norm(dim=-1)*.02),(.14*closest).clamp_min(.008))
+            p['scales'].copy_(torch.minimum(p['scales'],allowed.log()[:,None]))
+    scale_limit()
     save(p,out/'initial.npz',step,{'degree':a.degree,'origin':m['worldOriginM']})
     for local in range(1,a.steps+1):
         it=step+local;idx=order[(local-1)%len(order)]
@@ -209,7 +222,10 @@ def train(a):
                 g=uv.grad.reshape(-1,2).norm(dim=-1)*a.side
                 score.index_add_(0,ids,g);seen.index_add_(0,ids,torch.ones_like(g))
             opt.step()
-            p['scales'].clamp_(math.log(.002),math.log(5.))
+            p['scales'].clamp_(min=math.log(.002))
+            max_log=torch.maximum(torch.full_like(p['opacities'],5.),p['means'].norm(dim=-1)*.02).log()
+            p['scales'].copy_(torch.minimum(p['scales'],max_log[:,None]))
+            if local%5==0:scale_limit()
             p['quats'].copy_(torch.nn.functional.normalize(p['quats'],dim=-1))
             p['opacities'].clamp_(-9,9)
         if local%a.refine_every==0 and local<=a.steps*.8:
