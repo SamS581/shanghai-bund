@@ -1,0 +1,70 @@
+{
+  "checkpoint": 200,
+  "west": {
+    "seed": {
+      "coveredColorMAE": 0.1836738009005785,
+      "staticCoverage": 0.5424691766466301,
+      "alphaIoU": 0.48063386601407626,
+      "alphaMAE": 0.02474980927737696,
+      "opaqueLeakage": 0.005759953346569091,
+      "premultMAE": 0.01207169990188309
+    },
+    "trained2000": {
+      "coveredColorMAE": 0.13947233504482678,
+      "staticCoverage": 0.7929503179099654,
+      "alphaIoU": 0.6810401969877987,
+      "alphaMAE": 0.014462332773421491,
+      "opaqueLeakage": 0.006631972567577448,
+      "premultMAE": 0.008384272647422872
+    },
+    "holdouts": 28,
+    "limits": "Support-conditioned sparse west architecture, still large extent incomplete."
+  },
+  "near": {
+    "initial": {
+      "coveredColorMAE": 0.10041424371302128,
+      "staticCoverage": 0.8398924211511407,
+      "alphaIoU": 0.2290503108337055,
+      "alphaMAE": 0.1932767353951931,
+      "opaqueLeakage": 0.19771395549178122,
+      "premultMAE": 0.09303926695138216
+    },
+    "phase1": {
+      "coveredColorMAE": 0.18390048798173667,
+      "staticCoverage": 0.6799168936708802,
+      "alphaIoU": 0.3911552758753841,
+      "alphaMAE": 0.05701235570013523,
+      "opaqueLeakage": 0.04843830289319158,
+      "premultMAE": 0.017645479418570177
+    },
+    "phase2_4000": {
+      "coveredColorMAE": 0.19417722169309853,
+      "staticCoverage": 0.6494920459901908,
+      "alphaIoU": 0.4362482945293477,
+      "alphaMAE": 0.04104499276727438,
+      "opaqueLeakage": 0.029505967069417237,
+      "premultMAE": 0.017496758699417116
+    },
+    "phase2_10500": {
+      "coveredColorMAE": 0.20258538722991942,
+      "staticCoverage": 0.6547152737246986,
+      "alphaIoU": 0.43973120567972523,
+      "alphaMAE": 0.04036953235045075,
+      "opaqueLeakage": 0.02915488644503057,
+      "premultMAE": 0.018139190040528774
+    },
+    "layered10500": {
+      "mae": 0.06763958837836981,
+      "psnr": 18.433281803131102,
+      "coverage": 0.7039114028215409,
+      "ssim": 0.6184991359710693
+    },
+    "layeredPrevious": {
+      "mae": 0.06577073372900485,
+      "psnr": 18.95285201072693,
+      "coverage": 0.704012556374073,
+      "ssim": 0.6195633560419083
+    },
+    "status": "Final long alpha pass improved leakage and silhouette but worsened color and full-layered MAE vs previous. Not default; refine only if validated. No additional alpha-only training warranted for this pilot."
+  }
+}
