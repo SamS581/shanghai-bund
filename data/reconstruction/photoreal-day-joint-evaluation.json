@@ -1,0 +1,72 @@
+{
+  "aggregate": {
+    "owner": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.11752776801586151,
+        "fixedSupportedCompositeMAE": 0.11753544211387634,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.002258583437651396,
+        "staticCompositeMAE": 0.12148486822843552,
+        "skyOpacity": 0.0,
+        "waterOpacity": 0.05319111421704292,
+        "selectedArchitectureCoverage": 0.7804405191448113
+      },
+      "warmstart": {
+        "fixedSupportedColorMAE": 0.10929476469755173,
+        "fixedSupportedCompositeMAE": 0.10931974649429321,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.17430251836776733,
+        "staticCompositeMAE": 0.11249834299087524,
+        "skyOpacity": 0.0,
+        "waterOpacity": 0.05319111421704292,
+        "selectedArchitectureCoverage": 0.8202380311271475
+      },
+      "pruned-day": {
+        "fixedSupportedColorMAE": 0.12272481620311737,
+        "fixedSupportedCompositeMAE": 0.12249764800071716,
+        "alphaCoverageOnFixed": 0.9968180000347759,
+        "meanOpacityOutsidePrior": 0.1717807650566101,
+        "staticCompositeMAE": 0.1236676573753357,
+        "skyOpacity": 0.0,
+        "waterOpacity": 0.045751579105854034,
+        "selectedArchitectureCoverage": 0.8156874360493295
+      }
+    },
+    "promenade": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.09824189001134076,
+        "fixedSupportedCompositeMAE": 0.09826986238168492,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 4.27831919716635e-05
+      },
+      "warmstart": {
+        "fixedSupportedColorMAE": 0.10140070217896384,
+        "fixedSupportedCompositeMAE": 0.1014128458600984,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.0020258369919966537
+      },
+      "pruned-day": {
+        "fixedSupportedColorMAE": 0.09961857791227785,
+        "fixedSupportedCompositeMAE": 0.09959220361752236,
+        "alphaCoverageOnFixed": 0.9907890603625604,
+        "meanOpacityOutsidePrior": 0.0020664691714210766
+      }
+    }
+  },
+  "pruning": {
+    "input": 480000,
+    "physicalReject": 61226,
+    "priorOrStereoUnsupported": 84820,
+    "covarianceCapped": 242305,
+    "learnedRetained": 170185,
+    "learnedRemoved": 309815,
+    "boundaryCovarianceShrunk": 79023,
+    "oldRetainedOutsideNewSupport": 146282,
+    "legacyDepthContradicted": 0,
+    "legacySkyContradicted": 0,
+    "tightMasks": true,
+    "final": 316467,
+    "limits": "Masks and geometric proximity derived from training data only; no holdout images read. Old unobserved field remains estimated. Validate owner color and independent promenade views."
+  },
+  "decision": "Retain owner day warmstart and photo surfaces; joint refinement worsens owner color holdout and only marginally improves local day holdouts. Display RGB correction is appropriate for day, not washed dusk/night."
+}
