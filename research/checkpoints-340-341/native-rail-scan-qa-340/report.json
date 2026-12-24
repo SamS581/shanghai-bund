@@ -1,0 +1,72 @@
+{
+  "views": [
+    {
+      "holdout": 0,
+      "zM": 194.02469067501028,
+      "fixedTraceSamples": 449,
+      "priorMedianPixels": 25.465232485977577,
+      "candidateMedianPixels": 2.7580796199950917,
+      "priorMeanPixels": 40.19250834787446,
+      "candidateMeanPixels": 3.6401607284291764,
+      "commonU": [
+        6.9253221612372045,
+        1247.6959505485906
+      ]
+    },
+    {
+      "holdout": 1,
+      "zM": 210.63573633663475,
+      "fixedTraceSamples": 439,
+      "priorMedianPixels": 25.633500820123512,
+      "candidateMedianPixels": 3.562819993470288,
+      "priorMeanPixels": 36.27711355599535,
+      "candidateMeanPixels": 3.914903651150753,
+      "commonU": [
+        10.715846572608257,
+        1245.724173352195
+      ]
+    },
+    {
+      "holdout": 2,
+      "zM": 229.18002361203787,
+      "fixedTraceSamples": 389,
+      "priorMedianPixels": 59.56984305507287,
+      "candidateMedianPixels": 10.159003965318051,
+      "priorMeanPixels": 51.58957903920601,
+      "candidateMeanPixels": 9.491265158285396,
+      "commonU": [
+        10.250608703726812,
+        1248.4545337913478
+      ]
+    },
+    {
+      "holdout": 3,
+      "zM": 247.60370179337954,
+      "fixedTraceSamples": 412,
+      "priorMedianPixels": 14.018690545033618,
+      "candidateMedianPixels": 8.824385487929051,
+      "priorMeanPixels": 14.406870216038605,
+      "candidateMeanPixels": 9.47444929999643,
+      "commonU": [
+        8.542444080601513,
+        1249.0946710274166
+      ]
+    },
+    {
+      "holdout": 4,
+      "zM": 265.28639984022584,
+      "fixedTraceSamples": 403,
+      "priorMedianPixels": 26.92125346147088,
+      "candidateMedianPixels": 7.520935321797919,
+      "priorMeanPixels": 24.180722234075606,
+      "candidateMeanPixels": 7.734714746178189,
+      "commonU": [
+        13.379516511785368,
+        1248.1403743337582
+      ]
+    }
+  ],
+  "meanMedianPriorPixels": 30.32170407353569,
+  "meanMedianCandidatePixels": 6.565044877702081,
+  "limits": "Manually marked visible static top rail on five independently withheld original photos, prior/candidate projected at identical calibrated cameras. Pixel distance to nearest point on sampled line within common image-x range. Geometry-only; not integrated rendering or laser survey."
+}
