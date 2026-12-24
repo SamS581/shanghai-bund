@@ -368,3 +368,22 @@ Modifications: static masks, stereo-derived seed points, learned position,
 anisotropic covariance, opacity, and view-dependent color. The exports
 are distributed as CC BY-SA 4.0. No holdout pixels, raw provider mesh,
 access token or owner-original images are included in these new assets.
+
+### Connected Mapillary route and shared 360-degree Gaussian field
+- `public/mapillaryGaussian360/`: learned parameters derived exclusively
+  from the ten training panoramas in `mapillary-gaussian-360-split.json`.
+  andreymaznyak / Mapillary, CC BY-SA 4.0. Static stereo seed fusion,
+  adjusted covariance, position, opacity and view-dependent color.
+- `public/mapillaryRoute/`: adapted training images/depth surfaces from
+  13 new northern source photos plus a shared measured pavement atlas
+  from all 23 training captures. Individual photo IDs and pose
+  provenance are in `mapillary-route.json`, source links use
+  https://www.mapillary.com/app/?pKey=IMAGE_ID. andreymaznyak / Mapillary,
+  CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+  All new image-derived assets distributed under that license. Dynamic
+  classes masked, measured stereo depths encoded, and fallback images
+  reprojected and inpainted separately. The display ground softens edges
+  and fills holes with a photo-derived stone material; the measured
+  atlas remains available without fill. The route's approximate rail
+  model and water plane are not surveyed. No withheld images, access
+  token, provider raw cluster or owner-original images included.

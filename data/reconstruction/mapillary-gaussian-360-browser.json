@@ -1,0 +1,34 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; derived geographic radiance field",
+  "model": {
+    "count": 100000,
+    "bytes": 9551510,
+    "parts": [
+      "shared-part-00.gz",
+      "shared-part-01.gz",
+      "shared-part-02.gz",
+      "shared-part-03.gz",
+      "shared-part-04.gz",
+      "shared-part-05.gz",
+      "shared-part-06.gz",
+      "shared-part-07.gz",
+      "shared-part-08.gz",
+      "shared-part-09.gz",
+      "shared-part-10.gz",
+      "shared-part-11.gz",
+      "shared-part-12.gz",
+      "shared-part-13.gz",
+      "shared-part-14.gz",
+      "shared-part-15.gz",
+      "shared-part-16.gz",
+      "shared-part-17.gz",
+      "shared-part-18.gz"
+    ]
+  },
+  "strideFloats": 25,
+  "trainingSteps": 1600,
+  "trainingResolution": 384,
+  "trainingResolutionScale": 1,
+  "kernel": 4,
+  "limits": "Single shared 3D field across four headings; no original photos or provider resource bytes in this asset. No complete scene claim."
+}

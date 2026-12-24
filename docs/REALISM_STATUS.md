@@ -851,3 +851,22 @@ intervening buildings. Whole panorama holdouts remain excluded; no
 monocular or geographic depth fill has been labeled measured. This is
 still partial and has internal rather than independent survey validation,
 but it is a large improvement over the 681 sparse eastern seeds.
+
+### Checkpoint 111 — streamed connected 81 m route and trained 360° hybrid
+Northern 1280×640 refinement yielded 408,602 cross-supported samples
+across 13 new training cameras. The packed 1024×512 observed-depth
+surfaces contain 412,641 measured pixels after combining fine/coarse
+support. Twenty-three source nodes are in a single metric corridor
+81.23 m long, with a six-node LRU cache; measured-only mode excludes
+fallback and ground completion. The inferred rail fit has 244 static
+fence/pole samples from seven views and 33.5 cm median residual; the
+longer rail is approximate. The route test crossed 813 sampled steps
+with maximum spatial step 11.4 cm, loaded and evicted source
+neighborhoods, and rendered six locations and a measured-only probe
+without network requests. The display floor feathers measured texture
+edges into an explicitly inferred repeat stone completion.
+The trained 100k four-heading model is also playable in the 35 m hybrid
+with actual learned-only mode and depth-aware compositing against fixed
+physical ground and fixtures; the prior coherent scene remains exposed
+as a comparison. These separate experiments do not claim a complete
+photolike walk or a trained northern Gaussian field.

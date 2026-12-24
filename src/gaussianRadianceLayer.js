@@ -1,0 +1,79 @@
+import * as THREE from 'three';
+import {assetUrl} from './assets.js';
+// A single geographic parameter cloud serves all heading angles. Layer draws
+// in the same framebuffer as the coherent scene and rejects fragments behind
+// physically rendered ground/fixture depth. No camera-facing image planes.
+export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
+ const viewport=renderer.getDrawingBufferSize(new THREE.Vector2());
+ const trainingSize=meta.trainingResolution*meta.trainingResolutionScale;
+ const chunks=await Promise.all(spec.parts.map(async p=>{
+  const r=await fetch(assetUrl('mapillaryGaussian360/'+p));if(!r.ok)throw Error('Missing Gaussian chunk '+p);return r.arrayBuffer();
+ }));
+ const buf=await new Response(new Blob(chunks).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ const count=new DataView(buf).getUint32(0,true),data=new Float32Array(buf,4);
+ if(data.length!==count*25||count!==spec.count)throw Error('Invalid shared Gaussian model');
+ const scene=new THREE.Scene(),g=new THREE.InstancedBufferGeometry();
+ g.setAttribute('position',new THREE.Float32BufferAttribute([-1,-1,0,1,-1,0,1,1,0,-1,1,0],3));g.setIndex([0,1,2,0,2,3]);g.instanceCount=count;
+ const fields=[['center',3,0],['axis0',3,3],['axis1',3,6],['axis2',3,9],['dc',3,12],['shR',3,15],['shG',3,18],['shB',3,21],['opacity',1,24]];
+ const attrs=fields.map(([name,num,offset])=>{const attr=new THREE.InstancedBufferAttribute(new Float32Array(count*num),num).setUsage(THREE.DynamicDrawUsage);g.setAttribute(name,attr);return {attr,num,offset}});
+ const u={viewport:{value:viewport},kernelScale:{value:1},kernelRadius:{value:meta.kernel},physicalDepth:{value:null},usePhysicalDepth:{value:false},near:{value:camera.near},far:{value:camera.far}};
+ const material=new THREE.ShaderMaterial({uniforms:u,vertexShader:`
+ attribute vec3 center;attribute vec3 axis0;attribute vec3 axis1;attribute vec3 axis2;attribute vec3 dc;attribute vec3 shR;attribute vec3 shG;attribute vec3 shB;attribute float opacity;
+ uniform vec2 viewport;uniform float kernelScale;uniform float kernelRadius;
+ varying vec2 q0;varying vec3 tint;varying float alpha0;varying float centerDepth;
+ vec2 projectedAxis(vec3 a,vec3 v,float z,vec2 f){return f*(a.xy/z+v.xy*a.z/(z*z));}
+ void main(){
+  vec3 v=(viewMatrix*vec4(center,1.)).xyz;float z=-v.z;centerDepth=z;
+  if(z<=.25){gl_Position=vec4(2.,2.,2.,1.);q0=vec2(5.);alpha0=0.;tint=vec3(0.);return;}
+  vec2 f=vec2(projectionMatrix[0][0]*viewport.x*.5,projectionMatrix[1][1]*viewport.y*.5);
+  vec2 a=projectedAxis(mat3(viewMatrix)*axis0,v,z,f);
+  vec2 b=projectedAxis(mat3(viewMatrix)*axis1,v,z,f);
+  vec2 c=projectedAxis(mat3(viewMatrix)*axis2,v,z,f);
+  float xx=a.x*a.x+b.x*b.x+c.x*c.x,xy=a.x*a.y+b.x*b.y+c.x*c.y,yy=a.y*a.y+b.y*b.y+c.y*c.y;
+  float eig=.5*(xx+yy+sqrt((xx-yy)*(xx-yy)+4.*xy*xy+1e-8));
+  float shrink=min(1.,pow(kernelRadius*.62*kernelScale,2.)/max(1e-6,eig));
+  xx=xx*shrink+.20*kernelScale*kernelScale;xy*=shrink;yy=yy*shrink+.20*kernelScale*kernelScale;
+  float l0=sqrt(max(xx,1e-8)),l10=xy/l0,l1=sqrt(max(yy-l10*l10,1e-8));
+  q0=position.xy*3.16227766;vec2 offset=vec2(l0*q0.x,l10*q0.x+l1*q0.y);
+  vec4 clip=projectionMatrix*vec4(v,1.);clip.xy+=offset*2./viewport*clip.w;gl_Position=clip;
+  vec3 dir=normalize(cameraPosition-center);vec3 logits=dc+vec3(dot(shR,dir),dot(shG,dir),dot(shB,dir));
+  tint=1./(1.+exp(-clamp(logits,vec3(-12.),vec3(12.))));alpha0=opacity;
+ }`,fragmentShader:`
+ varying vec2 q0;varying vec3 tint;varying float alpha0;varying float centerDepth;
+ uniform vec2 viewport;uniform sampler2D physicalDepth;uniform bool usePhysicalDepth;uniform float near,far;
+ void main(){
+  float mahal=dot(q0,q0);if(mahal>10.)discard;float a=min(.985,alpha0*exp(-.5*mahal));if(a<.0008)discard;
+  if(usePhysicalDepth){float d=texture2D(physicalDepth,gl_FragCoord.xy/viewport).r;if(d<.9999999){
+    float z=near*far/(far-d*(far-near));
+    // A small tolerance permits measured radiance on a near-coplanar fixture,
+    // but obscured building and vegetation splats do not leak through ground.
+    if(centerDepth>z+max(.12,.018*z))discard;
+  }}
+  gl_FragColor=vec4(tint,a);
+ }`,transparent:true,depthTest:false,depthWrite:false,side:THREE.DoubleSide,blending:THREE.NormalBlending,toneMapped:false});
+ const obj=new THREE.Mesh(g,material);obj.frustumCulled=false;scene.add(obj);
+ const order=Array.from({length:count},(_,i)=>i),depth=new Float32Array(count),oldDir=new THREE.Vector3(),d=new THREE.Vector3();
+ let ready=false;
+ function sort(){
+  camera.getWorldDirection(d);if(ready&&oldDir.dot(d)>.99995)return;
+  oldDir.copy(d);ready=true;
+  // Camera translation changes every projected depth by the same offset,
+  // so order needs refreshing only when heading/pitch changes.
+  for(let i=0;i<count;i++)depth[i]=data[25*i]*d.x+data[25*i+1]*d.y+data[25*i+2]*d.z;
+  order.sort((i,j)=>depth[j]-depth[i]);
+  for(const {attr,num,offset} of attrs){const dst=attr.array;for(let i=0;i<count;i++){const k=25*order[i]+offset,ofs=i*num;for(let j=0;j<num;j++)dst[ofs+j]=data[k+j]}attr.needsUpdate=true}
+ }
+ function resize(){renderer.getDrawingBufferSize(viewport);u.kernelScale.value=viewport.y/trainingSize*Math.tan(THREE.MathUtils.degToRad(44))/Math.tan(THREE.MathUtils.degToRad(camera.fov/2));u.near.value=camera.near;u.far.value=camera.far;}
+ function draw(depthTexture=null,clear=false){camera.updateMatrixWorld(true);sort();resize();u.physicalDepth.value=depthTexture;u.usePhysicalDepth.value=!!depthTexture;const old=renderer.autoClear;renderer.autoClear=clear;renderer.render(scene,camera);renderer.autoClear=old;}
+ const overlay=new THREE.WebGLRenderTarget(viewport.x,viewport.y,{depthBuffer:false});
+ const screenScene=new THREE.Scene(),ortho=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
+ const screenMat=new THREE.ShaderMaterial({uniforms:{radiance:{value:overlay.texture}},transparent:true,depthTest:false,depthWrite:false,toneMapped:false,vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position,1.);}',fragmentShader:`varying vec2 vUv;uniform sampler2D radiance;void main(){vec4 q=texture2D(radiance,vUv);if(q.a<.02)discard;float strength=q.a*smoothstep(.35,.84,q.a);gl_FragColor=vec4(q.rgb/max(q.a,.001),strength);}`});
+ screenScene.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),screenMat));
+ function composite(depthTexture){
+  resize();if(overlay.width!==viewport.x||overlay.height!==viewport.y)overlay.setSize(viewport.x,viewport.y);
+  const target=renderer.getRenderTarget(),color=renderer.getClearColor(new THREE.Color()),alpha=renderer.getClearAlpha(),old=renderer.autoClear;
+  renderer.setRenderTarget(overlay);renderer.setClearColor(0x000000,0);renderer.clear();draw(depthTexture,false);
+  renderer.setRenderTarget(target);renderer.setClearColor(color,alpha);renderer.autoClear=false;renderer.render(screenScene,ortho);renderer.autoClear=old;
+ }
+ resize();return {count,draw,composite,resize,scene};
+}

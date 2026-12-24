@@ -1,0 +1,126 @@
+import * as THREE from 'three';
+import meta from '../data/reconstruction/mapillary-route.json' with {type:'json'};
+import {assetUrl} from './assets.js';
+// Stream calibrated source neighborhoods: no 23-view synchronous texture load.
+// Every source's cross-supported geometry is in the same local metric frame.
+const params=new URLSearchParams(location.search),capture=params.has('capture'),loader=new THREE.TextureLoader();
+const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.06,2800);camera.rotation.order='YXZ';
+const renderer=new THREE.WebGLRenderer({antialias:false});renderer.setPixelRatio(Math.min(devicePixelRatio,1.25));renderer.setSize(innerWidth,innerHeight);renderer.setClearColor(0x10151d,1);document.querySelector('#view').append(renderer.domElement);
+const anchors=meta.views.map(q=>new THREE.Vector3(...q.pose.cameraLocalM)),[pa,pb,pc]=meta.ground.planeYXZ,[xmin,zmin,xmax,zmax]=meta.ground.boundsXZ;
+const gy=(x,z)=>pa*x+pb*z+pc,span=anchors[0].z-anchors.at(-1).z;
+function centerX(z){for(let i=0;i<anchors.length-1;i++){const a=anchors[i],b=anchors[i+1];if(z<=a.z&&z>=b.z)return THREE.MathUtils.lerp(a.x,b.x,(z-a.z)/(b.z-a.z))}return z>anchors[0].z?anchors[0].x:anchors.at(-1).x}
+function edge(z){const old=11.8+(z+63.9)*.045,n=meta.rail.xAtZMinus64+meta.rail.dxDz*(z+64),w=THREE.MathUtils.smoothstep(-z,58,72);return THREE.MathUtils.lerp(old,n,w)}
+function clampWalk(x,z){z=THREE.MathUtils.clamp(z,anchors.at(-1).z,anchors[0].z);x=THREE.MathUtils.clamp(x,centerX(z)-2,centerX(z)+2);return new THREE.Vector3(x,gy(x,z)+1.68,z)}
+const [atlas,displayAtlas,tile,stone,waterTile]=await Promise.all([loader.loadAsync(assetUrl('mapillaryRoute/ground.webp')),loader.loadAsync(assetUrl('mapillaryRoute/ground-display.webp')),loader.loadAsync(assetUrl('mapillaryPilot/ground-fallback-tile.webp')),loader.loadAsync(assetUrl('materials/waterfront-granite-color.webp')),loader.loadAsync(assetUrl('mapillaryPilot/water-tile.webp'))]);
+for(const t of [atlas,displayAtlas,tile,stone,waterTile])t.colorSpace=THREE.SRGBColorSpace;for(const t of [tile,stone,waterTile]){t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=4}
+function ribbon(atlasUV,offset){
+ const g=new THREE.BufferGeometry(),P=[],UV=[],ix=[];
+ for(let i=0;i<=144;i++){const z=THREE.MathUtils.lerp(zmin,zmax,i/144);for(const x of [Math.max(xmin,centerX(z)-7.2),edge(z)+.08]){P.push(x,gy(x,z)+offset,z);UV.push(...(atlasUV?[(x-xmin)/(xmax-xmin),1-(z-zmin)/(zmax-zmin)]:[x/2.5,z/2.5]))}if(i){let j=i*2;ix.push(j-2,j,j-1,j-1,j,j+1)}}
+ g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));g.setIndex(ix);return g
+}
+const floor=new THREE.Mesh(ribbon(true,.012),new THREE.MeshBasicMaterial({map:atlas,alphaTest:.65,side:THREE.DoubleSide,toneMapped:false})),displayFloor=new THREE.Mesh(ribbon(true,.012),new THREE.MeshBasicMaterial({map:displayAtlas,side:THREE.DoubleSide,toneMapped:false}));
+const rail=new THREE.Group(),dark=new THREE.MeshBasicMaterial({color:0x454646}),granite=new THREE.MeshBasicMaterial({map:stone,color:0xb5b5b5});
+const railGeo=new THREE.CylinderGeometry(.025,.025,1,8),postGeo=new THREE.CylinderGeometry(.045,.045,1,8),plinthGeo=new THREE.BoxGeometry(.50,.93,.50),capGeo=new THREE.BoxGeometry(.61,.065,.61);
+function beam(A,B,geo,mat){const a=new THREE.Vector3(...A),b=new THREE.Vector3(...B),d=b.clone().sub(a),m=new THREE.Mesh(geo,mat);m.position.copy(a).add(b).multiplyScalar(.5);m.scale.y=d.length();m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());rail.add(m)}
+for(let z=zmin;z<zmax;z+=1.4){const zz=Math.min(zmax,z+1.4),x=edge(z),xx=edge(zz),y=gy(x,z),yy=gy(xx,zz);for(const h of [.36,.54,.72,1.03])beam([x,y+h,z],[xx,yy+h,zz],railGeo,dark);beam([x-.20,y+.12,z],[x,y+1.04,z],postGeo,dark)}
+for(let z=-108;z<-19;z+=10.4){const x=edge(z),y=gy(x,z);for(const [g,off] of [[plinthGeo,.465],[capGeo,.96]]){const m=new THREE.Mesh(g,granite);m.position.set(x,y+off,z);rail.add(m)}}
+// The lower river elevation and physical rail are approximate. The shared
+// measured floor is the authoritative walkable height function.
+const waterGeo=new THREE.PlaneGeometry(1100,340),waterX=550;waterGeo.rotateX(-Math.PI/2);waterGeo.translate(waterX,-5.6,-65);
+function projectedWater(tex,pose){
+ const R=pose.rotationCameraToWorld,m=new THREE.Matrix3().set(R[0][0],R[1][0],R[2][0],R[0][1],R[1][1],R[2][1],R[0][2],R[1][2],R[2][2]);
+ const mat=new THREE.ShaderMaterial({uniforms:{photo:{value:tex},source:{value:new THREE.Vector3(...pose.cameraLocalM)},rot:{value:m},tile:{value:waterTile}},side:THREE.DoubleSide,vertexShader:`varying vec3 p0;void main(){p0=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(p0,1.);}`,fragmentShader:`varying vec3 p0;uniform sampler2D photo,tile;uniform vec3 source;uniform mat3 rot;void main(){vec3 r=normalize(rot*(p0-source));float u=fract(atan(r.x,-r.z)/6.28318530718+1.),v=.5+asin(clamp(r.y,-1.,1.))/3.14159265;vec3 c=texture2D(photo,vec2(u,v)).rgb;c=mix(texture2D(tile,p0.xz/6.5).rgb,c,smoothstep(24.,65.,length(p0.xz-source.xz)));gl_FragColor=vec4(c,1.);
+#include <colorspace_fragment>
+}`});
+ return new THREE.Mesh(waterGeo,mat)
+}
+function sphere(C,R,tex){
+ const P=[],UV=[],ix=[],w=128,h=64;
+ for(let y=0;y<=h;y++)for(let x=0;x<=w;x++){const u=x/w,v=y/h,az=u*Math.PI*2,el=(.5-v)*Math.PI,q=[Math.cos(el)*Math.sin(az),Math.sin(el),-Math.cos(el)*Math.cos(az)],r=R.map(a=>a.reduce((s,n,k)=>s+n*q[k],0));P.push(...r.map((n,j)=>C[j]+1900*n));UV.push(u,1-v)}
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){const a=y*(w+1)+x,b=a+1,c=a+w+1,d=c+1;ix.push(a,c,b,b,c,d)}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));g.setIndex(ix);
+ return new THREE.Mesh(g,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,toneMapped:false}));
+}
+const cache=new Map(),pending=new Map();const limit=6;let loadedTotal=0,evictedTotal=0,maxResident=0,loadError=null;
+function evict(i){const v=cache.get(i);if(!v)return;v.geom.dispose();v.mat.dispose();v.rgb.dispose();v.back.dispose();v.sky.geometry.dispose();v.sky.material.dispose();v.water.material.dispose();cache.delete(i);evictedTotal++}
+function rank(){return anchors.map((a,i)=>({i,d:Math.hypot(a.x-camera.position.x,a.z-camera.position.z)})).sort((a,b)=>a.d-b.d)}
+function trim(){const protectedIds=new Set(rank().slice(0,3).map(q=>q.i));while(cache.size>limit){let victim=[...cache.keys()].find(i=>!protectedIds.has(i));if(victim===undefined)break;evict(victim)}maxResident=Math.max(maxResident,cache.size)}
+async function loadSource(i){
+ const q=meta.views[i],prefix=q.assetBase,C=q.pose.cameraLocalM,R=q.pose.rotationCameraToWorld;
+ const [rgb,depth,back]=await Promise.all([loader.loadAsync(assetUrl(prefix+'-photo.webp')),loader.loadAsync(assetUrl(prefix+'-depth.webp')),loader.loadAsync(assetUrl(prefix+q.fallbackSuffix))]);rgb.colorSpace=back.colorSpace=THREE.SRGBColorSpace;rgb.anisotropy=4;
+ const cv=document.createElement('canvas');cv.width=depth.image.width;cv.height=depth.image.height;const ctx=cv.getContext('2d',{willReadFrequently:true});ctx.drawImage(depth.image,0,0);const pixels=ctx.getImageData(0,0,cv.width,cv.height).data;depth.dispose();
+ const W=640,H=320,N=(W+1)*(H+1),P=new Float32Array(N*3),UV=new Float32Array(N*2),D=new Float32Array(N),F=new Uint8Array(N),ix=[];
+ for(let y=0;y<=H;y++)for(let x=0;x<=W;x++){
+  const i=y*(W+1)+x,u=x/W,v=y/H,k=(Math.min(cv.height-1,Math.floor(v*cv.height))*cv.width+Math.min(cv.width-1,Math.floor((u%1)*cv.width)))*4,d=.4*Math.pow(1800/.4,(pixels[k]*256+pixels[k+1])/65535);
+  const az=2*Math.PI*u,el=(.5-v)*Math.PI,rr=[Math.cos(el)*Math.sin(az),Math.sin(el),-Math.cos(el)*Math.cos(az)];
+  for(let j=0;j<3;j++)P[i*3+j]=C[j]+d*(R[j][0]*rr[0]+R[j][1]*rr[1]+R[j][2]*rr[2]);
+  D[i]=d;F[i]=pixels[k+2];UV[2*i]=u;UV[2*i+1]=1-v;
+ }
+ function tri(a,b,c){
+  if(F[a]<230||F[b]<230||F[c]<230)return;
+  const lo=Math.min(D[a],D[b],D[c]),hi=Math.max(D[a],D[b],D[c]);if(hi-lo>Math.max(.18,.15*lo))return;
+  if([a,b,c].every(i=>Math.abs(P[i*3+1]-gy(P[i*3],P[i*3+2]))<.13))return;
+  const cx=(P[a*3]+P[b*3]+P[c*3])/3,cy=(P[a*3+1]+P[b*3+1]+P[c*3+1])/3,cz=(P[a*3+2]+P[b*3+2]+P[c*3+2])/3,h=cy-gy(cx,cz);
+  // Open Huangpu water has no static architecture between the near rail
+  // and the opposite bank. Reject cross-match islands in that volume.
+  if(cx>edge(cz)+1.3&&cx<300)return;
+  if(cx>centerX(cz)-1.5&&cx<edge(cz)+1.3&&h>5.6)return;
+  if(Math.abs(cx-centerX(cz))<2.4&&h>.20&&h<2.6)return;
+  if(cx>300&&(cy< -6||cy>450))return;
+  ix.push(a,b,c)
+ }
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){const a=y*(W+1)+x,b=a+1,c=a+W+1,d=c+1;tri(a,c,b);tri(b,c,d)}
+ const geom=new THREE.BufferGeometry();geom.setAttribute('position',new THREE.BufferAttribute(P,3));geom.setAttribute('uv',new THREE.BufferAttribute(UV,2));geom.setIndex(ix);
+ const mat=new THREE.MeshBasicMaterial({map:rgb,side:THREE.DoubleSide,alphaTest:.65,toneMapped:false}),mesh=new THREE.Mesh(geom,mat);mesh.frustumCulled=false;
+ const scene=new THREE.Scene();scene.add(mesh,displayFloor.clone(),rail.clone());
+ const measured=new THREE.Scene();measured.add(mesh.clone(),floor.clone());
+ const sky=sphere(C,R,back),water=projectedWater(back,q.pose),fallback=new THREE.Scene();fallback.add(sky,water);
+ return {scene,measured,fallback,geom,mat,rgb,back,sky,water,triangles:ix.length/3}
+}
+function ensure(i){if(cache.has(i)){let v=cache.get(i);cache.delete(i);cache.set(i,v);return Promise.resolve(v)}if(pending.has(i))return pending.get(i);
+ const p=loadSource(i).then(v=>{cache.set(i,v);pending.delete(i);loadedTotal++;trim();return v}).catch(err=>{pending.delete(i);loadError=String(err);throw err});pending.set(i,p);return p}
+async function prepare(){const selected=rank().slice(0,3);await Promise.all(selected.map(q=>ensure(q.i)));trim();return selected}
+function requestNear(){for(const q of rank().slice(0,4))if(!cache.has(q.i)&&!pending.has(q.i)&&pending.size<3)ensure(q.i).catch(console.error)}
+function target(){const d=renderer.getDrawingBufferSize(new THREE.Vector2()),t=new THREE.WebGLRenderTarget(d.x,d.y,{depthBuffer:true});t.depthTexture=new THREE.DepthTexture(t.width,t.height,THREE.UnsignedIntType);return t}
+const slots=[target(),target(),target()],fallback=target(),screen=new THREE.Scene(),ortho=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
+const un={t0:{value:slots[0].texture},t1:{value:slots[1].texture},t2:{value:slots[2].texture},z0:{value:slots[0].depthTexture},z1:{value:slots[1].depthTexture},z2:{value:slots[2].depthTexture},fb:{value:fallback.texture},weights:{value:new THREE.Vector3()},near:{value:camera.near},far:{value:camera.far},mode:{value:0}};
+const composite=new THREE.ShaderMaterial({uniforms:un,depthTest:false,depthWrite:false,vertexShader:`varying vec2 uv0;void main(){uv0=uv;gl_Position=vec4(position,1.);}`,fragmentShader:`
+ varying vec2 uv0;uniform sampler2D t0,t1,t2,z0,z1,z2,fb;uniform vec3 weights;uniform float near,far;uniform int mode;
+ float meters(float z){return near*far/(far-z*(far-near));}
+ void main(){vec3 col[3];col[0]=texture2D(t0,uv0).rgb;col[1]=texture2D(t1,uv0).rgb;col[2]=texture2D(t2,uv0).rgb;
+ float ds[3];ds[0]=texture2D(z0,uv0).r;ds[1]=texture2D(z1,uv0).r;ds[2]=texture2D(z2,uv0).r;
+ int best=0;float wb=-1.;for(int i=0;i<3;i++){if(ds[i]<.9999999&&weights[i]>0.00001&&weights[i]>wb){best=i;wb=weights[i];}}
+ vec3 outcol=mode==1?vec3(.035,.04,.055):texture2D(fb,uv0).rgb;
+ if(wb>=0.){outcol=col[best];float d=meters(ds[best]),den=wb;vec3 sum=outcol*wb;
+  for(int i=0;i<3;i++){if(i==best||ds[i]>=.9999999||weights[i]<=.00001)continue;float dd=abs(meters(ds[i])-d);if(dd<max(.22,.037*d)&&length(col[i]-col[best])<.18){sum+=col[i]*weights[i];den+=weights[i];}}outcol=sum/den;}
+ gl_FragColor=vec4(outcol,1.);
+ #include <colorspace_fragment>
+ }`});screen.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),composite));
+let measuredOnly=false,eyeHeight=true;
+function direction(x,y,z){camera.up.set(0,1,0);camera.lookAt(camera.position.clone().add(new THREE.Vector3(x,y,z)))}
+function place(x,y,z){camera.position.set(x,y,z)}
+function select(i){const p=anchors[i];place(p.x,eyeHeight?gy(p.x,p.z)+1.68:p.y,p.z);direction(-1,-.06,0)}
+function render(){
+ if(!capture)requestNear();const active=rank().filter(q=>cache.has(q.i)).slice(0,3);if(!active.length)return;
+ const wt=active.map(q=>1/Math.pow(.65+q.d,2.5));while(wt.length<3)wt.push(0);un.weights.value.set(...wt);un.mode.value=measuredOnly?1:0;
+ for(let j=0;j<3;j++){renderer.setRenderTarget(slots[j]);renderer.clear();if(active[j]){let v=cache.get(active[j].i);renderer.render(measuredOnly?v.measured:v.scene,camera)}}
+ renderer.setRenderTarget(fallback);renderer.clear();if(!measuredOnly)renderer.render(cache.get(active[0].i).fallback,camera);renderer.setRenderTarget(null);renderer.render(screen,ortho);
+ document.querySelector('#status').textContent=(measuredOnly?'Measured surfaces only':'Streamed photographic reconstruction')+' · '+(anchors[0].z-camera.position.z).toFixed(1)+' / '+span.toFixed(1)+' m · '+cache.size+'/'+limit+' source nodes cached'+(loadError?' · source load failed':'');
+}
+select(7);await prepare();
+const buttons=Object.fromEntries([...document.querySelectorAll('button')].map(b=>[b.id,b]));Object.values(buttons).forEach(b=>b.hidden=true);
+function button(id,label,fn){const b=buttons[id];b.hidden=false;b.textContent=label;b.onclick=async()=>{fn();await prepare();render()}}
+button('start','Walk connected capture route',()=>renderer.domElement.requestPointerLock());
+button('east','Face Pudong',()=>direction(1,-.04,0));button('west','Face historic Bund',()=>direction(-1,-.04,0));button('north','Northern end',()=>select(anchors.length-1));button('south','Southern end',()=>select(0));button('geo-skyline','Look along north promenade',()=>direction(0,-.06,-1));button('owner-skyline','Look along south promenade',()=>direction(0,-.06,1));
+button('photo','Show measured surfaces only',()=>{measuredOnly=!measuredOnly;buttons.photo.textContent=measuredOnly?'Show photographic fallback':'Show measured surfaces only'});
+button('plaza','Capture-height inspection',()=>{eyeHeight=!eyeHeight;const p=anchors[rank()[0].i];camera.position.y=eyeHeight?gy(camera.position.x,camera.position.z)+1.68:p.y;buttons.plaza.textContent=eyeHeight?'Capture-height inspection':'Return to eye height'});
+button('mapillary-gaussian360','Return to trained 35 m pilot',()=>location.search='?mapillaryPilot=1&gaussian360=1'+(capture?'&capture=1':''));button('connected-elevation','Return to mapped waterfront',()=>location.search='?realism=1&elevation=connected&plaza=1');
+document.querySelector('#studies').hidden=true;document.querySelector('header h1').textContent='The Bund · connected capture';document.querySelector('header p').textContent=span.toFixed(0)+' m · streamed measured stereo + fused ground · appearance fallback';
+document.querySelector('#guide p').textContent='WASD / arrows · mouse look · bounded metric corridor · Esc to release';const att=document.querySelector('#attribution');att.textContent='andreymaznyak / Mapillary · CC BY-SA 4.0';att.href='https://www.mapillary.com/app/?pKey=2344813279635492';document.querySelector('#height-credit').hidden=true;document.querySelector('#facade-credit').hidden=true;
+const keys=new Set();addEventListener('keydown',e=>keys.add(e.code));addEventListener('keyup',e=>keys.delete(e.code));addEventListener('blur',()=>keys.clear());
+addEventListener('mousemove',e=>{if(document.pointerLockElement!==renderer.domElement)return;camera.rotateOnWorldAxis(new THREE.Vector3(0,1,0),-e.movementX*.002);const q=camera.quaternion.clone();camera.rotateX(-e.movementY*.002);if(Math.abs(camera.getWorldDirection(new THREE.Vector3()).y)>.98)camera.quaternion.copy(q)});
+document.addEventListener('pointerlockchange',()=>{document.querySelector('#guide').style.visibility=document.pointerLockElement?'hidden':'visible';document.body.classList.toggle('immersive',!!document.pointerLockElement);keys.clear()});
+addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();const d=renderer.getDrawingBufferSize(new THREE.Vector2());[...slots,fallback].forEach(t=>t.setSize(d.x,d.y));render()});
+let last=performance.now();function frame(now){const dt=Math.min(.05,Math.max(0,(now-last)/1000));last=now;const f=+(keys.has('KeyW')||keys.has('ArrowUp'))-+(keys.has('KeyS')||keys.has('ArrowDown')),s=+(keys.has('KeyD')||keys.has('ArrowRight'))-+(keys.has('KeyA')||keys.has('ArrowLeft'));const d=camera.getWorldDirection(new THREE.Vector3());d.y=0;d.normalize();if(f||s){const q=camera.position.clone().addScaledVector(d,f*dt*1.55).addScaledVector(new THREE.Vector3(-d.z,0,d.x),s*dt*1.55),p=clampWalk(q.x,q.z);if(!eyeHeight)p.y=camera.position.y;camera.position.copy(p)}render();if(!capture)requestAnimationFrame(frame)}
+window.__bundRoute={camera,renderer,anchors,span,place,direction,select,clampWalk,groundY:gy,prepare,render,eye:v=>eyeHeight=v,measured:v=>measuredOnly=v,stats:()=>({resident:cache.size,limit,maxResident,loadCount:loadedTotal,evictions:evictedTotal,pending:pending.size,trainIds:meta.views.map(q=>q.id),cachedIds:[...cache.keys()].map(i=>meta.views[i].id),triangles:[...cache.values()].map(v=>v.triangles),error:loadError})};
+frame(last+1);

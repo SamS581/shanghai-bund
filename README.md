@@ -256,3 +256,17 @@ translate freely within the bounded strip. Gray denotes missing coverage;
 the east-facing skyline/ground are not reconstructed in this experiment.
 Return to the coherent pilot or the main mapped experience for those
 regions. See the held-out validation in docs/REALISM_STATUS.md.
+
+**2026 trained 360° pilot:** one shared trained 100,000-Gaussian static
+field in all four viewing directions within the 35 m pilot. The default
+hybrid combines the learned radiance field with coherent ground/fixtures
+and separate photo fallback. Compare previous coherent mode and show
+the learned geometry alone. Gray in learned-only view is unsupported.
+
+**2026 connected 81 m capture:** a continuous extension of the pilot
+northward. Twenty-three training captures share one coordinate frame
+and a 1,064 m² independently supported pavement atlas. The player can
+move continuously within the bounded corridor; the local source cache
+holds no more than six nodes. Measured-only mode omits the appearance
+fallback and inferred ground completion. This longer version is still a
+partial reconstruction, not a full lifelike 490 m environment.
