@@ -1,0 +1,199 @@
+{
+  "tile": "tile-11",
+  "segment": "corridor",
+  "ground": "blended actual fitted planes",
+  "boundsXZ": [
+    50.805,
+    217.75,
+    72.27,
+    255.89499999999998
+  ],
+  "texelM": 0.015,
+  "dimensions": [
+    1431,
+    2543
+  ],
+  "trainViews": 16,
+  "alignedViews": 3,
+  "observedAreaM2": 328.2795,
+  "sourceDiagnostics": [
+    {
+      "trainZ": 207.449951171875,
+      "validTexels": 44189,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 213.50833129882812,
+      "validTexels": 158942,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 216.39141845703125,
+      "validTexels": 285904,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 219.81668090820312,
+      "validTexels": 457830,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 222.67645263671875,
+      "validTexels": 434973,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 226.022705078125,
+      "validTexels": 666361,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 231.96107482910156,
+      "validTexels": 789794,
+      "anchor": false,
+      "alignmentAccepted": true,
+      "inliers": 22,
+      "medianInlierM": 0.01438458762091247,
+      "affine": [
+        [
+          0.9998661621277692,
+          0.0025520108831792523,
+          -2.1109191962508578
+        ],
+        [
+          -0.0025520108831792523,
+          0.9998661621277692,
+          5.121942067912957
+        ]
+      ]
+    },
+    {
+      "trainZ": 235.1704864501953,
+      "validTexels": 816514,
+      "anchor": true,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 238.50808715820312,
+      "validTexels": 763580,
+      "anchor": false,
+      "alignmentAccepted": true,
+      "inliers": 20,
+      "medianInlierM": 0.013699413509317521,
+      "affine": [
+        [
+          0.9994253558765396,
+          -0.006359440930807264,
+          10.53648176798022
+        ],
+        [
+          0.006359440930807264,
+          0.9994253558765396,
+          -4.73530844243355
+        ]
+      ]
+    },
+    {
+      "trainZ": 241.1016845703125,
+      "validTexels": 759252,
+      "anchor": false,
+      "alignmentAccepted": true,
+      "inliers": 20,
+      "medianInlierM": 0.01435353491740702,
+      "affine": [
+        [
+          0.9977066230900615,
+          -0.009027960336751741,
+          16.122757027935396
+        ],
+        [
+          0.009027960336751741,
+          0.9977066230900615,
+          -6.215665305675768
+        ]
+      ]
+    },
+    {
+      "trainZ": 244.2705841064453,
+      "validTexels": 764502,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 249.60675048828125,
+      "validTexels": 575720,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 253.1771240234375,
+      "validTexels": 464984,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 256.4574279785156,
+      "validTexels": 344996,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 259.1093444824219,
+      "validTexels": 244491,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    },
+    {
+      "trainZ": 262.1031494140625,
+      "validTexels": 170317,
+      "anchor": false,
+      "alignmentAccepted": false,
+      "inliers": 0,
+      "medianInlierM": null,
+      "affine": null
+    }
+  ],
+  "limits": "Fixed blended measured planes and previous observed footprint; bounded walking corridor; top four original-photo projections and color agreement >=2. Small training-only ortho affine corrections accepted only under tight bounds. No missing ground invented. Independent appearance QA still required."
+}

@@ -1,0 +1,59 @@
+{
+  "views": [
+    {
+      "holdoutOrdinal": 0,
+      "cameraZ": 229.18002361203787,
+      "fixedPixels": 104683,
+      "oldConsensusSharp": [
+        {
+          "MAE": 0.04958077892661095,
+          "gradientMAE": 0.11909841330684588,
+          "gradientRMS": 0.006063840605387155
+        },
+        {
+          "MAE": 0.05265798419713974,
+          "gradientMAE": 0.1330322603007612,
+          "gradientRMS": 0.06860975307142489
+        },
+        {
+          "MAE": 0.052885282784700394,
+          "gradientMAE": 0.13793013596846967,
+          "gradientRMS": 0.08113516648805938
+        }
+      ]
+    },
+    {
+      "holdoutOrdinal": 1,
+      "cameraZ": 247.60370179337954,
+      "fixedPixels": 64413,
+      "oldConsensusSharp": [
+        {
+          "MAE": 0.05813875049352646,
+          "gradientMAE": 0.07753247065638133,
+          "gradientRMS": 0.008264787504440166
+        },
+        {
+          "MAE": 0.0664580762386322,
+          "gradientMAE": 0.10002483106897857,
+          "gradientRMS": 0.07594568688436074
+        },
+        {
+          "MAE": 0.06765582412481308,
+          "gradientMAE": 0.1059955927980347,
+          "gradientRMS": 0.08705627073911193
+        }
+      ]
+    }
+  ],
+  "meanMAE": [
+    0.0538597647100687,
+    0.05955803021788597,
+    0.06027055345475674
+  ],
+  "meanGradientMAE": [
+    0.0983154419816136,
+    0.1165285456848699,
+    0.12196286438325218
+  ],
+  "limits": "2 independently withheld whole photos selected geometrically only, fixed supported pavement mask; CPU evaluation not actual browser."
+}

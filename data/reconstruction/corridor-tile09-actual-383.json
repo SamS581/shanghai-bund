@@ -1,0 +1,56 @@
+{
+  "tile": "tile-09",
+  "views": [
+    {
+      "holdoutOrdinal": 0,
+      "fixedPixels": 6648,
+      "reference": {
+        "fixedMAE": 0.0,
+        "wholeMAE": 0.0
+      },
+      "baseline": {
+        "fixedMAE": 0.050212960690259933,
+        "wholeMAE": 0.08197111636400223
+      },
+      "candidate": {
+        "fixedMAE": 0.028364522382616997,
+        "wholeMAE": 0.07739035040140152
+      }
+    },
+    {
+      "holdoutOrdinal": 1,
+      "fixedPixels": 4796,
+      "reference": {
+        "fixedMAE": 0.0,
+        "wholeMAE": 0.0
+      },
+      "baseline": {
+        "fixedMAE": 0.0725356712937355,
+        "wholeMAE": 0.09670120477676392
+      },
+      "candidate": {
+        "fixedMAE": 0.037338849157094955,
+        "wholeMAE": 0.09092219918966293
+      }
+    },
+    {
+      "holdoutOrdinal": 2,
+      "fixedPixels": 6886,
+      "reference": {
+        "fixedMAE": 0.0,
+        "wholeMAE": 0.0
+      },
+      "baseline": {
+        "fixedMAE": 0.035019051283597946,
+        "wholeMAE": 0.1031854972243309
+      },
+      "candidate": {
+        "fixedMAE": 0.02693900279700756,
+        "wholeMAE": 0.10150846093893051
+      }
+    }
+  ],
+  "allFixedImproved": true,
+  "allWholeImproved": true,
+  "limits": "Actual 192px independent matched views, native photo-ground only inside supported fixed masks."
+}
