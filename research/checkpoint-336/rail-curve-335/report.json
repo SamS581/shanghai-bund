@@ -1,0 +1,89 @@
+{
+  "heightM": 1.2218762784946726,
+  "heightCost": 0.07797203870990181,
+  "worldRangeM": [
+    191.15000000000023,
+    214.70000000000113
+  ],
+  "lengthM": 23.550000000000892,
+  "supportedGridCells": 110,
+  "interpolatedGridCells": 48,
+  "medianViewDisagreementM": 0.04413634311494974,
+  "maxDifferencePriorM": 1.7252057501440845,
+  "medianDifferencePriorM": 0.544037399117947,
+  "viewDiagnostics": [
+    {
+      "viewOrdinal": 0,
+      "samples": 30,
+      "medianDisagreementM": 0.09150112383362341
+    },
+    {
+      "viewOrdinal": 1,
+      "samples": 69,
+      "medianDisagreementM": 0.045560892024489874
+    },
+    {
+      "viewOrdinal": 2,
+      "samples": 52,
+      "medianDisagreementM": 0.03252205010243259
+    },
+    {
+      "viewOrdinal": 3,
+      "samples": 37,
+      "medianDisagreementM": 0.04145728896237699
+    },
+    {
+      "viewOrdinal": 4,
+      "samples": 56,
+      "medianDisagreementM": 0.17222867795459962
+    },
+    {
+      "viewOrdinal": 5,
+      "samples": 47,
+      "medianDisagreementM": 0.05966055891855149
+    },
+    {
+      "viewOrdinal": 6,
+      "samples": 29,
+      "medianDisagreementM": 0.08184668483476543
+    }
+  ],
+  "leaveOneTrainingViewOut": [
+    {
+      "viewOrdinal": 0,
+      "samples": 14,
+      "medianDisagreementM": 0.06989730335802236
+    },
+    {
+      "viewOrdinal": 1,
+      "samples": 53,
+      "medianDisagreementM": 0.08697443723851705
+    },
+    {
+      "viewOrdinal": 2,
+      "samples": 50,
+      "medianDisagreementM": 0.07591478560179254
+    },
+    {
+      "viewOrdinal": 3,
+      "samples": 37,
+      "medianDisagreementM": 0.07863448235975312
+    },
+    {
+      "viewOrdinal": 4,
+      "samples": 42,
+      "medianDisagreementM": 0.2449569407870591
+    },
+    {
+      "viewOrdinal": 5,
+      "samples": 24,
+      "medianDisagreementM": 0.1170423781744887
+    },
+    {
+      "viewOrdinal": 6,
+      "samples": 14,
+      "medianDisagreementM": 0.06040954960411682
+    }
+  ],
+  "limits": "Top rail manually traced, inferred shared height relative to existing ground. Curves supported by multi-view ray/plane intersections, missing short pieces interpolated. Whole-photo held-out fixture comparisons required."
+}

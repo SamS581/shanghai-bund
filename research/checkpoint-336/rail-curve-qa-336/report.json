@@ -1,0 +1,33 @@
+{
+  "views": [
+    {
+      "holdout": 0,
+      "zM": 194.02469067501028,
+      "fixedTraceSamples": 310,
+      "priorMedianPixels": 17.158562411060792,
+      "candidateMedianPixels": 1.3199657995540286,
+      "priorMeanPixels": 32.95220658615278,
+      "candidateMeanPixels": 1.7237989029881988,
+      "commonU": [
+        371.4305350879089,
+        1249.6813248877293
+      ]
+    },
+    {
+      "holdout": 1,
+      "zM": 210.63573633663475,
+      "fixedTraceSamples": 408,
+      "priorMedianPixels": 30.65902082064344,
+      "candidateMedianPixels": 3.3537950702136596,
+      "priorMeanPixels": 38.534453097333945,
+      "candidateMeanPixels": 4.116439696023611,
+      "commonU": [
+        2.1647893325344967,
+        991.2688791892433
+      ]
+    }
+  ],
+  "meanMedianPriorPixels": 23.908791615852117,
+  "meanMedianCandidatePixels": 2.3368804348838443,
+  "limits": "Manually marked visible static top rail on two independently withheld original photos, prior/candidate projected at identical calibrated cameras. Pixel distance to nearest point on sampled line within common image-x range. Geometry-only; not integrated rendering or laser survey."
+}
