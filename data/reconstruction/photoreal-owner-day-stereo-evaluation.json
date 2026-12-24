@@ -1,0 +1,103 @@
+{
+  "stereo": {
+    "trainImages": 4,
+    "holdoutImages": 1,
+    "crossSupported": 75129,
+    "twoOtherDepthMaps": 36993,
+    "records": [
+      {
+        "sourceOrdinal": 0,
+        "selectedPixels": 103174,
+        "supported": 18410,
+        "twoIndependentDepthMaps": 9307,
+        "medianDepthM": 954.328369140625
+      },
+      {
+        "sourceOrdinal": 1,
+        "selectedPixels": 106699,
+        "supported": 20434,
+        "twoIndependentDepthMaps": 9920,
+        "medianDepthM": 929.8052368164062
+      },
+      {
+        "sourceOrdinal": 2,
+        "selectedPixels": 95597,
+        "supported": 18751,
+        "twoIndependentDepthMaps": 9218,
+        "medianDepthM": 894.1969604492188
+      },
+      {
+        "sourceOrdinal": 3,
+        "selectedPixels": 99524,
+        "supported": 17534,
+        "twoIndependentDepthMaps": 8548,
+        "medianDepthM": 871.218994140625
+      }
+    ],
+    "limits": "Owner daylight camera intrinsics and relative pose calibration; approximate geographic alignment. Cross-depth consistency, not surveyed geometry. Moving water and dynamic sources excluded. Raw owner data stays private."
+  },
+  "warmstart": {
+    "prior": 269253,
+    "crossSupportedMeasured": 75129,
+    "nearSharedGapCandidates": 28172,
+    "newVoxelSeeds": 22000,
+    "total": 291253,
+    "newSeedRangeMedianM": 960.7250382213949,
+    "limits": "Actual measured owner stereo, >=2 independent corroborating depth maps, geographically close to existing shared field and >1.8m gap. No heldout RGB used. New geometry requires novel-view evaluation."
+  },
+  "aggregate": {
+    "owner": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.11752776801586151,
+        "fixedSupportedCompositeMAE": 0.11753544211387634,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.002258583437651396,
+        "staticCompositeMAE": 0.12148486822843552,
+        "skyOpacity": 0.0,
+        "waterOpacity": 0.05319111421704292,
+        "selectedArchitectureCoverage": 0.7804405191448113
+      },
+      "owner-day-fill-only": {
+        "fixedSupportedColorMAE": 0.11379054188728333,
+        "fixedSupportedCompositeMAE": 0.11381072551012039,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.002258583437651396,
+        "staticCompositeMAE": 0.11851020157337189,
+        "skyOpacity": 0.0,
+        "waterOpacity": 0.05319111421704292,
+        "selectedArchitectureCoverage": 0.7804405191448113
+      },
+      "warmstart": {
+        "fixedSupportedColorMAE": 0.10929476469755173,
+        "fixedSupportedCompositeMAE": 0.10931974649429321,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.17430251836776733,
+        "staticCompositeMAE": 0.11249834299087524,
+        "skyOpacity": 0.0,
+        "waterOpacity": 0.05319111421704292,
+        "selectedArchitectureCoverage": 0.8202380311271475
+      }
+    },
+    "promenade": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.09824189001134076,
+        "fixedSupportedCompositeMAE": 0.09826986238168492,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 4.27831919716635e-05
+      },
+      "owner-day-fill-only": {
+        "fixedSupportedColorMAE": 0.09858324495621,
+        "fixedSupportedCompositeMAE": 0.09861477024546184,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 4.27831919716635e-05
+      },
+      "warmstart": {
+        "fixedSupportedColorMAE": 0.10140070217896384,
+        "fixedSupportedCompositeMAE": 0.1014128458600984,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.0020258369919966537
+      }
+    }
+  },
+  "limits": "Private owner imagery withheld from repository. Geometric alignment uses original five-view calibration, color and dense stereo use four training views. Independent local 2026 source lighting differs."
+}
