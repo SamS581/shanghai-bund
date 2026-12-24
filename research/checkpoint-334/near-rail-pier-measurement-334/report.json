@@ -1,0 +1,113 @@
+{
+  "features": {
+    "frontTopLeft": {
+      "positionM": [
+        54.575699733039,
+        -0.8928772476886113,
+        205.22745685207525
+      ],
+      "reprojectionPixels": [
+        9.120088255278318,
+        6.073135391656097,
+        7.158985832070357
+      ],
+      "leaveOneViewOutPixels": [
+        18.668981894376046,
+        9.757983023422572,
+        30.555888820479915
+      ]
+    },
+    "frontTopRight": {
+      "positionM": [
+        54.96137623303783,
+        -0.820297324112406,
+        206.69233542080073
+      ],
+      "reprojectionPixels": [
+        7.0470962101781724,
+        3.8979943003783166,
+        4.247891542538507
+      ],
+      "leaveOneViewOutPixels": [
+        10.575202173546044,
+        5.856082191680395,
+        6.752895549154014
+      ]
+    },
+    "frontBottomLeft": {
+      "positionM": [
+        54.46797798010094,
+        -1.9024548878525829,
+        205.26656867981157
+      ],
+      "reprojectionPixels": [
+        10.428041405228452,
+        6.168252655468128,
+        6.028143247093753
+      ],
+      "leaveOneViewOutPixels": [
+        16.41457935136699,
+        9.280942070791829,
+        14.46736881142344
+      ]
+    },
+    "frontBottomRight": {
+      "positionM": [
+        54.8582064516758,
+        -1.8661735149378744,
+        206.68390787640473
+      ],
+      "reprojectionPixels": [
+        9.90201766279431,
+        5.459214859814033,
+        6.789623501050118
+      ],
+      "leaveOneViewOutPixels": [
+        15.490891792250087,
+        8.441488591208886,
+        14.571390608388961
+      ]
+    },
+    "lampMount": {
+      "positionM": [
+        54.89893440107861,
+        -0.7722198930863429,
+        205.9254327029269
+      ],
+      "reprojectionPixels": [
+        6.7324310342427784,
+        1.9274030654351064,
+        6.330434221099004
+      ],
+      "leaveOneViewOutPixels": [
+        10.111834152819615,
+        2.8997011351157056,
+        9.658361757045347
+      ]
+    },
+    "railBendTop": {
+      "positionM": [
+        55.46984027524602,
+        -0.9115803685017078,
+        207.64842213194572
+      ],
+      "reprojectionPixels": [
+        19.56823772663667,
+        10.031942588781595,
+        14.467997534503635
+      ],
+      "leaveOneViewOutPixels": [
+        35.2467760660813,
+        15.405318328131926,
+        38.832311466066045
+      ]
+    }
+  },
+  "dimensions": {
+    "widthTopM": 1.516536656025462,
+    "widthBottomM": 1.4705254150294629,
+    "heightLeftM": 1.0160613773999965,
+    "heightRightM": 1.0509862196177588
+  },
+  "limits": "All three views are public Mapillary training poses; hand-labelled approximate visible corners. LOO errors quantify projection consistency, not surveyed accuracy. Do not select geometry until independent whole-photo check."
+}
