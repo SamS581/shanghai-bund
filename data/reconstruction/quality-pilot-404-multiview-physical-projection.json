@@ -1,0 +1,17 @@
+{
+  "cityObjects": 147,
+  "sourceCount": 8,
+  "sourceGroups": {
+    "day": 2,
+    "dusk": 5,
+    "night": 1
+  },
+  "visibilityGate": "nearest exact physical triangle ray hit object identity and forward-independent metric distance; tolerance max(8m,2%)",
+  "selection": "fixed surface angular/distance confidence, source alpha and exact modeled visibility; weighted blend when radiance close, sharpest when disagreements",
+  "materialsByMode": {
+    "day": 6,
+    "dusk": 6,
+    "night": 6
+  },
+  "limits": "Actual 3D model geometry, not a real city survey. Source occlusion synthetic; source illumination baked onto physical surfaces. Missing source support falls back to estimated PBR. No viewer-dependent source choice."
+}
