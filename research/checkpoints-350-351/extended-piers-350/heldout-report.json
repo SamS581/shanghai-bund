@@ -1,0 +1,44 @@
+{
+  "views": [
+    {
+      "id": "A",
+      "holdoutZ": 29.966851592726115,
+      "errorsPx": {
+        "TL": 4.875828249984644,
+        "TR": 6.518761757509529,
+        "BL": 9.740854584043122,
+        "BR": 2.360615859735235,
+        "mount": 4.087674967757668,
+        "shade": 6.339100327346379
+      },
+      "medianErrorPx": 5.607464288665511,
+      "priorShadeErrorPx": 13.043891767094598
+    },
+    {
+      "id": "B",
+      "holdoutZ": 69.37667332666152,
+      "errorsPx": {
+        "TL": 2.112462165966731,
+        "TR": 2.1270986142949386,
+        "BL": 2.1291992524545598,
+        "mount": 4.820686032635779,
+        "shade": 0.567797939582579
+      },
+      "medianErrorPx": 2.1270986142949386,
+      "priorShadeErrorPx": 14.646269835762656
+    },
+    {
+      "id": "C",
+      "holdoutZ": 163.87768752095553,
+      "errorsPx": {
+        "TL": 5.022350649002943,
+        "TR": 9.792115359138693,
+        "BR": 16.143553167863118,
+        "mount": 13.309354127661278
+      },
+      "medianErrorPx": 11.550734743399985,
+      "priorShadeErrorPx": null
+    }
+  ],
+  "limits": "Independent heldout actual landmark reprojection, partial occlusion; geometry does not represent surveyed dimensions; compare actual browser renders before adoption."
+}
