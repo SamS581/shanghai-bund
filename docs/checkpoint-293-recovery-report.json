@@ -1,0 +1,17 @@
+{
+  "selectedPlayableVersion": "0.292",
+  "selectedPlayableCommit": "2db467a3c649b674f42be14cca90037c3a54e457",
+  "recoveryBundleBytes": 190627212,
+  "recoveryFileCount": 217,
+  "recoveryBundleSha256": "49afb3ffdffa2bfce8b4b618099c895549028b05ba53f6fd72b9a86b838f7a89",
+  "contents": [
+    "frozen camera calibration and measured western static surface point samples",
+    "prepared separate daytime train and holdout inputs",
+    "prepared longitudinal and lower-bank training inputs",
+    "prior daytime starting models",
+    "textured foliage geometry and benchmark metadata",
+    "exact selected preview manifest and file checksums"
+  ],
+  "privacy": "The recovery archive is private. Owner photos, associated calibration, and Library locations are not included in GitHub.",
+  "status": "The full route is playable day/dusk/night, but the photorealistic quality goal remains unmet. Resume from the selected assets, not rejected candidate models. CPU-only data refinement and bounded training can continue when GPU is unavailable; more lateral/day/night photographic coverage is needed for consistent realistic close-range reconstruction."
+}
