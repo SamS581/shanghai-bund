@@ -1,0 +1,94 @@
+{
+  "previous": {
+    "owner": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.14624812310403199,
+        "fixedSupportedCompositeMAE": 0.1461469290215389,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.004541391007231182,
+        "staticCompositeMAE": 0.1432348149425644,
+        "skyOpacity": 0.0,
+        "waterOpacity": 4.847860442642997e-05,
+        "selectedArchitectureCoverage": 0.9079043654711011
+      },
+      "pruned-night": {
+        "fixedSupportedColorMAE": 0.10339556421113899,
+        "fixedSupportedCompositeMAE": 0.10195595628073607,
+        "alphaCoverageOnFixed": 0.9960831740334725,
+        "meanOpacityOutsidePrior": 0.3396322243787912,
+        "staticCompositeMAE": 0.10134809126447665,
+        "skyOpacity": 0.0,
+        "waterOpacity": 5.833046854484478e-06,
+        "selectedArchitectureCoverage": 0.9387954295592915
+      }
+    },
+    "promenade": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.15965756035461315,
+        "fixedSupportedCompositeMAE": 0.15956385896741884,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 4.6649062464955565e-05
+      },
+      "pruned-night": {
+        "fixedSupportedColorMAE": 0.20310525156855075,
+        "fixedSupportedCompositeMAE": 0.20075549242527896,
+        "alphaCoverageOnFixed": 0.9817911182737935,
+        "meanOpacityOutsidePrior": 0.0033295032243631025
+      }
+    }
+  },
+  "refined": {
+    "owner": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.14624812310403199,
+        "fixedSupportedCompositeMAE": 0.1461469290215389,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 0.004541391007231182,
+        "staticCompositeMAE": 0.1432348149425644,
+        "skyOpacity": 0.0,
+        "waterOpacity": 4.847860442642997e-05,
+        "selectedArchitectureCoverage": 0.9079043654711011
+      },
+      "pruned-night": {
+        "fixedSupportedColorMAE": 0.09393967755017667,
+        "fixedSupportedCompositeMAE": 0.09276340238493325,
+        "alphaCoverageOnFixed": 0.997526625833886,
+        "meanOpacityOutsidePrior": 0.6406733307609443,
+        "staticCompositeMAE": 0.09241988609800317,
+        "skyOpacity": 0.0,
+        "waterOpacity": 5.833046854484478e-06,
+        "selectedArchitectureCoverage": 0.9686162838821419
+      }
+    },
+    "promenade": {
+      "far-completed": {
+        "fixedSupportedColorMAE": 0.15965756035461315,
+        "fixedSupportedCompositeMAE": 0.15956385896741884,
+        "alphaCoverageOnFixed": 1.0,
+        "meanOpacityOutsidePrior": 4.6649062464955565e-05
+      },
+      "pruned-night": {
+        "fixedSupportedColorMAE": 0.21002381782265334,
+        "fixedSupportedCompositeMAE": 0.20691853958960932,
+        "alphaCoverageOnFixed": 0.975479004387143,
+        "meanOpacityOutsidePrior": 0.00788435910966507
+      }
+    }
+  },
+  "pruning": {
+    "input": 520000,
+    "physicalReject": 58253,
+    "priorOrStereoUnsupported": 66845,
+    "covarianceCapped": 169698,
+    "learnedRetained": 388868,
+    "learnedRemoved": 131132,
+    "boundaryCovarianceShrunk": 28386,
+    "oldRetainedOutsideNewSupport": 35696,
+    "legacyDepthContradicted": 7624,
+    "legacySkyContradicted": 87,
+    "tightMasks": true,
+    "final": 424564,
+    "limits": "Masks and geometric proximity derived from training data only; no holdout images read. Old unobserved field remains estimated. Validate owner color and independent promenade views."
+  },
+  "limits": "Owner fixed support improves, independent promenade views from a different lighting/date worsen slightly. Private owner data excluded."
+}
