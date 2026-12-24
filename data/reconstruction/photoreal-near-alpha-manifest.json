@@ -1,0 +1,48 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; original privacy-blurred 7680x3840 images",
+  "worldOriginM": [
+    58.79286488137843,
+    2.0385003113340723,
+    226.02270036709996
+  ],
+  "size": 1536,
+  "fovDegrees": 88,
+  "trainingPanoramas": 11,
+  "holdoutPanoramas": 2,
+  "trainingViews": 103,
+  "holdoutViews": 20,
+  "seedPoints": 200432,
+  "limits": "Native near alpha targets, existing strict foreground masks intersect broad training-only measured seed support; connected sky-color false labels removed. Holdout masks conditioned on prior support and actual heldout color for scoring only, not independent shape ground truth. Dynamic objects and incomplete stereo remain limitations.",
+  "sourceSeedPoints": 252026,
+  "semanticForegroundRefinement": {
+    "eastRayThreshold": 0.25,
+    "maximumCorroboratedDepthM": 35,
+    "minimumDepthM": 1,
+    "supportDilationPixels": 7,
+    "priorTrainEligiblePixels": 33018670,
+    "refinedTrainEligiblePixels": 24518365,
+    "zeroMaskCrops": [
+      "992829860212910_60_0.jpg"
+    ],
+    "holdoutMasks": "Independent semantic masks unchanged; no withheld depth used."
+  },
+  "initialStandardGaussians": 492907,
+  "initialModel": "joint 17k field filtered by 200432 measured static near seeds, range and scale cap; warm-start alpha refinement; independent benchmark required",
+  "trainingOpaquePixels": 18570484,
+  "previousIgnoredMaskPixels": 24513681,
+  "validation": {
+    "train": {
+      "archive": "Bund-Near-Pilot-1536-Alpha-GPU-Training.zip",
+      "entries": 103,
+      "sha256": "abdad978172567e82ded6dd62fd599e815596699b21cc9fc38a8a33cd045d7d0",
+      "bytes": 113760261
+    },
+    "holdout": {
+      "archive": "Bund-Near-Pilot-1536-Alpha-Holdout.zip",
+      "entries": 20,
+      "sha256": "88e88d1fe6568657d14ce19e3daa40871ab81327d441b6b852749e68186a4b43",
+      "bytes": 51334097
+    }
+  },
+  "status": "Prepared only; GPU optimization not started."
+}
