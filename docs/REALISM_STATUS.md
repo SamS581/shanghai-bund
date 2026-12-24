@@ -1255,3 +1255,25 @@ Their source images show the actual skyline and paving; pose alignment
 remains unverified. No additional full-route spherical day/night sequence
 was found in the queried footprint. The owner-authorized iPhone media and
 older licensed photographs remain useful supplemental appearance sources.
+
+### Checkpoint 170 — pivot to a native-resolution quality pilot
+A 36.8 m southern segment now has 110 rectified 1536×1536 training
+views from 11 complete original panoramas, and 20 independently withheld
+views from two different panoramas. Source images are the original
+7680×3840 privacy-blurred captures, not the 3840×1920 prepared copies.
+252,026 deduplicated measured near/mid-field seeds initialize a standard
+COLMAP-format dataset. PyCOLMAP loads both reconstruction files with
+110 and 20 registered camera poses, respectively; the coordinate
+round-trip error is below 2e-14 m. These are supplied camera poses and
+stereo seed points with empty feature tracks, not a new COLMAP solve.
+The earlier trainer explicitly caps projected covariance and fragment
+kernel sizes, fixes 3D axes, and does not adaptively split or duplicate
+Gaussians. It is an experimental bounded PyTorch implementation, not the
+production tiled 3DGS rasterizer. It now needs a full adaptive-densification
+training experiment at native resolution before scaling further. Keep
+training and evaluation archives separate; compare all eligible static
+pixels and near-zone performance on original heldout photos, then inspect
+translated eye-height camera motion with fallback disabled. Assess actual
+foreground coverage, holes, halos and parallax, not a single best screenshot.
+No GPU training of this new pilot was attempted after the owner closed
+the laptop. Photorealism is not guaranteed by geographic coverage alone.
