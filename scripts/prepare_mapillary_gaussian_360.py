@@ -17,9 +17,14 @@ def seed_candidates(root,fine,train,plane,resume,max_new,route_mode=False,route_
     def center(z):return np.interp(z,track[:,2],track[:,0])
     for i,p in enumerate(train):
         d=np.load(fine/(p['id']+'-fine.npz'));v=d['world'];lab=d['lab'];x,y,z=np.moveaxis(v,-1,0);h=y-(plane[0]*x+plane[1]*z+plane[2])
-        if route_aware and ground and 'southPlaneYXZ' in ground:
-            pa,pb,pc=ground['southPlaneYXZ'];lo,hi=ground['blendZ'];w=np.clip((z-lo)/(hi-lo),0,1);w=w*w*(3-2*w)
-            h=y-((1-w)*(plane[0]*x+plane[1]*z+plane[2])+w*(pa*x+pb*z+pc))
+        if route_aware and ground:
+            floor=plane[0]*x+plane[1]*z+plane[2]
+            bands=ground.get('planeBands',[])
+            if not bands and 'southPlaneYXZ' in ground:bands=[{'planeYXZ':ground['southPlaneYXZ'],'blendZ':ground['blendZ']}]
+            for band in bands:
+                pa,pb,pc=band['planeYXZ'];lo,hi=band['blendZ'];w=np.clip((z-lo)/(hi-lo),0,1);w=w*w*(3-2*w)
+                floor=(1-w)*floor+w*(pa*x+pb*z+pc)
+            h=y-floor
         static=np.isin(lab,[2,3,4,5,6,7,8])&d['valid']&(h>.18)&(h<450)&(y>-9)
         # Reject the busy walk lane: transient people are not static geometry.
         # The shared physical ground preserves the lane instead.
@@ -34,7 +39,7 @@ def seed_candidates(root,fine,train,plane,resume,max_new,route_mode=False,route_
             # crowd fragments from becoming learned walk-lane geometry.
             cx=center(z)
             west=(x<cx-2.4)&(x>-195)&(z>track[0,2]-90)&(z<track[-1,2]+90)&(h<115)
-            rail=(x>=cx-2.4)&(x<25)&(z>track[0,2]-12)&(z<track[-1,2]+12)&(h<13)&((x>cx+2.4)|(h>2.8))
+            rail=(x>=cx-2.4)&(x<cx+13)&(z>track[0,2]-12)&(z<track[-1,2]+12)&(h<13)&((x>cx+2.4)|(h>2.8))
         far=(x>300)&(x<1750)&(abs(z)<480)&(y<450)&np.isin(lab,[2,4,7])&(d['agree']>=2)
         ok=static&(west|rail|far)
         if route_mode:ok&=~far

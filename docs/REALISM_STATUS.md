@@ -1147,3 +1147,14 @@ calibrated panoramas, 59 training and 13 wholly withheld, and 2,821,618
 direct measured depth samples with exact masks, agreement counts and
 float32 depth values. No holdout depth is present. This allows continuing
 training without re-downloading and re-segmenting source photographs.
+
+### Checkpoint 136 — next 208 m learned field dataset prepared
+The prepared 208 m network now has 236 four-heading training crops at
+448 pixels and 52 evaluation crops from 13 wholly withheld panoramas.
+Warm-start the optimized 245,116-point 127 m field with 120,000 new
+measured seeds selected from 1,376,243 static stereo samples. This
+gives 365,116 candidate Gaussians, with 36,083 of the new seeds
+supported by multiple source captures. The route-aware seed filter
+uses all three continuously joined measured ground bands. Training
+package excludes all heldout colors. This checkpoint prepares the
+next optimization, not an already optimized 208 m model.
