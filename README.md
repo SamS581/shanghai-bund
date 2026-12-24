@@ -305,3 +305,13 @@ the jointly trained fields. The extra 81 m uses measured static stereo
 and a separate inferred appearance layer, with an approximate lamp-guided
 rail. It is not yet fully photorealistic; the full 490 m mapped walkthrough
 remains distinct.
+
+### Connected 286 m photographic capture (checkpoint 148)
+In the standalone HTML choose **2026 connected 81 m capture** → **Explore
+trained 127 m capture** → **Explore trained 208 m capture** → **Explore
+extended 286 m capture**. The 286.5 m capture has 84 training nodes and a
+bounded six-node source cache. The optional 365,116-Gaussian foreground
+and default 155,000-Gaussian skyline cover the first 208.2 m; the newer
+southern 78 m is untrained measured stereo plus explicitly inferred fallback.
+The 490 m mapped experience remains separate. None of these modes is yet a
+complete lifelike reconstruction.

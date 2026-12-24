@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import baseMeta from '../data/reconstruction/mapillary-route.json' with {type:'json'};
 import southMeta from '../data/reconstruction/mapillary-route-south.json' with {type:'json'};
 import farSouthMeta from '../data/reconstruction/mapillary-route-far-south.json' with {type:'json'};
+import nextSouthMeta from '../data/reconstruction/mapillary-route-286.json' with {type:'json'};
 import {assetUrl} from './assets.js';
 import {createGaussianRadianceLayer} from './gaussianRadianceLayer.js';
 import baseForegroundMeta from '../data/reconstruction/mapillary-route-gaussian-browser.json' with {type:'json'};
@@ -9,16 +10,18 @@ import extendedForegroundMeta from '../data/reconstruction/mapillary-127-gaussia
 import farForegroundMeta from '../data/reconstruction/mapillary-208-gaussian-browser.json' with {type:'json'};
 import baseSkyMeta from '../data/reconstruction/mapillary-skyline-gaussian-browser.json' with {type:'json'};
 import extendedSkyMeta from '../data/reconstruction/mapillary-127-skyline-gaussian-browser.json' with {type:'json'};
+import farSkyMeta from '../data/reconstruction/mapillary-208-skyline-gaussian-browser.json' with {type:'json'};
+import nextLampData from '../data/reconstruction/mapillary-next-south-lamps.json' with {type:'json'};
 import westBorderData from '../data/reconstruction/mapillary-208-west-border.json' with {type:'json'};
 import lampData from '../data/reconstruction/mapillary-route-lamps.json' with {type:'json'};
 import farLampData from '../data/reconstruction/mapillary-far-south-lamps.json' with {type:'json'};
 // Stream calibrated source neighborhoods: no 23-view synchronous texture load.
 // Every source's cross-supported geometry is in the same local metric frame.
-const params=new URLSearchParams(location.search),capture=params.has('capture'),farSouth=params.has('farSouth'),extended=params.has('extended')||farSouth,meta=farSouth?farSouthMeta:extended?southMeta:baseMeta,loader=new THREE.TextureLoader();
+const params=new URLSearchParams(location.search),capture=params.has('capture'),nextSouth=params.has('nextSouth'),farSouth=params.has('farSouth')||nextSouth,extended=params.has('extended')||farSouth,meta=nextSouth?nextSouthMeta:farSouth?farSouthMeta:extended?southMeta:baseMeta,loader=new THREE.TextureLoader();
 const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.06,2800);camera.rotation.order='YXZ';
 const renderer=new THREE.WebGLRenderer({antialias:false});renderer.setPixelRatio(Math.min(devicePixelRatio,1.25));renderer.setSize(innerWidth,innerHeight);renderer.setClearColor(0x10151d,1);document.querySelector('#view').append(renderer.domElement);
-const foregroundMeta=farSouth?farForegroundMeta:extended?extendedForegroundMeta:baseForegroundMeta,trainedSouthZ=(farSouth?farSouthMeta:extended?southMeta:baseMeta).views[0].pose.cameraLocalM[2],skyTrainedSouthZ=(extended?southMeta:baseMeta).views[0].pose.cameraLocalM[2];
-const skyMeta=extended?extendedSkyMeta:baseSkyMeta;
+const foregroundMeta=farSouth?farForegroundMeta:extended?extendedForegroundMeta:baseForegroundMeta,trainedSouthZ=(farSouth?farSouthMeta:extended?southMeta:baseMeta).views[0].pose.cameraLocalM[2],skyTrainedSouthZ=trainedSouthZ;
+const skyMeta=farSouth?farSkyMeta:extended?extendedSkyMeta:baseSkyMeta;
 const skyline=await createGaussianRadianceLayer(renderer,camera,skyMeta.model,skyMeta);const foreground=await createGaussianRadianceLayer(renderer,camera,foregroundMeta.model,foregroundMeta);let skylineEnabled=true,skylineOnly=false,foregroundEnabled=false,foregroundOnly=false;
 const anchors=meta.views.map(q=>new THREE.Vector3(...q.pose.cameraLocalM)),[pa,pb,pc]=meta.ground.planeYXZ,[xmin,zmin,xmax,zmax]=meta.ground.boundsXZ;
 const gy=(x,z)=>{let y=pa*x+pb*z+pc;const bands=meta.ground.planeBands??(meta.ground.southPlaneYXZ?[{planeYXZ:meta.ground.southPlaneYXZ,blendZ:meta.ground.blendZ}]:[]);for(const band of bands){const [a,b,c]=band.planeYXZ,[l,h]=band.blendZ;y=THREE.MathUtils.lerp(y,a*x+b*z+c,THREE.MathUtils.smoothstep(z,l,h))}return y},span=anchors[0].z-anchors.at(-1).z;
@@ -58,7 +61,7 @@ function beam(A,B,geo,mat){const a=new THREE.Vector3(...A),b=new THREE.Vector3(.
 for(let z=zmin;z<zmax;z+=1.4){const zz=Math.min(zmax,z+1.4),x=edge(z),xx=edge(zz),y=gy(x,z),yy=gy(xx,zz);for(const h of [.36,.54,.72,1.03])beam([x,y+h,z],[xx,yy+h,zz],railGeo,dark);beam([x-.20,y+.12,z],[x,y+1.04,z],postGeo,dark)}
 for(let z=-108;z<zmax;z+=10.4){const x=edge(z),y=gy(x,z);for(const [g,off] of [[plinthGeo,.465],[capGeo,.96]]){const m=new THREE.Mesh(g,granite);m.position.set(x,y+off,z);rail.add(m)}}
 // Six triangulated shade centers, not an extrapolated repeating lattice.
-const fixtures=(farSouth?[...lampData.fixtures,...farLampData.fixtures]:lampData.fixtures).map(f=>({x:f.centerWorldM[0],z:f.centerWorldM[2],h:f.heightAboveFittedGroundM,w:THREE.MathUtils.clamp(f.diameterEstimateM*.76,.34,.68),shadeHeight:THREE.MathUtils.clamp(f.luminousHeightEstimateM*.80,.44,.76)}));
+const fixtures=(nextSouth?[...lampData.fixtures,...farLampData.fixtures,...nextLampData.fixtures.filter(f=>f.centerWorldM[2]>112)]:farSouth?[...lampData.fixtures,...farLampData.fixtures]:lampData.fixtures).map(f=>({x:f.centerWorldM[0],z:f.centerWorldM[2],h:f.heightAboveFittedGroundM,w:THREE.MathUtils.clamp(f.diameterEstimateM*.76,.34,.68),shadeHeight:THREE.MathUtils.clamp(f.luminousHeightEstimateM*.80,.44,.76)}));
 // The measured luminous outline includes a halo, so use a smaller
 // tapered solid shade, with a restrained screen-space optical glow.
 const lampFrame=new THREE.MeshBasicMaterial({color:0x514c43});
@@ -78,7 +81,7 @@ for(const f of fixtures){
 
 // The lower river elevation and physical rail are approximate. The shared
 // measured floor is the authoritative walkable height function.
-const waterGeo=new THREE.PlaneGeometry(1100,340),waterX=550;waterGeo.rotateX(-Math.PI/2);waterGeo.translate(waterX,-5.6,(zmin+zmax)/2);
+const waterGeo=new THREE.PlaneGeometry(1100,Math.max(340,zmax-zmin+60)),waterX=550;waterGeo.rotateX(-Math.PI/2);waterGeo.translate(waterX,-5.6,(zmin+zmax)/2);
 function projectedWater(tex,pose){
  const R=pose.rotationCameraToWorld,m=new THREE.Matrix3().set(R[0][0],R[1][0],R[2][0],R[0][1],R[1][1],R[2][1],R[0][2],R[1][2],R[2][2]);
  const mat=new THREE.ShaderMaterial({uniforms:{photo:{value:tex},source:{value:new THREE.Vector3(...pose.cameraLocalM)},rot:{value:m},tile:{value:waterTile}},side:THREE.DoubleSide,vertexShader:`varying vec3 p0;void main(){p0=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(p0,1.);}`,fragmentShader:`varying vec3 p0;uniform sampler2D photo,tile;uniform vec3 source;uniform mat3 rot;void main(){vec3 r=normalize(rot*(p0-source));float u=fract(atan(r.x,-r.z)/6.28318530718+1.),v=.5+asin(clamp(r.y,-1.,1.))/3.14159265;vec3 c=texture2D(photo,vec2(u,v)).rgb;c=mix(texture2D(tile,p0.xz/6.5).rgb,c,smoothstep(24.,65.,length(p0.xz-source.xz)));gl_FragColor=vec4(c,1.);
@@ -94,14 +97,14 @@ function sphere(C,R,tex){
  return new THREE.Mesh(g,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,toneMapped:false}));
 }
 const cache=new Map(),pending=new Map();const limit=6;let loadedTotal=0,evictedTotal=0,maxResident=0,loadError=null;
-function evict(i){const v=cache.get(i);if(!v)return;v.geom.dispose();v.mat.dispose();v.rgb.dispose();v.back.dispose();v.sky.geometry.dispose();v.sky.material.dispose();v.water.material.dispose();cache.delete(i);evictedTotal++}
+function evict(i){const v=cache.get(i);if(!v)return;v.geom.dispose();if(v.displayGeom!==v.geom)v.displayGeom.dispose();v.mat.dispose();v.rgb.dispose();v.back.dispose();v.sky.geometry.dispose();v.sky.material.dispose();v.water.material.dispose();cache.delete(i);evictedTotal++}
 function rank(){return anchors.map((a,i)=>({i,d:Math.hypot(a.x-camera.position.x,a.z-camera.position.z)})).sort((a,b)=>a.d-b.d)}
 function trim(){const protectedIds=new Set(rank().slice(0,3).map(q=>q.i));while(cache.size>limit){let victim=[...cache.keys()].find(i=>!protectedIds.has(i));if(victim===undefined)break;evict(victim)}maxResident=Math.max(maxResident,cache.size)}
 async function loadSource(i){
  const q=meta.views[i],prefix=q.assetBase,C=q.pose.cameraLocalM,R=q.pose.rotationCameraToWorld;
  const [rgb,depth,back]=await Promise.all([loader.loadAsync(assetUrl(prefix+'-photo.webp')),loader.loadAsync(assetUrl(prefix+'-depth.webp')),loader.loadAsync(assetUrl(prefix+q.fallbackSuffix))]);rgb.colorSpace=back.colorSpace=THREE.SRGBColorSpace;rgb.anisotropy=4;
  const cv=document.createElement('canvas');cv.width=depth.image.width;cv.height=depth.image.height;const ctx=cv.getContext('2d',{willReadFrequently:true});ctx.drawImage(depth.image,0,0);const pixels=ctx.getImageData(0,0,cv.width,cv.height).data;depth.dispose();
- const W=640,H=320,N=(W+1)*(H+1),P=new Float32Array(N*3),UV=new Float32Array(N*2),D=new Float32Array(N),F=new Uint8Array(N),ix=[];
+ const W=640,H=320,N=(W+1)*(H+1),P=new Float32Array(N*3),UV=new Float32Array(N*2),D=new Float32Array(N),F=new Uint8Array(N),ix=[],displayIx=[];
  for(let y=0;y<=H;y++)for(let x=0;x<=W;x++){
   const i=y*(W+1)+x,u=x/W,v=y/H,k=(Math.min(cv.height-1,Math.floor(v*cv.height))*cv.width+Math.min(cv.width-1,Math.floor((u%1)*cv.width)))*4,d=.4*Math.pow(1800/.4,(pixels[k]*256+pixels[k+1])/65535);
   const az=2*Math.PI*u,el=(.5-v)*Math.PI,rr=[Math.cos(el)*Math.sin(az),Math.sin(el),-Math.cos(el)*Math.cos(az)];
@@ -121,14 +124,21 @@ async function loadSource(i){
   if(Math.abs(cx-centerX(cz))<2.4&&h>.20&&h<2.6)return;
   if(cx>300&&(cy< -6||cy>450))return;
   ix.push(a,b,c)
+  // Transient silhouettes missed by semantic masks cause floating
+  // fragments across the river edge. In coherent mode the physical rail
+  // replaces this uncertain near-field band. Measured-only still shows
+  // the original validated triangles and no modeled fixtures.
+  if(farSouth&&cx>centerX(cz)+1.8&&cx<edge(cz)+1.35&&h>.12&&h<2.9)return;
+  displayIx.push(a,b,c)
  }
  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const a=y*(W+1)+x,b=a+1,c=a+W+1,d=c+1;tri(a,c,b);tri(b,c,d)}
  const geom=new THREE.BufferGeometry();geom.setAttribute('position',new THREE.BufferAttribute(P,3));geom.setAttribute('uv',new THREE.BufferAttribute(UV,2));geom.setIndex(ix);
- const mat=new THREE.MeshBasicMaterial({map:rgb,side:THREE.DoubleSide,alphaTest:.65,toneMapped:false}),mesh=new THREE.Mesh(geom,mat);mesh.frustumCulled=false;
+ const displayGeom=farSouth?new THREE.BufferGeometry():geom;if(farSouth){displayGeom.setAttribute('position',geom.getAttribute('position'));displayGeom.setAttribute('uv',geom.getAttribute('uv'));displayGeom.setIndex(displayIx)}
+ const mat=new THREE.MeshBasicMaterial({map:rgb,side:THREE.DoubleSide,alphaTest:.65,toneMapped:false}),mesh=new THREE.Mesh(displayGeom,mat);mesh.frustumCulled=false;
  const scene=new THREE.Scene();scene.add(mesh,displayFloor.clone(),rail.clone(),westBorder.clone());
- const measured=new THREE.Scene();measured.add(mesh.clone(),floor.clone());
+ const measured=new THREE.Scene();const measuredMesh=new THREE.Mesh(geom,mat);measuredMesh.frustumCulled=false;measured.add(measuredMesh,floor.clone());
  const sky=sphere(C,R,back),water=projectedWater(back,q.pose),fallback=new THREE.Scene();fallback.add(sky,water);
- return {scene,measured,fallback,geom,mat,rgb,back,sky,water,triangles:ix.length/3}
+ return {scene,measured,fallback,geom,displayGeom,mat,rgb,back,sky,water,triangles:ix.length/3,displayTriangles:displayIx.length/3}
 }
 function ensure(i){if(cache.has(i)){let v=cache.get(i);cache.delete(i);cache.set(i,v);return Promise.resolve(v)}if(pending.has(i))return pending.get(i);
  const p=loadSource(i).then(v=>{cache.set(i,v);pending.delete(i);loadedTotal++;trim();return v}).catch(err=>{pending.delete(i);loadError=String(err);throw err});pending.set(i,p);return p}
@@ -187,8 +197,8 @@ button('wet-paving','Inspect learned foreground only',()=>{skylineOnly=false;for
 button('photo','Show measured surfaces only',()=>{foregroundOnly=skylineOnly=false;measuredOnly=!measuredOnly;buttons.photo.textContent=measuredOnly?'Show photographic fallback':'Show measured surfaces only'});
 button('plaza','Capture-height inspection',()=>{eyeHeight=!eyeHeight;const p=anchors[rank()[0].i];camera.position.y=eyeHeight?gy(camera.position.x,camera.position.z)+1.68:p.y;buttons.plaza.textContent=eyeHeight?'Capture-height inspection':'Return to eye height'});
 button('southern-row',extended?'Return to trained 81 m corridor':'Explore trained 127 m capture',()=>location.search='?mapillaryRoute=1'+(extended?'':'&extended=1')+(capture?'&capture=1':''));
-button('owner-layer',farSouth?'Return to trained 127 m corridor':'Explore trained 208 m capture',()=>location.search='?mapillaryRoute=1&extended=1'+(farSouth?'':'&farSouth=1')+(capture?'&capture=1':''));
-button('mapillary-gaussian360','Return to trained 35 m pilot',()=>location.search='?mapillaryPilot=1&gaussian360=1'+(capture?'&capture=1':''));button('connected-elevation','Return to mapped waterfront',()=>location.search='?realism=1&elevation=connected&plaza=1');
+button('owner-layer',nextSouth?'Return to trained 208 m corridor':farSouth?'Explore extended 286 m capture':'Explore trained 208 m capture',()=>location.search='?mapillaryRoute=1&extended=1&farSouth=1'+(farSouth&&!nextSouth?'&nextSouth=1':'')+(capture?'&capture=1':''));
+button('mapillary-gaussian360',farSouth?'Return to trained 127 m corridor':'Return to trained 35 m pilot',()=>location.search=(farSouth?'?mapillaryRoute=1&extended=1':'?mapillaryPilot=1&gaussian360=1')+(capture?'&capture=1':''));button('connected-elevation','Return to mapped waterfront',()=>location.search='?realism=1&elevation=connected&plaza=1');
 document.querySelector('#studies').hidden=true;document.querySelector('header h1').textContent='The Bund · connected capture';document.querySelector('header p').textContent=span.toFixed(0)+' m · streamed measured stereo + fused ground · appearance fallback';
 document.querySelector('#guide p').textContent='WASD / arrows · mouse look · bounded metric corridor · Esc to release';const att=document.querySelector('#attribution');att.textContent='andreymaznyak / Mapillary · CC BY-SA 4.0';att.href='https://www.mapillary.com/app/?pKey=2344813279635492';document.querySelector('#height-credit').hidden=true;document.querySelector('#facade-credit').hidden=true;
 const keys=new Set();addEventListener('keydown',e=>keys.add(e.code));addEventListener('keyup',e=>keys.delete(e.code));addEventListener('blur',()=>keys.clear());
@@ -196,5 +206,5 @@ addEventListener('mousemove',e=>{if(document.pointerLockElement!==renderer.domEl
 document.addEventListener('pointerlockchange',()=>{document.querySelector('#guide').style.visibility=document.pointerLockElement?'hidden':'visible';document.body.classList.toggle('immersive',!!document.pointerLockElement);keys.clear()});
 addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();const d=renderer.getDrawingBufferSize(new THREE.Vector2());[...slots,fallback,resolved].forEach(t=>t.setSize(d.x,d.y));render()});
 let last=performance.now();function frame(now){const dt=Math.min(.05,Math.max(0,(now-last)/1000));last=now;const f=+(keys.has('KeyW')||keys.has('ArrowUp'))-+(keys.has('KeyS')||keys.has('ArrowDown')),s=+(keys.has('KeyD')||keys.has('ArrowRight'))-+(keys.has('KeyA')||keys.has('ArrowLeft'));const d=camera.getWorldDirection(new THREE.Vector3());d.y=0;d.normalize();if(f||s){const q=camera.position.clone().addScaledVector(d,f*dt*1.55).addScaledVector(new THREE.Vector3(-d.z,0,d.x),s*dt*1.55),p=clampWalk(q.x,q.z);if(!eyeHeight)p.y=camera.position.y;camera.position.copy(p)}render();if(!capture)requestAnimationFrame(frame)}
-window.__bundRoute={extended,farSouth,edgeX:edge,westBorderAt,westFloor,foregroundIndexed:foreground.indexed,foregroundSortUploadBytes:foreground.sortUploadBytes,foregroundCount:foreground.count,foreground:v=>{foregroundEnabled=!!v;foregroundOnly=false},foregroundOnly:v=>{foregroundOnly=!!v;skylineOnly=false},consensus:v=>{consensusEnabled=!!v},skylineCount:skyline.count,skyline:v=>{skylineEnabled=!!v;skylineOnly=false},skylineOnly:v=>{skylineOnly=!!v},camera,renderer,anchors,span,place,direction,select,clampWalk,groundY:gy,prepare,render,eye:v=>eyeHeight=v,measured:v=>measuredOnly=v,stats:()=>({resident:cache.size,limit,maxResident,loadCount:loadedTotal,evictions:evictedTotal,pending:pending.size,trainIds:meta.views.map(q=>q.id),cachedIds:[...cache.keys()].map(i=>meta.views[i].id),triangles:[...cache.values()].map(v=>v.triangles),error:loadError})};
+window.__bundRoute={extended,farSouth,nextSouth,edgeX:edge,westBorderAt,westFloor,foregroundIndexed:foreground.indexed,foregroundSortUploadBytes:foreground.sortUploadBytes,foregroundCount:foreground.count,foreground:v=>{foregroundEnabled=!!v;foregroundOnly=false},foregroundOnly:v=>{foregroundOnly=!!v;skylineOnly=false},consensus:v=>{consensusEnabled=!!v},skylineCount:skyline.count,skyline:v=>{skylineEnabled=!!v;skylineOnly=false},skylineOnly:v=>{skylineOnly=!!v},camera,renderer,anchors,span,place,direction,select,clampWalk,groundY:gy,prepare,render,eye:v=>eyeHeight=v,measured:v=>measuredOnly=v,stats:()=>({resident:cache.size,limit,maxResident,loadCount:loadedTotal,evictions:evictedTotal,pending:pending.size,trainIds:meta.views.map(q=>q.id),cachedIds:[...cache.keys()].map(i=>meta.views[i].id),triangles:[...cache.values()].map(v=>v.triangles),displayTriangles:[...cache.values()].map(v=>v.displayTriangles),error:loadError})};
 frame(last+1);

@@ -68,7 +68,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
  const obj=new THREE.Mesh(g,material);obj.frustumCulled=false;scene.add(obj);
  const order=Array.from({length:count},(_,i)=>i),depth=new Float32Array(count),oldDir=new THREE.Vector3(),d=new THREE.Vector3();
  let ready=false,cullEnabled=indexed&&meta.cpuCull===true,visibleCount=count,dirtyCull=true;
- const oldCamera=new THREE.Vector3(),oldProjection=new THREE.Matrix4(),oldMax={value:Infinity};
+ const oldCamera=new THREE.Vector3(),oldProjection=new THREE.Matrix4(),oldView=new THREE.Matrix4(),oldViewport=new THREE.Vector2(),oldMax={value:Infinity};
  function sort(){
   camera.getWorldDirection(d);if(ready&&oldDir.dot(d)>.99995)return;
   oldDir.copy(d);ready=true;dirtyCull=true;
@@ -86,7 +86,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
  function visibility(maxCenterX){
   if(!indexed)return;
   if(!cullEnabled){if(dirtyCull||g.instanceCount!==count){for(let i=0;i<count;i++)indices.array[i]=order[i];indices.clearUpdateRanges();indices.needsUpdate=true;g.instanceCount=count;visibleCount=count;dirtyCull=false;}return;}
-  if(!dirtyCull&&oldCamera.equals(camera.position)&&oldProjection.equals(camera.projectionMatrix)&&oldMax.value===maxCenterX)return;
+  if(!dirtyCull&&oldCamera.equals(camera.position)&&oldProjection.equals(camera.projectionMatrix)&&oldView.equals(camera.matrixWorldInverse)&&oldViewport.equals(viewport)&&oldMax.value===maxCenterX)return;
   const v=camera.matrixWorldInverse.elements,p=camera.projectionMatrix.elements;
   // Three.js perspective camera used by this route has no skew. If
   // film offset/view offsets are applied, include the projection terms.
@@ -100,7 +100,7 @@ export async function createGaussianRadianceLayer(renderer,camera,spec,meta){
    if(Math.abs(cx)>mx*w||Math.abs(cy)>my*w)continue;indices.array[n++]=i;
   }
   indices.clearUpdateRanges();if(n)indices.addUpdateRange(0,n);indices.needsUpdate=true;g.instanceCount=n;visibleCount=n;
-  oldCamera.copy(camera.position);oldProjection.copy(camera.projectionMatrix);oldMax.value=maxCenterX;dirtyCull=false;
+  oldCamera.copy(camera.position);oldProjection.copy(camera.projectionMatrix);oldView.copy(camera.matrixWorldInverse);oldViewport.copy(viewport);oldMax.value=maxCenterX;dirtyCull=false;
  }
  function draw(depthTexture=null,clear=false,maxCenterX=1e6){camera.updateMatrixWorld(true);sort();resize();visibility(maxCenterX);u.maxCenterX.value=maxCenterX;u.physicalDepth.value=depthTexture;u.usePhysicalDepth.value=!!depthTexture;const old=renderer.autoClear;renderer.autoClear=clear;renderer.render(scene,camera);renderer.autoClear=old;}
  const overlay=new THREE.WebGLRenderTarget(viewport.x,viewport.y,{depthBuffer:false});

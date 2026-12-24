@@ -432,3 +432,16 @@ segmentation, measured stereo, resampling, inferred separate fallback,
 pavement registration, and learned radiance. Derivatives CC BY-SA 4.0.
 No raw provider cluster, API token, private owner originals, or withheld
 image pixels are included.
+
+### Expanded 208 m learned foreground and skyline
+`public/mapillaryGaussian208/` and `public/mapillarySkyline208/` contain view-dependent trained model parameters derived from [Mapillary imagery by andreymaznyak](https://www.mapillary.com/app/?pKey=1657749672761192), CC BY-SA 4.0. Whole-photo holdout data, raw originals, and provider mesh/cluster bytes are not shipped. Western border fits in `data/reconstruction/mapillary-208-west-border.json` use static training stereo, with inferred granite seat profile.
+
+### Connected 286 m static capture
+`public/mapillaryRoute286/` contains the additional 25 training panoramas'
+masked, reduced photographic textures, packed measured depth and inferred
+fallback, plus the joined fourth pavement atlas. Source: [andreymaznyak /
+Mapillary, November 20, 2026](https://www.mapillary.com/app/?pKey=1190017796724695),
+CC BY-SA 4.0. Full-resolution originals, heldout colors/depth, provider
+cluster files and API credentials are not distributed. The eight lamp
+shade locations are triangulated; the approximate rail geometry and
+western seating profile are not surveyed.

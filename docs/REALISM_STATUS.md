@@ -1168,3 +1168,24 @@ Six offline WebGL withheld renders match training-renderer images within
 foreground remains optional: nearby foliage, occlusion holes and halos
 are visible. The western stone seating strip is an estimated profile
 supported by 20 low wall/vegetation stereo clusters over 76 m.
+
+### Checkpoint 148 — 286.5 m playable capture; learned 208 m skyline
+The fourth dense block adds 25 training nodes, 1,407,765 supported refined
+depth samples (806,958 within 20 m), and 869,799 packed source depth pixels.
+Four joined fitted pavement regions contain 6,172.6 m² observed texture.
+The 155,000-splat skyline trained 887 steps at 640 px. Four new full-photo
+holdouts have 37.3% lower supported-region RGB error and 91.65% all-static
+coverage; prior nine photos improve slightly. Three offline heldout
+skyline renders agree with the training renderer within 0.00463 mean RGB.
+Seven eye-height stations and 2,866 navigation samples passed; the
+source cache stayed bounded to six, with 19 evictions, minimum approximate
+rail clearance 1.79 m. The additional 78 m is not trained. Both models
+are restricted to the earlier 208 m interval.
+
+Conservative view-frustum instance culling gives identical framebuffer
+bytes on four tests, saving 25.6–98.0% of instances depending on heading.
+The final coherent mode filters torn near-river fragments against the
+approximate physical rail, while measured-only preserves validated
+triangles. It is a stability tradeoff, not evidence of more measured
+geometry. Crowds, fine near foliage, water, disocclusion and higher
+resolution remain the main visual limitations.
