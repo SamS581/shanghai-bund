@@ -35,33 +35,46 @@ function baseEdgeX(z){
 }
 // Optional localized measured rail profile, set before loading any scene geometry.
 // With no profile, the old exact behavior and asset set are preserved.
-let railDetail=null;
+let railDetail=null,railProfiles=[];
 export function setRailDetail(meta){
- if(!meta){railDetail=null;return}
- const p=meta.curve;
- if(!Array.isArray(p)||p.length<2||!p.every((r,i)=>r.length===2&&r.every(Number.isFinite)&&(i===0||p[i-1][0]<r[0])))throw Error('Invalid measured rail profile');
- railDetail=meta;
+ if(!meta){railDetail=null;railProfiles=[];return}
+ const profiles=[meta,...(meta.segments??[]).map(x=>({...meta,...x,segments:undefined,bin:x.bin??null,bins:x.bins??[],piers:x.piers??[]}))];
+ for(const q of profiles){const p=q.curve;
+  if(!Array.isArray(p)||p.length<2||!p.every((r,i)=>r.length===2&&r.every(Number.isFinite)&&(i===0||p[i-1][0]<r[0])))throw Error('Invalid measured rail profile');
+  if(!q.rangeZ?.every(Number.isFinite)||q.rangeZ[0]>=q.rangeZ[1])throw Error('Invalid measured rail range');
+ }
+ profiles.sort((a,b)=>a.rangeZ[0]-b.rangeZ[0]);
+ for(let i=1;i<profiles.length;i++)if(profiles[i-1].rangeZ[1]+(profiles[i-1].blendM??1)>profiles[i].rangeZ[0]-(profiles[i].blendM??1))throw Error('Overlapping measured rail ranges');
+ railDetail=meta;railProfiles=profiles;
 }
-function railWeight(z){
- if(!railDetail)return 0;
- const [lo,hi]=railDetail.rangeZ,b=railDetail.blendM??1;
+function profileWeight(q,z){
+ const [lo,hi]=q.rangeZ,b=q.blendM??1;
  return z<lo?THREE.MathUtils.smoothstep(z,lo-b,lo):z>hi?1-THREE.MathUtils.smoothstep(z,hi,hi+b):1;
 }
-function measuredEdge(z){
- const p=railDetail.curve;if(z<=p[0][0])return p[0][1];if(z>=p.at(-1)[0])return p.at(-1)[1];
+function profileAt(z){return railProfiles.find(q=>profileWeight(q,z)>0)??null}
+function railWeight(z){const q=profileAt(z);return q?profileWeight(q,z):0}
+function measuredEdge(q,z){
+ const p=q.curve;if(z<=p[0][0])return p[0][1];if(z>=p.at(-1)[0])return p.at(-1)[1];
  let lo=0,hi=p.length-1;while(hi-lo>1){const m=(lo+hi)>>1;if(p[m][0]<z)lo=m;else hi=m}
  return THREE.MathUtils.lerp(p[lo][1],p[hi][1],(z-p[lo][0])/(p[hi][0]-p[lo][0]));
 }
 export function edgeX(z){
- const prior=baseEdgeX(z),w=railWeight(z);
- return w>0?THREE.MathUtils.lerp(prior,measuredEdge(z),w):prior;
+ const prior=baseEdgeX(z),q=profileAt(z);return q?THREE.MathUtils.lerp(prior,measuredEdge(q,z),profileWeight(q,z)):prior;
 }
 export function clipRailGroundX(z,xmax){const w=railWeight(z);return w>0?THREE.MathUtils.lerp(xmax,Math.min(xmax,edgeX(z)+.035),w):xmax}
-function railHeight(z){return THREE.MathUtils.lerp(1.035,railDetail?.heightM??1.035,railWeight(z))}
-function detailSpan(zmin,zmax){
- if(!railDetail)return null;
- const [lo,hi]=railDetail.rangeZ,b=railDetail.blendM??1;
- const a=Math.max(zmin,lo-b),c=Math.min(zmax,hi+b);return c>a?[a,c]:null;
+function railHeight(z){const q=profileAt(z);return q?THREE.MathUtils.lerp(1.035,q.heightM??1.035,profileWeight(q,z)):1.035}
+function detailSpans(zmin,zmax){
+ return railProfiles.map(q=>{const [lo,hi]=q.rangeZ,b=q.blendM??1;return {a:Math.max(zmin,lo-b),b:Math.min(zmax,hi+b),meta:q}}).filter(q=>q.b>q.a);
+}
+export function railCollisionX(z){
+ let x=edgeX(z);if(!railDetail||railDetail.version<3)return x;
+ const q=profileAt(z);if(!q)return x;
+ for(const p of [...(q.piers??[]),...(q.bins??[]),...(q.bin?[q.bin]:[])]){
+  const [cx,cz]=p.frontCenterXZ,t=p.tangentAngleRad??p.angleRad??0;
+  const half=p.widthM*.5,reach=half*Math.abs(Math.cos(t))+(p.depthM??.0)*Math.abs(Math.sin(t))+.14;
+  if(Math.abs(z-cz)<=reach)x=Math.min(x,cx+Math.tan(t)*THREE.MathUtils.clamp(z-cz,-half,half)-.05);
+ }
+ return x;
 }
 export const measuredLamps=[...lampData.fixtures,...farLampData.fixtures,...nextLampData.fixtures.filter(f=>f.centerWorldM[2]>112),...northLampData.fixtures,...fullLampData.fixtures].map(f=>({x:f.centerWorldM[0],z:f.centerWorldM[2],h:f.heightAboveFittedGroundM,w:THREE.MathUtils.clamp(f.diameterEstimateM*.76,.34,.68),H:THREE.MathUtils.clamp(f.luminousHeightEstimateM*.80,.44,.76)}));
 function matrixBeam(A,B){
@@ -89,7 +102,7 @@ function sweepRail(group,zs,profile,material,{at,repeatM=.65}={}){
 function sampleZ(a,b,spacing=.14){const n=Math.max(1,Math.ceil((b-a)/spacing));return Array.from({length:n+1},(_,i)=>THREE.MathUtils.lerp(a,b,i/n))}
 function detailPierBounds(q){const [x,z]=q.frontCenterXZ,theta=q.tangentAngleRad,half=q.widthM*.5,dep=q.depthM;return [z-half*Math.abs(Math.cos(theta))-Math.max(0,dep*Math.sin(theta))-.015,z+half*Math.abs(Math.cos(theta))+Math.max(0,-dep*Math.sin(theta))+.015]}
 function makeDetailedRail(group,span,frontTex,curbTex,binTex){
- const m=railDetail,lo=span[0],hi=span[1],curb=m.curbHeightM??.25,wide=m.curbWidthM??.28;
+ const m=span.meta,lo=span.a,hi=span.b,curb=m.curbHeightM??.25,wide=m.curbWidthM??.28;
  const pierMat=new THREE.MeshBasicMaterial({map:frontTex,toneMapped:false,color:0xffffff}),stoneMat=new THREE.MeshBasicMaterial({map:curbTex,toneMapped:false,side:THREE.DoubleSide,color:0xffffff});
  const dark=new THREE.MeshBasicMaterial({color:new THREE.Color(.14,.16,.17),toneMapped:false,side:THREE.DoubleSide}),highlight=new THREE.MeshBasicMaterial({color:new THREE.Color(.44,.47,.48),toneMapped:false,side:THREE.DoubleSide}),wire=new THREE.MeshBasicMaterial({color:new THREE.Color(.32,.36,.37),toneMapped:false,side:THREE.DoubleSide});
  const aaWire=m.version>=2?new LineMaterial({color:new THREE.Color(.32,.36,.37),worldUnits:true,linewidth:.022,alphaToCoverage:true,transparent:true,opacity:.9,depthWrite:false,toneMapped:false}):null;
@@ -103,8 +116,8 @@ function makeDetailedRail(group,span,frontTex,curbTex,binTex){
   const foot=new THREE.Mesh(new THREE.BoxGeometry(.23,.028,.23),stoneMat);foot.rotation.y=t;foot.position.set(q.mountWorldM[0],q.mountWorldM[1]+.014,q.mountWorldM[2]);group.add(foot);
  }
  if(start<hi)intervals.push([start,hi]);
- if(m.bin&&binTex){
-  const q=m.bin,[x,z]=q.frontCenterXZ,t=q.angleRad,nx=Math.cos(t),nz=-Math.sin(t),y=groundY(x,z),base=Math.max(y+.03,q.baseY),h=q.frontHeightM;
+ for(const q of (binTex?[...(m.bin?[m.bin]:[]),...(m.bins??[])]:[])){
+  const [x,z]=q.frontCenterXZ,t=q.angleRad,nx=Math.cos(t),nz=-Math.sin(t),y=groundY(x,z),base=Math.max(y+.03,q.baseY),h=q.frontHeightM;
   const binMat=new THREE.MeshBasicMaterial({color:new THREE.Color(.026,.028,.03),toneMapped:false}),faceMat=new THREE.MeshBasicMaterial({map:binTex,color:0xffffff,toneMapped:false});
   const box=new THREE.Mesh(new THREE.BoxGeometry(q.depthM,h,q.widthM),[binMat,faceMat,binMat,binMat,binMat,binMat]);box.rotation.y=t;box.position.set(x+nx*q.depthM/2,base+h/2,z+nz*q.depthM/2);group.add(box);
   if(base>y+.025){const plinth=new THREE.Mesh(new THREE.BoxGeometry(q.depthM*.85,base-y,q.widthM*.95),binMat);plinth.rotation.y=t;plinth.position.set(x+nx*q.depthM/2,y+(base-y)/2,z+nz*q.depthM/2);group.add(plinth)}
@@ -143,7 +156,7 @@ function makeDetailedRail(group,span,frontTex,curbTex,binTex){
   }
  }
  group.add(instances(new THREE.BoxGeometry(.065,1,.045),dark,support));
- return {stats:{measuredRailM:hi-lo,measuredPiers:measured.length,detailedPosts:postCount,detailedWireSpans:wires},setLighting(mode){
+ return {stats:{measuredRailM:hi-lo,measuredPiers:measured.filter(q=>!q.estimated).length,estimatedPiers:measured.filter(q=>q.estimated).length,supportedRailM:m.supportedRailM??(hi-lo),detailedPosts:postCount,detailedWireSpans:wires},setLighting(mode){
   pierMat.color.setRGB(...(mode==='night'?[.42,.39,.34]:mode==='day'?[1.20,1.20,1.18]:[1,1,1]));
   stoneMat.color.copy(pierMat.color);dark.color.setRGB(...(mode==='night'?[.028,.030,.032]:mode==='day'?[.14,.16,.17]:[.14,.16,.17]));
   highlight.color.setRGB(...(mode==='night'?[.14,.16,.18]:mode==='day'?[.57,.60,.61]:[.44,.47,.48]));wire.color.setRGB(...(mode==='night'?[.09,.10,.11]:mode==='day'?[.39,.42,.44]:[.32,.36,.37]));if(aaWire)aaWire.color.copy(wire.color);
@@ -153,16 +166,18 @@ export function createRouteFixtures({scene,origin,stone,seawall,railFront=null,r
  const group=new THREE.Group();group.position.copy(origin).multiplyScalar(-1);scene.add(group);
  const metal=new THREE.MeshBasicMaterial({color:0x3a3c3c,toneMapped:false}),granite=new THREE.MeshBasicMaterial({map:stone,color:0xdbdbd8,toneMapped:false}),frame=new THREE.MeshBasicMaterial({color:0x514c43,toneMapped:false});
  const beams=[],topBeams=[],posts=[],lampPosts=[],piers=[],caps=[],shades=[],halos=[];const originalMetal=metal.color.clone(),originalGranite=granite.color.clone();
- const span=detailSpan(zmin,zmax);
- for(let z=zmin;z<zmax;z+=1.4){const zz=Math.min(zmax,z+1.4),parts=span?[[z,Math.min(zz,span[0])],[Math.max(z,span[1]),zz]]:[[z,zz]];
+ const spans=detailSpans(zmin,zmax);
+ for(let z=zmin;z<zmax;z+=1.4){const zz=Math.min(zmax,z+1.4);let parts=[[z,zz]];
+  for(const s of spans)parts=parts.flatMap(([a,b])=>b<=s.a||a>=s.b?[[a,b]]:[[a,Math.min(b,s.a)],[Math.max(a,s.b),b]].filter(([x,y])=>y>x));
+
   for(const [a,b] of parts){if(b<=a)continue;const x=edgeX(a),xx=edgeX(b),y=groundY(x,a),yy=groundY(xx,b);for(const h of [.36,.54,.72])beams.push(matrixBeam([x,y+h,a],[xx,yy+h,b]));topBeams.push(matrixBeam([x,y+1.035,a],[xx,yy+1.035,b]));if(Math.abs(a-z)<1e-5)posts.push(matrixBeam([x-.20,y+.12,a],[x,y+1.04,a]));}
  }
- for(let z=zmin;z<zmax;z+=10.4){if(span&&z>=span[0]&&z<=span[1])continue;const x=edgeX(z),y=groundY(x,z);piers.push(new THREE.Matrix4().makeTranslation(x,y+.465,z));caps.push(new THREE.Matrix4().makeTranslation(x,y+.96,z));}
+ for(let z=zmin;z<zmax;z+=10.4){if(spans.some(s=>z>=s.a&&z<=s.b))continue;const x=edgeX(z),y=groundY(x,z);piers.push(new THREE.Matrix4().makeTranslation(x,y+.465,z));caps.push(new THREE.Matrix4().makeTranslation(x,y+.96,z));}
  // Shade geometry and light behavior guided by the actual capture: tapered
  // glass, charcoal metal collar/cap, hot center and dark grazing-angle rim.
  const haloCanvas=document.createElement('canvas');haloCanvas.width=haloCanvas.height=64;const hc=haloCanvas.getContext('2d'),hg=hc.createRadialGradient(32,32,0,32,32,32);hg.addColorStop(0,'rgba(255,228,167,0.42)');hg.addColorStop(.24,'rgba(255,216,130,0.18)');hg.addColorStop(.60,'rgba(255,204,115,0.045)');hg.addColorStop(1,'rgba(255,200,110,0)');hc.fillStyle=hg;hc.fillRect(0,0,64,64);const haloTex=new THREE.CanvasTexture(haloCanvas);haloTex.colorSpace=THREE.NoColorSpace;const haloMat=new THREE.SpriteMaterial({map:haloTex,transparent:true,depthTest:true,depthWrite:false,blending:THREE.AdditiveBlending,toneMapped:false,opacity:.32});
  for(const initial of measuredLamps.filter(f=>f.z>=zmin-3&&f.z<=zmax+3)){
-  const pier=span?railDetail.piers.find(q=>Math.abs(q.shadeAnchorZ-initial.z)<.35):null;
+  const pier=spans.flatMap(s=>s.meta.piers??[]).find(q=>Math.abs(q.shadeAnchorZ-initial.z)<.35)??null;
   const f=pier?.shadeWorldM?{...initial,x:pier.shadeWorldM[0],z:pier.shadeWorldM[2]}:initial;
   const ground=groundY(f.x,f.z),y=pier?.shadeWorldM?.[1]??(ground+f.h-.085),r=.195,H=.56;
   const mount=pier?pier.mountWorldM:[f.x,ground+.04,f.z];
@@ -180,13 +195,14 @@ export function createRouteFixtures({scene,origin,stone,seawall,railFront=null,r
  group.add(instances(new THREE.CylinderGeometry(.045,.045,1,8),metal,posts));group.add(instances(new THREE.CylinderGeometry(.030,.034,1,16),metal,lampPosts));
  group.add(instances(new THREE.BoxGeometry(.50,.93,.50),granite,piers));
  group.add(instances(new THREE.BoxGeometry(.61,.065,.61),granite,caps));
- const detail=span&&railFront&&railCurb?makeDetailedRail(group,span,railFront,railCurb,railBin):null;
+ const details=railFront&&railCurb?spans.map(s=>makeDetailedRail(group,s,railFront,railCurb,railBin)):[];
+ const detailStats=details.reduce((a,b)=>{for(const [k,v] of Object.entries(b.stats))a[k]=(a[k]??0)+v;return a},{});
  if(enableWall&&seawall){
   const P=[],UV=[],I=[];let i=0;
-  for(let z=zmin;z<zmax;z+=1.5,i++){const zz=Math.min(zmax,z+1.5),n=span&&zz>=span[0]&&z<=span[1]?Math.max(1,Math.ceil((zz-z)/.15)):1;
+  for(let z=zmin;z<zmax;z+=1.5,i++){const zz=Math.min(zmax,z+1.5),n=spans.some(s=>zz>=s.a&&z<=s.b)?Math.max(1,Math.ceil((zz-z)/.15)):1;
    for(let j=0;j<n;j++){const a0=THREE.MathUtils.lerp(z,zz,j/n),b0=THREE.MathUtils.lerp(z,zz,(j+1)/n),x=edgeX(a0)+.10,xx=edgeX(b0)+.10,y=groundY(x,a0),yy=groundY(xx,b0);const a=P.length/3;P.push(x,y,a0,xx,yy,b0,x+.20,-5.6,a0,xx+.20,-5.6,b0);UV.push(a0/7,1,b0/7,1,a0/7,0,b0/7,0);I.push(a,a+2,a+1,a+1,a+2,a+3)}
   }
   const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));g.setIndex(I);group.add(new THREE.Mesh(g,new THREE.MeshBasicMaterial({map:seawall,side:THREE.DoubleSide,toneMapped:false,color:0x9e9d99})));
  }
- return {group,setLighting(mode,tint){detail?.setLighting(mode);metal.color.copy(originalMetal);granite.color.copy(originalGranite);if(mode==='day'){metal.color.setRGB(.16,.17,.17);granite.color.setRGB(.94,.94,.92)}else if(mode==='night'){metal.color.setRGB(.035,.038,.042);granite.color.setRGB(.30,.26,.22)}for(const m of shades)m.uniforms.shadeMode.value=mode==='day'?1:mode==='night'?2:0;haloMat.opacity=mode==='night'?.72:mode==='day'?0:.24;for(const h of halos)h.visible=mode!=='day'},stats:()=>({lamps:measuredLamps.filter(f=>f.z>=zmin-3&&f.z<=zmax+3).length,beamInstances:beams.length+topBeams.length,postInstances:posts.length+lampPosts.length,pierInstances:piers.length,...detail?.stats}),dispose(){scene.remove(group);const mats=new Set(),geos=new Set();group.traverse(x=>{if(x.geometry)geos.add(x.geometry);if(x.material)mats.add(x.material)});geos.forEach(g=>g.dispose());mats.forEach(m=>m.dispose());haloTex.dispose();for(const t of [stone,seawall,railFront,railCurb,railBin])if(t){t.dispose();t.userData.bitmap?.close()}}};
+ return {group,setLighting(mode,tint){details.forEach(d=>d.setLighting(mode));metal.color.copy(originalMetal);granite.color.copy(originalGranite);if(mode==='day'){metal.color.setRGB(.16,.17,.17);granite.color.setRGB(.94,.94,.92)}else if(mode==='night'){metal.color.setRGB(.035,.038,.042);granite.color.setRGB(.30,.26,.22)}for(const m of shades)m.uniforms.shadeMode.value=mode==='day'?1:mode==='night'?2:0;haloMat.opacity=mode==='night'?.72:mode==='day'?0:.24;for(const h of halos)h.visible=mode!=='day'},stats:()=>({lamps:measuredLamps.filter(f=>f.z>=zmin-3&&f.z<=zmax+3).length,beamInstances:beams.length+topBeams.length,postInstances:posts.length+lampPosts.length,pierInstances:piers.length,...detailStats}),dispose(){scene.remove(group);const mats=new Set(),geos=new Set();group.traverse(x=>{if(x.geometry)geos.add(x.geometry);if(x.material)mats.add(x.material)});geos.forEach(g=>g.dispose());mats.forEach(m=>m.dispose());haloTex.dispose();for(const t of [stone,seawall,railFront,railCurb,railBin])if(t){t.dispose();t.userData.bitmap?.close()}}};
 }

@@ -1,0 +1,232 @@
+{
+  "coreLengthM": 23.550000000000892,
+  "addedDetailedLengthM": 58.0,
+  "addedSupportedRailM": 43.764743722748946,
+  "newMeasuredPiers": 4,
+  "newEstimatedPiers": 2,
+  "segments": [
+    {
+      "id": "A",
+      "rangeZ": [
+        25.0,
+        36.0
+      ],
+      "blendM": 1.0,
+      "heightM": 1.0,
+      "piers": [
+        {
+          "id": "extended-A",
+          "frontCenterXZ": [
+            17.92709775013951,
+            29.437063935509492
+          ],
+          "tangentAngleRad": 0.12348940020174705,
+          "widthM": 1.5081892598075306,
+          "heightM": 1.1645749541804786,
+          "depthM": 0.20280544110260784,
+          "mountWorldM": [
+            18.101290766505812,
+            -0.7689260960403905,
+            29.393641078540675
+          ],
+          "shadeAnchorZ": 29.38322466215507,
+          "shadeWorldM": [
+            18.100411111328015,
+            2.208042296087973,
+            29.395058518584054
+          ],
+          "estimated": false
+        }
+      ],
+      "bins": [
+        {
+          "id": "estimated-bin-A",
+          "frontCenterXZ": [
+            17.57976304608357,
+            29.480175457848333
+          ],
+          "angleRad": 0.12348940020174705,
+          "baseY": -1.7639635740342337,
+          "widthM": 0.91,
+          "frontHeightM": 0.81,
+          "depthM": 0.33,
+          "lidRiseM": 0.14,
+          "frontFile": "rail-bin-front-343.webp",
+          "limits": "Actual duplicate bin observed in local photographs; dimensions/photo texture from matching measured z197 fixture, local placement approximate."
+        }
+      ],
+      "supportedRailM": 7.232876712328732,
+      "priorBlendM": 1.5068493150684859,
+      "limits": "Holdout-checked local top-rail path; 2+ training support where strong, bounded tapered blend to old path in weak gaps. Four actual fitted piers total; other repeated piers/bins explicitly estimated."
+    },
+    {
+      "id": "B",
+      "rangeZ": [
+        64.0,
+        77.0
+      ],
+      "blendM": 1.0,
+      "heightM": 1.0,
+      "piers": [
+        {
+          "id": "extended-B",
+          "frontCenterXZ": [
+            22.391262657690522,
+            70.54869776013348
+          ],
+          "tangentAngleRad": 0.13138130299152076,
+          "widthM": 1.518109246084828,
+          "heightM": 1.1090813785008793,
+          "depthM": 0.38867482054888003,
+          "mountWorldM": [
+            22.556601338598355,
+            -0.7557660287525108,
+            70.49389347217985
+          ],
+          "shadeAnchorZ": 70.42863037198754,
+          "shadeWorldM": [
+            22.587250749946907,
+            2.1951696524001654,
+            70.51450391080158
+          ],
+          "estimated": false
+        }
+      ],
+      "bins": [
+        {
+          "id": "estimated-bin-B",
+          "frontCenterXZ": [
+            22.044278998362675,
+            70.59454904320667
+          ],
+          "angleRad": 0.13138130299152076,
+          "baseY": -1.695305274548419,
+          "widthM": 0.91,
+          "frontHeightM": 0.81,
+          "depthM": 0.33,
+          "lidRiseM": 0.14,
+          "frontFile": "rail-bin-front-343.webp",
+          "limits": "Actual duplicate bin observed in local photographs; dimensions/photo texture from matching measured z197 fixture, local placement approximate."
+        }
+      ],
+      "supportedRailM": 7.022988505747165,
+      "priorBlendM": 1.344827586206904,
+      "limits": "Holdout-checked local top-rail path; 2+ training support where strong, bounded tapered blend to old path in weak gaps. Four actual fitted piers total; other repeated piers/bins explicitly estimated."
+    },
+    {
+      "id": "C",
+      "rangeZ": [
+        151.0,
+        167.0
+      ],
+      "blendM": 1.0,
+      "heightM": 1.1,
+      "piers": [
+        {
+          "id": "extended-C",
+          "frontCenterXZ": [
+            40.93101811875565,
+            161.62847628464039
+          ],
+          "tangentAngleRad": 0.2676876961399436,
+          "widthM": 1.4727817982381741,
+          "heightM": 1.134900007671317,
+          "depthM": 0.4387758279069834,
+          "mountWorldM": [
+            41.15218603733428,
+            -0.7950193740544835,
+            161.57245606507522
+          ],
+          "shadeAnchorZ": 161.54880947471048,
+          "shadeWorldM": [
+            41.05918455153299,
+            2.2099676997534674,
+            161.55982496764884
+          ],
+          "estimated": false
+        },
+        {
+          "id": "estimated-pier-151.64",
+          "frontCenterXZ": [
+            38.39801793553596,
+            151.72297477523443
+          ],
+          "tangentAngleRad": 0.41764016376069085,
+          "widthM": 1.5,
+          "heightM": 1.1,
+          "depthM": 0.42,
+          "mountWorldM": [
+            38.58996815096439,
+            -0.8129880241988738,
+            151.63779781357823
+          ],
+          "shadeAnchorZ": 151.63779781357823,
+          "estimated": true,
+          "limits": "Repeated actual style, placement from existing triangulated shade; not individual corner fit."
+        }
+      ],
+      "bins": [],
+      "supportedRailM": 13.15887850467243,
+      "priorBlendM": 0.8971962616822111,
+      "limits": "Holdout-checked local top-rail path; 2+ training support where strong, bounded tapered blend to old path in weak gaps. Four actual fitted piers total; other repeated piers/bins explicitly estimated."
+    },
+    {
+      "id": "F",
+      "rangeZ": [
+        254.0,
+        272.0
+      ],
+      "blendM": 1.0,
+      "heightM": 1.1,
+      "piers": [
+        {
+          "id": "extended-F",
+          "frontCenterXZ": [
+            77.07536971897142,
+            264.1649275670254
+          ],
+          "tangentAngleRad": 0.4031532073089452,
+          "widthM": 1.498438935841695,
+          "heightM": 1.1056855006052309,
+          "depthM": 0.40246352018015785,
+          "mountWorldM": [
+            77.33117377603398,
+            -0.935966704272388,
+            264.117785072465
+          ],
+          "shadeAnchorZ": 264.0345760917518,
+          "shadeWorldM": [
+            77.20981386741545,
+            2.098363791910519,
+            264.0301766050686
+          ],
+          "estimated": false
+        },
+        {
+          "id": "estimated-pier-255.08",
+          "frontCenterXZ": [
+            73.27475345882569,
+            255.1688437743682
+          ],
+          "tangentAngleRad": 0.41617518115640567,
+          "widthM": 1.5,
+          "heightM": 1.1,
+          "depthM": 0.42,
+          "mountWorldM": [
+            73.46682825099734,
+            -0.9304889972991868,
+            255.0839481077402
+          ],
+          "shadeAnchorZ": 255.0839481077402,
+          "estimated": true,
+          "limits": "Repeated actual style, placement from existing triangulated shade; not individual corner fit."
+        }
+      ],
+      "bins": [],
+      "supportedRailM": 16.35000000000062,
+      "priorBlendM": 0.0,
+      "limits": "Holdout-checked local top-rail path; 2+ training support where strong, bounded tapered blend to old path in weak gaps. Four actual fitted piers total; other repeated piers/bins explicitly estimated."
+    }
+  ],
+  "limits": "Experimental local multi-segment profile, not full-route measured. Two failed independent pier fits excluded. Actual browser comparison required."
+}

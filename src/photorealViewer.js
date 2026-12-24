@@ -14,7 +14,7 @@ import {GroundTileStream} from './groundTileStream.js';
 import {applyGroundLampLight} from './groundLampLight.js';
 import {createRouteCrowd} from './routeCrowd.js';
 import {createSky,readTexture,PhotoWaterLayer} from './routeEnvironment.js';
-import {createRouteFixtures,centerX,groundY,edgeX,routeZ,setRailDetail,clipRailGroundX} from './routeFixtures.js';
+import {createRouteFixtures,centerX,groundY,edgeX,routeZ,setRailDetail,clipRailGroundX,railCollisionX} from './routeFixtures.js';
 
 import groundRoute from '../data/reconstruction/mapillary-route-490.json';
 import pilot from '../data/reconstruction/mapillary-highres-pilot-manifest.json';
@@ -111,7 +111,7 @@ async function loadFolder(files){
   if(doc.pavement){const cp=doc.coherentPavement,stoneTexture=cp?await readTexture(read,cp.stoneFile,{repeat:true}):null,grainTexture=cp?.grainFile?await readTexture(read,cp.grainFile,{repeat:true}):null;groundStream=new GroundTileStream({scene,meta:doc.pavement,read,origin,maxNear:4,coherentMeta:cp,stoneTexture,grainTexture,clipEdge:doc.railDetail?.version>=2?clipRailGroundX:null,nativePaving:doc.nativePavingDetail??null});el('coherentGround').disabled=!cp;el('coherentGround').checked=!!cp?.default;await groundStream.update(camera.position.z+origin.z)}
   if(doc.environment?.skyFile){
    const skyTex=await readTexture(read,doc.environment.skyFile);skyLayer=createSky(scene,skyTex);
-   if(doc.environment?.waterTileFile){const waterTile=await readTexture(read,doc.environment.waterTileFile,{repeat:true});waterLayer=new PhotoWaterLayer({scene,origin,edge:doc.routeContext?contextEdge:edgeX,zmin:routeZ[0],zmax:routeZ[1],contextEdge:!!doc.routeContext,sources:doc.environment.waterSources??[],read,waterTile,skyTex,oppositeBankProfile:doc.environment.oppositeBankProfile,nearWaterFit:doc.environment.nearWaterFit,duskDirectionalMix:doc.environment.duskDirectionalReflectionMix??0,detailedEdgeRange:doc.railDetail?.version>=2?doc.railDetail.rangeZ:null});await waterLayer.update(camera,0)}
+   if(doc.environment?.waterTileFile){const waterTile=await readTexture(read,doc.environment.waterTileFile,{repeat:true});waterLayer=new PhotoWaterLayer({scene,origin,edge:doc.routeContext?contextEdge:edgeX,zmin:routeZ[0],zmax:routeZ[1],contextEdge:!!doc.routeContext,sources:doc.environment.waterSources??[],read,waterTile,skyTex,oppositeBankProfile:doc.environment.oppositeBankProfile,nearWaterFit:doc.environment.nearWaterFit,duskDirectionalMix:doc.environment.duskDirectionalReflectionMix??0,detailedEdgeRange:doc.railDetail?.version>=2?[doc.railDetail.rangeZ,...(doc.railDetail.segments??[]).map(s=>s.rangeZ)]:null});await waterLayer.update(camera,0)}
   }
   if(doc.farPhotoDetail){
    detailLayer=new FarPhotoDetail({scene:detailScene,meta:doc.farPhotoDetail,origin,read});await detailLayer.update(camera);el('farDetail').disabled=false;
@@ -177,7 +177,7 @@ function walkBoundsAt(z){
  let off=-4.0;if(nodes.length){let j=0;while(j<nodes.length-2&&nodes[j+1].zM<gz)j++;const a=nodes[j],b=nodes[Math.min(j+1,nodes.length-1)],t=THREE.MathUtils.clamp((gz-a.zM)/Math.max(.001,b.zM-a.zM),0,1);off=THREE.MathUtils.lerp(a.smoothOffsetM,b.smoothOffsetM,t)}
  // Keep a bounded near-capture corridor; measurements of the modeled railing
  // and planted edge guide collision. Do not extend past the captured endpoints.
- const lo=Math.max(center-3.2,center+off+.35),hi=Math.min(center+3.2,edgeX(gz)-.72);
+ const lo=Math.max(center-3.2,center+off+.35),hi=Math.min(center+3.2,railCollisionX(gz)-.72);
  return {z:gz-origin.z,lo:Math.min(lo,hi)-origin.x,hi:Math.max(lo,hi)-origin.x,center:center-origin.x,rail:edgeX(gz)-origin.x,west:center+off-origin.x};
 }
 function clampToPath(p){
