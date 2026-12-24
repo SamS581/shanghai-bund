@@ -946,3 +946,17 @@ approximately 127 m longitudinally, with 37 training cameras, nine
 whole-photo holdouts. The three new holdouts were frozen before fitting;
 no image pixels were used to choose them. This is acquisition/calibration,
 not yet an extension of the playable route.
+
+### Checkpoint 118 — shared 81 m Gaussian field trained
+2200 steps, 384-pixel four-heading training, 155,116 anisotropic Gaussians.
+RTX 500 Ada Generation Laptop GPU, 1410.7 MiB peak allocated, 267.5 s at
+last optimizer step. Evaluation on six entirely withheld panoramas
+(24 rectified crops): supported static MAE 0.1545 → 0.1055 (31.7%),
+all-eligible static MAE 0.1932 → 0.1627 (15.8%), alpha coverage 36.4% →
+52.6%. Northern three panoramas improved 0.1995 → 0.1113 supported MAE
+(44.2%) and 24.9% → 51.6% all-static coverage. West static coverage
+83.4%. East remains sparse in this near field (18.5%); the dedicated
+long-baseline skyline model is separate. Prior is the previous 35 m
+shared field; initial is prior plus 55,116 measured seeds; optimized
+is actual trained radiance. Missing geometry and dynamic people remain
+excluded; this is not the full photorealistic scene.
