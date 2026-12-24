@@ -115,7 +115,7 @@ async function loadFolder(files){
   }
   if(doc.westPhotoSurfaces){westLayer=new WestPhotoSurfaces({scene,meta:doc.westPhotoSurfaces,origin,read});await westLayer.update(camera);el('westPhoto').disabled=false;el('westPhoto').checked=!!doc.westPhotoSurfaces.default;}
   if(doc.nightFacadeAtlas&&westLayer){await westLayer.prepareNightAtlas(doc.nightFacadeAtlas);el('nightAtlas').disabled=false;el('nightAtlas').checked=!!doc.nightFacadeAtlas.default;}
-  if(doc.longitudinalPhoto?.length||doc.dayEastPhotoSurfaces||doc.directDayPhotoSurfaces){const meta=[...(doc.longitudinalPhoto??[]),...(doc.dayEastPhotoSurfaces?[doc.dayEastPhotoSurfaces]:[]),...(doc.directDayPhotoSurfaces?[doc.directDayPhotoSurfaces]:[])];longitudinalLayers=meta.map(meta=>new WestPhotoSurfaces({scene,meta,origin,read}));await updateLongitudinal(camera)}
+  if(doc.longitudinalPhoto?.length||doc.dayEastPhotoSurfaces||doc.directDayPhotoSurfaces||doc.daySkylineBacking){const meta=[...(doc.longitudinalPhoto??[]),...(doc.dayEastPhotoSurfaces?[doc.dayEastPhotoSurfaces]:[]),...(doc.directDayPhotoSurfaces?[doc.directDayPhotoSurfaces]:[]),...(doc.daySkylineBacking?[doc.daySkylineBacking]:[])];longitudinalLayers=meta.map(meta=>new WestPhotoSurfaces({scene,meta,origin,read}));await updateLongitudinal(camera)}
   if(doc.eastPhotoSurfaces){eastLayer=new WestPhotoSurfaces({scene,meta:doc.eastPhotoSurfaces,origin,read});await eastLayer.update(camera);el('eastPhoto').disabled=false;el('eastPhoto').checked=!!doc.eastPhotoSurfaces.default;}
   if(doc.ownerWestDay){ownerWestDay=new OwnerWestDay({scene,meta:doc.ownerWestDay,origin,read});el('ownerWestDay').disabled=false;el('ownerWestDay').checked=!!doc.ownerWestDay.default;}
   if(doc.historicConsensus){historicConsensus=new HistoricConsensus({scene,meta:doc.historicConsensus,origin,read});await historicConsensus.prepare();await stream?.setHistoricOverride(!!doc.historicConsensus.default,camera.position.z+origin.z);el('historicConsensus').disabled=false;el('historicConsensus').checked=!!doc.historicConsensus.default;}
@@ -156,6 +156,7 @@ el('atlas').onchange=async e=>{try{await loadAtlas(e.target.files)}catch(err){st
 views.onchange=()=>pose(pilot.views.find(v=>v.name===views.value));
 el('reset').onclick=()=>sceneMeta?setStation(Number(station.value)):pose(selected);
 el('start').onclick=()=>{clampToPath(camera.position);renderer.domElement.requestPointerLock?.()};
+document.addEventListener('pointerlockchange',()=>{const active=document.pointerLockElement===renderer.domElement;el('panel').classList.toggle('hidden',active);el('walkHint').hidden=!active;if(!active)keys.clear();});
 const keys=new Set();window.addEventListener('keydown',e=>{if(['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code)){keys.add(e.code);e.preventDefault()}});window.addEventListener('keyup',e=>keys.delete(e.code));window.addEventListener('blur',()=>keys.clear());
 document.addEventListener('mousemove',e=>{if(document.pointerLockElement!==renderer.domElement)return;const eu=new THREE.Euler().setFromQuaternion(camera.quaternion,'YXZ');eu.y-=e.movementX*.002;eu.x=THREE.MathUtils.clamp(eu.x-e.movementY*.002,-1.4,1.4);eu.z=0;camera.quaternion.setFromEuler(eu)});
 function eyeY(x,z){
@@ -163,7 +164,17 @@ function eyeY(x,z){
  for(const band of g.planeBands??[]){const [a,b,c]=band.planeYXZ;const [l,h]=band.blendZ;y=THREE.MathUtils.lerp(y,a*gx+b*gz+c,THREE.MathUtils.smoothstep(gz,l,h))}
  return y+1.7-origin.y;
 }
+function walkBoundsAt(z){
+ const gz=THREE.MathUtils.clamp(z+origin.z,path[0].z+origin.z,path.at(-1).z+origin.z);
+ const center=centerX(gz),nodes=sceneMeta?.westBorder?.nodes??[];
+ let off=-4.0;if(nodes.length){let j=0;while(j<nodes.length-2&&nodes[j+1].zM<gz)j++;const a=nodes[j],b=nodes[Math.min(j+1,nodes.length-1)],t=THREE.MathUtils.clamp((gz-a.zM)/Math.max(.001,b.zM-a.zM),0,1);off=THREE.MathUtils.lerp(a.smoothOffsetM,b.smoothOffsetM,t)}
+ // Keep a bounded near-capture corridor; measurements of the modeled railing
+ // and planted edge guide collision. Do not extend past the captured endpoints.
+ const lo=Math.max(center-3.2,center+off+.35),hi=Math.min(center+3.2,edgeX(gz)-.72);
+ return {z:gz-origin.z,lo:Math.min(lo,hi)-origin.x,hi:Math.max(lo,hi)-origin.x,center:center-origin.x,rail:edgeX(gz)-origin.x,west:center+off-origin.x};
+}
 function clampToPath(p){
+ if(sceneMeta?.splat&&path.length>1){const b=walkBoundsAt(p.z);p.z=b.z;p.x=THREE.MathUtils.clamp(p.x,b.lo,b.hi);p.y=eyeY(p.x,p.z);return}
  let best=null,dist=Infinity;
  for(let i=1;i<path.length;i++){const a=path[i-1],b=path[i],d=b.clone().sub(a);d.y=0;const delta=p.clone().sub(a);delta.y=0;const t=THREE.MathUtils.clamp(delta.dot(d)/Math.max(1e-8,d.lengthSq()),0,1);const c=a.clone().lerp(b,t);const dd=(p.x-c.x)**2+(p.z-c.z)**2;if(dd<dist){dist=dd;best=c}}
  if(best){if(dist>1.5**2){const k=1.5/Math.sqrt(dist);p.x=best.x+(p.x-best.x)*k;p.z=best.z+(p.z-best.z)*k}p.y=eyeY(p.x,p.z)}
@@ -174,7 +185,7 @@ async function setSceneLighting(mode){
  const v=sceneMeta.lightingVariants[mode];displayRGB=!!v?.displayRGB;const skyFile=mode==='day'&&overcastDay&&sceneMeta.environment.overcastDaySky?sceneMeta.environment.overcastDaySky.file:(v?.skyFile??sceneMeta.environment.skyFile);
  el('lightingMode').disabled=true;
  try{
-  const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes,v?.reflectionFit,v?.waterAppearance);await waterLayer?.update(camera,0);old?.dispose();
+  const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes,v?.reflectionFit,(mode==='day'&&!overcastDay?v?.sunnyWater??v?.waterAppearance:v?.waterAppearance),mode==='day'&&!overcastDay?v?.sunnyWater:null);await waterLayer?.update(camera,0);old?.dispose();
   foliageBacking?.setMode(mode);routeContext?.setMode(mode);groundStream?.setTint(v?.groundTint,v?.groundLampFit);fallbackFloor?.setTint(v?.groundTint,v?.groundLampFit);fixturesLayer?.setLighting(mode,v?.nearTint);crowdLayer?.setLighting(mode);
   const detailMeta=mode==='dusk'?sceneMeta.farPhotoDetail:v?.farPhotoDetail;
   detailLayer?.dispose();detailLayer=null;
@@ -188,7 +199,7 @@ async function setOvercastDay(enabled){
  overcastDay=!!enabled;el('overcastDay').checked=overcastDay;
  if(lightingMode!=='day'||!sceneMeta?.environment?.overcastDaySky||!sceneRead)return;
  const v=sceneMeta.lightingVariants.day;const name=overcastDay?sceneMeta.environment.overcastDaySky.file:v.skyFile;
- const tex=await readTexture(sceneRead,name),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);if(waterLayer)waterLayer.uniforms.skyTex.value=tex;old?.dispose();
+ const tex=await readTexture(sceneRead,name),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);if(waterLayer){if(v.sunnyWater){await waterLayer.setLighting('day',tex,v.waterTint,v.reflectionProbes,v.reflectionFit,overcastDay?v.waterAppearance:v.sunnyWater,overcastDay?null:v.sunnyWater);await waterLayer.update(camera,0)}else waterLayer.uniforms.skyTex.value=tex;}old?.dispose();
 }
 el('overcastDay').onchange=()=>setOvercastDay(el('overcastDay').checked).catch(e=>{status.textContent='Day sky: '+e.message});
 el('lightingMode').onchange=()=>setSceneLighting(el('lightingMode').value).catch(e=>{status.textContent='Lighting switch failed: '+e.message;console.error(e)});
@@ -220,6 +231,6 @@ renderer.setAnimationLoop(tick);
 // Deterministic diagnostic API for actual independent camera comparisons.
 window.bundQuality={pose:(name,offset)=>pose(pilot.views.find(v=>v.name===name),offset),
  setDiagnostic:()=>{renderer.setAnimationLoop(null);square=true;resize();renderer.domElement.style.width='512px';renderer.domElement.style.height='512px';el('panel').classList.add('hidden');el('credits').style.display='none'},
- atlasReady:()=>!!groundStream&&groundStream.stats().resident>0, atlasVisible:(v)=>groundStream?.setVisible(v), groundStats:()=>groundStream?.stats(), ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
+ atlasReady:()=>!!groundStream&&groundStream.stats().resident>0, atlasVisible:(v)=>groundStream?.setVisible(v), groundStats:()=>groundStream?.stats(), ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), walkBoundsAt:z=>walkBoundsAt(z),clampWalkPosition:p=>{const v=new THREE.Vector3(...p);clampToPath(v);return v.toArray()}, count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
  poseCalibrated:(v,fov)=>{pose(v);camera.fov=fov;camera.updateProjectionMatrix();return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera),westLayer?.update(camera),eastLayer?.update(camera),ownerWestDay?.update(camera),updateLongitudinal(camera)])},station:(i)=>setStation(i), routePath:()=>path.map(p=>p.toArray()),routeDistances:()=>routeDistances.slice(),tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta&&sceneLoadComplete,lightingMode,photoDetail:detailLayer?.stats(),water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats(),crowd:crowdLayer?.stats(),westPhoto:westLayer?.stats(),eastPhoto:eastLayer?.stats(),historicFacades:historicLayer?.stats(),historicConsensus:historicConsensus?.stats(),ownerWestDay:ownerWestDay?.stats(),westBorder:westBorder?.stats(),routeContext:routeContext?.stats(),foliageBacking:foliageBacking?.stats(),longitudinalPhoto:longitudinalLayers.map(l=>l.stats())}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera),westLayer?.update(camera),eastLayer?.update(camera),ownerWestDay?.update(camera),updateLongitudinal(camera)])},
  setOvercastDay:async v=>setOvercastDay(v),setNearWaterFit:v=>waterLayer?.setNearWaterFit(v),setHistoricConsensus:async v=>{await stream?.setHistoricOverride(v,camera.position.z+origin.z);historicConsensus?.setEnabled(v);el('historicConsensus').checked=!!v},setNightAtlas:v=>{westLayer?.setNightAtlas(v);el('nightAtlas').checked=!!v},setOwnerWestDay:async v=>{ownerWestDay?.setEnabled(v);await ownerWestDay?.update(camera);el('ownerWestDay').checked=!!v},setHistoric:async v=>{await historicLayer?.setEnabled(v)},setLongitudinalPhoto:async v=>{longitudinalLayers.forEach(l=>l.setEnabled(v));await updateLongitudinal(camera)},setEastPhoto:async v=>{eastLayer?.setEnabled(v);await eastLayer?.update(camera)},setWestPhoto:async v=>{westLayer?.setEnabled(v);await westLayer?.update(camera)},setWestBorder:v=>westBorder?.setEnabled(v),setLowerStreet:v=>westBorder?.setLowerStreet(v),sorted:()=>!spark.sorting&&!spark.sortDirty, setLighting:mode=>setSceneLighting(mode),setDisplayRGB:v=>{displayRGB=!!v},setMultiPhotoFill:v=>detailLayer?.setMultiSource(v),setCrowd:v=>{crowdLayer?.setEnabled(v);el('crowd').checked=v;crowdLayer?.update(camera,0)},advanceCrowd:dt=>crowdLayer?.update(camera,dt),setCoherentGround:async v=>{await groundStream?.setCoherent(v,camera.position.z+origin.z);el('coherentGround').checked=v},setPhotoDetail:(v)=>{detailEnabled=!!detailLayer&&!!v;el('farDetail').checked=detailEnabled},render:()=>{skyLayer?.update(camera);drawScene()}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};

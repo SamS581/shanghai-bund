@@ -1,0 +1,36 @@
+{
+  "validation": {
+    "samples": 3000,
+    "minRail": 0.7199999999999989,
+    "minWest": 0.8477561950683565,
+    "maxYerr": 0,
+    "minWidth": 6.258210246631208,
+    "maxWidth": 6.400000000000006
+  },
+  "locked": true,
+  "walks": [
+    {
+      "i": 0,
+      "eastDisplacement": 3.1999999999999957,
+      "westDisplacement": -3.200000000000003,
+      "clearanceEast": 3.9168388250810935,
+      "clearanceWest": 0.8477561950683565
+    },
+    {
+      "i": 82,
+      "eastDisplacement": 3.1999999999999957,
+      "westDisplacement": -3.1999999999999957,
+      "clearanceEast": 2.585647642622547,
+      "clearanceWest": 12.989036827543586
+    },
+    {
+      "i": 143,
+      "eastDisplacement": 3.200000000000003,
+      "westDisplacement": -3.200000000000003,
+      "clearanceEast": 4.067542539330518,
+      "clearanceWest": 7.816413091974795
+    }
+  ],
+  "errors": [],
+  "network": []
+}
