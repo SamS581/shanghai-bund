@@ -59,9 +59,9 @@ def sweep(args):
  print('long skyline sweep',poses[i]['id'],int(rb.sum()),int(ok.sum()),'baselines',np.round([np.linalg.norm(C[i]-C[j]) for j in js],1).tolist(),flush=True)
  return i
 def main():
- p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('out',type=Path);p.add_argument('--jobs',type=int,default=3);a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True);cv2.setNumThreads(2)
- poses=[q for q in json.load(open(a.prepared/'poses.json'))['poses'] if q['role']=='train'];assert len(poses)==23
- ids=[0,4,8,12,16,22];jobs=[(a.prepared,a.out,poses,i) for i in ids if not (a.out/(poses[i]['id']+'-raw.npz')).exists()]
+ p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('out',type=Path);p.add_argument('--jobs',type=int,default=3);p.add_argument('--expected-train',type=int,default=23);p.add_argument('--references',type=int,default=6);a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True);cv2.setNumThreads(2)
+ poses=[q for q in json.load(open(a.prepared/'poses.json'))['poses'] if q['role']=='train'];assert len(poses)==a.expected_train
+ ids=np.rint(np.linspace(0,len(poses)-1,a.references)).astype(int).tolist();jobs=[(a.prepared,a.out,poses,i) for i in ids if not (a.out/(poses[i]['id']+'-raw.npz')).exists()]
  with ProcessPoolExecutor(max_workers=a.jobs) as pool:list(pool.map(sweep,jobs))
  C=np.array([q['cameraLocalM'] for q in poses],np.float32);raw={i:np.load(a.out/(poses[i]['id']+'-raw.npz')) for i in ids};P=[];RGB=[];S=[];rows=[]
  for i,q in raw.items():
@@ -75,7 +75,7 @@ def main():
     P.append(world[valid]);RGB.append(q['rgb'][valid]);S.append(agree[valid]);np.savez_compressed(a.out/(poses[i]['id']+'-east.npz'),world=world,valid=valid,rgb=q['rgb'],depth=dep,agree=agree)
     rows.append({'id':poses[i]['id'],'crossSupportedPixels':int(valid.sum()),'twoReferencePixels':int((valid&(agree>=2)).sum()),'candidatePixels':int(q['valid'].sum())});print('skyline validation',rows[-1],flush=True)
  xyz=np.concatenate(P);rgb=np.concatenate(RGB);support=np.concatenate(S);np.savez_compressed(a.out/'east-points.npz',xyz=xyz,color=rgb,support=support)
- report={'source':'andreymaznyak / Mapillary CC BY-SA 4.0; 23 training poses, six complete heldout panoramas excluded','referenceViews':rows,'resolution':[W,H],'depthRangeM':[320,1700],'longBaselineRangeM':[15,66],'crossSupportedSamples':len(xyz),'multiReferenceSamples':int((support>=2).sum()),'limits':'Measured static skyline stereo on same training capture, not survey; fuzzy distant reflections and sky excluded by semantic class and consistency.'}
+ report={'source':f'andreymaznyak / Mapillary CC BY-SA 4.0; {len(poses)} training poses, complete holdouts excluded','referenceViews':rows,'resolution':[W,H],'depthRangeM':[320,1700],'longBaselineRangeM':[15,66],'crossSupportedSamples':len(xyz),'multiReferenceSamples':int((support>=2).sum()),'limits':'Measured static skyline stereo on same training capture, not survey; fuzzy distant reflections and sky excluded by semantic class and consistency.'}
  (a.out/'metrics.json').write_text(json.dumps(report,indent=2)+'\n')
  # Show actual depth evidence for three references.
  fig=Image.new('RGB',(2*W,3*H+68),'#111827');draw=ImageDraw.Draw(fig);font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',22);draw.text((12,10),'Long-baseline skyline: actual photos / independently supported depth',font=font,fill='white')

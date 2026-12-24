@@ -1042,3 +1042,12 @@ height removes ground points and the busy walking lane is conservatively
 masked. Four 448-pixel headings from 37 training panoramas; nine whole
 holdouts (36 crops) excluded from the training package. CPU-resident
 training images avoid loading the full larger corpus into GPU memory.
+
+### Checkpoint 126 — 127 m long-baseline skyline stereo
+Use nine reference positions selected across 37 training panoramas and
+15–66 m baseline comparisons, with all nine holdout panoramas excluded.
+Recover 364,375 cross-supported far-city samples (282,855 supported by
+at least two independently reconstructed reference depth maps), up from
+213,037 in the 81 m experiment. Actual skyline depth separation is
+preserved, not a panoramic background. Training and novel-view
+evaluation of the extension remain pending.

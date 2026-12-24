@@ -1,0 +1,74 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; 37 training poses, nine complete heldout panoramas excluded",
+  "referenceViews": [
+    {
+      "id": "1438545318120304",
+      "crossSupportedPixels": 41305,
+      "twoReferencePixels": 33175,
+      "candidatePixels": 55530
+    },
+    {
+      "id": "1888609395834269",
+      "crossSupportedPixels": 49576,
+      "twoReferencePixels": 40951,
+      "candidatePixels": 66482
+    },
+    {
+      "id": "1656266088674759",
+      "crossSupportedPixels": 43659,
+      "twoReferencePixels": 36119,
+      "candidatePixels": 57392
+    },
+    {
+      "id": "2295010288081784",
+      "crossSupportedPixels": 34799,
+      "twoReferencePixels": 26861,
+      "candidatePixels": 55299
+    },
+    {
+      "id": "1465867939032468",
+      "crossSupportedPixels": 54721,
+      "twoReferencePixels": 43174,
+      "candidatePixels": 77470
+    },
+    {
+      "id": "1165506732644108",
+      "crossSupportedPixels": 39807,
+      "twoReferencePixels": 31044,
+      "candidatePixels": 54430
+    },
+    {
+      "id": "1748400520237770",
+      "crossSupportedPixels": 34698,
+      "twoReferencePixels": 24008,
+      "candidatePixels": 60155
+    },
+    {
+      "id": "1472970005045349",
+      "crossSupportedPixels": 25265,
+      "twoReferencePixels": 16012,
+      "candidatePixels": 37110
+    },
+    {
+      "id": "4524281761153611",
+      "crossSupportedPixels": 40545,
+      "twoReferencePixels": 31511,
+      "candidatePixels": 65045
+    }
+  ],
+  "resolution": [
+    1024,
+    512
+  ],
+  "depthRangeM": [
+    320,
+    1700
+  ],
+  "longBaselineRangeM": [
+    15,
+    66
+  ],
+  "crossSupportedSamples": 364375,
+  "multiReferenceSamples": 282855,
+  "limits": "Measured static skyline stereo on same training capture, not survey; fuzzy distant reflections and sky excluded by semantic class and consistency."
+}
