@@ -1,0 +1,23 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA4.0 shared actual static vegetation stereo points",
+  "eligiblePoints": 669644,
+  "voxelSizeM": 0.4,
+  "multiViewVoxels": 40783,
+  "interiorCells": 51868,
+  "vertices": 62930,
+  "triangles": 127376,
+  "bounds": [
+    [
+      -36.62467575073242,
+      -1.008892297744751,
+      -223.17066955566406
+    ],
+    [
+      77.74825286865234,
+      13.132513999938965,
+      330.78741455078125
+    ]
+  ],
+  "file": "foliage-backing.bin",
+  "limits": "Measured static semantic foliage samples support a smoothed interior backing. Bounded occupancy closure, color interpolation, heights of unobserved parts inferred. No holdout use."
+}

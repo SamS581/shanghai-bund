@@ -1,0 +1,61 @@
+{
+  "newTrainingViews": 7,
+  "anchorOrientationResidualDegrees": [
+    0.6217019410290148,
+    0.6104269167116618,
+    0.5892514280732851,
+    0.804912105996253
+  ],
+  "acceptedTieStats": [
+    {
+      "tieCount": 63,
+      "withheldTies": 15,
+      "priorMedianPx": 8.683963774959668,
+      "refinedMedianPx": 2.5408434532255697,
+      "sourceMaskPixels": 125934
+    },
+    {
+      "tieCount": 51,
+      "withheldTies": 12,
+      "priorMedianPx": 16.271864978423487,
+      "refinedMedianPx": 2.5142777157107465,
+      "sourceMaskPixels": 117191
+    },
+    {
+      "tieCount": 47,
+      "withheldTies": 11,
+      "priorMedianPx": 13.23217562177672,
+      "refinedMedianPx": 1.9051422123092372,
+      "sourceMaskPixels": 121851
+    },
+    {
+      "tieCount": 39,
+      "withheldTies": 9,
+      "priorMedianPx": 17.446616912833548,
+      "refinedMedianPx": 2.745013460260831,
+      "sourceMaskPixels": 120474
+    },
+    {
+      "tieCount": 116,
+      "withheldTies": 29,
+      "priorMedianPx": 20.157556425116805,
+      "refinedMedianPx": 2.0436951183391847,
+      "sourceMaskPixels": 283392
+    },
+    {
+      "tieCount": 92,
+      "withheldTies": 23,
+      "priorMedianPx": 26.597120611440914,
+      "refinedMedianPx": 4.64834045842592,
+      "sourceMaskPixels": 277038
+    },
+    {
+      "tieCount": 114,
+      "withheldTies": 28,
+      "priorMedianPx": 27.752871962768943,
+      "refinedMedianPx": 2.55698259784977,
+      "sourceMaskPixels": 279406
+    }
+  ],
+  "limits": "New owner photo poses fixed at approximate GPS centers and refined from training-only ties. Fifth prior whole-photo holdout excluded from new matching and texture use; the previously solved SfM component did include it, so public whole-photo holdouts are the independent evaluation for this refinement. Source silhouette support is geometry-guided, not semantic survey."
+}
