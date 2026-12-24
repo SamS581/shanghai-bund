@@ -55,7 +55,7 @@ def seed_candidates(root,fine,train,plane,resume,max_new,route_mode=False,route_
         mask=(distance>=low)&(distance<hi);q=P[mask];rgb=RGB[mask];s=S[mask];ar=A[mask];rg=R[mask]
         if not len(q):continue
         _,ix=np.unique(np.floor(q/voxel).astype(np.int32),axis=0,return_inverse=True)
-        n=np.bincount(ix);N=len(n);src=np.zeros(N,np.uint64);np.bitwise_or.at(src,ix,np.uint64(1)<<s.astype(np.uint64));nv=np.array([int(x).bit_count() for x in src])
+        n=np.bincount(ix);N=len(n);stride=len(train);pairs=np.unique(ix.astype(np.int64)*stride+s.astype(np.int64));nv=np.bincount(pairs//stride,minlength=N)
         ag=np.bincount(ix,weights=(ar>=2),minlength=N);r=np.rint(np.bincount(ix,weights=rg,minlength=N)/n).astype(np.uint8)
         keep=(nv>=2)|(ag>=1)
         if route_mode:keep|=(n>=2) # direct stereo, not an inferred surface
@@ -82,7 +82,7 @@ def seed_candidates(root,fine,train,plane,resume,max_new,route_mode=False,route_
 
 def run(a):
     cv2.setNumThreads(2);ground=json.load(open(a.ground));plane=ground['planeYXZ'];poses=json.load(open(a.prepared/'poses.json'))['poses']
-    train=[p for p in poses if p['role']=='train'];held=[p for p in poses if p['role']=='holdout'];assert len(train)==a.train_count and len(held)==a.holdout_count and len(train)<=64
+    train=[p for p in poses if p['role']=='train'];held=[p for p in poses if p['role']=='holdout'];assert len(train)==a.train_count and len(held)==a.holdout_count
     seeds,stats=seed_candidates(a.prepared,a.fine,train,plane,a.resume,a.max_new,a.route_mode,a.route_aware,ground)
     old=np.load(a.resume);P=np.concatenate([old['xyz'],seeds['xyz']])
     ds=a.out/'train';ev=a.out/'heldout';ds.mkdir(exist_ok=True,parents=True);ev.mkdir(exist_ok=True)
