@@ -1,0 +1,56 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; 23 training poses, six complete heldout panoramas excluded",
+  "referenceViews": [
+    {
+      "id": "2295010288081784",
+      "crossSupportedPixels": 35605,
+      "twoReferencePixels": 25570,
+      "candidatePixels": 60854
+    },
+    {
+      "id": "1465867939032468",
+      "crossSupportedPixels": 43554,
+      "twoReferencePixels": 29435,
+      "candidatePixels": 74212
+    },
+    {
+      "id": "1165506732644108",
+      "crossSupportedPixels": 39954,
+      "twoReferencePixels": 30438,
+      "candidatePixels": 56625
+    },
+    {
+      "id": "2176669849644964",
+      "crossSupportedPixels": 28879,
+      "twoReferencePixels": 24401,
+      "candidatePixels": 35672
+    },
+    {
+      "id": "2204035123517240",
+      "crossSupportedPixels": 30078,
+      "twoReferencePixels": 24783,
+      "candidatePixels": 40993
+    },
+    {
+      "id": "4524281761153611",
+      "crossSupportedPixels": 34967,
+      "twoReferencePixels": 21309,
+      "candidatePixels": 64946
+    }
+  ],
+  "resolution": [
+    1024,
+    512
+  ],
+  "depthRangeM": [
+    320,
+    1700
+  ],
+  "longBaselineRangeM": [
+    15,
+    66
+  ],
+  "crossSupportedSamples": 213037,
+  "multiReferenceSamples": 155936,
+  "limits": "Measured static skyline stereo on same training capture, not survey; fuzzy distant reflections and sky excluded by semantic class and consistency."
+}

@@ -839,3 +839,15 @@ very incomplete. The previous west alone improved on held-out all-static
 MAE from 0.1283 to 0.1207. The new model does not include sky, water,
 pavement or moving people. One shared model, not separately blended
 directional images. GPU verified idle after completion.
+
+### Checkpoint 110 — long-baseline measured eastern skyline
+A dedicated rectified east-facing plane sweep used the enlarged 81 m
+camera network, six reference positions and independent comparisons with
+~21.7–46.0 m selected baselines (allowed range 15–66 m). At 1024×512,
+213,037 architectural depth samples passed cross-reference consistency,
+155,936 with two or more agreeing reference views. The genuine depth
+maps now separate the Oriental Pearl Tower, Shanghai Tower and multiple
+intervening buildings. Whole panorama holdouts remain excluded; no
+monocular or geographic depth fill has been labeled measured. This is
+still partial and has internal rather than independent survey validation,
+but it is a large improvement over the 681 sparse eastern seeds.
