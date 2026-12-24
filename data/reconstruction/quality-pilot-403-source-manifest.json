@@ -1,0 +1,396 @@
+{
+  "sources": [
+    {
+      "key": "dusk-0",
+      "mode": "dusk",
+      "photoId": "1895260988325745",
+      "sourceFile": "quality-pilot-387/physical-sources-403/dusk-1895260988325745.png",
+      "cameraWorldM": [
+        5.17926549911499,
+        1.7965850830078125,
+        -183.2191925048828
+      ],
+      "rotationWorldToCamera": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.13864783942699432,
+          -0.9903416633605957,
+          -0.0
+        ],
+        [
+          0.9903416633605957,
+          0.13864783942699432,
+          0.0
+        ]
+      ],
+      "intrinsicsNormalized": [
+        0.595876796297105,
+        0.595876796297105,
+        0.5,
+        0.5
+      ],
+      "imageSize": [
+        1920,
+        1920
+      ],
+      "source": "andreymaznyak / Mapillary CC BY-SA4.0",
+      "actualBuildingPixels": 336556,
+      "limits": "Original frozen training panorama, building-only source semantic mask. Near objects excluded by label and elevation.",
+      "oldBuildingPixels": 253957,
+      "maskLimits": "Source sky color subtraction plus semantic mask rejection; true silhouette approximate. Depth and object ID gate applied independently.",
+      "visibilityTexture": "quality-pilot-387/physical-sources-403/dusk-0-depth-id.png",
+      "visibilityResolution": [
+        640,
+        640
+      ],
+      "actualSourceAlphaAndModeledVisibilityPixels": 21145,
+      "coveredPhysicalObjects": 40
+    },
+    {
+      "key": "dusk-1",
+      "mode": "dusk",
+      "photoId": "1867284851090037",
+      "sourceFile": "quality-pilot-387/physical-sources-403/dusk-1867284851090037.png",
+      "cameraWorldM": [
+        2.5167202949523926,
+        1.7759639024734497,
+        -58.63334274291992
+      ],
+      "rotationWorldToCamera": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.13864783942699432,
+          -0.9903416633605957,
+          -0.0
+        ],
+        [
+          0.9903416633605957,
+          0.13864783942699432,
+          0.0
+        ]
+      ],
+      "intrinsicsNormalized": [
+        0.595876796297105,
+        0.595876796297105,
+        0.5,
+        0.5
+      ],
+      "imageSize": [
+        1920,
+        1920
+      ],
+      "source": "andreymaznyak / Mapillary CC BY-SA4.0",
+      "actualBuildingPixels": 398444,
+      "limits": "Original frozen training panorama, building-only source semantic mask. Near objects excluded by label and elevation.",
+      "oldBuildingPixels": 608183,
+      "maskLimits": "Source sky color subtraction plus semantic mask rejection; true silhouette approximate. Depth and object ID gate applied independently.",
+      "visibilityTexture": "quality-pilot-387/physical-sources-403/dusk-1-depth-id.png",
+      "visibilityResolution": [
+        640,
+        640
+      ],
+      "actualSourceAlphaAndModeledVisibilityPixels": 22301,
+      "coveredPhysicalObjects": 50
+    },
+    {
+      "key": "dusk-2",
+      "mode": "dusk",
+      "photoId": "4867414900153417",
+      "sourceFile": "quality-pilot-387/physical-sources-403/dusk-4867414900153417.png",
+      "cameraWorldM": [
+        15.688125610351562,
+        2.035644769668579,
+        55.404144287109375
+      ],
+      "rotationWorldToCamera": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.13864783942699432,
+          -0.9903416633605957,
+          -0.0
+        ],
+        [
+          0.9903416633605957,
+          0.13864783942699432,
+          0.0
+        ]
+      ],
+      "intrinsicsNormalized": [
+        0.595876796297105,
+        0.595876796297105,
+        0.5,
+        0.5
+      ],
+      "imageSize": [
+        1920,
+        1920
+      ],
+      "source": "andreymaznyak / Mapillary CC BY-SA4.0",
+      "actualBuildingPixels": 269104,
+      "limits": "Original frozen training panorama, building-only source semantic mask. Near objects excluded by label and elevation.",
+      "oldBuildingPixels": 342664,
+      "maskLimits": "Source sky color subtraction plus semantic mask rejection; true silhouette approximate. Depth and object ID gate applied independently.",
+      "visibilityTexture": "quality-pilot-387/physical-sources-403/dusk-2-depth-id.png",
+      "visibilityResolution": [
+        640,
+        640
+      ],
+      "actualSourceAlphaAndModeledVisibilityPixels": 16850,
+      "coveredPhysicalObjects": 42
+    },
+    {
+      "key": "dusk-3",
+      "mode": "dusk",
+      "photoId": "1838344587441858",
+      "sourceFile": "quality-pilot-387/physical-sources-403/dusk-1838344587441858.png",
+      "cameraWorldM": [
+        43.77720642089844,
+        2.126188278198242,
+        191.1859130859375
+      ],
+      "rotationWorldToCamera": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.13864783942699432,
+          -0.9903416633605957,
+          -0.0
+        ],
+        [
+          0.9903416633605957,
+          0.13864783942699432,
+          0.0
+        ]
+      ],
+      "intrinsicsNormalized": [
+        0.595876796297105,
+        0.595876796297105,
+        0.5,
+        0.5
+      ],
+      "imageSize": [
+        1920,
+        1920
+      ],
+      "source": "andreymaznyak / Mapillary CC BY-SA4.0",
+      "actualBuildingPixels": 273296,
+      "limits": "Original frozen training panorama, building-only source semantic mask. Near objects excluded by label and elevation.",
+      "oldBuildingPixels": 367366,
+      "maskLimits": "Source sky color subtraction plus semantic mask rejection; true silhouette approximate. Depth and object ID gate applied independently.",
+      "visibilityTexture": "quality-pilot-387/physical-sources-403/dusk-3-depth-id.png",
+      "visibilityResolution": [
+        640,
+        640
+      ],
+      "actualSourceAlphaAndModeledVisibilityPixels": 15923,
+      "coveredPhysicalObjects": 38
+    },
+    {
+      "key": "dusk-4",
+      "mode": "dusk",
+      "photoId": "1089986510761214",
+      "sourceFile": "quality-pilot-387/physical-sources-403/dusk-1089986510761214.png",
+      "cameraWorldM": [
+        77.03739166259766,
+        1.9961659908294678,
+        278.42608642578125
+      ],
+      "rotationWorldToCamera": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.13864783942699432,
+          -0.9903416633605957,
+          -0.0
+        ],
+        [
+          0.9903416633605957,
+          0.13864783942699432,
+          0.0
+        ]
+      ],
+      "intrinsicsNormalized": [
+        0.595876796297105,
+        0.595876796297105,
+        0.5,
+        0.5
+      ],
+      "imageSize": [
+        1920,
+        1920
+      ],
+      "source": "andreymaznyak / Mapillary CC BY-SA4.0",
+      "actualBuildingPixels": 286760,
+      "limits": "Original frozen training panorama, building-only source semantic mask. Near objects excluded by label and elevation.",
+      "oldBuildingPixels": 767950,
+      "maskLimits": "Source sky color subtraction plus semantic mask rejection; true silhouette approximate. Depth and object ID gate applied independently.",
+      "visibilityTexture": "quality-pilot-387/physical-sources-403/dusk-4-depth-id.png",
+      "visibilityResolution": [
+        640,
+        640
+      ],
+      "actualSourceAlphaAndModeledVisibilityPixels": 16966,
+      "coveredPhysicalObjects": 51
+    },
+    {
+      "key": "day-0",
+      "mode": "day",
+      "sourceFile": "quality-pilot-387/native-day-north-397/day-north-color.png",
+      "cameraWorldM": [
+        6.529685776232433,
+        4.999999999999999,
+        -214.15148000025167
+      ],
+      "rotationWorldToCamera": [
+        [
+          -0.3167629431833693,
+          0.0008221666659660293,
+          0.9485043815754269
+        ],
+        [
+          0.09762278866383099,
+          -0.9946607110448963,
+          0.03346432484241111
+        ],
+        [
+          0.9434675558593981,
+          0.10319590081798209,
+          0.31499139209676613
+        ]
+      ],
+      "intrinsicsNormalized": [
+        0.6791622881458905,
+        1.5263916226313128,
+        0.5609187182986805,
+        0.7199999999999999
+      ],
+      "imageSize": [
+        2400,
+        1068
+      ],
+      "source": "Pudong_Skyline_from_The_Bund_20260417.jpg",
+      "license": "CC0 (DvTor8303)",
+      "limits": "GPS constrained approximate cropped-camera fit, source native actual RGB and silhouette alpha.",
+      "visibilityTexture": "quality-pilot-387/physical-sources-403/day-0-depth-id.png",
+      "visibilityResolution": [
+        640,
+        285
+      ],
+      "actualSourceAlphaAndModeledVisibilityPixels": 24198,
+      "coveredPhysicalObjects": 55
+    },
+    {
+      "key": "day-2",
+      "mode": "day",
+      "sourceFile": "quality-pilot-387/native-day-gps/day-2-color.png",
+      "cameraWorldM": [
+        91.8944480940059,
+        4.9999999999947535,
+        304.71103999999895
+      ],
+      "rotationWorldToCamera": [
+        [
+          0.2116982014704883,
+          0.0010663539147963527,
+          0.9773345048566989
+        ],
+        [
+          -0.005256916649257721,
+          -0.9999836963774742,
+          0.0022297548264831784
+        ],
+        [
+          0.9773209484716386,
+          -0.005609801116961861,
+          -0.21168914428927343
+        ]
+      ],
+      "intrinsicsNormalized": [
+        0.7323249348654298,
+        1.0984874022981446,
+        0.48590589128106765,
+        0.7199999999999985
+      ],
+      "imageSize": [
+        2400,
+        1600
+      ],
+      "source": "Shanghai,_China_skyline.jpg",
+      "license": "CC BY4.0 (Quintin Soloviev)",
+      "limits": "GPS constrained approximate cropped-camera fit, source native actual RGB and silhouette alpha.",
+      "visibilityTexture": "quality-pilot-387/physical-sources-403/day-2-depth-id.png",
+      "visibilityResolution": [
+        640,
+        427
+      ],
+      "actualSourceAlphaAndModeledVisibilityPixels": 38204,
+      "coveredPhysicalObjects": 59
+    },
+    {
+      "key": "night-0",
+      "mode": "night",
+      "sourceFile": "quality-pilot-387/native-night-396/night-color.png",
+      "cameraWorldM": [
+        8.322967523903635,
+        6.27060202665536,
+        -297.8217705791013
+      ],
+      "rotationWorldToCamera": [
+        [
+          -0.4702222362284103,
+          -0.04002306981150411,
+          0.8816400639939275
+        ],
+        [
+          0.17889461798307485,
+          -0.9825554185051064,
+          0.050809105708966136
+        ],
+        [
+          0.8642266856635722,
+          0.18161223375400307,
+          0.46917931789225165
+        ]
+      ],
+      "intrinsicsNormalized": [
+        0.6870658287272171,
+        1.0305987430908257,
+        0.6726079939081785,
+        0.534450328604362
+      ],
+      "imageSize": [
+        2400,
+        1600
+      ],
+      "source": "Shanghai_skyline_at_night.jpg",
+      "license": "Ernest Jourdier CC BY4.0",
+      "limits": "Approximate physical shore camera, actual night lights and silhouette. No exact survey.",
+      "visibilityTexture": "quality-pilot-387/physical-sources-403/night-0-depth-id.png",
+      "visibilityResolution": [
+        640,
+        427
+      ],
+      "actualSourceAlphaAndModeledVisibilityPixels": 25375,
+      "coveredPhysicalObjects": 53
+    }
+  ],
+  "limits": "All training/public licensed source data. Dusk underlying photos Mapillary CC BY-SA4.0, do not remove attribution; derived textures retained privately until distribution."
+}

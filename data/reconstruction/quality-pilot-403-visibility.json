@@ -1,0 +1,66 @@
+{
+  "sources": [
+    {
+      "key": "dusk-0",
+      "mode": "dusk",
+      "syntheticHits": 22872,
+      "photoAndVisibilityPixels": 21145,
+      "coveredPhysicalObjects": 40
+    },
+    {
+      "key": "dusk-1",
+      "mode": "dusk",
+      "syntheticHits": 23201,
+      "photoAndVisibilityPixels": 22301,
+      "coveredPhysicalObjects": 50
+    },
+    {
+      "key": "dusk-2",
+      "mode": "dusk",
+      "syntheticHits": 24251,
+      "photoAndVisibilityPixels": 16850,
+      "coveredPhysicalObjects": 42
+    },
+    {
+      "key": "dusk-3",
+      "mode": "dusk",
+      "syntheticHits": 26243,
+      "photoAndVisibilityPixels": 15923,
+      "coveredPhysicalObjects": 38
+    },
+    {
+      "key": "dusk-4",
+      "mode": "dusk",
+      "syntheticHits": 26876,
+      "photoAndVisibilityPixels": 16966,
+      "coveredPhysicalObjects": 51
+    },
+    {
+      "key": "day-0",
+      "mode": "day",
+      "syntheticHits": 26808,
+      "photoAndVisibilityPixels": 24198,
+      "coveredPhysicalObjects": 55
+    },
+    {
+      "key": "day-2",
+      "mode": "day",
+      "syntheticHits": 41771,
+      "photoAndVisibilityPixels": 38204,
+      "coveredPhysicalObjects": 59
+    },
+    {
+      "key": "night-0",
+      "mode": "night",
+      "syntheticHits": 29056,
+      "photoAndVisibilityPixels": 25375,
+      "coveredPhysicalObjects": 53
+    }
+  ],
+  "buildingTintCounts": {
+    "day": 71,
+    "dusk": 72,
+    "night": 53
+  },
+  "limits": "Depth and object-ID from exact authored city mesh ray casting. Color mask from real licensed source photos. Gating tests physical model visibility, not completeness/accuracy of actual city geometry."
+}
