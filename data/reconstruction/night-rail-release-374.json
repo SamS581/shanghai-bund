@@ -1,0 +1,72 @@
+{
+  "version": "0.374",
+  "priorHashes": 1280,
+  "newHashes": 1312,
+  "newPrivateAssets": 32,
+  "archiveBytes": 9897937,
+  "archiveSHA256": "0d6bbf68ff6123579abc915af998735752bd0729017703a1a012126ca65cfee3",
+  "actualIntegratedViews": 3,
+  "dayDuskByteIdentical": [
+    "extended-walk-B",
+    "selected-rail-day"
+  ],
+  "navigation": {
+    "count": 4958,
+    "minClearance": 0.7199999999999989,
+    "minWidth": 6.013684499906546,
+    "violations": 0
+  },
+  "independentNightQA": {
+    "views": [
+      {
+        "holdoutOrdinal": 0,
+        "upperPixels": 2318,
+        "lowerPixels": 2831,
+        "skyPixels": 39262,
+        "reference": {
+          "wholeMAE": 0.0,
+          "upperMAE": 0.0,
+          "lowerMAE": 0.0,
+          "skyMAE": 0.0
+        },
+        "baseline": {
+          "wholeMAE": 0.2523348331451416,
+          "upperMAE": 0.24981699883937836,
+          "lowerMAE": 0.24448785185813904,
+          "skyMAE": 0.2561569809913635
+        },
+        "candidate": {
+          "wholeMAE": 0.09654823690652847,
+          "upperMAE": 0.17892931401729584,
+          "lowerMAE": 0.19398720562458038,
+          "skyMAE": 0.025632593780755997
+        }
+      },
+      {
+        "holdoutOrdinal": 1,
+        "upperPixels": 2584,
+        "lowerPixels": 3538,
+        "skyPixels": 39082,
+        "reference": {
+          "wholeMAE": 0.0,
+          "upperMAE": 0.0,
+          "lowerMAE": 0.0,
+          "skyMAE": 0.0
+        },
+        "baseline": {
+          "wholeMAE": 0.2352742701768875,
+          "upperMAE": 0.21072310209274292,
+          "lowerMAE": 0.2059706598520279,
+          "skyMAE": 0.2445693463087082
+        },
+        "candidate": {
+          "wholeMAE": 0.0832931250333786,
+          "upperMAE": 0.16964122653007507,
+          "lowerMAE": 0.18243496119976044,
+          "skyMAE": 0.019880371168255806
+        }
+      }
+    ],
+    "limits": "Actual independent night browser views; fixed masks. Whole-frame gain largely sky exposure; close geometry and other city directions not addressed. Upper/lower source geometry still approximate."
+  }
+}
