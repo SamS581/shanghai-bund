@@ -1,0 +1,221 @@
+{
+  "source": "OpenStreetMap ODbL 1.0 mapped building rings/heights; public Quintin Soloviev CC BY4.0 source photo; actual tower axes from prior public training imagery",
+  "mapBuildings": 133,
+  "mapSupportedPhotoCells": 61715,
+  "eligiblePhotoCells": 86864,
+  "segments": [
+    {
+      "x1200": [
+        0,
+        58
+      ],
+      "forwardDepthM": 522.1539916992188,
+      "source": "mapped face intersections",
+      "mappedSupport": 1001
+    },
+    {
+      "x1200": [
+        58,
+        135
+      ],
+      "forwardDepthM": 490.41778564453125,
+      "source": "mapped face intersections",
+      "mappedSupport": 1779
+    },
+    {
+      "x1200": [
+        135,
+        182
+      ],
+      "forwardDepthM": 488.10223388671875,
+      "source": "mapped face intersections",
+      "mappedSupport": 1214
+    },
+    {
+      "x1200": [
+        182,
+        242
+      ],
+      "forwardDepthM": 851.8731689453125,
+      "source": "mapped face intersections",
+      "mappedSupport": 5858
+    },
+    {
+      "x1200": [
+        242,
+        320
+      ],
+      "forwardDepthM": 481.1410827636719,
+      "source": "mapped face intersections",
+      "mappedSupport": 3174
+    },
+    {
+      "x1200": [
+        320,
+        388
+      ],
+      "forwardDepthM": 495.11444091796875,
+      "source": "mapped face intersections",
+      "mappedSupport": 3430
+    },
+    {
+      "x1200": [
+        388,
+        450
+      ],
+      "forwardDepthM": 498.7572021484375,
+      "source": "mapped face intersections",
+      "mappedSupport": 1274
+    },
+    {
+      "x1200": [
+        450,
+        520
+      ],
+      "forwardDepthM": 747.9555053710938,
+      "source": "mapped face intersections",
+      "mappedSupport": 704
+    },
+    {
+      "x1200": [
+        520,
+        555
+      ],
+      "forwardDepthM": 1028.817138671875,
+      "source": "mapped face intersections",
+      "mappedSupport": 1385
+    },
+    {
+      "x1200": [
+        555,
+        625
+      ],
+      "forwardDepthM": 921.265380859375,
+      "source": "mapped face intersections",
+      "mappedSupport": 6621
+    },
+    {
+      "x1200": [
+        625,
+        690
+      ],
+      "forwardDepthM": 662.2280883789062,
+      "source": "mapped face intersections",
+      "mappedSupport": 4435
+    },
+    {
+      "x1200": [
+        690,
+        730
+      ],
+      "forwardDepthM": 664.7239990234375,
+      "source": "mapped face intersections",
+      "mappedSupport": 2848
+    },
+    {
+      "x1200": [
+        730,
+        774
+      ],
+      "forwardDepthM": 1304.4671630859375,
+      "source": "mapped face intersections",
+      "mappedSupport": 4439
+    },
+    {
+      "x1200": [
+        774,
+        818
+      ],
+      "forwardDepthM": 1318.448486328125,
+      "source": "mapped face intersections",
+      "mappedSupport": 5193
+    },
+    {
+      "x1200": [
+        818,
+        854
+      ],
+      "forwardDepthM": 725.2465209960938,
+      "source": "mapped face intersections",
+      "mappedSupport": 3326
+    },
+    {
+      "x1200": [
+        854,
+        912
+      ],
+      "forwardDepthM": 1230.57666015625,
+      "source": "mapped face intersections",
+      "mappedSupport": 9452
+    },
+    {
+      "x1200": [
+        912,
+        956
+      ],
+      "forwardDepthM": 762.33837890625,
+      "source": "mapped face intersections",
+      "mappedSupport": 3296
+    },
+    {
+      "x1200": [
+        956,
+        1005
+      ],
+      "forwardDepthM": 1037.6600341796875,
+      "source": "mapped face intersections",
+      "mappedSupport": 1548
+    },
+    {
+      "x1200": [
+        1005,
+        1075
+      ],
+      "forwardDepthM": 754.8155517578125,
+      "source": "mapped face intersections",
+      "mappedSupport": 524
+    },
+    {
+      "x1200": [
+        1075,
+        1130
+      ],
+      "forwardDepthM": 845.5001220703125,
+      "source": "mapped face intersections",
+      "mappedSupport": 214
+    },
+    {
+      "x1200": [
+        1130,
+        1200
+      ],
+      "forwardDepthM": 1006.2821044921875,
+      "source": "inherited depth",
+      "mappedSupport": 0
+    }
+  ],
+  "towerRegions": [
+    {
+      "name": "Pearl upper structure",
+      "planeForwardDepthM": 872.2778580394186,
+      "pixels": 4323
+    },
+    {
+      "name": "Shanghai Tower upper",
+      "planeForwardDepthM": 1257.3993839325633,
+      "pixels": 4742
+    },
+    {
+      "name": "SWFC upper",
+      "planeForwardDepthM": 1485.0669230241347,
+      "pixels": 1441
+    },
+    {
+      "name": "Jin Mao upper",
+      "planeForwardDepthM": 1381.6147501882374,
+      "pixels": 1513
+    }
+  ],
+  "triangles": 184677,
+  "limits": "Estimated coherent depth surfaces based on mapped real footprints and approximate heights/major tower calibration. Color and alpha unchanged. Not a fully modeled backside or exact survey."
+}
