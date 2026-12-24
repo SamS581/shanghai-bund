@@ -1,0 +1,390 @@
+{
+  "nearWater": {
+    "rows": [
+      {
+        "id": "2507512109657329",
+        "eligiblePixels": 48888,
+        "prior": 0.05877499911763101,
+        "priorChangedPixels": 0,
+        "fitted": 0.059872318534133766,
+        "fittedChangedPixels": 16856
+      },
+      {
+        "id": "1784066359317934",
+        "eligiblePixels": 4344,
+        "prior": 0.033218984340206315,
+        "priorChangedPixels": 0,
+        "fitted": 0.030044897025722505,
+        "fittedChangedPixels": 14155
+      },
+      {
+        "id": "1875548183573593",
+        "eligiblePixels": 9521,
+        "prior": 0.025757578877925853,
+        "priorChangedPixels": 0,
+        "fitted": 0.023787252533615067,
+        "fittedChangedPixels": 17966
+      },
+      {
+        "id": "29651094894531704",
+        "eligiblePixels": 43060,
+        "prior": 0.07435774371677761,
+        "priorChangedPixels": 0,
+        "fitted": 0.05946227941555937,
+        "fittedChangedPixels": 23203
+      },
+      {
+        "id": "29582759011373519",
+        "eligiblePixels": 63729,
+        "prior": 0.059468232365048196,
+        "priorChangedPixels": 0,
+        "fitted": 0.05454228828627593,
+        "fittedChangedPixels": 10682
+      },
+      {
+        "id": "1879692499832887",
+        "eligiblePixels": 60449,
+        "prior": 0.06707917882919075,
+        "priorChangedPixels": 0,
+        "fitted": 0.06290940226498933,
+        "fittedChangedPixels": 15560
+      },
+      {
+        "id": "1128468699951242",
+        "eligiblePixels": 68415,
+        "prior": 0.07122792989153565,
+        "priorChangedPixels": 0,
+        "fitted": 0.0637835891013084,
+        "fittedChangedPixels": 12055
+      }
+    ],
+    "aggregate": {
+      "prior": 0.055697806734045056,
+      "fitted": 0.050628861023086336
+    }
+  },
+  "overcastSky": {
+    "rows": [
+      {
+        "id": "1024866179636730",
+        "eligiblePixels": 65536,
+        "clearPrior": 0.4087298424415338,
+        "clearPriorChangedPixels": 0,
+        "actualOvercast": 0.012335304808772466,
+        "actualOvercastChangedPixels": 137401
+      },
+      {
+        "id": "1363901904894128",
+        "eligiblePixels": 65386,
+        "clearPrior": 0.3680244556758867,
+        "clearPriorChangedPixels": 0,
+        "actualOvercast": 0.019384653707525488,
+        "actualOvercastChangedPixels": 124727
+      },
+      {
+        "id": "1248772726769009",
+        "eligiblePixels": 65536,
+        "clearPrior": 0.33611117094949955,
+        "clearPriorChangedPixels": 0,
+        "actualOvercast": 0.06179963155509599,
+        "actualOvercastChangedPixels": 122787
+      },
+      {
+        "id": "1014061254034364",
+        "eligiblePixels": 65536,
+        "clearPrior": 0.3909640243630004,
+        "clearPriorChangedPixels": 0,
+        "actualOvercast": 0.0193225137548509,
+        "actualOvercastChangedPixels": 131405
+      },
+      {
+        "id": "1237911827902884",
+        "eligiblePixels": 65536,
+        "clearPrior": 0.39202392179202405,
+        "clearPriorChangedPixels": 0,
+        "actualOvercast": 0.019201739940767976,
+        "actualOvercastChangedPixels": 143360
+      }
+    ],
+    "aggregate": {
+      "clearPrior": 0.3791706830443889,
+      "actualOvercast": 0.02640876875340257
+    }
+  },
+  "qa248": {
+    "tests": 28,
+    "errors": [],
+    "network": []
+  },
+  "decision": "Near water fit 9.1% lower actual heldout RGB, promote. Overcast sky 93% lower error vs mismatched clear sky on five actual overcast-heldout photos, promote as actual overcast study, clear remains selectable. Not full lighting survey.",
+  "nearWaterFit": {
+    "source": "Training-only original capture water rays, semantic and geometric eligibility",
+    "features": [
+      "1",
+      "incidence",
+      "incidenceSquared",
+      "directionZ",
+      "directionZSquared",
+      "incidenceDirectionZ",
+      "routeZ",
+      "incidenceRouteZ"
+    ],
+    "coefficients": [
+      [
+        0.6921295219828016,
+        0.6421423961820321,
+        0.6719182678748402
+      ],
+      [
+        -0.435181283386779,
+        -0.3640605968182903,
+        -0.31691887705946226
+      ],
+      [
+        -0.17302152413124197,
+        -0.08371409498488987,
+        -0.3334452529557951
+      ],
+      [
+        0.010720488666161663,
+        0.006651325209291687,
+        -0.007957252624686885
+      ],
+      [
+        -0.030200498488228127,
+        0.032284004382873724,
+        0.04569038693608095
+      ],
+      [
+        -0.09980019765258508,
+        -0.051549903005941505,
+        -0.049800212533304536
+      ],
+      [
+        0.09091757877417246,
+        0.06001957708972446,
+        0.011161247992434715
+      ],
+      [
+        -0.19723527801198965,
+        -0.08261386071233522,
+        -0.051406746006201084
+      ]
+    ],
+    "tileMeanRGB": [
+      0.5984344482421875,
+      0.5700424313545227,
+      0.6079471111297607
+    ],
+    "trainingSamples": 340349,
+    "holdout": [
+      {
+        "id": "2325584874649345",
+        "eligible": 12957,
+        "baselineMAE": 0.057166680693626404,
+        "fitMAE": 0.03769321975548463
+      },
+      {
+        "id": "1128468699951242",
+        "eligible": 15242,
+        "baselineMAE": 0.06635409593582153,
+        "fitMAE": 0.036618184356773276
+      },
+      {
+        "id": "1136015399224441",
+        "eligible": 13716,
+        "baselineMAE": 0.056441452354192734,
+        "fitMAE": 0.02946879882321214
+      },
+      {
+        "id": "1130031850037058",
+        "eligible": 15462,
+        "baselineMAE": 0.06343819200992584,
+        "fitMAE": 0.030986477469209486
+      },
+      {
+        "id": "29988865140803532",
+        "eligible": 15627,
+        "baselineMAE": 0.056285932660102844,
+        "fitMAE": 0.029098253899016064
+      },
+      {
+        "id": "1187590720300691",
+        "eligible": 13748,
+        "baselineMAE": 0.06125166639685631,
+        "fitMAE": 0.03459381443844852
+      },
+      {
+        "id": "1879692499832887",
+        "eligible": 12311,
+        "baselineMAE": 0.05782021954655647,
+        "fitMAE": 0.04602503389947284
+      },
+      {
+        "id": "995777266525506",
+        "eligible": 16340,
+        "baselineMAE": 0.054801709949970245,
+        "fitMAE": 0.027680840768838085
+      },
+      {
+        "id": "2397950514358001",
+        "eligible": 13790,
+        "baselineMAE": 0.057303931564092636,
+        "fitMAE": 0.0459390198052945
+      },
+      {
+        "id": "2002292327415115",
+        "eligible": 8466,
+        "baselineMAE": 0.06003018841147423,
+        "fitMAE": 0.044077016937458614
+      },
+      {
+        "id": "29582759011373519",
+        "eligible": 14980,
+        "baselineMAE": 0.06422628462314606,
+        "fitMAE": 0.04241317688694275
+      },
+      {
+        "id": "1196811086362437",
+        "eligible": 13264,
+        "baselineMAE": 0.05145582556724548,
+        "fitMAE": 0.03162194957759516
+      },
+      {
+        "id": "2094745894559860",
+        "eligible": 15968,
+        "baselineMAE": 0.0756542980670929,
+        "fitMAE": 0.0363369653877227
+      },
+      {
+        "id": "1829294134881645",
+        "eligible": 15438,
+        "baselineMAE": 0.08379552513360977,
+        "fitMAE": 0.05211483602867957
+      },
+      {
+        "id": "29651094894531704",
+        "eligible": 11889,
+        "baselineMAE": 0.08368951827287674,
+        "fitMAE": 0.06734722118639609
+      },
+      {
+        "id": "1838754930691866",
+        "eligible": 6730,
+        "baselineMAE": 0.06371398270130157,
+        "fitMAE": 0.057317937574686804
+      },
+      {
+        "id": "944697141944253",
+        "eligible": 11680,
+        "baselineMAE": 0.05805083364248276,
+        "fitMAE": 0.033717496587912475
+      },
+      {
+        "id": "1453959873564265",
+        "eligible": 5076,
+        "baselineMAE": 0.04130532220005989,
+        "fitMAE": 0.03251000855280523
+      },
+      {
+        "id": "1875548183573593",
+        "eligible": 3097,
+        "baselineMAE": 0.04055017605423927,
+        "fitMAE": 0.034811493150214874
+      },
+      {
+        "id": "1777575847706792",
+        "eligible": 6255,
+        "baselineMAE": 0.05731089040637016,
+        "fitMAE": 0.03761641291158157
+      },
+      {
+        "id": "2904491363256981",
+        "eligible": 15138,
+        "baselineMAE": 0.06861238926649094,
+        "fitMAE": 0.030719535955511277
+      },
+      {
+        "id": "1354079706773316",
+        "eligible": 7252,
+        "baselineMAE": 0.042826682329177856,
+        "fitMAE": 0.038444541084533074
+      },
+      {
+        "id": "1784066359317934",
+        "eligible": 2590,
+        "baselineMAE": 0.03792094439268112,
+        "fitMAE": 0.03764584076652818
+      },
+      {
+        "id": "1019422607875359",
+        "eligible": 2762,
+        "baselineMAE": 0.06314197927713394,
+        "fitMAE": 0.060687472562869445
+      },
+      {
+        "id": "1196814119565135",
+        "eligible": 4424,
+        "baselineMAE": 0.05081043392419815,
+        "fitMAE": 0.04460125221644747
+      },
+      {
+        "id": "1515658460441551",
+        "eligible": 5736,
+        "baselineMAE": 0.08806654065847397,
+        "fitMAE": 0.10321254327353399
+      },
+      {
+        "id": "2507512109657329",
+        "eligible": 9846,
+        "baselineMAE": 0.051068611443042755,
+        "fitMAE": 0.04565311607013228
+      },
+      {
+        "id": "29712271535075107",
+        "eligible": 8710,
+        "baselineMAE": 0.05920786410570145,
+        "fitMAE": 0.034754972497179105
+      }
+    ],
+    "limits": "Approximate plane and semantic water; fit only low-frequency near-water color. Actual water motion is not measured."
+  },
+  "overcastSkyFit": {
+    "source": "filipb, Mapillary CC BY-SA 4.0 calibrated overcast daytime training sequence",
+    "observedSkyPixels": 153991,
+    "totalSkyPixels": 1048576,
+    "holdout": [
+      {
+        "id": "1024866179636730",
+        "skySamples": 26151,
+        "priorMAE": 0.3890368640422821,
+        "candidateMAE": 0.014073983766138554
+      },
+      {
+        "id": "1363901904894128",
+        "skySamples": 26556,
+        "priorMAE": 0.3377172350883484,
+        "candidateMAE": 0.024840397760272026
+      },
+      {
+        "id": "1248772726769009",
+        "skySamples": 26600,
+        "priorMAE": 0.27325043082237244,
+        "candidateMAE": 0.024098724126815796
+      },
+      {
+        "id": "1014061254034364",
+        "skySamples": 26595,
+        "priorMAE": 0.3634815812110901,
+        "candidateMAE": 0.02402963675558567
+      },
+      {
+        "id": "1237911827902884",
+        "skySamples": 26435,
+        "priorMAE": 0.3678989112377167,
+        "candidateMAE": 0.023292435333132744
+      }
+    ],
+    "limits": "Sky directions observed in east-facing top image quarter. Unseen directions and below horizon use actual cloud texture extrapolation, not a full sky survey. The public overcast capture differs from owner clear sky."
+  }
+}
