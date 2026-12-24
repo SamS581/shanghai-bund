@@ -1103,3 +1103,13 @@ median reprojection errors 1.18–4.76 px at 3840×1920. The added
 approximate rail follows these actual lamp positions rather than an
 invented straight extrapolation; proximity of a lamp to a fence is a
 modeling assumption, not a measured fence centerline.
+
+### Checkpoint 132 — 105,000-Gaussian skyline trained
+At 640 pixels and 1,161 steps, the 127 m warm-start skyline improves
+supported-region MAE across nine wholly withheld views from 0.0808
+to 0.0592 (26.7%) and all-static coverage from 68.9% to 78.1%.
+The three newly added southern views improve supported MAE
+0.1015 to 0.0596 (41.3%) and all-static coverage 76.8% to 88.0%.
+Previous six views also improve in aggregate. The physically separated
+far field is still incomplete; no river, sky or unobserved buildings
+are claimed reconstructed. Both bounded GPU runs are complete.
