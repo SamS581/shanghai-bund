@@ -1,0 +1,103 @@
+{
+  "rows": [
+    {
+      "provenance": "public",
+      "id": "public-1024866179636730",
+      "pixels": 1516,
+      "baseline": 0.2059832364320755,
+      "rawNative": 0.16347286105155945,
+      "constrained": 0.2064005732536316
+    },
+    {
+      "provenance": "public",
+      "id": "public-1363901904894128",
+      "pixels": 13151,
+      "baseline": 0.09149610996246338,
+      "rawNative": 0.08578666299581528,
+      "constrained": 0.09033951908349991
+    },
+    {
+      "provenance": "public",
+      "id": "public-1248772726769009",
+      "pixels": 11876,
+      "baseline": 0.09413855522871017,
+      "rawNative": 0.07860175520181656,
+      "constrained": 0.0805143415927887
+    },
+    {
+      "provenance": "public",
+      "id": "public-1014061254034364",
+      "pixels": 7507,
+      "baseline": 0.11646523326635361,
+      "rawNative": 0.0959620326757431,
+      "constrained": 0.1005503386259079
+    },
+    {
+      "provenance": "owner",
+      "id": "owner-private-holdout",
+      "pixels": 37501,
+      "baseline": 0.12905795872211456,
+      "rawNative": 0.129951611161232,
+      "constrained": 0.1305719017982483
+    }
+  ],
+  "aggregate": {
+    "public": {
+      "baseline": 0.12702078372240067,
+      "rawNative": 0.1059558279812336,
+      "constrained": 0.11945119313895702
+    },
+    "owner": {
+      "baseline": 0.12905795872211456,
+      "rawNative": 0.129951611161232,
+      "constrained": 0.1305719017982483
+    }
+  },
+  "browserFrames": 26,
+  "networkRequests": 0,
+  "pageErrors": 0,
+  "prune": {
+    "input": 520950,
+    "final": 473905,
+    "rejected": 47045,
+    "highlightCorrected": 88849,
+    "angularColorLimited": 88864,
+    "covarianceReduced": 98346,
+    "limits": "Training-only per-view masks and static color consensus. No holdout input."
+  },
+  "cpuAggregate": {
+    "public": {
+      "old-day": {
+        "fixedColorMAE": 0.0761412475258112,
+        "fixedCompositeMAE": 0.07602934166789055,
+        "allStaticCompositeMAE": 0.07694903947412968,
+        "allStaticCoverage": 0.8849053071766833,
+        "upperSkyOpacity": 0.000943533843383193
+      },
+      "candidate": {
+        "fixedColorMAE": 0.06897700950503349,
+        "fixedCompositeMAE": 0.06705447193235159,
+        "allStaticCompositeMAE": 0.06753916293382645,
+        "allStaticCoverage": 0.8772236885779316,
+        "upperSkyOpacity": 0.0008194289894163376
+      }
+    },
+    "owner": {
+      "old-day": {
+        "fixedColorMAE": 0.10998326539993286,
+        "fixedCompositeMAE": 0.10995110869407654,
+        "allStaticCompositeMAE": 0.11229488253593445,
+        "allStaticCoverage": 0.8934451087427433,
+        "upperSkyOpacity": 0.0
+      },
+      "candidate": {
+        "fixedColorMAE": 0.11273752152919769,
+        "fixedCompositeMAE": 0.11109082400798798,
+        "allStaticCompositeMAE": 0.1140216514468193,
+        "allStaticCoverage": 0.8887011524131357,
+        "upperSkyOpacity": 0.0
+      }
+    }
+  },
+  "decision": "Constrained model improves public mean error 5.96% vs old day field (three of four), but owner color-only holdout 1.17% worse and white shoreline halos remain. Keep selected prior in default, retain candidate for further geometry-aware fusion after longitudinal horizon. CPU scores alone are insufficient."
+}
