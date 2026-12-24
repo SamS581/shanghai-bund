@@ -1,0 +1,16 @@
+{
+  "checkpoint": 314,
+  "actualWebGLCompare": 2,
+  "holdout": 3,
+  "baked": {
+    "maskMAE": {
+      "baseline": 0.07018810353495952,
+      "candidate": 0.07886479083233647
+    },
+    "regionMAE": {
+      "baseline": 0.05735585397662994,
+      "candidate": 0.0687633190136319
+    }
+  },
+  "decision": "Not selected: more coherent silhouette and antenna, but pixel regression/soft texture. Full projected texture comparison in progress."
+}

@@ -1,0 +1,35 @@
+{
+  "day": {
+    "tested": 8,
+    "accepted": 8,
+    "reservedBeforeMedianPx": 28.905002129811344,
+    "reservedAfterMedianPx": 1.8813463049095662,
+    "actualSupportedPixels": 35769
+  },
+  "night": {
+    "tested": 5,
+    "accepted": 5,
+    "reservedBeforeMedianPx": 20.49347867157798,
+    "reservedAfterMedianPx": 6.861986113571375,
+    "actualSupportedPixels": 30552
+  },
+  "variants": {
+    "dayOvercast": {
+      "sources": 2,
+      "supportedPixels": 7425
+    },
+    "dayClear": {
+      "sources": 6,
+      "supportedPixels": 28344
+    },
+    "nightCyan": {
+      "sources": 3,
+      "supportedPixels": 15863
+    },
+    "nightPink": {
+      "sources": 2,
+      "supportedPixels": 14689
+    }
+  },
+  "limits": "Train-only local two-anchor similarity, reserved third landmark only. No global pose correction, no whole-photo novel-view proof yet. Private user photos/pose details not published."
+}

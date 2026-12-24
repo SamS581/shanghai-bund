@@ -24,7 +24,7 @@ renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.LinearSRGBColorSpace;r
 renderer.setClearColor(new THREE.Color(.42,.44,.47),1);document.body.prepend(renderer.domElement);
 const scene=new THREE.Scene(),detailScene=new THREE.Scene();
 let detailLayer=null,detailEnabled=false,lightingMode='dusk',sceneRead=null,sceneLoadComplete=false;
-let longitudinalLayers=[];const updateLongitudinal=cam=>Promise.all(longitudinalLayers.map(l=>l.update(cam)));
+let longitudinalLayers=[];const updateLongitudinal=cam=>Promise.all([...longitudinalLayers.map(l=>l.update(cam)),pearlLandmark?.update(cam)]);
 let westLayer=null,westBorder=null,eastLayer=null,historicLayer=null,ownerWestDay=null,historicConsensus=null,overcastDay=false;
 const camera=new THREE.PerspectiveCamera(pilot.fovDegrees,1,.05,6500);
 const spark=new SparkRenderer({renderer,sortRadial:false,preBlurAmount:.3,blurAmount:0,minAlpha:1/255,maxStdDev:Math.sqrt(11.1),accumExtSplats:true,enableLod:false});
@@ -128,7 +128,7 @@ async function loadFolder(files){
    const stone=await readTexture(read,doc.fixtures.stoneFile,{repeat:true}),seawall=doc.fixtures.seawallFile?await readTexture(read,doc.fixtures.seawallFile,{repeat:true}):null;
    fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
   }
-  if(doc.pearlLandmark)pearlLandmark=await createPearlLandmark({scene,origin,read,meta:doc.pearlLandmark});syncPearl('dusk');
+  if(doc.pearlLandmark)pearlLandmark=await createPearlLandmark({scene,origin,read,meta:doc.pearlLandmark});syncPearl('dusk');await pearlLandmark?.update(camera);
   if(doc.foliageBacking){foliageBacking=await createFoliageBacking({scene,origin,read,meta:doc.foliageBacking});foliageBacking.setMode('dusk')}
   if(doc.routeContext){routeContext=createRouteContext({scene,origin,stone:await readTexture(read,doc.coherentPavement.stoneFile,{repeat:true}),wall:await readTexture(read,doc.fixtures.seawallFile,{repeat:true}),walkwayFill:doc.routeContext.fillWalkway===true?doc.westBorder:null,atlas:await Promise.all((doc.routeContext.atlas??[]).map(async q=>({...q,texture:await readTexture(read,q.file)})))});routeContext.setMode('dusk')}
   if(doc.crowd){try{crowdLayer=await createRouteCrowd({scene,renderer,origin,read,meta:doc.crowd});el('crowd').disabled=false;el('crowd').checked=!!doc.crowd.default;crowdLayer.update(camera,0)}catch(e){console.error('Crowd assets: '+e.message);el('crowd').disabled=true}}
@@ -195,7 +195,7 @@ async function setSceneLighting(mode){
   if(detailMeta){detailLayer=new FarPhotoDetail({scene:detailScene,meta:detailMeta,origin,read:sceneRead});await detailLayer.update(camera);}
   if(v?.defaultPhotoDetail!==undefined)el('farDetail').checked=!!v.defaultPhotoDetail;detailEnabled=!!detailMeta&&el('farDetail').checked;el('farDetail').disabled=!detailMeta;
   await stream?.setLighting(mode,v?.farFile,v?.nearTint,camera.position.z+origin.z);
-  historicConsensus?.setMode(mode);ownerWestDay?.setMode(mode);await ownerWestDay?.update(camera);await historicLayer?.setMode(mode);eastLayer?.setMode(mode);await eastLayer?.update(camera);westLayer?.setMode(mode);await westLayer?.update(camera);westBorder?.setMode(mode);longitudinalLayers.forEach(l=>l.setMode(mode));await updateLongitudinal(camera);lightingMode=mode;syncPearl(mode);el('lightingMode').value=mode;status.textContent=mode==='dusk'?'Actual dusk capture (provisional geometry)':mode==='day'?'Daylight study: photographic skyline, inferred sky and geometry':'Night study: photographic skyline, fitted lamp and river lighting';
+  historicConsensus?.setMode(mode);ownerWestDay?.setMode(mode);await ownerWestDay?.update(camera);await historicLayer?.setMode(mode);eastLayer?.setMode(mode);await eastLayer?.update(camera);westLayer?.setMode(mode);await westLayer?.update(camera);westBorder?.setMode(mode);longitudinalLayers.forEach(l=>l.setMode(mode));await updateLongitudinal(camera);lightingMode=mode;syncPearl(mode);await pearlLandmark?.update(camera);el('lightingMode').value=mode;status.textContent=mode==='dusk'?'Actual dusk capture (provisional geometry)':mode==='day'?'Daylight study: photographic skyline, inferred sky and geometry':'Night study: photographic skyline, fitted lamp and river lighting';
  }finally{el('lightingMode').disabled=false;}
 }
 async function setOvercastDay(enabled){
