@@ -1,0 +1,59 @@
+{
+  "checkpoint": 193,
+  "routePilotM": 37,
+  "actualLaptopWebGL": true,
+  "renderer": "RTX 500 Ada",
+  "totalSplats": 729827,
+  "nearTilesResident": 2,
+  "farPoints": 275000,
+  "groundTilesResident": 4,
+  "waterNodesResident": 3,
+  "views": [
+    {
+      "heading": 60,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "heading": 240,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "heading": 60,
+      "offset": [
+        0,
+        0,
+        -1.25
+      ]
+    }
+  ],
+  "browserErrors": 0,
+  "externalNetworkRequests": 0,
+  "farTraining": {
+    "iterations": 10000,
+    "seconds": 1256.171,
+    "maxTemperatureC": 60,
+    "peakMemoryMiB": 1925,
+    "sha256": "c4443615dd2ac37c6295a5eab0d74a06a914133a06b34ceb77a6ec1c5999ecec"
+  },
+  "nearAlphaPhase1": {
+    "iterations": 2000,
+    "seconds": 299.109,
+    "maxTemperatureC": 62,
+    "peakMemoryMiB": 2484,
+    "sha256": "a6220eb4f3a7cccb9c3dca7ff5cdd04a767491c95dba8cb452cadc452704528e"
+  },
+  "limitations": [
+    "The integrated field demonstrates only the roughly 37 m adaptive pilot; not the full 495.8 m capture.",
+    "Water projection exhibits seams and geometric distortion.",
+    "Near-field duplicate lamps and stretched splats remain visible, especially in translated views.",
+    "No claim of lifelike quality or measured FPS."
+  ]
+}
