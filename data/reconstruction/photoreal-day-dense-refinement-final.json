@@ -1,0 +1,121 @@
+{
+  "checkpoint": 206,
+  "daylightComparison": {
+    "previous3500": {
+      "lighting": "day",
+      "step": 0,
+      "points": 250000,
+      "views": [
+        {
+          "mae": 0.029248077422380447,
+          "psnr": 26.55449867248535,
+          "coverage": 0.9999909996986389,
+          "ssim": 0.7937013506889343,
+          "covered_mae": 0.029246455058455467,
+          "photoId": "1024866179636730"
+        },
+        {
+          "mae": 0.036515314131975174,
+          "psnr": 25.05649185180664,
+          "coverage": 0.9812979102134705,
+          "ssim": 0.7972286939620972,
+          "covered_mae": 0.034075602889060974,
+          "photoId": "1363901904894128"
+        },
+        {
+          "mae": 0.05953366681933403,
+          "psnr": 21.481103897094727,
+          "coverage": 0.9855583310127258,
+          "ssim": 0.8061873912811279,
+          "covered_mae": 0.05792906880378723,
+          "photoId": "1248772726769009"
+        },
+        {
+          "mae": 0.04486863315105438,
+          "psnr": 23.667211532592773,
+          "coverage": 0.9768849015235901,
+          "ssim": 0.7687676548957825,
+          "covered_mae": 0.042397383600473404,
+          "photoId": "1014061254034364"
+        },
+        {
+          "mae": 0.04215811938047409,
+          "psnr": 24.22236442565918,
+          "coverage": 1.0,
+          "ssim": 0.7867186665534973,
+          "covered_mae": 0.04215811938047409,
+          "photoId": "1237911827902884"
+        }
+      ],
+      "aggregate": {
+        "mae": 0.04246476218104363,
+        "psnr": 24.196334075927734,
+        "ssim": 0.7905207514762879,
+        "coverage": 0.9887464284896851
+      },
+      "limits": "Actual wholly withheld perspectives from same local capture, provider world alignment not proven. Gray background not reconstructed, dynamic pixels excluded by masks."
+    },
+    "dense5500": {
+      "lighting": "day",
+      "step": 0,
+      "points": 500000,
+      "views": [
+        {
+          "mae": 0.028772711753845215,
+          "psnr": 26.400957107543945,
+          "coverage": 0.9999946355819702,
+          "ssim": 0.7894378900527954,
+          "covered_mae": 0.0287722609937191,
+          "photoId": "1024866179636730"
+        },
+        {
+          "mae": 0.038731109350919724,
+          "psnr": 24.72092628479004,
+          "coverage": 0.9857226014137268,
+          "ssim": 0.7886337637901306,
+          "covered_mae": 0.03685012087225914,
+          "photoId": "1363901904894128"
+        },
+        {
+          "mae": 0.05826187506318092,
+          "psnr": 21.621646881103516,
+          "coverage": 0.9870860576629639,
+          "ssim": 0.8049718737602234,
+          "covered_mae": 0.056957878172397614,
+          "photoId": "1248772726769009"
+        },
+        {
+          "mae": 0.04134010523557663,
+          "psnr": 24.10973358154297,
+          "coverage": 0.978432834148407,
+          "ssim": 0.778607964515686,
+          "covered_mae": 0.03900722786784172,
+          "photoId": "1014061254034364"
+        },
+        {
+          "mae": 0.04305797442793846,
+          "psnr": 24.017045974731445,
+          "coverage": 0.9999867677688599,
+          "ssim": 0.7806594371795654,
+          "covered_mae": 0.04305771365761757,
+          "photoId": "1237911827902884"
+        }
+      ],
+      "aggregate": {
+        "mae": 0.04203275516629219,
+        "psnr": 24.174061965942382,
+        "ssim": 0.7884621858596802,
+        "coverage": 0.9902445793151855
+      },
+      "limits": "Actual wholly withheld perspectives from same local capture, provider world alignment not proven. Gray background not reconstructed, dynamic pixels excluded by masks."
+    },
+    "status": "Additional 105k measured seeds and 2000 additional GPU steps slightly improve mean RGB error and coverage, SSIM essentially unchanged; visually distorted skyline remains. No large quality claim."
+  },
+  "integratedPreview": {
+    "archive": "Bund-Integrated-205-Playable-Preview.zip",
+    "bytes": 252452346,
+    "sha256": "70601af4c8ca510f855fba2f49dd2160a2655ec13af4054328348e9ce85c7e83",
+    "status": "Packaged from full GPU-tested dusk/approximate lighting scene, optional photo detail,"
+  },
+  "limits": "Dusk true capture still imperfect. Day/night alternate lighting approximate. Continue genuine surface/color and local reconstruction."
+}
