@@ -1,0 +1,32 @@
+{
+  "nativeTextureReplacements": [
+    "customs-facade.webp",
+    "hsbc-crown.webp",
+    "hsbc-facade.webp"
+  ],
+  "road": "mapped centers and edges, lane paint/traffic inferred",
+  "syntheticTrafficInstances": 28,
+  "entranceAnchors": {
+    "left_outer_upper": {
+      "views": 7,
+      "medianPx": 1.7205493192946082,
+      "leaveOneOutMedianPx": 2.9957329521689897
+    },
+    "left_outer_lower": {
+      "views": 5,
+      "medianPx": 3.2545989712407017,
+      "leaveOneOutMedianPx": 4.414495126966132
+    },
+    "inner_left_rim": {
+      "views": 7,
+      "medianPx": 2.995647515351065,
+      "leaveOneOutMedianPx": 4.923710705028844
+    },
+    "red_motif_center": {
+      "views": 5,
+      "medianPx": 1.1219487640466188,
+      "leaveOneOutMedianPx": 3.1398995238618688
+    }
+  },
+  "limits": "Actual source-derived base textures with physically simulated lighting; curved installation shape inferred; no heldout photo fit."
+}
