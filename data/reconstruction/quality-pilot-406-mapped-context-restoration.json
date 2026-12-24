@@ -1,0 +1,784 @@
+{
+  "addedFootprints": 504,
+  "addedByBank": {
+    "east": 168,
+    "west": 336
+  },
+  "heightChanges": 102,
+  "heightSourceCounts": {
+    "CNBH-10m estimate": 96,
+    "CVU BOCOM Financial Towers 718": 1,
+    "CVU Bank of Shanghai Headquarters 836": 1,
+    "CVU CMBC Tower 2456": 1,
+    "CVU Mirae Asset Tower 2345": 1,
+    "CVU One Lujiazui 689": 1,
+    "CVU Zhongrong Jasper Tower 1259": 1
+  },
+  "publishedTowerHeights": [
+    {
+      "id": "164901932",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 177,
+      "source": "CVU CMBC Tower 2456"
+    },
+    {
+      "id": "164971466",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 220,
+      "source": "CVU Zhongrong Jasper Tower 1259"
+    },
+    {
+      "id": "164971470",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 230.4,
+      "source": "CVU BOCOM Financial Towers 718"
+    },
+    {
+      "id": "448242492",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 180,
+      "source": "CVU Mirae Asset Tower 2345"
+    },
+    {
+      "id": "520990197",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 252,
+      "source": "CVU Bank of Shanghai Headquarters 836"
+    },
+    {
+      "id": "965030362",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 269.1,
+      "source": "CVU One Lujiazui 689"
+    }
+  ],
+  "heightCorrections": [
+    {
+      "id": "177998984",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 22,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "177998988",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 23,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "380339849",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 22,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "380339881",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 23,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "380340017",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 25,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "380340024",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 20,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1196676110",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 25,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1196704493",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 26,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1197606023",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 24,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1197674361",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 20,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1197685191",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 19,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1197685192",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 22,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1197725297",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 20,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1197725298",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 22,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1197725299",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 20,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1197725300",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 19,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "446934326",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 22,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "446934350",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 21,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "479413171",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 25,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1156865542",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 27,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1156865544",
+      "bank": "west",
+      "oldHeight": 15,
+      "newHeight": 28,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "40779113",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 35,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "160074074",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 21,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "160074076",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 25,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "160074079",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 21,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "160074088",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 23,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "164901932",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 177,
+      "source": "CVU CMBC Tower 2456"
+    },
+    {
+      "id": "164959120",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 34,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "164959124",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 38,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "164971466",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 220,
+      "source": "CVU Zhongrong Jasper Tower 1259"
+    },
+    {
+      "id": "164971470",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 230.4,
+      "source": "CVU BOCOM Financial Towers 718"
+    },
+    {
+      "id": "165166856",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 31,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "165166867",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 29,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "165166879",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 32,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "165168178",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 27,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "165168179",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 28,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "165168180",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 38,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "166125926",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 34,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "166125932",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 36,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "166544770",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 32,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "167049144",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 32,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "255624910",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 36,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "415667888",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 17,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "448072315",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 20,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "448242492",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 180,
+      "source": "CVU Mirae Asset Tower 2345"
+    },
+    {
+      "id": "520990197",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 252,
+      "source": "CVU Bank of Shanghai Headquarters 836"
+    },
+    {
+      "id": "520990201",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 39,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "803305610",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 22,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "957451688",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 19,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "957456632",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 20,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "957456633",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 23,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "959649120",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 38,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "961322821",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "961322823",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "961322825",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 39,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "961322826",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "961322827",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 39,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "961322834",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "961322841",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 39,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964405390",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 36,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964405391",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964405392",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964405393",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 37,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964405394",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 39,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964405395",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 38,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964405396",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 38,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964405397",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 35,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964405398",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 39,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964420073",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 29,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964420099",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 28,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964446742",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 38,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964446750",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 37,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964446762",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 34,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964446774",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 35,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "964446779",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 37,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004722",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 30,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004725",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 23,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004727",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 24,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004728",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 20,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004730",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 31,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004738",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 39,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004744",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 37,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004762",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 36,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004763",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 37,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004764",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 38,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004765",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 37,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004767",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004773",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 39,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004774",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965004775",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965030361",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 37,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965030362",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 269.1,
+      "source": "CVU One Lujiazui 689"
+    },
+    {
+      "id": "965030377",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 37,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965047362",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 33,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "965047400",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 36,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "967281056",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 40,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "967281057",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 38,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "967281058",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 35,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1211163026",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 34,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1211163027",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 30,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1211163028",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 20,
+      "source": "CNBH-10m estimate"
+    },
+    {
+      "id": "1533181378",
+      "bank": "east",
+      "oldHeight": 12,
+      "newHeight": 39,
+      "source": "CNBH-10m estimate"
+    }
+  ],
+  "sources": [
+    "OpenStreetMap ODbL1.0",
+    "Overture Maps Foundation 2026-12-16.0 buildings ODbL1.0",
+    "CNBH-10m Wanben Wu CC BY4.0",
+    "Published discrete tower height facts as documented in data/HEIGHTS.md"
+  ],
+  "limits": "Existing map and independent height estimates, not surveyed architecture. Omit two disputed museum footprints."
+}
