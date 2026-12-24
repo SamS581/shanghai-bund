@@ -1,0 +1,19 @@
+{
+  "proceduralPatternTiles": 13,
+  "sourceSky": "6 frozen training views, observed and smooth bounded lower sky extension",
+  "skyline": {
+    "sourceId": "1180507424337624",
+    "replacementSourceId": "3593972624100849",
+    "source": "Mapillary / andreymaznyak CC BY-SA 4.0, frozen train roles",
+    "opaquePixels": 412696,
+    "alternateFillPixels": 11728,
+    "geometryVertices": 29497,
+    "geometryTriangles": 55481,
+    "depthSupportPixels": 26027,
+    "completedDepthPixels": 1448,
+    "limits": "Near lamp mask and skyline horizon set from training photos. Actual alternate image fills obstruction in world depth; completed depths are inferred. No heldout image used."
+  },
+  "duskOnlyPhysicalObjectsTemporarilyHidden": 146,
+  "water": "Physically rendered reflection and anisotropic micro-ripples, approximate surface material. No static water photograph pasted over geometry.",
+  "limits": "Far city projected onto depth-varying fixed prior mesh, close surfaces independently physical. Compare all views; this is still a candidate."
+}

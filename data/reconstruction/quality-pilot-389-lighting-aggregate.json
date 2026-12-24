@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "mode": "day",
+      "eligiblePixels": 232908,
+      "observedColorPixels": 175154,
+      "coverage": 0.7520308447970873,
+      "multiSourcePixels": 166732,
+      "sourcePhotos": 30,
+      "fallbackPixels": 57754,
+      "limits": "Actual calibrated source colors gated against fixed depth; unobserved appearance inferred. Includes private owner-photo derivatives, not public."
+    },
+    {
+      "mode": "night",
+      "eligiblePixels": 232908,
+      "observedColorPixels": 45771,
+      "coverage": 0.19651965582976968,
+      "multiSourcePixels": 44442,
+      "sourcePhotos": 21,
+      "fallbackPixels": 187137,
+      "limits": "Actual calibrated source colors gated against fixed depth; unobserved appearance inferred. Includes private owner-photo derivatives, not public."
+    }
+  ],
+  "private": true
+}

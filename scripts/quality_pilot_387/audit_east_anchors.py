@@ -1,0 +1,7 @@
+from pathlib import Path
+import json,numpy as np,cv2
+from PIL import Image,ImageDraw
+cv2.setNumThreads(1);out=Path('quality-pilot-387/skyline-anchor');m=json.load(open('release382/Full-scene/scene-manifest.json'));q=json.load(open('capture/poses.json'))['poses'];rows=sorted(m['eastPhotoSurfaces']['sources'],key=lambda p:abs(p['cameraWorldM'][2]-229.18))[:8];N=768;Y,X=np.mgrid[:N,:N].astype('f4');grid=Image.new('RGB',(4*512,2*320),'white');dr=ImageDraw.Draw(grid)
+for i,s in enumerate(rows):
+ p=next(x for x in q if x['id']==s['id']);assert p['role']=='train';R=np.asarray(s['rotationWorldToCamera']);K=np.asarray(s['intrinsicsNormalized']);ray=np.stack([((X+.5)/N-K[2])/K[0],((Y+.5)/N-K[3])/K[1],np.ones_like(X)],-1)@R@np.asarray(p['rotationCameraToWorld']);I=np.asarray(Image.open('full-originals/'+p['id']+'.jpg').convert('RGB'));nn=np.linalg.norm(ray,axis=-1);u=((np.arctan2(ray[...,0],-ray[...,2])%(2*np.pi))*I.shape[1]/(2*np.pi)-.5).astype('f4');v=((.5-np.arcsin(np.clip(ray[...,1]/nn,-1,1))/np.pi)*I.shape[0]-.5).astype('f4');im=Image.fromarray(cv2.remap(I,u,v,cv2.INTER_LINEAR,borderMode=cv2.BORDER_WRAP));im.save(out/f'anchor-candidate-{i}.png');crop=im.crop((0,160,N,610)).resize((512,300));x=i%4*512;y=i//4*320;grid.paste(crop,(x,y+20));dr.text((x+5,y+2),f'{i} z={s["cameraWorldM"][2]:.2f}',fill='black')
+grid.save(out/'anchor-candidates.jpg',quality=94);(out/'anchor-candidates.json').write_text(json.dumps(rows,indent=2))
