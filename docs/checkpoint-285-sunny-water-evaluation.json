@@ -1,0 +1,19 @@
+{
+  "ownerWaterPixels": 4784,
+  "baselineMAE": 0.08880746278444487,
+  "candidateMAE": 0.08884107154567512,
+  "actualRenders": 11,
+  "errors": 0,
+  "network": 0,
+  "trainingFit": {
+    "scaleM": 9.0,
+    "strength": 0.35,
+    "trainingPhotos": 5,
+    "trainingRays": 24621,
+    "waterCrops": 5,
+    "trainingOldMAE": 0.09687869416549912,
+    "trainingFitMAE": 0.07519910587161281,
+    "source": "Owner-authorized private training-only residual and directional water color; no original photographs included",
+    "limits": "Low-frequency regularized apparent water color and one rectified residual patch, not measured wave motion; sunny lighting only; unknown geometry inferred."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0, training-only local depth and texture consensus",
+  "file": "foliage-photo-mesh.bin",
+  "textureFile": "foliage-photo-atlas.webp",
+  "triangleCount": 102980,
+  "staticSourceTexels": 5308147,
+  "totalAtlasTexels": 6602752,
+  "atlasDimensions": [
+    2048,
+    3224
+  ],
+  "limits": "Bounded estimated voxel canopy, texture only where two or more real training photo pixels agree; alpha holes preserved; no holdout used."
+}
