@@ -936,3 +936,13 @@ Warm-start from the prior trained 100,000-point 35 m model; avoid adding
 far skyline duplicates (already independently trained). Total 155,116
 Gaussians, 92 training crops. Novel-view results pending actual optimization.
 The data restoration script makes this repeatable from GitHub geometry.
+
+### Checkpoint 117 — next southward capture block
+Acquire and checksum 22 original panoramas (17 new, 5 overlapping).
+Recover the official shared provider-relative poses using the same ENU
+frame. Five exact overlap poses and their train/holdout assignments agree
+with the earlier 81 m capture. The combined camera network now covers
+approximately 127 m longitudinally, with 37 training cameras, nine
+whole-photo holdouts. The three new holdouts were frozen before fitting;
+no image pixels were used to choose them. This is acquisition/calibration,
+not yet an extension of the playable route.
