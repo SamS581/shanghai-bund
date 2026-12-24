@@ -960,3 +960,15 @@ long-baseline skyline model is separate. Prior is the previous 35 m
 shared field; initial is prior plus 55,116 measured seeds; optimized
 is actual trained radiance. Missing geometry and dynamic people remain
 excluded; this is not the full photorealistic scene.
+
+### Checkpoint 119 — combined south/north photographic pavement
+The independent south ground fit uses 18 training panoramas and four whole
+holdouts. Matched-feature held-out median vertical residual 3.82 cm;
+all four whole-photo ground appearance comparisons beat projecting the
+nearest source alone on common supported pixels. The two independently
+fitted planes differ by roughly 4–5 cm in the overlap near the walking
+center. Resample at 5.5 cm, combine only observed supported texture,
+and blend the plane over 10 m. Total directly observed union 2061.9 m²
+(229.3 m² overlapping support). No texture is called observed in missing
+areas; separate display-only completion fills them. New connected
+walkthrough integration follows after the stereo images are ready.

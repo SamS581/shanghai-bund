@@ -1,0 +1,33 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; two mutually supported observed pavement atlases",
+  "planeYXZ": [
+    0.009686835122942283,
+    -0.0005830204619066444,
+    -2.0639074995612656
+  ],
+  "southPlaneYXZ": [
+    0.006226030122210201,
+    0.0004476168763919506,
+    -2.0525242879737955
+  ],
+  "blendZ": [
+    -34,
+    -24
+  ],
+  "boundsXZ": [
+    -8.0,
+    -110.0,
+    25.0,
+    29.039999999999992
+  ],
+  "texelM": 0.055,
+  "dimensions": [
+    600,
+    2528
+  ],
+  "observedAreaM2": 2061.921675,
+  "northObservedResampledM2": 1064.1677750000001,
+  "southObservedResampledM2": 1227.0398249999998,
+  "sharedObservedAreaM2": 229.285925,
+  "limits": "Blend only observed pavement; new plane joins old over 10 m with smooth interpolation. Unsupported regions remain transparent. Absolute datum not surveyed."
+}
