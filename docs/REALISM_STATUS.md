@@ -923,3 +923,16 @@ near occluders. This resolves a mismatch where the Gaussian overlay
 previously used a different depth texture from the displayed surface.
 The verified 81 m route, 813 sampled steps, bounded six-node cache,
 six station screenshots and measured-only offline render passed.
+
+### Checkpoint 116 — the entire connected route training dataset
+Restore the 29 verified original panorama files and frozen provider-relative
+camera poses. Decode only the published direct-stereo flag from saved depth
+images; no inferred depth, shared floor or holdout depths enter training.
+Re-segment source photos and train across four sectors of 23 training
+panoramas, with six complete photos (24 sector crops) excluded. From
+485,011 static direct-stereo input samples, select 55,116 additional
+anisotropic seeds, 42,004 supported by multiple distinct captures.
+Warm-start from the prior trained 100,000-point 35 m model; avoid adding
+far skyline duplicates (already independently trained). Total 155,116
+Gaussians, 92 training crops. Novel-view results pending actual optimization.
+The data restoration script makes this repeatable from GitHub geometry.

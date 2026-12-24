@@ -11,7 +11,7 @@ from PIL import Image
 from prepare_mapillary_gaussian_pilot import crop,project,coverage
 
 DIRS={'west':[-1,-.055,.04],'north':[0,-.055,-1],'east':[1,-.055,-.04],'south':[0,-.055,1]}
-def seed_candidates(root,fine,train,plane,resume,max_new):
+def seed_candidates(root,fine,train,plane,resume,max_new,route_mode=False):
     points=[]; colors=[]; sources=[]; agree=[]; regions=[]
     for i,p in enumerate(train):
         d=np.load(fine/(p['id']+'-fine.npz'));v=d['world'];lab=d['lab'];x,y,z=np.moveaxis(v,-1,0);h=y-(plane[0]*x+plane[1]*z+plane[2])
@@ -20,8 +20,13 @@ def seed_candidates(root,fine,train,plane,resume,max_new):
         # The shared physical ground preserves the lane instead.
         west=(x<-.75)&(x>-195)&(z>-280)&(z<185)&(h<110)
         rail=(x>=-.75)&(x<17)&(z>-130)&(z<45)&(h<12)&((x>10.8)|(h>2.8))
+        if route_mode:
+            # Northern railing follows an approximate observed slope. Keep
+            # near fixtures beside the busy walk lane, not within it.
+            rail=(x>=-.75)&(x<17)&(z>-135)&(z<45)&(h<13)&((x>11.8+(z+64)*.045-1.45)|(h>2.8))
         far=(x>300)&(x<1750)&(abs(z)<480)&(y<450)&np.isin(lab,[2,4,7])&(d['agree']>=2)
         ok=static&(west|rail|far)
+        if route_mode:ok&=~far
         rgb=np.array(Image.open(root/(p['id']+'-rgb.webp')).convert('RGB'));rgb=cv2.resize(rgb,(v.shape[1],v.shape[0]),interpolation=cv2.INTER_AREA)
         points.append(v[ok]);colors.append(rgb[ok]);sources.append(np.full(ok.sum(),i));agree.append(d['agree'][ok]);regions.append(np.where(rail[ok],1,np.where(far[ok],2,0)))
     P=np.concatenate(points).astype(np.float32);RGB=np.concatenate(colors).astype(np.float32)/255;S=np.concatenate(sources);A=np.concatenate(agree);R=np.concatenate(regions)
@@ -33,9 +38,10 @@ def seed_candidates(root,fine,train,plane,resume,max_new):
         mask=(distance>=low)&(distance<hi);q=P[mask];rgb=RGB[mask];s=S[mask];ar=A[mask];rg=R[mask]
         if not len(q):continue
         _,ix=np.unique(np.floor(q/voxel).astype(np.int32),axis=0,return_inverse=True)
-        n=np.bincount(ix);N=len(n);src=np.zeros(N,np.uint16);np.bitwise_or.at(src,ix,np.uint16(1)<<s.astype(np.uint16));nv=np.array([int(x).bit_count() for x in src])
+        n=np.bincount(ix);N=len(n);src=np.zeros(N,np.uint64);np.bitwise_or.at(src,ix,np.uint64(1)<<s.astype(np.uint64));nv=np.array([int(x).bit_count() for x in src])
         ag=np.bincount(ix,weights=(ar>=2),minlength=N);r=np.rint(np.bincount(ix,weights=rg,minlength=N)/n).astype(np.uint8)
         keep=(nv>=2)|(ag>=1)
+        if route_mode:keep|=(n>=2) # direct stereo, not an inferred surface
         if low>=300:keep&=(ag>=1)&(r==2)
         m=np.stack([np.bincount(ix,weights=q[:,k],minlength=N)/n for k in range(3)],axis=1)
         c=np.stack([np.bincount(ix,weights=rgb[:,k],minlength=N)/n for k in range(3)],axis=1)
@@ -59,8 +65,8 @@ def seed_candidates(root,fine,train,plane,resume,max_new):
 
 def run(a):
     cv2.setNumThreads(2);plane=json.load(open(a.ground))['planeYXZ'];poses=json.load(open(a.prepared/'poses.json'))['poses']
-    train=[p for p in poses if p['role']=='train'];held=[p for p in poses if p['role']=='holdout'];assert len(train)==10 and len(held)==3
-    seeds,stats=seed_candidates(a.prepared,a.fine,train,plane,a.resume,a.max_new)
+    train=[p for p in poses if p['role']=='train'];held=[p for p in poses if p['role']=='holdout'];assert len(train)==a.train_count and len(held)==a.holdout_count and len(train)<=64
+    seeds,stats=seed_candidates(a.prepared,a.fine,train,plane,a.resume,a.max_new,a.route_mode)
     old=np.load(a.resume);P=np.concatenate([old['xyz'],seeds['xyz']])
     ds=a.out/'train';ev=a.out/'heldout';ds.mkdir(exist_ok=True,parents=True);ev.mkdir(exist_ok=True)
     np.savez_compressed(ds/'additional.npz',**seeds)
@@ -79,4 +85,4 @@ def run(a):
     (ds/'manifest.json').write_text(json.dumps(report,indent=2)+'\n');(ev/'manifest.json').write_text(json.dumps({'views':evalrows,'source':report['source']},indent=2)+'\n')
     print(json.dumps(stats,indent=2));print({s:{'trainStatic':sum(r['staticPixels'] for r in rows if r['sector']==s),'trainSupport':sum(r['seedSupportedPixels'] for r in rows if r['sector']==s)} for s in DIRS})
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('fine',type=Path);p.add_argument('ground',type=Path);p.add_argument('resume',type=Path);p.add_argument('out',type=Path);p.add_argument('--size',type=int,default=384);p.add_argument('--max-new',type=int,default=42000);run(p.parse_args())
+    p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('fine',type=Path);p.add_argument('ground',type=Path);p.add_argument('resume',type=Path);p.add_argument('out',type=Path);p.add_argument('--size',type=int,default=384);p.add_argument('--max-new',type=int,default=42000);p.add_argument('--train-count',type=int,default=10);p.add_argument('--holdout-count',type=int,default=3);p.add_argument('--route-mode',action='store_true');run(p.parse_args())

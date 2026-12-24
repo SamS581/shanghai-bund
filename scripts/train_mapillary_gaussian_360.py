@@ -10,12 +10,12 @@ from train_mapillary_gaussian_pilot import Gaussians,render,load_views,evaluate
 from refine_mapillary_gaussian_pilot import restore
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('dataset',type=Path);p.add_argument('resume',type=Path);p.add_argument('out',type=Path);p.add_argument('--steps',type=int,default=1600);p.add_argument('--kernel',type=int,default=4);p.add_argument('--max-minutes',type=float,default=8);p.add_argument('--device',default='cuda');p.add_argument('--resize',type=float,default=1.);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('dataset',type=Path);p.add_argument('resume',type=Path);p.add_argument('out',type=Path);p.add_argument('--steps',type=int,default=1600);p.add_argument('--kernel',type=int,default=4);p.add_argument('--max-minutes',type=float,default=8);p.add_argument('--device',default='cuda');p.add_argument('--resize',type=float,default=1.);p.add_argument('--train-count',type=int,default=10);p.add_argument('--holdout-count',type=int,default=3);a=p.parse_args()
     a.out.mkdir(exist_ok=True,parents=True);torch.manual_seed(2026);torch.set_num_threads(4);rng=np.random.default_rng(2026)
     if a.device=='cuda' and not torch.cuda.is_available():raise RuntimeError('CUDA unavailable')
     dev=torch.device(a.device);meta=json.load(open(a.dataset/'manifest.json'))
     trainids={q['photoId'] for q in meta['train']};heldids={q['photoId'] for q in meta['heldoutCameras']}
-    assert len(trainids)==10 and len(heldids)==3 and not trainids&heldids and len(meta['train'])==40 and len(meta['heldoutCameras'])==12
+    assert len(trainids)==a.train_count and len(heldids)==a.holdout_count and not trainids&heldids and len(meta['train'])==4*a.train_count and len(meta['heldoutCameras'])==4*a.holdout_count
     assert not any((a.dataset/(q['id']+'-color.png')).exists() for q in meta['heldoutCameras'])
     old,oldfile=restore(a.resume,dev);seeds=np.load(a.dataset/'additional.npz');N=len(oldfile['xyz'])
     xyz=np.concatenate([oldfile['xyz'],seeds['xyz']]);model=Gaussians({'xyz':xyz,'axes':np.concatenate([oldfile['axes'],seeds['axes']]),'scale':np.concatenate([oldfile['scale'],seeds['scale']]),'color':np.concatenate([1/(1+np.exp(-np.clip(oldfile['dc'],-12,12))),seeds['color']])},dev)
