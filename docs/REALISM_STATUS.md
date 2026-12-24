@@ -972,3 +972,14 @@ and blend the plane over 10 m. Total directly observed union 2061.9 m²
 (229.3 m² overlapping support). No texture is called observed in missing
 areas; separate display-only completion fills them. New connected
 walkthrough integration follows after the stereo images are ready.
+
+### Checkpoint 120 — measured static depth for 46 m south extension
+Fourteen new training panorama positions produce 256,535 coarse
+cross-validated depth samples and 753,603 refined samples, including
+436,802 at less than 20 m and 509,019 cross-supported by at least two
+neighbor depth maps. The four overlap training cameras are processed
+for validation but their existing runtime assets remain unchanged.
+All nine combined whole-photo holdouts remain excluded. These are
+per-camera samples (not unique vertices, not ground-truth survey).
+Pack only observed depth into the streamed source blocks; dynamic
+subjects, sky, unsupported holes and common ground are handled apart.

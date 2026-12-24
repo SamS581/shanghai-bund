@@ -1,0 +1,178 @@
+{
+  "source": "andreymaznyak / Mapillary imagery CC BY-SA 4.0; frozen provider camera poses",
+  "resolution": [
+    640,
+    320
+  ],
+  "depthRangeM": [
+    0.6499999761581421,
+    1600.0
+  ],
+  "trainIds": [
+    "1438545318120304",
+    "1665430238660150",
+    "1224135073272502",
+    "1813114223314332",
+    "1888609395834269",
+    "1711232787134265",
+    "1631186428690159",
+    "1923943142310508",
+    "1619003929977744",
+    "1656266088674759",
+    "1148021491293071",
+    "1810028933628478",
+    "1739238057769156",
+    "1150666751089515",
+    "2295010288081784",
+    "1697557095096989",
+    "1864484418230663",
+    "1722904476022279"
+  ],
+  "limits": "Static segmentation is approximate; independent neighbor depth agreement on same training images is internal consistency, not ground truth. Entire holdout views excluded. No depth added to unsupported pixels.",
+  "views": [
+    {
+      "id": "1438545318120304",
+      "staticPixels": 140465,
+      "candidatePixels": 30257,
+      "crossSupportedPixels": 10730,
+      "twoNeighborPixels": 6674,
+      "nearPixelsUnder20M": 4441
+    },
+    {
+      "id": "1665430238660150",
+      "staticPixels": 133819,
+      "candidatePixels": 29903,
+      "crossSupportedPixels": 14068,
+      "twoNeighborPixels": 8387,
+      "nearPixelsUnder20M": 6571
+    },
+    {
+      "id": "1224135073272502",
+      "staticPixels": 128982,
+      "candidatePixels": 31222,
+      "crossSupportedPixels": 15346,
+      "twoNeighborPixels": 9020,
+      "nearPixelsUnder20M": 8051
+    },
+    {
+      "id": "1813114223314332",
+      "staticPixels": 133783,
+      "candidatePixels": 31661,
+      "crossSupportedPixels": 13516,
+      "twoNeighborPixels": 8364,
+      "nearPixelsUnder20M": 6506
+    },
+    {
+      "id": "1888609395834269",
+      "staticPixels": 129885,
+      "candidatePixels": 28680,
+      "crossSupportedPixels": 12799,
+      "twoNeighborPixels": 8440,
+      "nearPixelsUnder20M": 6041
+    },
+    {
+      "id": "1711232787134265",
+      "staticPixels": 131237,
+      "candidatePixels": 34410,
+      "crossSupportedPixels": 18978,
+      "twoNeighborPixels": 12868,
+      "nearPixelsUnder20M": 12394
+    },
+    {
+      "id": "1631186428690159",
+      "staticPixels": 137300,
+      "candidatePixels": 35839,
+      "crossSupportedPixels": 21987,
+      "twoNeighborPixels": 14852,
+      "nearPixelsUnder20M": 15204
+    },
+    {
+      "id": "1923943142310508",
+      "staticPixels": 138931,
+      "candidatePixels": 37183,
+      "crossSupportedPixels": 25173,
+      "twoNeighborPixels": 17845,
+      "nearPixelsUnder20M": 18528
+    },
+    {
+      "id": "1619003929977744",
+      "staticPixels": 140074,
+      "candidatePixels": 34896,
+      "crossSupportedPixels": 21953,
+      "twoNeighborPixels": 15156,
+      "nearPixelsUnder20M": 15299
+    },
+    {
+      "id": "1656266088674759",
+      "staticPixels": 136157,
+      "candidatePixels": 33313,
+      "crossSupportedPixels": 20304,
+      "twoNeighborPixels": 14270,
+      "nearPixelsUnder20M": 14230
+    },
+    {
+      "id": "1148021491293071",
+      "staticPixels": 136382,
+      "candidatePixels": 29686,
+      "crossSupportedPixels": 15464,
+      "twoNeighborPixels": 11149,
+      "nearPixelsUnder20M": 9534
+    },
+    {
+      "id": "1810028933628478",
+      "staticPixels": 136539,
+      "candidatePixels": 31334,
+      "crossSupportedPixels": 16895,
+      "twoNeighborPixels": 11951,
+      "nearPixelsUnder20M": 10519
+    },
+    {
+      "id": "1739238057769156",
+      "staticPixels": 134608,
+      "candidatePixels": 34889,
+      "crossSupportedPixels": 23368,
+      "twoNeighborPixels": 17455,
+      "nearPixelsUnder20M": 16526
+    },
+    {
+      "id": "1150666751089515",
+      "staticPixels": 129100,
+      "candidatePixels": 36274,
+      "crossSupportedPixels": 25954,
+      "twoNeighborPixels": 19742,
+      "nearPixelsUnder20M": 18941
+    },
+    {
+      "id": "2295010288081784",
+      "staticPixels": 131366,
+      "candidatePixels": 35230,
+      "crossSupportedPixels": 23277,
+      "twoNeighborPixels": 17684,
+      "nearPixelsUnder20M": 16597
+    },
+    {
+      "id": "1697557095096989",
+      "staticPixels": 93437,
+      "candidatePixels": 34963,
+      "crossSupportedPixels": 19157,
+      "twoNeighborPixels": 12016,
+      "nearPixelsUnder20M": 11901
+    },
+    {
+      "id": "1864484418230663",
+      "staticPixels": 91924,
+      "candidatePixels": 29564,
+      "crossSupportedPixels": 15236,
+      "twoNeighborPixels": 9164,
+      "nearPixelsUnder20M": 7918
+    },
+    {
+      "id": "1722904476022279",
+      "staticPixels": 95666,
+      "candidatePixels": 25673,
+      "crossSupportedPixels": 9556,
+      "twoNeighborPixels": 6551,
+      "nearPixelsUnder20M": 3258
+    }
+  ]
+}
