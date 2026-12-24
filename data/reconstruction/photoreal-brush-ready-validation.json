@@ -1,0 +1,15 @@
+{
+  "trainer": "Brush 0.3.0 official portable Windows release",
+  "release": "https://github.com/ArthurBrussee/brush/releases/tag/v0.3.0",
+  "windowsSha256": "b68e3e9cf052d51bf3ee30776fa5a364de7f2ba13b58443128ff797bb7bcfcd6",
+  "trainingArchiveSha256": "58259ca54722e885fcfe0099a674bde0b9675e776614abdccac3c397cf59e56c",
+  "verifiedTrainingImages": 110,
+  "verifiedMasks": 110,
+  "holdoutImagesInTrainingArchive": 0,
+  "maskNaming": "Brush v0.3.0 source matches stem; name.jpg.png converted to name.png, original dimensions and eligible pixel count verified.",
+  "plyRoundtrip": {"points": 252026, "maximumAbsoluteParameterError": 0},
+  "linuxCliHelp": true,
+  "linuxTraining": "no compatible Vulkan adapter; not executed",
+  "windowsGpuTraining": "not yet executed",
+  "plannedRun": {"resolution": 1024, "stepLimit": 8000, "maxSplats": 600000, "shDegree": 2, "exportEvery": 250, "minutes": 12}
+}

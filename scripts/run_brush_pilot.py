@@ -1,0 +1,43 @@
+"""Bounded Brush training; preserve complete exported checkpoints when time expires."""
+import argparse, json, subprocess, time, re
+from pathlib import Path
+def completed_ply(p):
+    try:
+        with p.open('rb') as f:
+            prop=0;n=None;vertex=False;other=False
+            while True:
+                b=f.readline()
+                if not b or len(b)>4096:return False
+                t=b.decode('ascii').strip()
+                if t=='end_header':break
+                if t.startswith('element '):
+                    vertex=t.startswith('element vertex ')
+                    if vertex:n=int(t.split()[-1])
+                    else:other=True
+                if vertex and t.startswith('property '):
+                    if t.split()[1] not in ('float','float32'):return False
+                    prop+=1
+            return n is not None and n>0 and not other and prop>=17 and p.stat().st_size==f.tell()+4*n*prop
+    except (OSError,ValueError,UnicodeDecodeError):return False
+def main():
+    ap=argparse.ArgumentParser();ap.add_argument('executable');ap.add_argument('training_directory');ap.add_argument('output')
+    ap.add_argument('--minutes',type=float,default=12);ap.add_argument('--resolution',type=int,default=1024)
+    ap.add_argument('--steps',type=int,default=8000);ap.add_argument('--max-splats',type=int,default=600000)
+    a=ap.parse_args();exe=Path(a.executable).resolve();root=Path(a.training_directory).resolve();out=Path(a.output).resolve();out.mkdir(parents=True,exist_ok=True)
+    assert (root/'images').is_dir() and (root/'masks').is_dir() and len(list((root/'images').iterdir()))==110
+    args=[str(exe),'--total-steps',str(a.steps),'--max-resolution',str(a.resolution),'--max-splats',str(a.max_splats),
+        '--refine-every','110','--growth-stop-iter',str(int(a.steps*.75)),'--sh-degree','2','--export-every','250',
+        '--export-path',str(out),'--export-name','export_{iter}.ply',str(root)]
+    print(args,flush=True);started=time.monotonic();timed=False
+    with (out/'brush-training.log').open('wb') as log:
+        p=subprocess.Popen(args,stdout=log,stderr=subprocess.STDOUT)
+        try:code=p.wait(timeout=a.minutes*60)
+        except subprocess.TimeoutExpired:
+            timed=True;p.terminate()
+            try:code=p.wait(timeout=15)
+            except subprocess.TimeoutExpired:p.kill();code=p.wait()
+    complete=sorted([x for x in out.glob('export_*.ply') if completed_ply(x)],key=lambda p:int(re.search(r'(\d+)\.ply',p.name).group(1)))
+    result={'command':args,'elapsed_s':time.monotonic()-started,'time_cap':timed,'exit_code':code,'complete_checkpoints':[p.name for p in complete]}
+    (out/'run.json').write_text(json.dumps(result,indent=2));print(result)
+    if not complete:raise SystemExit('No complete PLY exported. Inspect actual log before retrying.')
+if __name__=='__main__':main()

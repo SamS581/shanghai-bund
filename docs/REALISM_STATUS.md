@@ -1299,3 +1299,19 @@ alternative; Linux CLI help worked, but the cloud has no Vulkan adapter, so
 GPU optimization remains untested. Windows release archive checksum verified.
 See [Brush source and license](https://github.com/ArthurBrussee/brush/tree/v0.3.0)
 and [gsplat](https://docs.gsplat.studio/main/).
+
+### Morning GPU-ready portable trainer
+The pinned [Brush v0.3.0 official Windows release](https://github.com/ArthurBrussee/brush/releases/tag/v0.3.0)
+was downloaded and checked against the release SHA-256. There is no need to
+install a second CUDA/Python stack for this alternative. Its source matches
+mask filenames by image stem, so the training staging script verifies all
+110 image/mask pairs and re-names the mask extension without changing any
+pixel. The two complete holdout panoramas (20 crops) remain outside the
+training directory. The portable command wrapper limits an initial run to
+12 minutes, 1024 px, 600k Gaussians, SH degree 2, and exports every 250 steps;
+only complete PLY checkpoints are accepted. An actual GPU forward/training
+step remains to be tested on the owner-approved machine; the Linux release
+reports no Vulkan adapter on cloud. Standard 3DGS PLY export/import preserved
+all 252,026 test model positions, scales, quaternions, opacities and SH
+coefficients exactly. The new code is a ready-to-test route, not a claim that
+the GPU-trained result already exists.
