@@ -9,7 +9,7 @@ function terrainY(x,z,meta){
 }
 export class GroundTileStream{
  constructor({scene,meta,read,origin,maxNear=4,onChange=()=>{},coherentMeta=null,stoneTexture=null,grainTexture=null,clipEdge=null,nativePaving=null}){
-  this.scene=scene;this.clipEdge=clipEdge;this.nativePaving=nativePaving;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);this.lampFit=null;this.coherentMeta=coherentMeta;this.stoneTexture=stoneTexture;this.grainTexture=grainTexture;this.coherent=!!coherentMeta?.default;this.coherentTiles=new Map((coherentMeta?.tiles??[]).map(t=>[t.tile,t]));this.groundMode='dusk';
+  this.scene=scene;this.clipEdge=clipEdge;this.nativePavingTiles=new Map((Array.isArray(nativePaving)?nativePaving:nativePaving?[nativePaving]:[]).map(p=>[p.tile,p]));this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);this.lampFit=null;this.coherentMeta=coherentMeta;this.stoneTexture=stoneTexture;this.grainTexture=grainTexture;this.coherent=!!coherentMeta?.default;this.coherentTiles=new Map((coherentMeta?.tiles??[]).map(t=>[t.tile,t]));this.groundMode='dusk';
   this.tiles=[...(meta.tiles??[{tile:'pilot',file:'ground-native.png',boundsXZ:meta.boundsXZ,dimensions:meta.dimensions}])].sort((a,b)=>a.boundsXZ[1]-b.boundsXZ[1]);
   if(!this.tiles.length)throw Error('No pavement tiles');
   for(const tile of this.tiles){const [x0,z0,x1,z1]=tile.boundsXZ;if(![x0,z0,x1,z1].every(Number.isFinite)||x1<=x0||z1<=z0)throw Error('Invalid observed pavement bounds')}
@@ -33,7 +33,7 @@ export class GroundTileStream{
    // Stream the independently observed high-resolution patch only with the
    // owning coherent tile. The same mesh and clipping geometry are retained.
    let patch=null;
-   const spec=ct&&this.stoneTexture&&this.nativePaving?.tile===t.tile?this.nativePaving:null;
+   const spec=ct&&this.stoneTexture?this.nativePavingTiles.get(t.tile):null;
    if(spec){
     const pb=await createImageBitmap(await this.read(spec.file),{imageOrientation:'flipY'});
     if(!this.wanted.has(t.tile)){pb.close();tex.dispose();bitmap.close();return}
