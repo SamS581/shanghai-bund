@@ -798,3 +798,15 @@ The actual eastern skyline coverage remains sparse; a continuous
 photographic background and physical water/ground are distinct from the
 learned 3D reconstruction. Training is the next step; no optimized result
 has yet been claimed.
+
+### Checkpoint 107 — contiguous northern capture acquisition
+Retrieved and decoded all 16 original 7680 × 3840 panoramas from z=-61.8
+to -104.9 m in the same November 2026 Mapillary sequence as the previous
+pilot's north end. Each original has a checksum; the acquisition report
+contains IDs, byte counts and hashes only, not access tokens or source
+images. The processing window includes four shared previously calibrated
+positions (one prior holdout); three new whole-photo holdouts are
+predeclared at about -66, -83 and -98 m. Both blocks use the same local ENU
+frame and existing provider cluster. The new images are not yet a
+reconstructed surface. This is a material step toward a contiguous
+~80 m rather than isolated 35 m experience.

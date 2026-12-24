@@ -87,8 +87,8 @@ def validate(root,out,poses):
     report={'source':'andreymaznyak / Mapillary imagery CC BY-SA 4.0; frozen provider camera poses','resolution':[W,H],'depthRangeM':[float(LEVELS[0]),float(LEVELS[-1])],'trainIds':[p['id'] for p in poses],'limits':'Static segmentation is approximate; independent neighbor depth agreement on same training images is internal consistency, not ground truth. Entire holdout views excluded. No depth added to unsupported pixels.','views':stats}
     (out/'metrics.json').write_text(json.dumps(report,indent=2)+'\n')
 def main():
-    p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('out',type=Path);p.add_argument('--jobs',type=int,default=3);p.add_argument('--only-validate',action='store_true');a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True)
-    poses=[p for p in json.load(open(a.prepared/'poses.json'))['poses'] if p['role']=='train'];assert len(poses)==10
+    p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('out',type=Path);p.add_argument('--jobs',type=int,default=3);p.add_argument('--expected-train',type=int,default=10);p.add_argument('--only-validate',action='store_true');a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True)
+    poses=[p for p in json.load(open(a.prepared/'poses.json'))['poses'] if p['role']=='train'];assert len(poses)==a.expected_train
     if not a.only_validate:
         jobs=[(a.prepared,a.out,poses,i) for i,p in enumerate(poses) if not (a.out/(p['id']+'-raw.npz')).exists()]
         with ProcessPoolExecutor(max_workers=a.jobs) as pool:list(pool.map(sweep,jobs))

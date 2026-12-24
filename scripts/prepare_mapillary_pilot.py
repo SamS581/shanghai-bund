@@ -22,18 +22,18 @@ def rays(w,h):
 def project(x,w,h):
     d=np.linalg.norm(x,axis=-1)
     return ((np.arctan2(x[...,0],-x[...,2])%(2*np.pi))*w/(2*np.pi)-.5).astype(np.float32),((.5-np.arcsin(np.clip(x[...,1]/np.maximum(d,1e-8),-1,1))/np.pi)*h-.5).astype(np.float32)
-def camera_poses(root):
+def camera_poses(root,min_z=-61,max_z=-23,holdout=HOLDOUT):
     O=ecef(121.48613,31.2397);E=enu(121.48613,31.2397);T=np.array([[1,0,0],[0,0,1],[0,-1,0]])
     cat=json.load(open('data/reconstruction/mapillary-api-route.json'))['images'];out=[]
     for row in cat:
-        if not -61<=row['xzM'][1]<=-23: continue
+        if not min_z<=row['xzM'][1]<=max_z: continue
         id=row['id'];meta=json.load(open(root/(id+'.json')));cl=json.loads(zlib.decompress((root/(row['sequence']+'.cluster')).read_bytes()))[0]
         ref=cl['reference_lla'];off=E@(ecef(ref['longitude'],ref['latitude'],ref['altitude'])-O);frame=E@enu(ref['longitude'],ref['latitude']).T
         shot=min(cl['shots'].values(),key=lambda s:abs(s['capture_time']-meta['captured_at']/1000))
         assert abs(shot['capture_time']-meta['captured_at']/1000)<.11
         R=Rotation.from_rotvec(shot['rotation']).as_matrix();C=T@(frame@(-R.T@np.array(shot['translation']))+off)
         Q=T@frame@R.T@np.diag([-1,-1,1]);assert np.linalg.det(Q)>.999
-        out.append({'id':id,'sequence':row['sequence'],'role':'holdout' if id in HOLDOUT else 'train','cameraLocalM':C.tolist(),'rotationCameraToWorld':Q.tolist()})
+        out.append({'id':id,'sequence':row['sequence'],'role':'holdout' if id in holdout else 'train','cameraLocalM':C.tolist(),'rotationCameraToWorld':Q.tolist()})
     return out
 def segment(rgb,sess):
     # Rectify eight overlapping near-horizontal sectors and two vertical

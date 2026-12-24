@@ -106,13 +106,14 @@ def eval_holdout(root,held,train,X,Z,plane,atlas_rgba):
         report.append({'id':p['id'],'groundEvalPixels':int(valid.sum()),'candidateSupportedPixels':int((valid&supported).sum()),'commonPixels':int(common.sum()),'candidateMedianAbsRGB':float(np.median(err[common])) if common.any() else None,'nearestPlaneMedianAbsRGB':float(np.median(e0[common])) if common.any() else None})
     return report
 def main():
-    p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('out',type=Path);p.add_argument('--initial-height',type=float,default=-2.0);a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True);cv2.setNumThreads(2)
-    poses=json.load(open(a.prepared/'poses.json'))['poses'];train=[q for q in poses if q['role']=='train'];held=[q for q in poses if q['role']=='holdout'];assert len(train)==10 and len(held)==3
+    global B,STEP
+    p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('out',type=Path);p.add_argument('--initial-height',type=float,default=-2.0);p.add_argument('--bounds',type=float,nargs=4,default=B);p.add_argument('--texel',type=float,default=STEP);p.add_argument('--expected-train',type=int,default=10);p.add_argument('--expected-holdout',type=int,default=3);a=p.parse_args();B=tuple(a.bounds);STEP=a.texel;a.out.mkdir(exist_ok=True,parents=True);cv2.setNumThreads(2)
+    poses=json.load(open(a.prepared/'poses.json'))['poses'];train=[q for q in poses if q['role']=='train'];held=[q for q in poses if q['role']=='holdout'];assert len(train)==a.expected_train and len(held)==a.expected_holdout
     X,Z=worldgrid();plane,stat=fit(a.prepared,train,X,Z,a.initial_height);print('plane',plane,stat,flush=True)
     rgba,support,*_=atlas(a.prepared,train,X,Z,plane)
     Image.fromarray(rgba).save(a.out/'ground.webp',lossless=False,quality=94,method=6)
     Image.fromarray(np.uint8(np.clip(support/len(train)*255,0,255))).save(a.out/'ground-support.png')
     score=eval_holdout(a.prepared,held,train,X,Z,plane,rgba)
-    report={'source':'Mapillary / andreymaznyak, CC BY-SA 4.0','planeYXZ':plane.tolist(),'boundsXZ':[B[0],B[1],float(B[0]+X.shape[1]*STEP),float(B[1]+X.shape[0]*STEP)],'texelM':STEP,'dimensions':[X.shape[1],X.shape[0]],'initialHeightM':a.initial_height,'fit':stat,'observedAreaM2':float((rgba[...,3]>0).sum()*STEP*STEP),'threeSourceAreaM2':float((support>=3).sum()*STEP*STEP),'heldoutGroundAppearance':score,'limits':'Common plane is fitted from matching ground features; absolute height not surveyed. Texture requires agreement in at least two training views, holes remain transparent. Appearance scores at three withheld cameras; shared provider pose prior.'}
+    report={'source':'Mapillary / andreymaznyak, CC BY-SA 4.0','planeYXZ':plane.tolist(),'boundsXZ':[B[0],B[1],float(B[0]+X.shape[1]*STEP),float(B[1]+X.shape[0]*STEP)],'texelM':STEP,'dimensions':[X.shape[1],X.shape[0]],'initialHeightM':a.initial_height,'fit':stat,'observedAreaM2':float((rgba[...,3]>0).sum()*STEP*STEP),'threeSourceAreaM2':float((support>=3).sum()*STEP*STEP),'heldoutGroundAppearance':score,'limits':'Common plane is fitted from matching ground features; absolute height not surveyed. Texture requires agreement in at least two training views, holes remain transparent. Appearance scores at whole withheld cameras; shared provider pose prior.'}
     (a.out/'ground.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2),flush=True)
 if __name__=='__main__':main()

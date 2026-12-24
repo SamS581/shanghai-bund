@@ -43,8 +43,8 @@ def refine(arg):
     print('fine',i,id,int(ok.sum()),flush=True)
     return i
 def main():
-    p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('coarse',type=Path);p.add_argument('out',type=Path);p.add_argument('--jobs',type=int,default=3);a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True)
-    poses=[q for q in json.load(open(a.prepared/'poses.json'))['poses'] if q['role']=='train'];assert len(poses)==10
+    p=argparse.ArgumentParser();p.add_argument('prepared',type=Path);p.add_argument('coarse',type=Path);p.add_argument('out',type=Path);p.add_argument('--jobs',type=int,default=3);p.add_argument('--expected-train',type=int,default=10);a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True)
+    poses=[q for q in json.load(open(a.prepared/'poses.json'))['poses'] if q['role']=='train'];assert len(poses)==a.expected_train
     jobs=[(a.prepared,a.coarse,a.out,poses,i) for i,p in enumerate(poses) if not (a.out/(p['id']+'-fine-raw.npz')).exists()]
     with ProcessPoolExecutor(max_workers=a.jobs) as pool:list(pool.map(refine,jobs))
     raws=[np.load(a.out/(q['id']+'-fine-raw.npz')) for q in poses];C=np.array([p['cameraLocalM'] for p in poses],np.float32);R=np.array([p['rotationCameraToWorld'] for p in poses],np.float32);r=rays(W,H);stats=[]
