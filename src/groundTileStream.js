@@ -8,7 +8,7 @@ function terrainY(x,z,meta){
 }
 export class GroundTileStream{
  constructor({scene,meta,read,origin,maxNear=4,onChange=()=>{}}){
-  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;
+  this.scene=scene;this.meta=meta;this.read=read;this.origin=origin.clone();this.maxNear=maxNear;this.onChange=onChange;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.visible=true;this.tint=new THREE.Color(1,1,1);
   this.tiles=[...(meta.tiles??[{tile:'pilot',file:'ground-native.png',boundsXZ:meta.boundsXZ,dimensions:meta.dimensions}])].sort((a,b)=>a.boundsXZ[1]-b.boundsXZ[1]);
   if(!this.tiles.length)throw Error('No pavement tiles');
   for(const tile of this.tiles){const [x0,z0,x1,z1]=tile.boundsXZ;if(![x0,z0,x1,z1].every(Number.isFinite)||x1<=x0||z1<=z0)throw Error('Invalid observed pavement bounds')}
@@ -34,11 +34,12 @@ export class GroundTileStream{
    for(let j=0;j<nz;j++)for(let i=0;i<nx;i++){const a=j*(nx+1)+i,b=a+1,c=a+nx+1,d=c+1;ind.push(a,c,b,b,c,d)}
    const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(ind);
    const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,alphaTest:.995,side:THREE.DoubleSide,depthWrite:true,depthTest:true,toneMapped:false}));
-   mesh.position.copy(this.origin).multiplyScalar(-1);mesh.renderOrder=-10;mesh.visible=this.visible;mesh.userData.bitmap=bitmap;
+   mesh.material.color.copy(this.tint);mesh.position.copy(this.origin).multiplyScalar(-1);mesh.renderOrder=-10;mesh.visible=this.visible;mesh.userData.bitmap=bitmap;
    this.scene.add(mesh);this.loaded.set(t.tile,mesh);
   })().finally(()=>this.pending.delete(t.tile));this.pending.set(t.tile,job);return job
  }
  setOrigin(o){this.origin.copy(o);for(const m of this.loaded.values())m.position.copy(o).multiplyScalar(-1)}
+ setTint(t){this.tint.setRGB(...(t??[1,1,1]));for(const m of this.loaded.values())m.material.color.copy(this.tint)}
  setVisible(v){this.visible=v;for(const m of this.loaded.values())m.visible=v}
  remove(m){this.scene.remove(m);m.geometry.dispose();m.material.map.dispose();m.material.dispose();m.userData.bitmap?.close()}
  stats(){return {ids:[...this.loaded.keys()].sort(),resident:this.loaded.size,pending:this.pending.size}}

@@ -1,0 +1,433 @@
+{
+  "checkpoint": 205,
+  "actualLightingModeQA": {
+    "results": [
+      {
+        "i": 60,
+        "mode": "dusk",
+        "stats": {
+          "scene": {
+            "loaded": true,
+            "lightingMode": "dusk",
+            "photoDetail": {
+              "resident": 4,
+              "pending": 0,
+              "active": [
+                "1813114223314332",
+                "1224135073272502",
+                "1665430238660150",
+                "1888609395834269"
+              ],
+              "ready": true,
+              "triangles": 2914
+            },
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1813114223314332",
+                "1224135073272502",
+                "1665430238660150"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 44,
+              "beamInstances": 1420,
+              "postInstances": 399,
+              "pierInstances": 48
+            },
+            "ground": {
+              "ids": [
+                "tile-04",
+                "tile-05",
+                "tile-06",
+                "tile-07"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "near-04",
+              "near-05",
+              "near-06",
+              "shared-far"
+            ],
+            "near": 3,
+            "points": 445090,
+            "pending": 0
+          },
+          "position": [
+            -49.93890019045423,
+            -2.330287337747966,
+            -213.48472204407537
+          ]
+        }
+      },
+      {
+        "i": 60,
+        "mode": "day",
+        "stats": {
+          "scene": {
+            "loaded": true,
+            "lightingMode": "day",
+            "photoDetail": {
+              "resident": 4,
+              "pending": 0,
+              "active": [
+                "1813114223314332",
+                "1224135073272502",
+                "1665430238660150",
+                "1888609395834269"
+              ],
+              "ready": true,
+              "triangles": 2914
+            },
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1813114223314332",
+                "1224135073272502",
+                "1665430238660150"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 44,
+              "beamInstances": 1420,
+              "postInstances": 399,
+              "pierInstances": 48
+            },
+            "ground": {
+              "ids": [
+                "tile-04",
+                "tile-05",
+                "tile-06",
+                "tile-07"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "near-04",
+              "near-05",
+              "near-06",
+              "shared-far-day"
+            ],
+            "near": 3,
+            "points": 445090,
+            "pending": 0
+          },
+          "position": [
+            -49.93890019045423,
+            -2.330287337747966,
+            -213.48472204407537
+          ]
+        }
+      },
+      {
+        "i": 60,
+        "mode": "night",
+        "stats": {
+          "scene": {
+            "loaded": true,
+            "lightingMode": "night",
+            "photoDetail": {
+              "resident": 4,
+              "pending": 0,
+              "active": [
+                "1813114223314332",
+                "1224135073272502",
+                "1665430238660150",
+                "1888609395834269"
+              ],
+              "ready": true,
+              "triangles": 2914
+            },
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1813114223314332",
+                "1224135073272502",
+                "1665430238660150"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 44,
+              "beamInstances": 1420,
+              "postInstances": 399,
+              "pierInstances": 48
+            },
+            "ground": {
+              "ids": [
+                "tile-04",
+                "tile-05",
+                "tile-06",
+                "tile-07"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "near-04",
+              "near-05",
+              "near-06",
+              "shared-far-night"
+            ],
+            "near": 3,
+            "points": 445090,
+            "pending": 0
+          },
+          "position": [
+            -49.93890019045423,
+            -2.330287337747966,
+            -213.48472204407537
+          ]
+        }
+      },
+      {
+        "i": 114,
+        "mode": "dusk",
+        "stats": {
+          "scene": {
+            "loaded": true,
+            "lightingMode": "dusk",
+            "photoDetail": {
+              "resident": 4,
+              "pending": 0,
+              "active": [
+                "1188034557068140",
+                "1838344587441858",
+                "2435472960555549",
+                "2227294904884813"
+              ],
+              "ready": true,
+              "triangles": 3258
+            },
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1838344587441858",
+                "1878949563102826",
+                "1188034557068140"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 44,
+              "beamInstances": 1420,
+              "postInstances": 399,
+              "pierInstances": 48
+            },
+            "ground": {
+              "ids": [
+                "tile-08",
+                "tile-09",
+                "tile-10",
+                "tile-11"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "near-09",
+              "near-10",
+              "near-11",
+              "shared-far"
+            ],
+            "near": 3,
+            "points": 490749,
+            "pending": 0
+          },
+          "position": [
+            -15.934399705699946,
+            -2.2899700308743687,
+            -37.764127018262286
+          ]
+        }
+      },
+      {
+        "i": 114,
+        "mode": "day",
+        "stats": {
+          "scene": {
+            "loaded": true,
+            "lightingMode": "day",
+            "photoDetail": {
+              "resident": 4,
+              "pending": 0,
+              "active": [
+                "1188034557068140",
+                "1838344587441858",
+                "2435472960555549",
+                "2227294904884813"
+              ],
+              "ready": true,
+              "triangles": 3258
+            },
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1838344587441858",
+                "1878949563102826",
+                "1188034557068140"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 44,
+              "beamInstances": 1420,
+              "postInstances": 399,
+              "pierInstances": 48
+            },
+            "ground": {
+              "ids": [
+                "tile-08",
+                "tile-09",
+                "tile-10",
+                "tile-11"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "near-09",
+              "near-10",
+              "near-11",
+              "shared-far-day"
+            ],
+            "near": 3,
+            "points": 490749,
+            "pending": 0
+          },
+          "position": [
+            -15.934399705699946,
+            -2.2899700308743687,
+            -37.764127018262286
+          ]
+        }
+      },
+      {
+        "i": 114,
+        "mode": "night",
+        "stats": {
+          "scene": {
+            "loaded": true,
+            "lightingMode": "night",
+            "photoDetail": {
+              "resident": 4,
+              "pending": 0,
+              "active": [
+                "1188034557068140",
+                "1838344587441858",
+                "2435472960555549",
+                "2227294904884813"
+              ],
+              "ready": true,
+              "triangles": 3258
+            },
+            "water": {
+              "resident": 3,
+              "pending": 0,
+              "ids": [
+                "1838344587441858",
+                "1878949563102826",
+                "1188034557068140"
+              ],
+              "ready": [
+                1,
+                1,
+                1
+              ]
+            },
+            "sky": true,
+            "fixtures": {
+              "lamps": 44,
+              "beamInstances": 1420,
+              "postInstances": 399,
+              "pierInstances": 48
+            },
+            "ground": {
+              "ids": [
+                "tile-08",
+                "tile-09",
+                "tile-10",
+                "tile-11"
+              ],
+              "resident": 4,
+              "pending": 0
+            }
+          },
+          "tiles": {
+            "ids": [
+              "near-09",
+              "near-10",
+              "near-11",
+              "shared-far-night"
+            ],
+            "near": 3,
+            "points": 490749,
+            "pending": 0
+          },
+          "position": [
+            -15.934399705699946,
+            -2.2899700308743687,
+            -37.764127018262286
+          ]
+        }
+      }
+    ],
+    "errors": [],
+    "network": [],
+    "returnedToDusk": true
+  },
+  "dayDenseRefinement": {
+    "finalCompleteStep": 5500,
+    "sha256": "7cf141baf2d6f6a9cf17e7d26ee6ca795200d3a9b5ab4382b554154a6797c2a6",
+    "timeCapSeconds": 360.562,
+    "maxTempC": 63,
+    "peakMiB": 1908,
+    "evaluation": "pending"
+  },
+  "limits": "Switch verified at unchanged geographic camera stations; day/night alternate color mostly approximate. No lifelike claim; source capture, near geometry and water/fixture appearance still require substantial work."
+}

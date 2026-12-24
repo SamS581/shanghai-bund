@@ -13,7 +13,7 @@ const renderer=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:tr
 renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.LinearSRGBColorSpace;renderer.toneMapping=THREE.NoToneMapping;
 renderer.setClearColor(new THREE.Color(.42,.44,.47),1);document.body.prepend(renderer.domElement);
 const scene=new THREE.Scene(),detailScene=new THREE.Scene();
-let detailLayer=null,detailEnabled=false;
+let detailLayer=null,detailEnabled=false,lightingMode='dusk',sceneRead=null;
 const camera=new THREE.PerspectiveCamera(pilot.fovDegrees,1,.05,6500);
 const spark=new SparkRenderer({renderer,sortRadial:false,preBlurAmount:.3,blurAmount:0,minAlpha:1/255,maxStdDev:Math.sqrt(11.1),accumExtSplats:true,enableLod:false});
 scene.add(spark);
@@ -76,7 +76,7 @@ async function loadFolder(files){
  const index=new Map(Array.from(files).map(f=>[f.name,f]));
  const mf=index.get('scene-manifest.json')??index.get('tile-manifest.json');if(!mf)throw Error('Folder must contain scene-manifest.json or tile-manifest.json');
  const doc=JSON.parse(await mf.text()),meta=doc.splat??doc;for(const t of meta.tiles)if(!index.has(t.file))throw Error('Missing '+t.file);
- clearEnvironment();if(doc.splat){clearAtlas();sceneMeta=doc;}
+ clearEnvironment();if(doc.splat){clearAtlas();sceneMeta=doc;el('lightingMode').disabled=!doc.lightingVariants;}
 
  if(model){scene.remove(model);model.dispose();model=null}if(stream)stream.dispose();
  origin=new THREE.Vector3(...meta.sceneOriginM);groundStream?.setOrigin(origin);path=meta.routePointsM.map(v=>new THREE.Vector3(...v).sub(origin)).sort((a,b)=>a.z-b.z);refreshStations();
@@ -84,7 +84,7 @@ async function loadFolder(files){
  pose(selected);if(camera.position.z<path[0].z||camera.position.z>path.at(-1).z){camera.position.copy(path[Math.floor(path.length/2)]);camera.position.y=eyeY(camera.position.x,camera.position.z)}
  await stream.update(camera.position.z+origin.z);
  if(doc.splat){
-  const read=async n=>{const f=index.get(n);if(!f)throw Error('Missing scene asset '+n);return f};
+  const read=async n=>{const f=index.get(n);if(!f)throw Error('Missing scene asset '+n);return f};sceneRead=read;
   if(doc.pavement){groundStream=new GroundTileStream({scene,meta:doc.pavement,read,origin,maxNear:4});await groundStream.update(camera.position.z+origin.z)}
   if(doc.environment?.skyFile){
    const skyTex=await readTexture(read,doc.environment.skyFile);skyLayer=createSky(scene,skyTex);
@@ -108,9 +108,9 @@ function createFallbackFloor(tex,o){
  const g=groundRoute.ground,[xmin,zmin,xmax,zmax]=g.boundsXZ,P=[],UV=[],I=[],N=Math.ceil((zmax-zmin)/.5);
  for(let i=0;i<=N;i++){const z=THREE.MathUtils.lerp(zmin,zmax,i/N);for(const x of [Math.max(xmin,centerX(z)-12),edgeX(z)+.08]){P.push(x-o.x,groundY(x,z)-.008-o.y,z-o.z);UV.push((x-xmin)/(xmax-xmin),1-(z-zmin)/(zmax-zmin))}if(i<N){let k=i*2;I.push(k,k+2,k+1,k+1,k+2,k+3)}}
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(P,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));geo.setIndex(I);
- const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,toneMapped:false}));mesh.renderOrder=-11;scene.add(mesh);return {dispose(){scene.remove(mesh);geo.dispose();mesh.material.dispose();tex.dispose();tex.userData.bitmap?.close()}};
+ const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,toneMapped:false}));mesh.renderOrder=-11;scene.add(mesh);return {setTint(t){mesh.material.color.setRGB(...(t??[1,1,1]))},dispose(){scene.remove(mesh);geo.dispose();mesh.material.dispose();tex.dispose();tex.userData.bitmap?.close()}};
 }
-function clearEnvironment(){detailLayer?.dispose();detailLayer=null;detailEnabled=false;el('farDetail').checked=false;el('farDetail').disabled=true;waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null}
+function clearEnvironment(){lightingMode='dusk';el('lightingMode').value='dusk';el('lightingMode').disabled=true;sceneRead=null;detailLayer?.dispose();detailLayer=null;detailEnabled=false;el('farDetail').checked=false;el('farDetail').disabled=true;waterLayer?.dispose();waterLayer=null;skyLayer?.dispose();skyLayer=null;fixturesLayer?.dispose();fixturesLayer=null;fallbackFloor?.dispose();fallbackFloor=null;sceneMeta=null}
 // Optional fitted pavement, single pilot or full route tile manifest.
 let groundStream=null;
 function clearAtlas(){groundStream?.dispose();groundStream=null}
@@ -137,6 +137,21 @@ function clampToPath(p){
  for(let i=1;i<path.length;i++){const a=path[i-1],b=path[i],d=b.clone().sub(a);d.y=0;const delta=p.clone().sub(a);delta.y=0;const t=THREE.MathUtils.clamp(delta.dot(d)/Math.max(1e-8,d.lengthSq()),0,1);const c=a.clone().lerp(b,t);const dd=(p.x-c.x)**2+(p.z-c.z)**2;if(dd<dist){dist=dd;best=c}}
  if(best){if(dist>1.5**2){const k=1.5/Math.sqrt(dist);p.x=best.x+(p.x-best.x)*k;p.z=best.z+(p.z-best.z)*k}p.y=eyeY(p.x,p.z)}
 }
+async function setSceneLighting(mode){
+ if(!sceneMeta?.lightingVariants||!sceneRead||!['dusk','day','night'].includes(mode))return;
+ if(mode===lightingMode)return;
+ const v=sceneMeta.lightingVariants[mode];const skyFile=v?.skyFile??sceneMeta.environment.skyFile;
+ el('lightingMode').disabled=true;
+ try{
+  const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);waterLayer?.setLighting(mode,tex,v?.waterTint);old?.dispose();
+  groundStream?.setTint(v?.groundTint);fallbackFloor?.setTint(v?.groundTint);fixturesLayer?.setLighting(mode,v?.nearTint);
+  if(mode!=='dusk'){detailEnabled=false;el('farDetail').checked=false;el('farDetail').disabled=true;}else{el('farDetail').disabled=!detailLayer;}
+  await stream?.setLighting(mode,v?.farFile,v?.nearTint,camera.position.z+origin.z);
+  lightingMode=mode;el('lightingMode').value=mode;status.textContent=mode==='dusk'?'Actual dusk capture (provisional geometry)':mode==='day'?'Approximate daylight appearance — local colors sampled, other surfaces estimated':'Approximate nighttime appearance — local colors sampled, other surfaces estimated';
+ }finally{el('lightingMode').disabled=false;}
+}
+el('lightingMode').onchange=()=>setSceneLighting(el('lightingMode').value).catch(e=>{status.textContent='Lighting switch failed: '+e.message;console.error(e)});
+
 el('farDetail').onchange=()=>{detailEnabled=el('farDetail').checked};
 function drawScene(){renderer.render(scene,camera);if(detailEnabled&&detailLayer?.stats().ready){renderer.autoClear=false;renderer.render(detailScene,camera);renderer.autoClear=true}}
 let last=performance.now();
@@ -153,5 +168,5 @@ renderer.setAnimationLoop(tick);
 window.bundQuality={pose:(name,offset)=>pose(pilot.views.find(v=>v.name===name),offset),
  setDiagnostic:()=>{renderer.setAnimationLoop(null);square=true;resize();renderer.domElement.style.width='512px';renderer.domElement.style.height='512px';el('panel').classList.add('hidden');el('credits').style.display='none'},
  atlasReady:()=>!!groundStream&&groundStream.stats().resident>0, atlasVisible:(v)=>groundStream?.setVisible(v), groundStats:()=>groundStream?.stats(), ready:()=>!!model||!!stream&&stream.stats().points>0, position:()=>camera.position.toArray(), count:()=>stream?.stats().points??model?.extSplats?.numSplats??model?.packedSplats?.numSplats??0,
- poseCalibrated:(v,fov)=>{pose(v);camera.fov=fov;camera.updateProjectionMatrix();return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},station:(i)=>setStation(i), routePath:()=>path.map(p=>p.toArray()),routeDistances:()=>routeDistances.slice(),tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta,photoDetail:detailLayer?.stats(),water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},
- sorted:()=>!spark.sorting&&!spark.sortDirty, setPhotoDetail:(v)=>{detailEnabled=!!v;el('farDetail').checked=!!v},render:()=>{skyLayer?.update(camera);drawScene()}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};
+ poseCalibrated:(v,fov)=>{pose(v);camera.fov=fov;camera.updateProjectionMatrix();return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},station:(i)=>setStation(i), routePath:()=>path.map(p=>p.toArray()),routeDistances:()=>routeDistances.slice(),tileStats:()=>stream?.stats(), sceneStats:()=>({loaded:!!sceneMeta,lightingMode,photoDetail:detailLayer?.stats(),water:waterLayer?.stats(),sky:!!skyLayer,fixtures:fixturesLayer?.stats(),ground:groundStream?.stats()}), eyeY, setPosition:(p)=>{camera.position.set(...p);camera.updateMatrixWorld(true);skyLayer?.update(camera);return Promise.all([stream?.update(camera.position.z+origin.z),groundStream?.update(camera.position.z+origin.z),waterLayer?.update(camera,0),detailLayer?.update(camera)])},
+ sorted:()=>!spark.sorting&&!spark.sortDirty, setLighting:mode=>setSceneLighting(mode),setPhotoDetail:(v)=>{detailEnabled=lightingMode==='dusk'&&!!v;el('farDetail').checked=!!v},render:()=>{skyLayer?.update(camera);drawScene()}, tick, snapshot:()=>renderer.domElement.toDataURL("image/png")};
