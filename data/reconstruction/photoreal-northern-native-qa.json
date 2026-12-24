@@ -1,0 +1,479 @@
+{
+  "near00": {
+    "actualWebGL": {
+      "results": [
+        {
+          "tag": "before",
+          "case": 0,
+          "stats": {
+            "scene": {
+              "loaded": true,
+              "lightingMode": "dusk",
+              "photoDetail": {
+                "resident": 4,
+                "pending": 0,
+                "active": [
+                  "1895260988325745",
+                  "2622902454852002",
+                  "1188961790349966",
+                  "1085152791206500"
+                ],
+                "ready": true,
+                "triangles": 3895
+              },
+              "water": {
+                "resident": 3,
+                "pending": 0,
+                "ids": [
+                  "2622902454852002",
+                  "1895260988325745",
+                  "1188961790349966"
+                ],
+                "ready": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflectionProbes": 0,
+                "reflectionReady": 0,
+                "reflectionFitReady": 0,
+                "oppositeBankMapped": true
+              },
+              "sky": true,
+              "fixtures": {
+                "lamps": 44,
+                "beamInstances": 1420,
+                "postInstances": 399,
+                "pierInstances": 48
+              },
+              "ground": {
+                "ids": [
+                  "tile-00",
+                  "tile-01",
+                  "tile-02",
+                  "tile-03"
+                ],
+                "resident": 4,
+                "pending": 0
+              }
+            },
+            "tiles": {
+              "ids": [
+                "near-00",
+                "near-01",
+                "near-02",
+                "shared-far"
+              ],
+              "near": 3,
+              "points": 353741,
+              "pending": 0
+            },
+            "position": [
+              -52.36193598352076,
+              -2.3917916985541847,
+              -406.06395402920936
+            ]
+          }
+        },
+        {
+          "tag": "before",
+          "case": 1,
+          "stats": {
+            "scene": {
+              "loaded": true,
+              "lightingMode": "dusk",
+              "photoDetail": {
+                "resident": 4,
+                "pending": 0,
+                "active": [
+                  "1496859782510801",
+                  "1169137942234752",
+                  "1563523262274270",
+                  "1165200766482411"
+                ],
+                "ready": true,
+                "triangles": 4000
+              },
+              "water": {
+                "resident": 3,
+                "pending": 0,
+                "ids": [
+                  "1563523262274270",
+                  "1496859782510801",
+                  "1169137942234752"
+                ],
+                "ready": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflectionProbes": 0,
+                "reflectionReady": 0,
+                "reflectionFitReady": 0,
+                "oppositeBankMapped": true
+              },
+              "sky": true,
+              "fixtures": {
+                "lamps": 44,
+                "beamInstances": 1420,
+                "postInstances": 399,
+                "pierInstances": 48
+              },
+              "ground": {
+                "ids": [
+                  "tile-00",
+                  "tile-01",
+                  "tile-02",
+                  "tile-03"
+                ],
+                "resident": 4,
+                "pending": 0
+              }
+            },
+            "tiles": {
+              "ids": [
+                "near-00",
+                "near-01",
+                "near-02",
+                "shared-far"
+              ],
+              "near": 3,
+              "points": 353741,
+              "pending": 0
+            },
+            "position": [
+              -52.05865515313746,
+              -2.4315815729409875,
+              -421.78352800381873
+            ]
+          }
+        },
+        {
+          "tag": "after",
+          "case": 0,
+          "stats": {
+            "scene": {
+              "loaded": true,
+              "lightingMode": "dusk",
+              "photoDetail": {
+                "resident": 4,
+                "pending": 0,
+                "active": [
+                  "1895260988325745",
+                  "2622902454852002",
+                  "1188961790349966",
+                  "1085152791206500"
+                ],
+                "ready": true,
+                "triangles": 3895
+              },
+              "water": {
+                "resident": 3,
+                "pending": 0,
+                "ids": [
+                  "1895260988325745",
+                  "2622902454852002",
+                  "1188961790349966"
+                ],
+                "ready": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflectionProbes": 0,
+                "reflectionReady": 0,
+                "reflectionFitReady": 0,
+                "oppositeBankMapped": true
+              },
+              "sky": true,
+              "fixtures": {
+                "lamps": 44,
+                "beamInstances": 1420,
+                "postInstances": 399,
+                "pierInstances": 48
+              },
+              "ground": {
+                "ids": [
+                  "tile-00",
+                  "tile-01",
+                  "tile-02",
+                  "tile-03"
+                ],
+                "resident": 4,
+                "pending": 0
+              }
+            },
+            "tiles": {
+              "ids": [
+                "near-00",
+                "near-01",
+                "near-02",
+                "shared-far"
+              ],
+              "near": 3,
+              "points": 591259,
+              "pending": 0
+            },
+            "position": [
+              -52.36193598352076,
+              -2.3917916985541847,
+              -406.06395402920936
+            ]
+          }
+        },
+        {
+          "tag": "after",
+          "case": 1,
+          "stats": {
+            "scene": {
+              "loaded": true,
+              "lightingMode": "dusk",
+              "photoDetail": {
+                "resident": 4,
+                "pending": 0,
+                "active": [
+                  "1496859782510801",
+                  "1169137942234752",
+                  "1563523262274270",
+                  "1165200766482411"
+                ],
+                "ready": true,
+                "triangles": 4000
+              },
+              "water": {
+                "resident": 3,
+                "pending": 0,
+                "ids": [
+                  "1169137942234752",
+                  "1563523262274270",
+                  "1496859782510801"
+                ],
+                "ready": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflectionProbes": 0,
+                "reflectionReady": 0,
+                "reflectionFitReady": 0,
+                "oppositeBankMapped": true
+              },
+              "sky": true,
+              "fixtures": {
+                "lamps": 44,
+                "beamInstances": 1420,
+                "postInstances": 399,
+                "pierInstances": 48
+              },
+              "ground": {
+                "ids": [
+                  "tile-00",
+                  "tile-01",
+                  "tile-02",
+                  "tile-03"
+                ],
+                "resident": 4,
+                "pending": 0
+              }
+            },
+            "tiles": {
+              "ids": [
+                "near-00",
+                "near-01",
+                "near-02",
+                "shared-far"
+              ],
+              "near": 3,
+              "points": 591259,
+              "pending": 0
+            },
+            "position": [
+              -52.05865515313746,
+              -2.4315815729409875,
+              -421.78352800381873
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "network": [],
+      "limits": "Actual GPU browser native northern tile comparison at withheld positions translated to walking height"
+    },
+    "before": {
+      "coveredColorMAE": 0.10390554417086684,
+      "staticCoverage": 0.5643663202611197,
+      "alphaIoU": 0.46171081499000427,
+      "alphaMAE": 0.05786520870321471,
+      "opaqueLeakage": 0.02429924520117271,
+      "premultMAE": 0.021228249108864238
+    },
+    "after": {
+      "coveredColorMAE": 0.1023957991729612,
+      "staticCoverage": 0.5960642726089467,
+      "alphaIoU": 0.487897328818426,
+      "alphaMAE": 0.056724371631508286,
+      "opaqueLeakage": 0.025837888713256332,
+      "premultMAE": 0.019576134638476145
+    },
+    "decision": "Keep as candidate, translated views show sharper historic buildings but still floaters and severe pavement artifacts."
+  },
+  "near01": {
+    "baseline": {
+      "coveredColorMAE": 0.1123846589277188,
+      "staticCoverage": 0.536903750341571,
+      "alphaIoU": 0.40706961586588575,
+      "alphaMAE": 0.06005596028505048,
+      "opaqueLeakage": 0.027346567148924805,
+      "premultMAE": 0.021145086703957833
+    },
+    "raw": {
+      "coveredColorMAE": 0.10234028038879235,
+      "staticCoverage": 0.6593745378675732,
+      "alphaIoU": 0.39109975266506175,
+      "alphaMAE": 0.08024451435388376,
+      "opaqueLeakage": 0.061292465000102915,
+      "premultMAE": 0.03454868281066107
+    },
+    "pruned": {
+      "coveredColorMAE": 0.11302791303023696,
+      "staticCoverage": 0.5415271444100164,
+      "alphaIoU": 0.4152379677189461,
+      "alphaMAE": 0.05958438383337731,
+      "opaqueLeakage": 0.027174705064680893,
+      "premultMAE": 0.02079884021804901
+    },
+    "composition": {
+      "tile": "near-01",
+      "trainingSupportFilteredCore": 152521,
+      "retainedLegacyOutsideFilteredSupport": 810,
+      "finalCore": 153331,
+      "localNeighborhood": 209440
+    },
+    "decision": "Pruning restores leakage to baseline but very small reconstruction improvement; not promoted without translated comparison."
+  },
+  "groundRibbon": {
+    "tile": "tile-10",
+    "file": "ribbon-tile-10.png",
+    "boundsXZ": [
+      37.776,
+      179.62053272552237,
+      58.11200000000001,
+      217.76453272552237
+    ],
+    "dimensions": [
+      2542,
+      4768
+    ],
+    "texelM": 0.008,
+    "observedAreaM2": 191.660864,
+    "threePlusAreaM2": 134.784832,
+    "views": [
+      {
+        "photoId": "1187590720300691",
+        "heading": 0,
+        "supported": 477261,
+        "oldMAE": 0.05406047776341438,
+        "fineMAE": 0.055588144809007645,
+        "oldHighFrequencyMAE": 0.02742750383913517,
+        "fineHighFrequencyMAE": 0.02965560369193554
+      },
+      {
+        "photoId": "1187590720300691",
+        "heading": 90,
+        "supported": 406778,
+        "oldMAE": 0.06126285716891289,
+        "fineMAE": 0.06262296438217163,
+        "oldHighFrequencyMAE": 0.02918846718966961,
+        "fineHighFrequencyMAE": 0.031004592776298523
+      },
+      {
+        "photoId": "1187590720300691",
+        "heading": 180,
+        "supported": 464565,
+        "oldMAE": 0.058185845613479614,
+        "fineMAE": 0.05942397937178612,
+        "oldHighFrequencyMAE": 0.030082715675234795,
+        "fineHighFrequencyMAE": 0.03244310989975929
+      },
+      {
+        "photoId": "1187590720300691",
+        "heading": 270,
+        "supported": 456905,
+        "oldMAE": 0.055558569729328156,
+        "fineMAE": 0.05704425647854805,
+        "oldHighFrequencyMAE": 0.02773331105709076,
+        "fineHighFrequencyMAE": 0.02961672842502594
+      },
+      {
+        "photoId": "1879692499832887",
+        "heading": 90,
+        "supported": 163912,
+        "oldMAE": 0.07812320441007614,
+        "fineMAE": 0.0792388916015625,
+        "oldHighFrequencyMAE": 0.02536497637629509,
+        "fineHighFrequencyMAE": 0.027181416749954224
+      },
+      {
+        "photoId": "1879692499832887",
+        "heading": 180,
+        "supported": 230349,
+        "oldMAE": 0.09483888000249863,
+        "fineMAE": 0.09592686593532562,
+        "oldHighFrequencyMAE": 0.030011173337697983,
+        "fineHighFrequencyMAE": 0.0326097197830677
+      },
+      {
+        "photoId": "1879692499832887",
+        "heading": 270,
+        "supported": 129792,
+        "oldMAE": 0.0771360844373703,
+        "fineMAE": 0.07802662253379822,
+        "oldHighFrequencyMAE": 0.02456299215555191,
+        "fineHighFrequencyMAE": 0.026785362511873245
+      },
+      {
+        "photoId": "29988865140803532",
+        "heading": 0,
+        "supported": 511921,
+        "oldMAE": 0.05108386278152466,
+        "fineMAE": 0.052558258175849915,
+        "oldHighFrequencyMAE": 0.025938358157873154,
+        "fineHighFrequencyMAE": 0.02851453609764576
+      },
+      {
+        "photoId": "29988865140803532",
+        "heading": 90,
+        "supported": 445776,
+        "oldMAE": 0.044213827699422836,
+        "fineMAE": 0.0456499382853508,
+        "oldHighFrequencyMAE": 0.024828236550092697,
+        "fineHighFrequencyMAE": 0.02736487425863743
+      },
+      {
+        "photoId": "29988865140803532",
+        "heading": 180,
+        "supported": 431107,
+        "oldMAE": 0.04574628546833992,
+        "fineMAE": 0.04686741530895233,
+        "oldHighFrequencyMAE": 0.026804035529494286,
+        "fineHighFrequencyMAE": 0.029117755591869354
+      },
+      {
+        "photoId": "29988865140803532",
+        "heading": 270,
+        "supported": 454700,
+        "oldMAE": 0.04568665102124214,
+        "fineMAE": 0.04675060138106346,
+        "oldHighFrequencyMAE": 0.026486700400710106,
+        "fineHighFrequencyMAE": 0.02844136953353882
+      }
+    ],
+    "aggregate": {
+      "oldMAE": 0.05611128217656709,
+      "fineMAE": 0.0574166790638015,
+      "oldHighFrequencyMAE": 0.02727348414939322,
+      "fineHighFrequencyMAE": 0.029497225653600245
+    },
+    "limits": "Aligned training-only high incidence photo detail ribbon. Restricted rigid local offsets, robust average, low-frequency original atlas retained. Fitted plane, not relief; two agreeing source photos required. Old coarse atlas fallback, independent calibration holdouts used only for scoring."
+  }
+}
