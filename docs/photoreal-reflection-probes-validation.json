@@ -1,0 +1,118 @@
+{
+  "results": [
+    {
+      "loaded": true,
+      "lightingMode": "day",
+      "water": {
+        "resident": 3,
+        "pending": 0,
+        "ids": [
+          "1181392581060121",
+          "1669664594906243",
+          "1642779030957543"
+        ],
+        "ready": [
+          1,
+          1,
+          1
+        ],
+        "reflectionProbes": 5,
+        "reflectionReady": 1
+      },
+      "sky": true,
+      "fixtures": {
+        "lamps": 44,
+        "beamInstances": 1420,
+        "postInstances": 399,
+        "pierInstances": 48
+      },
+      "ground": {
+        "ids": [
+          "tile-06",
+          "tile-07",
+          "tile-08",
+          "tile-09"
+        ],
+        "resident": 4,
+        "pending": 0
+      }
+    },
+    {
+      "loaded": true,
+      "lightingMode": "night",
+      "water": {
+        "resident": 3,
+        "pending": 0,
+        "ids": [
+          "1181392581060121",
+          "1669664594906243",
+          "1642779030957543"
+        ],
+        "ready": [
+          1,
+          1,
+          1
+        ],
+        "reflectionProbes": 5,
+        "reflectionReady": 1
+      },
+      "sky": true,
+      "fixtures": {
+        "lamps": 44,
+        "beamInstances": 1420,
+        "postInstances": 399,
+        "pierInstances": 48
+      },
+      "ground": {
+        "ids": [
+          "tile-06",
+          "tile-07",
+          "tile-08",
+          "tile-09"
+        ],
+        "resident": 4,
+        "pending": 0
+      }
+    },
+    {
+      "loaded": true,
+      "lightingMode": "dusk",
+      "water": {
+        "resident": 3,
+        "pending": 0,
+        "ids": [
+          "1181392581060121",
+          "1669664594906243",
+          "1642779030957543"
+        ],
+        "ready": [
+          1,
+          1,
+          1
+        ],
+        "reflectionProbes": 0,
+        "reflectionReady": 0
+      },
+      "sky": true,
+      "fixtures": {
+        "lamps": 44,
+        "beamInstances": 1420,
+        "postInstances": 399,
+        "pierInstances": 48
+      },
+      "ground": {
+        "ids": [
+          "tile-06",
+          "tile-07",
+          "tile-08",
+          "tile-09"
+        ],
+        "resident": 4,
+        "pending": 0
+      }
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "limits": "CPU SwiftShader smoke test with reduced scene, not full quality performance"
+}

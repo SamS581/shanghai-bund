@@ -15,10 +15,10 @@ export async function readTexture(read,name,{repeat=false}={}){
 }
 const waterFragment=`
  varying vec3 worldLocal;
- uniform sampler2D raw0,raw1,raw2,tile,skyTex;
+ uniform sampler2D raw0,raw1,raw2,tile,skyTex,reflection0,reflection1;
  uniform vec3 source0,source1,source2,origin,eyeLocal;
  uniform mat3 rot0,rot1,rot2;uniform vec3 available;
- uniform float elapsed,alternateLighting;uniform vec3 alternateWaterTint;
+ uniform float elapsed,alternateLighting,reflectionReady,reflectionMix;uniform vec3 alternateWaterTint;
  vec2 panoUV(vec3 r){return vec2(fract(atan(r.x,-r.z)/6.28318530718+1.),.5+asin(clamp(r.y,-1.,1.))/3.14159265);}
  vec4 riverSample(sampler2D image,vec3 source,mat3 R){
   vec3 delta=worldLocal-source,w=normalize(delta),r=R*w;vec4 q=texture2D(image,panoUV(r));
@@ -35,7 +35,28 @@ const waterFragment=`
   vec3 refl=texture2D(skyTex,panoUV(reflected)).rgb;
   // Smooth fallback at the horizon (not a literal captured reflection).
   vec3 fallback=mix(rip, mix(rip*.75,refl*.67,.42),smoothstep(55.,300.,distance));
-  if(alternateLighting>.5){vec3 alt=mix(rip*alternateWaterTint,refl*.65,smoothstep(35.,400.,distance)*.32);gl_FragColor=vec4(alt,1.);return;}
+  if(alternateLighting>.5){
+   vec3 alt=mix(rip*alternateWaterTint,refl*.65,smoothstep(35.,400.,distance)*.32);
+   if(reflectionReady>.5){
+    // Mirror the incoming ray with a shallow animated surface normal.
+    // The probe contains only the same learned 3D far field, rendered from a
+    // mirrored eye below the water; the sky remains independently sampled.
+    float a=sin(p.x*.22+p.z*.84+elapsed*1.1),b=sin(p.x*.62-p.z*.18-elapsed*.73);
+    vec3 perturb=normalize(vec3(a*.008,1.,b*.012));
+    vec3 r=reflect(d,perturb);
+    vec2 uv=panoUV(normalize(r));
+    vec4 r0=texture2D(reflection0,uv),r1=texture2D(reflection1,uv);
+    vec4 q=mix(vec4(r0.rgb*r0.a,r0.a),vec4(r1.rgb*r1.a,r1.a),reflectionMix);
+    // Roughness spreads narrow lamps vertically, not through subject geometry.
+    vec4 s0=texture2D(reflection0,uv+vec2(0.,.006)),s1=texture2D(reflection1,uv+vec2(0.,.006));
+    vec4 sm=mix(vec4(s0.rgb*s0.a,s0.a),vec4(s1.rgb*s1.a,s1.a),reflectionMix);
+    q=q*.7+sm*.3;
+    float fresnel=.10+.9*pow(1.-clamp(abs(d.y),0.,1.),5.);
+    float strength=fresnel*smoothstep(20.,75.,distance)*(1.-smoothstep(460.,700.,distance));
+    alt=alt*(1.-strength*q.a*.45)+q.rgb*strength*.55;
+   }
+   gl_FragColor=vec4(clamp(alt,0.,1.),1.);return;
+  }
   vec4 a=riverSample(raw0,source0,rot0);a.a*=available.x;
   vec4 b=riverSample(raw1,source1,rot1);b.a*=available.y;
   vec4 c=riverSample(raw2,source2,rot2);c.a*=available.z;
@@ -49,17 +70,24 @@ const waterFragment=`
  }`;
 export class PhotoWaterLayer{
  constructor({scene,origin,edge,zmin,zmax,sources,read,waterTile,skyTex}){
-  this.scene=scene;this.origin=origin.clone();this.sources=sources;this.read=read;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.epoch=0;this.waterTile=waterTile;
+  this.scene=scene;this.origin=origin.clone();this.sources=sources;this.read=read;this.loaded=new Map();this.pending=new Map();this.wanted=new Set();this.epoch=0;this.waterTile=waterTile;this.reflectionProbes=[];this.activeReflectionMode=0;
   const vertices=[],indices=[],lo=zmin-700,hi=zmax+700,N=Math.ceil((hi-lo)/5);
   for(let i=0;i<=N;i++){const z=THREE.MathUtils.lerp(lo,hi,i/N),x=edge(THREE.MathUtils.clamp(z,zmin,zmax))-.12;vertices.push(x-origin.x,-5.6-origin.y,z-origin.z,1600-origin.x,-5.6-origin.y,z-origin.z);if(i<N){let k=2*i;indices.push(k,k+2,k+1,k+1,k+2,k+3)}}
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));geo.setIndex(indices);
-  this.uniforms={raw0:{value:waterTile},raw1:{value:waterTile},raw2:{value:waterTile},source0:{value:new THREE.Vector3()},source1:{value:new THREE.Vector3()},source2:{value:new THREE.Vector3()},rot0:{value:new THREE.Matrix3()},rot1:{value:new THREE.Matrix3()},rot2:{value:new THREE.Matrix3()},available:{value:new THREE.Vector3()},tile:{value:waterTile},skyTex:{value:skyTex},origin:{value:origin.clone()},eyeLocal:{value:new THREE.Vector3()},elapsed:{value:0},alternateLighting:{value:0},alternateWaterTint:{value:new THREE.Vector3(1,1,1)}};
+  this.uniforms={raw0:{value:waterTile},raw1:{value:waterTile},raw2:{value:waterTile},source0:{value:new THREE.Vector3()},source1:{value:new THREE.Vector3()},source2:{value:new THREE.Vector3()},rot0:{value:new THREE.Matrix3()},rot1:{value:new THREE.Matrix3()},rot2:{value:new THREE.Matrix3()},available:{value:new THREE.Vector3()},tile:{value:waterTile},skyTex:{value:skyTex},origin:{value:origin.clone()},eyeLocal:{value:new THREE.Vector3()},elapsed:{value:0},alternateLighting:{value:0},alternateWaterTint:{value:new THREE.Vector3(1,1,1)},reflection0:{value:waterTile},reflection1:{value:waterTile},reflectionReady:{value:0},reflectionMix:{value:0}};
   this.mesh=new THREE.Mesh(geo,new THREE.ShaderMaterial({uniforms:this.uniforms,vertexShader:'varying vec3 worldLocal;void main(){worldLocal=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(worldLocal,1.);}',fragmentShader:waterFragment,side:THREE.DoubleSide,depthWrite:true,toneMapped:false}));
   this.mesh.renderOrder=-8;scene.add(this.mesh);
  }
  async update(camera,t){
   this.uniforms.eyeLocal.value.copy(camera.position);this.uniforms.elapsed.value=t;
-  const global=camera.position.clone().add(this.origin),selected=this.sources.slice().sort((a,b)=>Math.abs(a.cameraWorldM[2]-global.z)-Math.abs(b.cameraWorldM[2]-global.z)).slice(0,3);
+  const global=camera.position.clone().add(this.origin);
+  if(this.reflectionProbes.length){
+   let i=0;while(i<this.reflectionProbes.length-2&&this.reflectionProbes[i+1].cameraWorldM[2]<global.z)i++;
+   const a=this.reflectionProbes[i],b=this.reflectionProbes[Math.min(i+1,this.reflectionProbes.length-1)],t=THREE.MathUtils.clamp((global.z-a.cameraWorldM[2])/Math.max(.001,b.cameraWorldM[2]-a.cameraWorldM[2]),0,1);
+   this.uniforms.reflection0.value=a.tex;this.uniforms.reflection1.value=b.tex;this.uniforms.reflectionMix.value=t;this.uniforms.reflectionReady.value=1;
+  }
+  if(this.uniforms.alternateLighting.value>.5)return;
+  const selected=this.sources.slice().sort((a,b)=>Math.abs(a.cameraWorldM[2]-global.z)-Math.abs(b.cameraWorldM[2]-global.z)).slice(0,3);
   const sig=selected.map(v=>v.id).join('|');if(sig===this.signature)return;
   this.signature=sig;const epoch=++this.epoch;this.wanted=new Set(selected.map(v=>v.id));this.uniforms.available.value.set(0,0,0);
   for(const [id,tex] of this.loaded)if(!this.wanted.has(id)){tex.dispose();tex.userData.bitmap?.close();this.loaded.delete(id)}
@@ -74,7 +102,17 @@ export class PhotoWaterLayer{
   const job=(async()=>{const tex=await readTexture(this.read,q.file);if(!this.wanted.has(q.id)){tex.dispose();tex.userData.bitmap?.close();return null}this.loaded.set(q.id,tex);return tex})().finally(()=>this.pending.delete(q.id));
   this.pending.set(q.id,job);return job;
  }
- setLighting(mode,tex,tint){this.uniforms.skyTex.value=tex;this.uniforms.alternateLighting.value=mode==='dusk'?0:1;this.uniforms.alternateWaterTint.value.set(...(tint??[1,1,1]))}
- stats(){return {resident:this.loaded.size,pending:this.pending.size,ids:[...this.loaded.keys()],ready:this.uniforms.available.value.toArray()}}
- dispose(){this.wanted.clear();++this.epoch;this.scene.remove(this.mesh);this.mesh.geometry.dispose();this.mesh.material.dispose();for(const t of this.loaded.values()){t.dispose();t.userData.bitmap?.close()}this.loaded.clear();this.waterTile.dispose();this.waterTile.userData.bitmap?.close()}
+ async setLighting(mode,tex,tint,probes){
+  this.uniforms.skyTex.value=tex;this.uniforms.alternateLighting.value=mode==='dusk'?0:1;this.uniforms.alternateWaterTint.value.set(...(tint??[1,1,1]));
+  this.uniforms.reflectionReady.value=0;const epoch=++this.activeReflectionMode;
+  const current=this.reflectionProbes;this.reflectionProbes=[];for(const p of current){p.tex.dispose();p.tex.userData.bitmap?.close();}
+  if(mode!=='dusk'&&probes?.length){
+   const settled=await Promise.allSettled(probes.map(async p=>({...p,tex:await readTexture(this.read,p.file)})));
+   const loaded=settled.filter(r=>r.status==='fulfilled').map(r=>r.value);
+   if(epoch!==this.activeReflectionMode||loaded.length!==probes.length){for(const p of loaded){p.tex.dispose();p.tex.userData.bitmap?.close()}if(epoch===this.activeReflectionMode)throw Error('Reflection probe load incomplete');return}
+   this.reflectionProbes=loaded.sort((a,b)=>a.cameraWorldM[2]-b.cameraWorldM[2]);
+  }
+ }
+ stats(){return {resident:this.loaded.size,pending:this.pending.size,ids:[...this.loaded.keys()],ready:this.uniforms.available.value.toArray(),reflectionProbes:this.reflectionProbes.length,reflectionReady:this.uniforms.reflectionReady.value}}
+ dispose(){this.activeReflectionMode++;for(const p of this.reflectionProbes){p.tex.dispose();p.tex.userData.bitmap?.close()}this.reflectionProbes=[];this.wanted.clear();++this.epoch;this.scene.remove(this.mesh);this.mesh.geometry.dispose();this.mesh.material.dispose();for(const t of this.loaded.values()){t.dispose();t.userData.bitmap?.close()}this.loaded.clear();this.waterTile.dispose();this.waterTile.userData.bitmap?.close()}
 }

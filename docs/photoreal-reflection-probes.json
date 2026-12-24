@@ -1,0 +1,164 @@
+{
+  "day": {
+    "probes": [
+      {
+        "stationIndex": 0,
+        "cameraWorldM": [
+          6.280105099765819,
+          1.8558991226582944,
+          -201.74618675486425
+        ],
+        "virtualCameraWorldM": [
+          6.280105099765819,
+          -13.055899122658294,
+          -201.74618675486425
+        ],
+        "file": "day-reflection-000.webp",
+        "opaqueCoverage": 0.009899139404296875
+      },
+      {
+        "stationIndex": 36,
+        "cameraWorldM": [
+          1.7649616306503808,
+          1.8425404974498392,
+          -71.83841729901263
+        ],
+        "virtualCameraWorldM": [
+          1.7649616306503808,
+          -13.042540497449838,
+          -71.83841729901263
+        ],
+        "file": "day-reflection-036.webp",
+        "opaqueCoverage": 0.010272979736328125
+      },
+      {
+        "stationIndex": 72,
+        "cameraWorldM": [
+          15.688125964743762,
+          2.0356447175017833,
+          55.40414403067294
+        ],
+        "virtualCameraWorldM": [
+          15.688125964743762,
+          -13.235644717501783,
+          55.40414403067294
+        ],
+        "file": "day-reflection-072.webp",
+        "opaqueCoverage": 0.011007308959960938
+      },
+      {
+        "stationIndex": 107,
+        "cameraWorldM": [
+          39.48451380271497,
+          2.0830116103819254,
+          169.7175344251775
+        ],
+        "virtualCameraWorldM": [
+          39.48451380271497,
+          -13.283011610381925,
+          169.7175344251775
+        ],
+        "file": "day-reflection-107.webp",
+        "opaqueCoverage": 0.011638641357421875
+      },
+      {
+        "stationIndex": 143,
+        "cameraWorldM": [
+          82.14825271976179,
+          1.931500926366999,
+          294.0305485696383
+        ],
+        "virtualCameraWorldM": [
+          82.14825271976179,
+          -13.131500926366998,
+          294.0305485696383
+        ],
+        "file": "day-reflection-143.webp",
+        "opaqueCoverage": 0.013334274291992188
+      }
+    ],
+    "planeY": -5.6,
+    "limits": "Mirrored virtual-camera rendering of learned far field. Alternate-mode field contains locally measured and inferred colors. Reflections are simulated, not direct observed water."
+  },
+  "night": {
+    "probes": [
+      {
+        "stationIndex": 0,
+        "cameraWorldM": [
+          6.280105099765819,
+          1.8558991226582944,
+          -201.74618675486425
+        ],
+        "virtualCameraWorldM": [
+          6.280105099765819,
+          -13.055899122658294,
+          -201.74618675486425
+        ],
+        "file": "night-reflection-000.webp",
+        "opaqueCoverage": 0.009899139404296875
+      },
+      {
+        "stationIndex": 36,
+        "cameraWorldM": [
+          1.7649616306503808,
+          1.8425404974498392,
+          -71.83841729901263
+        ],
+        "virtualCameraWorldM": [
+          1.7649616306503808,
+          -13.042540497449838,
+          -71.83841729901263
+        ],
+        "file": "night-reflection-036.webp",
+        "opaqueCoverage": 0.010272979736328125
+      },
+      {
+        "stationIndex": 72,
+        "cameraWorldM": [
+          15.688125964743762,
+          2.0356447175017833,
+          55.40414403067294
+        ],
+        "virtualCameraWorldM": [
+          15.688125964743762,
+          -13.235644717501783,
+          55.40414403067294
+        ],
+        "file": "night-reflection-072.webp",
+        "opaqueCoverage": 0.011007308959960938
+      },
+      {
+        "stationIndex": 107,
+        "cameraWorldM": [
+          39.48451380271497,
+          2.0830116103819254,
+          169.7175344251775
+        ],
+        "virtualCameraWorldM": [
+          39.48451380271497,
+          -13.283011610381925,
+          169.7175344251775
+        ],
+        "file": "night-reflection-107.webp",
+        "opaqueCoverage": 0.011638641357421875
+      },
+      {
+        "stationIndex": 143,
+        "cameraWorldM": [
+          82.14825271976179,
+          1.931500926366999,
+          294.0305485696383
+        ],
+        "virtualCameraWorldM": [
+          82.14825271976179,
+          -13.131500926366998,
+          294.0305485696383
+        ],
+        "file": "night-reflection-143.webp",
+        "opaqueCoverage": 0.013334274291992188
+      }
+    ],
+    "planeY": -5.6,
+    "limits": "Mirrored virtual-camera rendering of learned far field. Alternate-mode field contains locally measured and inferred colors. Reflections are simulated, not direct observed water."
+  }
+}
