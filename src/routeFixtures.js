@@ -162,9 +162,19 @@ function makeDetailedRail(group,span,frontTex,curbTex,binTex){
   highlight.color.setRGB(...(mode==='night'?[.14,.16,.18]:mode==='day'?[.57,.60,.61]:[.44,.47,.48]));wire.color.setRGB(...(mode==='night'?[.09,.10,.11]:mode==='day'?[.39,.42,.44]:[.32,.36,.37]));if(aaWire)aaWire.color.copy(wire.color);
  }};
 }
-export function createRouteFixtures({scene,origin,stone,seawall,railFront=null,railCurb=null,railBin=null,zmin=routeZ[0],zmax=routeZ[1],enableWall=true}){
+export function createRouteFixtures({scene,origin,stone,seawall,railFront=null,railCurb=null,railBin=null,benchDetail=null,benchTop=null,benchFront=null,zmin=routeZ[0],zmax=routeZ[1],enableWall=true}){
  const group=new THREE.Group();group.position.copy(origin).multiplyScalar(-1);scene.add(group);
  const metal=new THREE.MeshBasicMaterial({color:0x3a3c3c,toneMapped:false}),granite=new THREE.MeshBasicMaterial({map:stone,color:0xdbdbd8,toneMapped:false}),frame=new THREE.MeshBasicMaterial({color:0x514c43,toneMapped:false});
+ const benchGroup=new THREE.Group();group.add(benchGroup);
+ if(benchDetail&&benchTop&&benchFront){
+  const c=benchDetail.corners;
+  if(c?.length!==6||!c.every(p=>p.length===3&&p.every(Number.isFinite)))throw Error('Invalid bench corners');
+  const [a,b,d,e,f,g]=c, bottom=p=>[p[0],groundY(p[0],p[2]),p[2]],h=bottom(a),i=bottom(b);
+  const material=(map,color)=>new THREE.MeshBasicMaterial({map,color,side:THREE.DoubleSide,toneMapped:false});
+  const top=material(benchTop,0xffffff),front=material(benchFront,0xffffff),side=material(null,0x424045);
+  const quad=(corners,m)=>{const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(corners.flat(),3));geo.setAttribute('uv',new THREE.Float32BufferAttribute([0,1,1,1,1,0,0,0],2));geo.setIndex([0,1,2,0,2,3]);geo.computeVertexNormals();benchGroup.add(new THREE.Mesh(geo,m));};
+  quad([a,b,d,e],top);quad([e,d,f,g],front);quad([a,e,g,h],side);quad([d,b,i,f],side);quad([b,a,h,i],side);
+ }
  const beams=[],topBeams=[],posts=[],lampPosts=[],piers=[],caps=[],shades=[],halos=[];const originalMetal=metal.color.clone(),originalGranite=granite.color.clone();
  const spans=detailSpans(zmin,zmax);
  for(let z=zmin;z<zmax;z+=1.4){const zz=Math.min(zmax,z+1.4);let parts=[[z,zz]];
@@ -204,5 +214,5 @@ export function createRouteFixtures({scene,origin,stone,seawall,railFront=null,r
   }
   const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));g.setIndex(I);group.add(new THREE.Mesh(g,new THREE.MeshBasicMaterial({map:seawall,side:THREE.DoubleSide,toneMapped:false,color:0x9e9d99})));
  }
- return {group,setLighting(mode,tint){details.forEach(d=>d.setLighting(mode));metal.color.copy(originalMetal);granite.color.copy(originalGranite);if(mode==='day'){metal.color.setRGB(.16,.17,.17);granite.color.setRGB(.94,.94,.92)}else if(mode==='night'){metal.color.setRGB(.035,.038,.042);granite.color.setRGB(.30,.26,.22)}for(const m of shades)m.uniforms.shadeMode.value=mode==='day'?1:mode==='night'?2:0;haloMat.opacity=mode==='night'?.72:mode==='day'?0:.24;for(const h of halos)h.visible=mode!=='day'},stats:()=>({lamps:measuredLamps.filter(f=>f.z>=zmin-3&&f.z<=zmax+3).length,beamInstances:beams.length+topBeams.length,postInstances:posts.length+lampPosts.length,pierInstances:piers.length,...detailStats}),dispose(){scene.remove(group);const mats=new Set(),geos=new Set();group.traverse(x=>{if(x.geometry)geos.add(x.geometry);if(x.material)mats.add(x.material)});geos.forEach(g=>g.dispose());mats.forEach(m=>m.dispose());haloTex.dispose();for(const t of [stone,seawall,railFront,railCurb,railBin])if(t){t.dispose();t.userData.bitmap?.close()}}};
+ return {group,setLighting(mode,tint){benchGroup.visible=!!benchDetail&&(benchDetail.modes??['dusk']).includes(mode);details.forEach(d=>d.setLighting(mode));metal.color.copy(originalMetal);granite.color.copy(originalGranite);if(mode==='day'){metal.color.setRGB(.16,.17,.17);granite.color.setRGB(.94,.94,.92)}else if(mode==='night'){metal.color.setRGB(.035,.038,.042);granite.color.setRGB(.30,.26,.22)}for(const m of shades)m.uniforms.shadeMode.value=mode==='day'?1:mode==='night'?2:0;haloMat.opacity=mode==='night'?.72:mode==='day'?0:.24;for(const h of halos)h.visible=mode!=='day'},stats:()=>({lamps:measuredLamps.filter(f=>f.z>=zmin-3&&f.z<=zmax+3).length,beamInstances:beams.length+topBeams.length,postInstances:posts.length+lampPosts.length,pierInstances:piers.length,measuredBenches:benchGroup.visible&&benchGroup.children.length?1:0,...detailStats}),dispose(){scene.remove(group);const mats=new Set(),geos=new Set();group.traverse(x=>{if(x.geometry)geos.add(x.geometry);if(x.material)mats.add(x.material)});geos.forEach(g=>g.dispose());mats.forEach(m=>m.dispose());haloTex.dispose();for(const t of [stone,seawall,railFront,railCurb,railBin,benchTop,benchFront])if(t){t.dispose();t.userData.bitmap?.close()}}};
 }

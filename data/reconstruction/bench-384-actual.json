@@ -1,0 +1,19 @@
+{
+  "case": "bench",
+  "views": [
+    {
+      "label": "west-bench-held",
+      "fixedPixels": 175,
+      "baseline": {
+        "fixedMAE": 0.17232492566108704,
+        "wholeMAE": 0.10009590536355972
+      },
+      "candidate": {
+        "fixedMAE": 0.16271895170211792,
+        "wholeMAE": 0.1000109538435936
+      }
+    }
+  ],
+  "allFixedImproved": true,
+  "allWholeImproved": true
+}

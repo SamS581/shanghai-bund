@@ -1,0 +1,31 @@
+{
+  "case": "tile-08",
+  "views": [
+    {
+      "label": "tile-08-held-0",
+      "fixedPixels": 9366,
+      "baseline": {
+        "fixedMAE": 0.0628083273768425,
+        "wholeMAE": 0.10817579180002213
+      },
+      "candidate": {
+        "fixedMAE": 0.049448926001787186,
+        "wholeMAE": 0.1046057641506195
+      }
+    },
+    {
+      "label": "tile-08-held-1",
+      "fixedPixels": 2648,
+      "baseline": {
+        "fixedMAE": 0.0289482269436121,
+        "wholeMAE": 0.08197111636400223
+      },
+      "candidate": {
+        "fixedMAE": 0.019722864031791687,
+        "wholeMAE": 0.08121422678232193
+      }
+    }
+  ],
+  "allFixedImproved": true,
+  "allWholeImproved": true
+}

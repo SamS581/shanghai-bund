@@ -1,0 +1,10 @@
+import json,cv2,numpy as np
+from pathlib import Path
+from PIL import Image,ImageDraw
+from scipy.spatial.transform import Rotation
+cv2.setNumThreads(1);out=Path('bench-second-385');out.mkdir(exist_ok=True);P=np.array(json.load(open('bench-fit-384/report.json'))['candidateCorners']);views=json.load(open('capture/poses.json'))['poses'];cases=[];allmarks=[]
+for target in [210.6357,247.6037]:
+ q=min([v for v in views if v['role']=='holdout'],key=lambda v:abs(v['cameraLocalM'][2]-target));C=np.array(q['cameraLocalM']);fw=P.mean(axis=0)-C;fw/=np.linalg.norm(fw);rt=np.cross(fw,[0,1,0]);rt/=np.linalg.norm(rt);up=np.cross(rt,fw);R=np.stack([rt,-up,fw]);S=1024;fov=55;f=S/2/np.tan(np.radians(fov/2));Y,X=np.mgrid[:S,:S].astype('f4');ray=np.stack([(X+.5-S/2)/f,(Y+.5-S/2)/f,np.ones_like(X)],-1)@R@np.array(q['rotationCameraToWorld']);nn=np.linalg.norm(ray,axis=-1);I=np.asarray(Image.open('full-originals/'+q['id']+'.jpg').convert('RGB'));x=((np.arctan2(ray[...,0],-ray[...,2])%(2*np.pi))*I.shape[1]/(2*np.pi)-.5).astype('f4');y=((.5-np.arcsin(np.clip(ray[...,1]/nn,-1,1))/np.pi)*I.shape[0]-.5).astype('f4');im=Image.fromarray(cv2.remap(I,x,y,cv2.INTER_LINEAR,borderMode=cv2.BORDER_WRAP));label='bench-held-'+str(int(target));im.save(out/(label+'-source.jpg'),quality=95);pc=(P-C)@R.T;pix=pc[:,:2]/pc[:,2,None]*f+S/2-.5;allmarks.append({'label':label,'projected':pix.tolist(),'photoId':q['id']});d=ImageDraw.Draw(im)
+ for j,(x,y) in enumerate(pix):d.ellipse((x-3,y-3,x+3,y+3),outline='#00ff80',width=2);d.text((x+5,y+5),str(j),fill='yellow')
+ d.line([tuple(x) for x in pix[[0,1,2,3,0]]],fill='#00ff80',width=2);d.line([tuple(x) for x in pix[[3,2,4,5,3]]],fill='#00ff80',width=2);im.crop((300,350,750,650)).save(out/(label+'-detail.jpg'),quality=95);cases.append({'label':label,'mode':'dusk','view':{'name':label,'cameraWorldM':C.tolist(),'quatWXYZ':Rotation.from_matrix(R).as_quat()[[3,0,1,2]].tolist()},'fov':fov})
+(out/'cases.json').write_text(json.dumps(cases,indent=2));(out/'projected.json').write_text(json.dumps(allmarks,indent=2))

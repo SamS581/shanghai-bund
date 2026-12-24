@@ -128,7 +128,8 @@ async function loadFolder(files){
   if(doc.fixtures?.enabled){
    const stone=await readTexture(read,doc.fixtures.stoneFile,{repeat:true}),seawall=doc.fixtures.seawallFile?await readTexture(read,doc.fixtures.seawallFile,{repeat:true}):null;
    const railFront=doc.railDetail?await readTexture(read,doc.railDetail.stoneFrontFile):null,railCurb=doc.railDetail?await readTexture(read,doc.railDetail.stoneCurbFile,{repeat:true}):null,railBin=doc.railDetail?.bin?await readTexture(read,doc.railDetail.bin.frontFile):null;
-   fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,railFront,railCurb,railBin,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
+   const benchTop=doc.benchDetail?await readTexture(read,doc.benchDetail.topFile):null,benchFront=doc.benchDetail?await readTexture(read,doc.benchDetail.frontFile):null;
+   fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,railFront,railCurb,railBin,benchDetail:doc.benchDetail,benchTop,benchFront,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
   }
   if(doc.eastFacadeLandmarks)eastFacadeLandmark=await createPearlLandmark({scene,origin,read,meta:doc.eastFacadeLandmarks});await eastFacadeLandmark?.update(camera);
   if(doc.nightFacadeLandmarks)nightFacadeLandmark=await createPearlLandmark({scene,origin,read,meta:doc.nightFacadeLandmarks});await nightFacadeLandmark?.update(camera);
