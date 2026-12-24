@@ -824,3 +824,18 @@ error on mutually evaluable ground pixels is lower than a single nearest
 photo projection. This does not establish independently surveyed height;
 atlas holes remain transparent. The northern dense surface reconstruction
 is still processing.
+
+### Checkpoint 109 — actual four-heading GPU optimization
+The 100,000-primitive shared geographic model completed 1,600 gradient
+steps on the owner-approved RTX 500 Ada in 132.4 s; peak PyTorch allocation
+846 MiB. Final mean training fit MAE 0.06187. Across 12 crops from three
+whole withheld panoramas, mean seed-supported MAE improved 0.1610 (prior
+western model) → 0.1327 (new measured seeds) → 0.0970 (trained shared model)
+and all-static MAE 0.1900 → 0.1828 → 0.1660. All-static alpha coverage
+33.8% → 41.1% → 47.6%. Per-heading all-static coverage: west 79.1%,
+north 41.4%, east 14.1%, south 55.8%. These percentages explicitly include
+static portions outside measured coverage, and the east skyline is still
+very incomplete. The previous west alone improved on held-out all-static
+MAE from 0.1283 to 0.1207. The new model does not include sky, water,
+pavement or moving people. One shared model, not separately blended
+directional images. GPU verified idle after completion.
