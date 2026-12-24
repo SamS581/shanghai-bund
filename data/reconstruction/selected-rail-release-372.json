@@ -1,0 +1,81 @@
+{
+  "version": "0.372",
+  "priorHashes": 1280,
+  "newHashes": 1280,
+  "newAssets": 0,
+  "archiveBytes": 8940352,
+  "archiveSHA256": "09af828878e22905eed79253972343ae2a221c7674933ea2b09ee629dd90ac57",
+  "independentRailQA": {
+    "rows": [
+      {
+        "segment": "A",
+        "pixels": 4304,
+        "baseline": {
+          "fixedMAE": 0.27668988704681396,
+          "wholeMAE": 0.1243109330534935
+        },
+        "candidate": {
+          "fixedMAE": 0.1909596174955368,
+          "wholeMAE": 0.11697129160165787
+        },
+        "accepted": true
+      },
+      {
+        "segment": "B",
+        "pixels": 4032,
+        "baseline": {
+          "fixedMAE": 0.2903471887111664,
+          "wholeMAE": 0.09675828367471695
+        },
+        "candidate": {
+          "fixedMAE": 0.19738757610321045,
+          "wholeMAE": 0.08787518739700317
+        },
+        "accepted": true
+      },
+      {
+        "segment": "C",
+        "pixels": 5483,
+        "baseline": {
+          "fixedMAE": 0.22629447281360626,
+          "wholeMAE": 0.10304880887269974
+        },
+        "candidate": {
+          "fixedMAE": 0.1587015837430954,
+          "wholeMAE": 0.1148778423666954
+        },
+        "accepted": false
+      },
+      {
+        "segment": "F",
+        "pixels": 5759,
+        "baseline": {
+          "fixedMAE": 0.20605838298797607,
+          "wholeMAE": 0.09155858308076859
+        },
+        "candidate": {
+          "fixedMAE": 0.11976321041584015,
+          "wholeMAE": 0.08411330729722977
+        },
+        "accepted": true
+      }
+    ],
+    "chosenSegments": [
+      "A",
+      "B",
+      "F"
+    ],
+    "addedDetailedM": 42.0,
+    "addedSupportedRailM": 30.605865218076516,
+    "rejectedC": "Visible water seam, whole image error worsened.",
+    "newAssets": 0,
+    "limits": "Selection from completed v353 comparisons; full selected manifest must be retested in browser with v354 pavement."
+  },
+  "actualViews": 6,
+  "navigation": {
+    "count": 4958,
+    "minClearance": 0.7199999999999989,
+    "minWidth": 6.013684499906546,
+    "violations": 0
+  }
+}
