@@ -1,0 +1,576 @@
+{
+  "gpu": {
+    "elapsed_s": 540.297,
+    "time_cap": true,
+    "max_temperature_C": 65,
+    "peak_memory_MiB": 1818,
+    "steps": 3000,
+    "points": 500000
+  },
+  "broadSupportCleanup": {
+    "input": 500000,
+    "physicalReject": 111147,
+    "priorOrStereoUnsupported": 124132,
+    "covarianceCapped": 174607,
+    "learnedRetained": 294115,
+    "learnedRemoved": 205885,
+    "boundaryCovarianceShrunk": 16037,
+    "oldRetainedOutsideNewSupport": 102724,
+    "final": 396839,
+    "limits": "Masks and geometric proximity derived from training data only; no holdout images read. Old unobserved field remains estimated. Validate owner color and independent promenade views."
+  },
+  "tightSupportCleanup": {
+    "input": 500000,
+    "physicalReject": 111147,
+    "priorOrStereoUnsupported": 124132,
+    "covarianceCapped": 219794,
+    "learnedRetained": 291577,
+    "learnedRemoved": 208423,
+    "boundaryCovarianceShrunk": 19121,
+    "oldRetainedOutsideNewSupport": 42998,
+    "legacyDepthContradicted": 60306,
+    "legacySkyContradicted": 1909,
+    "tightMasks": true,
+    "final": 334575,
+    "limits": "Masks and geometric proximity derived from training data only; no holdout images read. Old unobserved field remains estimated. Validate owner color and independent promenade views."
+  },
+  "fixedEligibleEvaluation": {
+    "views": [
+      {
+        "kind": "owner",
+        "id": "IMG_4576",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.14979670941829681,
+            "fixedSupportedCompositeMAE": 0.14971867203712463,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.005473867990076542,
+            "staticCompositeMAE": 0.14767195284366608,
+            "skyOpacity": 0.0,
+            "waterOpacity": 0.00012284997501410544,
+            "selectedArchitectureCoverage": 0.9599382506871493
+          },
+          "owner-night3000": {
+            "fixedSupportedColorMAE": 0.08320428431034088,
+            "fixedSupportedCompositeMAE": 0.0832054540514946,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.9964816570281982,
+            "staticCompositeMAE": 0.08196061849594116,
+            "skyOpacity": 0.9706012606620789,
+            "waterOpacity": 0.5401136875152588,
+            "selectedArchitectureCoverage": 1.0
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.09710083901882172,
+            "fixedSupportedCompositeMAE": 0.09695428609848022,
+            "alphaCoverageOnFixed": 0.999604555520405,
+            "meanOpacityOutsidePrior": 0.4557837247848511,
+            "staticCompositeMAE": 0.09754856675863266,
+            "skyOpacity": 0.0,
+            "waterOpacity": 1.4781565369048622e-05,
+            "selectedArchitectureCoverage": 0.9837343273466621
+          }
+        },
+        "fixedPixels": 50576
+      },
+      {
+        "kind": "owner",
+        "id": "IMG_4581",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.14393499493598938,
+            "fixedSupportedCompositeMAE": 0.1438187062740326,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.003933560568839312,
+            "staticCompositeMAE": 0.14034248888492584,
+            "skyOpacity": 0.0,
+            "waterOpacity": 0.0,
+            "selectedArchitectureCoverage": 0.8739863387058784
+          },
+          "owner-night3000": {
+            "fixedSupportedColorMAE": 0.07240656018257141,
+            "fixedSupportedCompositeMAE": 0.07241208851337433,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.9938620924949646,
+            "staticCompositeMAE": 0.0689995214343071,
+            "skyOpacity": 0.9278114438056946,
+            "waterOpacity": 0.690819501876831,
+            "selectedArchitectureCoverage": 1.0
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.10033902525901794,
+            "fixedSupportedCompositeMAE": 0.10020776093006134,
+            "alphaCoverageOnFixed": 0.9994586861539652,
+            "meanOpacityOutsidePrior": 0.37267717719078064,
+            "staticCompositeMAE": 0.09902887791395187,
+            "skyOpacity": 0.0,
+            "waterOpacity": 0.0,
+            "selectedArchitectureCoverage": 0.9271621970232287
+          }
+        },
+        "fixedPixels": 77589
+      },
+      {
+        "kind": "promenade",
+        "id": "1903298120346401",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.16643841564655304,
+            "fixedSupportedCompositeMAE": 0.16634725034236908,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 4.355680357548408e-05
+          },
+          "owner-night3000": {
+            "fixedSupportedColorMAE": 0.17787829041481018,
+            "fixedSupportedCompositeMAE": 0.17787009477615356,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.5754420161247253
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.204400435090065,
+            "fixedSupportedCompositeMAE": 0.20419545471668243,
+            "alphaCoverageOnFixed": 0.9998100574576191,
+            "meanOpacityOutsidePrior": 0.004060187377035618
+          }
+        },
+        "fixedPixels": 21059
+      },
+      {
+        "kind": "promenade",
+        "id": "760936403628655",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.16303177177906036,
+            "fixedSupportedCompositeMAE": 0.16300854086875916,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 4.4439424527809024e-05
+          },
+          "owner-night3000": {
+            "fixedSupportedColorMAE": 0.17679396271705627,
+            "fixedSupportedCompositeMAE": 0.17687824368476868,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.6865679025650024
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.203116774559021,
+            "fixedSupportedCompositeMAE": 0.20298168063163757,
+            "alphaCoverageOnFixed": 0.9990519187358916,
+            "meanOpacityOutsidePrior": 0.0039702169597148895
+          }
+        },
+        "fixedPixels": 22150
+      },
+      {
+        "kind": "promenade",
+        "id": "1176563167197898",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.16308411955833435,
+            "fixedSupportedCompositeMAE": 0.16299663484096527,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 4.5168224460212514e-05
+          },
+          "owner-night3000": {
+            "fixedSupportedColorMAE": 0.17560310661792755,
+            "fixedSupportedCompositeMAE": 0.17570872604846954,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.6919724941253662
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.19561567902565002,
+            "fixedSupportedCompositeMAE": 0.19547809660434723,
+            "alphaCoverageOnFixed": 0.9994578770465141,
+            "meanOpacityOutsidePrior": 0.003982530441135168
+          }
+        },
+        "fixedPixels": 27669
+      },
+      {
+        "kind": "promenade",
+        "id": "736334006150390",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.1572228968143463,
+            "fixedSupportedCompositeMAE": 0.15711145102977753,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 4.818980232812464e-05
+          },
+          "owner-night3000": {
+            "fixedSupportedColorMAE": 0.18189531564712524,
+            "fixedSupportedCompositeMAE": 0.18192970752716064,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.6935058236122131
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.193952277302742,
+            "fixedSupportedCompositeMAE": 0.1937580108642578,
+            "alphaCoverageOnFixed": 0.9994153414405987,
+            "meanOpacityOutsidePrior": 0.004329366143792868
+          }
+        },
+        "fixedPixels": 25656
+      },
+      {
+        "kind": "promenade",
+        "id": "1358733285735838",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.1554025560617447,
+            "fixedSupportedCompositeMAE": 0.15528930723667145,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 5.241509643383324e-05
+          },
+          "owner-night3000": {
+            "fixedSupportedColorMAE": 0.18685977160930634,
+            "fixedSupportedCompositeMAE": 0.186882883310318,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.711461067199707
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.19312402606010437,
+            "fixedSupportedCompositeMAE": 0.19292153418064117,
+            "alphaCoverageOnFixed": 0.9993773996056864,
+            "meanOpacityOutsidePrior": 0.004656840115785599
+          }
+        },
+        "fixedPixels": 28911
+      },
+      {
+        "kind": "promenade",
+        "id": "2292808814496485",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.16002818942070007,
+            "fixedSupportedCompositeMAE": 0.15992595255374908,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 5.2484567277133465e-05
+          },
+          "owner-night3000": {
+            "fixedSupportedColorMAE": 0.1811884045600891,
+            "fixedSupportedCompositeMAE": 0.18123650550842285,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.7133693695068359
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.19589392840862274,
+            "fixedSupportedCompositeMAE": 0.19572503864765167,
+            "alphaCoverageOnFixed": 0.9996251171508903,
+            "meanOpacityOutsidePrior": 0.004675750155001879
+          }
+        },
+        "fixedPixels": 26675
+      },
+      {
+        "kind": "promenade",
+        "id": "675334278790816",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.1545133888721466,
+            "fixedSupportedCompositeMAE": 0.15439943969249725,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 3.8867823604959995e-05
+          },
+          "owner-night3000": {
+            "fixedSupportedColorMAE": 0.1787327080965042,
+            "fixedSupportedCompositeMAE": 0.17878685891628265,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.7126647233963013
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.1899539679288864,
+            "fixedSupportedCompositeMAE": 0.18972502648830414,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.003865491598844528
+          }
+        },
+        "fixedPixels": 26584
+      }
+    ],
+    "aggregate": {
+      "owner": {
+        "far-completed": {
+          "fixedSupportedColorMAE": 0.14624812310403199,
+          "fixedSupportedCompositeMAE": 0.1461469290215389,
+          "alphaCoverageOnFixed": 1.0,
+          "meanOpacityOutsidePrior": 0.004541391007231182,
+          "staticCompositeMAE": 0.1432348149425644,
+          "skyOpacity": 0.0,
+          "waterOpacity": 4.847860442642997e-05,
+          "selectedArchitectureCoverage": 0.9079043654711011
+        },
+        "owner-night3000": {
+          "fixedSupportedColorMAE": 0.0766675182872495,
+          "fixedSupportedCompositeMAE": 0.07667132664746687,
+          "alphaCoverageOnFixed": 1.0,
+          "meanOpacityOutsidePrior": 0.9948958153977292,
+          "staticCompositeMAE": 0.07411418179391545,
+          "skyOpacity": 0.9446970036490878,
+          "waterOpacity": 0.6313485287784744,
+          "selectedArchitectureCoverage": 1.0
+        },
+        "pruned-night": {
+          "fixedSupportedColorMAE": 0.09906118413793057,
+          "fixedSupportedCompositeMAE": 0.09892388668138154,
+          "alphaCoverageOnFixed": 0.9995162485858073,
+          "meanOpacityOutsidePrior": 0.40547237674695985,
+          "staticCompositeMAE": 0.09844472298092473,
+          "skyOpacity": 0.0,
+          "waterOpacity": 5.833046854484478e-06,
+          "selectedArchitectureCoverage": 0.9494864826178759
+        }
+      },
+      "promenade": {
+        "far-completed": {
+          "fixedSupportedColorMAE": 0.15965756035461315,
+          "fixedSupportedCompositeMAE": 0.15956385896741884,
+          "alphaCoverageOnFixed": 1.0,
+          "meanOpacityOutsidePrior": 4.6649062464955565e-05
+        },
+        "owner-night3000": {
+          "fixedSupportedColorMAE": 0.18004257111176508,
+          "fixedSupportedCompositeMAE": 0.18009231702767045,
+          "alphaCoverageOnFixed": 1.0,
+          "meanOpacityOutsidePrior": 0.6872154101872815
+        },
+        "pruned-night": {
+          "fixedSupportedColorMAE": 0.19613803109963437,
+          "fixedSupportedCompositeMAE": 0.19595591186171643,
+          "alphaCoverageOnFixed": 0.999535544811532,
+          "meanOpacityOutsidePrior": 0.004235106169013745
+        }
+      }
+    },
+    "limits": "Fixed baseline-supported pixels for every model. Owner sky/water regions conservatively separated by true photograph row. Promenade outside-prior opacity is only a leakage diagnostic, since prior reconstruction may be incomplete. Same shared world geometry scale and pose."
+  },
+  "tightEvaluation": {
+    "views": [
+      {
+        "kind": "owner",
+        "id": "IMG_4576",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.14979670941829681,
+            "fixedSupportedCompositeMAE": 0.14971867203712463,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.005473867990076542,
+            "staticCompositeMAE": 0.14767195284366608,
+            "skyOpacity": 0.0,
+            "waterOpacity": 0.00012284997501410544,
+            "selectedArchitectureCoverage": 0.9599382506871493
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.09888206422328949,
+            "fixedSupportedCompositeMAE": 0.09795594960451126,
+            "alphaCoverageOnFixed": 0.9947405884213857,
+            "meanOpacityOutsidePrior": 0.3864801526069641,
+            "staticCompositeMAE": 0.09858690947294235,
+            "skyOpacity": 0.0,
+            "waterOpacity": 1.4781565369048622e-05,
+            "selectedArchitectureCoverage": 0.9732294137580482
+          }
+        },
+        "fixedPixels": 50576
+      },
+      {
+        "kind": "owner",
+        "id": "IMG_4581",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.14393499493598938,
+            "fixedSupportedCompositeMAE": 0.1438187062740326,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 0.003933560568839312,
+            "staticCompositeMAE": 0.14034248888492584,
+            "skyOpacity": 0.0,
+            "waterOpacity": 0.0,
+            "selectedArchitectureCoverage": 0.8739863387058784
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.10633766651153564,
+            "fixedSupportedCompositeMAE": 0.10456334054470062,
+            "alphaCoverageOnFixed": 0.9969583317222802,
+            "meanOpacityOutsidePrior": 0.30909463763237,
+            "staticCompositeMAE": 0.103147953748703,
+            "skyOpacity": 0.0,
+            "waterOpacity": 0.0,
+            "selectedArchitectureCoverage": 0.9163498098859315
+          }
+        },
+        "fixedPixels": 77589
+      },
+      {
+        "kind": "promenade",
+        "id": "1903298120346401",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.16643841564655304,
+            "fixedSupportedCompositeMAE": 0.16634725034236908,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 4.355680357548408e-05
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.2117062658071518,
+            "fixedSupportedCompositeMAE": 0.20952990651130676,
+            "alphaCoverageOnFixed": 0.9866090507621444,
+            "meanOpacityOutsidePrior": 0.0031575376633554697
+          }
+        },
+        "fixedPixels": 21059
+      },
+      {
+        "kind": "promenade",
+        "id": "760936403628655",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.16303177177906036,
+            "fixedSupportedCompositeMAE": 0.16300854086875916,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 4.4439424527809024e-05
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.209542915225029,
+            "fixedSupportedCompositeMAE": 0.2076408416032791,
+            "alphaCoverageOnFixed": 0.9865011286681715,
+            "meanOpacityOutsidePrior": 0.0031359868589788675
+          }
+        },
+        "fixedPixels": 22150
+      },
+      {
+        "kind": "promenade",
+        "id": "1176563167197898",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.16308411955833435,
+            "fixedSupportedCompositeMAE": 0.16299663484096527,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 4.5168224460212514e-05
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.20196758210659027,
+            "fixedSupportedCompositeMAE": 0.19990532100200653,
+            "alphaCoverageOnFixed": 0.9841338682279808,
+            "meanOpacityOutsidePrior": 0.003139903536066413
+          }
+        },
+        "fixedPixels": 27669
+      },
+      {
+        "kind": "promenade",
+        "id": "736334006150390",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.1572228968143463,
+            "fixedSupportedCompositeMAE": 0.15711145102977753,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 4.818980232812464e-05
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.201084703207016,
+            "fixedSupportedCompositeMAE": 0.1984235793352127,
+            "alphaCoverageOnFixed": 0.97766604303087,
+            "meanOpacityOutsidePrior": 0.0033853871282190084
+          }
+        },
+        "fixedPixels": 25656
+      },
+      {
+        "kind": "promenade",
+        "id": "1358733285735838",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.1554025560617447,
+            "fixedSupportedCompositeMAE": 0.15528930723667145,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 5.241509643383324e-05
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.19927681982517242,
+            "fixedSupportedCompositeMAE": 0.19709795713424683,
+            "alphaCoverageOnFixed": 0.9803880875791221,
+            "meanOpacityOutsidePrior": 0.003653524909168482
+          }
+        },
+        "fixedPixels": 28911
+      },
+      {
+        "kind": "promenade",
+        "id": "2292808814496485",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.16002818942070007,
+            "fixedSupportedCompositeMAE": 0.15992595255374908,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 5.2484567277133465e-05
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.2028854936361313,
+            "fixedSupportedCompositeMAE": 0.20081903040409088,
+            "alphaCoverageOnFixed": 0.9799437675726336,
+            "meanOpacityOutsidePrior": 0.0036701869685202837
+          }
+        },
+        "fixedPixels": 26675
+      },
+      {
+        "kind": "promenade",
+        "id": "675334278790816",
+        "models": {
+          "far-completed": {
+            "fixedSupportedColorMAE": 0.1545133888721466,
+            "fixedSupportedCompositeMAE": 0.15439943969249725,
+            "alphaCoverageOnFixed": 1.0,
+            "meanOpacityOutsidePrior": 3.8867823604959995e-05
+          },
+          "pruned-night": {
+            "fixedSupportedColorMAE": 0.19844606518745422,
+            "fixedSupportedCompositeMAE": 0.1951170712709427,
+            "alphaCoverageOnFixed": 0.9789723141739393,
+            "meanOpacityOutsidePrior": 0.003076138673350215
+          }
+        },
+        "fixedPixels": 26584
+      }
+    ],
+    "aggregate": {
+      "owner": {
+        "far-completed": {
+          "fixedSupportedColorMAE": 0.14624812310403199,
+          "fixedSupportedCompositeMAE": 0.1461469290215389,
+          "alphaCoverageOnFixed": 1.0,
+          "meanOpacityOutsidePrior": 0.004541391007231182,
+          "staticCompositeMAE": 0.1432348149425644,
+          "skyOpacity": 0.0,
+          "waterOpacity": 4.847860442642997e-05,
+          "selectedArchitectureCoverage": 0.9079043654711011
+        },
+        "pruned-night": {
+          "fixedSupportedColorMAE": 0.10339556421113899,
+          "fixedSupportedCompositeMAE": 0.10195595628073607,
+          "alphaCoverageOnFixed": 0.9960831740334725,
+          "meanOpacityOutsidePrior": 0.3396322243787912,
+          "staticCompositeMAE": 0.10134809126447665,
+          "skyOpacity": 0.0,
+          "waterOpacity": 5.833046854484478e-06,
+          "selectedArchitectureCoverage": 0.9387954295592915
+        }
+      },
+      "promenade": {
+        "far-completed": {
+          "fixedSupportedColorMAE": 0.15965756035461315,
+          "fixedSupportedCompositeMAE": 0.15956385896741884,
+          "alphaCoverageOnFixed": 1.0,
+          "meanOpacityOutsidePrior": 4.6649062464955565e-05
+        },
+        "pruned-night": {
+          "fixedSupportedColorMAE": 0.20310525156855075,
+          "fixedSupportedCompositeMAE": 0.20075549242527896,
+          "alphaCoverageOnFixed": 0.9817911182737935,
+          "meanOpacityOutsidePrior": 0.0033295032243631025
+        }
+      }
+    },
+    "limits": "Fixed baseline-supported pixels for every model. Owner sky/water regions conservatively separated by true photograph row. Promenade outside-prior opacity is only a leakage diagnostic, since prior reconstruction may be incomplete. Same shared world geometry scale and pose."
+  },
+  "limits": "Owner-color holdouts improve after geometry cleanup, but independent 2026 promenade color differs substantially (different lighting and viewpoints): owner field remains a candidate. The raw field produced severe sky/water artifacts, removed by physical and training-only support tests."
+}
