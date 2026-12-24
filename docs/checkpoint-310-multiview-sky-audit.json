@@ -1,0 +1,22 @@
+{
+  "checkpoint": 310,
+  "total": 359748,
+  "removed": 1916,
+  "remaining": 357832,
+  "trainPanoramas": 36,
+  "geographicGroups": 7,
+  "models": {
+    "baseline": {
+      "publicFixedColorMAE": 0.06881424318999052,
+      "publicAllStatic": 0.06925784423947334,
+      "upperSkyOpacity": 0.0009435466781724244
+    },
+    "carved": {
+      "publicFixedColorMAE": 0.06887238658964634,
+      "publicAllStatic": 0.06927919574081898,
+      "upperSkyOpacity": 0.0008444560135103529
+    }
+  },
+  "decision": "No practical quality gain, retain uncarved candidate pending actual integration. Strict multi-view sky voting available as geometry diagnostic.",
+  "limits": "No image or private camera metadata in report."
+}
