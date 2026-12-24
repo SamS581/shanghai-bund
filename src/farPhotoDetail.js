@@ -27,7 +27,9 @@ const fragment=`
   return vec4(c.rgb,valid);
  }
  float agree(vec4 a,vec4 b){vec3 d=abs(a.rgb-b.rgb);return min(a.a,b.a)*(1.-smoothstep(.05,.18,max(d.r,max(d.g,d.b))));}
- void main(){
+ uniform vec4 pearlClip; uniform vec2 pearlRadius; uniform float pearlClipEnabled;
+void main(){
+ if(pearlClipEnabled>.5 && worldLocal.y>=pearlClip.z && distance(worldLocal.xz,pearlClip.xy)<(worldLocal.y>=pearlClip.w?pearlRadius.y:pearlRadius.x))discard;
   vec4 a=source(color0,depth0,rot0,tr0,k0,src0),b=source(color1,depth1,rot1,tr1,k1,src1),c=source(color2,depth2,rot2,tr2,k2,src2),d=source(color3,depth3,rot3,tr3,k3,src3);
   float ab=agree(a,b),ac=agree(a,c),ad=agree(a,d),bc=agree(b,c),bd=agree(b,d),cd=agree(c,d);
   float den=2.*(ab+ac+ad+bc+bd+cd);
@@ -54,7 +56,7 @@ function destroy(o){if(!o)return;o.geo.dispose();o.photo.dispose();o.depth.dispo
 export class FarPhotoDetail{
  constructor({scene,meta,origin,read}){
   this.scene=scene;this.meta=meta;this.origin=origin.clone();this.read=read;this.cache=new Map;this.pending=new Map;this.epoch=0;
-  const uniforms={eyeLocal:{value:new THREE.Vector3()},singleViewMaxDistance:{value:this.meta.singleViewDistanceM??0}};
+  const uniforms={pearlClip:{value:new THREE.Vector4()},pearlRadius:{value:new THREE.Vector2()},pearlClipEnabled:{value:0},eyeLocal:{value:new THREE.Vector3()},singleViewMaxDistance:{value:this.meta.singleViewDistanceM??0}};
   for(let i=0;i<4;i++){uniforms['color'+i]={value:null};uniforms['depth'+i]={value:null};uniforms['rot'+i]={value:new THREE.Matrix3()};uniforms['tr'+i]={value:new THREE.Vector3()};uniforms['src'+i]={value:new THREE.Vector3()};uniforms['k'+i]={value:new THREE.Vector4()}}
   this.uniforms=uniforms;
   this.material=new THREE.ShaderMaterial({uniforms,vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,transparent:true,depthTest:true,depthWrite:false,toneMapped:false,stencilWrite:true,stencilRef:1,stencilFunc:THREE.NotEqualStencilFunc,stencilFail:THREE.KeepStencilOp,stencilZFail:THREE.KeepStencilOp,stencilZPass:THREE.ReplaceStencilOp});
@@ -94,6 +96,7 @@ export class FarPhotoDetail{
    const wanted=new Set(selected.map(q=>q.id));for(const [id,o] of this.cache)if(!wanted.has(id)){destroy(o);this.cache.delete(id)}this.active=selected.map(v=>v.id);
   }catch(e){if(epoch===this.epoch)this.signature=null;throw e}
  }
+ setPearlClip(meta,enabled){const u=this.uniforms;u.pearlClipEnabled.value=meta&&enabled?1:0;if(meta){u.pearlClip.value.set(meta.axisXZ[0]-this.origin.x,meta.axisXZ[1]-this.origin.z,meta.lowY-this.origin.y,meta.highY-this.origin.y);u.pearlRadius.value.set(meta.lowRadius,meta.highRadius)}}
  stats(){return {resident:this.cache.size,pending:this.pending.size,active:this.active??[],ready:this.mesh.visible,triangles:this.meshes.filter(m=>m.visible).reduce((n,m)=>n+m.geometry.index.count/3,0),multiSource:this.multiSource}}
  setMultiSource(v){this.multiSource=!!v;for(let i=1;i<this.meshes.length;i++)this.meshes[i].visible=this.mesh.visible&&this.multiSource;}
  dispose(){this.disposed=true;this.epoch++;for(const m of this.meshes)this.scene.remove(m);this.placeholder?.dispose();for(const o of this.cache.values())destroy(o);this.cache.clear();this.material.dispose();}

@@ -16,7 +16,7 @@ export class SplatTileStream {
  choose(z){
   const distance=t=>z<t.coreZ[0]?t.coreZ[0]-z:z>t.coreZ[1]?z-t.coreZ[1]:0;
   const near=this.meta.tiles.filter(t=>t.kind==='near').sort((a,b)=>distance(a)-distance(b)).slice(0,this.maxNear).map(t=>this.historicOverride&&this.mode==='dusk'&&(t.historicDuskFile||t.historicDuskMask)?{...t,id:t.id+'-historic',file:t.historicDuskMask?t.file:t.historicDuskFile,keepMask:t.historicDuskMask??null,keepPoints:t.historicDuskPoints}:t.baseKeepMask?{...t,keepMask:t.baseKeepMask,keepPoints:t.baseKeptPoints}:t);
-  const shared=this.meta.tiles.filter(t=>t.kind==='shared'&&(!t.lightingModes||t.lightingModes.includes(this.mode))).map(t=>this.farFile&&t.id==='shared-far'?{...t,id:'shared-far-'+this.mode,file:this.farFile}:t);return [...shared,...near];
+  const shared=this.meta.tiles.filter(t=>t.kind==='shared'&&(!t.lightingModes||t.lightingModes.includes(this.mode))).map(t=>this.farFile&&t.id==='shared-far'?{...t,id:'shared-far-'+this.mode,file:this.farFile}:this.mode==='dusk'&&t.id==='shared-far'&&t.pearlDuskKeepMask?{...t,id:'shared-far-pearl-dusk',keepMask:t.pearlDuskKeepMask,keepPoints:t.pearlDuskKeptPoints}:t);return [...shared,...near];
  }
  async update(z){
   const selected=this.choose(z);const signature=selected.map(t=>t.id).sort().join('|');

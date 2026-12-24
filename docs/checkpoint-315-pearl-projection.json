@@ -1,0 +1,30 @@
+{
+  "sources": 16,
+  "supportedPixels": 86551,
+  "holdouts": [
+    {
+      "holdoutOrdinal": 3,
+      "fixedInteriorPixels": 6279,
+      "staticMAE": 0.07816832512617111,
+      "projectedMAE": 0.05197823420166969,
+      "photoSupportFraction": 0.8455562870309414
+    },
+    {
+      "holdoutOrdinal": 12,
+      "fixedInteriorPixels": 5822,
+      "staticMAE": 0.11814597249031067,
+      "projectedMAE": 0.06166844442486763,
+      "photoSupportFraction": 0.8355913068021451
+    },
+    {
+      "holdoutOrdinal": 23,
+      "fixedInteriorPixels": 5596,
+      "staticMAE": 0.07161355018615723,
+      "projectedMAE": 0.05292311683297157,
+      "photoSupportFraction": 0.8423543330375628
+    }
+  ],
+  "meanBaseline": 0.08930928260087967,
+  "meanProjected": 0.05552326515316963,
+  "limits": "Predicted depths from explicitly modeled calibrated tower geometry, not measured depth. Real color projection depth-tested on same shape; unobserved pixels use baked consensus fallback. Training images only."
+}

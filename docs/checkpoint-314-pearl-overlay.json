@@ -1,0 +1,22 @@
+{
+  "oldFarPoints": 273128,
+  "removedFarPoints": 10426,
+  "remainingFarPoints": 262702,
+  "removedBelow150m": 2855,
+  "unchangedOtherModes": true,
+  "clip": {
+    "file": "pearl-dusk-313.bin",
+    "mode": "dusk",
+    "default": true,
+    "axisXZ": [
+      883.4889083593732,
+      -251.6992518569958
+    ],
+    "lowY": 70.0,
+    "highY": 150.0,
+    "lowRadius": 35.0,
+    "highRadius": 100.0,
+    "description": "Photo-triangulated Oriental Pearl axis and heights, explicit bounded approximate lattice geometry, real 24-training-panorama consensus color on visible surface; inferred reverse color. Dusk experiment only."
+  },
+  "limits": "Experimental clipping region; independently verify no neighboring architecture is removed before selection."
+}
