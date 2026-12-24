@@ -1,0 +1,44 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; original privacy-blurred 7680x3840 images",
+  "worldOriginM": [
+    37.07324985619195,
+    2.097116469833635,
+    159.7214837389661
+  ],
+  "size": 1536,
+  "fovDegrees": 88,
+  "trainingPanoramas": 20,
+  "holdoutPanoramas": 3,
+  "trainingViews": 200,
+  "holdoutViews": 30,
+  "seedPoints": 594439,
+  "limits": "Parallel export only; train-only stereo seeds; no stored holdout depth. Identical source-role and projection conventions to serial exporter.",
+  "trainPhotoIds": [
+    "1034003386420120",
+    "1051705991294527",
+    "1106131022465158",
+    "1188034557068140",
+    "1190017796724695",
+    "1254490007172693",
+    "1461265535597076",
+    "1556278626649219",
+    "1640731777796904",
+    "1691614472316161",
+    "1699031121675121",
+    "1786186195808804",
+    "1878949563102826",
+    "2227294904884813",
+    "2388413401970487",
+    "2434770060688856",
+    "2435472960555549",
+    "29244832708542812",
+    "4701485083441224",
+    "4769243223308942"
+  ],
+  "heldoutPhotoIds": [
+    "1879692499832887",
+    "2397950514358001",
+    "995777266525506"
+  ],
+  "seedDataset": "See distinct verified private archives; code reconstructs calibration from frozen capture and original panoramas."
+}

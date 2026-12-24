@@ -1,0 +1,49 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; original privacy-blurred 7680x3840 images",
+  "worldOriginM": [
+    58.79286488137843,
+    2.0385003113340723,
+    226.02270036709996
+  ],
+  "size": 1536,
+  "fovDegrees": 88,
+  "trainingPanoramas": 11,
+  "holdoutPanoramas": 2,
+  "trainingViews": 106,
+  "holdoutViews": 20,
+  "seedPoints": 200432,
+  "limits": "Separate near-static field using existing semantic labels 2\u20139; east-facing building pixels excluded as far skyline heuristic. Ground-pavement and sky/water are separate representations. Seed centers within 0.18m of fitted plane excluded. No heldout RGB in training package.",
+  "sourceSeedPoints": 252026,
+  "semanticForegroundRefinement": {
+    "eastRayThreshold": 0.25,
+    "maximumCorroboratedDepthM": 35,
+    "minimumDepthM": 1,
+    "supportDilationPixels": 7,
+    "priorTrainEligiblePixels": 33018670,
+    "refinedTrainEligiblePixels": 24518365,
+    "zeroMaskCrops": [
+      "992829860212910_60_0.jpg"
+    ],
+    "holdoutMasks": "Independent semantic masks unchanged; no withheld depth used."
+  },
+  "trainPhotoIds": [
+    "1098493619868742",
+    "1122956364069058",
+    "1124914360587475",
+    "1140670538808441",
+    "1159697976767790",
+    "1180507424337624",
+    "1395148252532445",
+    "1731231188340769",
+    "2232857470970513",
+    "29351604007836193",
+    "992829860212910"
+  ],
+  "heldoutPhotoIds": [
+    "1130031850037058",
+    "29988865140803532"
+  ],
+  "seedDataset": "See distinct verified private archives; code reconstructs calibration from frozen capture and original panoramas.",
+  "trainingArchiveSha256": "ec90c392442d36ced8ef5e543786bccf0c29f70506d65ab384f37217a90619cf",
+  "holdoutArchiveSha256": "b6103639af6d80460bcca0d1c4fcb094ce2593854a69d03d4228e9ccde5da5c3"
+}
