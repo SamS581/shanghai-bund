@@ -151,7 +151,7 @@ function clampToPath(p){
 async function setSceneLighting(mode){
  if(!sceneLoadComplete||!sceneMeta?.lightingVariants||!sceneRead||!['dusk','day','night'].includes(mode))return;
  if(mode===lightingMode)return;
- const v=sceneMeta.lightingVariants[mode];const skyFile=v?.skyFile??sceneMeta.environment.skyFile;
+ const v=sceneMeta.lightingVariants[mode];displayRGB=!!v?.displayRGB;const skyFile=v?.skyFile??sceneMeta.environment.skyFile;
  el('lightingMode').disabled=true;
  try{
   const tex=await readTexture(sceneRead,skyFile),old=skyLayer;skyLayer=createSky(scene,tex);skyLayer.update(camera);await waterLayer?.setLighting(mode,tex,v?.waterTint,v?.reflectionProbes,v?.reflectionFit);await waterLayer?.update(camera,0);old?.dispose();
@@ -159,9 +159,9 @@ async function setSceneLighting(mode){
   const detailMeta=mode==='dusk'?sceneMeta.farPhotoDetail:v?.farPhotoDetail;
   detailLayer?.dispose();detailLayer=null;
   if(detailMeta){detailLayer=new FarPhotoDetail({scene:detailScene,meta:detailMeta,origin,read:sceneRead});await detailLayer.update(camera);}
-  detailEnabled=!!detailMeta&&el('farDetail').checked;el('farDetail').disabled=!detailMeta;
+  if(v?.defaultPhotoDetail!==undefined)el('farDetail').checked=!!v.defaultPhotoDetail;detailEnabled=!!detailMeta&&el('farDetail').checked;el('farDetail').disabled=!detailMeta;
   await stream?.setLighting(mode,v?.farFile,v?.nearTint,camera.position.z+origin.z);
-  lightingMode=mode;el('lightingMode').value=mode;status.textContent=mode==='dusk'?'Actual dusk capture (provisional geometry)':mode==='day'?'Approximate daylight appearance — local colors sampled, other surfaces estimated':'Approximate nighttime appearance — local colors sampled, other surfaces estimated';
+  lightingMode=mode;el('lightingMode').value=mode;status.textContent=mode==='dusk'?'Actual dusk capture (provisional geometry)':mode==='day'?'Daylight study: photographic skyline, inferred sky and geometry':'Night study: photographic skyline, fitted lamp and river lighting';
  }finally{el('lightingMode').disabled=false;}
 }
 el('lightingMode').onchange=()=>setSceneLighting(el('lightingMode').value).catch(e=>{status.textContent='Lighting switch failed: '+e.message;console.error(e)});

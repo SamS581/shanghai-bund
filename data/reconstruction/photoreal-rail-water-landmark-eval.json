@@ -1,0 +1,272 @@
+{
+  "railCleanup": [
+    {
+      "tile": "near-00",
+      "pointsBefore": 269736,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 225,
+      "covarianceShrunk": 14,
+      "pointsAfter": 269511,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-01",
+      "pointsBefore": 153281,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 58,
+      "covarianceShrunk": 4,
+      "pointsAfter": 153223,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-02",
+      "pointsBefore": 23886,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 74,
+      "covarianceShrunk": 44,
+      "pointsAfter": 23812,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-03",
+      "pointsBefore": 107257,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 178,
+      "covarianceShrunk": 87,
+      "pointsAfter": 107079,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-04",
+      "pointsBefore": 75347,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 54,
+      "covarianceShrunk": 10,
+      "pointsAfter": 75293,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-05",
+      "pointsBefore": 62320,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 56,
+      "covarianceShrunk": 10,
+      "pointsAfter": 62264,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-06",
+      "pointsBefore": 38170,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 133,
+      "covarianceShrunk": 0,
+      "pointsAfter": 38037,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-07",
+      "pointsBefore": 65511,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 44,
+      "covarianceShrunk": 1,
+      "pointsAfter": 65467,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-08",
+      "pointsBefore": 102692,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 252,
+      "covarianceShrunk": 76,
+      "pointsAfter": 102440,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-09",
+      "pointsBefore": 61321,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 60,
+      "covarianceShrunk": 1,
+      "pointsAfter": 61261,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-10",
+      "pointsBefore": 117654,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 874,
+      "covarianceShrunk": 14,
+      "pointsAfter": 116780,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-11",
+      "pointsBefore": 92000,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 6278,
+      "covarianceShrunk": 359,
+      "pointsAfter": 85722,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    },
+    {
+      "tile": "near-12",
+      "pointsBefore": 232307,
+      "removedNearRail": 0,
+      "removedOverObservedPaving": 269,
+      "covarianceShrunk": 11,
+      "pointsAfter": 232038,
+      "limits": "Clear documented walking/rail strip of learned ghost fragments. Excludes some visible transient objects, not semantic ground truth."
+    }
+  ],
+  "dayWaterFit": {
+    "trainingPhotos": 4,
+    "heldoutPhotos": 1,
+    "baselineTrainMAE": 0.06976432412853843,
+    "fittedTrainMAE": 0.06851319831907601,
+    "sigmaPixelX": 2.5,
+    "sigmaPixelY": 7.0,
+    "side": 640,
+    "ambientRGB": [
+      0.40993192985937943,
+      0.45248454272795696,
+      0.4732520000396046
+    ],
+    "incidenceRGB": [
+      -0.25414525179989184,
+      -0.3497447213388731,
+      -0.5770314137565705
+    ],
+    "reflectionColorMatrix": [
+      [
+        0.6043678397052438,
+        0.21004540466804705,
+        0.14877474957020287
+      ],
+      [
+        -0.34999999999999987,
+        2.3790693705166285e-19,
+        -0.3499999999999999
+      ],
+      [
+        -0.3499999999999999,
+        -0.3499999999999999,
+        1.0097419586828951e-28
+      ]
+    ],
+    "flatAmbientRGB": [
+      0.35986064721314426,
+      0.39017632911479405,
+      0.38912185649957626
+    ],
+    "flatIncidenceRGB": [
+      -0.05718437443797635,
+      -0.09704794783226935,
+      -0.22801099447936207
+    ],
+    "views": [
+      {
+        "id": "2",
+        "waterPixels": 6163,
+        "baselineMAE": 0.027665882265334413,
+        "mirrorMAE": 0.03181527868165803
+      }
+    ],
+    "aggregate": {
+      "baselineMAE": 0.027665882265334413,
+      "mirrorMAE": 0.03181527868165803
+    },
+    "limits": "Fitted from blurry low-frequency actual moving-water colors and physically mirrored learned skyline. Approximate water height, dynamic ripples not captured or reproduced, test on a single held-out photo from the same owner daylight walk."
+  },
+  "landmarkProxy": {
+    "views": [
+      {
+        "sourceOrdinal": 0,
+        "projectedProxyPixels": 32299
+      },
+      {
+        "sourceOrdinal": 1,
+        "projectedProxyPixels": 32699
+      },
+      {
+        "sourceOrdinal": 2,
+        "projectedProxyPixels": 39155
+      },
+      {
+        "sourceOrdinal": 3,
+        "projectedProxyPixels": 40026
+      }
+    ],
+    "limits": "Four previously mapped landmark parametric shapes, not measured 3D. Red outlines are projected poses; alignment with photo remains approximate."
+  },
+  "landmarkDepthEvaluation": {
+    "fixedPixels": 60236,
+    "eligiblePixels": 74276,
+    "coveredByPhotoMesh": 13890,
+    "twoViewPixels": 13890,
+    "baselineFixedMAE": 0.10734083503484726,
+    "meshFixedMAE": 0.10408928245306015,
+    "baselineAllStaticMAE": 0.11249834299087524,
+    "meshAllStaticMAE": 0.10978345572948456,
+    "baselineChangedMAE": 0.08084356039762497,
+    "meshChangedMAE": 0.066325843334198,
+    "sourceVotes": [
+      {
+        "sourceOrdinal": 2,
+        "two": 8650,
+        "single": 0
+      },
+      {
+        "sourceOrdinal": 3,
+        "two": 2393,
+        "single": 0
+      },
+      {
+        "sourceOrdinal": 1,
+        "two": 2168,
+        "single": 0
+      },
+      {
+        "sourceOrdinal": 0,
+        "two": 1065,
+        "single": 0
+      }
+    ],
+    "limits": "Direct geometry raster, same independent color holdout and prior calibrated pose. Inferred depth remains; static mask manually traced. Single source bounded to 95 m, multi-view support elsewhere."
+  },
+  "unconstrainedDepthEvaluation": {
+    "fixedPixels": 60236,
+    "eligiblePixels": 74276,
+    "coveredByPhotoMesh": 14300,
+    "twoViewPixels": 14300,
+    "baselineFixedMAE": 0.10734083503484726,
+    "meshFixedMAE": 0.10365962982177734,
+    "baselineAllStaticMAE": 0.11249834299087524,
+    "meshAllStaticMAE": 0.10940428078174591,
+    "baselineChangedMAE": 0.08512147516012192,
+    "meshChangedMAE": 0.06905049830675125,
+    "sourceVotes": [
+      {
+        "sourceOrdinal": 2,
+        "two": 8411,
+        "single": 0
+      },
+      {
+        "sourceOrdinal": 3,
+        "two": 2948,
+        "single": 0
+      },
+      {
+        "sourceOrdinal": 1,
+        "two": 2269,
+        "single": 0
+      },
+      {
+        "sourceOrdinal": 0,
+        "two": 1097,
+        "single": 0
+      }
+    ],
+    "limits": "Direct geometry raster, same independent color holdout and prior calibrated pose. Inferred depth remains; static mask manually traced. Single source bounded to 95 m, multi-view support elsewhere."
+  },
+  "decision": "Retain unconstrained photo mesh for now: mapped towers align approximately but landmark constraint marginally worsens heldout all-static error. Adopt measured flat day water fit instead of less accurate mirror fit. Rail clearance and glass fixture candidate requires actual translated validation."
+}
