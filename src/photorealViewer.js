@@ -127,7 +127,7 @@ async function loadFolder(files){
    fixturesLayer=createRouteFixtures({scene,origin,stone,seawall,zmin:Math.max(routeZ[0],path[0].z+origin.z-12),zmax:Math.min(routeZ[1],path.at(-1).z+origin.z+12)});
   }
   if(doc.foliageBacking){foliageBacking=await createFoliageBacking({scene,origin,read,meta:doc.foliageBacking});foliageBacking.setMode('dusk')}
-  if(doc.routeContext){routeContext=createRouteContext({scene,origin,stone:await readTexture(read,doc.coherentPavement.stoneFile,{repeat:true}),wall:await readTexture(read,doc.fixtures.seawallFile,{repeat:true}),atlas:await Promise.all((doc.routeContext.atlas??[]).map(async q=>({...q,texture:await readTexture(read,q.file)})))});routeContext.setMode('dusk')}
+  if(doc.routeContext){routeContext=createRouteContext({scene,origin,stone:await readTexture(read,doc.coherentPavement.stoneFile,{repeat:true}),wall:await readTexture(read,doc.fixtures.seawallFile,{repeat:true}),walkwayFill:doc.routeContext.fillWalkway===true?doc.westBorder:null,atlas:await Promise.all((doc.routeContext.atlas??[]).map(async q=>({...q,texture:await readTexture(read,q.file)})))});routeContext.setMode('dusk')}
   if(doc.crowd){try{crowdLayer=await createRouteCrowd({scene,renderer,origin,read,meta:doc.crowd});el('crowd').disabled=false;el('crowd').checked=!!doc.crowd.default;crowdLayer.update(camera,0)}catch(e){console.error('Crowd assets: '+e.message);el('crowd').disabled=true}}
   skyLayer?.update(camera);sceneLoadComplete=true;el('lightingMode').disabled=!doc.lightingVariants;status.textContent=doc.label??'Captured dusk scene loaded';
  }
