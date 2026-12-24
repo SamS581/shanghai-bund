@@ -783,3 +783,18 @@ Gaussian renderer, toggled 36k/58k models, entered eye-height inspection,
 and returned to the coherent pilot at 896 × 560, with no network requests
 or JS errors. The mapped 490 m scene also loaded and connected terrain
 was verified. The release ZIP contains the same fixed offline HTML.
+
+### Checkpoint 106 — whole-panorama split and shared 360-degree seeds
+The 35 m pilot now prepares four heading crops (west, north, east, south)
+from each of ten original training panoramas. Three original panoramas are
+still held out in their entirety (12 evaluation crops). 218,401 accepted
+static stereo samples produce 118,610 filtered voxels, with 42,000 novel
+measured seeds selected for a single shared model. These extend the
+prior 58,000 trained western splats: 5,282 near railing/fixture seeds,
+681 conservatively stereo-supported distant eastern skyline seeds, and
+36,037 western/longitudinal seeds. The dense construction preserves
+whole-image holdout and admits no unobserved sky, moving crowds, or water.
+The actual eastern skyline coverage remains sparse; a continuous
+photographic background and physical water/ground are distinct from the
+learned 3D reconstruction. Training is the next step; no optimized result
+has yet been claimed.
