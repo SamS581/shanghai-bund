@@ -391,3 +391,21 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
  for o in bpy.data.objects:
   if o.type=='LIGHT' and o.name.startswith('819 physical stair warm pool'):
    o.data.energy=0. if mode=='day' else float(o.data.get(mode,8.))
+
+# 821: physically grounded lower-road traffic extension, inferred light pools.
+prior_mode_821=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_821(mode,enable_near,enable_day_ground)
+ for la in bpy.data.lights:
+  if la.name.startswith('821 inferred street pool'):la.energy=float(la.get(mode,0.))
+
+# 826: photo-located north plaza lamps, estimated light output.
+prior_mode_826=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_826(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('826 '):
+   q=ma.node_tree.nodes.get('826 mode lamp emission')
+   if q:q.outputs[0].default_value={'day':0.,'dusk':5.,'night':8.}[mode]
+ for la in bpy.data.lights:
+  if la.name.startswith('826 terrace measured-head inferred-power'):la.energy=float(la.get(mode,0.))
