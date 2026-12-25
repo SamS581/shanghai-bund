@@ -1,0 +1,20 @@
+{
+  "completedPairs": 2,
+  "results": [
+    {
+      "case": "day-held-00",
+      "fixedMaskPixels": 3734,
+      "baselineRGBMAE": 0.2746431529521942,
+      "candidateRGBMAE": 0.24518239498138428,
+      "relativeReduction": 0.1072692242793252
+    },
+    {
+      "case": "day-held-03",
+      "fixedMaskPixels": 4120,
+      "baselineRGBMAE": 0.29147693514823914,
+      "candidateRGBMAE": 0.2734120190143585,
+      "relativeReduction": 0.06197717196625926
+    }
+  ],
+  "limits": "Actual physical render pairs; fixed independent masks. Partial run if less than planned count."
+}
