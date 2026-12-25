@@ -1,0 +1,51 @@
+{
+  "trainPhotos": 3,
+  "medianHeightM": 0.7065245640328307,
+  "medianTopMinusBottomXM": -0.36714948653287394,
+  "medianEstimatedWidthM": 0.08403933479170511,
+  "limits": "Two manually tracked repeated posts in one local bend. Profile orientation evidence, not full-route individual survey; widths from projected pixel strips and approximate lateral tangent. Need independent views.",
+  "postMeasurements": [
+    {
+      "id": "first-post-right-of-curve",
+      "topErrorPx": [
+        3.706511442538112,
+        5.501346581453858,
+        3.4029876233754077
+      ],
+      "bottomErrorPx": [
+        1.9575755808447213,
+        1.6150759957557492,
+        1.578926448257958
+      ],
+      "heightM": 0.7145971060346896,
+      "topMinusBottomX": -0.375810180532838,
+      "topMinusBottomZ": 0.12834290880263666,
+      "estimatedWidthM": [
+        0.07888840670331901,
+        0.08375237941187959,
+        0.08432629017153064
+      ]
+    },
+    {
+      "id": "first-post-left-of-curve",
+      "topErrorPx": [
+        0.988801636413803,
+        1.9478474923911366,
+        1.5832968942176922
+      ],
+      "bottomErrorPx": [
+        1.6161271024639237,
+        3.842015370038058,
+        4.046471230669118
+      ],
+      "heightM": 0.6984520220309718,
+      "topMinusBottomX": -0.3584887925329099,
+      "topMinusBottomZ": -0.07771947630325826,
+      "estimatedWidthM": [
+        0.0799323521372452,
+        0.08509459496979455,
+        0.0937819372946409
+      ]
+    }
+  ]
+}
