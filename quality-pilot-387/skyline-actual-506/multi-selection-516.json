@@ -1,0 +1,31 @@
+{
+  "trial": "static three-anchor continuous mesh with source fixed cutout",
+  "actualWholePhotoHoldouts": [
+    {
+      "case": "-40.70-holdout",
+      "maskPixels": 56671,
+      "base": {
+        "buildingMAE": 0.10696916282176971,
+        "bandMAE": 0.1051424965262413
+      },
+      "multi": {
+        "buildingMAE": 0.0906890481710434,
+        "bandMAE": 0.08985579758882523
+      }
+    },
+    {
+      "case": "229.18-holdout",
+      "maskPixels": 68993,
+      "base": {
+        "buildingMAE": 0.0511937141418457,
+        "bandMAE": 0.052059952169656754
+      },
+      "multi": {
+        "buildingMAE": 0.05871094390749931,
+        "bandMAE": 0.059626489877700806
+      }
+    }
+  ],
+  "selection": "rejected; severe horizontal stretching in southern view, worse error in northern view; retain solid scene",
+  "limits": "Fixed mask RGB scores do not measure structural coherence."
+}

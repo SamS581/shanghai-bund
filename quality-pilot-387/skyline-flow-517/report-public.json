@@ -1,0 +1,132 @@
+{
+  "trainingOnly": true,
+  "anchors": [
+    {
+      "referencePairs": [
+        {
+          "baselineM": 102.36183079462586,
+          "accepted": 15971,
+          "medianFB": 0.16572140157222748,
+          "medianEpipolar": 0.4565250277519226
+        },
+        {
+          "baselineM": 129.48761222057948,
+          "accepted": 16313,
+          "medianFB": 0.2329641431570053,
+          "medianEpipolar": 0.17755131423473358
+        },
+        {
+          "baselineM": 52.57157910470366,
+          "accepted": 18164,
+          "medianFB": 0.19367125630378723,
+          "medianEpipolar": 0.48803114891052246
+        },
+        {
+          "baselineM": 51.03440677068576,
+          "accepted": 35807,
+          "medianFB": 0.15691092610359192,
+          "medianEpipolar": 0.17549607157707214
+        },
+        {
+          "baselineM": 156.4362552374975,
+          "accepted": 11967,
+          "medianFB": 0.23352590203285217,
+          "medianEpipolar": 0.32299888134002686
+        },
+        {
+          "baselineM": 169.0923488248418,
+          "accepted": 11175,
+          "medianFB": 0.1975066214799881,
+          "medianEpipolar": 0.33496174216270447
+        }
+      ],
+      "flowConsensus": 15136,
+      "oldSweepAccepted": 35500,
+      "overlap": 12801,
+      "medianOverlapDepthDifferenceM": 7.0321044921875,
+      "flowOnly": 2335,
+      "supportMin": 3
+    },
+    {
+      "referencePairs": [
+        {
+          "baselineM": 84.85786334679622,
+          "accepted": 21716,
+          "medianFB": 0.1853378415107727,
+          "medianEpipolar": 0.27710503339767456
+        },
+        {
+          "baselineM": 83.68992856406373,
+          "accepted": 13008,
+          "medianFB": 0.19044846296310425,
+          "medianEpipolar": 0.4293903112411499
+        },
+        {
+          "baselineM": 126.57286703078529,
+          "accepted": 11696,
+          "medianFB": 0.25439396500587463,
+          "medianEpipolar": 0.4766395092010498
+        },
+        {
+          "baselineM": 56.56414713811013,
+          "accepted": 31653,
+          "medianFB": 0.15012222528457642,
+          "medianEpipolar": 0.44412773847579956
+        },
+        {
+          "baselineM": 135.01735258800383,
+          "accepted": 13816,
+          "medianFB": 0.2190614938735962,
+          "medianEpipolar": 0.4881521165370941
+        },
+        {
+          "baselineM": 54.64279447804054,
+          "accepted": 27958,
+          "medianFB": 0.2035973072052002,
+          "medianEpipolar": 0.22873938083648682
+        }
+      ],
+      "flowConsensus": 7771,
+      "oldSweepAccepted": 25994,
+      "overlap": 4336,
+      "medianOverlapDepthDifferenceM": 16.757405598958314,
+      "flowOnly": 3435,
+      "supportMin": 3
+    },
+    {
+      "referencePairs": [
+        {
+          "baselineM": 109.76974078385999,
+          "accepted": 19765,
+          "medianFB": 0.3042411208152771,
+          "medianEpipolar": 0.15869641304016113
+        },
+        {
+          "baselineM": 79.55467191510431,
+          "accepted": 17989,
+          "medianFB": 0.26150548458099365,
+          "medianEpipolar": 0.30463746190071106
+        },
+        {
+          "baselineM": 140.2331158049172,
+          "accepted": 14908,
+          "medianFB": 0.29449397325515747,
+          "medianEpipolar": 0.36865758895874023
+        },
+        {
+          "baselineM": 164.41253526190053,
+          "accepted": 13246,
+          "medianFB": 0.34800612926483154,
+          "medianEpipolar": 0.32470521330833435
+        }
+      ],
+      "flowConsensus": 6982,
+      "oldSweepAccepted": 39107,
+      "overlap": 5363,
+      "medianOverlapDepthDifferenceM": 7.603983561197879,
+      "flowOnly": 1619,
+      "supportMin": 3
+    }
+  ],
+  "limits": "Dense photometric flow is vulnerable to large occlusions and repetitive fa\u00e7ade patterns; source-level consistency is not independent scene accuracy. Do not select without actual holdouts."
+}
