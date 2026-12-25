@@ -1,0 +1,75 @@
+{
+  "samples": [
+    {
+      "sample": 3,
+      "cropXY": [
+        0,
+        68,
+        84,
+        84
+      ],
+      "relativeRMS": 0.11648978292942047
+    },
+    {
+      "sample": 4,
+      "cropXY": [
+        38,
+        32,
+        84,
+        84
+      ],
+      "relativeRMS": 0.05628475174307823
+    },
+    {
+      "sample": 5,
+      "cropXY": [
+        65,
+        23,
+        84,
+        84
+      ],
+      "relativeRMS": 0.11900056898593903
+    },
+    {
+      "sample": 6,
+      "cropXY": [
+        35,
+        35,
+        84,
+        84
+      ],
+      "relativeRMS": 0.07556122541427612
+    },
+    {
+      "sample": 7,
+      "cropXY": [
+        9,
+        36,
+        84,
+        84
+      ],
+      "relativeRMS": 0.04998651519417763
+    },
+    {
+      "sample": 2,
+      "cropXY": [
+        10,
+        70,
+        84,
+        84
+      ],
+      "relativeRMS": 0.05988626554608345
+    }
+  ],
+  "textureSize": [
+    440,
+    304
+  ],
+  "tileExtentM": [
+    1.5125000000000002,
+    1.0450000000000002
+  ],
+  "relativeRMS": 0.07992956042289734,
+  "source": "Actual native training-only granite photo detail; Mapillary CC BY-SA 4.0",
+  "limits": "Repeated reflected material pattern, not a measured directional reflectance or spatially exact texture; diffuse variation only."
+}

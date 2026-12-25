@@ -1,0 +1,104 @@
+{
+  "samples": [
+    {
+      "station": -183.21919443272031,
+      "source": "1895260988325745",
+      "sampleOffsetM": [
+        -2.0,
+        2.0
+      ],
+      "score": 0.07254838943481445,
+      "relativeRMS": 0.023520808666944504,
+      "lowFrequencyRMS": 0.060898832976818085,
+      "sample": 0
+    },
+    {
+      "station": -91.32208943788807,
+      "source": "3110255709313004",
+      "sampleOffsetM": [
+        -1.0,
+        0
+      ],
+      "score": 0.05149885639548302,
+      "relativeRMS": 0.09473417699337006,
+      "lowFrequencyRMS": 0.048240769654512405,
+      "sample": 1
+    },
+    {
+      "station": -28.285784533390796,
+      "source": "1864484418230663",
+      "sampleOffsetM": [
+        0,
+        2.0
+      ],
+      "score": 0.07847084850072861,
+      "relativeRMS": 0.13659179210662842,
+      "lowFrequencyRMS": 0.06642448902130127,
+      "sample": 2
+    },
+    {
+      "station": 38.44473349682515,
+      "source": "991661086999395",
+      "sampleOffsetM": [
+        0,
+        -2.0
+      ],
+      "score": 0.059251029044389725,
+      "relativeRMS": 0.15721674263477325,
+      "lowFrequencyRMS": 0.04522399604320526,
+      "sample": 3
+    },
+    {
+      "station": 90.45845228184604,
+      "source": "2618393215330106",
+      "sampleOffsetM": [
+        0,
+        -1.0
+      ],
+      "score": 0.05477839335799217,
+      "relativeRMS": 0.09544794261455536,
+      "lowFrequencyRMS": 0.05070659890770912,
+      "sample": 4
+    },
+    {
+      "station": 145.42722612135293,
+      "source": "29244832708542812",
+      "sampleOffsetM": [
+        -1.0,
+        2.0
+      ],
+      "score": 0.04888264089822769,
+      "relativeRMS": 0.15480132400989532,
+      "lowFrequencyRMS": 0.03582466021180153,
+      "sample": 5
+    },
+    {
+      "station": 207.44995424870768,
+      "source": "1395148252532445",
+      "sampleOffsetM": [
+        -2.0,
+        -2.0
+      ],
+      "score": 0.036182571202516556,
+      "relativeRMS": 0.07393550127744675,
+      "lowFrequencyRMS": 0.031804490834474564,
+      "sample": 6
+    },
+    {
+      "station": 269.066346909027,
+      "source": "2152348192153605",
+      "sampleOffsetM": [
+        -2.0,
+        2.0
+      ],
+      "score": 0.035752423107624054,
+      "relativeRMS": 0.16894441843032837,
+      "lowFrequencyRMS": 0.02171122282743454,
+      "sample": 7
+    }
+  ],
+  "patchExtentM": 0.55,
+  "nativeTexelM": 0.0034375000000000005,
+  "source": "Mapillary andreymaznyak, filipb CC BY-SA 4.0; training captures only",
+  "limits": "Static mask and uniformity candidate selection. High-frequency residual for repeated material only, not direct surface appearance or BRDF."
+}

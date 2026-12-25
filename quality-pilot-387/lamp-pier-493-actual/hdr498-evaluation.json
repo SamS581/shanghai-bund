@@ -1,0 +1,74 @@
+{
+  "views": [
+    {
+      "case": "142.73-holdout",
+      "maskPixels": 17700,
+      "reference": {
+        "waterRgbMAE": 0.0,
+        "waterMeanLuminance": 0.6297255205283643,
+        "waterRedExcess95": 0.06470584869384766,
+        "skylineMAE": 0.0
+      },
+      "baseline": {
+        "waterRgbMAE": 0.12390509992837906,
+        "waterMeanLuminance": 0.5120227739970238,
+        "waterRedExcess95": 0.07254904508590698,
+        "skylineMAE": 0.06304015964269638
+      },
+      "candidate": {
+        "waterRgbMAE": 0.12309553474187851,
+        "waterMeanLuminance": 0.5127669506886856,
+        "waterRedExcess95": 0.07450979948043823,
+        "skylineMAE": 0.0629361942410469
+      }
+    },
+    {
+      "case": "163.88-holdout",
+      "maskPixels": 20216,
+      "reference": {
+        "waterRgbMAE": 0.0,
+        "waterMeanLuminance": 0.5858802443934854,
+        "waterRedExcess95": 0.07647061347961426,
+        "skylineMAE": 0.0
+      },
+      "baseline": {
+        "waterRgbMAE": 0.11963409930467606,
+        "waterMeanLuminance": 0.4762553728724968,
+        "waterRedExcess95": 0.060784339904785156,
+        "skylineMAE": 0.07261797040700912
+      },
+      "candidate": {
+        "waterRgbMAE": 0.11871960759162903,
+        "waterMeanLuminance": 0.4770880223527633,
+        "waterRedExcess95": 0.060784339904785156,
+        "skylineMAE": 0.0725056454539299
+      }
+    },
+    {
+      "case": "247.60-holdout",
+      "maskPixels": 15015,
+      "reference": {
+        "waterRgbMAE": 0.0,
+        "waterMeanLuminance": 0.5928069882240397,
+        "waterRedExcess95": 0.08823525905609131,
+        "skylineMAE": 0.0
+      },
+      "baseline": {
+        "waterRgbMAE": 0.13005009293556213,
+        "waterMeanLuminance": 0.47828454171954543,
+        "waterRedExcess95": 0.06470587849617004,
+        "skylineMAE": 0.047356199473142624
+      },
+      "candidate": {
+        "waterRgbMAE": 0.12914711236953735,
+        "waterMeanLuminance": 0.47901705752700696,
+        "waterRedExcess95": 0.0627451241016388,
+        "skylineMAE": 0.047333911061286926
+      }
+    }
+  ],
+  "complete": true,
+  "limits": "Actual estimated secondary HDR radiance only; reference has changing conditions, and direct skyline geometry is still approximate.",
+  "waterMeanRelativeImprovement": 0.007031886407457999,
+  "skylineMeanRelativeImprovement": 0.0013036070301511993
+}
