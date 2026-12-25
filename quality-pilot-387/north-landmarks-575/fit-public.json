@@ -1,0 +1,83 @@
+{
+  "manualLandmarks": 11,
+  "landmarks": {
+    "bankChinaEastRoofSouthCorner": {
+      "medianFitPx": 1.229732823060866,
+      "medianLeaveOneOutPx": 1.4809555852767842,
+      "maxLeaveOneOutWorldM": 0.15604631278854889
+    },
+    "bankChinaEastRoofNorthCorner": {
+      "medianFitPx": 1.9470412333643015,
+      "medianLeaveOneOutPx": 2.7230315682957906,
+      "maxLeaveOneOutWorldM": 0.7878659477381882
+    },
+    "peaceHotelLanternTop": {
+      "medianFitPx": 1.7354878127599525,
+      "medianLeaveOneOutPx": 2.198876194210264,
+      "maxLeaveOneOutWorldM": 0.24683944523883197
+    },
+    "bankChinaSouthRoofWestCorner": {
+      "medianFitPx": 2.565198843152179,
+      "medianLeaveOneOutPx": 3.452243212316289,
+      "maxLeaveOneOutWorldM": 0.9695808963370719
+    },
+    "bankChinaEastCenterTopWindow": {
+      "medianFitPx": 2.1116737094717593,
+      "medianLeaveOneOutPx": 2.8804429605755004,
+      "maxLeaveOneOutWorldM": 0.49367420375355087
+    },
+    "peaceEastRoofSouthCorner": {
+      "medianFitPx": 0.6612910002952941,
+      "medianLeaveOneOutPx": 0.9547426980475365,
+      "maxLeaveOneOutWorldM": 0.2223600863539751
+    },
+    "peaceEastRoofNorthCorner": {
+      "medianFitPx": 2.6632748744094377,
+      "medianLeaveOneOutPx": 3.925654661095359,
+      "maxLeaveOneOutWorldM": 1.9725528838586246
+    },
+    "peaceLanternBaseRoofPeak": {
+      "medianFitPx": 1.617202958387061,
+      "medianLeaveOneOutPx": 1.9416253928153142,
+      "maxLeaveOneOutWorldM": 0.1205494241977368
+    },
+    "customsNorthClockCenter": {
+      "medianFitPx": 0.957633755575465,
+      "medianLeaveOneOutPx": 1.5318386644678397,
+      "maxLeaveOneOutWorldM": 7.907733479066238
+    },
+    "pointedSouthTowerApex": {
+      "medianFitPx": 2.0005868258134107,
+      "medianLeaveOneOutPx": 2.626079742360939,
+      "maxLeaveOneOutWorldM": 29.914317987870557
+    },
+    "bundCenterCrownTop": {
+      "medianFitPx": 1.5237623222083276,
+      "medianLeaveOneOutPx": 2.2243180242794387,
+      "maxLeaveOneOutWorldM": 34.81443877907254
+    }
+  },
+  "newPhoto1LooseFocal": {
+    "trainingMedianPx": 0.6518406031515523,
+    "reservedMedianPx": 3.86792505441368,
+    "focalBoundHit": true,
+    "selected": false
+  },
+  "twoFocalHeightConstrainedPoses": [
+    {
+      "trainingMedianPx": 1.6119010531728337,
+      "reservedMedianPx": 10.427340838111192,
+      "outsideNorthRouteM": 103.85703538903991,
+      "focalAndHeightBoundHit": true,
+      "selected": false
+    },
+    {
+      "trainingMedianPx": 1.1246164516560915,
+      "reservedMedianPx": 16.307297980526258,
+      "outsideNorthRouteM": 102.54198292561111,
+      "focalAndHeightBoundHit": true,
+      "selected": false
+    }
+  ],
+  "decisions": "Earlier unconstrained automatic pose rejected. Explicit landmarks produce two near-consistent historic source orientations and approximate locations 103\u2013104m north of the reconstructed route. Camera height/focal uncertainty and shared source geometry prevent exact calibration or new corridor claims. Use constrained source for local architecture texture trials only after view geometry validation."
+}
