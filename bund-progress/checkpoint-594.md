@@ -1,0 +1,3 @@
+# Checkpoint 594 — Bund Center crown validates across two independent camera stations
+
+Actual 194m and 265m frozen whole-photo dusk pairs, plus translated eye-height daytime render finished. Crown region MAE reductions 48.61% and 56.98%, whole fixed tower regions 19.43% and 25.68%. Keep physically reconstructed crown as stronger WIP geometry, not finished realism. Current glazing, adjacent generic block, vegetation, lower architecture and daytime materials still look synthetic. Native photo texture and adjacent measured upper-building correction queued independently, red façade and tree replacement awaiting actual tests. Private evidence preserved owner-only. No browser/playable claim.

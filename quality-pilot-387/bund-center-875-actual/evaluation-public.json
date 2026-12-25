@@ -1,0 +1,31 @@
+{
+  "rows": [
+    {
+      "station": 194,
+      "tower": {
+        "baseMAE": 0.21230460703372955,
+        "newMAE": 0.17104454338550568,
+        "reductionPct": 19.434368133544922
+      },
+      "crown": {
+        "baseMAE": 0.26180407404899597,
+        "newMAE": 0.13454283773899078,
+        "reductionPct": 48.60934066772461
+      }
+    },
+    {
+      "station": 265,
+      "tower": {
+        "baseMAE": 0.18156538903713226,
+        "newMAE": 0.13493803143501282,
+        "reductionPct": 25.680749893188477
+      },
+      "crown": {
+        "baseMAE": 0.22733820974826813,
+        "newMAE": 0.09779053926467896,
+        "reductionPct": 56.984554290771484
+      }
+    }
+  ],
+  "limits": "Fixed source silhouette+sky rectangles; actual independent heldout photos; no claim of exact hidden structure or perfect appearance."
+}
