@@ -1,0 +1,43 @@
+{
+  "east": {
+    "alongRangeM": [
+      -21.236059725209667,
+      19.883237912681498
+    ],
+    "heightRangeM": [
+      9.548717737274531,
+      26.848392135753933
+    ],
+    "supportedHighDetailTexels": 689982,
+    "coverage": 0.8984140625,
+    "source": "2013/2014 archive high-frequency luma plus 2025 modern color, not a direct modern texture"
+  },
+  "north": {
+    "alongRangeM": [
+      -28.008982095196444,
+      0.42804658900635784
+    ],
+    "heightRangeM": [
+      9.548717737274531,
+      26.848392135753933
+    ],
+    "visibleSideTexels": 102143,
+    "coverage": 0.17733159722222222,
+    "source": "north-train",
+    "limits": "partial side, western extents occluded; 2013/14 historic radiance, slight modern warm inference"
+  },
+  "south": {
+    "alongRangeM": [
+      -28.008982095196444,
+      0.42804658900635784
+    ],
+    "heightRangeM": [
+      9.548717737274531,
+      26.848392135753933
+    ],
+    "visibleSideTexels": 98515,
+    "coverage": 0.17103298611111112,
+    "source": "south-train",
+    "limits": "partial side, western extents occluded; 2013/14 historic radiance, slight modern warm inference"
+  }
+}

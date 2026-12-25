@@ -1,0 +1,5 @@
+# Checkpoint 600: partial Customs House night façade source recovery
+
+The selected physical scene's north/south flanks have almost no direct nighttime color. Four licensed 2013/2014 public photos acquired; two training and two wholly reserved colors. Constrained calibrated cameras use previously triangulated window axes, clocks and flagpole; independent reserved-control medians at 1500 px: 2.70, 3.11, 6.28, 2.47 px. The source depth/view geometry is approximate. The derived east atlas combines 689,982 supported high-detail pixels with 2025 low-frequency color, preserving the modern lighting hue. 102,143 north and 98,515 south side pixels are supported; occluded remainder remains transparent and uses the physical wash. Actual night source-era differences, scene quality, and walking-eye test still pending. Existing strong scene remains selected until comparison completes.
+
+Source license/attribution in customs-night-flank-909/LICENSE-SOURCES.txt. No imported source photo is used as a backdrop. The earlier 894 facade builder had a numpy scalar/Blender Vector mismatch; corrected explicit float conversions in 894 and 906 and staged a serial retry.

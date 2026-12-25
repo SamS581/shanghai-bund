@@ -1,0 +1,34 @@
+{
+  "north-train": {
+    "side": "north",
+    "role": "training colors only",
+    "trainingMedianPx": 3.1144179526788545,
+    "reservedMedianPx": 2.7000375460670685,
+    "reservedMaxPx": 11.545716221435294,
+    "accepted": true
+  },
+  "north-reserve": {
+    "side": "north",
+    "role": "whole-photo color reserve",
+    "trainingMedianPx": 3.4412185187639923,
+    "reservedMedianPx": 3.1075949736253503,
+    "reservedMaxPx": 13.269950428330356,
+    "accepted": true
+  },
+  "south-train": {
+    "side": "south",
+    "role": "training colors only",
+    "trainingMedianPx": 6.379034389293743,
+    "reservedMedianPx": 6.284349723911675,
+    "reservedMaxPx": 6.761805229961415,
+    "accepted": true
+  },
+  "south-reserve": {
+    "side": "south",
+    "role": "whole-photo color reserve",
+    "trainingMedianPx": 2.130250323446071,
+    "reservedMedianPx": 2.472319427761318,
+    "reservedMaxPx": 9.664857689628585,
+    "accepted": true
+  }
+}

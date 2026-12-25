@@ -7,7 +7,7 @@ from mathutils import Vector
 p=Path('quality-pilot-387');d=p/'hsbc-south-flank-903';r=json.load(open(d/'atlas-905-public.json'))
 C=np.array(r['centerXZ']);N=np.array(r['normalXZ']);T=np.array(r['alongAxisXZ']);O=Vector((C[0],-C[1],0));n=Vector((N[0],-N[1],0));t=Vector((T[0],-T[1],0));lo,hi=r['alongRangeM'];bottom,top=r['heightRangeM'];walltop=25.48
 image=bpy.data.images.load(str(d/'dusk-side-905-rgba.png'),check_existing=True)
-def pos(e,u,y):return tuple(O+n*e+t*u+Vector((0,0,y)))
+def pos(e,u,y):return tuple(O+n*float(e)+t*float(u)+Vector((0,0,float(y))))
 def material(name,col,rough,photo=True):
  ma=bpy.data.materials.new('906 '+name);ma.use_nodes=True;nt=ma.node_tree;nodes=nt.nodes;links=nt.links;bs=nodes.get('Principled BSDF');bs.inputs['Base Color'].default_value=(*col,1);bs.inputs['Roughness'].default_value=rough
  if not photo:return ma

@@ -7,7 +7,7 @@ import bpy,math,json,numpy as np
 from mathutils import Vector
 p=Path('quality-pilot-387');d=p/'telegraph-front-889';r=json.load(open(d/'atlas-892-public.json'));dr=json.load(open(d/'domes-893-public.json'))['tracks'];assert all(q['accepted'] for q in dr.values())
 C=np.array(r['centerXZ']);E=np.array(r['eastNormalXZ']);T=np.array(r['alongAxisXZ']);cb=Vector((C[0],-C[1],0));eb=Vector((E[0],-E[1],0));tb=Vector((T[0],-T[1],0));lo,hi=r['alongRangeM'];bottom,atlasTop=r['heightRangeM']
-def world(e,t,y):return tuple(cb+e*eb+t*tb+Vector((0,0,y)))
+def world(e,t,y):return tuple(cb+eb*float(e)+tb*float(t)+Vector((0,0,float(y))))
 def sc(n,l,op,a,b):
  q=n.new('ShaderNodeMath');q.operation=op
  for i,v in enumerate([a,b]):
