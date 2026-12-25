@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "station": 247,
+      "maskPixels": 41702,
+      "baseMAE": 0.14033952355384827,
+      "rejectedMAE": 0.21001805365085602,
+      "newMAE": 0.09175695478916168,
+      "reductionVsOriginalPct": 34.61788064717596,
+      "reductionVsRejectedPct": 56.30996802698554
+    },
+    {
+      "station": 229,
+      "maskPixels": 42587,
+      "baseMAE": 0.1656850427389145,
+      "rejectedMAE": 0.24864506721496582,
+      "newMAE": 0.11522519588470459,
+      "reductionVsOriginalPct": 30.455281913240796,
+      "reductionVsRejectedPct": 53.65876460960042
+    }
+  ],
+  "limits": "Repeated true source holdouts using prior frozen masks. Color similarity is not a complete realism criterion. Candidate improvement must beat original before selection."
+}

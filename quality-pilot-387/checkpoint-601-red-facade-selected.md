@@ -1,0 +1,3 @@
+# Checkpoint 601: corrected red façade validated
+
+The first all-lit solid China Merchants Building candidate increased independent region error by roughly 50%. The corrected native dusk appearance and selective source-supported lighting now improve both whole-panorama regions versus the original physical version: 34.62% (247m) and 30.46% (229m); reductions of 56.31% and 53.66% compared with the rejected candidate. Actual renders show a materially more recognizable red façade, real dark windows and a more plausible roof. Select 868+899 in the physical WIP with 899 native photo contribution restricted to dusk. Recheck day/night and translated eyes separately; nearby generic buildings, crowd and vegetation remain conspicuously inaccurate.
