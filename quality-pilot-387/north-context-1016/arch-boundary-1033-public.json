@@ -1,0 +1,63 @@
+{
+  "bestTrainingCandidate": {
+    "zMinM": -770,
+    "zMaxM": -700,
+    "topCapM": 122,
+    "meanIoU": 0.640567861616837,
+    "meanFalseCoverage": 0.07931500506050362,
+    "score": 0.5810816078214592,
+    "rows": [
+      {
+        "case": "train--189",
+        "IoU": 0.7463440111420613,
+        "falseCoverageFraction": 0.016291877007801745
+      },
+      {
+        "case": "train--142",
+        "IoU": 0.6949288434556024,
+        "falseCoverageFraction": 0.017847025495750707
+      },
+      {
+        "case": "train--91",
+        "IoU": 0.6958343030020945,
+        "falseCoverageFraction": 0.0033333333333333335
+      },
+      {
+        "case": "train--21",
+        "IoU": 0.5533692722371968,
+        "falseCoverageFraction": 0.19300314465408805
+      },
+      {
+        "case": "train-59",
+        "IoU": 0.7081403044341495,
+        "falseCoverageFraction": 0.0064995357474466105
+      },
+      {
+        "case": "train-150",
+        "IoU": 0.6416370106761566,
+        "falseCoverageFraction": 0.006063947078280044
+      },
+      {
+        "case": "train-250",
+        "IoU": 0.44372128637059727,
+        "falseCoverageFraction": 0.3121661721068249
+      }
+    ]
+  },
+  "candidateBoundsM": [
+    [
+      79.99999999999993,
+      92.39999999999998,
+      -769.6000000000029
+    ],
+    [
+      115.1999999999998,
+      121.99999999999987,
+      -700.0000000000068
+    ]
+  ],
+  "vertices": 135,
+  "triangles": 266,
+  "candidateRetainedForIndependentTest": false,
+  "limits": "Six-of-seven training silhouette visual hull, bounded depth from measured main mode and mapped tower vicinity; backside inferred. Silhouette masks hand-selected. No scene change, no holdout evaluated."
+}

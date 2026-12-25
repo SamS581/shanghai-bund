@@ -1,0 +1,34 @@
+{
+  "planeOriginM": [
+    -82.74,
+    0.0,
+    -144.57
+  ],
+  "axisWorld": [
+    -0.9795762038154971,
+    0.0,
+    0.20107327251133952
+  ],
+  "normalWorld": [
+    0.20107327251133955,
+    -0.0,
+    0.9795762038154973
+  ],
+  "uBoundsM": [
+    3.5,
+    22.83033033033033
+  ],
+  "vBoundsM": [
+    3.5,
+    37.0
+  ],
+  "imageSize": [
+    315,
+    760
+  ],
+  "primarySource": "train--114",
+  "limits": "Native calibrated multi-view training patch projection on existing planar south side wall. One source per texel, no blending, structural patch agreement across at least two photographs, window illumination may vary. Bounded fully enclosed holes use unaltered primary photo, separately labeled inferred support. No lower street people or vehicles. Actual new-view render required.",
+  "retainedAlphaPixels": 190828,
+  "retainedAlphaCoverage": 0.797109440267335,
+  "selection": "Only near-corner strip retained; far 685px rejected visually for grazing-angle distortion and discontinuous geometry. Actual render pending."
+}

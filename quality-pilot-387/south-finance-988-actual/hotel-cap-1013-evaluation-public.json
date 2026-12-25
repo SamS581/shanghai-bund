@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "case": "holdout-143",
+      "fixedRoiPixels": 6094,
+      "baseRoiMAE": 0.3588087558746338,
+      "capRoiMAE": 0.1331091821193695,
+      "baseWholeMAE": 0.10809257626533508,
+      "capWholeMAE": 0.10554442554712296,
+      "baseReports": {
+        "case": "holdout-143",
+        "variant": "base",
+        "cameraWorldM": [
+          30.408196065656302,
+          2.086639258935551,
+          142.72852585640294
+        ],
+        "actual": true,
+        "resolution": [
+          800,
+          680
+        ],
+        "seconds": 78.03351140022278,
+        "limits": "Actual matched held-out camera; whole photo excluded from candidate color/geometry fit."
+      },
+      "capReports": {
+        "case": "holdout-143",
+        "variant": "hotelcap",
+        "cameraWorldM": [
+          30.408196065656302,
+          2.086639258935551,
+          142.72852585640294
+        ],
+        "actual": true,
+        "resolution": [
+          800,
+          680
+        ],
+        "seconds": 105.09752058982849,
+        "limits": "Actual matched held-out camera; whole photo excluded from candidate color/geometry fit."
+      }
+    },
+    {
+      "case": "holdout-229",
+      "fixedRoiPixels": 8659,
+      "baseRoiMAE": 0.34876132011413574,
+      "capRoiMAE": 0.10203459858894348,
+      "baseWholeMAE": 0.1130773052573204,
+      "capWholeMAE": 0.10916062444448471,
+      "baseReports": {
+        "case": "holdout-229",
+        "variant": "base",
+        "cameraWorldM": [
+          58.99862286316327,
+          2.1251996225949377,
+          229.18002361203787
+        ],
+        "actual": true,
+        "resolution": [
+          800,
+          680
+        ],
+        "seconds": 114.48673844337463,
+        "limits": "Actual matched held-out camera; whole photo excluded from candidate color/geometry fit."
+      },
+      "capReports": {
+        "case": "holdout-229",
+        "variant": "hotelcap",
+        "cameraWorldM": [
+          58.99862286316327,
+          2.1251996225949377,
+          229.18002361203787
+        ],
+        "actual": true,
+        "resolution": [
+          800,
+          680
+        ],
+        "seconds": 94.1977710723877,
+        "limits": "Actual matched held-out camera; whole photo excluded from candidate color/geometry fit."
+      }
+    }
+  ],
+  "selected": true,
+  "limits": "Frozen candidate; actual photo comparison at two matched holdout cameras. No guarantee of unseen geometry."
+}

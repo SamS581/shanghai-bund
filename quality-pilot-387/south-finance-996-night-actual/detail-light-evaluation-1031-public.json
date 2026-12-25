@@ -1,0 +1,17 @@
+{
+  "duskRoofDetail": {
+    "candidate": {
+      "fixedTowerMAE": 0.07553115487098694,
+      "wholeMAE": 0.1080840677022934
+    },
+    "detail": {
+      "fixedTowerMAE": 0.08329930901527405,
+      "wholeMAE": 0.10850841552019119
+    }
+  },
+  "duskDetailSelected": false,
+  "nightLightingSameViewDeltaMAE": 0.0018432936631143093,
+  "nightChangedFractionAbove5RGBLevels": 0.00789306640625,
+  "nightDisposition": "optional night-only visual WIP; historic source corroborates white arches but not exact present LED state",
+  "limits": "Actual rendered detail worsens fixed dusk region. Night is unmatched qualitative comparison, no pixel-accuracy claim."
+}
