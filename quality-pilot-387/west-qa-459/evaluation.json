@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "case": "dusk",
+      "maskedArchitecturePixels": 31631,
+      "baselineMAE": 0.16987641188434527,
+      "candidateMAE": 0.13878136840606642,
+      "relativeChange": -0.183045092213561
+    },
+    {
+      "case": "day-0",
+      "maskedArchitecturePixels": 18400,
+      "baselineMAE": 0.21809946007388464,
+      "candidateMAE": 0.1937997300369423,
+      "relativeChange": -0.11141581931798644
+    },
+    {
+      "case": "day-1",
+      "maskedArchitecturePixels": 18775,
+      "baselineMAE": 0.20175897931298573,
+      "candidateMAE": 0.18476704698745897,
+      "relativeChange": -0.08421896454564942
+    }
+  ],
+  "limits": "Original whole-photo dusk mask and two previous owner color holdouts, actual render in same camera. Not overall realism metric."
+}
