@@ -1,0 +1,40 @@
+{
+  "trainSourceViews": 2,
+  "colorValidationViews": 2,
+  "sourceMaskedPixels": 378705,
+  "cameraInterchange": [
+    {
+      "role": "source",
+      "fitVertices": 14270,
+      "reservedVertices": 3568,
+      "reservedMedianReprojectionPx": 8.321147349385137e-05,
+      "reservedMaxReprojectionPx": 0.00025430620306470566,
+      "maskedBuildingPixels": 278871
+    },
+    {
+      "role": "validation-color",
+      "fitVertices": 8332,
+      "reservedVertices": 2084,
+      "reservedMedianReprojectionPx": 5.590434939965744e-05,
+      "reservedMaxReprojectionPx": 0.00017136566197861224,
+      "maskedBuildingPixels": 161302
+    },
+    {
+      "role": "source",
+      "fitVertices": 5132,
+      "reservedVertices": 1283,
+      "reservedMedianReprojectionPx": 2.547087447194861e-05,
+      "reservedMaxReprojectionPx": 9.868935607776053e-05,
+      "maskedBuildingPixels": 99834
+    },
+    {
+      "role": "validation-color",
+      "fitVertices": 7991,
+      "reservedVertices": 1998,
+      "reservedMedianReprojectionPx": 2.9414389236755254e-05,
+      "reservedMaxReprojectionPx": 0.00015517745916309163,
+      "maskedBuildingPixels": 156031
+    }
+  ],
+  "limits": "Exact world/UV interchange checked on reserved vertices, not independent accuracy of original world registration."
+}
