@@ -1,0 +1,27 @@
+{
+  "materials": [
+    {
+      "material": "407 west night context masonry with modeled window relief",
+      "oldEmissionColor": [
+        0.699999988079071,
+        0.5199999809265137,
+        0.25,
+        1.0
+      ],
+      "sourceMedianBrightArea": 0.07572359343805703,
+      "estimatedMeanWindowProbability": 0.2
+    },
+    {
+      "material": "407 west night context glass curtainwall",
+      "oldEmissionColor": [
+        0.699999988079071,
+        0.5199999809265137,
+        0.25,
+        1.0
+      ],
+      "sourceMedianBrightArea": 0.07572359343805703,
+      "estimatedMeanWindowProbability": 0.2
+    }
+  ],
+  "limits": "Procedural fallback only. Stable per modeled window/suite, approximate brightness prior from contemporary training imagery. No observed window state or scene-wide realism claim."
+}

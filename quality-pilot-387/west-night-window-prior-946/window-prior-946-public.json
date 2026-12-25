@@ -1,0 +1,269 @@
+{
+  "sources": [
+    {
+      "file": "quality-pilot-387/night-west-783/lloyd-tudor-2024.jpg",
+      "role": "training appearance only"
+    },
+    {
+      "file": "quality-pilot-387/commons-walk-572/night-bund-2025.jpg",
+      "role": "training appearance only"
+    }
+  ],
+  "regions": [
+    {
+      "source": "modern-2024",
+      "roi": 0,
+      "rect960": [
+        153,
+        251,
+        226,
+        371
+      ],
+      "nativePixels": 334642,
+      "medianDisplayLuma": 0.07202431609109043,
+      "brightAreaFraction": 0.052345491599978484,
+      "brightMedianDisplayRGB": [
+        0.40392157435417175,
+        0.545098066329956,
+        0.5529412031173706
+      ],
+      "brightMedianDisplayLuma": 0.5166235518872738,
+      "brightLumaP90": 0.9218721615195273
+    },
+    {
+      "source": "modern-2024",
+      "roi": 1,
+      "rect960": [
+        857,
+        295,
+        903,
+        417
+      ],
+      "nativePixels": 214890,
+      "medianDisplayLuma": 0.1017498053073883,
+      "brightAreaFraction": 0.1838428963655824,
+      "brightMedianDisplayRGB": [
+        0.13725490868091583,
+        0.3686274588108063,
+        0.42352941632270813
+      ],
+      "brightMedianDisplayLuma": 0.32033961221575735,
+      "brightLumaP90": 0.695881586754322
+    },
+    {
+      "source": "modern-2024",
+      "roi": 2,
+      "rect960": [
+        3,
+        314,
+        44,
+        412
+      ],
+      "nativePixels": 153318,
+      "medianDisplayLuma": 0.09759215824231506,
+      "brightAreaFraction": 0.20527922357453138,
+      "brightMedianDisplayRGB": [
+        0.40784314274787903,
+        0.43921568989753723,
+        0.3960784375667572
+      ],
+      "brightMedianDisplayLuma": 0.4951051196455955,
+      "brightLumaP90": 0.9593018063473701
+    },
+    {
+      "source": "modern-2024",
+      "roi": 3,
+      "rect960": [
+        86,
+        347,
+        139,
+        400
+      ],
+      "nativePixels": 106929,
+      "medianDisplayLuma": 0.1117027474746108,
+      "brightAreaFraction": 0.2228768622169851,
+      "brightMedianDisplayRGB": [
+        0.5098039507865906,
+        0.4745098054409027,
+        0.3294117748737335
+      ],
+      "brightMedianDisplayLuma": 0.5196317922621965,
+      "brightLumaP90": 0.8252160884189607
+    },
+    {
+      "source": "modern-2024",
+      "roi": 4,
+      "rect960": [
+        641,
+        348,
+        703,
+        386
+      ],
+      "nativePixels": 90005,
+      "medianDisplayLuma": 0.09214666862487791,
+      "brightAreaFraction": 0.08756180212210432,
+      "brightMedianDisplayRGB": [
+        0.2666666805744171,
+        0.2705882489681244,
+        0.2862745225429535
+      ],
+      "brightMedianDisplayLuma": 0.2968054991394281,
+      "brightLumaP90": 0.8296745199561119
+    },
+    {
+      "source": "modern-2024",
+      "roi": 5,
+      "rect960": [
+        229,
+        378,
+        269,
+        419
+      ],
+      "nativePixels": 62738,
+      "medianDisplayLuma": 0.060774118810892105,
+      "brightAreaFraction": 0.04523574229334693,
+      "brightMedianDisplayRGB": [
+        0.3333333432674408,
+        0.2705882489681244,
+        0.1411764770746231
+      ],
+      "brightMedianDisplayLuma": 0.3103133435636759,
+      "brightLumaP90": 0.6462764110887051
+    },
+    {
+      "source": "modern-2025",
+      "roi": 0,
+      "rect960": [
+        273,
+        281,
+        326,
+        353
+      ],
+      "nativePixels": 85000,
+      "medianDisplayLuma": 0.07456627672389149,
+      "brightAreaFraction": 0.24631764705882353,
+      "brightMedianDisplayRGB": [
+        0.23137255012989044,
+        0.4313725531101227,
+        0.5490196347236633
+      ],
+      "brightMedianDisplayLuma": 0.5133937481582165,
+      "brightLumaP90": 0.9612989826989176
+    },
+    {
+      "source": "modern-2025",
+      "roi": 1,
+      "rect960": [
+        354,
+        284,
+        397,
+        344
+      ],
+      "nativePixels": 57449,
+      "medianDisplayLuma": 0.045411765328422185,
+      "brightAreaFraction": 0.1594979895211405,
+      "brightMedianDisplayRGB": [
+        0.2666666805744171,
+        0.43529412150382996,
+        0.529411792755127
+      ],
+      "brightMedianDisplayLuma": 0.45146196582913395,
+      "brightLumaP90": 0.8053382076811791
+    },
+    {
+      "source": "modern-2025",
+      "roi": 2,
+      "rect960": [
+        477,
+        278,
+        511,
+        315
+      ],
+      "nativePixels": 27840,
+      "medianDisplayLuma": 0.03921568766236305,
+      "brightAreaFraction": 0.028807471264367817,
+      "brightMedianDisplayRGB": [
+        0.20000000298023224,
+        0.19607843458652496,
+        0.23529411852359772
+      ],
+      "brightMedianDisplayLuma": 0.20060392558872697,
+      "brightLumaP90": 0.2667043276309967
+    },
+    {
+      "source": "modern-2025",
+      "roi": 3,
+      "rect960": [
+        628,
+        278,
+        674,
+        354
+      ],
+      "nativePixels": 77686,
+      "medianDisplayLuma": 0.03973490311596543,
+      "brightAreaFraction": 0.06388538475400973,
+      "brightMedianDisplayRGB": [
+        0.250980406999588,
+        0.2235294133424759,
+        0.22745098173618317
+      ],
+      "brightMedianDisplayLuma": 0.3356376548383385,
+      "brightLumaP90": 0.9182581987988948
+    },
+    {
+      "source": "modern-2025",
+      "roi": 4,
+      "rect960": [
+        834,
+        370,
+        872,
+        418
+      ],
+      "nativePixels": 40680,
+      "medianDisplayLuma": 0.03556157009862363,
+      "brightAreaFraction": 0.02765486725663717,
+      "brightMedianDisplayRGB": [
+        0.3588235378265381,
+        0.3294117748737335,
+        0.24313725531101227
+      ],
+      "brightMedianDisplayLuma": 0.37348392910957334,
+      "brightLumaP90": 0.9432599249505996
+    },
+    {
+      "source": "modern-2025",
+      "roi": 5,
+      "rect960": [
+        880,
+        370,
+        916,
+        416
+      ],
+      "nativePixels": 36890,
+      "medianDisplayLuma": 0.026884706142544745,
+      "brightAreaFraction": 0.04377880184331797,
+      "brightMedianDisplayRGB": [
+        0.3490196168422699,
+        0.24313725531101227,
+        0.16470588743686676
+      ],
+      "brightMedianDisplayLuma": 0.29733648159205917,
+      "brightLumaP90": 0.7168353077679875
+    }
+  ],
+  "brightAreaFractionQuantiles": [
+    0.030304604322262833,
+    0.044871507180839695,
+    0.07572359343805703,
+    0.18920197816781964,
+    0.22111709835273974
+  ],
+  "medianBrightDisplayRGB": [
+    0.30000001192092896,
+    0.3490196168422699,
+    0.3078431487083435
+  ],
+  "referenceWindowGeometryAreaFrac": 0.384,
+  "candidateMedianOccupiedWindowProbability": 0.19719685791160685,
+  "limits": "Display-photo quantiles; not calibrated scene radiance, actual individual window state, or physical occupancy measurement. Source region means include distant reflections and facade lighting; procedural fallback only. Preserve observed existing radiance and landmarks."
+}

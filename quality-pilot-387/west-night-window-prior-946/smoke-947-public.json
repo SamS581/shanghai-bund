@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "variant": "base",
+      "displayBrightAreaFraction": 0.1636081271701389,
+      "medianBrightDisplayLuma": 0.6854008009135723,
+      "brightLumaP90": 0.6854008009135723,
+      "wholeLitApertures": 50,
+      "partialLitApertures": 11,
+      "wholeDarkApertures": 83
+    },
+    {
+      "variant": "candidate",
+      "displayBrightAreaFraction": 0.10445149739583333,
+      "medianBrightDisplayLuma": 0.32507687209546565,
+      "brightLumaP90": 0.4085333387851715,
+      "wholeLitApertures": 36,
+      "partialLitApertures": 0,
+      "wholeDarkApertures": 108
+    }
+  ],
+  "limits": "Actual rendered isolated procedural material unit test, not a Bund scene render. Geometry unchanged; calibrated appearance prior only."
+}

@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "case": "north-reserve",
+      "front": {
+        "pixels": 16693,
+        "baseMAE": 0.19628174602985382,
+        "newMAE": 0.19628174602985382,
+        "reductionPct": 0.0
+      },
+      "side": {
+        "pixels": 6421,
+        "baseMAE": 0.08019295334815979,
+        "newMAE": 0.08019295334815979,
+        "reductionPct": 0.0
+      }
+    },
+    {
+      "case": "south-reserve",
+      "front": {
+        "pixels": 8793,
+        "baseMAE": 0.38728073239326477,
+        "newMAE": 0.38756465911865234,
+        "reductionPct": -0.07331289724459289
+      },
+      "side": {
+        "pixels": 2210,
+        "baseMAE": 0.22114808857440948,
+        "newMAE": 0.22127465903759003,
+        "reductionPct": -0.05723335164073973
+      }
+    }
+  ],
+  "limits": "2014 actual held-out independent old illumination. Approximate camera validated with reserved geometry controls. Modern east color is intentionally different from historical source. Pixel error insufficient for scene-wide realism; visual side geometry and cropping inspect."
+}
