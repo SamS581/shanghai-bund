@@ -133,3 +133,13 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
    for name,val in [('636 actual podium dusk',float(mode=='dusk')),('636 podium night illumination',.20 if mode=='night' else 0.)]:
     q=ma.node_tree.nodes.get(name)
     if q:q.outputs[0].default_value=val
+
+# 643: fixed octagonal drum with actual photo material and dusk calibration.
+prior_mode_643=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_643(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('643 '):
+   for key,val in [('643 night stone wash',.18 if mode=='night' else 0.),('643 true day drum',float(mode=='day')),('643 calibrated dusk drum',float(mode=='dusk'))]:
+    q=ma.node_tree.nodes.get(key)
+    if q:q.outputs[0].default_value=val
