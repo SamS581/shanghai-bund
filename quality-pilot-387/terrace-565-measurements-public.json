@@ -1,0 +1,29 @@
+{
+  "profiles": [
+    {
+      "label": "north",
+      "ySlope": 0.36011066366748173,
+      "fitVerticalRMSEM": 0.01813370172394727,
+      "medianReprojectionPx": 2.8395307935245437,
+      "maxReprojectionPx": 5.726778625994308,
+      "traceMedianDeviationM": 0.049899100123013795,
+      "traceCount": 24,
+      "tracedSpanM": 7.880071599855363
+    },
+    {
+      "label": "south",
+      "ySlope": -0.38333068334002396,
+      "fitVerticalRMSEM": 0.00441563727281623,
+      "medianReprojectionPx": 2.4078267330621617,
+      "maxReprojectionPx": 4.37967656675926,
+      "traceMedianDeviationM": 0.026263850993056614,
+      "traceCount": 21,
+      "tracedSpanM": 5.811175530743569
+    }
+  ],
+  "barrierPlaneRMSEM": [
+    0.03573446862787374,
+    0.004902627018574732
+  ],
+  "limits": "Both opposite slopes and local inner barrier lines observed from original training cameras; low landing and cross-section beneath crowd remain inferred. Main walk envelope unchanged."
+}
