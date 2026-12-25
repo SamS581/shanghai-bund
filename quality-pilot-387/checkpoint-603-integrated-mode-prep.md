@@ -1,0 +1,5 @@
+# Checkpoint 603: integrated selected mode pipeline prepared
+
+The measured Bund Center geometry and native dusk surface validated in CP599, corrected adjacent block, and selected red facade CP601 are now composable in a shared physical WIP using fresh CPU renders. The red facade is selected only for dusk; earlier day and night facades remain active until independently validated. Night crown light is an approximation constrained by the licensed historical photos. New and unselected contextual towers, partial HSBC side, and Customs night atlas are explicit optional flags until own independent render tests pass. No new giant Blender save or delivery claim.
+
+Prepared repeatable fixed eye-height renders with day/night and lateral comparisons, spanning previous matched scene positions and additional southern architecture and longitudinal views. Source-supported denser tree candidate is separately queued; sparse candidate CP598 remains rejected. Actual integrated visual test will follow the serial independent render queue.
