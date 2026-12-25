@@ -1,0 +1,45 @@
+{
+  "sources": [
+    {
+      "key": "dusk-0",
+      "eligiblePixels": 26171,
+      "corroboratedPixels": 16850,
+      "consistentDepth": 10679,
+      "contradiction": 6171,
+      "independentReferenceMaps": 24
+    },
+    {
+      "key": "dusk-1",
+      "eligiblePixels": 27158,
+      "corroboratedPixels": 17095,
+      "consistentDepth": 10894,
+      "contradiction": 6201,
+      "independentReferenceMaps": 24
+    },
+    {
+      "key": "dusk-2",
+      "eligiblePixels": 21599,
+      "corroboratedPixels": 14848,
+      "consistentDepth": 10102,
+      "contradiction": 4746,
+      "independentReferenceMaps": 24
+    },
+    {
+      "key": "dusk-3",
+      "eligiblePixels": 19896,
+      "corroboratedPixels": 14826,
+      "consistentDepth": 9926,
+      "contradiction": 4900,
+      "independentReferenceMaps": 24
+    },
+    {
+      "key": "dusk-4",
+      "eligiblePixels": 22270,
+      "corroboratedPixels": 15148,
+      "consistentDepth": 9994,
+      "contradiction": 5154,
+      "independentReferenceMaps": 24
+    }
+  ],
+  "limits": "Native long-baseline stereo points; multi-reference projected depth confidence, source-specific occlusion remains uncertain. No heldout used."
+}
