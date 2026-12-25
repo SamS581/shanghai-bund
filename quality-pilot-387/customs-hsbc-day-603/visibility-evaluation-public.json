@@ -1,0 +1,45 @@
+{
+  "sources": [
+    {
+      "key": "north2024-customs",
+      "actualPhotoPixels": 471923,
+      "supportedByAuthoredVisibility": 265355,
+      "coverage": 0.5622845252297515,
+      "IDs": [
+        39,
+        6001
+      ]
+    },
+    {
+      "key": "north2024-hsbc",
+      "actualPhotoPixels": 251400,
+      "supportedByAuthoredVisibility": 201954,
+      "coverage": 0.8033174224343675,
+      "IDs": [
+        40,
+        6002
+      ]
+    },
+    {
+      "key": "south2019-customs",
+      "actualPhotoPixels": 409662,
+      "supportedByAuthoredVisibility": 361053,
+      "coverage": 0.8813436442725955,
+      "IDs": [
+        39,
+        6001
+      ]
+    },
+    {
+      "key": "south2019-hsbc",
+      "actualPhotoPixels": 260677,
+      "supportedByAuthoredVisibility": 255077,
+      "coverage": 0.9785174756499423,
+      "IDs": [
+        40,
+        6002
+      ]
+    }
+  ],
+  "limits": "Physical mesh visibility plus real source mask. Low coverage indicates existing geometry misalignment or source mask mismatch; no measured geometry claim."
+}

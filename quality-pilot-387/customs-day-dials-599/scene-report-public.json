@@ -1,0 +1,89 @@
+{
+  "dials": [
+    {
+      "face": "east",
+      "existingCenterWorldM": [
+        -54.89377975463867,
+        53.494449615478516,
+        113.71954345703125
+      ]
+    },
+    {
+      "face": "north",
+      "existingCenterWorldM": [
+        -59.498390197753906,
+        53.494449615478516,
+        110.57432556152344
+      ],
+      "measuredCenterWorldM": [
+        -59.83819416627959,
+        53.93414906356236,
+        110.66362634456934
+      ],
+      "deltaM": [
+        -0.3398039685256862,
+        0.439699448083843,
+        0.08930078304589983
+      ],
+      "normalResidualM": -0.02487416940844299,
+      "tangentialResidualM": -0.3504606148694265,
+      "verticalResidualM": 0.439699448083843
+    },
+    {
+      "face": "south",
+      "existingCenterWorldM": [
+        -58.038997650146484,
+        53.494449615478516,
+        118.32415008544922
+      ],
+      "measuredCenterWorldM": [
+        -59.929211318653,
+        54.56468191256674,
+        117.85130224674604
+      ],
+      "deltaM": [
+        -1.8902136685065187,
+        1.070232297088225,
+        -0.47284783870317426
+      ],
+      "normalResidualM": -0.8144834801653975,
+      "tangentialResidualM": -1.7700591661616278,
+      "verticalResidualM": 1.070232297088225
+    }
+  ],
+  "housingGeometry": [
+    {
+      "part": 13,
+      "vertices": 12,
+      "eastBoundsM": [
+        -83.94627531360673,
+        -73.92116689922457
+      ],
+      "northBoundsM": [
+        -106.61240176831247,
+        -96.58728889917542
+      ],
+      "verticalBoundsM": [
+        49.1147575378418,
+        49.1147575378418
+      ]
+    },
+    {
+      "part": 17,
+      "vertices": 2340,
+      "eastBoundsM": [
+        -82.743208129425,
+        -75.124199661662
+      ],
+      "northBoundsM": [
+        -105.40891875906689,
+        -97.78990958535583
+      ],
+      "verticalBoundsM": [
+        50.9942626953125,
+        56.55708694458008
+      ]
+    }
+  ],
+  "limits": "Daylight material change only; side clock geometry requires independent housing fit. Actual face detail contrast-normalized from licensed public daytime references. Dusk/night material unaltered."
+}
