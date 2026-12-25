@@ -1,0 +1,15 @@
+{
+  "completedTrainingSources": 144,
+  "expectedTrainingSources": 144,
+  "wholePhotoHoldoutsExcluded": 28,
+  "checkedFiles": 576,
+  "checkedBytes": 106528447,
+  "cameraCoverageM": 495.77673532450257,
+  "largestPreparedCameraGapM": 8.157417358657469,
+  "medianCameraGapM": 3.058211059785606,
+  "cityNativePixelSum": 28147889,
+  "waterNativePixelSum": 48506022,
+  "depthProxySupportedPixelSum": 2046993,
+  "confirmedLampMasks": 180,
+  "limits": "Training sources only; depth proxies include inferred completion, not independent measured surface mesh. Dusk only. Complete source coverage does not mean all-angle photorealism."
+}
