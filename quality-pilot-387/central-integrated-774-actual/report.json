@@ -54,5 +54,49 @@
     "seconds": 102.67923045158386,
     "resolution": 640,
     "limits": "Actual translated scene, anonymous static simulated crowd and traffic; no matched independent eye-height photo. Source sky only dusk."
+  },
+  {
+    "case": "eye-77-west-dusk",
+    "actual": true,
+    "stationM": 77,
+    "eyeHeightM": 1.65,
+    "lateralOffsetM": -1.0,
+    "heading": "west",
+    "mode": "dusk",
+    "sky": {
+      "mode": "dusk",
+      "enabled": true,
+      "anchorPair": [
+        3,
+        4
+      ],
+      "blendWeight": 0.9881244461489747
+    },
+    "priorSourceDepthWater": false,
+    "seconds": 131.8395655155182,
+    "resolution": 640,
+    "limits": "Actual translated scene, anonymous static simulated crowd and traffic; no matched independent eye-height photo. Source sky only dusk."
+  },
+  {
+    "case": "eye-45-east-dusk",
+    "actual": true,
+    "stationM": 45,
+    "eyeHeightM": 1.65,
+    "lateralOffsetM": -0.7,
+    "heading": "east",
+    "mode": "dusk",
+    "sky": {
+      "mode": "dusk",
+      "enabled": true,
+      "anchorPair": [
+        3,
+        4
+      ],
+      "blendWeight": 0.47581826660340015
+    },
+    "priorSourceDepthWater": true,
+    "seconds": 88.39231395721436,
+    "resolution": 640,
+    "limits": "Actual translated scene, anonymous static simulated crowd and traffic; no matched independent eye-height photo. Source sky only dusk."
   }
 ]

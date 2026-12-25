@@ -332,3 +332,12 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes and ma.name.startswith('714 '):
    q=ma.node_tree.nodes.get('777 inferred day facade albedo')
    if q:q.outputs[0].default_value=1. if mode=='day' else 0.
+
+# 781: separate observed historic daylight rectification, never used at dusk/night.
+prior_mode_781=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_781(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('714 '):
+   q=ma.node_tree.nodes.get('781 observed daylight only')
+   if q:q.outputs[0].default_value=.80 if mode=='day' else 0.
