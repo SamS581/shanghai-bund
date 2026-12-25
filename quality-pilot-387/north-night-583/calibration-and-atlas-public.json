@@ -1,0 +1,26 @@
+{
+  "source": "Ernest Jourdier, Bund at night Shanghai.jpg (2025), CC BY 4.0. https://commons.wikimedia.org/wiki/File:Bund_at_night_Shanghai.jpg",
+  "trainingMedianPx": 2.1786776850285565,
+  "reservedMedianPx": 3.4693412553355185,
+  "focalAtBound": true,
+  "nightAtlases": {
+    "bankEast": {
+      "resampledSupportedTexels": 626720,
+      "totalTexels": 643167
+    },
+    "bankSouth": {
+      "resampledSupportedTexels": 290164,
+      "totalTexels": 616599
+    },
+    "peaceEast": {
+      "resampledSupportedTexels": 73455,
+      "totalTexels": 165600
+    },
+    "peaceSouth": {
+      "resampledSupportedTexels": 69006,
+      "totalTexels": 165600
+    }
+  },
+  "hipRoofInferredPeakY": 64.6,
+  "limits": "Approximate calibrated 2025 south-side night source. Masked actual radiance; north roof hipped shape inferred from single source, actual cornice multiview-measured. No projection/render selection yet."
+}

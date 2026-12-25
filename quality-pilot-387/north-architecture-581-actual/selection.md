@@ -1,0 +1,1 @@
+Select physical quality pilot 580. All four fixed-region actual withheld-view comparisons improved 14.3–52.0%, median 20.4%. Day eye-height view improves roof geometry with source-based masked appearance; still substantial facade/vegetation/lighting gaps. Retain 579 fallback. 584 and 588 experimental, not selected.

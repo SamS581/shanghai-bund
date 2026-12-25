@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "case": "holdout-0",
+      "region": "peace",
+      "baselineRGBMAE": 0.16375815856777493,
+      "candidateRGBMAE": 0.07859978402955387,
+      "relativeReduction": 0.5200252328373391
+    },
+    {
+      "case": "holdout-0",
+      "region": "bank",
+      "baselineRGBMAE": 0.14052082768591306,
+      "candidateRGBMAE": 0.10745314900153609,
+      "relativeReduction": 0.23532225954638286
+    },
+    {
+      "case": "holdout-1",
+      "region": "peace",
+      "baselineRGBMAE": 0.15486372549019606,
+      "candidateRGBMAE": 0.128196568627451,
+      "relativeReduction": 0.1721975677540657
+    },
+    {
+      "case": "holdout-1",
+      "region": "bank",
+      "baselineRGBMAE": 0.1038064236111111,
+      "candidateRGBMAE": 0.08899172794117648,
+      "relativeReduction": 0.1427146332045381
+    }
+  ],
+  "medianRelativeReduction": 0.20375991365022428,
+  "limits": "Fixed upper architecture/sky rectangles compare identical camera and denoising; scene illumination/vegetation also contributes error. Geometry projection advantage separately measured. Visual day test no independent same-position daytime ground truth."
+}

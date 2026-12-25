@@ -53,3 +53,13 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes and ma.name.startswith('landmark 580 '):
    q=ma.node_tree.nodes.get('580 day north observed facade toggle')
    if q:q.outputs[0].default_value=float(mode=='day')
+
+# 584: 2025 direct night observations on fixed modeled west landmark surfaces.
+prior_mode_584=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_584(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes:continue
+  for q in ma.node_tree.nodes:
+   if q.name.startswith('584 night north observed facade toggle') or q.name=='584 Bank hip roof night illumination':
+    q.outputs[0].default_value=float(mode=='night')
