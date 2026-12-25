@@ -255,3 +255,15 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if q:q.outputs[0].default_value=.94 if mode=='dusk' else 0.
   q=ma.node_tree.nodes.get('714 inferred night')
   if q:q.outputs[0].default_value=float(q.get('nightWeight',.04)) if mode=='night' else 0.
+
+# 733: physical street texture, anonymous vehicle lamp emissions, inferred
+# warm street lighting. Day retains real surfaces, lights off.
+prior_mode_733=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_733(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes or not ma.name.startswith('730 '):continue
+  q=ma.node_tree.nodes.get('730 traffic lamp strength')
+  if q:q.outputs[0].default_value=float(q.get(mode,0.))
+ for la in bpy.data.lights:
+  if la.name.startswith('733 inferred street pool'):la.energy=float(la.get(mode,0.))

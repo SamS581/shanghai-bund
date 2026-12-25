@@ -1,0 +1,50 @@
+[
+  {
+    "case": "white-29.97",
+    "actual": true,
+    "metrics": {
+      "full": {
+        "pixels": 262144,
+        "beforeMAE": 0.12821979820728302,
+        "afterMAE": 0.13159315288066864,
+        "relativeImprovementPercent": -2.6309156000481133
+      },
+      "streetContext": {
+        "pixels": 33280,
+        "beforeMAE": 0.23584634065628052,
+        "afterMAE": 0.24791035056114197,
+        "relativeImprovementPercent": -5.115199104336915
+      },
+      "visibleRoad": {
+        "pixels": 3242,
+        "beforeMAE": 0.23614488542079926,
+        "afterMAE": 0.23316197097301483,
+        "relativeImprovementPercent": 1.2631713121666845
+      }
+    }
+  },
+  {
+    "case": "white-49.75",
+    "actual": true,
+    "metrics": {
+      "full": {
+        "pixels": 262144,
+        "beforeMAE": 0.1440020054578781,
+        "afterMAE": 0.14638687670230865,
+        "relativeImprovementPercent": -1.656137521729264
+      },
+      "streetContext": {
+        "pixels": 41472,
+        "beforeMAE": 0.2308855652809143,
+        "afterMAE": 0.23991842567920685,
+        "relativeImprovementPercent": -3.912267268550298
+      },
+      "visibleRoad": {
+        "pixels": 2160,
+        "beforeMAE": 0.23581154644489288,
+        "afterMAE": 0.23849008977413177,
+        "relativeImprovementPercent": -1.1358830259250448
+      }
+    }
+  }
+]

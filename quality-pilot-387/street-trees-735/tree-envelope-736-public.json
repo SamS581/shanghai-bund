@@ -1,0 +1,84 @@
+{
+  "replacedExistingTreeEnvelopes": 9,
+  "rows": [
+    {
+      "priorTreeIndex": 0,
+      "template": "plane-tree",
+      "radiusM": 4.756574397610112,
+      "heightM": 12.516541948309042,
+      "laterSupportingCenters": 535,
+      "minimumHorizontalWalkCenterGapM": 13.890381922109757
+    },
+    {
+      "priorTreeIndex": 1,
+      "template": "plane-tree",
+      "radiusM": 4.808846015417836,
+      "heightM": 10.605799551634375,
+      "laterSupportingCenters": 463,
+      "minimumHorizontalWalkCenterGapM": 16.237053015244047
+    },
+    {
+      "priorTreeIndex": 2,
+      "template": "european-beech",
+      "radiusM": 4.150147364528704,
+      "heightM": 12.54365963437546,
+      "laterSupportingCenters": 447,
+      "minimumHorizontalWalkCenterGapM": 13.636483221998002
+    },
+    {
+      "priorTreeIndex": 3,
+      "template": "european-beech",
+      "radiusM": 4.808846015417836,
+      "heightM": 16.194516471961936,
+      "laterSupportingCenters": 108,
+      "minimumHorizontalWalkCenterGapM": 25.196608748563296
+    },
+    {
+      "priorTreeIndex": 4,
+      "template": "european-beech",
+      "radiusM": 4.430011286667337,
+      "heightM": 14.670731324853952,
+      "laterSupportingCenters": 224,
+      "minimumHorizontalWalkCenterGapM": 24.251558330366976
+    },
+    {
+      "priorTreeIndex": 5,
+      "template": "plane-tree",
+      "radiusM": 4.911720676097125,
+      "heightM": 12.564783913123565,
+      "laterSupportingCenters": 273,
+      "minimumHorizontalWalkCenterGapM": 15.936948904851835
+    },
+    {
+      "priorTreeIndex": 7,
+      "template": "plane-tree",
+      "radiusM": 5.042163008327279,
+      "heightM": 14.510507831877304,
+      "laterSupportingCenters": 178,
+      "minimumHorizontalWalkCenterGapM": 24.808222927960742
+    },
+    {
+      "priorTreeIndex": 11,
+      "template": "plane-tree",
+      "radiusM": 4.911720676097125,
+      "heightM": 12.024053801066117,
+      "laterSupportingCenters": 526,
+      "minimumHorizontalWalkCenterGapM": 11.473044259121956
+    },
+    {
+      "priorTreeIndex": 14,
+      "template": "plane-tree",
+      "radiusM": 5.25594901040716,
+      "heightM": 13.137497803157407,
+      "laterSupportingCenters": 544,
+      "minimumHorizontalWalkCenterGapM": 13.298319674564716
+    }
+  ],
+  "skipped": [
+    {
+      "index": 12,
+      "reason": "insufficient later central support"
+    }
+  ],
+  "limits": "Actual previously supported trunk center and bounding envelope retained; alternative botanical geometry/texture and seasonal hue are generic licensed analogues. Actual translated and withheld image evaluation required."
+}

@@ -1,0 +1,20 @@
+{
+  "surfaceFaceCount": 114,
+  "newPaintQuads": 1128,
+  "zebraStripes": 18,
+  "roadStationRangeM": [
+    -39.0,
+    100.0
+  ],
+  "trafficVehicles": 36,
+  "stoppedVehicles": 6,
+  "genericVehicleKinds": {
+    "family-sedan": 25,
+    "suv": 7,
+    "city-bus": 2,
+    "double-deck": 2
+  },
+  "modeControlledStreetPools": 5,
+  "sourcePlan": "https://www.shanghai.gov.cn/nw9822/20200906/0001-9822_397502.html",
+  "limitations": "Historic municipal plan 4 through lanes + 2 stopping bands, lane markings and individual traffic locations simulated. Observed actual signal center from 3 native training views; curb grade remains earlier mapped. No precise current lane survey or real traffic reconstruction."
+}
