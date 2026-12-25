@@ -1,0 +1,423 @@
+{
+  "testedPlanes": 8,
+  "qualifiedPlanes": 1,
+  "rows": [
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 1,
+      "trainingPointsWithinMapGate": 262,
+      "inliersWithin2m": 148,
+      "perAnchorInliers": [
+        48,
+        11,
+        39,
+        50
+      ],
+      "angleDeg": 16.675052815907375,
+      "offsetAtCenterM": 1.7869776775008934,
+      "centerM": [
+        380.385009765625,
+        61.39999842643738,
+        841.8049926757812
+      ],
+      "oldMedianAbsM": 3.4853509050623717,
+      "newMedianAbsM": 1.6048425863772877,
+      "leaveOneAnchorOut": [
+        {
+          "anchorIndex": 0,
+          "leftOutMedianOldM": 4.430786085975697,
+          "leftOutMedianNewM": 1.2183087371460701,
+          "angleDeg": 15.797170189091032,
+          "localOffsetM": 1.5776620752975667,
+          "heldOutPoints": 72
+        },
+        {
+          "anchorIndex": 1,
+          "leftOutMedianOldM": 6.8226334882362245,
+          "leftOutMedianNewM": 3.841244652604287,
+          "angleDeg": 16.695104973043847,
+          "localOffsetM": 1.784335262786946,
+          "heldOutPoints": 28
+        },
+        {
+          "anchorIndex": 2,
+          "leftOutMedianOldM": 3.8896491155474613,
+          "leftOutMedianNewM": 1.1103839454113784,
+          "angleDeg": 17.0,
+          "localOffsetM": 1.6147575229482973,
+          "heldOutPoints": 48
+        },
+        {
+          "anchorIndex": 3,
+          "leftOutMedianOldM": 3.240013210740844,
+          "leftOutMedianNewM": 2.614559943722177,
+          "angleDeg": 15.821214195776445,
+          "localOffsetM": 2.0277069543742843,
+          "heldOutPoints": 114
+        }
+      ],
+      "qualified": true
+    },
+    {
+      "object": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+      "faceIndex": 0,
+      "trainingPointsWithinMapGate": 228,
+      "inliersWithin2m": 103,
+      "perAnchorInliers": [
+        21,
+        13,
+        11,
+        58
+      ],
+      "angleDeg": 7.825506687553469,
+      "offsetAtCenterM": -5.5511266753926645,
+      "centerM": [
+        206.0399932861328,
+        35.549999952316284,
+        657.864990234375
+      ],
+      "oldMedianAbsM": 3.942470648387472,
+      "newMedianAbsM": 2.3685431625641655,
+      "leaveOneAnchorOut": [
+        {
+          "anchorIndex": 0,
+          "leftOutMedianOldM": 3.734744443531582,
+          "leftOutMedianNewM": 2.9678895275554122,
+          "angleDeg": -1.6385895086047753,
+          "localOffsetM": -5.300246053823466,
+          "heldOutPoints": 52
+        },
+        {
+          "anchorIndex": 1,
+          "leftOutMedianOldM": 4.717146352271994,
+          "leftOutMedianNewM": 1.8675971897807546,
+          "angleDeg": 8.580293365919163,
+          "localOffsetM": -5.5709526535239515,
+          "heldOutPoints": 25
+        },
+        {
+          "anchorIndex": 2,
+          "leftOutMedianOldM": 3.1472841487219956,
+          "leftOutMedianNewM": 2.5948229880358644,
+          "angleDeg": 7.557846282218993,
+          "localOffsetM": -5.488241326258819,
+          "heldOutPoints": 31
+        },
+        {
+          "anchorIndex": 3,
+          "leftOutMedianOldM": 3.9267589269766905,
+          "leftOutMedianNewM": 1.9314939486971463,
+          "angleDeg": 5.660343161995489,
+          "localOffsetM": -5.317928869965975,
+          "heldOutPoints": 120
+        }
+      ],
+      "qualified": false
+    },
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 0,
+      "trainingPointsWithinMapGate": 278,
+      "inliersWithin2m": 112,
+      "perAnchorInliers": [
+        16,
+        10,
+        6,
+        80
+      ],
+      "angleDeg": 2.469880513706045,
+      "offsetAtCenterM": -5.774520565176465,
+      "centerM": [
+        350.8000030517578,
+        61.39999842643738,
+        838.1650085449219
+      ],
+      "oldMedianAbsM": 4.885480994826748,
+      "newMedianAbsM": 3.1764565869993646,
+      "leaveOneAnchorOut": [
+        {
+          "anchorIndex": 0,
+          "leftOutMedianOldM": 4.895614777116456,
+          "leftOutMedianNewM": 3.17585385894288,
+          "angleDeg": -1.952227938180762,
+          "localOffsetM": -3.90558601413322,
+          "heldOutPoints": 35
+        },
+        {
+          "anchorIndex": 1,
+          "leftOutMedianOldM": 2.635636612526176,
+          "leftOutMedianNewM": 6.671237905842931,
+          "angleDeg": 1.0786947021739823,
+          "localOffsetM": -6.0306272441693265,
+          "heldOutPoints": 51
+        },
+        {
+          "anchorIndex": 2,
+          "leftOutMedianOldM": 5.916627816690674,
+          "leftOutMedianNewM": 11.076773536959628,
+          "angleDeg": 2.2334913942019265,
+          "localOffsetM": -5.765001268313914,
+          "heldOutPoints": 69
+        },
+        {
+          "anchorIndex": 3,
+          "leftOutMedianOldM": 4.956085041202316,
+          "leftOutMedianNewM": 9.976913451203151,
+          "angleDeg": 5.712723442641025,
+          "localOffsetM": 4.476586923352182,
+          "heldOutPoints": 123
+        }
+      ],
+      "qualified": false
+    },
+    {
+      "object": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+      "faceIndex": 1,
+      "trainingPointsWithinMapGate": 207,
+      "inliersWithin2m": 102,
+      "perAnchorInliers": [
+        21,
+        31,
+        3,
+        47
+      ],
+      "angleDeg": 0.002318052494099772,
+      "offsetAtCenterM": 5.93969557217789,
+      "centerM": [
+        194.71499633789062,
+        35.549999952316284,
+        678.1600036621094
+      ],
+      "oldMedianAbsM": 5.944194200006552,
+      "newMedianAbsM": 2.018675353816705,
+      "leaveOneAnchorOut": [
+        {
+          "anchorIndex": 0,
+          "leftOutMedianOldM": 6.269355099457333,
+          "leftOutMedianNewM": 11.231463447116298,
+          "angleDeg": -0.5307012602419735,
+          "localOffsetM": 5.80766330761764,
+          "heldOutPoints": 66
+        },
+        {
+          "anchorIndex": 1,
+          "leftOutMedianOldM": 5.961374407256345,
+          "leftOutMedianNewM": 7.3924570443547815,
+          "angleDeg": 5.707491929957226,
+          "localOffsetM": 5.886964043501729,
+          "heldOutPoints": 74
+        },
+        {
+          "anchorIndex": 2,
+          "leftOutMedianOldM": 7.367287038971087,
+          "leftOutMedianNewM": 1.850998473804157,
+          "angleDeg": 1.1916112095760951,
+          "localOffsetM": 5.9056633895412896,
+          "heldOutPoints": 4
+        },
+        {
+          "anchorIndex": 3,
+          "leftOutMedianOldM": 5.69101101820546,
+          "leftOutMedianNewM": 11.749263046463891,
+          "angleDeg": 0.49534599384785616,
+          "localOffsetM": -6.424740242788646,
+          "heldOutPoints": 63
+        }
+      ],
+      "qualified": false
+    },
+    {
+      "object": "solid south context 1287050298",
+      "faceIndex": 1,
+      "trainingPointsWithinMapGate": 108,
+      "inliersWithin2m": 46,
+      "perAnchorInliers": [
+        8,
+        7,
+        15,
+        16
+      ],
+      "angleDeg": 13.234199223702776,
+      "offsetAtCenterM": 4.746939464225968,
+      "centerM": [
+        334.8249969482422,
+        57.799999952316284,
+        833.6449890136719
+      ],
+      "oldMedianAbsM": 3.2584892030783847,
+      "newMedianAbsM": 2.9282194293632875,
+      "leaveOneAnchorOut": [
+        {
+          "anchorIndex": 0,
+          "leftOutMedianOldM": 3.0886615053667557,
+          "leftOutMedianNewM": 3.830044804461609,
+          "angleDeg": 9.989919597716435,
+          "localOffsetM": 3.640777953817808,
+          "heldOutPoints": 19
+        },
+        {
+          "anchorIndex": 1,
+          "leftOutMedianOldM": 3.721868262730446,
+          "leftOutMedianNewM": 4.757463455052112,
+          "angleDeg": -4.83106640653008,
+          "localOffsetM": 1.5569385960074829,
+          "heldOutPoints": 17
+        },
+        {
+          "anchorIndex": 2,
+          "leftOutMedianOldM": 3.976908755922846,
+          "leftOutMedianNewM": 2.6881115298314198,
+          "angleDeg": -11.521068545787703,
+          "localOffsetM": -0.2865764516943329,
+          "heldOutPoints": 47
+        },
+        {
+          "anchorIndex": 3,
+          "leftOutMedianOldM": 2.7168070157464053,
+          "leftOutMedianNewM": 3.1677982152002597,
+          "angleDeg": -14.363667105183247,
+          "localOffsetM": -1.7996765802328634,
+          "heldOutPoints": 25
+        }
+      ],
+      "qualified": false
+    },
+    {
+      "object": "solid south context 446933520",
+      "faceIndex": 2,
+      "trainingPointsWithinMapGate": 137,
+      "inliersWithin2m": 80,
+      "perAnchorInliers": [
+        13,
+        11,
+        26,
+        30
+      ],
+      "angleDeg": -7.909594717397468,
+      "offsetAtCenterM": -1.141756229695106,
+      "centerM": [
+        227.77000427246094,
+        39.34999918937683,
+        705.239990234375
+      ],
+      "oldMedianAbsM": 3.0747933131908294,
+      "newMedianAbsM": 1.4094645733306908,
+      "leaveOneAnchorOut": [
+        {
+          "anchorIndex": 0,
+          "leftOutMedianOldM": 1.7780159215506206,
+          "leftOutMedianNewM": 5.768613021937561,
+          "angleDeg": -16.953405951418375,
+          "localOffsetM": 2.539252986090657,
+          "heldOutPoints": 17
+        },
+        {
+          "anchorIndex": 1,
+          "leftOutMedianOldM": 2.2137299230621164,
+          "leftOutMedianNewM": 5.636305102768422,
+          "angleDeg": -16.999999993875832,
+          "localOffsetM": 2.550511169611755,
+          "heldOutPoints": 17
+        },
+        {
+          "anchorIndex": 2,
+          "leftOutMedianOldM": 3.545505381705029,
+          "leftOutMedianNewM": 1.5146574280350267,
+          "angleDeg": -7.602831706287573,
+          "localOffsetM": -1.046313113159576,
+          "heldOutPoints": 44
+        },
+        {
+          "anchorIndex": 3,
+          "leftOutMedianOldM": 3.0747933131908294,
+          "leftOutMedianNewM": 1.977564577874904,
+          "angleDeg": -8.001849926217888,
+          "localOffsetM": -1.0636013415169336,
+          "heldOutPoints": 59
+        }
+      ],
+      "qualified": false
+    },
+    {
+      "object": "solid south context 1287050298",
+      "faceIndex": 3,
+      "trainingPointsWithinMapGate": 110,
+      "inliersWithin2m": 55,
+      "perAnchorInliers": [
+        12,
+        2,
+        2,
+        39
+      ],
+      "angleDeg": 10.84692358905598,
+      "offsetAtCenterM": -1.3921178446083007,
+      "centerM": [
+        320.4499969482422,
+        57.799999952316284,
+        805.8200073242188
+      ],
+      "oldMedianAbsM": 3.7231713077757584,
+      "newMedianAbsM": 2.024916263467633,
+      "leaveOneAnchorOut": [
+        {
+          "anchorIndex": 1,
+          "leftOutMedianOldM": 5.319079999446169,
+          "leftOutMedianNewM": 8.565070172486532,
+          "angleDeg": 10.82049313172231,
+          "localOffsetM": -1.3832070054094807,
+          "heldOutPoints": 11
+        },
+        {
+          "anchorIndex": 2,
+          "leftOutMedianOldM": 7.191471855191491,
+          "leftOutMedianNewM": 6.677076797118474,
+          "angleDeg": 10.918419680324293,
+          "localOffsetM": -1.430450424177142,
+          "heldOutPoints": 7
+        }
+      ],
+      "qualified": false
+    },
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 2,
+      "trainingPointsWithinMapGate": 119,
+      "inliersWithin2m": 54,
+      "perAnchorInliers": [
+        9,
+        4,
+        25,
+        16
+      ],
+      "angleDeg": 15.95016146370383,
+      "offsetAtCenterM": 1.6906548394333816,
+      "centerM": [
+        366.5500030517578,
+        61.39999842643738,
+        868.1650085449219
+      ],
+      "oldMedianAbsM": 5.016334539119038,
+      "newMedianAbsM": 2.878377911644696,
+      "leaveOneAnchorOut": [
+        {
+          "anchorIndex": 0,
+          "leftOutMedianOldM": 5.215667167862753,
+          "leftOutMedianNewM": 5.975269226885032,
+          "angleDeg": 16.089084398984745,
+          "localOffsetM": 1.6818425259675012,
+          "heldOutPoints": 29
+        },
+        {
+          "anchorIndex": 1,
+          "leftOutMedianOldM": 4.3990326146290055,
+          "leftOutMedianNewM": 3.05888498038411,
+          "angleDeg": 16.571424940856648,
+          "localOffsetM": 1.4874024843266611,
+          "heldOutPoints": 9
+        }
+      ],
+      "qualified": false
+    }
+  ],
+  "limits": "Constrained vertical consensus from training stereo, three-anchor leave-one-out stability. Even qualifying offsets require real source facade identity and actual beauty validation."
+}

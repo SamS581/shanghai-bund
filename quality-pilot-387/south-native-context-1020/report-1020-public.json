@@ -1,0 +1,79 @@
+{
+  "candidateFaces": 10,
+  "qualifiedFaces": 0,
+  "qualifiedObjects": 0,
+  "supportedTexels": 0,
+  "results": [
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 1,
+      "coverage": 0.0,
+      "supportedTexels": 0,
+      "reference": "train-100"
+    },
+    {
+      "object": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+      "faceIndex": 0,
+      "coverage": 0.011433804290947149,
+      "supportedTexels": 437,
+      "reference": "train-100"
+    },
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 0,
+      "coverage": 0.020610446821900566,
+      "supportedTexels": 1834,
+      "reference": "train-285"
+    },
+    {
+      "object": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+      "faceIndex": 1,
+      "coverage": 0.0,
+      "supportedTexels": 0,
+      "reference": "train-100"
+    },
+    {
+      "object": "solid south context 1287050298",
+      "faceIndex": 1,
+      "coverage": 0.0,
+      "supportedTexels": 0,
+      "reference": "train-100"
+    },
+    {
+      "object": "solid south context 446933520",
+      "faceIndex": 2,
+      "coverage": 0.0,
+      "supportedTexels": 0,
+      "reference": "train-100"
+    },
+    {
+      "object": "solid south context 1287050298",
+      "faceIndex": 3,
+      "coverage": 0.009944153179849556,
+      "supportedTexels": 1047,
+      "reference": "train-100"
+    },
+    {
+      "object": "solid south context 446933520",
+      "faceIndex": 3,
+      "coverage": 0.006971595459041876,
+      "supportedTexels": 296,
+      "reference": "train-191"
+    },
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 2,
+      "coverage": 0.0,
+      "supportedTexels": 0,
+      "reference": "train-100"
+    },
+    {
+      "object": "solid south context 495105937",
+      "faceIndex": 2,
+      "coverage": 0.0,
+      "supportedTexels": 0,
+      "reference": "train-100"
+    }
+  ],
+  "limits": "Fixed mapped plane candidate, native training crops, nearest cross-supported depth within six source pixels and 1.2%/5m axial distance, two viewpoints separated by >60m and color mean difference <28. Resampled texels not independent pixels."
+}

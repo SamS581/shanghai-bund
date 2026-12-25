@@ -1,0 +1,40 @@
+{
+  "planeOriginM": [
+    -79.64,
+    0.0,
+    -148.39
+  ],
+  "axisWorld": [
+    -0.01818799648791692,
+    0.0,
+    -0.9998345847107688
+  ],
+  "normalWorld": [
+    0.9998345847107688,
+    0.0,
+    -0.01818799648791692
+  ],
+  "uBoundsM": [
+    0.3,
+    19.443274110161784
+  ],
+  "vBoundsM": [
+    3.5,
+    39.0
+  ],
+  "imageSize": [
+    580,
+    1050
+  ],
+  "supportedTexels": 456162,
+  "smallEnclosedPrimaryPhotoFillTexels": 2351,
+  "coverage": 0.7528949096880131,
+  "sourceContributions": {
+    "train--136": 434454,
+    "train--114": 21385,
+    "train--95": 2674,
+    "train--75": 0
+  },
+  "primarySource": "train--136",
+  "limits": "Native calibrated multi-view training patch projection on existing planar east wall. One source per texel, no blending, structural patch agreement across at least two photographs, window illumination may vary. Bounded fully enclosed holes use unaltered primary photo, separately labeled inferred support. No lower street people or vehicles. Actual new-view render required."
+}

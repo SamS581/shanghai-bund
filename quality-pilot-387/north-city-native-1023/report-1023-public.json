@@ -1,0 +1,30 @@
+{
+  "views": [
+    {
+      "cameraStationM": -189.0190887451172,
+      "unilateral": 19765,
+      "crossSupported": 9628,
+      "crossSupportedTwice": 3415
+    },
+    {
+      "cameraStationM": -91.32209014892578,
+      "unilateral": 23731,
+      "crossSupported": 11019,
+      "crossSupportedTwice": 3345
+    },
+    {
+      "cameraStationM": 58.65166091918945,
+      "unilateral": 20061,
+      "crossSupported": 7565,
+      "crossSupportedTwice": 2203
+    },
+    {
+      "cameraStationM": 249.60675048828125,
+      "unilateral": 13048,
+      "crossSupported": 3341,
+      "crossSupportedTwice": 627
+    }
+  ],
+  "totalCrossSupported": 31553,
+  "limits": "Calibrated native 900x640 telephoto crops, each source has distinct pose, 174 log-depth planes with subplane minima; cross supported at 2.5% or 5m. Only selected longitudinal city crop building pixels. Not yet complete surface or a render."
+}
