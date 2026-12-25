@@ -23,7 +23,7 @@ for part in [0,1]:
  for f in patch:
   idx=f.material_index
   if idx not in newmat:
-   old=old_mats[idx];ma=old.copy();ma.name=f'657 observed flank facade {part} original {idx}';me.materials.append(ma);newmat[idx]=len(me.materials)-1
+   old=old_mats[idx];ma=old.copy();ma.name=f'landmark 657 observed flank facade {part} original {idx}';me.materials.append(ma);newmat[idx]=len(me.materials)-1
    n=ma.node_tree.nodes;l=ma.node_tree.links;out=next(q for q in n if q.type=='OUTPUT_MATERIAL');prev=out.inputs['Surface'].links[0].from_socket;geo=n.new('ShaderNodeNewGeometry');sub=n.new('ShaderNodeVectorMath');sub.operation='SUBTRACT';l.new(geo.outputs['Position'],sub.inputs[0]);sub.inputs[1].default_value=cb;dot=n.new('ShaderNodeVectorMath');dot.operation='DOT_PRODUCT';l.new(sub.outputs[0],dot.inputs[0]);dot.inputs[1].default_value=nb
    def val(op,a,b):
     q=n.new('ShaderNodeMath');q.operation=op

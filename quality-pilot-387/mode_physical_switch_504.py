@@ -172,7 +172,7 @@ prior_mode_657=apply_optional_mode
 def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
  prior_mode_657(mode,enable_near,enable_day_ground)
  for ma in bpy.data.materials:
-  if ma.use_nodes and ma.name.startswith('657 '):
+  if ma.use_nodes and ma.name.startswith(('657 ','landmark 657 ')):
    q=ma.node_tree.nodes.get('657 native facade dusk')
    if q:q.outputs[0].default_value=.95 if mode=='dusk' else 0.
    q=ma.node_tree.nodes.get('603 observed day architecture toggle')
@@ -186,3 +186,14 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes:
    q=ma.node_tree.nodes.get('660 night only')
    if q:q.outputs[0].default_value=float(mode=='night')
+
+# 666: measured Customs facade window plane, actual static native dusk color.
+prior_mode_666=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_666(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('landmark 666 '):
+   q=ma.node_tree.nodes.get('666 native facade dusk')
+   if q:q.outputs[0].default_value=.95 if mode=='dusk' else 0.
+   q=ma.node_tree.nodes.get('603 observed day architecture toggle')
+   if q:q.outputs[0].default_value=float(mode=='day')
