@@ -1,0 +1,17 @@
+{
+  "clusters": [
+    {
+      "cluster": "northern",
+      "roofCenterDistanceToMeasuredFrontM": 0.29377952787232436,
+      "maxComponentCenterHorizontalDistanceFromRoofFrontM": 0.8125887661701277,
+      "meshComponents": 23
+    },
+    {
+      "cluster": "southern",
+      "roofCenterDistanceToMeasuredFrontM": 0.26109166531123634,
+      "maxComponentCenterHorizontalDistanceFromRoofFrontM": 0.8117451072477111,
+      "meshComponents": 23
+    }
+  ],
+  "limits": "Corrected exact affine mesh transformation. The physical roof center is behind the measured front edge, and component distances should remain within a kiosk-sized footprint; image validation pending."
+}
