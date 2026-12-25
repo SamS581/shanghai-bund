@@ -1,0 +1,24 @@
+{
+  "panoramax": {
+    "query": "https://api.panoramax.xyz/api/search",
+    "bbox": [
+      121.4875,
+      31.236,
+      121.494,
+      31.245
+    ],
+    "features": 0,
+    "status": "successful empty response"
+  },
+  "kartaview": {
+    "endpoint": "https://api.kartaview.org/2.0/photo/",
+    "queryCount": 2,
+    "status": "500 internal server error for both queries; legacy endpoint inaccessible",
+    "conclusion": "Coverage remains unverified; do not claim no imagery."
+  },
+  "documentation": [
+    "https://docs.panoramax.fr/federated-catalog/overview/",
+    "https://kartaview.org/doc/photos"
+  ],
+  "limits": "No new source images acquired or embedded."
+}

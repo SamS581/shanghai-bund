@@ -1,0 +1,11 @@
+{
+  "candidateFaces": 238,
+  "facesWithMin8PctCoverage": 44,
+  "supportedM2": 11.86084813763707,
+  "supportedTexels": 128657,
+  "supportAtLeast2TrainingImages": true,
+  "limits": "Approximate existing geometry; native photograph color, not true isolated albedo; only static labels plus depth-consistent samples. Reject any textures with misplaced geometry after visual review. Whole-photo holdouts excluded.",
+  "selectedTrialCount": 3,
+  "independentViewCountWithStaticMask": 2,
+  "limitations": "Texture candidates selected visual consistency; measured geometry and rendered independent test still pending. No unsupported fill."
+}

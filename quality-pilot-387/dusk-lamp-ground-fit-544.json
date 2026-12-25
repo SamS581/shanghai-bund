@@ -1,0 +1,33 @@
+{
+  "actualTrainingCameraCount": 94,
+  "reservedTrainingCameraCount": 25,
+  "staticGroundPointCount": 185608,
+  "flatAmbientReservedError": 0.39855192955273594,
+  "models": [
+    {
+      "directionalEnergyFraction": 0.0,
+      "relativeScale": 5.608218648937729,
+      "trainingMedianCenteredLogLumaError": 0.4105368097296105,
+      "reservedTrainingCameraMedianCenteredLogLumaError": 0.39410818550502014
+    },
+    {
+      "directionalEnergyFraction": 0.3,
+      "relativeScale": 2.4723791615818036,
+      "trainingMedianCenteredLogLumaError": 0.41135904319593625,
+      "reservedTrainingCameraMedianCenteredLogLumaError": 0.39534279406691525
+    },
+    {
+      "directionalEnergyFraction": 0.7,
+      "relativeScale": 1.3656886266242132,
+      "trainingMedianCenteredLogLumaError": 0.41177380729618057,
+      "reservedTrainingCameraMedianCenteredLogLumaError": 0.395742257140183
+    },
+    {
+      "directionalEnergyFraction": 1.0,
+      "relativeScale": 1.0133297204097331,
+      "trainingMedianCenteredLogLumaError": 0.41194531969225406,
+      "reservedTrainingCameraMedianCenteredLogLumaError": 0.3958793298923352
+    }
+  ],
+  "limits": "Exposure and reflectance not separately calibrated; assumes median-centered luminance and ignores cast shadows/occluding people. Relative dusk lamp illumination model only. No whole-photo holdouts used, no night photometry claim."
+}

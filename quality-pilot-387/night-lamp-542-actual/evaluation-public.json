@@ -1,0 +1,26 @@
+{
+  "actualRenders": 6,
+  "denoisedActualRenders": 6,
+  "relativeForegroundChanges": [
+    {
+      "station": "Northern east, center",
+      "foregroundMeanBefore": 0.17721662151702786,
+      "foregroundMeanAfter": 0.2290247678018576,
+      "meanRGBChange": 0.017103818806168302
+    },
+    {
+      "station": "North along promenade, translated",
+      "foregroundMeanBefore": 0.1277519887340901,
+      "foregroundMeanAfter": 0.15874327055383555,
+      "meanRGBChange": 0.01638278377757353
+    },
+    {
+      "station": "Southern east, translated",
+      "foregroundMeanBefore": 0.1750810973512212,
+      "foregroundMeanAfter": 0.24342656733746132,
+      "meanRGBChange": 0.02767892156862745
+    }
+  ],
+  "decision": "Retain baseline point distribution. Actual directional renders only modestly change light distribution; available dusk ground fit does not support promotion. Night photometry not independently acquired. Denoise actual proof only.",
+  "limits": "No new geometry or night appearance accuracy claim."
+}
