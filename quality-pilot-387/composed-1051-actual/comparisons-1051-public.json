@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "case": "north-east-day",
+      "sameCamera": true,
+      "meanAbs8bitChange": 5.485659993489583,
+      "changedAbove8LevelsPct": 32.869384765625,
+      "actualBoth": true
+    },
+    {
+      "case": "central-west-night",
+      "sameCamera": true,
+      "meanAbs8bitChange": 1.2644767252604168,
+      "changedAbove8LevelsPct": 2.96875,
+      "actualBoth": true
+    },
+    {
+      "case": "southern-architecture-dusk",
+      "sameCamera": true,
+      "meanAbs8bitChange": 1.0816780598958333,
+      "changedAbove8LevelsPct": 3.294921875,
+      "actualBoth": true
+    },
+    {
+      "case": "north-longitudinal-day",
+      "sameCamera": true,
+      "meanAbs8bitChange": 0.9753434244791667,
+      "changedAbove8LevelsPct": 3.339599609375,
+      "actualBoth": true
+    }
+  ],
+  "limits": "Actual matched walking positions, no reference photo at eye height. Earlier 925 baseline includes earlier selected materials; difference is descriptive not objective realism score."
+}

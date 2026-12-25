@@ -1,0 +1,38 @@
+{
+  "directions": [
+    {
+      "direction": "north",
+      "visualLengthM": 184.75381324513575,
+      "widthRangeM": [
+        11.390446464289525,
+        22.0
+      ],
+      "westTrainingPicks": 13,
+      "medianApproximateWestResidualM": 0.496221513952515,
+      "supportedSurfaceM2": 38.65056655452882,
+      "atlasCoverage": 0.018098112824675324,
+      "atlasResolution": [
+        256,
+        1232
+      ]
+    },
+    {
+      "direction": "south",
+      "visualLengthM": 152.0,
+      "widthRangeM": [
+        16.65927982701305,
+        24.0
+      ],
+      "westTrainingPicks": 14,
+      "medianApproximateWestResidualM": 2.6558692791194716,
+      "supportedSurfaceM2": 134.4022637631743,
+      "atlasCoverage": 0.04073825813609468,
+      "atlasResolution": [
+        256,
+        1014
+      ]
+    }
+  ],
+  "mapAttribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0, API 0.6 tiles Dec25 2026",
+  "limits": "Visual-only approximate exterior extension, kept separate from route envelope. Apparent western base edges inverted using captured-end grade, robust fit; no exact grade/width beyond captures. Source atlas contains pixels with at least two static-classified agreeing training observations, no reserve fitting. Uncovered region is visually estimated. Actual scene seam adjustment and independent actual renderer comparison pending."
+}
