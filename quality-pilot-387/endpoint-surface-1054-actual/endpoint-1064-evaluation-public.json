@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "case": "north-holdout--195.41",
+      "baseWholeMAE": 0.1622130274772644,
+      "candidateWholeMAE": 0.15864257514476776,
+      "groundPixels": 27207,
+      "groundBaseMAE": 0.10834837704896927,
+      "groundCandidateMAE": 0.057410985231399536,
+      "staticPixels": 53757,
+      "staticBaseMAE": 0.17642517387866974,
+      "staticCandidateMAE": 0.15115386247634888
+    },
+    {
+      "case": "south-holdout-281.92",
+      "baseWholeMAE": 0.1927395462989807,
+      "candidateWholeMAE": 0.19043304026126862,
+      "groundPixels": 27238,
+      "groundBaseMAE": 0.12414218485355377,
+      "groundCandidateMAE": 0.10333992540836334,
+      "staticPixels": 31033,
+      "staticBaseMAE": 0.12592503428459167,
+      "staticCandidateMAE": 0.10748803615570068
+    },
+    {
+      "case": "north-eye",
+      "novelEyeHeight": true,
+      "meanAbsChange": 0.028727415949106216,
+      "matchedReference": false
+    },
+    {
+      "case": "south-eye",
+      "novelEyeHeight": true,
+      "meanAbsChange": 0.016743484884500504,
+      "matchedReference": false
+    }
+  ],
+  "limits": "Matched source poses frozen; dynamic people differ and are excluded from static/ground masks. Eye-height views are actual same-camera visual comparisons only. Candidate exterior geometry not new navigation."
+}
