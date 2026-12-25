@@ -1,0 +1,26 @@
+{
+  "buildings": [],
+  "report": {
+    "source": "OpenStreetMap contributors ODbL 1.0, official API central east map extract",
+    "sourceURLs": [
+      "https://api.openstreetmap.org/api/0.6/map?bbox=121.489807,31.233401,121.504516,31.245999"
+    ],
+    "extractCounts": [
+      {
+        "file": "core.osm",
+        "nodes": 13155,
+        "ways": 1240
+      }
+    ],
+    "addedFootprints": 0,
+    "heightSourceCounts": {},
+    "reservedStereoHeightFits": [],
+    "rejected": {
+      "knownId": 144,
+      "duplicateFootprint": 21,
+      "insideRiver": 0,
+      "invalid": 2
+    },
+    "limits": "Actual mapped geographic footprints. Height tags as mapped, levels approximate, missing heights conservative defaults or verified multi-reference stereo estimates. No exact building survey."
+  }
+}
