@@ -1,0 +1,30 @@
+{
+  "views": [
+    {
+      "cameraStationM": 17.50063705444336,
+      "unilateral": 7927,
+      "crossSupported": 3105,
+      "crossSupportedTwice": 558
+    },
+    {
+      "cameraStationM": 100.35210418701172,
+      "unilateral": 9541,
+      "crossSupported": 4243,
+      "crossSupportedTwice": 777
+    },
+    {
+      "cameraStationM": 191.1859130859375,
+      "unilateral": 11746,
+      "crossSupported": 4119,
+      "crossSupportedTwice": 853
+    },
+    {
+      "cameraStationM": 285.2237243652344,
+      "unilateral": 11346,
+      "crossSupported": 3707,
+      "crossSupportedTwice": 1131
+    }
+  ],
+  "totalCrossSupported": 15174,
+  "limits": "Calibrated native 800x680 telephoto crops, each source has distinct pose, 174 log-depth planes with subplane minima; cross supported at 2.5% or 5m. Only southern city crop building pixels. Not yet complete surface or a render."
+}

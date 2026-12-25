@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "view": "north-reserve",
+      "sourceOccupancy": 0.4076628616753457,
+      "roiPixels": 28997,
+      "baseOccupancy": 0.1420491775011208,
+      "baseAbsoluteOccupancyError": 0.26561368417422493,
+      "candidateOccupancy": 0.14853260682139532,
+      "candidateAbsoluteOccupancyError": 0.25913025485395036
+    },
+    {
+      "view": "south-reserve",
+      "sourceOccupancy": 0.3685548431156808,
+      "roiPixels": 26357,
+      "baseOccupancy": 0.16891148461509276,
+      "baseAbsoluteOccupancyError": 0.19964335850058806,
+      "candidateOccupancy": 0.26657055051788897,
+      "candidateAbsoluteOccupancyError": 0.10198429259779185
+    }
+  ],
+  "limits": "Whole-photo heldout source person labels and actual rendered object IDs in same projected conservative volume. Aggregate density only, dynamic and exact people intentionally not reproduced."
+}

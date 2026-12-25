@@ -1,0 +1,651 @@
+{
+  "crossSupportedMeasuredPoints": 15174,
+  "testedVerticalFaces": 43,
+  "candidateAssignedPoints": 2861,
+  "rows": [
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 1,
+      "candidatePointsWithin18m": 397,
+      "within6m": 204,
+      "within3m": 114,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 114,
+          "medianPlaneOffsetM": 6.726296392985184,
+          "madM": 1.985138288147458
+        },
+        {
+          "anchorIndex": 1,
+          "samples": 29,
+          "medianPlaneOffsetM": 6.545314742602972,
+          "madM": 1.619070900407042
+        },
+        {
+          "anchorIndex": 2,
+          "samples": 71,
+          "medianPlaneOffsetM": 4.651464282546872,
+          "madM": 3.7903969732723315
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 183,
+          "medianPlaneOffsetM": -2.4437894816439325,
+          "madM": 3.837691215884143
+        }
+      ],
+      "planeNormalM": [
+        0.8854617095484111,
+        -0.0,
+        -0.4647123421253252
+      ],
+      "faceWidthM": 33.89193393910875,
+      "heightRangeM": [
+        -3.4000000953674316,
+        126.19999694824219
+      ]
+    },
+    {
+      "object": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+      "faceIndex": 0,
+      "candidatePointsWithin18m": 291,
+      "within6m": 184,
+      "within3m": 94,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 60,
+          "medianPlaneOffsetM": -0.6831392476712062,
+          "madM": 3.425628609456938
+        },
+        {
+          "anchorIndex": 1,
+          "samples": 29,
+          "medianPlaneOffsetM": -3.7749917032882063,
+          "madM": 3.2346490263661707
+        },
+        {
+          "anchorIndex": 2,
+          "samples": 45,
+          "medianPlaneOffsetM": 0.03007080714651062,
+          "madM": 5.545745782529386
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 157,
+          "medianPlaneOffsetM": -3.9109513446655932,
+          "madM": 2.957849285596809
+        }
+      ],
+      "planeNormalM": [
+        -0.2836701215664321,
+        0.0,
+        -0.9589219270255976
+      ],
+      "faceWidthM": 34.93506515583698,
+      "heightRangeM": [
+        -3.4000000953674316,
+        74.5
+      ]
+    },
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 0,
+      "candidatePointsWithin18m": 265,
+      "within6m": 149,
+      "within3m": 78,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 45,
+          "medianPlaneOffsetM": -7.006722959985595,
+          "madM": 4.384680454162018
+        },
+        {
+          "anchorIndex": 1,
+          "samples": 52,
+          "medianPlaneOffsetM": 0.7162017043180287,
+          "madM": 3.1781190607814587
+        },
+        {
+          "anchorIndex": 2,
+          "samples": 53,
+          "medianPlaneOffsetM": 5.376305076376897,
+          "madM": 1.6712697034500312
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 115,
+          "medianPlaneOffsetM": -5.433473597370184,
+          "madM": 2.4365055265990625
+        }
+      ],
+      "planeNormalM": [
+        -0.46378642708344386,
+        -0.0,
+        -0.8859470356929772
+      ],
+      "faceWidthM": 49.00971692260561,
+      "heightRangeM": [
+        -3.4000000953674316,
+        126.19999694824219
+      ]
+    },
+    {
+      "object": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+      "faceIndex": 1,
+      "candidatePointsWithin18m": 218,
+      "within6m": 107,
+      "within3m": 24,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 62,
+          "medianPlaneOffsetM": -0.7340431136524379,
+          "madM": 6.285788776223157
+        },
+        {
+          "anchorIndex": 1,
+          "samples": 75,
+          "medianPlaneOffsetM": 4.913730570687522,
+          "madM": 5.104299901069853
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 74,
+          "medianPlaneOffsetM": 5.6119575350290924,
+          "madM": 0.6795514348047522
+        }
+      ],
+      "planeNormalM": [
+        -0.9427801561201328,
+        0.0,
+        0.33341502249613475
+      ],
+      "faceWidthM": 32.54204331372432,
+      "heightRangeM": [
+        -3.4000000953674316,
+        74.5
+      ]
+    },
+    {
+      "object": "solid south context 1287050298",
+      "faceIndex": 1,
+      "candidatePointsWithin18m": 132,
+      "within6m": 89,
+      "within3m": 49,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 22,
+          "medianPlaneOffsetM": -1.2290774022391364,
+          "madM": 3.281927061188665
+        },
+        {
+          "anchorIndex": 2,
+          "samples": 39,
+          "medianPlaneOffsetM": 1.7364515399637568,
+          "madM": 2.321904751136101
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 57,
+          "medianPlaneOffsetM": -11.768291466464873,
+          "madM": 3.713469909745209
+        }
+      ],
+      "planeNormalM": [
+        0.45791720290998145,
+        0.0,
+        0.8889948454738636
+      ],
+      "faceWidthM": 61.473915371639904,
+      "heightRangeM": [
+        -3.4000000953674316,
+        119.0
+      ]
+    },
+    {
+      "object": "solid south context 446933520",
+      "faceIndex": 2,
+      "candidatePointsWithin18m": 198,
+      "within6m": 87,
+      "within3m": 65,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 33,
+          "medianPlaneOffsetM": -1.3881742039392113,
+          "madM": 5.767613518181224
+        },
+        {
+          "anchorIndex": 1,
+          "samples": 63,
+          "medianPlaneOffsetM": 2.402787669686678,
+          "madM": 11.216094915693063
+        },
+        {
+          "anchorIndex": 2,
+          "samples": 48,
+          "medianPlaneOffsetM": 10.023416211577052,
+          "madM": 7.091159318475411
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 54,
+          "medianPlaneOffsetM": -2.7963057614315585,
+          "madM": 3.017060742645023
+        }
+      ],
+      "planeNormalM": [
+        -0.7754302829527859,
+        -0.0,
+        0.6314331922537507
+      ],
+      "faceWidthM": 50.139910366616164,
+      "heightRangeM": [
+        -3.4000000953674316,
+        82.0999984741211
+      ]
+    },
+    {
+      "object": "solid south context 1287050298",
+      "faceIndex": 3,
+      "candidatePointsWithin18m": 152,
+      "within6m": 70,
+      "within3m": 41,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 44,
+          "medianPlaneOffsetM": -4.5022340199367425,
+          "madM": 6.805088418026342
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 81,
+          "medianPlaneOffsetM": -6.9881582334137,
+          "madM": 6.029622995728323
+        }
+      ],
+      "planeNormalM": [
+        -0.45772301870926635,
+        0.0,
+        -0.8890948420408682
+      ],
+      "faceWidthM": 61.4782597733222,
+      "heightRangeM": [
+        -3.4000000953674316,
+        119.0
+      ]
+    },
+    {
+      "object": "solid south context 446933520",
+      "faceIndex": 3,
+      "candidatePointsWithin18m": 99,
+      "within6m": 69,
+      "within3m": 38,
+      "perAnchor": [
+        {
+          "anchorIndex": 2,
+          "samples": 47,
+          "medianPlaneOffsetM": -2.401423657433866,
+          "madM": 1.2168188742034367
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 40,
+          "medianPlaneOffsetM": -1.6901967855424704,
+          "madM": 5.27091150910427
+        }
+      ],
+      "planeNormalM": [
+        -0.3283232978318352,
+        -0.0,
+        -0.9445654091172448
+      ],
+      "faceWidthM": 35.391929826250625,
+      "heightRangeM": [
+        -3.4000000953674316,
+        82.0999984741211
+      ]
+    },
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 2,
+      "candidatePointsWithin18m": 328,
+      "within6m": 67,
+      "within3m": 35,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 81,
+          "medianPlaneOffsetM": 9.81193005751484,
+          "madM": 5.957679450825873
+        },
+        {
+          "anchorIndex": 2,
+          "samples": 121,
+          "medianPlaneOffsetM": 9.655829677457398,
+          "madM": 3.7675949086595946
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 113,
+          "medianPlaneOffsetM": 8.404824299867645,
+          "madM": 4.409322629070784
+        }
+      ],
+      "planeNormalM": [
+        0.4634657184667773,
+        -0.0,
+        0.8861148502344794
+      ],
+      "faceWidthM": 49.00043534564936,
+      "heightRangeM": [
+        -3.4000000953674316,
+        126.19999694824219
+      ]
+    },
+    {
+      "object": "solid south context 495105937",
+      "faceIndex": 2,
+      "candidatePointsWithin18m": 86,
+      "within6m": 66,
+      "within3m": 2,
+      "perAnchor": [
+        {
+          "anchorIndex": 2,
+          "samples": 39,
+          "medianPlaneOffsetM": 5.439386090313684,
+          "madM": 0.7930847543098976
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 33,
+          "medianPlaneOffsetM": 4.842149718729344,
+          "madM": 0.7779271479982777
+        }
+      ],
+      "planeNormalM": [
+        -0.894551400788054,
+        0.0,
+        0.44696508963019776
+      ],
+      "faceWidthM": 32.12782430283664,
+      "heightRangeM": [
+        -3.4000000953674316,
+        68.0999984741211
+      ]
+    },
+    {
+      "object": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+      "faceIndex": 10,
+      "candidatePointsWithin18m": 58,
+      "within6m": 58,
+      "within3m": 47,
+      "perAnchor": [
+        {
+          "anchorIndex": 3,
+          "samples": 37,
+          "medianPlaneOffsetM": -2.4242509702131776,
+          "madM": 0.8759820200746142
+        }
+      ],
+      "planeNormalM": [
+        0.7643246345216047,
+        0.0,
+        -0.644831647070315
+      ],
+      "faceWidthM": 13.72452196433619,
+      "heightRangeM": [
+        -3.4000000953674316,
+        74.5
+      ]
+    },
+    {
+      "object": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+      "faceIndex": 11,
+      "candidatePointsWithin18m": 40,
+      "within6m": 35,
+      "within3m": 23,
+      "perAnchor": [
+        {
+          "anchorIndex": 3,
+          "samples": 20,
+          "medianPlaneOffsetM": -2.896433423827041,
+          "madM": 0.8439314673539395
+        }
+      ],
+      "planeNormalM": [
+        0.17856217233041352,
+        0.0,
+        -0.9839286308531955
+      ],
+      "faceWidthM": 8.008715912636376,
+      "heightRangeM": [
+        -3.4000000953674316,
+        74.5
+      ]
+    },
+    {
+      "object": "solid south context 495105937",
+      "faceIndex": 3,
+      "candidatePointsWithin18m": 27,
+      "within6m": 27,
+      "within3m": 19,
+      "perAnchor": [
+        {
+          "anchorIndex": 3,
+          "samples": 26,
+          "medianPlaneOffsetM": 2.8545023344985223,
+          "madM": 0.3070743672363574
+        }
+      ],
+      "planeNormalM": [
+        0.4431776394016417,
+        0.0,
+        0.8964338123555964
+      ],
+      "faceWidthM": 30.755172804329924,
+      "heightRangeM": [
+        -3.4000000953674316,
+        68.0999984741211
+      ]
+    },
+    {
+      "object": "solid south context 446933520",
+      "faceIndex": 4,
+      "candidatePointsWithin18m": 218,
+      "within6m": 24,
+      "within3m": 20,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 22,
+          "medianPlaneOffsetM": 3.5014659152394803,
+          "madM": 10.249795398698685
+        },
+        {
+          "anchorIndex": 2,
+          "samples": 84,
+          "medianPlaneOffsetM": -10.25022367478911,
+          "madM": 0.9066386355007374
+        },
+        {
+          "anchorIndex": 3,
+          "samples": 111,
+          "medianPlaneOffsetM": -9.95397262319215,
+          "madM": 0.9390794337031014
+        }
+      ],
+      "planeNormalM": [
+        0.7569007513890256,
+        -0.0,
+        -0.6535298405939307
+      ],
+      "faceWidthM": 86.77490748324487,
+      "heightRangeM": [
+        -3.4000000953674316,
+        82.0999984741211
+      ]
+    },
+    {
+      "object": "solid south context 1287050297",
+      "faceIndex": 3,
+      "candidatePointsWithin18m": 98,
+      "within6m": 14,
+      "within3m": 4,
+      "perAnchor": [
+        {
+          "anchorIndex": 0,
+          "samples": 23,
+          "medianPlaneOffsetM": -11.698591565520196,
+          "madM": 1.4854379633809618
+        },
+        {
+          "anchorIndex": 1,
+          "samples": 34,
+          "medianPlaneOffsetM": -9.984802154799144,
+          "madM": 1.9387439475675672
+        },
+        {
+          "anchorIndex": 2,
+          "samples": 22,
+          "medianPlaneOffsetM": -11.407888132162519,
+          "madM": 0.8009822964698525
+        }
+      ],
+      "planeNormalM": [
+        -0.8853340460390189,
+        -0.0,
+        0.46495551069342134
+      ],
+      "faceWidthM": 33.87420868829122,
+      "heightRangeM": [
+        -3.4000000953674316,
+        126.19999694824219
+      ]
+    },
+    {
+      "object": "solid south context 446933520",
+      "faceIndex": 6,
+      "candidatePointsWithin18m": 38,
+      "within6m": 14,
+      "within3m": 12,
+      "perAnchor": [
+        {
+          "anchorIndex": 3,
+          "samples": 20,
+          "medianPlaneOffsetM": 13.44913212961086,
+          "madM": 2.135530400741388
+        }
+      ],
+      "planeNormalM": [
+        0.3373643682055778,
+        -0.0,
+        0.9413741461636023
+      ],
+      "faceWidthM": 15.976653497671126,
+      "heightRangeM": [
+        -3.4000000953674316,
+        82.0999984741211
+      ]
+    },
+    {
+      "object": "solid south context 446933520",
+      "faceIndex": 0,
+      "candidatePointsWithin18m": 21,
+      "within6m": 8,
+      "within3m": 1,
+      "perAnchor": [],
+      "planeNormalM": [
+        -0.9175230159975953,
+        -0.0,
+        0.3976826814366908
+      ],
+      "faceWidthM": 33.64492724318575,
+      "heightRangeM": [
+        -3.4000000953674316,
+        82.0999984741211
+      ]
+    },
+    {
+      "object": "solid south context 446933520",
+      "faceIndex": 7,
+      "candidatePointsWithin18m": 36,
+      "within6m": 7,
+      "within3m": 2,
+      "perAnchor": [
+        {
+          "anchorIndex": 2,
+          "samples": 20,
+          "medianPlaneOffsetM": -10.136120968880864,
+          "madM": 2.6982439752228453
+        }
+      ],
+      "planeNormalM": [
+        0.33068335941526633,
+        -0.0,
+        0.9437417633048958
+      ],
+      "faceWidthM": 17.388235108556678,
+      "heightRangeM": [
+        -3.4000000953674316,
+        82.0999984741211
+      ]
+    },
+    {
+      "object": "solid south context 1287050298",
+      "faceIndex": 2,
+      "candidatePointsWithin18m": 40,
+      "within6m": 6,
+      "within3m": 2,
+      "perAnchor": [
+        {
+          "anchorIndex": 3,
+          "samples": 23,
+          "medianPlaneOffsetM": 9.733841157845234,
+          "madM": 0.46924898159248407
+        }
+      ],
+      "planeNormalM": [
+        0.8884737691155206,
+        0.0,
+        -0.45892740340239074
+      ],
+      "faceWidthM": 31.312131310205928,
+      "heightRangeM": [
+        -3.4000000953674316,
+        119.0
+      ]
+    },
+    {
+      "object": "solid building 439877626",
+      "faceIndex": 1,
+      "candidatePointsWithin18m": 51,
+      "within6m": 0,
+      "within3m": 0,
+      "perAnchor": [
+        {
+          "anchorIndex": 2,
+          "samples": 23,
+          "medianPlaneOffsetM": 15.982721676958008,
+          "madM": 1.5629290851450648
+        }
+      ],
+      "planeNormalM": [
+        0.6772136347901538,
+        -0.0,
+        -0.7357864451417327
+      ],
+      "faceWidthM": 20.658163858012188,
+      "heightRangeM": [
+        -3.4000000953674316,
+        33.599998474121094
+      ]
+    }
+  ],
+  "limits": "Nearest actual exported plane within 18m and strict face interior, ambiguity at adjacent shells; per-anchor signed offset reported. Not exact identity, full mesh, or auto-fit."
+}
