@@ -1,0 +1,8 @@
+{
+  "actual": true,
+  "test": "Whole-photo holdout at 69.4 m, 512px Cycles + OIDN; independently defined foliage mask, 60050 pixels",
+  "baseline700": {"fullMAE": 0.13880329, "foliageMAE": 0.16673243},
+  "physicalTwig706": {"fullMAE": 0.13540752, "foliageMAE": 0.15319239},
+  "nativeSurface742": {"fullMAE": 0.13336322, "foliageMAE": 0.13294347},
+  "decision": "Experimental only. Silhouette mass is closer, but per-facet feathering creates visibly unnatural rectilinear gaps. Do not select even though RGB error improved. Test removing face-edge opacity taper while preserving semantic transparency and unsupported faces."
+}

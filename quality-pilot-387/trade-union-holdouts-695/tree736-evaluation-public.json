@@ -1,0 +1,18 @@
+{
+  "actual": true,
+  "metrics": {
+    "original": {
+      "fullMAE": 0.13880328834056854,
+      "foliageMAE": 0.16673243045806885
+    },
+    "supportedTwigs706": {
+      "fullMAE": 0.13540752232074738,
+      "foliageMAE": 0.15319238603115082
+    },
+    "alternate736": {
+      "fullMAE": 0.1613924652338028,
+      "foliageMAE": 0.1690312623977661
+    }
+  },
+  "decision": "Reject alternate whole-tree replacement for visually large leaf cards and chunky silhouettes. Existing botanical and supported 706 twig candidate preserved."
+}

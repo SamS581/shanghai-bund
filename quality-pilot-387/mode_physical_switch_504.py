@@ -267,3 +267,12 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if q:q.outputs[0].default_value=float(q.get(mode,0.))
  for la in bpy.data.lights:
   if la.name.startswith('733 inferred street pool'):la.energy=float(la.get(mode,0.))
+
+# 742: central measured 3D foliage shell, separate actual dusk radiance.
+prior_mode_742=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_742(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes:
+   q=ma.node_tree.nodes.get('742 measured dusk foliage')
+   if q:q.outputs[0].default_value=.95 if mode=='dusk' else 0.
