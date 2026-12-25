@@ -1,0 +1,48 @@
+{
+  "actualWholePhotoHoldouts": [
+    {
+      "case": "-40.70-holdout",
+      "fixedBuildingPixels": 56671,
+      "fixedWaterRectanglePixels": 32800,
+      "base": {
+        "buildingMAE": 0.10696916282176971,
+        "skylineBandMAE": 0.1051424965262413,
+        "waterRectangleMAE": 0.05975271016359329
+      },
+      "route-four": {
+        "buildingMAE": 0.06414178758859634,
+        "skylineBandMAE": 0.06551852822303772,
+        "waterRectangleMAE": 0.05610046908259392
+      },
+      "route-four-water": {
+        "buildingMAE": 0.06414293497800827,
+        "skylineBandMAE": 0.0655178427696228,
+        "waterRectangleMAE": 0.046793919056653976
+      }
+    },
+    {
+      "case": "229.18-holdout",
+      "fixedBuildingPixels": 68993,
+      "fixedWaterRectanglePixels": 57225,
+      "base": {
+        "buildingMAE": 0.0511937141418457,
+        "skylineBandMAE": 0.052059952169656754,
+        "waterRectangleMAE": 0.053048182278871536
+      },
+      "route-four": {
+        "buildingMAE": 0.03517423942685127,
+        "skylineBandMAE": 0.03591746836900711,
+        "waterRectangleMAE": 0.052159570157527924
+      },
+      "route-four-water": {
+        "buildingMAE": 0.035176683217287064,
+        "skylineBandMAE": 0.03591917082667351,
+        "waterRectangleMAE": 0.040610797703266144
+      }
+    }
+  ],
+  "meanBuildingErrorReduction": 0.37206486805184524,
+  "meanWaterRectangleErrorReduction": 0.19264100241035764,
+  "selection": "four-source automatic preparation passes two actual withheld render comparisons; feathered water improves both fixed water rectangles with softer boundaries; not final until eye-height tests",
+  "limits": "Dusk local view-dependent source radiance; no complete globally fixed city reconstruction or physical reflection ground truth. The 2 source method remains available."
+}
