@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "case": "holdout--139",
+      "fixedRoiPixels": 3282,
+      "baseFixedRoiMAE": 0.21229444444179535,
+      "candidateFixedRoiMAE": 0.13514675199985504,
+      "baseWholeMAE": 0.1331847757101059,
+      "candidateWholeMAE": 0.13276898860931396
+    },
+    {
+      "case": "holdout--83",
+      "fixedRoiPixels": 1670,
+      "baseFixedRoiMAE": 0.21043482422828674,
+      "candidateFixedRoiMAE": 0.12647724151611328,
+      "baseWholeMAE": 0.12315955013036728,
+      "candidateWholeMAE": 0.12295334786176682
+    }
+  ],
+  "selectedForDuskWIP": true,
+  "limits": "Actual withheld source-camera RGB of fixed east roof face. Other faces not altered, geometry unchanged."
+}
