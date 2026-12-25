@@ -34,3 +34,22 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
  if ma and ma.use_nodes:
   bs=ma.node_tree.nodes.get('Principled BSDF')
   if bs:bs.inputs['Emission Strength'].default_value=0. if mode=='day' else (.65 if mode=='dusk' else 2.)
+
+# 579: selected stationary inferred west-side indirect illumination, night-only.
+prior_mode_579=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_579(mode,enable_near,enable_day_ground)
+ for o in bpy.data.objects:
+  if o.type=='LIGHT' and o.name.startswith('579 inferred urban facade spill'):
+   o.data.energy=float(o.get('night_energy_inferred',700.)) if mode=='night' else 0.
+   o.hide_render=(mode!='night')
+
+# 580: masked true-photo day-only landmark radiance. No source contribution
+# in dusk/night; physically corrected geometry persists in all modes.
+prior_mode_580=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_580(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('landmark 580 '):
+   q=ma.node_tree.nodes.get('580 day north observed facade toggle')
+   if q:q.outputs[0].default_value=float(mode=='day')

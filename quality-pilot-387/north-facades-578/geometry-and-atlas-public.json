@@ -1,0 +1,22 @@
+{
+  "heldoutGeometry": {
+    "medianOldPx": 23.197196055280944,
+    "medianMeasuredPx": 1.4837547541728107,
+    "limits": "Independently reserved whole-photo camera and fixed manual landmark marks. Projected metric geometry only, not actual rendered photorealism. Old Bank eave corresponds to lower edge of previously wrong sloping roof; old Peace points from original mesh. Fitted roof planes subsequently regularize some y by small amount."
+  },
+  "bank": {
+    "validTextureSamples": 762155,
+    "textureCoverage": 0.9044331947292473,
+    "measuredWidthM": 20.05791439913784,
+    "measuredDepthM": 19.67291364950028,
+    "meanEaveY": 60.837124883878325,
+    "previousRoofTopY": 65.7
+  },
+  "peace": {
+    "validTextureSamples": 115899,
+    "measuredRoofBaseY": 47.92054756114177,
+    "measuredLanternBaseY": 62.0986334249801,
+    "measuredLanternTopY": 66.57297164970797
+  },
+  "decision": "Candidate only until actual independent rendered comparisons; public photo is CC0, photo radiance day-only, unobserved detail inferred."
+}

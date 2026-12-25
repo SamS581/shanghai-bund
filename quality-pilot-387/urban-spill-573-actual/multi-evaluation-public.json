@@ -1,0 +1,29 @@
+{
+  "views": [
+    {
+      "case": "-160-east-lat1",
+      "foregroundMeanBefore": 0.1826246822803195,
+      "foregroundMeanAfter": 0.1977624818445897,
+      "upperMeanBefore": 0.2768767566223107,
+      "upperMeanAfter": 0.2769496193121364,
+      "upperAbsDiff": 0.000221020050021418
+    },
+    {
+      "case": "100-north-lat-1",
+      "foregroundMeanBefore": 0.13206032135076254,
+      "foregroundMeanAfter": 0.16505035100459936,
+      "upperMeanBefore": 0.04183942019372936,
+      "upperMeanAfter": 0.045229089803645206,
+      "upperAbsDiff": 0.0038055106468239163
+    },
+    {
+      "case": "229-east-lat0",
+      "foregroundMeanBefore": 0.1714052438876785,
+      "foregroundMeanAfter": 0.23107788671023968,
+      "upperMeanBefore": 0.2705824040680402,
+      "upperMeanAfter": 0.27382191269742573,
+      "upperAbsDiff": 0.003403916041398942
+    }
+  ],
+  "limits": "Paired 24 sample OIDN actual images. Image-space foreground/upper fixed regions are not photometric ground truth. Light spill intensity modeled, not measured."
+}

@@ -1,0 +1,16 @@
+{
+  "views": {
+    "day": {
+      "foregroundMeanBefore": 0.3378492923198806,
+      "foregroundMeanAfter": 0.3384503252738547,
+      "skylineAbsDiff": 1.7703387784662445e-06
+    },
+    "night": {
+      "foregroundMeanBefore": 0.02552830466555957,
+      "foregroundMeanAfter": 0.12000196027647007,
+      "skylineAbsDiff": 0.002436612036515473
+    }
+  },
+  "decision": "Select provisional 579 as physical scene base. New locally sourced stone detail improves visible slab joints and avoids major changes to rest of scene. Small static color holdout regressions noted previously; actual lighting gains at four independent translated viewpoints. Night illumination remains inferred not measured.",
+  "limits": "Actual rendered visual comparison, no claim of lifelike accuracy or realtime integration."
+}
