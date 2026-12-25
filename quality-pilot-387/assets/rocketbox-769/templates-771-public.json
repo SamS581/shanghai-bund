@@ -1,0 +1,96 @@
+{
+  "templates": [
+    {
+      "collection": "771 seated Female_Adult_04 neutral_01",
+      "avatar": "Female_Adult_04",
+      "pose": "neutral_01",
+      "animationFrame": 150,
+      "seatContactAboveFeetM": 0.4936471676826477,
+      "geometryHeightM": 1.4741032719612122,
+      "faces": 9284,
+      "sourceClip": "Assets/Animations/all_animations_max_motextr_static/f_sit_chair_idle_neutral_01.max.fbx",
+      "meshCount": 1
+    },
+    {
+      "collection": "771 seated Female_Adult_04 relaxed_01",
+      "avatar": "Female_Adult_04",
+      "pose": "relaxed_01",
+      "animationFrame": 300,
+      "seatContactAboveFeetM": 0.48572470247745514,
+      "geometryHeightM": 1.4681881964206696,
+      "faces": 9284,
+      "sourceClip": "Assets/Animations/all_animations_max_motextr_static/f_sit_chair_idle_relaxed_01.max.fbx",
+      "meshCount": 1
+    },
+    {
+      "collection": "771 seated Female_Adult_09 neutral_01",
+      "avatar": "Female_Adult_09",
+      "pose": "neutral_01",
+      "animationFrame": 150,
+      "seatContactAboveFeetM": 0.4225661545991898,
+      "geometryHeightM": 1.416347473859787,
+      "faces": 9032,
+      "sourceClip": "Assets/Animations/all_animations_max_motextr_static/f_sit_chair_idle_neutral_01.max.fbx",
+      "meshCount": 1
+    },
+    {
+      "collection": "771 seated Female_Adult_09 relaxed_01",
+      "avatar": "Female_Adult_09",
+      "pose": "relaxed_01",
+      "animationFrame": 300,
+      "seatContactAboveFeetM": 0.41443813979625704,
+      "geometryHeightM": 1.3874415457248688,
+      "faces": 9032,
+      "sourceClip": "Assets/Animations/all_animations_max_motextr_static/f_sit_chair_idle_relaxed_01.max.fbx",
+      "meshCount": 1
+    },
+    {
+      "collection": "771 seated Male_Adult_04 neutral_01",
+      "avatar": "Male_Adult_04",
+      "pose": "neutral_01",
+      "animationFrame": 150,
+      "seatContactAboveFeetM": 0.459626179933548,
+      "geometryHeightM": 1.5590840280056,
+      "faces": 8684,
+      "sourceClip": "Assets/Animations/all_animations_max_motextr_static/m_sit_chair_idle_neutral_01.max.fbx",
+      "meshCount": 1
+    },
+    {
+      "collection": "771 seated Male_Adult_04 relaxed_01",
+      "avatar": "Male_Adult_04",
+      "pose": "relaxed_01",
+      "animationFrame": 300,
+      "seatContactAboveFeetM": 0.4286601811647415,
+      "geometryHeightM": 1.497641921043396,
+      "faces": 8684,
+      "sourceClip": "Assets/Animations/all_animations_max_motextr_static/m_sit_chair_idle_relaxed_01.max.fbx",
+      "meshCount": 1
+    },
+    {
+      "collection": "771 seated Male_Adult_07 neutral_01",
+      "avatar": "Male_Adult_07",
+      "pose": "neutral_01",
+      "animationFrame": 150,
+      "seatContactAboveFeetM": 0.4747452139854431,
+      "geometryHeightM": 1.5095760822296143,
+      "faces": 7588,
+      "sourceClip": "Assets/Animations/all_animations_max_motextr_static/m_sit_chair_idle_neutral_01.max.fbx",
+      "meshCount": 1
+    },
+    {
+      "collection": "771 seated Male_Adult_07 relaxed_01",
+      "avatar": "Male_Adult_07",
+      "pose": "relaxed_01",
+      "animationFrame": 300,
+      "seatContactAboveFeetM": 0.45233567714691164,
+      "geometryHeightM": 1.4449287950992584,
+      "faces": 7588,
+      "sourceClip": "Assets/Animations/all_animations_max_motextr_static/m_sit_chair_idle_relaxed_01.max.fbx",
+      "meshCount": 1
+    }
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "license": "MIT",
+  "attribution": "Copyright (c) 2020 Microsoft, Microsoft Rocketbox. MIT.",
+  "limits": "Actual retargeted seated animation frames, generic licensed avatars, not actual Shanghai residents. Static posed templates for visual validation; motion assets retained but walking runtime not implemented. Seat contact estimated from evaluated mesh."
+}

@@ -1,0 +1,42 @@
+{
+  "actual": true,
+  "pairs": 3,
+  "results": [
+    {
+      "case": "northwest",
+      "stationM": -179.6912486585279,
+      "skyPixels": 121534,
+      "baselineSkyMAE": 0.038632262498140335,
+      "smoothSkyMAE": 0.02430657111108303,
+      "baselineFullMAE": 0.10073914378881454,
+      "smoothFullMAE": 0.09167871624231339,
+      "baselineNonSkyMAE": 0.15442022681236267,
+      "smoothNonSkyMAE": 0.14991076290607452
+    },
+    {
+      "case": "centralwest",
+      "stationM": 29.966851592726115,
+      "skyPixels": 74651,
+      "baselineSkyMAE": 0.031044799834489822,
+      "smoothSkyMAE": 0.012206289917230606,
+      "baselineFullMAE": 0.12816011905670166,
+      "smoothFullMAE": 0.12253692001104355,
+      "baselineNonSkyMAE": 0.16682691872119904,
+      "smoothNonSkyMAE": 0.16646543145179749
+    },
+    {
+      "case": "southeast",
+      "stationM": 229.18002361203787,
+      "skyPixels": 87924,
+      "baselineSkyMAE": 0.008680269122123718,
+      "smoothSkyMAE": 0.009751426056027412,
+      "baselineFullMAE": 0.05317103490233421,
+      "smoothFullMAE": 0.05435292795300484,
+      "baselineNonSkyMAE": 0.07562428712844849,
+      "smoothNonSkyMAE": 0.07686208188533783
+    }
+  ],
+  "meanSkyReduction": 0.4095729624093236,
+  "meanFullReduction": 0.04786655542710916,
+  "limits": "Same geometry/camera, actual physical environment light and sky blend only; sky mask projected from withheld semantic labels. Smooth sky reflects source progression, not exact simultaneous atmosphere."
+}

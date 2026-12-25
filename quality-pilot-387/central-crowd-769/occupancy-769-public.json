@@ -1,0 +1,23 @@
+{
+  "trainingCameras": 42,
+  "stationSamples": 171,
+  "stationSpacingM": 0.5,
+  "zoneCoverage": {
+    "seatingEdge": {
+      "mean": 0.09478811203957403,
+      "median": 0.08080808080808081,
+      "p90": 0.20202020202020202
+    },
+    "standingNearSeat": {
+      "mean": 0.10140072186855813,
+      "median": 0.09090909090909091,
+      "p90": 0.19444444444444445
+    },
+    "outerPromenade": {
+      "mean": 0.13202159547188788,
+      "median": 0.12121212121212122,
+      "p90": 0.25252525252525254
+    }
+  },
+  "limits": "Person-class projected torso sample occupancy in multiple source views; occlusion and dynamic movement mean this is neither people count nor identities. Use as conservative relative simulated density, no source person geometry copied."
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "case": "northwest",
+    "variant": "baseline",
+    "actual": true,
+    "mode": "dusk",
+    "station": -179.69125366210938,
+    "setup": {
+      "mode": "dusk",
+      "enabled": false
+    },
+    "seconds": 90.87767839431763
+  },
+  {
+    "case": "northwest",
+    "variant": "smooth766",
+    "actual": true,
+    "mode": "dusk",
+    "station": -179.69125366210938,
+    "setup": {
+      "mode": "dusk",
+      "enabled": true,
+      "anchorPair": [
+        0,
+        1
+      ],
+      "blendWeight": 0.2305160969037426
+    },
+    "seconds": 91.16763806343079
+  },
+  {
+    "case": "centralwest",
+    "variant": "baseline",
+    "actual": true,
+    "mode": "dusk",
+    "station": 29.96685218811035,
+    "setup": {
+      "mode": "dusk",
+      "enabled": false
+    },
+    "seconds": 90.83700942993164
+  },
+  {
+    "case": "centralwest",
+    "variant": "smooth766",
+    "actual": true,
+    "mode": "dusk",
+    "station": 29.96685218811035,
+    "setup": {
+      "mode": "dusk",
+      "enabled": true,
+      "anchorPair": [
+        3,
+        4
+      ],
+      "blendWeight": 0.18124909091094954
+    },
+    "seconds": 79.65336108207703
+  },
+  {
+    "case": "southeast",
+    "variant": "baseline",
+    "actual": true,
+    "mode": "dusk",
+    "station": 229.18002319335938,
+    "setup": {
+      "mode": "dusk",
+      "enabled": false
+    },
+    "seconds": 50.90635704994202
+  },
+  {
+    "case": "southeast",
+    "variant": "smooth766",
+    "actual": true,
+    "mode": "dusk",
+    "station": 229.18002319335938,
+    "setup": {
+      "mode": "dusk",
+      "enabled": true,
+      "anchorPair": [
+        6,
+        7
+      ],
+      "blendWeight": 0.020148490254408118
+    },
+    "seconds": 52.42370080947876
+  }
+]
