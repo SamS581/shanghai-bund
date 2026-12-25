@@ -1,0 +1,24 @@
+{
+  "sourceViews": 14,
+  "exportedObjects": 995,
+  "exportedTriangles": 133776,
+  "repeatedContradictoryObjects": 2,
+  "genericContradictoryObjects": 1,
+  "topGeneric": [
+    {
+      "object": "solid building 177998986",
+      "contradictions": 756,
+      "boundsMinM": [
+        -229.64007568359375,
+        -3.4000000953674316,
+        -191.0223388671875
+      ],
+      "boundsMaxM": [
+        -80.29007720947266,
+        44.599998474121094,
+        -117.75233459472656
+      ]
+    }
+  ],
+  "limits": "Training images only; conservative eroded source sky, nearest rasterized exported geometry. Authored replacements can be absent from export; contradictions diagnose candidate height/plan alignment, not exact replacement geometry."
+}

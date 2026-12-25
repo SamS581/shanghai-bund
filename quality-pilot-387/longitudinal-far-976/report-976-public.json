@@ -1,0 +1,50 @@
+{
+  "trainingOnly": true,
+  "anchorViews": 6,
+  "points": 8154,
+  "views": [
+    {
+      "heading": "north",
+      "anchorZ": -149.8653106689453,
+      "unilateral": 4503,
+      "crossSupported": 765,
+      "crossSupportedTwice": 9
+    },
+    {
+      "heading": "north",
+      "anchorZ": -20.64226722717285,
+      "unilateral": 4020,
+      "crossSupported": 1655,
+      "crossSupportedTwice": 14
+    },
+    {
+      "heading": "north",
+      "anchorZ": 100.35210418701172,
+      "unilateral": 5997,
+      "crossSupported": 964,
+      "crossSupportedTwice": 3
+    },
+    {
+      "heading": "south",
+      "anchorZ": 17.50063705444336,
+      "unilateral": 8759,
+      "crossSupported": 952,
+      "crossSupportedTwice": 99
+    },
+    {
+      "heading": "south",
+      "anchorZ": 150.2308807373047,
+      "unilateral": 5393,
+      "crossSupported": 1734,
+      "crossSupportedTwice": 213
+    },
+    {
+      "heading": "south",
+      "anchorZ": 235.1704864501953,
+      "unilateral": 5999,
+      "crossSupported": 2084,
+      "crossSupportedTwice": 330
+    }
+  ],
+  "limits": "World oriented calibrated perspective plane sweep; each selected sample independently corroborated by a second anchor depth map at 7% or 10m tolerance. Far longitudinal context only, no whole-photo holdout used, not exact complete or renderable mesh."
+}

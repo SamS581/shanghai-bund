@@ -1,0 +1,7 @@
+# Checkpoint 618 – longitudinal context shape evidence
+
+14 calibrated training views and a perspective-correct CPU city rasterization (995 exported objects, 133,776 triangles) identified two repeated sky contradictions. A conservative cap on the Peace Hotel generic rear volume (44.60 to 39.10 m absolute world height; the iconic roof and landmark meshes untouched) was frozen using two training source views. Four separate whole-photo silhouette checks show 1,948 -> 168 sky contradictions while losing 58 of 13,776 prior building rays. This is staging, not an exact roof survey or actual scene-render selection.
+
+A genuinely separate six-anchor long-baseline plane-sweep test targets the far longitudinal river/city directions omitted by the east-only preparation. Of 34,671 unilateral depth candidates, 8,154 are independently corroborated by another anchor map at the stipulated tolerance. Sparse—not a complete scene or fitted mesh. Inspect the depth before building a fixed geographic surface.
+
+The first actual 768px eye-height night comparison of the direct native Bank/Peace texture barely changes the whole image (mean absolute RGB change 0.00187); much of the architecture is hidden by trees, so no realism gain asserted. The water and second night comparison continue. No physical scene selection or completed walking-runtime claim. Private source images and derivatives retained privately.

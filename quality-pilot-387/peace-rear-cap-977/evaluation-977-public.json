@@ -1,0 +1,109 @@
+{
+  "object": "solid building 177998986",
+  "originalTopM": 44.599998474121094,
+  "candidateTopM": 39.095947646030616,
+  "baseM": -3.4000000953674316,
+  "heightConstraintTrainedOn2Views": [
+    39.345947646030616,
+    40.69948595076235
+  ],
+  "training": {
+    "baselineSkyHits": 759,
+    "candidateSkyHits": 15,
+    "previousBuildingHits": 7435,
+    "lostBuildingCoverage": 74,
+    "clearedSkyRays": 734
+  },
+  "wholePhotoHoldouts": {
+    "baselineSkyHits": 1948,
+    "candidateSkyHits": 168,
+    "previousBuildingHits": 13776,
+    "lostBuildingCoverage": 58,
+    "clearedSkyRays": 1758
+  },
+  "rows": [
+    {
+      "role": "training",
+      "stationM": -74.68809448968898,
+      "baselineSkyHits": 559,
+      "candidateSkyHits": 15,
+      "previousBuildingHits": 6598,
+      "lostBuildingCoverage": 17,
+      "clearedSkyRays": 537
+    },
+    {
+      "role": "training",
+      "stationM": 12.537978323024596,
+      "baselineSkyHits": 197,
+      "candidateSkyHits": 0,
+      "previousBuildingHits": 559,
+      "lostBuildingCoverage": 2,
+      "clearedSkyRays": 194
+    },
+    {
+      "role": "training",
+      "stationM": 90.45845228184604,
+      "baselineSkyHits": 3,
+      "candidateSkyHits": 0,
+      "previousBuildingHits": 258,
+      "lostBuildingCoverage": 46,
+      "clearedSkyRays": 3
+    },
+    {
+      "role": "training",
+      "stationM": 175.46937033032123,
+      "baselineSkyHits": 0,
+      "candidateSkyHits": 0,
+      "previousBuildingHits": 20,
+      "lostBuildingCoverage": 9,
+      "clearedSkyRays": 0
+    },
+    {
+      "role": "training",
+      "stationM": 244.27058495978596,
+      "baselineSkyHits": 0,
+      "candidateSkyHits": 0,
+      "previousBuildingHits": 0,
+      "lostBuildingCoverage": 0,
+      "clearedSkyRays": 0
+    },
+    {
+      "role": "whole-photo-holdout",
+      "stationM": -82.5237932673948,
+      "baselineSkyHits": 1534,
+      "candidateSkyHits": 167,
+      "previousBuildingHits": 13163,
+      "lostBuildingCoverage": 35,
+      "clearedSkyRays": 1345
+    },
+    {
+      "role": "whole-photo-holdout",
+      "stationM": -52.822378706699816,
+      "baselineSkyHits": 0,
+      "candidateSkyHits": 0,
+      "previousBuildingHits": 0,
+      "lostBuildingCoverage": 0,
+      "clearedSkyRays": 0
+    },
+    {
+      "role": "whole-photo-holdout",
+      "stationM": -12.200866607210642,
+      "baselineSkyHits": 313,
+      "candidateSkyHits": 1,
+      "previousBuildingHits": 354,
+      "lostBuildingCoverage": 17,
+      "clearedSkyRays": 312
+    },
+    {
+      "role": "whole-photo-holdout",
+      "stationM": 20.340224778697717,
+      "baselineSkyHits": 101,
+      "candidateSkyHits": 0,
+      "previousBuildingHits": 259,
+      "lostBuildingCoverage": 6,
+      "clearedSkyRays": 101
+    }
+  ],
+  "stagedForActualRender": true,
+  "limits": "Candidate fixed from training sky only; skyline validation against 4 untouched whole-photo holdouts. Exported city-only geometry means silhouette, not full photo appearance. Existing landmark and iconic roof untouched."
+}
