@@ -1,0 +1,28 @@
+[
+  {
+    "case": "holdout-physical",
+    "actual": true,
+    "cameraWorldM": [
+      6.284209728240967,
+      1.880501627922058,
+      -195.41082763671875
+    ],
+    "mode": "dusk",
+    "walkingEnvelopeVerified": false,
+    "sky": {
+      "mode": "dusk",
+      "enabled": true,
+      "anchorPair": [
+        0,
+        1
+      ],
+      "blendWeight": 0.02257275526532342
+    },
+    "seconds": 71.40590596199036,
+    "resolution": [
+      640,
+      640
+    ],
+    "limits": "Source camera reserved independent full photo. Separate eye-height actual camera inside prior conservative walk envelope. New terrace inferred along observed geometry outside permitted corridor."
+  }
+]

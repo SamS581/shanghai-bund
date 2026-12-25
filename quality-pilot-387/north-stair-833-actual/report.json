@@ -1,0 +1,49 @@
+[
+  {
+    "case": "eye-dusk-physical",
+    "actual": true,
+    "cameraWorldM": [
+      5.4081315994262695,
+      -0.4514215290546417,
+      -195.0
+    ],
+    "mode": "dusk",
+    "walkingEnvelopeVerified": true,
+    "sky": {
+      "mode": "dusk",
+      "enabled": true,
+      "anchorPair": [
+        0,
+        1
+      ],
+      "blendWeight": 0.02548996220561915
+    },
+    "seconds": 106.1906361579895,
+    "resolution": [
+      640,
+      640
+    ],
+    "limits": "Source camera reserved independent full photo. Separate eye-height actual camera inside prior conservative walk envelope. New terrace inferred along observed geometry outside permitted corridor."
+  },
+  {
+    "case": "eye-night-physical",
+    "actual": true,
+    "cameraWorldM": [
+      5.4081315994262695,
+      -0.4514215290546417,
+      -195.0
+    ],
+    "mode": "night",
+    "walkingEnvelopeVerified": true,
+    "sky": {
+      "mode": "night",
+      "westHaze786": true
+    },
+    "seconds": 89.65548539161682,
+    "resolution": [
+      640,
+      640
+    ],
+    "limits": "Source camera reserved independent full photo. Separate eye-height actual camera inside prior conservative walk envelope. New terrace inferred along observed geometry outside permitted corridor."
+  }
+]

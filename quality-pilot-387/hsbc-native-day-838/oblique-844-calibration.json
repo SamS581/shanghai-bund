@@ -1,0 +1,64 @@
+{
+  "source": "Suicasmo, HSBC Building, Shanghai 20250501-3.jpg, CC0",
+  "worldCameraM": [
+    -7.017798441733657,
+    0.5196118382719254,
+    227.52726603910972
+  ],
+  "worldToCamera": [
+    [
+      0.6572333230872243,
+      0.03129318029609215,
+      -0.7530372473461591
+    ],
+    [
+      -0.2275947386912177,
+      -0.9442533292229084,
+      -0.23787871945916023
+    ],
+    [
+      -0.7185019094921046,
+      0.32772913681638044,
+      -0.6134725902090408
+    ]
+  ],
+  "K": [
+    [
+      1070.0000000000002,
+      0,
+      750
+    ],
+    [
+      0,
+      1070.0000000000002,
+      500
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "dimensions": [
+    1500,
+    1000
+  ],
+  "trainingMedianPx": 6.655180303182864,
+  "reservedMedianPx": 13.924628555351536,
+  "role": "untouched colors: whole-image render evaluation only",
+  "fieldOfViewHorzDeg": 70.05588462533781,
+  "trainingControls": 6,
+  "reservedControls": 2,
+  "errorsPx": [
+    3.412045128013815,
+    2.1775094948040183,
+    13.528447828134233,
+    6.492560158487807,
+    7.163431247028619,
+    6.8178004478779215,
+    19.86676549382779,
+    7.982491616875282
+  ],
+  "accepted": true,
+  "limitations": "Estimated principal point, focal bounded from EXIF; only six controls for pose; street-level view not in primary walking corridor; image taken during 2025."
+}

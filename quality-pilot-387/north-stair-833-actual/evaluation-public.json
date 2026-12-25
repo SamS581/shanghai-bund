@@ -1,0 +1,15 @@
+{
+  "old824": {
+    "stairROI": 0.20962269604206085,
+    "full": 0.13898687064647675
+  },
+  "new833": {
+    "stairROI": 0.198625847697258,
+    "full": 0.13800148665905
+  },
+  "nightWalkMeanDisplayLuminanceBefore": 0.1105685692265848,
+  "nightWalkMeanDisplayLuminanceAfter": 0.12780307882077926,
+  "nightForegroundMeanDisplayLuminanceBefore": 0.12392610093262073,
+  "nightForegroundMeanDisplayLuminanceAfter": 0.16057745112783994,
+  "limits": "Same predeclared 820 source holdout and 824 walking cameras. No exact night reference. Light output estimated. All-static stairs ROI remains incomplete; physical texture and two measured lights not lifelike."
+}
