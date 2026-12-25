@@ -1,0 +1,5 @@
+# Checkpoint 538 – selected night façade and verified correct material round-trip
+
+584 actual isolated dusk render against the same whole-photo reserved view and identical 588 baseline has mean image difference 0.00000317, whole-photo error 0.09912833 versus 0.09912824. The changed roof is effectively invisible in this reserved view; this is not a global visual guarantee. Actual two translated night views show the improved architectural lighting. Select exact 584 scene as quality-pilot-608-north-night-selected.blend (SHA256 3d0bf33012d1eefd56578812ef21b75b78510376917d830369da8f8c6b664468); 588 remains fallback. No independent matching night photo.
+
+The actual Blender day/dusk/night state test examined 106 landmark materials; 73 changed during night, and all returned exactly to prior material state after dusk/day cycle (zero mismatches). This validates material state, not pixel-identical round-trip render. Next 599 real daylight dial and 603 actual façade visibility/geometry trial are in progress.
