@@ -1,0 +1,52 @@
+{
+  "tracks": {
+    "clerestoryLeft": {
+      "worldM": [
+        -28.082967550961254,
+        10.965204666281107,
+        257.20153185899306
+      ],
+      "facadeLocalEAlongHeightM": [
+        -1.631087553844216,
+        -4.541671538706458,
+        10.965204666281107
+      ],
+      "trainingMedianPx": 1.946437004228675,
+      "reservedErrorPx": 4.66177040950212,
+      "accepted": true,
+      "errors": {
+        "218": 1.8498238831230631,
+        "230": 3.0209742776605943,
+        "241": 0.8384399030229376,
+        "251": 1.946437004228675,
+        "260": 3.7409804502529207,
+        "269": 4.66177040950212
+      }
+    },
+    "clerestoryRight": {
+      "worldM": [
+        -31.03782203674233,
+        11.074950060671815,
+        246.42031897871155
+      ],
+      "facadeLocalEAlongHeightM": [
+        -1.5313220235368306,
+        6.636689836783739,
+        11.074950060671815
+      ],
+      "trainingMedianPx": 3.4772511875443626,
+      "reservedErrorPx": 10.019765642469949,
+      "accepted": false,
+      "errors": {
+        "218": 0.19072054752623452,
+        "230": 4.869989804995939,
+        "241": 3.549540685973703,
+        "251": 2.385772056588027,
+        "260": 3.4772511875443626,
+        "269": 10.019765642469949
+      }
+    }
+  },
+  "reservedTrainingView": 269,
+  "limits": "One visible clerestory endpoint supported, other is not reliable (occlusion/mark ambiguity). Width/depth of raised roof assembly retained as inferred. No holdout use."
+}

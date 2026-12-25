@@ -1,0 +1,46 @@
+{
+  "stats": {
+    "day": {
+      "fitMedianNominalPx": 2.694211006164551,
+      "reserveMedianNominalPx": 4.831718921661377,
+      "reserveErrorsNominalPx": [
+        10.71107292175293,
+        3.77992582321167,
+        0.8241406679153442,
+        5.883512020111084
+      ],
+      "maskCoverage": 0.7269541015625,
+      "controlCount": 10,
+      "reserveCount": 4
+    },
+    "night": {
+      "fitMedianNominalPx": 1.4448283910751343,
+      "reserveMedianNominalPx": 1.8407976627349854,
+      "reserveErrorsNominalPx": [
+        0.9098405838012695,
+        2.771754741668701,
+        4.140148162841797,
+        0.7232207655906677
+      ],
+      "maskCoverage": 0.7338636067708333,
+      "controlCount": 10,
+      "reserveCount": 4,
+      "alternateFillPixels": 47642,
+      "combinedCoverage": 0.7493720703125
+    },
+    "nightAlternate": {
+      "fitMedianNominalPx": 1.7564014196395874,
+      "reserveMedianNominalPx": 2.2549238204956055,
+      "reserveErrorsNominalPx": [
+        1.5796003341674805,
+        0.3922373950481415,
+        2.9302470684051514,
+        5.995566368103027
+      ],
+      "maskCoverage": 0.7448199869791666,
+      "controlCount": 10,
+      "reserveCount": 4
+    }
+  },
+  "limits": "Public source day/night lower ground band extended only above -2.05m, excludes traffic/street. Secondary CC-BY night source fills only primary masked holes, no holdout fitting. Native dusk medoid separate 896."
+}

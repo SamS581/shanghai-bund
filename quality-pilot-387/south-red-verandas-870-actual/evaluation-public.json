@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "station": 247,
+      "fixedFacadePixels": 41702,
+      "baseFacadeMAE": 0.14033952355384827,
+      "newFacadeMAE": 0.21001805365085602,
+      "baseWholeMAE": 0.1519974172115326,
+      "newWholeMAE": 0.1602916568517685,
+      "reductionPct": -49.64996911242334
+    },
+    {
+      "station": 229,
+      "fixedFacadePixels": 42587,
+      "baseFacadeMAE": 0.1656850427389145,
+      "newFacadeMAE": 0.24864506721496582,
+      "baseWholeMAE": 0.16745297610759735,
+      "newWholeMAE": 0.17688457667827606,
+      "reductionPct": -50.070919561990436
+    }
+  ],
+  "limits": "Actual independent whole-photo dusk view; color error affected by captured changing lighting; geometry and day eye visual quality must be checked; not a general photorealism score."
+}

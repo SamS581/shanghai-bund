@@ -1,0 +1,15 @@
+{
+  "trainingViews": [
+    "view-230",
+    "view-241",
+    "view-251",
+    "view-260"
+  ],
+  "maskPixels": [
+    124729,
+    90860,
+    109432,
+    147829
+  ],
+  "limits": "Fixed training source camera projection on 3D modeled front and roof; no whole-photo holdout, excludes semantically non-building and explicit foreground masks. Actual test required."
+}
