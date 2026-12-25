@@ -4,14 +4,14 @@ Reconstruct the same metric depth proxy from the closest TRAIN source;
 additional neighbors fill occlusions. Solid near geometry remains unchanged,
 as do day/night (this renderer is a dusk quality trial).
 No withheld photo is read, including evaluation masks."""
-import bpy, json, math, sys, time, numpy as np
+import bpy, json, math, sys, time, os, numpy as np
 from pathlib import Path
 from mathutils import Vector,Matrix
 p=Path.cwd()/'quality-pilot-387'
 # Reuse exact tested world projection, shader math and physical-mode setup.
 src=(p/'render_local_skyline_521.py').read_text();exec(compile(src.split("args=sys.argv")[0],'route_shared', 'exec'))
 r=p/'skyline-route-525';manifest=json.load(open(r/'manifest-private.json'));sources={q['sourceId']:{**q,'nativeTextureSize':q['nativeSize']} for q in manifest['sources']}
-qa=p/'skyline-route-527-actual';qa.mkdir(exist_ok=True);report=json.load(open(qa/'report.json')) if (qa/'report.json').exists() else []
+qa=p/('skyline-route-534-diverse-actual' if os.environ.get('BUND_DIVERSIFY_CROWD')=='1' else 'skyline-route-527-actual');qa.mkdir(exist_ok=True);report=json.load(open(qa/'report.json')) if (qa/'report.json').exists() else []
 def select(z):
  # Require complete bracketing training positions before choosing extra
  # neighbors; future full route uses all 144 sources. No missing wide gaps.
@@ -33,12 +33,27 @@ def blend_sources(n,l,ids,weights,water=False):
    m=n.new('ShaderNodeMixRGB');l.new(sc(n,l,'DIVIDE',weight,sc(n,l,'MAXIMUM',new,.00001)),m.inputs[0]);l.new(color,m.inputs[1]);l.new(im.outputs['Color'],m.inputs[2]);color=m.outputs[0]
   total=new
  return color,total if water else union
-def new_proxy(ids,weights):
- k=ids[0];C=np.array(sources[k]['C']);W,H=sources[k]['nativeTextureSize'];f=W/(2*math.tan(math.radians(95)/2));cy=.77*H
+def new_proxy(ids,weights,virtualC=None):
+ k=ids[0];C=np.array(sources[k]['C'] if virtualC is None else virtualC);W,H=sources[k]['nativeTextureSize'];f=W/(2*math.tan(math.radians(95)/2));cy=.77*H
  a=np.load(r/(k+'-depth-private.npz'));Z=a['worldXQuarterM'].astype('f4')/4.
- # sampled depth-varying front surface, crop support includes sky so a
- # neighboring source can fill unseen areas; shader alpha controls visibility.
- U,V=np.meshgrid(np.r_[np.arange(0,W,6),W-1],np.arange(120,850,6));d=Z[np.clip(V//2,0,Z.shape[0]-1),np.clip(U//2,0,Z.shape[1]-1)]-C[0];pos=np.stack([d+C[0],C[1]+(cy-V-.5)/f*d,C[2]+(U+.5-W/2)/f*d],-1).reshape(-1,3)
+ # Sampled depth-varying surface; geometry derived from only supported
+ # source depth and a deliberately inferred completion. Virtual mode
+ # uses a camera-local metric ray grid with smoothly weighted original
+ # source proxy depths rather than switching entire nearest geometry.
+ U,V=np.meshgrid(np.r_[np.arange(0,W,6),W-1],np.arange(120,850,6))
+ Xworld=Z[np.clip(V//2,0,Z.shape[0]-1),np.clip(U//2,0,Z.shape[1]-1)].copy()
+ if virtualC is not None:
+  grids=[np.load(r/(name+'-depth-private.npz'))['worldXQuarterM'].astype('f4')/4 for name in ids]
+  def sample(g,x,y):
+   x=np.clip(x,0,g.shape[1]-1.001);y=np.clip(y,0,g.shape[0]-1.001);i=x.astype('i4');j=y.astype('i4');dx=x-i;dy=y-j
+   return (1-dy)*((1-dx)*g[j,i]+dx*g[j,i+1])+dy*((1-dx)*g[j+1,i]+dx*g[j+1,i+1])
+  for _ in range(4):
+   d0=Xworld-C[0];py=C[1]+(cy-V-.5)/f*d0;pz=C[2]+(U+.5-W/2)/f*d0;vals=[];ws=[]
+   for name,g,w in zip(ids,grids,weights):
+    srcC=np.array(sources[name]['C']);dx=np.maximum(Xworld-srcC[0],60);u=(f*(pz-srcC[2])/dx+W/2-.5)/2;v=(cy-f*(py-srcC[1])/dx-.5)/2
+    ok=(u>=0)&(u<g.shape[1]-1)&(v>=0)&(v<g.shape[0]-1);vals.append(sample(g,u,v));ws.append(w*ok)
+   vals=np.stack(vals);ws=np.stack(ws);med=np.median(vals,axis=0);ws*=1/(1+(abs(vals-med)/85)**2);pred=(vals*ws).sum(0)/np.maximum(ws.sum(0),1e-8);Xworld=np.where(ws.sum(0)>1e-8,.55*Xworld+.45*pred,Xworld)
+ d=Xworld-C[0];pos=np.stack([Xworld,C[1]+(cy-V-.5)/f*d,C[2]+(U+.5-W/2)/f*d],-1).reshape(-1,3)
  g=np.arange(U.size).reshape(U.shape);T=np.concatenate([np.stack([g[:-1,:-1],g[1:,:-1],g[:-1,1:]],-1).reshape(-1,3),np.stack([g[1:,:-1],g[1:,1:],g[:-1,1:]],-1).reshape(-1,3)])
  mesh=bpy.data.meshes.new('527 depth-varying local city proxy');mesh.from_pydata(np.stack([pos[:,0],-pos[:,2],pos[:,1]],-1).tolist(),[],T.tolist());mesh.update();o=bpy.data.objects.new('527 local city proxy',mesh);bpy.context.collection.objects.link(o)
  ma=bpy.data.materials.new('527 local four-source city radiance');ma.use_nodes=True;n=ma.node_tree.nodes;l=ma.node_tree.links;n.clear();out=n.new('ShaderNodeOutputMaterial');color,alpha=blend_sources(n,l,ids,weights);em=n.new('ShaderNodeEmission');em.inputs['Strength'].default_value=1.;l.new(color,em.inputs[0]);tr=n.new('ShaderNodeBsdfTransparent');m=n.new('ShaderNodeMixShader');l.new(alpha,m.inputs[0]);l.new(tr.outputs[0],m.inputs[1]);l.new(em.outputs[0],m.inputs[2]);l.new(m.outputs[0],out.inputs['Surface']);mesh.materials.append(ma);return o
@@ -55,6 +70,7 @@ def cut_solid(ids):
 def water_sources(ids,weights):
  ma=bpy.data.materials['rough Huangpu water'];n=ma.node_tree.nodes;l=ma.node_tree.links;out=next(q for q in n if q.type=='OUTPUT_MATERIAL');old=out.inputs['Surface'].links[0].from_socket;prior=set(n);color,alpha=blend_sources(n,l,ids,weights,water=True);em=n.new('ShaderNodeEmission');l.new(color,em.inputs[0]);m=n.new('ShaderNodeMixShader');l.new(sc(n,l,'MULTIPLY',alpha,.82),m.inputs[0]);l.new(old,m.inputs[1]);l.new(em.outputs[0],m.inputs[2]);l.new(m.outputs[0],out.inputs['Surface']);return (n,l,out,old,list(set(n)-prior))
 args=sys.argv[sys.argv.index('--')+1:];variants=args[0].split(',');labels=args[1:];cases={q['label']:q for q in json.load(open(p/'skyline-holdouts-506/cases-private.json'))};s.render.use_persistent_data=True;s.cycles.use_denoising=False;s.cycles.samples=16;s.cycles.adaptive_threshold=.045;s.render.resolution_x=s.render.resolution_y=640;s.render.resolution_percentage=100
+if os.environ.get('BUND_DIVERSIFY_CROWD')=='1':exec(compile((p/'apply_crowd_diversity_534.py').read_text(),'crowd_diversity','exec'))
 crowdState={o.name:o.hide_render for o in bpy.data.objects if o.name.startswith(('crowd CC0','scanned visitor','HSRD visitor'))}
 for label in labels:
  q=cases[label.split(':')[0]];C=Vector(q['C']);R=Matrix(q['RworldToCamera'])
@@ -66,7 +82,7 @@ for label in labels:
   file=qa/(label.replace(':','_')+'-'+variant+'.png')
   if file.exists() and file.stat().st_size>5000:continue
   if variant!='base':
-   o=new_proxy(ids,weights);restore=cut_solid(ids)
+   o=new_proxy(ids,weights,virtualC=C if 'virtual' in variant else None);restore=cut_solid(ids)
    if variant.endswith('-water'):restore.append(water_sources(ids,weights))
   s.render.filepath=str(file);t=time.time();bpy.ops.render.render(write_still=True);assert file.stat().st_size>5000
   report.append({'case':label,'variant':variant,'actual':True,'nearestSourceDistanceM':float(abs(sources[ids[0]]['C'][2]-C.z)),'sourceSpanM':float(max(sources[k]['C'][2] for k in ids)-min(sources[k]['C'][2] for k in ids)),'sourceCount':len(ids),'seconds':time.time()-t});(qa/'report.json').write_text(json.dumps(report,indent=2));print(report[-1],flush=True)

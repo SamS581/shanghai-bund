@@ -10,7 +10,7 @@ for q in rows:
  for s in ('-city.webp','-water.webp','-confidence.png','-depth-private.npz'):
   f=p/(k+s);a=f.read_bytes();files[f.name]={'bytes':len(a),'sha256':hashlib.sha256(a).hexdigest()}
   if s.endswith(('.webp','.png')):
-   im=Image.open(f);assert im.size==(2048,1024);im.verify()
+   im=Image.open(f);assert im.size==(2048,1024);im.load();assert im.mode==('RGBA' if s.endswith('.webp') else 'RGB')
   else:
    d=np.load(f);assert d['worldXQuarterM'].shape==(512,1024) and d['support'].shape==(512,1024);assert d['worldXQuarterM'].min()>=390*4 and d['worldXQuarterM'].max()<=1900*4
 z=np.sort(z);report={'completedTrainingSources':len(rows),'expectedTrainingSources':sum(x['role']=='train' for x in roles.values()),'wholePhotoHoldoutsExcluded':sum(x['role']=='holdout' for x in roles.values()),'checkedFiles':len(files),'checkedBytes':sum(x['bytes'] for x in files.values()),'cameraCoverageM':float(z[-1]-z[0]),'largestPreparedCameraGapM':float(np.max(np.diff(z))) if len(z)>1 else None,'medianCameraGapM':float(np.median(np.diff(z))) if len(z)>1 else None,'cityNativePixelSum':int(sum(city)),'waterNativePixelSum':int(sum(wat)),'depthProxySupportedPixelSum':int(sum(support)),'confirmedLampMasks':lamps,'limits':'Training sources only; depth proxies include inferred completion, not independent measured surface mesh. Dusk only. Complete source coverage does not mean all-angle photorealism.'}

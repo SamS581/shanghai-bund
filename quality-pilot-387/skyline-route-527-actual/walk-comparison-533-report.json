@@ -1,0 +1,44 @@
+{
+  "actualWalkingHeightViews": [
+    {
+      "case": "92.93-holdout:-2:0",
+      "variant": "base",
+      "actual": true,
+      "nearestSourceDistanceM": 2.4714793587789643,
+      "sourceSpanM": 11.012360184066168,
+      "sourceCount": 4,
+      "seconds": 68.4114899635315
+    },
+    {
+      "case": "92.93-holdout:-2:0",
+      "variant": "route-four-water",
+      "actual": true,
+      "nearestSourceDistanceM": 2.4714793587789643,
+      "sourceSpanM": 11.012360184066168,
+      "sourceCount": 4,
+      "seconds": 45.87462615966797
+    },
+    {
+      "case": "92.93-holdout:2:0",
+      "variant": "base",
+      "actual": true,
+      "nearestSourceDistanceM": 2.4714793587789643,
+      "sourceSpanM": 11.012360184066168,
+      "sourceCount": 4,
+      "seconds": 44.610859632492065
+    },
+    {
+      "case": "92.93-holdout:2:0",
+      "variant": "route-four-water",
+      "actual": true,
+      "nearestSourceDistanceM": 2.4714793587789643,
+      "sourceSpanM": 11.012360184066168,
+      "sourceCount": 4,
+      "seconds": 42.48052430152893
+    }
+  ],
+  "lateralTranslationM": 4,
+  "walkingEyeHeightM": 1.65,
+  "selection": "four-source distant city and feathered water remain coherent at tested translated walking-height locations. Foreground and overall realism still visibly incomplete; keep original solid fallback and alternate modes.",
+  "limits": "No independent eye-height photo at exactly these positions. Tests are actual physical scene render checks, not external optical accuracy or realtime movement validation."
+}
