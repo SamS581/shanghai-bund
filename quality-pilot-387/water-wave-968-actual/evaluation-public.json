@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "view": "north-east-day",
+      "fixedRoi": [
+        200,
+        345,
+        520,
+        358
+      ],
+      "baseline": {
+        "horizontalCorrLengthPx": 3.451839378310136,
+        "verticalCorrLengthPx": 1.5640242444576804,
+        "directionRatio": 2.207024213686054,
+        "lumaMean": 0.35815066119909506,
+        "hpStd": 0.0402744968210342
+      },
+      "candidate": {
+        "horizontalCorrLengthPx": 3.8096001788761717,
+        "verticalCorrLengthPx": 1.349404321753423,
+        "directionRatio": 2.8231717636163767,
+        "lumaMean": 0.39799445022624436,
+        "hpStd": 0.04341468585524222
+      }
+    },
+    {
+      "view": "south-east-night",
+      "fixedRoi": [
+        130,
+        344,
+        520,
+        370
+      ],
+      "baseline": {
+        "horizontalCorrLengthPx": 2.597329066008145,
+        "verticalCorrLengthPx": 5.778265403477419,
+        "directionRatio": 0.44949978663926476,
+        "lumaMean": 0.2804942953938972,
+        "hpStd": 0.023884294685859498
+      },
+      "candidate": {
+        "horizontalCorrLengthPx": 1.807664379806678,
+        "verticalCorrLengthPx": 4.877131150743122,
+        "directionRatio": 0.37064092064271154,
+        "lumaMean": 0.24410477325289087,
+        "hpStd": 0.01733503104987691
+      }
+    }
+  ],
+  "limits": "Paired same-pose actual rendered diagnostics. Direction and contrast are visual measures, not matched photo accuracy. Select only if coherent reflection and no obvious repeating artifacts."
+}

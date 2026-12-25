@@ -1,0 +1,5 @@
+# Checkpoint 619 – actual directional wave comparison
+
+Actual 640×640 same-camera Cycles day and night comparisons completed. The directional water wave candidate moved the day crop correlation ratio from 2.207 to 2.823, closer to observed source ripple direction, but lowered the night reflection crop contrast and brightness. Night reflections are not comparable to a pure wave correlation statistic. The result is visually mixed and too minor to select globally; retain the selected physical water material. This is not a photo-match measurement.
+
+The staged 977 generic Peace Hotel rear cap now has a frozen 3,550-pixel geometry-derived ROI in a wholly withheld native source photo and prepared actual source-camera and pedestrian-height A/B tests (978), preserving all historic landmark objects. No render result claimed yet.
