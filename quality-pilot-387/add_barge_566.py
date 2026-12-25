@@ -36,10 +36,22 @@ for i in range(len(sections)-1):
  F.extend([(a,a+1,b+1,b),(a,a+2,b+2,b),(a+1,b+1,b+3,a+3),(a+2,a+4,b+4,b+2),(a+3,b+3,b+5,a+5),(a+4,a+5,b+5,b+4)])
  ids.extend([0,1,1,0,0,2])
 F.extend([(0,2,4,5,3,1),(len(V)-6,len(V)-4,len(V)-2,len(V)-1,len(V)-3,len(V)-5)]);ids.extend([0,0]);mesh('curved tapered hull',V,F,[black,rust,deckmat],ids)
+# Batch small parts into one direct mesh per material. The previous operator
+# loop forced thousands of dependency-graph updates in the full scene.
+batches={}
+def batch(ma,V,F):
+ q=batches.setdefault(ma.name,[ma,[],[]]);j=len(q[1]);q[1].extend(V);q[2].extend([tuple(j+i for i in f) for f in F])
 def cube(name,loc,dim,ma):
- bpy.ops.mesh.primitive_cube_add(size=1);o=bpy.context.object;o.name='566 barge '+name;o.parent=origin;o.location=loc;o.dimensions=dim;o.data.materials.append(ma);parts.append(o);return o
+ x,y,z=loc;a,b,c=(d/2 for d in dim)
+ V=[(x+i*a,y+j*b,z+k*c) for i,j,k in [(-1,-1,-1),(1,-1,-1),(1,1,-1),(-1,1,-1),(-1,-1,1),(1,-1,1),(1,1,1),(-1,1,1)]]
+ batch(ma,V,[(0,3,2,1),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)])
 def cyl(name,a,b,radius,ma):
- a,b=Vector(a),Vector(b);d=b-a;bpy.ops.mesh.primitive_cylinder_add(vertices=8,radius=radius,depth=d.length);o=bpy.context.object;o.name='566 barge '+name;o.parent=origin;o.location=(a+b)/2;o.rotation_euler=d.to_track_quat('Z','Y').to_euler();o.data.materials.append(ma);parts.append(o)
+ a,b=Vector(a),Vector(b);d=b-a;rot=d.to_track_quat('Z','Y');mid=(a+b)/2;V=[]
+ for z in [-d.length/2,d.length/2]:
+  for j in range(8):
+   theta=2*math.pi*j/8;V.append(tuple(mid+rot@Vector((radius*math.cos(theta),radius*math.sin(theta),z))))
+ F=[tuple(reversed(range(8))),tuple(range(8,16))]+[(j,(j+1)%8,(j+1)%8+8,j+8) for j in range(8)]
+ batch(ma,V,F)
 # Modular deck volumes in colors actually observed from the promenade.
 cargo=[(-14.0,12.0,cream),(-1.6,12.0,red),(10.8,12.0,blue)]
 for j,(yy,ll,ma) in enumerate(cargo):
@@ -64,6 +76,7 @@ for side in [-1,1]:
   for zz in [2.15,2.55]:cyl('deck rail horizontal',(side*W*.43,lo,zz),(side*W*.43,hi,zz),.035,rail)
 for side in [-1,1]:
  cube('navigation beacon',(side*2.72,-L*.365,4.84),(.20,.22,.25),light)
+for name,(ma,V,F) in batches.items():mesh(name.replace('566 barge ',''),V,F,[ma])
 # Animated generic transit, no claim about real travel speed/time. Frame 1 is
 # the fixed representative snapshot; user walk rendering remains one scene.
 # A faint trailing V wake, attached to the generic moving boat. Its
