@@ -1,0 +1,64 @@
+{
+  "object": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+  "mappedId": 446933545,
+  "oldTopM": 100.19999694824219,
+  "capM": 74.5,
+  "trainingSkyPixels": 18695,
+  "trainingSkyHitsBefore": {
+    "train-18": 1633,
+    "train-59": 1945,
+    "train-100": 2365,
+    "train-150": 2815,
+    "train-191": 3446,
+    "train-235": 4543
+  },
+  "trainingSkyHitsAfter": {
+    "train-18": 0,
+    "train-59": 0,
+    "train-100": 0,
+    "train-150": 81,
+    "train-191": 0,
+    "train-235": 49
+  },
+  "beforeTotal": 16747,
+  "afterTotal": 130,
+  "trainRectangles": {
+    "train-18": [
+      280,
+      319,
+      322,
+      360
+    ],
+    "train-59": [
+      279,
+      315,
+      321,
+      363
+    ],
+    "train-100": [
+      273,
+      315,
+      319,
+      367
+    ],
+    "train-150": [
+      268,
+      309,
+      315,
+      374
+    ],
+    "train-191": [
+      255,
+      300,
+      310,
+      376
+    ],
+    "train-235": [
+      242,
+      300,
+      307,
+      382
+    ]
+  },
+  "limits": "Only conservative visible-sky upper bound; does not determine true roof or hidden facades. Height not selected until held-out actual render. Overture/OSM footprint identity via approximately 1.3m shift."
+}

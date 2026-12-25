@@ -1,0 +1,3 @@
+# Checkpoint 627 — constrain oversized southern hotel shell
+
+Actual source-camera ray identities revealed Overture shell d74a338f (approximate mapped footprint OSM 446933545) occluding the southern city. Six training-only conservative sky patches show 16,747 projected false-sky pixels at 100.20 m top and 130 at a frozen 74.5 m top. Three independent reserve masks show 8,903 → 1 projected false-sky pixels. This is an isolated silhouette bound, not a measured exact roof height, photo texture, or actual rendering benefit. The candidate preserves the footprint and all other meshes; two actual held-out renders are queued. OSM geometry attribution: © OpenStreetMap contributors, ODbL. Private photographs and per-ray records are withheld from repository.

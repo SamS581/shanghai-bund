@@ -1,0 +1,178 @@
+{
+  "counts": [
+    {
+      "case": "holdout-143",
+      "counts": {
+        "solid south spire measured crown 474": 474,
+        "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787": 191,
+        "solid south context 1287050298": 117,
+        "solid south context 1287050297": 2,
+        "solid south context 446933520": 175,
+        "solid south context 495105937": 48,
+        "solid building 439877626": 66,
+        "solid building 1156865542": 59,
+        "solid building 1156865544": 38,
+        "lamp roof.017": 1,
+        "luminous lamp shade.017": 5,
+        "luminous lamp shade.016": 7,
+        "lamp roof.040": 1,
+        "luminous lamp shade.040": 3,
+        "luminous lamp shade.039": 2,
+        "luminous lamp shade.038": 2,
+        "lamp roof.037": 1,
+        "solid building 440730276": 22,
+        "luminous lamp shade.033": 1,
+        "luminous lamp shade.037": 1,
+        "luminous lamp shade.041": 1,
+        "lamp pole.036": 2,
+        "lamp pole.033": 1,
+        "shared jacaranda LOD1 full foliage": 1
+      }
+    },
+    {
+      "case": "holdout-229",
+      "counts": {
+        "solid south spire measured crown 474": 722,
+        "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787": 311,
+        "solid south context 1287050298": 59,
+        "solid south context 446933520": 193,
+        "solid building 439877626": 28,
+        "solid building 1156865544": 37,
+        "solid building 1156865542": 65
+      }
+    }
+  ],
+  "geometryBounds": [
+    {
+      "name": "solid building 439877626",
+      "minM": [
+        93.7300033569336,
+        -3.4000000953674316,
+        535.25
+      ],
+      "maxM": [
+        130.80999755859375,
+        33.599998474121094,
+        563.7000122070312
+      ]
+    },
+    {
+      "name": "solid south context 1287050298",
+      "minM": [
+        293.1199951171875,
+        -3.4000000953674316,
+        791.75
+      ],
+      "maxM": [
+        362.1499938964844,
+        119.0,
+        847.719970703125
+      ]
+    },
+    {
+      "name": "solid building 1156865542",
+      "minM": [
+        99.22000122070312,
+        -3.4000000953674316,
+        556.510009765625
+      ],
+      "maxM": [
+        146.25999450683594,
+        23.600000381469727,
+        599.0399780273438
+      ]
+    },
+    {
+      "name": "solid south context 1287050297",
+      "minM": [
+        329.0899963378906,
+        -3.4000000953674316,
+        826.7999877929688
+      ],
+      "maxM": [
+        388.260009765625,
+        126.19999694824219,
+        879.52001953125
+      ]
+    },
+    {
+      "name": "solid south context 495105937",
+      "minM": [
+        300.1199951171875,
+        -3.4000000953674316,
+        763.1500244140625
+      ],
+      "maxM": [
+        342.04998779296875,
+        68.0999984741211,
+        800.22998046875
+      ]
+    },
+    {
+      "name": "solid building 1156865544",
+      "minM": [
+        137.1999969482422,
+        -3.4000000953674316,
+        580.760009765625
+      ],
+      "maxM": [
+        177.16000366210938,
+        24.600000381469727,
+        621.6699829101562
+      ]
+    },
+    {
+      "name": "solid building 440730276",
+      "minM": [
+        148.0,
+        -3.4000000953674316,
+        495.1400146484375
+      ],
+      "maxM": [
+        165.8300018310547,
+        4.0,
+        515.719970703125
+      ]
+    },
+    {
+      "name": "solid south context 446933520",
+      "minM": [
+        211.94000244140625,
+        -3.4000000953674316,
+        674.1799926757812
+      ],
+      "maxM": [
+        302.0799865722656,
+        82.0999984741211,
+        753.47998046875
+      ]
+    },
+    {
+      "name": "solid south spire measured crown 474",
+      "minM": [
+        150.81912231445312,
+        -3.4000000953674316,
+        592.3158569335938
+      ],
+      "maxM": [
+        190.71524047851562,
+        152.5269317626953,
+        631.7522583007812
+      ]
+    },
+    {
+      "name": "solid building ovt-d74a338f-cec6-4e9c-99ab-167b9575f787",
+      "minM": [
+        189.2899932861328,
+        -3.4000000953674316,
+        652.9099731445312
+      ],
+      "maxM": [
+        239.52000427246094,
+        100.19999694824219,
+        693.5
+      ]
+    }
+  ],
+  "limits": "Actual scene ray geometry, not final RGB; source camera pose holdout but no colors used to change geometry."
+}

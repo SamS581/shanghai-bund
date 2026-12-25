@@ -1,0 +1,46 @@
+{
+  "candidateTopM": 74.5,
+  "rows": [
+    {
+      "case": "holdout-50",
+      "skyRect": [
+        280,
+        315,
+        320,
+        363
+      ],
+      "skyPixels": 1920,
+      "oldSkyContradiction": 1851,
+      "capSkyContradiction": 0,
+      "removedProjectedPixels": 4590
+    },
+    {
+      "case": "holdout-143",
+      "skyRect": [
+        267,
+        309,
+        314,
+        372
+      ],
+      "skyPixels": 2961,
+      "oldSkyContradiction": 2707,
+      "capSkyContradiction": 1,
+      "removedProjectedPixels": 6094
+    },
+    {
+      "case": "holdout-229",
+      "skyRect": [
+        244,
+        300,
+        308,
+        380
+      ],
+      "skyPixels": 5120,
+      "oldSkyContradiction": 4345,
+      "capSkyContradiction": 0,
+      "removedProjectedPixels": 8659
+    }
+  ],
+  "stagedForActualRender": true,
+  "limits": "Projection of isolated mesh, not actual occlusion or rendered RGB. Cap frozen on six training photos before reserve measurements; only an upper bound."
+}
