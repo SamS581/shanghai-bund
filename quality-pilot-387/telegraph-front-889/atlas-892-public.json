@@ -1,0 +1,137 @@
+{
+  "centerXZ": [
+    -7.91986055969147,
+    286.36752774508284
+  ],
+  "eastNormalXZ": [
+    0.9138185369200238,
+    -0.4061227420144643
+  ],
+  "alongAxisXZ": [
+    -0.4061227420144643,
+    -0.9138185369200238
+  ],
+  "alongRangeM": [
+    -13.984296141469077,
+    15.04808684198741
+  ],
+  "heightRangeM": [
+    -3.4,
+    20.8
+  ],
+  "edgeWorldAlongHeightM": {
+    "237": [
+      [
+        -14.04688022286787,
+        11.395891152426373
+      ],
+      [
+        15.695400009064045,
+        11.271343101393153
+      ],
+      [
+        -14.139600758203063,
+        1.013765385802585
+      ],
+      [
+        15.544549436921216,
+        1.3695937970334877
+      ]
+    ],
+    "260": [
+      [
+        -13.921712060070284,
+        10.979861279898683
+      ],
+      [
+        14.400773674910775,
+        11.196055428523849
+      ],
+      [
+        -13.874807141213953,
+        0.786030776678561
+      ],
+      [
+        14.069766661882229,
+        0.8227586434030072
+      ]
+    ],
+    "279": [
+      [
+        -13.24888682275491,
+        10.847367789888029
+      ],
+      [
+        14.731673924868879,
+        10.852926349362036
+      ],
+      [
+        -13.155857258729647,
+        0.6114713529490938
+      ],
+      [
+        14.507587881875573,
+        0.036887252442133533
+      ]
+    ]
+  },
+  "stats": {
+    "day": {
+      "fitMedianNominalPx": 2.694211006164551,
+      "reserveMedianNominalPx": 4.831718921661377,
+      "reserveErrorsNominalPx": [
+        10.71107292175293,
+        3.77992582321167,
+        0.8241406679153442,
+        5.883512020111084
+      ],
+      "maskCoverage": 0.6657249348958333,
+      "controlCount": 10,
+      "reserveCount": 4
+    },
+    "night": {
+      "fitMedianNominalPx": 1.4448283910751343,
+      "reserveMedianNominalPx": 1.8407976627349854,
+      "reserveErrorsNominalPx": [
+        0.9098405838012695,
+        2.771754741668701,
+        4.140148162841797,
+        0.7232207655906677
+      ],
+      "maskCoverage": 0.6715227864583333,
+      "controlCount": 10,
+      "reserveCount": 4
+    },
+    "dusk": {
+      "maskCoverage": 0.7078610026041666,
+      "multipleSourcePixels": 2172352,
+      "sourcePixelCounts": [
+        {
+          "key": 260,
+          "validPixels": 2036769
+        },
+        {
+          "key": 269,
+          "validPixels": 2016619
+        },
+        {
+          "key": 251,
+          "validPixels": 2050892
+        },
+        {
+          "key": 237,
+          "validPixels": 1482764
+        },
+        {
+          "key": 279,
+          "validPixels": 2154330
+        },
+        {
+          "key": 218,
+          "validPixels": 1106809
+        }
+      ]
+    }
+  },
+  "limits": "Day/night homography from matched central window centers; relief and oblique side not perfectly planar; reserve controls independent of fit. Explicit foreground/light mask. Dusk actual source semantic gate, no whole-photo holdout used. Actual physical geometry rendering required."
+}

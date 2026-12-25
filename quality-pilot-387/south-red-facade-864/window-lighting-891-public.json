@@ -1,0 +1,12 @@
+{
+  "trainingStations": 6,
+  "mode": "2026 native capture dusk",
+  "windowCount": 18,
+  "litWindowCount": 3,
+  "limits": "Samples are projected into inferred modeled glazed centers, source material classifications may be noisy. Distinct warm lights survive multi-view threshold; other areas stay dark. No holdout pixels used; actual scene test needed.",
+  "perLevelLit": {
+    "-1": 0,
+    "0": 3,
+    "1": 0
+  }
+}

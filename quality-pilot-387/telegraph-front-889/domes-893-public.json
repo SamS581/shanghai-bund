@@ -1,0 +1,54 @@
+{
+  "tracks": {
+    "leftHighFinial": {
+      "worldM": [
+        -7.192715989156122,
+        21.151280207840454,
+        296.65906616948337
+      ],
+      "facadeLocalEAlongHeightM": [
+        -3.5151496168888112,
+        -9.699908532468642,
+        21.151280207840454
+      ],
+      "trainingMedianPx": 1.2278619475589914,
+      "reserveErrorPx": 2.728501984624816,
+      "maxTrainErrorPx": 1.5351177870089705,
+      "accepted": true,
+      "errors": {
+        "237": 1.4022865995147764,
+        "251": 1.066619526819655,
+        "260": 1.110233270353336,
+        "269": 1.2278619475589914,
+        "279": 1.5351177870089705,
+        "289": 2.728501984624816
+      }
+    },
+    "rightHighFinial": {
+      "worldM": [
+        -15.605166885002689,
+        21.02832704029675,
+        277.3923540915656
+      ],
+      "facadeLocalEAlongHeightM": [
+        -3.377953247755707,
+        11.32285773471676,
+        21.02832704029675
+      ],
+      "trainingMedianPx": 1.117650170984972,
+      "reserveErrorPx": 0.6533138150695857,
+      "maxTrainErrorPx": 2.75135715805407,
+      "accepted": true,
+      "errors": {
+        "237": 1.117650170984972,
+        "251": 0.9447342180619374,
+        "260": 0.1573767119600732,
+        "269": 2.75135715805407,
+        "279": 2.0075881050849818,
+        "289": 0.6533138150695857
+      }
+    }
+  },
+  "reservedTrainingView": 289,
+  "limits": "Two independently matched high finial centers; actual dome width and axis not a dense roof reconstruction. Physical curved roofs inferred from measured points and source photos."
+}
