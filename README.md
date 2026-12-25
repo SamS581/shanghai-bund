@@ -1,6 +1,20 @@
 # Shanghai Bund — walkable digital twin
 
-## Latest playable modes (checkpoint 99, v0.98)
+## Current project status (checkpoint 649)
+**Target:** one continuous, lifelike or near-lifelike walk along the approximately 495.8 m captured Bund promenade, in daylight and at night. Realism is the priority; the final delivery engine and format are not yet selected.
+
+| Branch of work | Status |
+|---|---|
+| Playable browser prototype | Last verified packaged preview: **v0.382**, checkpoint 382. It includes the full captured route, day/dusk/night, and optional visitors. The owner-authorized photo-derived assets are delivered separately and are not bundled with this public source checkout. This is not the final quality target. |
+| Physical quality scene | Blender-based meter-scale solid geometry, source-informed surface maps, physically shaded foreground, water, lamps, foliage and distant architecture. This is an offline work-in-progress renderer, not a new released interactive build. |
+| Verified actual comparisons | Checkpoint 644's local northern monument passed three reserved views. Checkpoint 647's southern canopy candidate lowered its predefined foliage-region error by 31.5% and whole-frame error by 7.1% in a withheld dusk view; small ground/static regressions remain. |
+| Current texture candidate | Checkpoint 648 expanded northern facade training to 32 calibrated cameras. Its 88,870 newly covered low-alpha texels are provisional source evidence, not independent render improvement. Checkpoint 649 tightens the same-color-camera separation and source-border checks; actual render testing remains pending. |
+
+The physical scene is visibly more coherent than the early warped photographic prototypes, but full scene-wide lifelike appearance is **not achieved**. Blended architecture, synthetic vegetation, material realism, lighting and occluded areas remain major challenges. Do not describe an experimental image or offline render as a completed playable experience.
+
+The project preserves complete held-out camera sets and evaluates alternatives at the same independent poses, then at translated walking-height views. Public source, methods and aggregate measurements are kept separately from private original photographs and their derivatives. See [REALISM_STATUS.md](docs/REALISM_STATUS.md) for earlier coverage measurements and [the latest checkpoint notes](quality-pilot-387/checkpoint-649.md) for candidate validation status.
+
+## Historical playable modes (checkpoint 99, v0.98)
 - **Connected raised waterfront:** the existing geographically mapped 490 m route, stairs, terrace, wall and planter studies.
 - **2026 coherent 35 m pilot:** ten original-resolution 2026 captures, measured multi-view depth and fused static landscape, regularized pavement and modeled fixtures. Three complete camera positions withheld for test. Toggle Raw RGB-D or measured-only and capture height vs 1.68 m eye height. Coherence improves motion stability but raw has lower held-out pixel error; neither is lifelike.
 - **2026 photographic corridor:** five actual 360° pedestrian captures, depth-tested appearance and a shared measured pavement study, bounded to roughly 12 m. Near objects and moving visitors still warp; this is not a complete geometric reconstruction.
@@ -11,11 +25,8 @@
 
 **Realism status:** Experimental. Full lifelike appearance from all positions and angles is not achieved. See [REALISM_STATUS.md](docs/REALISM_STATUS.md) for measurement coverage and limitations. Original owner media and complete EXIF are kept private.
 
-## Objective
-A photorealistic, first-person browser experience along an initial 300–500 m section of the Bund, with recognizable historic facades and geographically accurate views across the Huangpu River to Pudong.
-
-## Engineering approach (provisional)
-Use a local metric coordinate frame anchored to surveyed geographic coordinates. Evaluate licensed captured geometry and Gaussian splats before committing to a hybrid mesh/splat renderer. Use explicit collision geometry, physically based water, atmospheric perspective, and progressive spatial streaming. Start with a desktop browser and one fixed daylight condition.
+## Original objective and initial engineering approach (historical)
+The earliest milestone was a first-person browser experience along an initial 300–500 m section of the Bund, with recognizable historic facades and geographically accurate views across the Huangpu River to Pudong. The original plan evaluated licensed captured geometry and Gaussian splats in a local metric coordinate frame before committing to a hybrid renderer. The current higher-quality work instead tests solid, photogrammetry-informed PBR geometry and retains learned or projected appearance only where independent evidence supports it. The initial browser/daylight-first constraint has been superseded by the day/night quality-first target above.
 
 ## Research gates
 - Identify legally redistributable Shanghai imagery, geometry and elevation data; record source, license, attribution and coverage before importing any asset.
@@ -30,8 +41,8 @@ Use a local metric coordinate frame anchored to surveyed geographic coordinates.
 - Target 60 FPS on capable desktop hardware; report measured hardware and settings rather than claiming unmeasured performance.
 - No unlicensed assets or undisclosed placeholder geometry in a release presented as photorealistic.
 
-## Status
-The foundational WebGL renderer, mapped shoreline, building massing and architectural material study are implemented. Current geometry is approximate; asset coverage and matched-view visual validation remain key feasibility gates.
+## Early prototype status (historical)
+The foundational WebGL renderer, mapped shoreline, building massing and architectural material study were implemented. Geometry was approximate; asset coverage and matched-view validation remained key feasibility gates.
 
 ## Prototype 0.1 — development checkpoint
 \`npm ci\`, then \`npm run dev\`. Open the printed local URL. Click Explore to lock the mouse; WASD/arrow keys move, Shift runs, Esc releases. East/west buttons orient the camera. The 360 m route and rail collision are **illustrative**, not surveyed. This is an authored Three.js/WebGL study, not a photographic reconstruction. 
