@@ -1,0 +1,111 @@
+{
+  "samples": [
+    {
+      "sample": "sample1",
+      "samples": 140000,
+      "u": {
+        "pitchM": 1.2050000000000005,
+        "phase": 0.14375,
+        "trainingContrast": 0.01062470548593751,
+        "reservedSpatialContrast": 0.004070957422921652,
+        "reservedLinePixels": 1823
+      },
+      "v": {
+        "pitchM": 0.7750000000000004,
+        "phase": 0.40625,
+        "trainingContrast": 0.003644529011728612,
+        "reservedSpatialContrast": -2.5671124313036406e-05,
+        "reservedLinePixels": 3232,
+        "alternateColumnPhase": 0.0
+      },
+      "allOffsetTrials": [
+        {
+          "pitchM": 0.7750000000000004,
+          "phase": 0.40625,
+          "trainingContrast": 0.003644529011728612,
+          "reservedSpatialContrast": -2.5671124313036406e-05,
+          "reservedLinePixels": 3232,
+          "alternateColumnPhase": 0.0
+        },
+        {
+          "pitchM": 0.6100000000000002,
+          "phase": 0.69375,
+          "trainingContrast": 0.0033209351121004016,
+          "reservedSpatialContrast": 0.0009559278650870436,
+          "reservedLinePixels": 4196,
+          "alternateColumnPhase": 0.25
+        },
+        {
+          "pitchM": 0.5100000000000001,
+          "phase": 0.79375,
+          "trainingContrast": 0.0031820315286516846,
+          "reservedSpatialContrast": -0.00023322178922600132,
+          "reservedLinePixels": 5024,
+          "alternateColumnPhase": 0.5
+        },
+        {
+          "pitchM": 0.5150000000000001,
+          "phase": 0.66875,
+          "trainingContrast": 0.0033526034163858516,
+          "reservedSpatialContrast": 9.584737690462516e-05,
+          "reservedLinePixels": 5013,
+          "alternateColumnPhase": 0.75
+        }
+      ]
+    },
+    {
+      "sample": "sample2",
+      "samples": 140000,
+      "u": {
+        "pitchM": 1.1900000000000004,
+        "phase": 0.13125,
+        "trainingContrast": 0.00904705717602542,
+        "reservedSpatialContrast": 0.006840620119747029,
+        "reservedLinePixels": 1676
+      },
+      "v": {
+        "pitchM": 0.4,
+        "phase": 0.39375,
+        "trainingContrast": 0.002585592345235634,
+        "reservedSpatialContrast": -7.710547909226003e-05,
+        "reservedLinePixels": 6151,
+        "alternateColumnPhase": 0.75
+      },
+      "allOffsetTrials": [
+        {
+          "pitchM": 0.7600000000000003,
+          "phase": 0.36875,
+          "trainingContrast": 0.001931345339941454,
+          "reservedSpatialContrast": 0.00024374243885735575,
+          "reservedLinePixels": 3176,
+          "alternateColumnPhase": 0.0
+        },
+        {
+          "pitchM": 0.7600000000000003,
+          "phase": 0.36875,
+          "trainingContrast": 0.0023025810479190786,
+          "reservedSpatialContrast": -0.0003323900882782509,
+          "reservedLinePixels": 2698,
+          "alternateColumnPhase": 0.25
+        },
+        {
+          "pitchM": 0.4,
+          "phase": 0.51875,
+          "trainingContrast": 0.0019907251457011695,
+          "reservedSpatialContrast": 0.0007011943195529632,
+          "reservedLinePixels": 5566,
+          "alternateColumnPhase": 0.5
+        },
+        {
+          "pitchM": 0.4,
+          "phase": 0.39375,
+          "trainingContrast": 0.002585592345235634,
+          "reservedSpatialContrast": -7.710547909226003e-05,
+          "reservedLinePixels": 6151,
+          "alternateColumnPhase": 0.75
+        }
+      ]
+    }
+  ],
+  "limits": "Estimated repeat geometry from camera-height-scaled rectification; light-stone areas only, whole-photo holdouts not used."
+}
