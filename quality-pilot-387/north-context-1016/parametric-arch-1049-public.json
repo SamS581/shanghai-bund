@@ -1,0 +1,66 @@
+{
+  "parameters": {
+    "centerX": 95.20953149175668,
+    "centerZ": -745.6316195533882,
+    "baseY": 98.8990011431333,
+    "width": 29.819686607320964,
+    "archHeight": 19.058748892014933,
+    "depth": 23.71429529996906,
+    "yawDegrees": -10.733939406193326,
+    "archProfileExponent": 1.71176157129788
+  },
+  "trainingMeanIoU": 0.7008492116486026,
+  "trainingMeanFalseCoverage": 0.14641054001483297,
+  "rows": [
+    {
+      "case": "train--189",
+      "IoU": 0.8597187758478081,
+      "falseCoverageFraction": 0.06679834799784522
+    },
+    {
+      "case": "train--142",
+      "IoU": 0.866111218756055,
+      "falseCoverageFraction": 0.04994686503719448
+    },
+    {
+      "case": "train--91",
+      "IoU": 0.8615107913669064,
+      "falseCoverageFraction": 0.040320560981718004
+    },
+    {
+      "case": "train--21",
+      "IoU": 0.7207375734901122,
+      "falseCoverageFraction": 0.1624223602484472
+    },
+    {
+      "case": "train-59",
+      "IoU": 0.799419542083199,
+      "falseCoverageFraction": 0.03615863141524106
+    },
+    {
+      "case": "train-150",
+      "IoU": 0.4657160194174757,
+      "falseCoverageFraction": 0.24458661417322836
+    },
+    {
+      "case": "train-250",
+      "IoU": 0.33273056057866185,
+      "falseCoverageFraction": 0.42464040025015637
+    }
+  ],
+  "boundsM": [
+    [
+      78.35219343066746,
+      98.8990011431333,
+      -760.0582364712945
+    ],
+    [
+      112.0668695528459,
+      117.95775003514824,
+      -731.2050026354818
+    ]
+  ],
+  "vertices": 46,
+  "triangles": 88,
+  "limits": "Frozen manually selected training crown silhouette only. Extruded arch backside and depth inferred; independent holdout verification pending. No scene changes."
+}

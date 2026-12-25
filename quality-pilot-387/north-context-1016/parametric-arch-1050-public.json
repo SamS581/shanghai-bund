@@ -1,0 +1,43 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "fixedCrownPixels": 5059,
+      "depthHull1033": {
+        "IoU": 0.6846095526914329,
+        "falseCoverage": 0.056672760511883
+      },
+      "parametric1049": {
+        "IoU": 0.8984905660377358,
+        "falseCoverage": 0.04817109734159504
+      }
+    },
+    {
+      "case": "holdout--83",
+      "fixedCrownPixels": 3584,
+      "depthHull1033": {
+        "IoU": 0.7414840242936361,
+        "falseCoverage": 0.06741946197276652
+      },
+      "parametric1049": {
+        "IoU": 0.8915082382762991,
+        "falseCoverage": 0.09308922124806601
+      }
+    },
+    {
+      "case": "holdout-121",
+      "fixedCrownPixels": 2265,
+      "depthHull1033": {
+        "IoU": 0.7931180968564147,
+        "falseCoverage": 0.04550102249488753
+      },
+      "parametric1049": {
+        "IoU": 0.7222865971417536,
+        "falseCoverage": 0.14767547857793983
+      }
+    }
+  ],
+  "meanOldHullIoU": 0.7397372246138278,
+  "meanParametricIoU": 0.8374284671519295,
+  "limits": "Fixed manually identified crown contour in native angular crops; no full render or roof material validation. Shape fit only on seven separate training photos."
+}
