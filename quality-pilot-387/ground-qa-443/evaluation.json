@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "case": "tile-08-held-0",
+      "maskPixels": 9366,
+      "radiance": {
+        "groundMAE": 0.10985919031289647,
+        "wholeMAE": 0.12831109295570078
+      },
+      "albedo": {
+        "groundMAE": 0.13356794636140454,
+        "wholeMAE": 0.1373450052764161
+      }
+    },
+    {
+      "case": "tile-09-held-0",
+      "maskPixels": 6648,
+      "radiance": {
+        "groundMAE": 0.07667921159639146,
+        "wholeMAE": 0.1297649441721133
+      },
+      "albedo": {
+        "groundMAE": 0.0673544748826125,
+        "wholeMAE": 0.12415038353304285
+      }
+    }
+  ],
+  "limits": "Actual frozen whole-photo ground mask at capture height; same geometry/camera and physical lights; no holdout used for albedo extraction or adjustment."
+}
