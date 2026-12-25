@@ -1,0 +1,15 @@
+{
+  "patches": [
+    {
+      "tile": "tile-07",
+      "nativeTexelM": 0.015,
+      "corroboratedAreaM2": 158.00535
+    },
+    {
+      "tile": "tile-11",
+      "nativeTexelM": 0.015,
+      "corroboratedAreaM2": 102.547575
+    }
+  ],
+  "limits": "Test-only relative stone albedo detail, no new normal or lighting assumptions; actual holdout and translated render required."
+}

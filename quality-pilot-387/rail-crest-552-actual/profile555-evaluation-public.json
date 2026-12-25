@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "case": "49.75-holdout",
+      "maskPixels": 5952,
+      "baselineMAE": 0.1683577552884953,
+      "candidateMAE": 0.1728167387026495,
+      "relativeImprovement": -0.02648516788854387,
+      "actualFullFrameDifference": 0.014051205504174324
+    },
+    {
+      "case": "92.93-holdout",
+      "maskPixels": 5743,
+      "baselineMAE": 0.14590333898955138,
+      "candidateMAE": 0.1395478895023097,
+      "relativeImprovement": 0.04355931489475242,
+      "actualFullFrameDifference": 0.013298194237004698
+    },
+    {
+      "case": "247.60-holdout",
+      "maskPixels": 3583,
+      "baselineMAE": 0.11906187351673388,
+      "candidateMAE": 0.11552848509391662,
+      "relativeImprovement": 0.029676909311532395,
+      "actualFullFrameDifference": 0.012113439023884292
+    }
+  ],
+  "complete": true,
+  "fixedRegionImprovementCount": 2,
+  "limits": "Actual static rail-region RGB error from independent whole-photo images. Must inspect changed geometry, not select by metric alone."
+}

@@ -1,0 +1,23 @@
+{
+  "clusters": [
+    {
+      "cluster": "northern",
+      "blueWidthM": 1.2749420114174295,
+      "visibleHeightM": 1.6583945659305501,
+      "blueObjects": 26,
+      "redAndUmbrellaObjects": 33,
+      "rearBoardPhysicalDepthM": 0.4576,
+      "lights": 2
+    },
+    {
+      "cluster": "southern",
+      "blueWidthM": 1.3511783833652382,
+      "visibleHeightM": 1.632595080911034,
+      "blueObjects": 26,
+      "redAndUmbrellaObjects": 33,
+      "rearBoardPhysicalDepthM": 0.4056,
+      "lights": 2
+    }
+  ],
+  "limits": "Two temporary survey-specific clusters, measured blue cart front and apex, inferred rear/side dimensions and red lower body. Blue display rear is a physical plane and separate horizontal counter. No collision certification; actual withheld render required."
+}

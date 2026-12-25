@@ -1,0 +1,98 @@
+{
+  "clusters": [
+    {
+      "label": "northern",
+      "reprojectionErrors": {
+        "roofL": [
+          5.437026066237517,
+          7.345580812244087,
+          4.518079128577101
+        ],
+        "roofR": [
+          0.6509100819486667,
+          2.3176017690038613,
+          1.9538727553236015
+        ],
+        "counterL": [
+          3.966635018079945,
+          6.039008784705125,
+          10.164998625185566
+        ],
+        "counterR": [
+          6.534511875100955,
+          9.027870289916303,
+          6.680803767054497
+        ],
+        "baseL": [
+          6.440342970314841,
+          5.1994774698643305,
+          9.469298589243081
+        ],
+        "baseR": [
+          6.92261554183403,
+          9.072163241285757,
+          4.7327094180006535
+        ]
+      },
+      "blueFrontWidthM": 1.2749420114174295,
+      "blueVisibleHeightM": 1.6583945659305501,
+      "umbrellaReprojectionErrors": [
+        0.21783613863281964,
+        0.9015388367688253,
+        0.9305030957555488,
+        0.3319503320880254
+      ],
+      "photoFrontTextures": [
+        "menu",
+        "base"
+      ]
+    },
+    {
+      "label": "southern",
+      "reprojectionErrors": {
+        "roofL": [
+          3.894404097528934,
+          0.6670465793846444,
+          3.97875611572108
+        ],
+        "roofR": [
+          3.0922643056019883,
+          3.307881614321033,
+          5.105499467984815
+        ],
+        "counterL": [
+          1.4413783094342576,
+          0.49501649652355967,
+          2.0645499433871555
+        ],
+        "counterR": [
+          2.0877023229215195,
+          5.0111462541487235,
+          6.747612559977762
+        ],
+        "baseL": [
+          2.0597298844118757,
+          3.7296022630893066,
+          5.835236120739337
+        ],
+        "baseR": [
+          1.8397074319592088,
+          4.154759837709235,
+          6.468329255944013
+        ]
+      },
+      "blueFrontWidthM": 1.3511783833652382,
+      "blueVisibleHeightM": 1.632595080911034,
+      "umbrellaReprojectionErrors": [
+        2.21277954434457,
+        2.711169703343097,
+        1.10459574249041
+      ],
+      "photoFrontTextures": [
+        "menu",
+        "base"
+      ]
+    }
+  ],
+  "limits": "Two temporary vendor clusters observed in fixed survey. Measured blue kiosk face and red umbrella apex; unseen sides and red body are approximate repeat geometry. Actual static holdouts required; survey-specific, not current occupancy."
+}
