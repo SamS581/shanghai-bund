@@ -1,0 +1,3 @@
+# Checkpoint 631 — mapped visual context beyond the walk endpoints
+
+Official OSM shoreline and pedestrian traces from two tiles provide 170 visual-only stations: approximately 184m north and 152m south outside current captured walk. Actual terminal lamp positions differ from mapped water edge by about −6.65m at north and +1.89m at south; this explicitly rules out simple straight extension or exact rail placement from map alone. Plan to sample actual packed terrain and fixtures at each endpoint before inserting any continuation geometry. Walkable extent remains unchanged. OSM © contributors, ODbL 1.0; source URLs in summary. Raw source snapshots and full plan backed up separately.

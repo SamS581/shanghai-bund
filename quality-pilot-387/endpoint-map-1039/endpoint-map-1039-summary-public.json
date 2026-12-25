@@ -1,0 +1,70 @@
+{
+  "mapAttribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0, API 0.6 tiles Dec25 2026",
+  "sourceURLs": [
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.4861,31.23505,121.4886,31.23745",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.4853,31.24125,121.4876,31.24415"
+  ],
+  "selectedMapWayIds": [
+    "71118583",
+    "909213000",
+    "909084827",
+    "745201533",
+    "178411796",
+    "744515516",
+    "744515517",
+    "744515518",
+    "1154862076",
+    "906417852",
+    "906417854"
+  ],
+  "visualOnlyStationCount": 170,
+  "stationRanges": {
+    "north": [
+      -386.0,
+      -202.0
+    ],
+    "south": [
+      294.00381324513575,
+      446.00381324513575
+    ]
+  },
+  "endpointLampMapComparison": [
+    {
+      "stationM": -168.96814727783203,
+      "measuredLampX": 15.940715789794922,
+      "mapWaterEdgeX": 16.983163010932106,
+      "lampMinusMappedBankM": -1.0424472211371842
+    },
+    {
+      "stationM": -183.21095275878906,
+      "measuredLampX": 11.518582344055176,
+      "mapWaterEdgeX": 18.105706287361354,
+      "lampMinusMappedBankM": -6.587123943306178
+    },
+    {
+      "stationM": -191.1463851928711,
+      "measuredLampX": 12.109743118286133,
+      "mapWaterEdgeX": 18.75854953642995,
+      "lampMinusMappedBankM": -6.648806418143817
+    },
+    {
+      "stationM": 283.2007293701172,
+      "measuredLampX": 85.66694641113281,
+      "mapWaterEdgeX": 83.78063877001327,
+      "lampMinusMappedBankM": 1.8863076411195436
+    },
+    {
+      "stationM": 274.0506896972656,
+      "measuredLampX": 81.72432327270508,
+      "mapWaterEdgeX": 79.87909510705038,
+      "lampMinusMappedBankM": 1.845228165654703
+    },
+    {
+      "stationM": 264.0345764160156,
+      "measuredLampX": 77.28963851928711,
+      "mapWaterEdgeX": 75.60826080499527,
+      "lampMinusMappedBankM": 1.6813777142918411
+    }
+  ],
+  "limits": "Actual mapped traces with possible map/capture registration errors. No inferred walkable extension or exact rail/lamp locations; requires render and existing geometry audit before drawing."
+}
