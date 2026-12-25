@@ -1,0 +1,44 @@
+{
+  "source": "CNBH-10m (2020), Wanben Wu CC BY4.0, Zenodo 7923866; official OSM API ODbL separate footprints",
+  "rasterCells": 70200,
+  "validCells": 30710,
+  "rasterValidMaxM": 40.935794830322266,
+  "newRasterHeightCount": 734,
+  "footprints": 796,
+  "heightSourceCounts": {
+    "CNBH-10m (2020) estimate": 733,
+    "OSM levels estimate": 33,
+    "OSM mapped height": 9,
+    "default low context estimate": 17,
+    "independent multiview stereo height estimate": 3,
+    "measured stereo + multi-source silhouette estimate on OSM footprint": 1
+  },
+  "mappedFootprintTrial": {
+    "id": "952180429",
+    "accepted": true,
+    "estimatedHeightIfAcceptedM": 117.6293716430664,
+    "sourceChecks": [
+      {
+        "key": "dusk-1",
+        "addedPixels": 427,
+        "actualBuildingMaskFraction": 1.0
+      },
+      {
+        "key": "dusk-2",
+        "addedPixels": 431,
+        "actualBuildingMaskFraction": 0.6844547563805105
+      },
+      {
+        "key": "dusk-3",
+        "addedPixels": 437,
+        "actualBuildingMaskFraction": 1.0
+      },
+      {
+        "key": "dusk-4",
+        "addedPixels": 460,
+        "actualBuildingMaskFraction": 0.8695652173913043
+      }
+    ]
+  },
+  "limits": "ML raster low/mid-rise estimate, not survey; preserve independent measured tall-building estimates and mapped tag facts."
+}

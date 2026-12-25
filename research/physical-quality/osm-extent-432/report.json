@@ -1,0 +1,59 @@
+{
+  "source": "OpenStreetMap contributors ODbL 1.0, official API map three bounded extracts",
+  "sourceURLs": [
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.494010,31.245819,121.509770,31.251399",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.494010,31.226202,121.513447,31.233851",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.504516,31.233401,121.517650,31.245999"
+  ],
+  "extractCounts": [
+    {
+      "file": "far-central.osm",
+      "nodes": 10196,
+      "ways": 1337
+    },
+    {
+      "file": "north.osm",
+      "nodes": 3528,
+      "ways": 158
+    },
+    {
+      "file": "south.osm",
+      "nodes": 9249,
+      "ways": 904
+    }
+  ],
+  "addedFootprints": 796,
+  "heightSourceCounts": {
+    "OSM levels estimate": 33,
+    "OSM mapped height": 9,
+    "default low context estimate": 751,
+    "independent multiview stereo height estimate": 3
+  },
+  "reservedStereoHeightFits": [
+    {
+      "id": "961322842",
+      "heightM": 148.4,
+      "fitPoints": 238,
+      "reservedPoints": 66
+    },
+    {
+      "id": "961322843",
+      "heightM": 132.5,
+      "fitPoints": 1312,
+      "reservedPoints": 41
+    },
+    {
+      "id": "961322844",
+      "heightM": 119.2,
+      "fitPoints": 532,
+      "reservedPoints": 12
+    }
+  ],
+  "rejected": {
+    "knownId": 2,
+    "duplicateFootprint": 21,
+    "insideRiver": 33,
+    "invalid": 11
+  },
+  "limits": "Actual mapped geographic footprints. Height tags as mapped, levels approximate, missing heights conservative defaults or verified multi-reference stereo estimates. No exact building survey."
+}

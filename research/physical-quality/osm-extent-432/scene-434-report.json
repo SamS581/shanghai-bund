@@ -1,0 +1,16 @@
+{
+  "newMappedFootprints": 796,
+  "heightSourceCounts": {
+    "CNBH-10m (2020) estimate": 733,
+    "OSM levels estimate": 33,
+    "OSM mapped height": 9,
+    "default low context estimate": 17,
+    "independent multiview stereo height estimate": 3,
+    "measured stereo + multi-source silhouette estimate on OSM footprint": 1
+  },
+  "removedInferredVolumeIds": [
+    9,
+    11
+  ],
+  "limits": "Actual OSM geometry with height estimates as separately attributed. Earlier unverified alternate volume replaced by mapped footprint. All hidden sides still approximate; source projection validation follows."
+}
