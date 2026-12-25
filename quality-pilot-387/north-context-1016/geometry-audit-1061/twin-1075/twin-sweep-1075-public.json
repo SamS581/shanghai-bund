@@ -1,0 +1,67 @@
+{
+  "objects": {
+    "189037696": "solid north context 189037696",
+    "446937834": "solid north context 446937834",
+    "446937836": "solid north context 446937836"
+  },
+  "testedCandidates": 16,
+  "bestTrainingCandidate": {
+    "wrapperTopM": 118.4,
+    "twinTopM": 120.0,
+    "score": -250,
+    "skyChange": 101,
+    "buildingOverlapChange": 452,
+    "rows": [
+      {
+        "case": "train--189",
+        "oldSkyFalse": 65,
+        "newSkyFalse": 65,
+        "oldBuildingOverlap": 8152,
+        "newBuildingOverlap": 8232
+      },
+      {
+        "case": "train--142",
+        "oldSkyFalse": 171,
+        "newSkyFalse": 212,
+        "oldBuildingOverlap": 6440,
+        "newBuildingOverlap": 6561
+      },
+      {
+        "case": "train--91",
+        "oldSkyFalse": 65,
+        "newSkyFalse": 123,
+        "oldBuildingOverlap": 5500,
+        "newBuildingOverlap": 5595
+      },
+      {
+        "case": "train--21",
+        "oldSkyFalse": 332,
+        "newSkyFalse": 334,
+        "oldBuildingOverlap": 3812,
+        "newBuildingOverlap": 3878
+      },
+      {
+        "case": "train-59",
+        "oldSkyFalse": 0,
+        "newSkyFalse": 0,
+        "oldBuildingOverlap": 3191,
+        "newBuildingOverlap": 3228
+      },
+      {
+        "case": "train-150",
+        "oldSkyFalse": 0,
+        "newSkyFalse": 0,
+        "oldBuildingOverlap": 2117,
+        "newBuildingOverlap": 2147
+      },
+      {
+        "case": "train-250",
+        "oldSkyFalse": 16,
+        "newSkyFalse": 16,
+        "oldBuildingOverlap": 1255,
+        "newBuildingOverlap": 1278
+      }
+    ]
+  },
+  "limits": "Subset exact raster on frozen training geometry. Nested footprints may describe complex and towers, sparse stereo heights approximate. No reserve evaluation or actual scene change yet."
+}

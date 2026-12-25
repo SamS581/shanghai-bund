@@ -1,0 +1,62 @@
+{
+  "object": "solid north context 442978944",
+  "oldTopM": 168.60000610351562,
+  "newTopM": 167.5,
+  "originalFootprintPreserved": true,
+  "rows": [
+    {
+      "case": "train--189",
+      "oldSkyFalse": 224,
+      "newSkyFalse": 211,
+      "oldBuilding": 340,
+      "lostBuilding": 1
+    },
+    {
+      "case": "train--142",
+      "oldSkyFalse": 986,
+      "newSkyFalse": 926,
+      "oldBuilding": 355,
+      "lostBuilding": 0
+    },
+    {
+      "case": "train--91",
+      "oldSkyFalse": 760,
+      "newSkyFalse": 719,
+      "oldBuilding": 718,
+      "lostBuilding": 19
+    },
+    {
+      "case": "train--21",
+      "oldSkyFalse": 482,
+      "newSkyFalse": 425,
+      "oldBuilding": 1028,
+      "lostBuilding": 0
+    },
+    {
+      "case": "train-59",
+      "oldSkyFalse": 0,
+      "newSkyFalse": 0,
+      "oldBuilding": 1579,
+      "lostBuilding": 13
+    },
+    {
+      "case": "train-150",
+      "oldSkyFalse": 0,
+      "newSkyFalse": 0,
+      "oldBuilding": 1585,
+      "lostBuilding": 36
+    },
+    {
+      "case": "train-250",
+      "oldSkyFalse": 92,
+      "newSkyFalse": 85,
+      "oldBuilding": 1135,
+      "lostBuilding": 18
+    }
+  ],
+  "trainingSkyFalseBase": 2544,
+  "trainingSkyFalseCandidate": 2366,
+  "trainingBuildingOverlap": 6740,
+  "trainingLostBuildingPixels": 87,
+  "limits": "Training-only original target projected geometry subset; stereo height plausible but identity uncertain. Frozen candidate before reserve validation."
+}

@@ -1,0 +1,5 @@
+# Checkpoint 640 — Actual northern arched crown and wider scene diagnosis
+
+Six actual matched reserve renders at three frozen viewpoints for 1057. Fixed source crown ROI error .13034→.10669, .14012→.10064, .14135→.13830 (18.1%, 28.2%, 2.2% improvement). Whole frame improves first two, third changes from .109327 to .109490. Rounded solid silhouette visibly closer to source than earlier rectangular top. Crown is a promising dusk WIP candidate, not final: visible lower-body junction/overhang and third viewpoint lighting/shape need improvement. Day/night still use original mode pending validation.
+
+Broad source projection remains distorted with large baked lamp ghost and missing/confused skyline material. Staged 1072 actual ray identity + legacy material graph diagnostic and 1074 projection-disabled A/B. Podium actual rendering continues. Texture trial 1073 found no faces above strict multi-source stereo support threshold; rejected. Cap 1071 trivial improvement and nested twin sweep 1075 weak change; do not select. These prevent texture or geometry changes based merely on apparent source match. No final scene realism or new playable release claim.

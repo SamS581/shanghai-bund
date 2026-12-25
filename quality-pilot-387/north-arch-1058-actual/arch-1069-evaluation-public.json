@@ -1,0 +1,36 @@
+{
+  "variant": "arch",
+  "rows": [
+    {
+      "case": "holdout--160",
+      "baseWholeMAE": 0.10001064091920853,
+      "candidateWholeMAE": 0.0991184338927269,
+      "fixedCrown": {
+        "pixels": 5059,
+        "baseMAE": 0.13033783435821533,
+        "candidateMAE": 0.10668697953224182
+      }
+    },
+    {
+      "case": "holdout--83",
+      "baseWholeMAE": 0.10393939912319183,
+      "candidateWholeMAE": 0.10329335182905197,
+      "fixedCrown": {
+        "pixels": 3584,
+        "baseMAE": 0.14011657238006592,
+        "candidateMAE": 0.10063900053501129
+      }
+    },
+    {
+      "case": "holdout-121",
+      "baseWholeMAE": 0.1093265488743782,
+      "candidateWholeMAE": 0.10949008166790009,
+      "fixedCrown": {
+        "pixels": 2265,
+        "baseMAE": 0.14134903252124786,
+        "candidateMAE": 0.1383000910282135
+      }
+    }
+  ],
+  "limits": "Actual independent matched source-camera renders; ROI masks fixed from reserved source contour or prespecified original exported object projection and source semantic labels. Dynamic lighting/low native detail limits exact color evaluation. Shape/texture candidate not selected merely by metric."
+}
