@@ -1,0 +1,39 @@
+{
+  "actual": true,
+  "pairs": 3,
+  "results": [
+    {
+      "case": "white-10.3",
+      "skyPixels": 74289,
+      "beforeSkyMAE": 0.04197341948747635,
+      "afterSkyMAE": 0.016609730198979378,
+      "beforeFullMAE": 0.15059266984462738,
+      "afterFullMAE": 0.14276306331157684,
+      "beforeNonSkyMAE": 0.19354712963104248,
+      "afterNonSkyMAE": 0.19265155494213104
+    },
+    {
+      "case": "white-29.97",
+      "skyPixels": 74651,
+      "beforeSkyMAE": 0.03105730190873146,
+      "afterSkyMAE": 0.013030709698796272,
+      "beforeFullMAE": 0.12821979820728302,
+      "afterFullMAE": 0.12273595482110977,
+      "beforeNonSkyMAE": 0.16690540313720703,
+      "afterNonSkyMAE": 0.1664154976606369
+    },
+    {
+      "case": "white-49.75",
+      "skyPixels": 77143,
+      "beforeSkyMAE": 0.03732338175177574,
+      "afterSkyMAE": 0.022307639941573143,
+      "beforeFullMAE": 0.1440020054578781,
+      "afterFullMAE": 0.1391257345676422,
+      "beforeNonSkyMAE": 0.18848557770252228,
+      "afterNonSkyMAE": 0.1878373622894287
+    }
+  ],
+  "meanSkyReduction": 0.5292600967479475,
+  "meanFullReduction": 0.043020572731265694,
+  "limits": "Central dusk only; identical physical geometry/shaders except actual local environment image. Reference-only fixed semantic sky mask. Day/night environments unchanged by mode setup."
+}

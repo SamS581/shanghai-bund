@@ -294,3 +294,13 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes and ma.name.startswith('753 physical leaf tone'):
    q=ma.node_tree.nodes.get('753 training leaf dusk')
    if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.
+
+# 761 lower-street observed emitting points, physically inferred wattage.
+prior_mode_761=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_761(mode,enable_near,enable_day_ground)
+ for o in bpy.data.objects:
+  if o.type=='LIGHT' and o.name.startswith('761 actual-position street lamp light'):
+   o.data.energy=0. if mode=='day' else 300. if mode=='dusk' else 540.
+ m=bpy.data.materials.get('761 warm street lamp glass')
+ if m and m.use_nodes:m.node_tree.nodes.get('Principled BSDF').inputs['Emission Strength'].default_value=0. if mode=='day' else 7.5 if mode=='dusk' else 14.
