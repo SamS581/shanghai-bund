@@ -1,0 +1,23 @@
+{
+  "variants": [
+    {
+      "variant": "base",
+      "visibleOldSpireRays": 85,
+      "newTowerRays": 0,
+      "allOtherRays": 19
+    },
+    {
+      "variant": "candidate",
+      "visibleOldSpireRays": 85,
+      "newTowerRays": 0,
+      "allOtherRays": 19
+    },
+    {
+      "variant": "replaced",
+      "visibleOldSpireRays": 0,
+      "newTowerRays": 62,
+      "allOtherRays": 21
+    }
+  ],
+  "limits": "Actual scene mesh raycast grid at fixed walking eye position. Beauty render pending; visibility is not image accuracy."
+}
