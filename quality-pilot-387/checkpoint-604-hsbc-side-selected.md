@@ -1,0 +1,3 @@
+# Checkpoint 604: measured south HSBC façade validated
+
+Two independent train-excluded panoramas at 247 and 282 m: localized façade error reduced 24.32% and 35.33%; roof/sky rectangle reduced 19.35% and 17.02%. Actual renders show plain generic side replaced with recognizable stone/window relief. Select 906 for dusk in integrated physical WIP. A visibly blank vertical corner seam remains because independently fitted front/side planes differ by about 1.5m at the authored corner. Front native textures and upper/side geometry are incomplete. The new 926 narrow observed corner strip is in preparation to repair that seam; not a selected correction.
