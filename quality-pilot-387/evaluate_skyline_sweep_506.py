@@ -7,7 +7,7 @@ p=Path('quality-pilot-387');s=p/'skyline-holdouts-506';d=p/'skyline-actual-506'
 views=[]
 for q in json.load(open(s/'cases-private.json')):
  k=q['label'];ref=np.array(Image.open(s/(k+'.png')).convert('RGB')).astype('f4')/255;mask=np.array(Image.open(s/(k+'-mask.png')))>0;b=np.array(Image.open(s/(k+'-skyline-band.png')))>0;row={'case':k,'maskPixels':int(mask.sum())}
- for v in ['base','split','continuous','regional']:
+ for v in ['base','split','continuous','regional','landmarks']:
   f=d/(k+'-'+v+'.png')
   if not f.exists():continue
   a=np.asarray(Image.open(f).convert('RGB')).astype('f4')/255

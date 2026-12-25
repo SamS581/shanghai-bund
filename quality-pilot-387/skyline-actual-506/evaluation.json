@@ -42,6 +42,30 @@
       "continuous": {
         "buildingMAE": 0.05999196693301201,
         "bandMAE": 0.06198304146528244
+      },
+      "regional": {
+        "buildingMAE": 0.05983266606926918,
+        "bandMAE": 0.061847444623708725
+      },
+      "landmarks": {
+        "buildingMAE": 0.07526739686727524,
+        "bandMAE": 0.0765848457813263
+      }
+    },
+    {
+      "case": "142.73-holdout",
+      "maskPixels": 25798,
+      "base": {
+        "buildingMAE": 0.1438368558883667,
+        "bandMAE": 0.13574986159801483
+      },
+      "regional": {
+        "buildingMAE": 0.12479054182767868,
+        "bandMAE": 0.12033995240926743
+      },
+      "landmarks": {
+        "buildingMAE": 0.14207971096038818,
+        "bandMAE": 0.13626159727573395
       }
     }
   ],

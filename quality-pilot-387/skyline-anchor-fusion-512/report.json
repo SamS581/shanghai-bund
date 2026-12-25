@@ -1,0 +1,34 @@
+{
+  "trainingAnchors": [
+    {
+      "trainingAnchorId": "1481212556789424",
+      "acceptedSweepDepthSamples": 35500,
+      "crossAnchorSupportedSamples": 15795,
+      "threeAnchorSupportedSamples": 5207,
+      "medianNearestAnchorDistanceM": 15.783573044018258,
+      "supportThresholdM": 14.0
+    },
+    {
+      "trainingAnchorId": "4867414900153417",
+      "acceptedSweepDepthSamples": 25994,
+      "crossAnchorSupportedSamples": 15464,
+      "threeAnchorSupportedSamples": 4726,
+      "medianNearestAnchorDistanceM": 10.109032557672421,
+      "supportThresholdM": 14.0
+    },
+    {
+      "trainingAnchorId": "29351604007836193",
+      "acceptedSweepDepthSamples": 39107,
+      "crossAnchorSupportedSamples": 24735,
+      "threeAnchorSupportedSamples": 7643,
+      "medianNearestAnchorDistanceM": 10.037985628861687,
+      "supportThresholdM": 14.0
+    }
+  ],
+  "combinedAcceptedBeforeCrossCheck": 100601,
+  "crossSupportedBeforeVoxel": 55994,
+  "fusedUniqueMetricVoxels": 30922,
+  "threeAnchorUniqueVoxels": 7709,
+  "voxelM": 2.5,
+  "limits": "Cross-anchor support threshold 14m; not calibrated as exact building geometry. Only source-accepted depth samples included. Future fixed surface reconstruction requires actual heldout comparisons."
+}

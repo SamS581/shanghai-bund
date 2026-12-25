@@ -1,0 +1,32 @@
+{
+  "trainingAnchorId": "1481212556789424",
+  "trainingAnchorZ": -130.64761532801666,
+  "trainingReferences": [
+    "1895260988325745",
+    "2204035123517240",
+    "1864484418230663",
+    "1026575037180615",
+    "4867414900153417",
+    "1704569310979373"
+  ],
+  "spherePanoramaPoseOnly": true,
+  "planes": 108,
+  "worldXRangeM": [
+    385.0,
+    1850.0
+  ],
+  "photoForegroundPixels": 69275,
+  "acceptedDepthPixels": 35500,
+  "acceptedFraction": 0.512450378924576,
+  "nearestFillPixels": 33775,
+  "supportedDepthXPercentiles": [
+    504.47308349609375,
+    711.4520874023438,
+    895.0701904296875,
+    1364.6834716796875,
+    1727.15576171875
+  ],
+  "medianBestNormalizedCost": 0.40087890625,
+  "medianAlternateGap": 0.088623046875,
+  "limits": "Single anchor frontal surface; no unseen rear faces. Depth fill is explicitly inferred; use independent actual views and parallax tests before selection. Color never synthesized."
+}
