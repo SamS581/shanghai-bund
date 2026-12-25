@@ -233,3 +233,13 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if q:q.outputs[0].default_value=float(q.get('nightWeight',.5)) if mode=='night' else 0.
   q=ma.node_tree.nodes.get('687 observed dusk')
   if q:q.outputs[0].default_value=float(q.get('targetDuskWeight',.83)) if mode=='dusk' else 0.
+
+# 700: separately observed native Art Deco front appearance on the new body.
+prior_mode_700=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_700(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes or not ma.name.startswith('700 '):continue
+  for q in ma.node_tree.nodes:
+   if q.name.startswith('700 observed '):q.outputs[0].default_value=float(q.get('modeWeight',.85)) if q.name.endswith(mode) else 0.
+   elif q.name=='700 inferred night wash':q.outputs[0].default_value=float(q.get('nightWeight',.12)) if mode=='night' else 0.

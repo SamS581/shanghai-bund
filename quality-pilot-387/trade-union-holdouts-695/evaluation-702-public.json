@@ -1,0 +1,83 @@
+[
+  {
+    "case": "trade-20.3",
+    "targetVisible": true,
+    "actual": true,
+    "metrics": {
+      "full": {
+        "pixels": 262144,
+        "baselineMAE": 0.13942992687225342,
+        "candidateMAE": 0.13301272690296173,
+        "relativeImprovementPercent": 4.602455235575908
+      },
+      "fixedProjected": {
+        "pixels": 12971,
+        "baselineMAE": 0.09734878689050674,
+        "candidateMAE": 0.07820703834295273,
+        "relativeImprovementPercent": 19.663058122217524
+      },
+      "visibleFacade": {
+        "pixels": 12371,
+        "baselineMAE": 0.09148235619068146,
+        "candidateMAE": 0.08025474101305008,
+        "relativeImprovementPercent": 12.272984261827574
+      },
+      "visibleCrown": {
+        "pixels": 6880,
+        "baselineMAE": 0.20654012262821198,
+        "candidateMAE": 0.08920580893754959,
+        "relativeImprovementPercent": 56.809452903188756
+      }
+    }
+  },
+  {
+    "case": "trade-49.8",
+    "targetVisible": true,
+    "actual": true,
+    "metrics": {
+      "full": {
+        "pixels": 262144,
+        "baselineMAE": 0.13439027965068817,
+        "candidateMAE": 0.12605367600917816,
+        "relativeImprovementPercent": 6.203278736511893
+      },
+      "fixedProjected": {
+        "pixels": 17329,
+        "baselineMAE": 0.08968117088079453,
+        "candidateMAE": 0.06821735948324203,
+        "relativeImprovementPercent": 23.933464724811063
+      },
+      "visibleFacade": {
+        "pixels": 15644,
+        "baselineMAE": 0.08705920726060867,
+        "candidateMAE": 0.06420913338661194,
+        "relativeImprovementPercent": 26.246590789180797
+      },
+      "visibleCrown": {
+        "pixels": 8261,
+        "baselineMAE": 0.1439269483089447,
+        "candidateMAE": 0.06182432174682617,
+        "relativeImprovementPercent": 57.044651836765205
+      }
+    }
+  },
+  {
+    "case": "trade-69.4",
+    "targetVisible": false,
+    "actual": true,
+    "metrics": {
+      "full": {
+        "pixels": 262144,
+        "baselineMAE": 0.1391642689704895,
+        "candidateMAE": 0.13880328834056854,
+        "relativeImprovementPercent": 0.25939174803376236
+      },
+      "fixedProjected": {
+        "pixels": 16732,
+        "baselineMAE": 0.1155688613653183,
+        "candidateMAE": 0.11150306463241577,
+        "relativeImprovementPercent": 3.5180728484036567
+      }
+    }
+  }
+]

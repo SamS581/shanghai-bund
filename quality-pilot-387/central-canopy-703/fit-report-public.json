@@ -1,0 +1,11 @@
+{
+  "trainingCameras": 58,
+  "rawActualVegetationDepthPoints": 396169,
+  "candidateAdditionalClusters": 4000,
+  "voxelPitchM": 0.55,
+  "minimumIndependentDepthCameras": 3,
+  "minimumVegLabelViews": 5,
+  "maxContradictoryViews": 1,
+  "medianCameraDepthSupport": 20.0,
+  "limits": "Training-only observed 3D depth neighborhoods and conservative silhouette votes, outside walking envelope; local canopy gaps may still be unobserved. Actual botanical model and heldout rendering required."
+}
