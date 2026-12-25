@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "priorSkyFalse": 193,
+      "candidateSkyFalse": 178,
+      "priorBuildingCovered": 6911,
+      "candidateBuildingCovered": 6560,
+      "nativeRoofCommonColumns": 77,
+      "priorNativeRoofMedianPx": 3.0,
+      "candidateNativeRoofMedianPx": 4.0
+    },
+    {
+      "case": "holdout--83",
+      "priorSkyFalse": 1057,
+      "candidateSkyFalse": 972,
+      "priorBuildingCovered": 3535,
+      "candidateBuildingCovered": 3324,
+      "nativeRoofCommonColumns": 73,
+      "priorNativeRoofMedianPx": 3.0,
+      "candidateNativeRoofMedianPx": 4.0
+    },
+    {
+      "case": "holdout-121",
+      "priorSkyFalse": 438,
+      "candidateSkyFalse": 377,
+      "priorBuildingCovered": 2119,
+      "candidateBuildingCovered": 1932,
+      "nativeRoofCommonColumns": 68,
+      "priorNativeRoofMedianPx": 3.0,
+      "candidateNativeRoofMedianPx": 5.0
+    }
+  ],
+  "limits": "Three independent native source silhouettes; conservative semantic masks and native color roof edge estimator. Not actual rendered appearance or claimed surveyed crown. Use only to decide whether to test shared-mode geometry."
+}
