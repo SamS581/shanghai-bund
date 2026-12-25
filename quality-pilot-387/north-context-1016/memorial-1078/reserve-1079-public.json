@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "medianEdgeErrorPx": 2.1959152221679688,
+      "topApproxErrorPx": 1.5522918701171875,
+      "independentEdgeSamples": 6
+    },
+    {
+      "case": "holdout--83",
+      "medianEdgeErrorPx": 2.9910659790039062,
+      "topApproxErrorPx": 9.7249755859375,
+      "independentEdgeSamples": 6
+    },
+    {
+      "case": "holdout-121",
+      "medianEdgeErrorPx": 2.9063720703125,
+      "topApproxErrorPx": 7.2720947265625,
+      "independentEdgeSamples": 6
+    }
+  ],
+  "limits": "Approximate hand-read exterior edges at 900\u00d7640; top partially overlaps distant buildings. No whole-scene render or measured hidden geometry claimed."
+}

@@ -1,0 +1,59 @@
+{
+  "fit": {
+    "centerX": 79.75553849314535,
+    "centerZ": -513.2999246434426,
+    "baseY": 2.6163665377647987,
+    "topY": 55.31696659282869,
+    "bottomRadiusM": 6.664234369425674,
+    "topRadiusM": 1.1724838268767368,
+    "bottomTangentialM": 5.090795397530558,
+    "topTangentialM": 1.7143595662663378,
+    "bottomRadialM": 4.3384992395446815,
+    "topRadialM": 1.5555544572149205,
+    "yawDegrees": 14.41430157797488
+  },
+  "trainingViews": 7,
+  "trainingRows": [
+    {
+      "case": "train--189",
+      "medianSilhouetteErrorPx": 3.7635726928710938,
+      "topYErrorPx": 1.447967529296875
+    },
+    {
+      "case": "train--142",
+      "medianSilhouetteErrorPx": 0.952239990234375,
+      "topYErrorPx": 6.1883087158203125
+    },
+    {
+      "case": "train--91",
+      "medianSilhouetteErrorPx": 1.9742355346679688,
+      "topYErrorPx": 9.822296142578125
+    },
+    {
+      "case": "train--21",
+      "medianSilhouetteErrorPx": 6.107177734375,
+      "topYErrorPx": 0.096282958984375
+    },
+    {
+      "case": "train-59",
+      "medianSilhouetteErrorPx": 3.8289031982421875,
+      "topYErrorPx": 10.26751708984375
+    },
+    {
+      "case": "train-150",
+      "medianSilhouetteErrorPx": 1.7102127075195312,
+      "topYErrorPx": 8.8544921875
+    },
+    {
+      "case": "train-250",
+      "medianSilhouetteErrorPx": 9.47188949584961,
+      "topYErrorPx": 9.833831787109375
+    }
+  ],
+  "mapCenterXZ": [
+    75.46237384485842,
+    -509.54655451370974
+  ],
+  "mapCenterOffsetM": 5.702547678719735,
+  "limits": "Pylon geometry is approximate, fitted to hand-read exterior silhouettes and documented three-pillar arrangement. No source photograph textures embedded. Platform and unseen details estimated; no navigation change."
+}

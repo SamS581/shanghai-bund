@@ -1,0 +1,66 @@
+{
+  "variant": "podium",
+  "rows": [
+    {
+      "case": "holdout--160",
+      "baseWholeMAE": 0.10001064091920853,
+      "candidateWholeMAE": 0.11114650964736938,
+      "fixedOriginalSky": {
+        "pixels": 8030,
+        "baseMAE": 0.2593071758747101,
+        "candidateMAE": 0.15934006869792938
+      },
+      "fixedOriginalBuilding": {
+        "pixels": 40956,
+        "baseMAE": 0.15189258754253387,
+        "candidateMAE": 0.2637995481491089
+      },
+      "fixedStaticUnion": {
+        "pixels": 48986,
+        "baseMAE": 0.1695004403591156,
+        "candidateMAE": 0.24667607247829437
+      }
+    },
+    {
+      "case": "holdout--83",
+      "baseWholeMAE": 0.10393939912319183,
+      "candidateWholeMAE": 0.11133784800767899,
+      "fixedOriginalSky": {
+        "pixels": 7633,
+        "baseMAE": 0.23709075152873993,
+        "candidateMAE": 0.21378996968269348
+      },
+      "fixedOriginalBuilding": {
+        "pixels": 32805,
+        "baseMAE": 0.15960749983787537,
+        "candidateMAE": 0.2466014176607132
+      },
+      "fixedStaticUnion": {
+        "pixels": 40438,
+        "baseMAE": 0.1742330938577652,
+        "candidateMAE": 0.24040798842906952
+      }
+    },
+    {
+      "case": "holdout-121",
+      "baseWholeMAE": 0.1093265488743782,
+      "candidateWholeMAE": 0.11332162469625473,
+      "fixedOriginalSky": {
+        "pixels": 52,
+        "baseMAE": 0.11965811252593994,
+        "candidateMAE": 0.1306435465812683
+      },
+      "fixedOriginalBuilding": {
+        "pixels": 27671,
+        "baseMAE": 0.21867121756076813,
+        "candidateMAE": 0.21493752300739288
+      },
+      "fixedStaticUnion": {
+        "pixels": 27723,
+        "baseMAE": 0.218485489487648,
+        "candidateMAE": 0.21477939188480377
+      }
+    }
+  ],
+  "limits": "Actual independent matched source-camera renders; ROI masks fixed from reserved source contour or prespecified original exported object projection and source semantic labels. Dynamic lighting/low native detail limits exact color evaluation. Shape/texture candidate not selected merely by metric."
+}
