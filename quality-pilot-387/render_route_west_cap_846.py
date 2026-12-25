@@ -13,7 +13,8 @@ for z in [-125,-105]:
  cases.append({'sourceId':q0['id'],'C':C.tolist(),'R':R.tolist(),'fov':fov,'key':f'roof-{z}'})
 assert len({c['sourceId'] for c in cases})==2
 (d/'cases-private.json').write_text(json.dumps(cases,indent=2))
-s.render.use_persistent_data=False;s.cycles.use_denoising=True;s.cycles.samples=18;s.cycles.adaptive_threshold=.05;s.render.resolution_x=s.render.resolution_y=512;s.render.resolution_percentage=100
+s.render.use_persistent_data=False;s.cycles.use_denoising=False;s.cycles.samples=18;s.cycles.adaptive_threshold=.05;s.render.resolution_x=s.render.resolution_y=512;s.render.resolution_percentage=100
+exec(compile((p/'actual_render_passes_417.py').read_text(),'actual_auxiliary','exec'));outs=add_passes()
 report=[]
 for kind in ['base','cap']:
  if kind=='cap':
@@ -24,5 +25,5 @@ for kind in ['base','cap']:
  for c in cases:
   mode_setup('dusk');apply_optional_mode('dusk',enable_near=True,enable_day_ground=True)
   C=Vector(c['C']);R=Matrix(c['R']);cam=s.camera;cam.location=M@C;cam.rotation_euler=(M@R.transposed()@Matrix(((1,0,0),(0,-1,0),(0,0,-1)))).to_euler();cam.data.sensor_fit='HORIZONTAL';cam.data.sensor_width=36;cam.data.lens=36/(2*math.tan(math.radians(c['fov'])/2));cam.data.shift_x=cam.data.shift_y=0;cam.data.clip_end=5000
-  set_route_sky_766(C.z,'dusk',True);bpy.context.view_layer.update();s.render.filepath=str(d/(c['key']+'-'+kind+'.png'));t=time.time();bpy.ops.render.render(write_still=True)
+  set_route_sky_766(C.z,'dusk',True);bpy.context.view_layer.update();pass_path(outs,d/(c['key']+'-'+kind));s.render.filepath=str(d/(c['key']+'-'+kind+'.png'));t=time.time();bpy.ops.render.render(write_still=True)
   report.append({'key':c['key'],'variant':kind,'actual':True,'seconds':time.time()-t});(d/'report-public.json').write_text(json.dumps(report,indent=2))

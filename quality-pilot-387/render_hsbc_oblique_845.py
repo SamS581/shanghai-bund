@@ -14,6 +14,7 @@ for mat in bpy.data.materials:
   for node in mat.node_tree.nodes:
    if node.type=='VALUE' and node.name=='840 native day fixed facade':node.outputs[0].default_value=1.
 cam=s.camera;cam.location=M@Vector(C);cam.rotation_euler=(M@R.transposed()@Matrix(((1,0,0),(0,-1,0),(0,0,-1)))).to_euler();cam.data.sensor_fit='HORIZONTAL';cam.data.sensor_width=36;cam.data.lens=36*r['K'][0][0]/1500.;cam.data.shift_x=cam.data.shift_y=0;cam.data.clip_end=5000
-s.render.resolution_x=900;s.render.resolution_y=600;s.render.resolution_percentage=100;s.cycles.samples=24;s.cycles.use_denoising=True;s.cycles.adaptive_threshold=.04;s.render.use_persistent_data=False
+s.render.resolution_x=900;s.render.resolution_y=600;s.render.resolution_percentage=100;s.cycles.samples=24;s.cycles.use_denoising=False;s.cycles.adaptive_threshold=.04;s.render.use_persistent_data=False
+exec(compile((p/'actual_render_passes_417.py').read_text(),'actual_auxiliary','exec'));outs=add_passes();pass_path(outs,d/key)
 bpy.context.view_layer.update();s.render.filepath=str(d/(key+'.png'));t=time.time();bpy.ops.render.render(write_still=True)
 (d/(key+'-report.json')).write_text(json.dumps({'variant':key,'actual':True,'worldCameraM':C.tolist(),'resolution':[900,600],'seconds':time.time()-t,'sourceCalibrationReservedMedianPxAt1500':r['reservedMedianPx'],'limitations':'Independent photograph, approximate calibrated street-level camera; no source color in atlas. Geometry response at this oblique angle, not pedestrian-route proof.'},indent=2))

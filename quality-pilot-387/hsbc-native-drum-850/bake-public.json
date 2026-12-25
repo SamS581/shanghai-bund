@@ -1,0 +1,217 @@
+{
+  "rows": [
+    {
+      "face": 0,
+      "resolution": [
+        384,
+        360
+      ],
+      "sourceUVsAt1500px": {
+        "2025": [
+          [
+            689,
+            232
+          ],
+          [
+            629,
+            266
+          ],
+          [
+            625,
+            306
+          ],
+          [
+            686,
+            291
+          ]
+        ],
+        "2021": [
+          [
+            710,
+            330
+          ],
+          [
+            661,
+            353
+          ],
+          [
+            660,
+            391
+          ],
+          [
+            708,
+            373
+          ]
+        ]
+      },
+      "supportTexels": 136756,
+      "independentlyRectifiedOverlap": 129456,
+      "sourceOverlapColorMAEAfterRobustBalance": 0.12848085165023804,
+      "source2021Gain": [
+        0.9411764705882353,
+        0.8869047619047619,
+        0.7719298245614035
+      ]
+    },
+    {
+      "face": 6,
+      "resolution": [
+        384,
+        360
+      ],
+      "sourceUVsAt1500px": {
+        "2025": [
+          [
+            910,
+            245
+          ],
+          [
+            806,
+            220
+          ],
+          [
+            806,
+            282
+          ],
+          [
+            910,
+            310
+          ]
+        ],
+        "2021": [
+          [
+            836,
+            350
+          ],
+          [
+            785,
+            328
+          ],
+          [
+            786,
+            371
+          ],
+          [
+            836,
+            393
+          ]
+        ]
+      },
+      "supportTexels": 136756,
+      "independentlyRectifiedOverlap": 129456,
+      "sourceOverlapColorMAEAfterRobustBalance": 0.13482652604579926,
+      "source2021Gain": [
+        0.8285714285714286,
+        0.7630057803468208,
+        0.7
+      ]
+    },
+    {
+      "face": 7,
+      "resolution": [
+        640,
+        360
+      ],
+      "sourceUVsAt1500px": {
+        "2025": [
+          [
+            806,
+            220
+          ],
+          [
+            689,
+            232
+          ],
+          [
+            686,
+            291
+          ],
+          [
+            806,
+            282
+          ]
+        ],
+        "2021": [
+          [
+            785,
+            328
+          ],
+          [
+            710,
+            330
+          ],
+          [
+            708,
+            373
+          ],
+          [
+            786,
+            371
+          ]
+        ]
+      },
+      "supportTexels": 228404,
+      "independentlyRectifiedOverlap": 215760,
+      "sourceOverlapColorMAEAfterRobustBalance": 0.16304604709148407,
+      "source2021Gain": [
+        0.9763313609467456,
+        0.9053254437869822,
+        0.8011695906432749
+      ]
+    },
+    {
+      "face": "lower",
+      "resolution": [
+        768,
+        480
+      ],
+      "sourceUVsAt1500px": {
+        "2025": [
+          [
+            823,
+            293
+          ],
+          [
+            678,
+            308
+          ],
+          [
+            669,
+            401
+          ],
+          [
+            823,
+            392
+          ]
+        ],
+        "2021": [
+          [
+            795,
+            383
+          ],
+          [
+            704,
+            383
+          ],
+          [
+            703,
+            436
+          ],
+          [
+            797,
+            434
+          ]
+        ]
+      },
+      "supportTexels": 366148,
+      "independentlyRectifiedOverlap": 345216,
+      "sourceOverlapColorMAEAfterRobustBalance": 0.1270306408405304,
+      "source2021Gain": [
+        0.9553072625698324,
+        0.9190751445086706,
+        0.8092485549132948
+      ]
+    }
+  ],
+  "limits": "Local wall face photo coordinates aligned by authored observation, no full 3D scan. The two views differ in lighting, angle and projection; overlap color MAE is not holdout renderer error. Close Suicasmo 2025 CC0 selected; 2021 check CC BY-SA 4.0; no oblique holdout color used."
+}

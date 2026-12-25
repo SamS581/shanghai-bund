@@ -14,7 +14,7 @@ for c in json.load(open(d/'cases-private.json')):
  sky=binary_erosion(lab==10,iterations=2);building=binary_erosion(lab==2,iterations=2);band=(y>100)&(y<370)
  row={'key':c['key'],'roofBandSkyPixels':int((sky&band).sum()),'roofBandBuildingPixels':int((building&band).sum())}
  for k in ['base','cap']:
-  a=np.asarray(Image.open(d/(c['key']+'-'+k+'.png')).convert('RGB')).astype('f')/255;err=np.abs(a-ref.astype('f')/255)
+  a=np.asarray(Image.open(d/(c['key']+'-'+k+'-oidn.png')).convert('RGB')).astype('f')/255;err=np.abs(a-ref.astype('f')/255)
   for name,mask in [('sky',sky&band),('building',building&band)]:row[k+name]=float(err[mask].mean()) if mask.sum() else None
   row[k+'whole']=float(err.mean())
  rows.append(row)

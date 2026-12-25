@@ -1,0 +1,34 @@
+{
+  "baseline": {
+    "leftFlank": 0.2228226214647293,
+    "rightFlank": 0.20068995654582977,
+    "colonnade": 0.2129310965538025,
+    "upperWall": 0.1754848062992096,
+    "fixedFacadeCombined": 0.21080240607261658,
+    "whole": 0.17673461139202118
+  },
+  "native843": {
+    "leftFlank": 0.1260407418012619,
+    "rightFlank": 0.11105434596538544,
+    "colonnade": 0.19001974165439606,
+    "upperWall": 0.16302664577960968,
+    "fixedFacadeCombined": 0.1402040719985962,
+    "whole": 0.15556155145168304
+  },
+  "changePercent": {
+    "leftFlank": 43.434494678892854,
+    "rightFlank": 44.663725142605756,
+    "colonnade": 10.759985399134642,
+    "upperWall": 7.099281574473282,
+    "fixedFacadeCombined": 33.49028855472403,
+    "whole": 11.980143432897494
+  },
+  "maskPixels": {
+    "leftFlank": 64231,
+    "rightFlank": 9187,
+    "colonnade": 14429,
+    "upperWall": 20100,
+    "fixedFacadeCombined": 107947
+  },
+  "limitations": "CC0 independent oblique street-level image held out from texture colors. Estimated camera calibration 13.92px reserved median at 1500 px; substantial residual framing mismatch, daylight and moving-object changes. Masked native pixels imperfect, not a photoreal score or exact geometric ground truth."
+}
