@@ -1,0 +1,553 @@
+{
+  "sources": [
+    {
+      "source": "train--189",
+      "buildingGatePixels": 137664,
+      "crossViewColorPixels": 128229,
+      "strongPixels": 113508,
+      "directStereoPixels": 51058,
+      "lampAndMemorialExclusionPixels": 55490,
+      "refinedSkyFromBuildingPixels": 32797
+    },
+    {
+      "source": "train--142",
+      "buildingGatePixels": 148476,
+      "crossViewColorPixels": 137315,
+      "strongPixels": 119617,
+      "directStereoPixels": 51790,
+      "lampAndMemorialExclusionPixels": 45289,
+      "refinedSkyFromBuildingPixels": 38298
+    },
+    {
+      "source": "train--91",
+      "buildingGatePixels": 114986,
+      "crossViewColorPixels": 108163,
+      "strongPixels": 98960,
+      "directStereoPixels": 43575,
+      "lampAndMemorialExclusionPixels": 40797,
+      "refinedSkyFromBuildingPixels": 42197
+    },
+    {
+      "source": "train--21",
+      "buildingGatePixels": 85165,
+      "crossViewColorPixels": 75062,
+      "strongPixels": 64520,
+      "directStereoPixels": 24855,
+      "lampAndMemorialExclusionPixels": 33929,
+      "refinedSkyFromBuildingPixels": 33755
+    },
+    {
+      "source": "train-59",
+      "buildingGatePixels": 86447,
+      "crossViewColorPixels": 79135,
+      "strongPixels": 67648,
+      "directStereoPixels": 32747,
+      "lampAndMemorialExclusionPixels": 44174,
+      "refinedSkyFromBuildingPixels": 41589
+    },
+    {
+      "source": "train-150",
+      "buildingGatePixels": 72265,
+      "crossViewColorPixels": 60016,
+      "strongPixels": 46282,
+      "directStereoPixels": 21299,
+      "lampAndMemorialExclusionPixels": 43931,
+      "refinedSkyFromBuildingPixels": 64829
+    },
+    {
+      "source": "train-250",
+      "buildingGatePixels": 61514,
+      "crossViewColorPixels": 50626,
+      "strongPixels": 40939,
+      "directStereoPixels": 17871,
+      "lampAndMemorialExclusionPixels": 14429,
+      "refinedSkyFromBuildingPixels": 21652
+    }
+  ],
+  "objects": [
+    {
+      "object": "solid north context 293504473",
+      "objectId": 82,
+      "visibleTrainPixels": 103628,
+      "validTrainPixels": 97943,
+      "strongTrainPixels": 89337,
+      "directTrainPixels": 41310,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.5764706134796143,
+        0.5411764979362488,
+        0.545098066329956
+      ],
+      "qualifiedFraction": 0.9451403095688424,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 1561003242",
+      "objectId": 76,
+      "visibleTrainPixels": 86988,
+      "validTrainPixels": 80339,
+      "strongTrainPixels": 69990,
+      "directTrainPixels": 18157,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.5647059082984924,
+        0.5058823823928833,
+        0.5098039507865906
+      ],
+      "qualifiedFraction": 0.923564169770543,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 446937834",
+      "objectId": 98,
+      "visibleTrainPixels": 81511,
+      "validTrainPixels": 80032,
+      "strongTrainPixels": 78173,
+      "directTrainPixels": 49019,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.6313725709915161,
+        0.5490196347236633,
+        0.5411764979362488
+      ],
+      "qualifiedFraction": 0.9818552097262946,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 446937836",
+      "objectId": 99,
+      "visibleTrainPixels": 68336,
+      "validTrainPixels": 66241,
+      "strongTrainPixels": 64386,
+      "directTrainPixels": 48646,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.5568627715110779,
+        0.5098039507865906,
+        0.5176470875740051
+      ],
+      "qualifiedFraction": 0.969342659798642,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 446933531",
+      "objectId": 90,
+      "visibleTrainPixels": 67979,
+      "validTrainPixels": 61051,
+      "strongTrainPixels": 51429,
+      "directTrainPixels": 17982,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.5882353186607361,
+        0.5372549295425415,
+        0.5490196347236633
+      ],
+      "qualifiedFraction": 0.8980861736712809,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 177714724",
+      "objectId": 78,
+      "visibleTrainPixels": 60947,
+      "validTrainPixels": 58284,
+      "strongTrainPixels": 55817,
+      "directTrainPixels": 18811,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.545098066329956,
+        0.501960813999176,
+        0.529411792755127
+      ],
+      "qualifiedFraction": 0.9563062989154512,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 442978949",
+      "objectId": 85,
+      "visibleTrainPixels": 55530,
+      "validTrainPixels": 46565,
+      "strongTrainPixels": 29963,
+      "directTrainPixels": 12086,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.47843137383461,
+        0.49803921580314636,
+        0.5372549295425415
+      ],
+      "qualifiedFraction": 0.8385557356383937,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 446939503",
+      "objectId": 110,
+      "visibleTrainPixels": 45322,
+      "validTrainPixels": 41821,
+      "strongTrainPixels": 34007,
+      "directTrainPixels": 4702,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.5980392396450043,
+        0.545098066329956,
+        0.572549045085907
+      ],
+      "qualifiedFraction": 0.922752747010282,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 446933519",
+      "objectId": 87,
+      "visibleTrainPixels": 17892,
+      "validTrainPixels": 16573,
+      "strongTrainPixels": 13941,
+      "directTrainPixels": 3594,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.5960784554481506,
+        0.5098039507865906,
+        0.5058823823928833
+      ],
+      "qualifiedFraction": 0.9262799016320143,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 446933542",
+      "objectId": 92,
+      "visibleTrainPixels": 16682,
+      "validTrainPixels": 16242,
+      "strongTrainPixels": 15850,
+      "directTrainPixels": 10368,
+      "views": 6,
+      "medianQualifiedRGB": [
+        0.5372549295425415,
+        0.48627451062202454,
+        0.47843137383461
+      ],
+      "qualifiedFraction": 0.9736242656755785,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 446937832",
+      "objectId": 97,
+      "visibleTrainPixels": 16660,
+      "validTrainPixels": 15041,
+      "strongTrainPixels": 12601,
+      "directTrainPixels": 3798,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.5411764979362488,
+        0.5647059082984924,
+        0.615686297416687
+      ],
+      "qualifiedFraction": 0.9028211284513805,
+      "eligible": true
+    },
+    {
+      "object": "solid building ovt-bc69001b-d777-4fd3-a146-dd56e8083768",
+      "objectId": 5,
+      "visibleTrainPixels": 10250,
+      "validTrainPixels": 9535,
+      "strongTrainPixels": 6375,
+      "directTrainPixels": 3304,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.5764706134796143,
+        0.45098039507865906,
+        0.4000000059604645
+      ],
+      "qualifiedFraction": 0.9302439024390244,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 446939476",
+      "objectId": 101,
+      "visibleTrainPixels": 16500,
+      "validTrainPixels": 9505,
+      "strongTrainPixels": 4276,
+      "directTrainPixels": 2848,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.6352941393852234,
+        0.5960784554481506,
+        0.6274510025978088
+      ],
+      "qualifiedFraction": 0.576060606060606,
+      "eligible": true
+    },
+    {
+      "object": "solid building ovt-0aab5a33-298d-4125-a557-cdcbd34d5bcc",
+      "objectId": 0,
+      "visibleTrainPixels": 8300,
+      "validTrainPixels": 7832,
+      "strongTrainPixels": 6948,
+      "directTrainPixels": 3311,
+      "views": 6,
+      "medianQualifiedRGB": [
+        0.6117647290229797,
+        0.4745098054409027,
+        0.43921568989753723
+      ],
+      "qualifiedFraction": 0.9436144578313252,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 446933532",
+      "objectId": 91,
+      "visibleTrainPixels": 7577,
+      "validTrainPixels": 6230,
+      "strongTrainPixels": 3922,
+      "directTrainPixels": 278,
+      "views": 5,
+      "medianQualifiedRGB": [
+        0.501960813999176,
+        0.42352941632270813,
+        0.40784314274787903
+      ],
+      "qualifiedFraction": 0.8222251550745677,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 442978944",
+      "objectId": 84,
+      "visibleTrainPixels": 6127,
+      "validTrainPixels": 5576,
+      "strongTrainPixels": 4547,
+      "directTrainPixels": 1160,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.545098066329956,
+        0.5333333611488342,
+        0.572549045085907
+      ],
+      "qualifiedFraction": 0.9100701811653338,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 744276671",
+      "objectId": 240,
+      "visibleTrainPixels": 6609,
+      "validTrainPixels": 4541,
+      "strongTrainPixels": 2336,
+      "directTrainPixels": 1420,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.5960784554481506,
+        0.5490196347236633,
+        0.5764706134796143
+      ],
+      "qualifiedFraction": 0.6870933575427447,
+      "eligible": true
+    },
+    {
+      "object": "solid building ovt-b4a10529-0ac3-43d7-aabf-08cbcb4c801f",
+      "objectId": 4,
+      "visibleTrainPixels": 3307,
+      "validTrainPixels": 2842,
+      "strongTrainPixels": 2510,
+      "directTrainPixels": 2137,
+      "views": 6,
+      "medianQualifiedRGB": [
+        0.615686297416687,
+        0.48627451062202454,
+        0.47058823704719543
+      ],
+      "qualifiedFraction": 0.8593891744783791,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 292818817",
+      "objectId": 81,
+      "visibleTrainPixels": 3608,
+      "validTrainPixels": 2775,
+      "strongTrainPixels": 1842,
+      "directTrainPixels": 0,
+      "views": 5,
+      "medianQualifiedRGB": [
+        0.5764706134796143,
+        0.545098066329956,
+        0.5411764979362488
+      ],
+      "qualifiedFraction": 0.7691241685144125,
+      "eligible": true
+    },
+    {
+      "object": "solid building ovt-2b8b21d3-9790-4e21-b700-49c104c0f78e",
+      "objectId": 1,
+      "visibleTrainPixels": 4579,
+      "validTrainPixels": 2429,
+      "strongTrainPixels": 1400,
+      "directTrainPixels": 4,
+      "views": 6,
+      "medianQualifiedRGB": [
+        0.6117647290229797,
+        0.5058823823928833,
+        0.47843137383461
+      ],
+      "qualifiedFraction": 0.5304651670670452,
+      "eligible": false
+    },
+    {
+      "object": "solid building ovt-9c6ad63c-fb4f-4a90-b90d-4df1eddcc2cb",
+      "objectId": 3,
+      "visibleTrainPixels": 2379,
+      "validTrainPixels": 1546,
+      "strongTrainPixels": 642,
+      "directTrainPixels": 9,
+      "views": 4,
+      "medianQualifiedRGB": [
+        0.6117647290229797,
+        0.529411792755127,
+        0.5254902243614197
+      ],
+      "qualifiedFraction": 0.649852879361076,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 446933527",
+      "objectId": 88,
+      "visibleTrainPixels": 3013,
+      "validTrainPixels": 1406,
+      "strongTrainPixels": 0,
+      "directTrainPixels": 0,
+      "views": 2,
+      "medianQualifiedRGB": [
+        0.6745098233222961,
+        0.5568627715110779,
+        0.529411792755127
+      ],
+      "qualifiedFraction": 0.4666445403252572,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 1323407615",
+      "objectId": 25,
+      "visibleTrainPixels": 3100,
+      "validTrainPixels": 1171,
+      "strongTrainPixels": 247,
+      "directTrainPixels": 70,
+      "views": 5,
+      "medianQualifiedRGB": [
+        0.6627451181411743,
+        0.6274510025978088,
+        0.6235294342041016
+      ],
+      "qualifiedFraction": 0.37774193548387097,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 610570241",
+      "objectId": 199,
+      "visibleTrainPixels": 1628,
+      "validTrainPixels": 985,
+      "strongTrainPixels": 510,
+      "directTrainPixels": 0,
+      "views": 4,
+      "medianQualifiedRGB": [
+        0.6274510025978088,
+        0.5764706134796143,
+        0.5843137502670288
+      ],
+      "qualifiedFraction": 0.605036855036855,
+      "eligible": true
+    },
+    {
+      "object": "solid north context 656626139",
+      "objectId": 237,
+      "visibleTrainPixels": 2004,
+      "validTrainPixels": 713,
+      "strongTrainPixels": 0,
+      "directTrainPixels": 0,
+      "views": 3,
+      "medianQualifiedRGB": [
+        0.8588235378265381,
+        0.800000011920929,
+        0.6627451181411743
+      ],
+      "qualifiedFraction": 0.35578842315369263,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 446933529",
+      "objectId": 89,
+      "visibleTrainPixels": 1700,
+      "validTrainPixels": 695,
+      "strongTrainPixels": 328,
+      "directTrainPixels": 181,
+      "views": 5,
+      "medianQualifiedRGB": [
+        0.6313725709915161,
+        0.5607843399047852,
+        0.5490196347236633
+      ],
+      "qualifiedFraction": 0.4088235294117647,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 612410366",
+      "objectId": 235,
+      "visibleTrainPixels": 765,
+      "validTrainPixels": 296,
+      "strongTrainPixels": 97,
+      "directTrainPixels": 0,
+      "views": 7,
+      "medianQualifiedRGB": [
+        0.7098039388656616,
+        0.6823529601097107,
+        0.7176470756530762
+      ],
+      "qualifiedFraction": 0.3869281045751634,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 293504494",
+      "objectId": 83,
+      "visibleTrainPixels": 677,
+      "validTrainPixels": 290,
+      "strongTrainPixels": 0,
+      "directTrainPixels": 0,
+      "views": 2,
+      "medianQualifiedRGB": [
+        0.5647059082984924,
+        0.5254902243614197,
+        0.49803921580314636
+      ],
+      "qualifiedFraction": 0.42836041358936483,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 446939578",
+      "objectId": 143,
+      "visibleTrainPixels": 1303,
+      "validTrainPixels": 41,
+      "strongTrainPixels": 0,
+      "directTrainPixels": 0,
+      "views": 4,
+      "medianQualifiedRGB": [
+        0.8156862854957581,
+        0.7490196228027344,
+        0.7921568751335144
+      ],
+      "qualifiedFraction": 0.031465848042977744,
+      "eligible": false
+    },
+    {
+      "object": "solid north context 612410365",
+      "objectId": 234,
+      "visibleTrainPixels": 476,
+      "validTrainPixels": 6,
+      "strongTrainPixels": 0,
+      "directTrainPixels": 0,
+      "views": 2,
+      "medianQualifiedRGB": [
+        0.7901960909366608,
+        0.7823529541492462,
+        0.8137255012989044
+      ],
+      "qualifiedFraction": 0.012605042016806723,
+      "eligible": false
+    }
+  ],
+  "eligibleObjects": 18,
+  "qualifiedColorPixels": 638546,
+  "strongColorPixels": 551474,
+  "limits": "Train-only corrected subset modeled geometry; alpha derived from semantic building labels, source near lamp+monument manual/geometry exclusion, actual stereo foreground contradiction where available, independent source color agreement. No source pixels modified, no holdout training; texture is not a measured full facade. True render comparison required."
+}

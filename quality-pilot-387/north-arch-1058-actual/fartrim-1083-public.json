@@ -1,0 +1,171 @@
+{
+  "variants": [
+    "fartrim"
+  ],
+  "rows": [
+    {
+      "case": "holdout--160",
+      "metrics": {
+        "base": {
+          "fixedSky": {
+            "pixels": 169457,
+            "mae": 0.027906296774744987
+          },
+          "fixedBuilding": {
+            "pixels": 237591,
+            "mae": 0.1087813451886177
+          },
+          "fixedSkyBuilding": {
+            "pixels": 407048,
+            "mae": 0.075112484395504
+          },
+          "whole": {
+            "pixels": 576000,
+            "mae": 0.10001064091920853
+          },
+          "priorVisibleArtifactRect": {
+            "pixels": 11020,
+            "mae": 0.28350600600242615
+          },
+          "fixedMemorialRect": {
+            "pixels": 14016,
+            "mae": 0.15060126781463623
+          }
+        },
+        "fartrim": {
+          "fixedSky": {
+            "pixels": 169457,
+            "mae": 0.027899857610464096
+          },
+          "fixedBuilding": {
+            "pixels": 237591,
+            "mae": 0.10201391577720642
+          },
+          "fixedSkyBuilding": {
+            "pixels": 407048,
+            "mae": 0.07115969806909561
+          },
+          "whole": {
+            "pixels": 576000,
+            "mae": 0.09892215579748154
+          },
+          "priorVisibleArtifactRect": {
+            "pixels": 11020,
+            "mae": 0.14320427179336548
+          },
+          "fixedMemorialRect": {
+            "pixels": 14016,
+            "mae": 0.15059734880924225
+          }
+        }
+      }
+    },
+    {
+      "case": "holdout--83",
+      "metrics": {
+        "base": {
+          "fixedSky": {
+            "pixels": 202853,
+            "mae": 0.023957932367920876
+          },
+          "fixedBuilding": {
+            "pixels": 224038,
+            "mae": 0.11910725384950638
+          },
+          "fixedSkyBuilding": {
+            "pixels": 426891,
+            "mae": 0.07389353960752487
+          },
+          "whole": {
+            "pixels": 576000,
+            "mae": 0.10393939912319183
+          },
+          "priorVisibleArtifactRect": {
+            "pixels": 13000,
+            "mae": 0.1677161455154419
+          },
+          "fixedMemorialRect": {
+            "pixels": 12740,
+            "mae": 0.1563112437725067
+          }
+        },
+        "fartrim": {
+          "fixedSky": {
+            "pixels": 202853,
+            "mae": 0.024813169613480568
+          },
+          "fixedBuilding": {
+            "pixels": 224038,
+            "mae": 0.11599142104387283
+          },
+          "fixedSkyBuilding": {
+            "pixels": 426891,
+            "mae": 0.07266470789909363
+          },
+          "whole": {
+            "pixels": 576000,
+            "mae": 0.10301243513822556
+          },
+          "priorVisibleArtifactRect": {
+            "pixels": 13000,
+            "mae": 0.16558894515037537
+          },
+          "fixedMemorialRect": {
+            "pixels": 12740,
+            "mae": 0.1563078612089157
+          }
+        }
+      }
+    },
+    {
+      "case": "holdout-121",
+      "metrics": {
+        "base": {
+          "fixedSky": {
+            "pixels": 176084,
+            "mae": 0.012369221076369286
+          },
+          "fixedBuilding": {
+            "pixels": 187860,
+            "mae": 0.14860008656978607
+          },
+          "fixedSkyBuilding": {
+            "pixels": 363944,
+            "mae": 0.08268862962722778
+          },
+          "whole": {
+            "pixels": 576000,
+            "mae": 0.1093265488743782
+          },
+          "fixedMemorialRect": {
+            "pixels": 4522,
+            "mae": 0.15485860407352448
+          }
+        },
+        "fartrim": {
+          "fixedSky": {
+            "pixels": 176084,
+            "mae": 0.012368991039693356
+          },
+          "fixedBuilding": {
+            "pixels": 187860,
+            "mae": 0.14081786572933197
+          },
+          "fixedSkyBuilding": {
+            "pixels": 363944,
+            "mae": 0.07867151498794556
+          },
+          "whole": {
+            "pixels": 576000,
+            "mae": 0.1091829240322113
+          },
+          "fixedMemorialRect": {
+            "pixels": 4522,
+            "mae": 0.1544458121061325
+          }
+        }
+      }
+    }
+  ],
+  "limits": "Independent actual native-camera images. Sky/building are fixed semantic source regions; artifact rectangle predeclared from BASE visual failure, descriptive only; memorial rectangle predeclared from held-out edge check. No selective best-view claim."
+}

@@ -13,3 +13,8 @@ def mode(mode):
  for o,old,new in rows:o.data.vertices.foreach_set('co',(new if on else old).ravel());o.data.update()
 bpy.app.driver_namespace['apply_selected_923']=mode
 (p/'scene-1093-public.json').write_text(json.dumps({'updatedObjects':[o.name for o,_,_ in rows],'mode':'dusk only','limits':'Frozen joint corrected envelope. Existing texture projection still registered to old geometry and may lose coverage. Actual compare required.'},indent=2));print('1093 joint structure',len(rows),flush=True)
+# Read-only original actual pass indices, needed to rebuild the exact 463
+# source visibility maps after geometry changes instead of using stale IDs.
+allgeo=json.load(open(p.parent/'actual-north-context-1029-private.json'))
+indices={q['object']:int(bpy.data.objects[q['object']].pass_index) for q in allgeo if bpy.data.objects.get(q['object'])}
+(p/'actual-pass-indices-1100-private.json').write_text(json.dumps(indices,indent=2));print('1100 actual geometry object pass indices',len(indices),flush=True)
