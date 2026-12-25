@@ -1,0 +1,38 @@
+{
+  "variant": "baseline",
+  "components": [
+    {
+      "component": "cap",
+      "vertices": 8816,
+      "minimumGapM": 0.5076976776123061,
+      "p01GapM": 0.6237236022949233,
+      "below30Cm": 0,
+      "insideEnvelope": 0
+    },
+    {
+      "component": "posts",
+      "vertices": 6608,
+      "minimumGapM": 0.3602550147488337,
+      "p01GapM": 0.4422923728772136,
+      "below30Cm": 0,
+      "insideEnvelope": 0
+    },
+    {
+      "component": "wires",
+      "vertices": 52896,
+      "minimumGapM": 0.5441967010498061,
+      "p01GapM": 0.6300608604018016,
+      "below30Cm": 0,
+      "insideEnvelope": 0
+    },
+    {
+      "component": "curb",
+      "vertices": 3964,
+      "minimumGapM": 0.3500000000000014,
+      "p01GapM": 0.44019357681274557,
+      "below30Cm": 0,
+      "insideEnvelope": 0
+    }
+  ],
+  "limits": "Conservative X-axis clearance to walk envelope, not collision certified."
+}
