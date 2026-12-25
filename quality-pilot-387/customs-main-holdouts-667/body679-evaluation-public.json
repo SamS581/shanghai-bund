@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "case": "customs-main-20.3",
+      "region": "fixedWindowPlaneROI",
+      "pixels": 7496,
+      "baselineRGBMAE": 0.11255642026662827,
+      "candidateRGBMAE": 0.12002672255039215,
+      "relativeReduction": -0.06636940181704354
+    },
+    {
+      "case": "customs-main-20.3",
+      "region": "referenceVisibleArchitecture",
+      "pixels": 7496,
+      "baselineRGBMAE": 0.11255642026662827,
+      "candidateRGBMAE": 0.12002672255039215,
+      "relativeReduction": -0.06636940181704354
+    },
+    {
+      "case": "customs-main-194",
+      "region": "fixedWindowPlaneROI",
+      "pixels": 6108,
+      "baselineRGBMAE": 0.10995758324861526,
+      "candidateRGBMAE": 0.10805822163820267,
+      "relativeReduction": 0.01727358454321537
+    },
+    {
+      "case": "customs-main-194",
+      "region": "referenceVisibleArchitecture",
+      "pixels": 5970,
+      "baselineRGBMAE": 0.1103970855474472,
+      "candidateRGBMAE": 0.1082272008061409,
+      "relativeReduction": 0.019655271971593113
+    },
+    {
+      "case": "customs-main-229.2",
+      "region": "fixedWindowPlaneROI",
+      "pixels": 3279,
+      "baselineRGBMAE": 0.10483270138502121,
+      "candidateRGBMAE": 0.09629909694194794,
+      "relativeReduction": 0.08140212290945104
+    },
+    {
+      "case": "customs-main-229.2",
+      "region": "referenceVisibleArchitecture",
+      "pixels": 3138,
+      "baselineRGBMAE": 0.10211866348981857,
+      "candidateRGBMAE": 0.09445048123598099,
+      "relativeReduction": 0.07509089907548705
+    }
+  ],
+  "limits": "Fixed same-camera whole-photo holdouts and exact measured plane ROI. Mask includes actual foreground occlusions unless reference-only visible mask supplied. No holdout fit."
+}

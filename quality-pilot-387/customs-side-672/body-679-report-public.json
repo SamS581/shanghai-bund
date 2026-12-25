@@ -1,0 +1,39 @@
+{
+  "eastBodyWidthM": 41.119297637891165,
+  "bodyDepthM": 28.4370286842028,
+  "eastOpenings": 7,
+  "northOpenings": 5,
+  "southObservedOpenings": 1,
+  "eastGlassRecessM": 0.5180465890063578,
+  "northGlassRecessM": 1.053858508449693,
+  "oldGenericHidden": "solid building 178407318",
+  "eastRemap": [
+    {
+      "part": 0,
+      "oldAlongRangeM": [
+        -23.58319279551506,
+        12.819132551550865
+      ],
+      "newAlongRangeM": [
+        -21.236059725209667,
+        19.883237912681498
+      ],
+      "removedWindowFaces": 11
+    },
+    {
+      "part": 1,
+      "oldAlongRangeM": [
+        -23.584523260593414,
+        12.817809700965881
+      ],
+      "newAlongRangeM": [
+        -21.236059725209667,
+        19.883237912681498
+      ],
+      "removedWindowFaces": 11
+    }
+  ],
+  "newMeshBatches": 78,
+  "newFaces": 191,
+  "limits": "Real measured front width/side axes and native texture; modeled cornice thickness, south/back inferred extents, physical recess from fitted plane offset approximate. Upper tower/door elements retained; evaluate actual whole-photo and day/night translated views."
+}

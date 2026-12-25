@@ -197,3 +197,28 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
    if q:q.outputs[0].default_value=.95 if mode=='dusk' else 0.
    q=ma.node_tree.nodes.get('603 observed day architecture toggle')
    if q:q.outputs[0].default_value=float(mode=='day')
+
+# 679: full measured Customs main body, physically recessed windows and
+# actual bounded dusk radiance, separate daylight and inferred night wash.
+prior_mode_679=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_679(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes:continue
+  for q in ma.node_tree.nodes:
+   if q.name.startswith('679 ') and q.name.endswith(' dusk'):
+    q.outputs[0].default_value=float(q.get('targetDuskWeight',.9)) if mode=='dusk' else 0.
+   elif q.name=='679 inferred night wash':q.outputs[0].default_value=float(q.get('nightWeight',.3)) if mode=='night' else 0.
+  if ma.name.startswith('landmark 679 east observed remapped'):
+   q=ma.node_tree.nodes.get('603 observed day architecture toggle')
+   if q:q.outputs[0].default_value=float(mode=='day')
+
+# 682: direct licensed east body day/night texture and partial north daylight
+prior_mode_682=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_682(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes:continue
+  for q in ma.node_tree.nodes:
+   if q.name.startswith('682 observed '):
+    q.outputs[0].default_value=float(q.get('modeWeight',.8)) if q.name.endswith(mode) else 0.
