@@ -1,0 +1,90 @@
+{
+  "fitTrainingViews": [
+    "train-18",
+    "train-59",
+    "train-150",
+    "train-191",
+    "train-285"
+  ],
+  "reservedViews": [
+    "train-100",
+    "train-235",
+    "holdout-50",
+    "holdout-143",
+    "holdout-229"
+  ],
+  "results": {
+    "crownBulb": {
+      "worldM": [
+        172.8646936049234,
+        147.5568842767961,
+        630.7757742633625
+      ],
+      "trainingMedianPx": 3.52793837216667,
+      "reservedTrainingMedianPx": 2.5657976566796887,
+      "wholePhotoHoldoutMedianPx": 3.4689152044124643,
+      "allErrorsPx": {
+        "train-18": 9.27684214846723,
+        "train-59": 6.1146829570593075,
+        "train-100": 1.9604522323388893,
+        "train-150": 1.6465866070969508,
+        "train-191": 1.4296437589469406,
+        "train-235": 3.171143081020488,
+        "train-285": 3.52793837216667,
+        "holdout-50": 7.573949573117916,
+        "holdout-143": 3.002577166371591,
+        "holdout-229": 3.4689152044124643
+      }
+    },
+    "leftBodyParapet": {
+      "worldM": [
+        189.56309383425614,
+        109.77245032543526,
+        613.0939730386626
+      ],
+      "trainingMedianPx": 1.919241253141856,
+      "reservedTrainingMedianPx": 2.1110979727703683,
+      "wholePhotoHoldoutMedianPx": 2.9225671332426457,
+      "allErrorsPx": {
+        "train-18": 10.316149170609895,
+        "train-59": 7.894224791677054,
+        "train-100": 2.0582084726422516,
+        "train-150": 1.919241253141856,
+        "train-191": 1.6685784573719928,
+        "train-235": 2.1639874728984854,
+        "train-285": 1.6242823586302628,
+        "holdout-50": 6.9464761347622295,
+        "holdout-143": 1.9767303787263186,
+        "holdout-229": 2.9225671332426457
+      }
+    },
+    "rightBodyParapet": {
+      "worldM": [
+        154.63457648313772,
+        111.43107661442048,
+        619.2019081927389
+      ],
+      "trainingMedianPx": 2.6961354159284796,
+      "reservedTrainingMedianPx": 3.0395814515489725,
+      "wholePhotoHoldoutMedianPx": 4.3798734176046255,
+      "allErrorsPx": {
+        "train-18": 11.425925944353446,
+        "train-59": 9.910044843842801,
+        "train-100": 3.5049621044128614,
+        "train-150": 1.2140169364762319,
+        "train-191": 0.07176250839992353,
+        "train-235": 2.5742007986850837,
+        "train-285": 2.6961354159284796,
+        "holdout-50": 9.940458414042372,
+        "holdout-143": 1.0966816810834057,
+        "holdout-229": 4.3798734176046255
+      }
+    }
+  },
+  "controlsAccepted": {
+    "crownBulb": true,
+    "leftBodyParapet": true,
+    "rightBodyParapet": true
+  },
+  "limits": "Manually matched landmarks, not full facade/crown. World shape and footprint identity require independent actual scene overlap check."
+}
