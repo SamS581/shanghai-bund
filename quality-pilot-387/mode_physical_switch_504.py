@@ -143,3 +143,13 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
    for key,val in [('643 night stone wash',.18 if mode=='night' else 0.),('643 true day drum',float(mode=='day')),('643 calibrated dusk drum',float(mode=='dusk'))]:
     q=ma.node_tree.nodes.get(key)
     if q:q.outputs[0].default_value=val
+
+# 650: actual measured stone portico with training source tone.
+prior_mode_650=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_650(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('650 '):
+   for key,val in [('650 column dusk observed tone',.60 if mode=='dusk' else 0.),('650 column night stone wash',.20 if mode=='night' else 0.)]:
+    q=ma.node_tree.nodes.get(key)
+    if q:q.outputs[0].default_value=val
