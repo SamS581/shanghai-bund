@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "case": "northern-holdout",
+      "staticMaskPixels": 13730,
+      "baselineRGBMAE": 0.1571254206951049,
+      "candidateRGBMAE": 0.11099962393308865,
+      "relativeImprovement": 0.2935603708041703,
+      "fullFrameChange": 0.01010266033496732
+    },
+    {
+      "case": "southern-holdout",
+      "staticMaskPixels": 28639,
+      "baselineRGBMAE": 0.1970242142039958,
+      "candidateRGBMAE": 0.1756080594883297,
+      "relativeImprovement": 0.10869808466025477,
+      "fullFrameChange": 0.024178969439338237
+    }
+  ],
+  "complete": true,
+  "limits": "Limited projected vendor region excludes people, but temporary occlusions and lighting differ. Visual inspection and floor/rail contact required before selection."
+}

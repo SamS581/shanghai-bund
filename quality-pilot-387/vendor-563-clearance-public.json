@@ -1,0 +1,15 @@
+{
+  "clusters": [
+    {
+      "cluster": "northern",
+      "minimumConservativeBBoxGapToWalkEnvelopeM": 0.42775418199037674,
+      "lowerCabinetWheelComponentsBeyondRailCapXBy10Cm": 0
+    },
+    {
+      "cluster": "southern",
+      "minimumConservativeBBoxGapToWalkEnvelopeM": 3.285497387499256,
+      "lowerCabinetWheelComponentsBeyondRailCapXBy10Cm": 3
+    }
+  ],
+  "limits": "Conservative bounding-box x separation using current modeled envelope and rail-cap path, not exact geometry collision or certified clearances. Southern rail overlap needs further correction before selection."
+}
