@@ -35,7 +35,7 @@ for i in range(len(sections)-1):
  a=i*6;b=(i+1)*6
  F.extend([(a,a+1,b+1,b),(a,a+2,b+2,b),(a+1,b+1,b+3,a+3),(a+2,a+4,b+4,b+2),(a+3,b+3,b+5,a+5),(a+4,a+5,b+5,b+4)])
  ids.extend([0,1,1,0,0,2])
-F.extend([(0,2,4,5,3,1),tuple(range(len(V)-6,len(V)))]);ids.extend([0,0]);mesh('curved tapered hull',V,F,[black,rust,deckmat],ids)
+F.extend([(0,2,4,5,3,1),(len(V)-6,len(V)-4,len(V)-2,len(V)-1,len(V)-3,len(V)-5)]);ids.extend([0,0]);mesh('curved tapered hull',V,F,[black,rust,deckmat],ids)
 def cube(name,loc,dim,ma):
  bpy.ops.mesh.primitive_cube_add(size=1);o=bpy.context.object;o.name='566 barge '+name;o.parent=origin;o.location=loc;o.dimensions=dim;o.data.materials.append(ma);parts.append(o);return o
 def cyl(name,a,b,radius,ma):
@@ -66,5 +66,17 @@ for side in [-1,1]:
  cube('navigation beacon',(side*2.72,-L*.365,4.84),(.20,.22,.25),light)
 # Animated generic transit, no claim about real travel speed/time. Frame 1 is
 # the fixed representative snapshot; user walk rendering remains one scene.
-origin.keyframe_insert(data_path='location',frame=1);origin.location.y+=120.;origin.keyframe_insert(data_path='location',frame=1441);origin.location.y-=120.;bpy.context.scene.frame_set(1)
+# A faint trailing V wake, attached to the generic moving boat. Its
+# irregular opacity is approximate rather than a second photographed boat.
+foam=bpy.data.materials.new('566 barge subtle physical wake');foam.use_nodes=True;n=foam.node_tree.nodes;l=foam.node_tree.links;out=n.get('Material Output');bs=n.get('Principled BSDF');bs.inputs['Base Color'].default_value=(.55,.58,.57,1);bs.inputs['Roughness'].default_value=.54
+tr=n.new('ShaderNodeBsdfTransparent');mix=n.new('ShaderNodeMixShader');tex=n.new('ShaderNodeTexNoise');tex.inputs['Scale'].default_value=20;tex.inputs['Detail'].default_value=4;mult=n.new('ShaderNodeMath');mult.operation='MULTIPLY';mult.inputs[1].default_value=.22;l.new(tex.outputs['Fac'],mult.inputs[0]);l.new(mult.outputs[0],mix.inputs[0]);l.new(tr.outputs[0],mix.inputs[1]);l.new(bs.outputs[0],mix.inputs[2]);l.new(mix.outputs[0],out.inputs['Surface'])
+for side in [-1,1]:
+ V=[(side*2.1,-L*.48,.015),(side*2.5,-L*.48,.015),(side*10.5,-L*.48-32,.015),(side*10.2,-L*.48-32,.015)]
+ mesh('subtle trailing wake',V,[(0,1,2,3)],[foam])
+origin.keyframe_insert(data_path='location',frame=1);origin.location.y+=120.;origin.keyframe_insert(data_path='location',frame=1441);origin.location.y-=120.
+try:
+ for fc in origin.animation_data.action.fcurves:
+  for k in fc.keyframe_points:k.interpolation='LINEAR'
+except AttributeError:pass
+bpy.context.scene.frame_set(1)
 rep={'lengthM':L,'widthMEstimated':W,'observedMedianHeightM':H,'actualSceneWaterYM':wy,'meshParts':len(parts),'limits':'Generic physically modeled photographed-style cargo vessel; width, cabin and animation inferred, no real vessel identity or route. Actual visual and day/night mode validation required.'};(p/'barge-566-scene-report.json').write_text(json.dumps(rep,indent=2));print(rep,flush=True);bpy.ops.wm.save_as_mainfile(filepath=str(p/'quality-pilot-566-barge-candidate.blend'))

@@ -25,3 +25,12 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
  for o in bpy.data.objects:
   if o.type=='LIGHT' and o.name.startswith('561 ') and 'vendor display light' in o.name:
    o.data.energy=0 if mode=='day' else (14 if 'blue' in o.name else 11)
+
+# 566 representative cargo vessel: navigation lamps obey scene lighting.
+prior_mode_566=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_566(mode,enable_near,enable_day_ground)
+ ma=bpy.data.materials.get('566 barge navigation lamp')
+ if ma and ma.use_nodes:
+  bs=ma.node_tree.nodes.get('Principled BSDF')
+  if bs:bs.inputs['Emission Strength'].default_value=0. if mode=='day' else (.65 if mode=='dusk' else 2.)
