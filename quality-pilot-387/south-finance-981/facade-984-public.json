@@ -1,0 +1,43 @@
+{
+  "faces": [
+    {
+      "face": "front",
+      "aXZ": [
+        154.63457648313772,
+        619.2019081927389
+      ],
+      "bXZ": [
+        189.56309383425614,
+        613.0939730386626
+      ],
+      "bodyBottomM": -3.4,
+      "bodyTopM": 110.60176346992787,
+      "texture": "front-native-984-rgba.png",
+      "lightMask": "front-dusk-light-mask-984.png",
+      "corroboratedTexels": 252246,
+      "coverage": 0.5921490009014423,
+      "primarySource": "train-285",
+      "corroborationReferenceCount": 4
+    },
+    {
+      "face": "right",
+      "aXZ": [
+        154.63457648313772,
+        619.2019081927389
+      ],
+      "bXZ": [
+        159.6441520056775,
+        647.8494038106312
+      ],
+      "bodyBottomM": -3.4,
+      "bodyTopM": 110.60176346992787,
+      "texture": "right-native-984-rgba.png",
+      "lightMask": "right-dusk-light-mask-984.png",
+      "corroboratedTexels": 188737,
+      "coverage": 0.44306124173677885,
+      "primarySource": "train-285",
+      "corroborationReferenceCount": 4
+    }
+  ],
+  "limits": "Original 2026 training photo sample values on approximate measured front and inferred side geometry, not synthesized. Source agreement rejects many lower and occluded areas. Day/night appearance transfer only inferred; no actual render yet."
+}

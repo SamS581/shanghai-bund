@@ -15,7 +15,7 @@ for j,(key,bkey) in enumerate([('central','central-west-night'),('southern','sou
  I=[]
  for i,(path,label) in enumerate([(base/(bkey+'-oidn.png'),'selected baseline'),(d/(key+'-candidate-oidn.png'),'candidate')]):
   im=Image.open(path).convert('RGB');out.paste(im,(i*640,j*674));g.text((i*640+7,j*674+645),key+' '+label+' | actual',fill='white');I.append(np.asarray(im,dtype='f4')/255.)
- a=cv2.imread(str(d/(key+'-candidate')/'mat-isolate-0001.exr'),cv2.IMREAD_UNCHANGED);assert a is not None
+ a=np.load(d/(key+'-candidate')/'mat-isolate-exact.npy') # Blender native decoder, exact float material IDs
  if a.ndim==3:a=a[:,:,0]
  m=binary_erosion(np.abs(a-947)<.01,iterations=1);assert m.sum()>100,(key,int(m.sum()))
  Image.fromarray(m.astype('u1')*255).save(d/(key+'-material-mask.png'))

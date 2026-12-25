@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "case": "central",
+      "maskPixels": 6129,
+      "base": {
+        "medianDisplayLuma": 0.19542902286052705,
+        "brightAreaFrac": 0.2935225974873552,
+        "brightMedianDisplayLuma": 0.4306290237426758,
+        "brightAreaAbsolutePriorError": 0.2177990040492982,
+        "brightMedianPriorError": 0.07606823176871985
+      },
+      "candidate": {
+        "medianDisplayLuma": 0.12377098204940556,
+        "brightAreaFrac": 0.0659161364007179,
+        "brightMedianDisplayLuma": 0.2959662855952978,
+        "brightAreaAbsolutePriorError": 0.009807457037339123,
+        "brightMedianPriorError": 0.05859450637865815
+      },
+      "wholeFrameMeanAbsoluteChange": 0.004988763015717268
+    },
+    {
+      "case": "southern",
+      "maskPixels": 13408,
+      "base": {
+        "medianDisplayLuma": 0.18084392515271902,
+        "brightAreaFrac": 0.28303997613365156,
+        "brightMedianDisplayLuma": 0.43762274881601326,
+        "brightAreaAbsolutePriorError": 0.20731638269559455,
+        "brightMedianPriorError": 0.0830619568420573
+      },
+      "candidate": {
+        "medianDisplayLuma": 0.10670039324760436,
+        "brightAreaFrac": 0.09322792362768496,
+        "brightMedianDisplayLuma": 0.30228001178503033,
+        "brightAreaAbsolutePriorError": 0.017504330189627937,
+        "brightMedianPriorError": 0.052280780188925624
+      },
+      "wholeFrameMeanAbsoluteChange": 0.006590982899069786
+    }
+  ],
+  "trainingPriorMedianBrightArea": 0.07572359343805703,
+  "trainingPriorMedianBrightLuma": 0.35456079197395596,
+  "limits": "Same calibrated eye position, 640px 18spp with unchanged geometry. Material mask from candidate geometry index. Aggregate photo prior not exact eye-height ground truth."
+}
