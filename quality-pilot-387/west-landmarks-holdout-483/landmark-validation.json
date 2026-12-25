@@ -1,0 +1,117 @@
+{
+  "holdoutViews": 4,
+  "independentLandmarks": 6,
+  "medianPriorApproxErrorPx": 21.681388215312523,
+  "medianFitErrorPx": 1.2919099748970133,
+  "results": [
+    {
+      "case": "customs-0",
+      "feature": "customsFrontClockCenter",
+      "referenceXY": [
+        267.5,
+        237.5
+      ],
+      "oldApproxProjectionXY": [
+        245.3279618240731,
+        224.07396813021228
+      ],
+      "fitProjectionXY": [
+        267.96059556274844,
+        237.62095893860305
+      ],
+      "oldApproxResidualPx": 25.920216215211543,
+      "fitResidualPx": 0.4762135416507254
+    },
+    {
+      "case": "customs-0",
+      "feature": "customsFlagpoleBase",
+      "referenceXY": [
+        268,
+        199.5
+      ],
+      "oldApproxProjectionXY": [
+        248.52534309738544,
+        195.276683168874
+      ],
+      "fitProjectionXY": [
+        268.4083104449246,
+        199.9329558122182
+      ],
+      "oldApproxResidualPx": 19.92733465696366,
+      "fitResidualPx": 0.5951202859658398
+    },
+    {
+      "case": "customs-1",
+      "feature": "customsFrontClockCenter",
+      "referenceXY": [
+        288,
+        246.5
+      ],
+      "oldApproxProjectionXY": [
+        273.1705971612772,
+        229.0342607661922
+      ],
+      "fitProjectionXY": [
+        286.8788495349266,
+        246.41202505295936
+      ],
+      "oldApproxResidualPx": 22.91207619436729,
+      "fitResidualPx": 1.1245967973638964
+    },
+    {
+      "case": "customs-1",
+      "feature": "customsFlagpoleBase",
+      "referenceXY": [
+        280,
+        210
+      ],
+      "oldApproxProjectionXY": [
+        262.8797922189065,
+        198.81386457772572
+      ],
+      "fitProjectionXY": [
+        278.8664697503591,
+        209.08106508296987
+      ],
+      "oldApproxResidualPx": 20.45070023625776,
+      "fitResidualPx": 1.4592231524301302
+    },
+    {
+      "case": "hsbc-0",
+      "feature": "hsbcLanternBase",
+      "referenceXY": [
+        308.5,
+        184.5
+      ],
+      "oldApproxProjectionXY": [
+        278.5966008582145,
+        179.95715000979874
+      ],
+      "fitProjectionXY": [
+        309.21367366329946,
+        186.9457174341166
+      ],
+      "oldApproxResidualPx": 30.2465000663946,
+      "fitResidualPx": 2.547717383311808
+    },
+    {
+      "case": "hsbc-1",
+      "feature": "hsbcLanternBase",
+      "referenceXY": [
+        316.5,
+        205.5
+      ],
+      "oldApproxProjectionXY": [
+        298.12163719406885,
+        198.2495167905027
+      ],
+      "fitProjectionXY": [
+        317.87022015282685,
+        207.1593784765289
+      ],
+      "oldApproxResidualPx": 19.756865292794696,
+      "fitResidualPx": 2.1519851755019594
+    }
+  ],
+  "limits": "Manual approximate reserved image annotations and old mesh coordinate estimate. Actual rendering test still required."
+}

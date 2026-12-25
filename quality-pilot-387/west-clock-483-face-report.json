@@ -1,0 +1,24 @@
+{
+  "frontClockCenterM": [
+    -54.982223652659336,
+    53.494450138850645,
+    113.73619767635321
+  ],
+  "faceNormalWorld": [
+    0.9827272138833092,
+    0.0,
+    -0.18506005266709685
+  ],
+  "estimatedRadiusM": 2.774999999999996,
+  "medianTrainingYellowDialIoU": 0.6838638858397366,
+  "sourcePerViewIoU": [
+    0.5818181818181818,
+    0.8007142857142857,
+    0.7997148966500356,
+    0.6838638858397366,
+    0.43915343915343913
+  ],
+  "textureSource": "customs-1",
+  "textureResolution": 256,
+  "limits": "Radius estimated from lit dial segmentation, actual native training color rectified onto metric disk. Clock hands fixed capture instant; night emission and daytime color estimated. Other side dials reuse the design."
+}
