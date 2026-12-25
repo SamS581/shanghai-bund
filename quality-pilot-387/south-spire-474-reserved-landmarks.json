@@ -1,0 +1,68 @@
+{
+  "heldouts": [
+    {
+      "case": "south-0",
+      "results": [
+        {
+          "landmark": "topM",
+          "measuredPixel": [
+            199,
+            224
+          ],
+          "projectedPixel": [
+            201.26814833369642,
+            224.4382680080175
+          ],
+          "residualPx": 2.3101029653462333
+        },
+        {
+          "landmark": "shoulderM",
+          "measuredPixel": [
+            199,
+            237
+          ],
+          "projectedPixel": [
+            201.14199285978532,
+            235.47531418718296
+          ],
+          "residualPx": 2.629220462261932
+        }
+      ]
+    },
+    {
+      "case": "south-1",
+      "results": [
+        {
+          "landmark": "topM",
+          "measuredPixel": [
+            184,
+            206
+          ],
+          "projectedPixel": [
+            184.93779175641998,
+            208.1497679033016
+          ],
+          "residualPx": 2.3454115665432944
+        },
+        {
+          "landmark": "shoulderM",
+          "measuredPixel": [
+            183,
+            222
+          ],
+          "projectedPixel": [
+            184.71557219895834,
+            223.07257857865284
+          ],
+          "residualPx": 2.023267846139927
+        }
+      ]
+    }
+  ],
+  "medianPixelError": 2.327757265944764,
+  "resolution": [
+    512,
+    512
+  ],
+  "limits": "Rounded manually marked crown top and shoulder center, withheld images used only for validation, not fitting."
+}
