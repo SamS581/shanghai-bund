@@ -1,0 +1,185 @@
+{
+  "source": "DvTor8303 2026 CC0 wide #3",
+  "size": [
+    1800,
+    785
+  ],
+  "cameraWorldM": [
+    136.69441142022842,
+    -2.4332023391464492,
+    -401.3118135824065
+  ],
+  "gpsPriorXZ": [
+    56.9500122234861,
+    -448.98810055767757
+  ],
+  "rotationWorldToCamera": [
+    [
+      -0.7518445678259211,
+      0.018829941236282927,
+      -0.6590714522293407
+    ],
+    [
+      -0.07859305859596552,
+      -0.9950247663051185,
+      0.06122781704401213
+    ],
+    [
+      -0.6546395015359102,
+      0.09783224290836853,
+      0.7495838680737018
+    ]
+  ],
+  "focalPx": 1759.7131176478683,
+  "trainingMedianPx": 2.2905256245484513,
+  "reservedMedianPx": 7.993054596466099,
+  "points": [
+    {
+      "key": "bankChinaEastRoofSouthCorner",
+      "observedPx": [
+        1025.0,
+        201.0
+      ],
+      "projectedPx": [
+        1030.345629852942,
+        203.54569650302838
+      ],
+      "errorPx": 5.920838556336067,
+      "role": "train"
+    },
+    {
+      "key": "bankChinaEastRoofNorthCorner",
+      "observedPx": [
+        1110.0,
+        183.0
+      ],
+      "projectedPx": [
+        1108.4942322999966,
+        182.64019126742187
+      ],
+      "errorPx": 1.548159775479578,
+      "role": "train"
+    },
+    {
+      "key": "peaceHotelLanternTop",
+      "observedPx": [
+        957.0,
+        202.0
+      ],
+      "projectedPx": [
+        955.6627535950904,
+        202.00745162015684
+      ],
+      "errorPx": 1.337267166308435,
+      "role": "train"
+    },
+    {
+      "key": "peaceLanternBaseRoofPeak",
+      "observedPx": [
+        957.0,
+        230.0
+      ],
+      "projectedPx": [
+        954.8449681652245,
+        225.1383753941621
+      ],
+      "errorPx": 5.317852575709904,
+      "role": "reserve"
+    },
+    {
+      "key": "peaceEastRoofSouthCorner",
+      "observedPx": [
+        916.0,
+        299.0
+      ],
+      "projectedPx": [
+        914.5552835591732,
+        297.2225574433142
+      ],
+      "errorPx": 2.2905256245484513,
+      "role": "train"
+    },
+    {
+      "key": "peaceEastRoofNorthCorner",
+      "observedPx": [
+        962.0,
+        293.0
+      ],
+      "projectedPx": [
+        951.3318188208096,
+        293.04011955727503
+      ],
+      "errorPx": 10.668256617222294,
+      "role": "reserve"
+    },
+    {
+      "key": "customsFrontClockCenter",
+      "observedPx": [
+        240.0,
+        361.0
+      ],
+      "projectedPx": [
+        238.72599309647273,
+        361.6989260904738
+      ],
+      "errorPx": 1.4531315391870372,
+      "role": "train"
+    },
+    {
+      "key": "customsNorthClockCenter",
+      "observedPx": [
+        262.0,
+        362.0
+      ],
+      "projectedPx": [
+        262.4758272014226,
+        366.51871388889924
+      ],
+      "errorPx": 4.543697474012169,
+      "role": "reserve"
+    },
+    {
+      "key": "customsFlagpoleBase",
+      "observedPx": [
+        254.0,
+        320.0
+      ],
+      "projectedPx": [
+        253.35979682083257,
+        313.1371180971846
+      ],
+      "errorPx": 6.892677862964948,
+      "role": "train"
+    },
+    {
+      "key": "hsbcLanternBase",
+      "observedPx": [
+        151.0,
+        399.0
+      ],
+      "projectedPx": [
+        153.176209496027,
+        403.41736120515725
+      ],
+      "errorPx": 4.924324094474941,
+      "role": "train"
+    },
+    {
+      "key": "correctedBundCrownCenter",
+      "observedPx": [
+        332.0,
+        221.0
+      ],
+      "projectedPx": [
+        366.78946620952127,
+        211.16826289617748
+      ],
+      "errorPx": 36.15204024148709,
+      "role": "reserve"
+    }
+  ],
+  "gpsDisagreementM": 92.909620293045,
+  "maxReservedErrorPx": 36.15204024148709,
+  "accepted": false,
+  "limits": "Wide view boat pose from previously measured but approximate landmark geometry. Current lighting can be referenced even if pose rejected; no identity or exact crowd reconstruction."
+}

@@ -78,4 +78,14 @@ scene=bpy.context.scene
 scene['959 red legacy visibility JSON']=json.dumps(red_names)
 scene['959 options JSON']=json.dumps({k:v for k,v in os.environ.items() if k.startswith('BUND_') and k in ('BUND_HSBC_SIDE_906','BUND_TELEGRAPH_894','BUND_CONTEXT_TOWERS_921','BUND_CUSTOMS_NIGHT_912','BUND_HSBC_CORNER_927','BUND_JIUSHI_933','BUND_RED_OTHER_MODES','BUND_TELEGRAPH_OTHER_MODES','BUND_JIUSHI_OTHER_MODES','BUND_WIP_ROUTE_TRAFFIC','BUND_WIP_NORTH_TERRACE')})
 scene.render.use_persistent_data=False
+# For compact recovery, inventory the actual nonpacked external texture files.
+root=Path.cwd()
+external=[]
+for im in bpy.data.images:
+ if im.source not in ('FILE','TILED','MOVIE','SEQUENCE') or not im.filepath:continue
+ path=Path(bpy.path.abspath(im.filepath))
+ try: rel=str(path.relative_to(root))
+ except ValueError: rel=str(path)
+ external.append({'name':im.name,'path':rel,'packed':bool(im.packed_file),'exists':path.is_file()})
+(p/'composed-959-image-inventory-private.json').write_text(json.dumps(external,indent=2))
 bpy.ops.wm.save_as_mainfile(filepath=str(p/'quality-pilot-959-composed-WIP.blend'))

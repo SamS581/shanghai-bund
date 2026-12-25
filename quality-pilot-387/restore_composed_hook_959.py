@@ -63,3 +63,22 @@ def apply_selected_923(mode):
 # Store mode callback in Blender driver namespace because separate -P
 # scripts have separate globals; do not persist new .blend in tight disk.
 bpy.app.driver_namespace['apply_selected_923']=apply_selected_923
+# Runtime recovery inventory: preserve only actual external images in addition
+# to explicit mode-switch assets. Does not change the scene.
+root=Path.cwd();external=[]
+for im in bpy.data.images:
+ if im.source not in ('FILE','TILED','MOVIE','SEQUENCE') or not im.filepath:continue
+ path=Path(bpy.path.abspath(im.filepath))
+ try:rel=str(path.relative_to(root))
+ except ValueError:rel=str(path)
+ external.append({'name':im.name,'path':rel,'packed':bool(im.packed_file),'exists':path.is_file()})
+(p/'composed-959-image-inventory-private.json').write_text(json.dumps(external,indent=2))
+water=bpy.data.materials.get('rough Huangpu water')
+if water:
+ def socket_value(s):
+  v=getattr(s,'default_value',None)
+  if isinstance(v,(int,float,str,bool)):return v
+  try:return list(v)
+  except TypeError:return None
+ report=[{'name':n.name,'type':n.type,'inputs':{s.name:socket_value(s) for s in n.inputs if not s.is_linked}} for n in water.node_tree.nodes]
+ (p/'water-material-959-private.json').write_text(json.dumps({'nodes':report,'links':[{'from':l.from_node.name,'output':l.from_socket.name,'to':l.to_node.name,'input':l.to_socket.name} for l in water.node_tree.links]},indent=2))

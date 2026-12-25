@@ -1,5 +1,5 @@
 {
-  "completedActualViews": 1,
+  "completedActualViews": 3,
   "rows": [
     {
       "key": "north-east-day",
@@ -19,6 +19,46 @@
       "denoisedSHA256": "c1887a720a4cebd3a50c82a99b8191e795145fa3180fb1eb19461c8442a51292",
       "displayMean": 0.6463969945907593,
       "nearBlackPixelFraction": 0.0,
+      "nearClipPixelFraction": 0.0
+    },
+    {
+      "key": "south-east-night",
+      "cameraWorldM": [
+        60.04612261948135,
+        -0.3541007721811087,
+        230.0
+      ],
+      "mode": "night",
+      "heading": "east",
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 18,
+      "rawSHA256": "c4c08adfa8c2f20eee1ef1ba318e1f73e3d6ee8571c3154764418ce2618e41a4",
+      "denoisedSHA256": "7bc0140ee703240b9e8721f4ca94daa0520ce3f9e6db9781b27abb955166a493",
+      "displayMean": 0.2162003517150879,
+      "nearBlackPixelFraction": 0.0001953125,
+      "nearClipPixelFraction": 0.0
+    },
+    {
+      "key": "southern-architecture-dusk",
+      "cameraWorldM": [
+        63.3013293773785,
+        -0.37643646401927233,
+        244.0
+      ],
+      "mode": "dusk",
+      "heading": "west",
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 18,
+      "rawSHA256": "5b3c968659405e35ffb656486be4882ede57fa3f82bab32d50f70da5f972e279",
+      "denoisedSHA256": "545ff7200158dbd2c5fa43be12bbd0d9de49e5ba1f73ca5fcbe12524922d48f3",
+      "displayMean": 0.6394193768501282,
+      "nearBlackPixelFraction": 1.220703125e-05,
       "nearClipPixelFraction": 0.0
     }
   ],
