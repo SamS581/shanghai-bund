@@ -1,0 +1,381 @@
+{
+  "totalStereoSamples": 342225,
+  "trainStereoSamples": 282909,
+  "reservedStereoSamples": 59316,
+  "outsideMapStereoSamples": 29299,
+  "referenceMaps": 24,
+  "estimatedHeightCorrections": [
+    {
+      "id": "255624910",
+      "oldHeightM": 36,
+      "estimatedNewHeightM": 232.1,
+      "trainTop88M": 229.96742248535156,
+      "reservedMapTop88M": 229.0974578857422,
+      "trainSamples": 6074,
+      "testSamples": 1081,
+      "trainCameras": 19,
+      "testCameras": 4,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "964405390",
+      "oldHeightM": 36,
+      "estimatedNewHeightM": 132.8,
+      "trainTop88M": 129.76512145996094,
+      "reservedMapTop88M": 135.51858520507812,
+      "trainSamples": 1359,
+      "testSamples": 63,
+      "trainCameras": 15,
+      "testCameras": 3,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "964405392",
+      "oldHeightM": 40,
+      "estimatedNewHeightM": 209.5,
+      "trainTop88M": 207.4318389892578,
+      "reservedMapTop88M": 206.4929962158203,
+      "trainSamples": 277,
+      "testSamples": 165,
+      "trainCameras": 11,
+      "testCameras": 2,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "964405395",
+      "oldHeightM": 38,
+      "estimatedNewHeightM": 141.3,
+      "trainTop88M": 152.30999755859375,
+      "reservedMapTop88M": 138.3103790283203,
+      "trainSamples": 2205,
+      "testSamples": 132,
+      "trainCameras": 18,
+      "testCameras": 5,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "964405396",
+      "oldHeightM": 38,
+      "estimatedNewHeightM": 137.3,
+      "trainTop88M": 134.3221435546875,
+      "reservedMapTop88M": 136.53341674804688,
+      "trainSamples": 698,
+      "testSamples": 85,
+      "trainCameras": 14,
+      "testCameras": 4,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "964405398",
+      "oldHeightM": 39,
+      "estimatedNewHeightM": 199.0,
+      "trainTop88M": 196.8292236328125,
+      "reservedMapTop88M": 195.9593048095703,
+      "trainSamples": 436,
+      "testSamples": 95,
+      "trainCameras": 14,
+      "testCameras": 3,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "964405399",
+      "oldHeightM": 12,
+      "estimatedNewHeightM": 133.0,
+      "trainTop88M": 130.0483856201172,
+      "reservedMapTop88M": 132.22442626953125,
+      "trainSamples": 2288,
+      "testSamples": 194,
+      "trainCameras": 18,
+      "testCameras": 5,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "965004722",
+      "oldHeightM": 30,
+      "estimatedNewHeightM": 106.5,
+      "trainTop88M": 103.5438232421875,
+      "reservedMapTop88M": 105.64680480957031,
+      "trainSamples": 1712,
+      "testSamples": 52,
+      "trainCameras": 9,
+      "testCameras": 2,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "965004767",
+      "oldHeightM": 40,
+      "estimatedNewHeightM": 216.6,
+      "trainTop88M": 216.54808044433594,
+      "reservedMapTop88M": 213.6277618408203,
+      "trainSamples": 186,
+      "testSamples": 193,
+      "trainCameras": 13,
+      "testCameras": 4,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "967281058",
+      "oldHeightM": 35,
+      "estimatedNewHeightM": 430.5,
+      "trainTop88M": 427.47430419921875,
+      "reservedMapTop88M": 435.8683776855469,
+      "trainSamples": 750,
+      "testSamples": 42,
+      "trainCameras": 15,
+      "testCameras": 3,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-0fab127f-4e8f-4242-aabe-b41ce3263eca",
+      "oldHeightM": 12,
+      "estimatedNewHeightM": 428.1,
+      "trainTop88M": 425.0910339355469,
+      "reservedMapTop88M": 436.6921081542969,
+      "trainSamples": 886,
+      "testSamples": 143,
+      "trainCameras": 16,
+      "testCameras": 4,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-195c27b4-55dc-48fc-a1e7-b335f078b07f",
+      "oldHeightM": 20,
+      "estimatedNewHeightM": 53.0,
+      "trainTop88M": 49.964141845703125,
+      "reservedMapTop88M": 51.09650802612305,
+      "trainSamples": 495,
+      "testSamples": 96,
+      "trainCameras": 17,
+      "testCameras": 4,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-20485c62-80a8-4098-9c16-db675686f94b",
+      "oldHeightM": 38,
+      "estimatedNewHeightM": 189.7,
+      "trainTop88M": 186.65382385253906,
+      "reservedMapTop88M": 190.29974365234375,
+      "trainSamples": 95,
+      "testSamples": 25,
+      "trainCameras": 7,
+      "testCameras": 2,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-20af8c91-89e6-4097-80e4-835292e32337",
+      "oldHeightM": 35,
+      "estimatedNewHeightM": 209.6,
+      "trainTop88M": 214.83221435546875,
+      "reservedMapTop88M": 206.56582641601562,
+      "trainSamples": 255,
+      "testSamples": 59,
+      "trainCameras": 10,
+      "testCameras": 3,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-2591d60a-b0cd-490a-b612-57a309ad64e8",
+      "oldHeightM": 37,
+      "estimatedNewHeightM": 412.4,
+      "trainTop88M": 409.41326904296875,
+      "reservedMapTop88M": 418.97357177734375,
+      "trainSamples": 262,
+      "testSamples": 172,
+      "trainCameras": 10,
+      "testCameras": 2,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-2fafa651-04d7-4699-a814-ad6885fe877f",
+      "oldHeightM": 12,
+      "estimatedNewHeightM": 165.0,
+      "trainTop88M": 161.96881103515625,
+      "reservedMapTop88M": 163.95750427246094,
+      "trainSamples": 995,
+      "testSamples": 292,
+      "trainCameras": 18,
+      "testCameras": 4,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-629bb6f3-84cb-4ce9-a508-32f7e2b9563e",
+      "oldHeightM": 30,
+      "estimatedNewHeightM": 175.7,
+      "trainTop88M": 172.74195861816406,
+      "reservedMapTop88M": 174.69378662109375,
+      "trainSamples": 409,
+      "testSamples": 98,
+      "trainCameras": 14,
+      "testCameras": 4,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-70835a7c-75d0-4cec-8f8f-6119d37518b4",
+      "oldHeightM": 12,
+      "estimatedNewHeightM": 154.9,
+      "trainTop88M": 156.35995483398438,
+      "reservedMapTop88M": 151.86373901367188,
+      "trainSamples": 223,
+      "testSamples": 84,
+      "trainCameras": 11,
+      "testCameras": 2,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-84fdab85-cac6-4dc3-b52a-f4ca5d1e3365",
+      "oldHeightM": 38,
+      "estimatedNewHeightM": 145.8,
+      "trainTop88M": 142.81405639648438,
+      "reservedMapTop88M": 156.31640625,
+      "trainSamples": 586,
+      "testSamples": 53,
+      "trainCameras": 17,
+      "testCameras": 3,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-98ac8459-19dd-4183-841a-e46a8adc43c9",
+      "oldHeightM": 21,
+      "estimatedNewHeightM": 48.0,
+      "trainTop88M": 45.95992660522461,
+      "reservedMapTop88M": 45.01167297363281,
+      "trainSamples": 572,
+      "testSamples": 197,
+      "trainCameras": 11,
+      "testCameras": 3,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-9fc277a8-652d-46d1-a9b2-a19274010c50",
+      "oldHeightM": 40,
+      "estimatedNewHeightM": 154.4,
+      "trainTop88M": 158.19781494140625,
+      "reservedMapTop88M": 151.36009216308594,
+      "trainSamples": 117,
+      "testSamples": 49,
+      "trainCameras": 11,
+      "testCameras": 3,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-d0585483-c5c4-4117-a1e7-206afd233f19",
+      "oldHeightM": 12,
+      "estimatedNewHeightM": 337.0,
+      "trainTop88M": 334.0452880859375,
+      "reservedMapTop88M": 340.69427490234375,
+      "trainSamples": 157,
+      "testSamples": 31,
+      "trainCameras": 10,
+      "testCameras": 2,
+      "mapDistanceLimitM": 12
+    },
+    {
+      "id": "ovt-d5d0bb0a-4cf2-4ac8-9eb3-444029ac84bc",
+      "oldHeightM": 12,
+      "estimatedNewHeightM": 166.5,
+      "trainTop88M": 163.50132751464844,
+      "reservedMapTop88M": 166.52281188964844,
+      "trainSamples": 1399,
+      "testSamples": 286,
+      "trainCameras": 19,
+      "testCameras": 4,
+      "mapDistanceLimitM": 12
+    }
+  ],
+  "acceptedUnmappedFrontPlanes": [
+    {
+      "id": "unmapped-5",
+      "frontCenterXZ": [
+        970.1029364230712,
+        91.96839600699444
+      ],
+      "tangentXZ": [
+        -0.33588076145859874,
+        0.9419045143123541
+      ],
+      "normalXZ": [
+        -0.9419045143123541,
+        -0.33588076145859874
+      ],
+      "alongRangeM": [
+        -20.231288386395477,
+        27.282994593997536
+      ],
+      "observedHeightRangeM": [
+        109.90874862670898,
+        226.9084991455078
+      ],
+      "estimatedRoofM": 229.30684280395508,
+      "trainPoints": 2195,
+      "testPoints": 376,
+      "trainCameras": 19,
+      "testCameras": 4,
+      "trainPlaneMedianM": 2.84733208815169,
+      "reservedPlaneMedianM": 1.868695225470354,
+      "limits": "Cross-supported elevated front plane; inferred down to terrain and estimated volume thickness, not surveyed building or known identity."
+    },
+    {
+      "id": "unmapped-7",
+      "frontCenterXZ": [
+        1517.2701895415435,
+        328.45308082781173
+      ],
+      "tangentXZ": [
+        -0.4674133397301399,
+        0.8840388961139192
+      ],
+      "normalXZ": [
+        -0.8840388961139192,
+        -0.4674133397301399
+      ],
+      "alongRangeM": [
+        -34.305846826003744,
+        23.22364253271669
+      ],
+      "observedHeightRangeM": [
+        304.3177917480469,
+        448.7389221191406
+      ],
+      "estimatedRoofM": 451.7389221191406,
+      "trainPoints": 3257,
+      "testPoints": 619,
+      "trainCameras": 18,
+      "testCameras": 5,
+      "trainPlaneMedianM": 7.732705614216615,
+      "reservedPlaneMedianM": 11.664834583314123,
+      "limits": "Cross-supported elevated front plane; inferred down to terrain and estimated volume thickness, not surveyed building or known identity."
+    },
+    {
+      "id": "unmapped-8",
+      "frontCenterXZ": [
+        810.6598422712856,
+        333.0662507808297
+      ],
+      "tangentXZ": [
+        0.019152512008840415,
+        0.9998165738192938
+      ],
+      "normalXZ": [
+        -0.9998165738192938,
+        0.019152512008840415
+      ],
+      "alongRangeM": [
+        -19.7856694971962,
+        28.60686852404976
+      ],
+      "observedHeightRangeM": [
+        63.29085006713867,
+        159.11119537353514
+      ],
+      "estimatedRoofM": 162.11119537353514,
+      "trainPoints": 4063,
+      "testPoints": 514,
+      "trainCameras": 17,
+      "testCameras": 5,
+      "trainPlaneMedianM": 6.915226479369756,
+      "reservedPlaneMedianM": 7.356436841660422,
+      "limits": "Cross-supported elevated front plane; inferred down to terrain and estimated volume thickness, not surveyed building or known identity."
+    }
+  ],
+  "limits": "Only earlier frozen training cameras, every fifth independent long-baseline reference depth map reserved from fitting. Stereo uncertainty increases with distance; avoid mapped footprints by 25m. Existing published heights retained. Independently reserved depth maps are not independent image appearance validation."
+}

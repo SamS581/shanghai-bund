@@ -1,0 +1,125 @@
+{
+  "sources": [
+    {
+      "bank": "east",
+      "key": "dusk-0",
+      "sourceAndModelPixels": 25460,
+      "measurementSupported": 2397,
+      "consistentRealDepth": 0,
+      "contradictedRealDepth": 2397,
+      "extraSkyRejected": 0,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "east",
+      "key": "dusk-1",
+      "sourceAndModelPixels": 25792,
+      "measurementSupported": 1341,
+      "consistentRealDepth": 0,
+      "contradictedRealDepth": 1341,
+      "extraSkyRejected": 0,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "east",
+      "key": "dusk-2",
+      "sourceAndModelPixels": 19804,
+      "measurementSupported": 0,
+      "consistentRealDepth": 0,
+      "contradictedRealDepth": 0,
+      "extraSkyRejected": 0,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "east",
+      "key": "dusk-3",
+      "sourceAndModelPixels": 17750,
+      "measurementSupported": 228,
+      "consistentRealDepth": 123,
+      "contradictedRealDepth": 105,
+      "extraSkyRejected": 0,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "east",
+      "key": "dusk-4",
+      "sourceAndModelPixels": 20094,
+      "measurementSupported": 710,
+      "consistentRealDepth": 94,
+      "contradictedRealDepth": 616,
+      "extraSkyRejected": 0,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "west",
+      "key": "west-0",
+      "sourceAndModelPixels": 8209,
+      "measurementSupported": 5262,
+      "consistentRealDepth": 3566,
+      "contradictedRealDepth": 1696,
+      "extraSkyRejected": 84,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "west",
+      "key": "west-1",
+      "sourceAndModelPixels": 68861,
+      "measurementSupported": 67339,
+      "consistentRealDepth": 58420,
+      "contradictedRealDepth": 8919,
+      "extraSkyRejected": 382,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "west",
+      "key": "west-2",
+      "sourceAndModelPixels": 22452,
+      "measurementSupported": 20310,
+      "consistentRealDepth": 12740,
+      "contradictedRealDepth": 7570,
+      "extraSkyRejected": 436,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "west",
+      "key": "west-3",
+      "sourceAndModelPixels": 41631,
+      "measurementSupported": 39414,
+      "consistentRealDepth": 23450,
+      "contradictedRealDepth": 15964,
+      "extraSkyRejected": 613,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "west",
+      "key": "west-4",
+      "sourceAndModelPixels": 9307,
+      "measurementSupported": 8628,
+      "consistentRealDepth": 6817,
+      "contradictedRealDepth": 1811,
+      "extraSkyRejected": 308,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "west",
+      "key": "west-5",
+      "sourceAndModelPixels": 60144,
+      "measurementSupported": 53268,
+      "consistentRealDepth": 41256,
+      "contradictedRealDepth": 12012,
+      "extraSkyRejected": 1668,
+      "unknownDepthWeight": 0.65
+    },
+    {
+      "bank": "west",
+      "key": "west-6",
+      "sourceAndModelPixels": 51765,
+      "measurementSupported": 43233,
+      "consistentRealDepth": 31475,
+      "contradictedRealDepth": 11758,
+      "extraSkyRejected": 1173,
+      "unknownDepthWeight": 0.65
+    }
+  ],
+  "limits": "Real stereo depth from frozen training panoramas checked against model source-camera exact ray depth. Measurement support sparse for far city; unknown depth confidence reduced. No heldout image used."
+}
