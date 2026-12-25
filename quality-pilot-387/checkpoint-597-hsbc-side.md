@@ -1,0 +1,5 @@
+# Checkpoint 597: measured HSBC south flank (unselected candidate)
+
+The south flank was a largely generic block from oblique positions. Fit a source-only plane on native training crops, explicitly separate whole-panorama holdouts. 42 tracks, 39 inliers; median reprojection 0.734 px and plane residual 0.145 m. Reserved training view: 17 tracks, 0.729 px. The measured side plane intersects the prior front plane 1.52 m south of its authored edge. A 45.27 m candidate with independently fitted corner, real recessed window geometry, layered cornices and an observed dusk atlas is queued for actual matched render comparison. 72.86% atlas cells supported by at least two training views; unobserved regions remain transparent. Geometry outside the measured plane, window relief and unobserved day/night appearance are inferred.
+
+The prior full-scene build remains selected. No photorealism or visual improvement claim before independent actual renders. Source imagery: licensed 2025 Mapillary survey (CC BY-SA 4.0); images and derivatives retained separately with existing source attribution.
