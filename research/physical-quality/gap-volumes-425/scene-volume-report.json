@@ -1,0 +1,26 @@
+{
+  "added": [
+    {
+      "name": "solid east context inferred-gap-4",
+      "heightM": 174.755615234375,
+      "medianActualSourceSilhouette": 0.9048843187660668,
+      "min": 0.5871559633027523,
+      "inferred": true
+    },
+    {
+      "name": "solid east context inferred-gap-9",
+      "heightM": 91.680712890625,
+      "medianActualSourceSilhouette": 0.9841269841269841,
+      "min": 0.9400749063670412,
+      "inferred": true
+    },
+    {
+      "name": "solid east context inferred-gap-11",
+      "heightM": 117.6293716430664,
+      "medianActualSourceSilhouette": 1.0,
+      "min": 0.8631090487238979,
+      "inferred": true
+    }
+  ],
+  "limits": "Inferred solid volumes only where frozen actual training silhouettes and independent stereo support candidate height/range. Native source depth projection tested separately."
+}

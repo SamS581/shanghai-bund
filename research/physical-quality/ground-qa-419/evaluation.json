@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "case": "tile-08-held-0",
+      "maskPixels": 9366,
+      "baseline": {
+        "staticGroundMAE": 0.12211503435454898,
+        "wholeMAE": 0.14592584791439722
+      },
+      "candidate": {
+        "staticGroundMAE": 0.12230275269051316,
+        "wholeMAE": 0.14493233563680102
+      }
+    },
+    {
+      "case": "tile-09-held-0",
+      "maskPixels": 6648,
+      "baseline": {
+        "staticGroundMAE": 0.0755275555870162,
+        "wholeMAE": 0.1257831293686456
+      },
+      "candidate": {
+        "staticGroundMAE": 0.07656182408783811,
+        "wholeMAE": 0.1292270546818264
+      }
+    }
+  ],
+  "limits": "Native texture weights vs zero; same physical materials/geometry and actual camera. Two heldout images at capture height; not walking-eye quality test. Static reference masks fixed before render. Different samples and direct light noise may contribute."
+}

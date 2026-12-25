@@ -1,0 +1,247 @@
+{
+  "accepted": [
+    {
+      "id": 4,
+      "ring": [
+        [
+          1273.1078025490274,
+          -86.19041609388533
+        ],
+        [
+          1210.6522819944435,
+          -73.0267042535498
+        ],
+        [
+          1215.0324116002807,
+          -52.24508293372742
+        ],
+        [
+          1277.4879321548647,
+          -65.40879477406295
+        ]
+      ],
+      "heightM": 174.755615234375,
+      "fitPoints": 1865,
+      "reservedPoints": 311,
+      "sourceChecks": [
+        {
+          "key": "dusk-0",
+          "addedPixels": 410,
+          "actualBuildingMaskFraction": 0.9609756097560975
+        },
+        {
+          "key": "dusk-1",
+          "addedPixels": 390,
+          "actualBuildingMaskFraction": 0.9384615384615385
+        },
+        {
+          "key": "dusk-2",
+          "addedPixels": 389,
+          "actualBuildingMaskFraction": 0.9048843187660668
+        },
+        {
+          "key": "dusk-3",
+          "addedPixels": 218,
+          "actualBuildingMaskFraction": 0.5871559633027523
+        },
+        {
+          "key": "dusk-4",
+          "addedPixels": 419,
+          "actualBuildingMaskFraction": 0.7780429594272077
+        }
+      ],
+      "medianMaskFraction": 0.9048843187660668,
+      "minimumMaskFraction": 0.5871559633027523,
+      "totalAddedPixels": 1826,
+      "fitParams": [
+        0.6,
+        0.8,
+        -9.0
+      ],
+      "limits": "Estimated simple opaque mass, actual depth-cluster and source silhouette guided, inferred depth/side/base. No exact surveyed building identity."
+    },
+    {
+      "id": 9,
+      "ring": [
+        [
+          1280.6671611899333,
+          792.7931134596788
+        ],
+        [
+          1231.7501611119571,
+          760.6650779249403
+        ],
+        [
+          1242.816396150362,
+          743.8160234705762
+        ],
+        [
+          1291.733396228338,
+          775.9440590053147
+        ]
+      ],
+      "heightM": 91.680712890625,
+      "fitPoints": 661,
+      "reservedPoints": 16,
+      "sourceChecks": [
+        {
+          "key": "dusk-0",
+          "addedPixels": 189,
+          "actualBuildingMaskFraction": 0.9841269841269841
+        },
+        {
+          "key": "dusk-1",
+          "addedPixels": 210,
+          "actualBuildingMaskFraction": 0.9761904761904762
+        },
+        {
+          "key": "dusk-2",
+          "addedPixels": 250,
+          "actualBuildingMaskFraction": 0.988
+        },
+        {
+          "key": "dusk-3",
+          "addedPixels": 267,
+          "actualBuildingMaskFraction": 0.9400749063670412
+        },
+        {
+          "key": "dusk-4",
+          "addedPixels": 339,
+          "actualBuildingMaskFraction": 1.0
+        }
+      ],
+      "medianMaskFraction": 0.9841269841269841,
+      "minimumMaskFraction": 0.9400749063670412,
+      "totalAddedPixels": 1255,
+      "fitParams": [
+        0.6,
+        0.8,
+        0.0
+      ],
+      "limits": "Estimated simple opaque mass, actual depth-cluster and source silhouette guided, inferred depth/side/base. No exact surveyed building identity."
+    },
+    {
+      "id": 11,
+      "ring": [
+        [
+          1634.4935027140905,
+          1227.733736030284
+        ],
+        [
+          1583.0414578242862,
+          1192.1935881963034
+        ],
+        [
+          1605.0265799501842,
+          1160.3653725171328
+        ],
+        [
+          1656.4786248399885,
+          1195.9055203511134
+        ]
+      ],
+      "heightM": 117.6293716430664,
+      "fitPoints": 452,
+      "reservedPoints": 9,
+      "sourceChecks": [
+        {
+          "key": "dusk-0",
+          "addedPixels": 17,
+          "actualBuildingMaskFraction": 1.0
+        },
+        {
+          "key": "dusk-1",
+          "addedPixels": 430,
+          "actualBuildingMaskFraction": 1.0
+        },
+        {
+          "key": "dusk-2",
+          "addedPixels": 375,
+          "actualBuildingMaskFraction": 0.9253333333333333
+        },
+        {
+          "key": "dusk-3",
+          "addedPixels": 389,
+          "actualBuildingMaskFraction": 1.0
+        },
+        {
+          "key": "dusk-4",
+          "addedPixels": 431,
+          "actualBuildingMaskFraction": 0.8631090487238979
+        }
+      ],
+      "medianMaskFraction": 1.0,
+      "minimumMaskFraction": 0.8631090487238979,
+      "totalAddedPixels": 1642,
+      "fitParams": [
+        0.6,
+        1.0,
+        -9.0
+      ],
+      "limits": "Estimated simple opaque mass, actual depth-cluster and source silhouette guided, inferred depth/side/base. No exact surveyed building identity."
+    }
+  ],
+  "rejected": [
+    {
+      "id": 10,
+      "ring": [
+        [
+          1769.74892028262,
+          1158.9312089953944
+        ],
+        [
+          1725.036391706311,
+          1127.9977316299098
+        ],
+        [
+          1733.5574515652293,
+          1115.6810390078433
+        ],
+        [
+          1778.2699801415383,
+          1146.614516373328
+        ]
+      ],
+      "heightM": 105.4582113647461,
+      "fitPoints": 92,
+      "reservedPoints": 12,
+      "sourceChecks": [
+        {
+          "key": "dusk-0",
+          "addedPixels": 83,
+          "actualBuildingMaskFraction": 1.0
+        },
+        {
+          "key": "dusk-1",
+          "addedPixels": 128,
+          "actualBuildingMaskFraction": 1.0
+        },
+        {
+          "key": "dusk-2",
+          "addedPixels": 132,
+          "actualBuildingMaskFraction": 0.7575757575757576
+        },
+        {
+          "key": "dusk-3",
+          "addedPixels": 156,
+          "actualBuildingMaskFraction": 0.6923076923076923
+        },
+        {
+          "key": "dusk-4",
+          "addedPixels": 174,
+          "actualBuildingMaskFraction": 0.4482758620689655
+        }
+      ],
+      "medianMaskFraction": 0.7575757575757576,
+      "minimumMaskFraction": 0.4482758620689655,
+      "totalAddedPixels": 673,
+      "fitParams": [
+        0.8,
+        1.08,
+        9.0
+      ],
+      "limits": "Estimated simple opaque mass, actual depth-cluster and source silhouette guided, inferred depth/side/base. No exact surveyed building identity."
+    }
+  ],
+  "limits": "Training source silhouette validation only, no true independent rendered view proof. Opaque volume from measured depth-supported residuals, not a precise building model."
+}

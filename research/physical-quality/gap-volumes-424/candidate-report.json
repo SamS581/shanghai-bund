@@ -1,0 +1,130 @@
+{
+  "residualPoints": 4552,
+  "candidates": [
+    {
+      "id": 4,
+      "fitPoints": 1865,
+      "reservedPoints": 311,
+      "centerXZ": [
+        1215.2510986328125,
+        -68.96517944335938
+      ],
+      "tangentXZ": [
+        -0.9785018106405518,
+        0.20623822772018222
+      ],
+      "normalXZ": [
+        0.20623822772018222,
+        0.9785018106405518
+      ],
+      "alongRangeM": [
+        -72.44129200101847,
+        33.93820891119575
+      ],
+      "normalRangeM": [
+        -4.922661173840198,
+        16.315543082744888
+      ],
+      "heightM": 218.44451904296875,
+      "observedHeightRangeM": [
+        140.46415100097656,
+        224.73006591796874
+      ],
+      "limits": "Bounded inferred volume around multi-source actual measured front patch, not exact footprint or unseen side."
+    },
+    {
+      "id": 9,
+      "fitPoints": 661,
+      "reservedPoints": 16,
+      "centerXZ": [
+        1242.9920654296875,
+        765.058837890625
+      ],
+      "tangentXZ": [
+        -0.8358420757100858,
+        -0.5489699668220978
+      ],
+      "normalXZ": [
+        0.5489699668220978,
+        -0.8358420757100858
+      ],
+      "alongRangeM": [
+        -66.2237857432154,
+        31.316570063868948
+      ],
+      "normalRangeM": [
+        -2.498978390431961,
+        17.659200940334756
+      ],
+      "heightM": 114.60089111328125,
+      "observedHeightRangeM": [
+        64.16236877441406,
+        112.26817321777344
+      ],
+      "limits": "Bounded inferred volume around multi-source actual measured front patch, not exact footprint or unseen side."
+    },
+    {
+      "id": 10,
+      "fitPoints": 92,
+      "reservedPoints": 12,
+      "centerXZ": [
+        1763.7236328125,
+        1151.520751953125
+      ],
+      "tangentXZ": [
+        -0.8223759240894729,
+        -0.5689444959554361
+      ],
+      "normalXZ": [
+        0.5689444959554361,
+        -0.8223759240894729
+      ],
+      "alongRangeM": [
+        -24.967432434629842,
+        42.99499093308734
+      ],
+      "normalRangeM": [
+        -2.6661273153876106,
+        12.3108342678489
+      ],
+      "heightM": 97.64649200439453,
+      "observedHeightRangeM": [
+        77.03058090209962,
+        114.66682891845703
+      ],
+      "limits": "Bounded inferred volume around multi-source actual measured front patch, not exact footprint or unseen side."
+    },
+    {
+      "id": 11,
+      "fitPoints": 452,
+      "reservedPoints": 9,
+      "centerXZ": [
+        1599.071044921875,
+        1192.828125
+      ],
+      "tangentXZ": [
+        -0.8227941837597536,
+        -0.5683394506552584
+      ],
+      "normalXZ": [
+        0.5683394506552584,
+        -0.8227941837597536
+      ],
+      "alongRangeM": [
+        -60.82806516833054,
+        43.39412045508257
+      ],
+      "normalRangeM": [
+        -8.588153533811012,
+        30.09492943808315
+      ],
+      "heightM": 117.6293716430664,
+      "observedHeightRangeM": [
+        52.659824752807616,
+        119.07377433776855
+      ],
+      "limits": "Bounded inferred volume around multi-source actual measured front patch, not exact footprint or unseen side."
+    }
+  ],
+  "limits": "Five calibrated frozen training source masks, no existing modeled silhouette overlap at measured samples. Geometry fitting reserves every fifth depth map, no whole-image holdout used."
+}

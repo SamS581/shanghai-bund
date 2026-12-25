@@ -1,0 +1,60 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA4.0",
+  "fitReferenceMaps": 19,
+  "reservedReferenceMaps": 5,
+  "minimumSourceVotes": 3,
+  "sourceSilhouetteMarginPixels": 7,
+  "initialTriangles": 129143,
+  "candidateTriangles": 995,
+  "sources": [
+    {
+      "sourceId": "2711812675937169",
+      "vertices": 327,
+      "triangles": 449,
+      "before": 9406,
+      "silhouetteAndColorGate": 475,
+      "componentGate": 449
+    },
+    {
+      "sourceId": "1173939752127758",
+      "vertices": 70,
+      "triangles": 84,
+      "before": 9459,
+      "silhouetteAndColorGate": 163,
+      "componentGate": 84
+    },
+    {
+      "sourceId": "1549710283877306",
+      "vertices": 163,
+      "triangles": 191,
+      "before": 9861,
+      "silhouetteAndColorGate": 257,
+      "componentGate": 191
+    },
+    {
+      "sourceId": "2435472960555549",
+      "vertices": 60,
+      "triangles": 67,
+      "before": 9549,
+      "silhouetteAndColorGate": 131,
+      "componentGate": 67
+    },
+    {
+      "sourceId": "1680040887101022",
+      "vertices": 73,
+      "triangles": 89,
+      "before": 4385,
+      "silhouetteAndColorGate": 89,
+      "componentGate": 89
+    },
+    {
+      "sourceId": "1665497524834223",
+      "vertices": 90,
+      "triangles": 115,
+      "before": 6498,
+      "silhouetteAndColorGate": 117,
+      "componentGate": 115
+    }
+  ],
+  "limits": "Source alpha and modeled silhouette, at least three source votes, exclude whenever any valid source projects inside existing modeled silhouette. Components >25 triangles, height and horizontal span >=5m. Still actual depth front surfaces, independent render selection required."
+}
