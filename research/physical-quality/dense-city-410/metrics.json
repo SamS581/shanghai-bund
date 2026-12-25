@@ -1,0 +1,164 @@
+{
+  "source": "andreymaznyak / Mapillary CC BY-SA 4.0; 144 training poses, complete holdouts excluded",
+  "referenceViews": [
+    {
+      "id": "2711812675937169",
+      "crossSupportedPixels": 19676,
+      "twoReferencePixels": 15949,
+      "candidatePixels": 28936
+    },
+    {
+      "id": "1173939752127758",
+      "crossSupportedPixels": 18425,
+      "twoReferencePixels": 15726,
+      "candidatePixels": 25909
+    },
+    {
+      "id": "1123358220742060",
+      "crossSupportedPixels": 10377,
+      "twoReferencePixels": 7492,
+      "candidatePixels": 15924
+    },
+    {
+      "id": "992829860212910",
+      "crossSupportedPixels": 8261,
+      "twoReferencePixels": 5397,
+      "candidatePixels": 16185
+    },
+    {
+      "id": "1549710283877306",
+      "crossSupportedPixels": 18014,
+      "twoReferencePixels": 15230,
+      "candidatePixels": 23016
+    },
+    {
+      "id": "2435472960555549",
+      "crossSupportedPixels": 20843,
+      "twoReferencePixels": 17202,
+      "candidatePixels": 29015
+    },
+    {
+      "id": "1786186195808804",
+      "crossSupportedPixels": 10561,
+      "twoReferencePixels": 6098,
+      "candidatePixels": 17870
+    },
+    {
+      "id": "29244832708542812",
+      "crossSupportedPixels": 9277,
+      "twoReferencePixels": 3836,
+      "candidatePixels": 26428
+    },
+    {
+      "id": "1680040887101022",
+      "crossSupportedPixels": 16480,
+      "twoReferencePixels": 11567,
+      "candidatePixels": 24095
+    },
+    {
+      "id": "1734382111589451",
+      "crossSupportedPixels": 14164,
+      "twoReferencePixels": 10120,
+      "candidatePixels": 22529
+    },
+    {
+      "id": "2618393215330106",
+      "crossSupportedPixels": 17083,
+      "twoReferencePixels": 11601,
+      "candidatePixels": 27473
+    },
+    {
+      "id": "1665497524834223",
+      "crossSupportedPixels": 22057,
+      "twoReferencePixels": 16296,
+      "candidatePixels": 32461
+    },
+    {
+      "id": "1453794156416039",
+      "crossSupportedPixels": 15161,
+      "twoReferencePixels": 11621,
+      "candidatePixels": 21058
+    },
+    {
+      "id": "1665430238660150",
+      "crossSupportedPixels": 14650,
+      "twoReferencePixels": 11935,
+      "candidatePixels": 21999
+    },
+    {
+      "id": "1923943142310508",
+      "crossSupportedPixels": 25794,
+      "twoReferencePixels": 21303,
+      "candidatePixels": 33817
+    },
+    {
+      "id": "1150666751089515",
+      "crossSupportedPixels": 19280,
+      "twoReferencePixels": 16505,
+      "candidatePixels": 25003
+    },
+    {
+      "id": "3338907653165090",
+      "crossSupportedPixels": 17594,
+      "twoReferencePixels": 15940,
+      "candidatePixels": 21014
+    },
+    {
+      "id": "2176669849644964",
+      "crossSupportedPixels": 18271,
+      "twoReferencePixels": 17120,
+      "candidatePixels": 21022
+    },
+    {
+      "id": "1472970005045349",
+      "crossSupportedPixels": 19045,
+      "twoReferencePixels": 16314,
+      "candidatePixels": 25250
+    },
+    {
+      "id": "2317538629920218",
+      "crossSupportedPixels": 26330,
+      "twoReferencePixels": 22162,
+      "candidatePixels": 36846
+    },
+    {
+      "id": "1481212556789424",
+      "crossSupportedPixels": 16780,
+      "twoReferencePixels": 15342,
+      "candidatePixels": 19477
+    },
+    {
+      "id": "2173829040165624",
+      "crossSupportedPixels": 24107,
+      "twoReferencePixels": 20302,
+      "candidatePixels": 37609
+    },
+    {
+      "id": "2622902454852002",
+      "crossSupportedPixels": 21496,
+      "twoReferencePixels": 19254,
+      "candidatePixels": 26299
+    },
+    {
+      "id": "1563523262274270",
+      "crossSupportedPixels": 21658,
+      "twoReferencePixels": 17939,
+      "candidatePixels": 29632
+    }
+  ],
+  "resolution": [
+    768,
+    384
+  ],
+  "depthRangeM": [
+    260,
+    2900
+  ],
+  "longBaselineRangeM": [
+    38,
+    155
+  ],
+  "crossSupportedSamples": 425384,
+  "multiReferenceSamples": 342251,
+  "limits": "Measured static skyline stereo on same training capture, not survey; fuzzy distant reflections and sky excluded by semantic class and consistency."
+}

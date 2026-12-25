@@ -1,0 +1,10 @@
+{
+  "totalStereoSamples": 819,
+  "trainStereoSamples": 588,
+  "reservedStereoSamples": 231,
+  "outsideMapStereoSamples": 34,
+  "referenceMaps": 50,
+  "estimatedHeightCorrections": [],
+  "acceptedUnmappedFrontPlanes": [],
+  "limits": "Only earlier frozen training cameras, every fifth depth map reserved from fitting. Stereo uncertainty increases with distance; avoid mapped footprints by 25m. Existing published heights retained. Independently reserved depth maps are not independent image appearance validation."
+}
