@@ -1,0 +1,245 @@
+{
+  "sources": {
+    "north-train clock-east": {
+      "sourceNativeQuadAreaPx": 44449.36181662977,
+      "supportedTexels": 145718,
+      "sourceCorners1500": [
+        [
+          704,
+          258
+        ],
+        [
+          667,
+          277
+        ],
+        [
+          661,
+          377
+        ],
+        [
+          701,
+          356
+        ]
+      ]
+    },
+    "north-train clock-north": {
+      "sourceNativeQuadAreaPx": 119391.61079868674,
+      "supportedTexels": 139730,
+      "sourceCorners1500": [
+        [
+          806,
+          272
+        ],
+        [
+          704,
+          258
+        ],
+        [
+          701,
+          356
+        ],
+        [
+          807,
+          366
+        ]
+      ]
+    },
+    "south-train clock-east": {
+      "sourceNativeQuadAreaPx": 19010.337490980513,
+      "supportedTexels": 143137,
+      "sourceCorners1500": [
+        [
+          484,
+          220
+        ],
+        [
+          426,
+          177
+        ],
+        [
+          423,
+          274
+        ],
+        [
+          484,
+          313
+        ]
+      ]
+    },
+    "south-train clock-south": {
+      "sourceNativeQuadAreaPx": 32840.58029950783,
+      "supportedTexels": 139517,
+      "sourceCorners1500": [
+        [
+          426,
+          177
+        ],
+        [
+          327,
+          191
+        ],
+        [
+          320,
+          291
+        ],
+        [
+          423,
+          274
+        ]
+      ]
+    },
+    "north-train shaft-east": {
+      "sourceNativeQuadAreaPx": 45052.564861133695,
+      "supportedTexels": 227131,
+      "sourceCorners1500": [
+        [
+          694,
+          395
+        ],
+        [
+          642,
+          418
+        ],
+        [
+          640,
+          484
+        ],
+        [
+          694,
+          472
+        ]
+      ]
+    },
+    "north-train shaft-north": {
+      "sourceNativeQuadAreaPx": 120102.26457543671,
+      "supportedTexels": 279905,
+      "sourceCorners1500": [
+        [
+          823,
+          414
+        ],
+        [
+          694,
+          395
+        ],
+        [
+          694,
+          472
+        ],
+        [
+          825,
+          492
+        ]
+      ]
+    },
+    "south-train shaft-east": {
+      "sourceNativeQuadAreaPx": 20402.68079425767,
+      "supportedTexels": 227131,
+      "sourceCorners1500": [
+        [
+          501,
+          337
+        ],
+        [
+          426,
+          304
+        ],
+        [
+          423,
+          380
+        ],
+        [
+          499,
+          421
+        ]
+      ]
+    },
+    "south-train shaft-south": {
+      "sourceNativeQuadAreaPx": 29393.836275352165,
+      "supportedTexels": 209544,
+      "sourceCorners1500": [
+        [
+          426,
+          304
+        ],
+        [
+          301,
+          324
+        ],
+        [
+          300,
+          391
+        ],
+        [
+          423,
+          380
+        ]
+      ]
+    }
+  },
+  "faces": {
+    "clock-east": {
+      "sources": [
+        "north-train",
+        "south-train"
+      ],
+      "supportedTexels": 146294,
+      "coverage": 0.3571630859375,
+      "modernReference": true
+    },
+    "clock-north": {
+      "sources": [
+        "north-train"
+      ],
+      "supportedTexels": 139730,
+      "coverage": 0.3411376953125,
+      "modernReference": false
+    },
+    "clock-south": {
+      "sources": [
+        "south-train"
+      ],
+      "supportedTexels": 139517,
+      "coverage": 0.34061767578125,
+      "modernReference": true
+    },
+    "shaft-east": {
+      "sources": [
+        "north-train",
+        "south-train"
+      ],
+      "supportedTexels": 232975,
+      "coverage": 0.56878662109375,
+      "modernReference": true
+    },
+    "shaft-north": {
+      "sources": [
+        "north-train"
+      ],
+      "supportedTexels": 282996,
+      "coverage": 0.690908203125,
+      "modernReference": false
+    },
+    "shaft-south": {
+      "sources": [
+        "south-train"
+      ],
+      "supportedTexels": 211452,
+      "coverage": 0.516240234375,
+      "modernReference": true
+    }
+  },
+  "modernColorGain": {
+    "north-train": [
+      0.5189504623413086,
+      0.31713229417800903,
+      0.25999999046325684
+    ],
+    "south-train": [
+      0.4999029338359833,
+      0.2780280113220215,
+      0.25999999046325684
+    ]
+  },
+  "limits": "Manual visible quad alignment on measured physical face UVs. Historical close detail and modern low-frequency colors, not exact 2025 north lighting. Dial and uncertain lower shaft occlusion masked. No whole-photo reserve colors."
+}

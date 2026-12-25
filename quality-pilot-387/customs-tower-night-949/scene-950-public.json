@@ -1,0 +1,205 @@
+{
+  "materials": [
+    {
+      "material": "617 clock east physical source",
+      "face": "clock-east"
+    },
+    {
+      "material": "617 clock north physical source",
+      "face": "clock-north"
+    },
+    {
+      "material": "617 clock south physical source",
+      "face": "clock-south"
+    },
+    {
+      "material": "617 shaft east physical source",
+      "face": "shaft-east"
+    },
+    {
+      "material": "617 shaft north physical source",
+      "face": "shaft-north"
+    },
+    {
+      "material": "617 shaft south physical source",
+      "face": "shaft-south"
+    },
+    {
+      "material": "660 inferred lantern warm wash 13 0",
+      "face": "lantern"
+    },
+    {
+      "material": "660 inferred lantern warm wash 17 0",
+      "face": "lantern"
+    },
+    {
+      "material": "660 inferred lantern warm wash 3 0",
+      "face": "lantern"
+    }
+  ],
+  "localizedSpotlights": [
+    {
+      "object": "950 0 east sill uplight 0",
+      "worldM": [
+        -54.353498458482555,
+        41.9673267821987,
+        110.47292934793228
+      ],
+      "inferredW": 75.0
+    },
+    {
+      "object": "950 0 east sill uplight 1",
+      "worldM": [
+        -53.831727784217435,
+        41.9673267821987,
+        113.66665691190512
+      ],
+      "inferredW": 75.0
+    },
+    {
+      "object": "950 0 east sill uplight 2",
+      "worldM": [
+        -53.309957109952315,
+        41.9673267821987,
+        116.86038447587796
+      ],
+      "inferredW": 75.0
+    },
+    {
+      "object": "950 0 north sill uplight 0",
+      "worldM": [
+        -62.5122011505723,
+        41.9673267821987,
+        109.29241140544076
+      ],
+      "inferredW": 75.0
+    },
+    {
+      "object": "950 0 north sill uplight 1",
+      "worldM": [
+        -59.73465951947604,
+        41.9673267821987,
+        108.83863451288272
+      ],
+      "inferredW": 75.0
+    },
+    {
+      "object": "950 0 north sill uplight 2",
+      "worldM": [
+        -56.95711788837978,
+        41.9673267821987,
+        108.38485762032468
+      ],
+      "inferredW": 75.0
+    },
+    {
+      "object": "950 0 south sill uplight 0",
+      "worldM": [
+        -55.1136693226457,
+        41.9673267821987,
+        119.66849770884298
+      ],
+      "inferredW": 75.0
+    },
+    {
+      "object": "950 0 south sill uplight 1",
+      "worldM": [
+        -57.89121095374196,
+        41.9673267821987,
+        120.12227460140102
+      ],
+      "inferredW": 75.0
+    },
+    {
+      "object": "950 0 south sill uplight 2",
+      "worldM": [
+        -60.668752584838224,
+        41.9673267821987,
+        120.57605149395906
+      ],
+      "inferredW": 75.0
+    },
+    {
+      "object": "950 1 east sill uplight 0",
+      "worldM": [
+        -55.298909285434675,
+        49.9437168860911,
+        111.686975541589
+      ],
+      "inferredW": 95.0
+    },
+    {
+      "object": "950 1 east sill uplight 1",
+      "worldM": [
+        -54.92330690276495,
+        49.9437168860911,
+        113.9860156022741
+      ],
+      "inferredW": 95.0
+    },
+    {
+      "object": "950 1 east sill uplight 2",
+      "worldM": [
+        -54.54770452009522,
+        49.9437168860911,
+        116.28505566295918
+      ],
+      "inferredW": 95.0
+    },
+    {
+      "object": "950 1 north sill uplight 0",
+      "worldM": [
+        -62.02439927902473,
+        49.9437168860911,
+        110.81178469739353
+      ],
+      "inferredW": 95.0
+    },
+    {
+      "object": "950 1 north sill uplight 1",
+      "worldM": [
+        -59.7676194468024,
+        49.9437168860911,
+        110.44308651912381
+      ],
+      "inferredW": 95.0
+    },
+    {
+      "object": "950 1 north sill uplight 2",
+      "worldM": [
+        -57.51083961458007,
+        49.9437168860911,
+        110.07438834085409
+      ],
+      "inferredW": 95.0
+    },
+    {
+      "object": "950 1 south sill uplight 0",
+      "worldM": [
+        -56.13141737137105,
+        49.9437168860911,
+        118.5177506411573
+      ],
+      "inferredW": 95.0
+    },
+    {
+      "object": "950 1 south sill uplight 1",
+      "worldM": [
+        -58.38819720359338,
+        49.9437168860911,
+        118.88644881942703
+      ],
+      "inferredW": 95.0
+    },
+    {
+      "object": "950 1 south sill uplight 2",
+      "worldM": [
+        -60.64497703581571,
+        49.9437168860911,
+        119.25514699769676
+      ],
+      "inferredW": 95.0
+    }
+  ],
+  "limits": "High-resolution archive training detail with modern color prior; physical spot positions based approximate ledge geometry, inferred powers. No exact photometric measurement, no change to day/dusk. Actual comparisons required."
+}
