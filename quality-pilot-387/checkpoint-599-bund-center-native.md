@@ -1,0 +1,3 @@
+# Checkpoint 599: architectural skyline candidate validated
+
+Two frozen independent whole-panorama captures (194 m and 265 m) compare the previously validated solid crown/body to the native textured body and corrected stepped adjacent glass block. Fixed source tower-region RGB MAE improves by 30.87% and 17.86%; adjacent roof/body regions improve by 66.36% and 70.29%. Actual render shows a major improvement in geometry, texture alignment and relative skyline height. Select 873 + 885 + 887 into the physical WIP; this is not a claim of final visual realism. The white and red foreground buildings, far context on the other side, vegetation and lower plaza still need work. Day/night source-specific geometry/material evaluation remains separate.

@@ -1,0 +1,31 @@
+{
+  "rows": [
+    {
+      "station": 194,
+      "tower": {
+        "baseMAE": 0.16134700179100037,
+        "newMAE": 0.11154116690158844,
+        "reductionPct": 30.8687686920166
+      },
+      "neighbor": {
+        "baseMAE": 0.23695088922977448,
+        "newMAE": 0.07971608638763428,
+        "reductionPct": 66.35755157470703
+      }
+    },
+    {
+      "station": 265,
+      "tower": {
+        "baseMAE": 0.1563880890607834,
+        "newMAE": 0.12845037877559662,
+        "reductionPct": 17.86434555053711
+      },
+      "neighbor": {
+        "baseMAE": 0.20791764557361603,
+        "newMAE": 0.06178097054362297,
+        "reductionPct": 70.28584289550781
+      }
+    }
+  ],
+  "limits": "Actual matched whole-photo heldouts and fixed source rectangles, not exact hidden geometry or general photorealism."
+}
