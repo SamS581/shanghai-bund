@@ -1,0 +1,2 @@
+# Checkpoint 585
+Actual 768px CPU-integrated south-west daylight walk visual comparison completed. Six physically instantiated paired column shafts and recessed wall now visible, after moving competing generic shell 10 forward vertices behind authored façade. The high-resolution façade replaces stretched masonry and generic windows. Clear architectural improvement, but roof edge, dome and adjacent city remain imperfect, foreground still stylized. Same walking camera and physical scene; no matched source photo at this eye height. Independent oblique holdout still rendering.
