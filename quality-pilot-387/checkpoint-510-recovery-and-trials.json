@@ -1,0 +1,43 @@
+{
+  "lightCount": 42,
+  "shadeCount": 42,
+  "insideShadeBounds": 0,
+  "medianOffsetM": [
+    -0.0950002670288086,
+    0.0,
+    -0.3550000488758087
+  ],
+  "verifiedRecovery": {
+    "frozenTrainingPhotos": 144,
+    "wholePhotoHoldouts": 28,
+    "preparedSourceFiles": 576,
+    "reconstructedPhysicalScene": true
+  },
+  "lightingTrial": "42 same-position external lamps, compare point distribution vs 70% downward disk/30% point; equal energy; photometry inferred, not selected.",
+  "actualNightBaseline": {
+    "stationZ": 229.18,
+    "heading": "east",
+    "lateralOffsetM": 0,
+    "variant": "baseline",
+    "actualRender": true,
+    "seconds": 114.69011688232422,
+    "lampCount": 42,
+    "perLampEnergyW": 160.0,
+    "samples": 32,
+    "resolution": [
+      640,
+      640
+    ],
+    "limits": "Photometry inferred; equal model energy, no independent night foreground reference or quality claim."
+  },
+  "actualDisplayValidation": {
+    "fixedStandardExposure": 0,
+    "gamma": 1,
+    "rawDisplayMAE": 0.0017664132174104452,
+    "sameShape": true
+  },
+  "candidatePierQuads": 238,
+  "candidatePierAreaM2": 164.8865102827549,
+  "pierTextureTrial": "Train-only native projection with semantic and corroborated stereo gating; no selection yet.",
+  "limits": "No new physical realism improvement claimed before comparative tests. Night baseline denoised from actual auxiliary render passes; not synthesized."
+}
