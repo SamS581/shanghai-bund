@@ -1,0 +1,45 @@
+{
+  "actualModeCompatibilityRenders": [
+    {
+      "case": "01-100-north-day",
+      "mode": "day",
+      "lateralM": 0.0,
+      "seconds": 71.82387924194336,
+      "actualRender": true,
+      "resolution": [
+        640,
+        640
+      ]
+    },
+    {
+      "case": "02-229.18-east-night",
+      "mode": "night",
+      "lateralM": 0.0,
+      "seconds": 78.8231291770935,
+      "actualRender": true,
+      "resolution": [
+        640,
+        640
+      ]
+    },
+    {
+      "actualRender": true,
+      "stationZ": -160.0,
+      "heading": "east",
+      "lightingMode": "dusk",
+      "lateralOffsetM": 0.0,
+      "eyeHeightM": 1.65,
+      "resolution": [
+        768,
+        768
+      ],
+      "samples": 24,
+      "variant": "route-smooth-virtual-water",
+      "seconds": 73.99851536750793,
+      "limits": "Offline physical scene quality pilot; preliminary walk envelope, not realtime/collision certified. Dusk local appearance only."
+    }
+  ],
+  "selectedPhysicalScene": "535 diverse physical scene",
+  "selectedDuskFarAppearance": "route-smooth-virtual-water",
+  "limits": "Actual offline render compatibility of day/dusk/night only. Dusk has the new local city/water appearance. Day/night use prior fixed physical geometry, sparse mode-specific colors. Near geometry, crowds, foliage, lighting, silhouette gaps and overall realism visibly incomplete; interactive delivery not verified."
+}
