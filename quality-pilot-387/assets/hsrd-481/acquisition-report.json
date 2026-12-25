@@ -1,0 +1,130 @@
+{
+  "source": "HSRD-100: 100 High-Quality 3D Human Scans Dataset, Digital Reality Lab, 2025",
+  "sourcePage": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+  "license": "CC BY 4.0",
+  "licenseLink": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "3D scans by Digital Reality Lab (www.digitalrealitylab.com), adapted from HSRD-100.",
+  "assets": [
+    {
+      "poseId": "HSR0015-Body-015",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0015/HSR0015-Body-015/scans/HSR0015-Body-015-Scan-LOD2.zip",
+      "zipSHA256": "12d5fc71c99ee5e1631c80ee8ef97f22b75848a9c06205ffc80a2d795bd4eefe",
+      "zipBytes": 19345888,
+      "heightM": 1.63,
+      "meshFiles": [
+        "HSR0015-Body-015/HSR0015-Body-015_LOD2.obj",
+        "HSR0015-Body-015/HSR0015-Body-015-Square.jpg",
+        "HSR0015-Body-015/HSR0015-Body-015_LOD2_u0_v0_diffuse.png"
+      ]
+    },
+    {
+      "poseId": "HSR0023-Body-054",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0023/HSR0023-Body-054/scans/HSR0023-Body-054-Scan-LOD2.zip",
+      "zipSHA256": "bb3df75c42afb60a8e9db57cc96acb882df7b726b68af0df69d45cad4f489fa3",
+      "zipBytes": 19205843,
+      "heightM": 1.67,
+      "meshFiles": [
+        "HSR0023-Body-054/HSR0023-Body-054_LOD2_u0_v0_diffuse.png",
+        "HSR0023-Body-054/HSR0023-Body-054_LOD2.obj",
+        "HSR0023-Body-054/HSR0023-Body-054-Square.jpg"
+      ]
+    },
+    {
+      "poseId": "HSR0027-Body-006",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0027/HSR0027-Body-006/scans/HSR0027-Body-006-Scan-LOD2.zip",
+      "zipSHA256": "f92c27228b3c03b3e56d0f7d153e4a89fb79e956b72e40723159ccfebbb82ebb",
+      "zipBytes": 22918198,
+      "heightM": 1.64,
+      "meshFiles": [
+        "HSR0027-Body-006/HSR0027-Body-006_LOD2_u0_v0_diffuse.png",
+        "HSR0027-Body-006/HSR0027-Body-006-Square.jpg",
+        "HSR0027-Body-006/HSR0027-Body-006_LOD2.obj"
+      ]
+    },
+    {
+      "poseId": "HSR0028-Body-052",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0028/HSR0028-Body-052/scans/HSR0028-Body-052-Scan-LOD2.zip",
+      "zipSHA256": "1834ffd9a248c3ffda62296b7397e214296b29a188d390d9a958ff30ff69509b",
+      "zipBytes": 24326981,
+      "heightM": 1.63,
+      "meshFiles": [
+        "HSR0028-Body-052/HSR0028-Body-052_LOD2_u0_v0_diffuse.png",
+        "HSR0028-Body-052/HSR0028-Body-052-Square.jpg",
+        "HSR0028-Body-052/HSR0028-Body-052_LOD2.obj"
+      ]
+    },
+    {
+      "poseId": "HSR0040-Body-012",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0040/HSR0040-Body-012/scans/HSR0040-Body-012-Scan-LOD2.zip",
+      "zipSHA256": "352f8cb88b903a988085697e498ca97b08d88cb89353e05fa28994febd608395",
+      "zipBytes": 21398685,
+      "heightM": 1.8,
+      "meshFiles": [
+        "HSR0040-Body-012/HSR0040-Body-012_LOD2_u0_v0_diffuse.png",
+        "HSR0040-Body-012/HSR0040-Body-012-Square.jpg",
+        "HSR0040-Body-012/HSR0040-Body-012_LOD2.obj"
+      ]
+    },
+    {
+      "poseId": "HSR0042-Body-018",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0042/HSR0042-Body-018/scans/HSR0042-Body-018-Scan-LOD2.zip",
+      "zipSHA256": "5db47dc8dbaf9beb861f1271da64eff7d5d808625006e68e260980dc77395605",
+      "zipBytes": 17070865,
+      "heightM": 1.79,
+      "meshFiles": [
+        "HSR0042-Body-018/HSR0042-Body-018_LOD2.obj",
+        "HSR0042-Body-018/HSR0042-Body-018-Square.jpg",
+        "HSR0042-Body-018/HSR0042-Body-018_LOD2_u0_v0_diffuse.png"
+      ]
+    },
+    {
+      "poseId": "HSR0081-Body-004",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0081/HSR0081-Body-004/scans/HSR0081-Body-004-Scan-LOD2.zip",
+      "zipSHA256": "71afed0be980a1c9343f7ea034256f824a5a1efe6998539e98ae7922c9dca67e",
+      "zipBytes": 22389281,
+      "heightM": 1.75,
+      "meshFiles": [
+        "HSR0081-Body-004/HSR0081-Body-004_LOD2_u0_v0_diffuse.png",
+        "HSR0081-Body-004/HSR0081-Body-004-Square.jpg",
+        "HSR0081-Body-004/HSR0081-Body-004_LOD2.obj"
+      ]
+    },
+    {
+      "poseId": "HSR0102-Body-019",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0102/HSR0102-Body-019/scans/HSR0102-Body-019-Scan-LOD2.zip",
+      "zipSHA256": "10a4a07d5e29616ca7713fb871d48770bb3a02b6c484da5de32e6cefdb26c63b",
+      "zipBytes": 21409029,
+      "heightM": 1.66,
+      "meshFiles": [
+        "HSR0102-Body-019/HSR0102-Body-019-Square.jpg",
+        "HSR0102-Body-019/HSR0102-Body-019_LOD2_u0_v0_diffuse.png",
+        "HSR0102-Body-019/HSR0102-Body-019_LOD2.obj"
+      ]
+    },
+    {
+      "poseId": "HSR0112-Body-044",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0112/HSR0112-Body-044/scans/HSR0112-Body-044-Scan-LOD2.zip",
+      "zipSHA256": "324dc694d1f44d8cdeacbca935838ce47ad8276919ad3a1f437f94d17a44a43f",
+      "zipBytes": 19497982,
+      "heightM": 1.65,
+      "meshFiles": [
+        "HSR0112-Body-044/HSR0112-Body-044_LOD2.obj",
+        "HSR0112-Body-044/HSR0112-Body-044-Square.jpg",
+        "HSR0112-Body-044/HSR0112-Body-044_LOD2_u0_v0_diffuse.png"
+      ]
+    },
+    {
+      "poseId": "HSR0161-Body-006",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0161/HSR0161-Body-006/scans/HSR0161-Body-006-Scan-LOD2.zip",
+      "zipSHA256": "7df4904516ee41ffdea3f6e0c739ebfa34fd2ca4943980dcda54951b7700622a",
+      "zipBytes": 12602697,
+      "heightM": 1.72,
+      "meshFiles": [
+        "HSR0161-Body-006/HSR0161-Body-006_LOD2.obj",
+        "HSR0161-Body-006/HSR0161-Body-006_LOD2_u0_v0_diffuse.png",
+        "HSR0161-Body-006/HSR0161-Body-006-Square.jpg"
+      ]
+    }
+  ],
+  "limits": "Real scanned models as anonymous synthetic visitor placements, not people identified in Shanghai source photos. Static poses only initially."
+}
