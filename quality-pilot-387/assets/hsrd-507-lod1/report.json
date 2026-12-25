@@ -1,0 +1,51 @@
+{
+  "source": "Digital Reality Lab HSRD-100, CC BY 4.0",
+  "credit": "3D scans by Digital Reality Lab (www.digitalrealitylab.com), adapted from HSRD-100.",
+  "assets": [
+    {
+      "poseId": "HSR0081-Body-004",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0081/HSR0081-Body-004/scans/HSR0081-Body-004-Scan-LOD1.zip",
+      "sha256": "27126fcfb053222b1600e89561de3ed9264b99795710ff617d0d659cc0180eb9",
+      "bytes": 80237612,
+      "meshFiles": [
+        "HSR0081-Body-004_LOD1_u0_v0_diffuse.png",
+        "HSR0081-Body-004-Square.jpg",
+        "HSR0081-Body-004_LOD1.obj"
+      ]
+    },
+    {
+      "poseId": "HSR0015-Body-015",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0015/HSR0015-Body-015/scans/HSR0015-Body-015-Scan-LOD1.zip",
+      "sha256": "8ea08de945bd78294e7626fd4464de69722887eab68456481b6ff780481b7210",
+      "bytes": 76892594,
+      "meshFiles": [
+        "HSR0015-Body-015_LOD1_u0_v0_diffuse.png",
+        "HSR0015-Body-015-Square.jpg",
+        "HSR0015-Body-015_LOD1.obj"
+      ]
+    },
+    {
+      "poseId": "HSR0161-Body-006",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0161/HSR0161-Body-006/scans/HSR0161-Body-006-Scan-LOD1.zip",
+      "sha256": "a19a0f66a57f7225e5882ccdfa30dfd66358c7102b385c2e68061031760b73f6",
+      "bytes": 49873115,
+      "meshFiles": [
+        "HSR0161-Body-006_LOD1_u0_v0_diffuse.png",
+        "HSR0161-Body-006-Square.jpg",
+        "HSR0161-Body-006_LOD1.obj"
+      ]
+    },
+    {
+      "poseId": "HSR0112-Body-044",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0112/HSR0112-Body-044/scans/HSR0112-Body-044-Scan-LOD1.zip",
+      "sha256": "16193210750b18c59da9e33d1bb97e6f655a69eca4742d23c64122049dbd1736",
+      "bytes": 71530822,
+      "meshFiles": [
+        "HSR0112-Body-044_LOD1.obj",
+        "HSR0112-Body-044-Square.jpg",
+        "HSR0112-Body-044_LOD1_u0_v0_diffuse.png"
+      ]
+    }
+  ],
+  "limits": "Existing anonymous simulated visitor placements. Static scan, no identity inference."
+}
