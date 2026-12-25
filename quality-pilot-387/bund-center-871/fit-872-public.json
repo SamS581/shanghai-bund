@@ -1,0 +1,125 @@
+{
+  "centerXZ": [
+    -296.1294061742328,
+    573.4202041274635
+  ],
+  "outerRadiusM": 28.44774175705001,
+  "outerTipHeightM": 195.25843886565414,
+  "highestPetalHeightM": 198.78153964351918,
+  "publishedCrownDiameterM": 57.912,
+  "publishedCrownHeightM": 11.2776,
+  "publishedSource": "https://www.hospitalitynet.org/news/4010399",
+  "officialIdentity": "https://www.bundcenter.com/en/about_bci/",
+  "trainingCameras": [
+    160,
+    175,
+    183,
+    199,
+    245
+  ],
+  "reservedTrainingCameras": [
+    220,
+    275
+  ],
+  "trainingMedianBoundaryPx": 1.4531876720224848,
+  "reservedMeanBoundaryPx": 2.4917775845230308,
+  "oldMappedCenterXZ": [
+    -289.77,
+    572.71
+  ],
+  "oldPriorReservedMeanBoundaryPx": 7.49509337991941,
+  "errors": {
+    "160": {
+      "predPx": [
+        320.3485749492425,
+        455.4740680203995,
+        353.2148553999971
+      ],
+      "referencePx": [
+        320,
+        455,
+        351
+      ],
+      "meanAbsBoundaryPx": 1.0124994565463605
+    },
+    "175": {
+      "predPx": [
+        317.3436774934272,
+        454.674012287028,
+        353.00549083399926
+      ],
+      "referencePx": [
+        316,
+        452,
+        351
+      ],
+      "meanAbsBoundaryPx": 2.007726871484825
+    },
+    "183": {
+      "predPx": [
+        315.66662795627064,
+        454.1224805412103,
+        352.895559742243
+      ],
+      "referencePx": [
+        319,
+        456,
+        353
+      ],
+      "meanAbsBoundaryPx": 1.7717772534253602
+    },
+    "199": {
+      "predPx": [
+        311.8420230791978,
+        452.0731085413495,
+        352.72530536338525
+      ],
+      "referencePx": [
+        313,
+        453,
+        355
+      ],
+      "meanAbsBoundaryPx": 1.4531876720224848
+    },
+    "220": {
+      "predPx": [
+        306.72001821328456,
+        449.2547510765695,
+        352.4398764671887
+      ],
+      "referencePx": [
+        308,
+        447,
+        355
+      ],
+      "meanAbsBoundaryPx": 2.0316187986987493
+    },
+    "245": {
+      "predPx": [
+        300.5365626280887,
+        446.27194530137,
+        352.01053763492894
+      ],
+      "referencePx": [
+        299,
+        446,
+        353
+      ],
+      "meanAbsBoundaryPx": 0.9326567648432539
+    },
+    "275": {
+      "predPx": [
+        292.2738393956511,
+        440.49057185323636,
+        351.3797796400706
+      ],
+      "referencePx": [
+        296,
+        444,
+        353
+      ],
+      "meanAbsBoundaryPx": 2.951936370347312
+    }
+  },
+  "limits": "Thresholded native dark crown extremal boundaries in predeclared source crop (no saturated bloom fit), circular outer envelope approximates individual petal silhouette. Geometry design prior and separate holdout needed. Center of old rectangular mass is not a verified roof center."
+}
