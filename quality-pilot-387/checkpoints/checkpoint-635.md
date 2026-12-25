@@ -1,0 +1,5 @@
+# Checkpoint 635 — Terrain diagnosis and paving mode isolation
+
+Actual Blender downward raycast at 29 mapped visual-only stations (87 probes) shows a key end-view defect. North footway hits generic longitudinal context 13 of 16 times, with sampled elevation from −4.35 to 8.59m. South footway hits low underlying land at −4.35m for 8 of 13 samples and generic southern mesh for the remaining five. This is not a continuous promenade surface. Proposed remedy is a purely visual continuation anchored to captured ends and mapped path, masking only proven conflicting generic mesh regions; no new navigation or claim of measured terrain.
+
+Actual central-west night paving gate isolation render 989 compared to same earlier physical camera: raw 640×640 image mean absolute difference 0.0000214 in 8-bit levels, 24 channels differ, max 5; OIDN 0.000170, only 209 channels differ max 1. Near numerical identity, not byte-identical. Day and dusk selected material remains separately validated. No final lifelike claim.

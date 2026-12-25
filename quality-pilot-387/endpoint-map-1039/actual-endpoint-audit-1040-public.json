@@ -1,0 +1,73 @@
+{
+  "north": {
+    "path": {
+      "probes": 16,
+      "objectCounts": {
+        "fixed longitudinal city north": 13,
+        "actual west land underlying existing promenade": 3
+      },
+      "elevationRangeM": [
+        -4.350002288818359,
+        8.588278770446777
+      ]
+    },
+    "railNearBank": {
+      "probes": 16,
+      "objectCounts": {
+        "fixed longitudinal city north": 13,
+        "actual west land underlying existing promenade": 3
+      },
+      "elevationRangeM": [
+        -4.350002288818359,
+        11.62882137298584
+      ]
+    },
+    "westStrip": {
+      "probes": 16,
+      "objectCounts": {
+        "fixed longitudinal city north": 12,
+        "actual west land underlying existing promenade": 4
+      },
+      "elevationRangeM": [
+        -4.350002288818359,
+        8.920066833496094
+      ]
+    }
+  },
+  "south": {
+    "path": {
+      "probes": 13,
+      "objectCounts": {
+        "actual west land underlying existing promenade": 8,
+        "fixed longitudinal city south": 5
+      },
+      "elevationRangeM": [
+        -4.350002288818359,
+        8.687000274658203
+      ]
+    },
+    "railNearBank": {
+      "probes": 13,
+      "objectCounts": {
+        "actual west land underlying existing promenade": 5,
+        "fixed longitudinal city south": 8
+      },
+      "elevationRangeM": [
+        -4.350002288818359,
+        6.208259582519531
+      ]
+    },
+    "westStrip": {
+      "probes": 13,
+      "objectCounts": {
+        "actual west land underlying existing promenade": 13
+      },
+      "elevationRangeM": [
+        -4.350002288818359,
+        -4.350000381469727
+      ]
+    }
+  },
+  "limits": "Visual-only map corridor probe; generic context meshes and low underlying land are not observed walking surfaces. Do not extend navigation. Use local captured-end elevation tapered into provisional visual pavement and mask conflicting context only in measured/map corridor after independent view tests.",
+  "actualFixtureObjectsSpanningOutsideEnvelope": 18
+}

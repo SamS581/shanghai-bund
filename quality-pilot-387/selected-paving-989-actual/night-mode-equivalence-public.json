@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "file": "central-west-night.png",
+      "shape": [
+        640,
+        640,
+        4
+      ],
+      "meanAbs8bit": 2.13623046875e-05,
+      "maxAbs8bit": 5.0,
+      "differentChannels": 24,
+      "pixelIdentical": false
+    },
+    {
+      "file": "central-west-night-oidn.png",
+      "shape": [
+        640,
+        640,
+        3
+      ],
+      "meanAbs8bit": 0.00017008463541666666,
+      "maxAbs8bit": 1.0,
+      "differentChannels": 209,
+      "pixelIdentical": false
+    }
+  ],
+  "limits": "One actual matched pose/configuration night isolation check compared to earlier 925 physical render; numerically almost identical, not exact. Does not prove all modes/poses."
+}
