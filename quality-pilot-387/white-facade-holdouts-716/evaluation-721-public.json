@@ -1,5 +1,29 @@
 [
   {
+    "case": "white-10.3",
+    "actual": true,
+    "metrics": {
+      "full": {
+        "pixels": 262144,
+        "beforeMAE": 0.15884613990783691,
+        "afterMAE": 0.15059266984462738,
+        "relativeImprovementPercent": 5.195889599834296
+      },
+      "visibleFacade": {
+        "pixels": 12427,
+        "beforeMAE": 0.20181778073310852,
+        "afterMAE": 0.10784077644348145,
+        "relativeImprovementPercent": 46.56527484756451
+      },
+      "fixedProjected": {
+        "pixels": 23844,
+        "beforeMAE": 0.2027321457862854,
+        "afterMAE": 0.1330193132162094,
+        "relativeImprovementPercent": 34.386669316648636
+      }
+    }
+  },
+  {
     "case": "white-29.97",
     "actual": true,
     "metrics": {
@@ -26,6 +50,30 @@
         "beforeMAE": 0.3138688802719116,
         "afterMAE": 0.20565789937973022,
         "relativeImprovementPercent": 34.476492476232686
+      }
+    }
+  },
+  {
+    "case": "white-49.75",
+    "actual": true,
+    "metrics": {
+      "full": {
+        "pixels": 262144,
+        "beforeMAE": 0.14842157065868378,
+        "afterMAE": 0.1440020054578781,
+        "relativeImprovementPercent": 2.977710841619561
+      },
+      "visibleFacade": {
+        "pixels": 12177,
+        "beforeMAE": 0.16691438853740692,
+        "afterMAE": 0.11904914677143097,
+        "relativeImprovementPercent": 28.676522249158253
+      },
+      "fixedProjected": {
+        "pixels": 21234,
+        "beforeMAE": 0.1792188137769699,
+        "afterMAE": 0.14175552129745483,
+        "relativeImprovementPercent": 20.90366055325895
       }
     }
   }
