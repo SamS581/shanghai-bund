@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "case": "north-stair",
+      "staticMaskPixels": 65310,
+      "baselineRGBMAE": 0.12177832619292805,
+      "candidateRGBMAE": 0.10447861030800315,
+      "relativeImprovement": 0.14205907098376214,
+      "fullFrameChange": 0.02172437959558824
+    },
+    {
+      "case": "south-stair",
+      "staticMaskPixels": 38452,
+      "baselineRGBMAE": 0.20630467728545698,
+      "candidateRGBMAE": 0.18665624368961148,
+      "relativeImprovement": 0.09523988430305252,
+      "fullFrameChange": 0.009141805810866014
+    },
+    {
+      "case": "central-terrace",
+      "staticMaskPixels": 111862,
+      "baselineRGBMAE": 0.22110863022984784,
+      "candidateRGBMAE": 0.18614900502404746,
+      "relativeImprovement": 0.1581106317264006,
+      "fullFrameChange": 0.02346605966605392
+    }
+  ],
+  "complete": true,
+  "limits": "Projected terrace volume with semantic person exclusion; crowds partly occlude stair geometry. Visual inspection, correct stair/wall geometry and translated walking-height clearance required before selection."
+}
