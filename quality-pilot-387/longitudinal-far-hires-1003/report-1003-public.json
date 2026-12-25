@@ -1,0 +1,50 @@
+{
+  "trainingOnly": true,
+  "anchorViews": 6,
+  "points": 18041,
+  "views": [
+    {
+      "heading": "north",
+      "anchorZ": -149.8653106689453,
+      "unilateral": 7587,
+      "crossSupported": 1601,
+      "crossSupportedTwice": 83
+    },
+    {
+      "heading": "north",
+      "anchorZ": -20.64226722717285,
+      "unilateral": 7513,
+      "crossSupported": 3165,
+      "crossSupportedTwice": 44
+    },
+    {
+      "heading": "north",
+      "anchorZ": 100.35210418701172,
+      "unilateral": 10679,
+      "crossSupported": 2098,
+      "crossSupportedTwice": 33
+    },
+    {
+      "heading": "south",
+      "anchorZ": 17.50063705444336,
+      "unilateral": 18075,
+      "crossSupported": 2342,
+      "crossSupportedTwice": 227
+    },
+    {
+      "heading": "south",
+      "anchorZ": 150.2308807373047,
+      "unilateral": 10003,
+      "crossSupported": 4294,
+      "crossSupportedTwice": 505
+    },
+    {
+      "heading": "south",
+      "anchorZ": 235.1704864501953,
+      "unilateral": 11117,
+      "crossSupported": 4541,
+      "crossSupportedTwice": 732
+    }
+  ],
+  "limits": "Higher-resolution (1280x640), 156 log-depth planes with sub-plane refinement in world oriented calibrated perspective plane sweep; each selected sample independently corroborated by a second anchor depth map at 4.5% or 9m tolerance, neighboring one-pixel search. Far longitudinal context only, no whole-photo holdout used, not exact complete or renderable mesh."
+}
