@@ -20,7 +20,7 @@ for idx in sel:
  for j,li in enumerate(poly.loop_indices):uv.data[li].uv=[(0,1),(1,1),(1,0),(0,0)][j]
  im=bpy.data.images.load(str(p/'pier-texture-543'/f'face-{idx:03d}-feather.png'));im.pack()
  u=n.new('ShaderNodeUVMap');u.uv_map='Observed543';t=n.new('ShaderNodeTexImage');t.image=im;t.extension='CLIP';l.new(u.outputs[0],t.inputs['Vector'])
- scale=n.new('ShaderNodeVectorMath');scale.operation='SCALE';scale.inputs['Scale'].default_value=1.45;l.new(t.outputs['Color'],scale.inputs[0]);mix=n.new('ShaderNodeMixRGB');l.new(t.outputs['Alpha'],mix.inputs[0])
+ scale=n.new('ShaderNodeVectorMath');scale.operation='SCALE';scale.inputs['Scale'].default_value=1.45;l.new(t.outputs['Color'],scale.inputs[0]);mix=n.new('ShaderNodeMixRGB');mix.name='546 observed albedo blend';l.new(t.outputs['Alpha'],mix.inputs[0])
  if bs.inputs['Base Color'].is_linked:l.new(bs.inputs['Base Color'].links[0].from_socket,mix.inputs[1])
  else:mix.inputs[1].default_value=bs.inputs['Base Color'].default_value
  l.new(scale.outputs[0],mix.inputs[2]);l.new(mix.outputs[0],bs.inputs['Base Color']);o.data.materials.append(new);mats.append((poly,orig,len(o.data.materials)-1))

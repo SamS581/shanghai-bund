@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "faceIndex": 44,
+      "staticMaskPixels": 2007,
+      "baselineMAE": 0.12069000328914159,
+      "candidateMAE": 0.10675381263616558,
+      "improvementFraction": 0.11547096091785292,
+      "actualRenderMeanChange": 0.0003073499093647876
+    },
+    {
+      "faceIndex": 56,
+      "staticMaskPixels": 2459,
+      "baselineMAE": 0.09642689121195447,
+      "candidateMAE": 0.09144745060827637,
+      "improvementFraction": 0.051639543089000595,
+      "actualRenderMeanChange": 0.00011811599232792075
+    }
+  ],
+  "actualRenders": 4,
+  "allImprove": true,
+  "limits": "Fixed static pier patch, not whole scene metric. Unobserved texture blended with prior. Visual inspection and selection separately required."
+}

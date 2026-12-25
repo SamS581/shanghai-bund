@@ -8,3 +8,12 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
  if ma:
   q=ma.node_tree.nodes.get('Water physical dusk albedo toggle 499')
   if q:q.inputs[0].default_value=float(mode=='dusk')
+
+# 551: Photo-derived pier detail comes only from dusk training capture.
+prior_mode_551=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_551(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.name.startswith('546 observed pier face ') and ma.use_nodes:
+   g=ma.node_tree.nodes.get('551 dusk-only observed pier blend')
+   if g:g.inputs[1].default_value=float(mode=='dusk')
