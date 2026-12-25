@@ -82,3 +82,13 @@ if water:
   except TypeError:return None
  report=[{'name':n.name,'type':n.type,'inputs':{s.name:socket_value(s) for s in n.inputs if not s.is_linked}} for n in water.node_tree.nodes]
  (p/'water-material-959-private.json').write_text(json.dumps({'nodes':report,'links':[{'from':l.from_node.name,'output':l.from_socket.name,'to':l.to_node.name,'input':l.to_socket.name} for l in water.node_tree.links]},indent=2))
+# Ground shader audit for the current selected scene. Inspect actual linked
+# color sources and roughness, not hypothetical pavement appearance.
+ground=[]
+for ob in bpy.data.objects:
+ if ob.type!='MESH' or not ob.name.startswith(('photographic paving band','physical pavement','photo-derived paving')):continue
+ for ma in ob.data.materials:
+  if not ma or not ma.use_nodes:continue
+  n=ma.node_tree.nodes;bs=next((q for q in n if q.type=='BSDF_PRINCIPLED'),None)
+  ground.append({'object':ob.name,'material':ma.name,'images':[{'name':q.name,'path':q.image.filepath if q.image else None,'width':int(q.image.size[0]) if q.image else None,'height':int(q.image.size[1]) if q.image else None} for q in n if q.type=='TEX_IMAGE'],'nodes':[{'name':q.name,'type':q.type} for q in n],'baseColorInput':(bs.inputs['Base Color'].links[0].from_node.name if bs and bs.inputs['Base Color'].is_linked else None),'links':[{'from':l.from_node.name,'output':l.from_socket.name,'to':l.to_node.name,'input':l.to_socket.name} for l in ma.node_tree.links]})
+(p/'pavement-material-959-private.json').write_text(json.dumps(ground,indent=2))

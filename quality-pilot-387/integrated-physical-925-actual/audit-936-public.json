@@ -1,5 +1,5 @@
 {
-  "completedActualViews": 3,
+  "completedActualViews": 4,
   "rows": [
     {
       "key": "north-east-day",
@@ -60,6 +60,26 @@
       "displayMean": 0.6394193768501282,
       "nearBlackPixelFraction": 1.220703125e-05,
       "nearClipPixelFraction": 0.0
+    },
+    {
+      "key": "southern-architecture-lateral-dusk",
+      "cameraWorldM": [
+        59.3013293773785,
+        -0.38390141776376163,
+        244.0
+      ],
+      "mode": "dusk",
+      "heading": "west",
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 18,
+      "rawSHA256": "9d75cbe725f1367ac6563b50c93592c2b360ab71286396449013f27528d4ce19",
+      "denoisedSHA256": "28957a9f91cb36c7694827abe55dd5ecf783be33f7cbb21aa4ab1f7957285004",
+      "displayMean": 0.6213333010673523,
+      "nearBlackPixelFraction": 8.056640625e-05,
+      "nearClipPixelFraction": 7.32421875e-06
     }
   ],
   "limits": "Actual scene renders at independently selected walk-envelope positions. No matched reference at these eye heights. Display statistics diagnose exposure only, not lifelike realism."
