@@ -1,0 +1,3 @@
+# Checkpoint 590 — capture-era southern installation validation
+
+Actual 640×640 dusk pair against one frozen whole-photo holdout and two distinct walking-eye day/night renders completed. Fixed source/static installation mask contains only 405 pixels: MAE 0.42968→0.37652 (12.37% reduction); whole-frame MAE 0.11453→0.11395. This is not a general realism score. Changing red/cyan light states, overly tall nearby trees and simplified surround geometry remain visibly wrong. Keep this as experimental rather than replacing the existing scene. Private source photos and render evidence remain owner-only. Focus next on source-constrained plaza planting and coherent landmark reconstruction.

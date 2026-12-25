@@ -1,0 +1,13 @@
+{
+  "sourceInstallationPixels": 405,
+  "limits": "Fixed polygon drawn only on independent reference source; static semantic mask. Installation was photographed with changing red/cyan lighting, candidate chosen from training images only. RGB error not exact geometry or photoreal score.",
+  "holdout-base": {
+    "sourceStaticInstallationMAE": 0.42968127131462097,
+    "wholeMAE": 0.11453364044427872
+  },
+  "holdout-physical": {
+    "sourceStaticInstallationMAE": 0.37651580572128296,
+    "wholeMAE": 0.11394750326871872
+  },
+  "relativeReductionPct": 12.373233171340448
+}

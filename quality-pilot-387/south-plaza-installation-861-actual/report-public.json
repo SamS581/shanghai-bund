@@ -1,0 +1,58 @@
+[
+  {
+    "case": "holdout-base",
+    "actual": true,
+    "cameraWorldM": [
+      45.455108642578125,
+      2.0549888610839844,
+      194.02468872070312
+    ],
+    "mode": "dusk",
+    "walkingEnvelopeVerified": false,
+    "visible": false,
+    "seconds": 133.5669460296631,
+    "limits": "Actual physical candidate, source-era illuminated plaza structure calibrated approximate, simulated lighting and no claim of current permanence."
+  },
+  {
+    "case": "holdout-physical",
+    "actual": true,
+    "cameraWorldM": [
+      45.455108642578125,
+      2.0549888610839844,
+      194.02468872070312
+    ],
+    "mode": "dusk",
+    "walkingEnvelopeVerified": false,
+    "visible": true,
+    "seconds": 111.26828122138977,
+    "limits": "Actual physical candidate, source-era illuminated plaza structure calibrated approximate, simulated lighting and no claim of current permanence."
+  },
+  {
+    "case": "eye-day",
+    "actual": true,
+    "cameraWorldM": [
+      50.1848030090332,
+      -0.3258296549320221,
+      207.0
+    ],
+    "mode": "day",
+    "walkingEnvelopeVerified": true,
+    "visible": true,
+    "seconds": 66.1991126537323,
+    "limits": "Actual physical candidate, source-era illuminated plaza structure calibrated approximate, simulated lighting and no claim of current permanence."
+  },
+  {
+    "case": "eye-night",
+    "actual": true,
+    "cameraWorldM": [
+      50.1848030090332,
+      -0.3258296549320221,
+      207.0
+    ],
+    "mode": "night",
+    "walkingEnvelopeVerified": true,
+    "visible": true,
+    "seconds": 98.54547834396362,
+    "limits": "Actual physical candidate, source-era illuminated plaza structure calibrated approximate, simulated lighting and no claim of current permanence."
+  }
+]
