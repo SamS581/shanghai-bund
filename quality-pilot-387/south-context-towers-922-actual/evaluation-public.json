@@ -1,0 +1,31 @@
+{
+  "rows": [
+    {
+      "station": 194,
+      "waldorf": {
+        "baseMAE": 0.17342203855514526,
+        "newMAE": 0.12369789928197861,
+        "reductionPct": 28.672330856323242
+      },
+      "union": {
+        "baseMAE": 0.1499491035938263,
+        "newMAE": 0.0838136076927185,
+        "reductionPct": 44.10529708862305
+      }
+    },
+    {
+      "station": 265,
+      "waldorf": {
+        "baseMAE": 0.16508816182613373,
+        "newMAE": 0.10631808638572693,
+        "reductionPct": 35.59920883178711
+      },
+      "union": {
+        "baseMAE": 0.2973403036594391,
+        "newMAE": 0.0796525776386261,
+        "reductionPct": 73.2116470336914
+      }
+    }
+  ],
+  "limits": "Actual matched whole-photo heldouts and fixed source rectangles, not exact hidden geometry or general photorealism."
+}
