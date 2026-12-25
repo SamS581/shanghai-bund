@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "case": "russo-29.97",
+      "skyPixels": 68223,
+      "roofBandSkyPixels": 18919,
+      "baselineSky": 0.019131416302113437,
+      "baselineRoofBandSky": 0.04567963803030947,
+      "baselineWhole": 0.15848155302159925,
+      "roof809Sky": 0.009623189772026934,
+      "roof809RoofBandSky": 0.011378539470124967,
+      "roof809Whole": 0.15423245897480087
+    },
+    {
+      "case": "russo-49.75",
+      "skyPixels": 69614,
+      "roofBandSkyPixels": 20225,
+      "baselineSky": 0.02666622351337563,
+      "baselineRoofBandSky": 0.06350246006931823,
+      "baselineWhole": 0.15471619749380872,
+      "roof809Sky": 0.01766467228908016,
+      "roof809RoofBandSky": 0.03250225809318372,
+      "roof809Whole": 0.15176218070235906
+    }
+  ],
+  "limits": "Two previously frozen whole-photo holdouts, semantic sky mask and fixed 100\u2013260 pixel roof band. Geometry correction fit only training sky rays. Other false towers and historic roof details remain."
+}

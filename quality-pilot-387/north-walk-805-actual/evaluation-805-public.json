@@ -3,14 +3,18 @@
     {
       "case": "eye--165-west-dusk",
       "sameViewMeanAbsoluteDifference": 0.026132180606617646,
-      "pixelsChangingAtLeast8Levels": 74197
+      "pixelsChangingAtLeast8Levels": 74197,
+      "withinWalkEnvelope": true
     },
     {
       "case": "eye--205-west-night",
       "sameViewMeanAbsoluteDifference": 0.00014196218852124184,
-      "pixelsChangingAtLeast8Levels": 11
+      "pixelsChangingAtLeast8Levels": 11,
+      "withinWalkEnvelope": false,
+      "stationM": -205,
+      "walkEnvelopeStartM": -201.24618675486425
     }
   ],
-  "assessment": "Dusk translated view: denser foliage resembles a continuous dark belt, too uniformly occluded. Night at second outlying station: no meaningful visible foliage difference because reconstruction is bounded and facing away from dense northern region. 789 earlier single elevated photo improved but this broader translation is not strong enough to select. Test visibility-carved 810 in fixed walking and photo cameras.",
+  "assessment": "Dusk translated view: denser foliage resembles a continuous dark belt, too uniformly occluded. Night at second outlying station: no meaningful visible foliage difference because reconstruction is bounded and facing away from dense northern region. 789 earlier single elevated photo improved but this broader translation is not strong enough to select. Test visibility-carved 810 in fixed walking and photo cameras. Correction: the night camera at -205m was outside the validated walk envelope (-201.246m start), not a valid on-route walking position. Exclude it from route evaluation; render -195m instead.",
   "limits": "Same actual renderer/camera and modes, no matched eye-height reference. Difference is not accuracy."
 }
