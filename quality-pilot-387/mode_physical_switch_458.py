@@ -8,6 +8,8 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   for tag in ('day','dusk'):
    q=n.get('Near west '+tag+' toggle 458')
    if q:q.outputs[0].default_value=float(enable_near and tag==mode)
+  q=n.get('Northern observed dusk toggle 463')
+  if q:q.outputs[0].default_value=float(mode=='dusk')
   q=n.get('Daylight physical material toggle 456')
   if q:
    q.inputs[0].default_value=float(enable_day_ground and mode=='day')
