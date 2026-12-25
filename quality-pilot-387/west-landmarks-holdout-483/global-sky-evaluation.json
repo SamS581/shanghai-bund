@@ -1,0 +1,24 @@
+{
+  "completePairs": 2,
+  "results": [
+    {
+      "case": "customs-0",
+      "fixedSkyPixels": 51660,
+      "baselineSkyMAE": 0.017406243830919266,
+      "globalSkyMAE": 0.024746671319007874,
+      "skyRelativeReduction": -0.42171232112982193,
+      "fullFrameBaselineMAE": 0.0854194238781929,
+      "fullFrameGlobalMAE": 0.084995798766613
+    },
+    {
+      "case": "hsbc-0",
+      "fixedSkyPixels": 51660,
+      "baselineSkyMAE": 0.032535430043935776,
+      "globalSkyMAE": 0.04136156663298607,
+      "skyRelativeReduction": -0.2712776987158767,
+      "fullFrameBaselineMAE": 0.11863458156585693,
+      "fullFrameGlobalMAE": 0.12203123420476913
+    }
+  ],
+  "limits": "Actual corrected geometry and same camera, only environment changes; upper unobstructed sky region."
+}
