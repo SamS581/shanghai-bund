@@ -1,0 +1,35 @@
+{
+  "views": [
+    {
+      "case": "92.93-holdout",
+      "visiblePierPixels": 1052,
+      "baselineMAE": 0.12521807849407196,
+      "candidateMAE": 0.05471060425043106,
+      "improvement": 0.5630774333194934
+    },
+    {
+      "case": "142.73-holdout",
+      "visiblePierPixels": 918,
+      "baselineMAE": 0.1723838448524475,
+      "candidateMAE": 0.07385051995515823,
+      "improvement": 0.5715925699512572
+    },
+    {
+      "case": "163.88-holdout",
+      "visiblePierPixels": 3785,
+      "baselineMAE": 0.21096797287464142,
+      "candidateMAE": 0.0973156988620758,
+      "improvement": 0.5387181403126936
+    },
+    {
+      "case": "247.60-holdout",
+      "visiblePierPixels": 884,
+      "baselineMAE": 0.19346995651721954,
+      "candidateMAE": 0.07582439482212067,
+      "improvement": 0.6080818118374259
+    }
+  ],
+  "fullBenchmarkComplete": true,
+  "limits": "Predeclared visible-pier face regions, no dynamic human pixels intentionally included. Actual RGB differences include illumination, not solely geometry.",
+  "meanImprovement": 0.5702505823380705
+}

@@ -1,0 +1,49 @@
+{
+  "views": [
+    {
+      "view": "92.93-holdout",
+      "baseline": {
+        "visibleMaskRecall": 0.0,
+        "localIoU": 0.0
+      },
+      "candidate": {
+        "visibleMaskRecall": 1.0,
+        "localIoU": 0.5867261572783046
+      }
+    },
+    {
+      "view": "142.73-holdout",
+      "baseline": {
+        "visibleMaskRecall": 0.0,
+        "localIoU": 0.0
+      },
+      "candidate": {
+        "visibleMaskRecall": 1.0,
+        "localIoU": 0.562844880441447
+      }
+    },
+    {
+      "view": "163.88-holdout",
+      "baseline": {
+        "visibleMaskRecall": 0.0,
+        "localIoU": 0.0
+      },
+      "candidate": {
+        "visibleMaskRecall": 1.0,
+        "localIoU": 0.6270709078860173
+      }
+    },
+    {
+      "view": "247.60-holdout",
+      "baseline": {
+        "visibleMaskRecall": 0.0,
+        "localIoU": 0.0
+      },
+      "candidate": {
+        "visibleMaskRecall": 0.916289592760181,
+        "localIoU": 0.4428649535265172
+      }
+    }
+  ],
+  "limits": "Projected actual mesh hull overlap against predeclared visible-pier interior masks. Not a visibility/occlusion-exact segmentation."
+}
