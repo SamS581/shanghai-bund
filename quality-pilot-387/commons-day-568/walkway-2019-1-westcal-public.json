@@ -1,0 +1,15 @@
+{
+  "source": "walkway-2019-1",
+  "3DMatches": 51,
+  "selected": false,
+  "limits": "Public source at different date; feature-level reserved split, not whole-photo test. Full production projection not attempted.",
+  "trainingInliers": 9,
+  "reservedFeatures": 15,
+  "reservedBelow12px": 4,
+  "reservedMedianPx": 333.787675845253,
+  "promenadePlausible": true,
+  "estimatedEyeHeightM": 1.6587428529890307,
+  "lateralFromCaptureM": 6.002952690105559,
+  "potentialCandidate": false,
+  "decision": "Rejected; mismatched historic facade features, reserved median 333.8px, fitted focal collapses from expected ~1067px to 265px. Do not use for projection. Need explicit known landmarks with constrained GPS, focal and visible camera direction."
+}

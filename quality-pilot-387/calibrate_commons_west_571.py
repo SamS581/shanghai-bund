@@ -64,7 +64,7 @@ def tri(t):
  return P,len(t),float(np.median(err(P,t)))
 bf=cv2.BFMatcher(cv2.NORM_L2)
 for name in ['walkway-2019-1','walkway-2019-2','customs-2024-2']:
- A=ImageOps.exif_transpose(Image.open(out/(name+'.jpg'))).convert('RGB');w0,h0=A.size;A=np.asarray(A.resize((1600,round(h0*1600/w0))));h,w=A.shape[:2];mask=np.ones((h,w),'u1')*255
+ A=ImageOps.exif_transpose(Image.open(out/(name+'.jpg'))).convert('RGB');w0,h0=A.size;A=np.array(A.resize((1600,round(h0*1600/w0))));h,w=A.shape[:2];mask=np.ones((h,w),'u1')*255
  if 'walkway' in name:mask[int(.73*h):]=0
  else:mask[int(.88*h):]=0
  xy,D=feats(A,mask);tracks={}
