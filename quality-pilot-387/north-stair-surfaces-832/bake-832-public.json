@@ -1,0 +1,154 @@
+{
+  "sourceCount": 6,
+  "strictPixels": 31784,
+  "faces": [
+    {
+      "name": "deck",
+      "strictCorroboratedPixels": 0,
+      "featheredAlphaPixels": 0,
+      "eligibleTexels": 783000,
+      "medianSelectedSRGB": null
+    },
+    {
+      "name": "riser00",
+      "strictCorroboratedPixels": 0,
+      "featheredAlphaPixels": 0,
+      "eligibleTexels": 16200,
+      "medianSelectedSRGB": null
+    },
+    {
+      "name": "tread00",
+      "strictCorroboratedPixels": 434,
+      "featheredAlphaPixels": 658,
+      "eligibleTexels": 34020,
+      "medianSelectedSRGB": [
+        0.1568627450980392,
+        0.14901960784313725,
+        0.1607843137254902
+      ]
+    },
+    {
+      "name": "riser01",
+      "strictCorroboratedPixels": 625,
+      "featheredAlphaPixels": 997,
+      "eligibleTexels": 16200,
+      "medianSelectedSRGB": [
+        0.03529411764705882,
+        0.027450980392156862,
+        0.03529411764705882
+      ]
+    },
+    {
+      "name": "tread01",
+      "strictCorroboratedPixels": 1019,
+      "featheredAlphaPixels": 1683,
+      "eligibleTexels": 34020,
+      "medianSelectedSRGB": [
+        0.047058823529411764,
+        0.0392156862745098,
+        0.047058823529411764
+      ]
+    },
+    {
+      "name": "riser02",
+      "strictCorroboratedPixels": 1673,
+      "featheredAlphaPixels": 2253,
+      "eligibleTexels": 16200,
+      "medianSelectedSRGB": [
+        0.08235294117647059,
+        0.07450980392156863,
+        0.08627450980392157
+      ]
+    },
+    {
+      "name": "tread02",
+      "strictCorroboratedPixels": 4773,
+      "featheredAlphaPixels": 5887,
+      "eligibleTexels": 34020,
+      "medianSelectedSRGB": [
+        0.09019607843137255,
+        0.07450980392156863,
+        0.09019607843137255
+      ]
+    },
+    {
+      "name": "riser03",
+      "strictCorroboratedPixels": 2163,
+      "featheredAlphaPixels": 2572,
+      "eligibleTexels": 16200,
+      "medianSelectedSRGB": [
+        0.12941176470588237,
+        0.12156862745098039,
+        0.13333333333333333
+      ]
+    },
+    {
+      "name": "tread03",
+      "strictCorroboratedPixels": 4997,
+      "featheredAlphaPixels": 6003,
+      "eligibleTexels": 34020,
+      "medianSelectedSRGB": [
+        0.1411764705882353,
+        0.13725490196078433,
+        0.14901960784313725
+      ]
+    },
+    {
+      "name": "riser04",
+      "strictCorroboratedPixels": 2072,
+      "featheredAlphaPixels": 2576,
+      "eligibleTexels": 16200,
+      "medianSelectedSRGB": [
+        0.10588235294117647,
+        0.09803921568627451,
+        0.10980392156862745
+      ]
+    },
+    {
+      "name": "tread04",
+      "strictCorroboratedPixels": 4305,
+      "featheredAlphaPixels": 5395,
+      "eligibleTexels": 34020,
+      "medianSelectedSRGB": [
+        0.11372549019607843,
+        0.10980392156862745,
+        0.11372549019607843
+      ]
+    },
+    {
+      "name": "riser05",
+      "strictCorroboratedPixels": 1784,
+      "featheredAlphaPixels": 2223,
+      "eligibleTexels": 16200,
+      "medianSelectedSRGB": [
+        0.09411764705882353,
+        0.08627450980392157,
+        0.10980392156862745
+      ]
+    },
+    {
+      "name": "tread05",
+      "strictCorroboratedPixels": 5342,
+      "featheredAlphaPixels": 6252,
+      "eligibleTexels": 34020,
+      "medianSelectedSRGB": [
+        0.14901960784313725,
+        0.1450980392156863,
+        0.1607843137254902
+      ]
+    },
+    {
+      "name": "riser06",
+      "strictCorroboratedPixels": 2597,
+      "featheredAlphaPixels": 3377,
+      "eligibleTexels": 16200,
+      "medianSelectedSRGB": [
+        0.047058823529411764,
+        0.03137254901960784,
+        0.050980392156862744
+      ]
+    }
+  ],
+  "source": "Authorized Mapillary native training photos, CC BY-SA 4.0; train-only, no owner or holdout color.",
+  "limits": "One source chosen per planar face; 2+ corroborated semantic static pavement views and one depth-confirmed source per strict texel. Dusk radiance only. Unobserved portions retain physical granite. Surface geometry, exact luminosity and extent are approximate."
+}

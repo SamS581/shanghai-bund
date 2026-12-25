@@ -418,3 +418,24 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if not ma.use_nodes:continue
   for q in ma.node_tree.nodes:
    if q.name.startswith('830 dusk native north facade toggle'):q.outputs[0].default_value=1. if mode=='dusk' else 0.
+
+# 833: fixed planar north stair radiance available for dusk; base stone is
+# physically dark in all modes. No source photo colors at day/night.
+prior_mode_833=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_833(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('833 '):
+   q=ma.node_tree.nodes.get('833 native dusk stone toggle')
+   if q:q.outputs[0].default_value=.78 if mode=='dusk' else 0.
+
+# 835: measured retaining-wall warm luminaires, estimated directional pool.
+prior_mode_835=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_835(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('835 '):
+   q=ma.node_tree.nodes.get('835 wall lamp mode')
+   if q:q.outputs[0].default_value=0 if mode=='day' else (6.0 if mode=='dusk' else 8.0)
+ for la in bpy.data.lights:
+  if la.name.startswith('835 outward warm step pool'):la.energy=float(la.get(mode,0.))
