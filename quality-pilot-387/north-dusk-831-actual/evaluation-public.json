@@ -1,0 +1,13 @@
+{
+  "base": {
+    "fixedRoofFacadeMAE": 0.11980460584163666,
+    "wholeFrameMAE": 0.09167966991662979
+  },
+  "native830": {
+    "fixedRoofFacadeMAE": 0.11783526837825775,
+    "wholeFrameMAE": 0.09150757640600204
+  },
+  "maskPixels": 4584,
+  "fixedROIImprovementPct": 1.643791112657278,
+  "limits": "One whole-photo holdout, fixed reference-defined facade region; foliage and some geometry remain inaccurate, not an independent night/day result. Actual render."
+}

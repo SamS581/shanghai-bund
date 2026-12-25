@@ -1,0 +1,87 @@
+[
+  {
+    "case": "central-west-dusk",
+    "actual": true,
+    "cameraWorldM": [
+      16.72657908906785,
+      -0.26190098006174,
+      45.0
+    ],
+    "verifiedEnvelope": true,
+    "mode": "dusk",
+    "heading": "west",
+    "sky": {
+      "mode": "dusk",
+      "enabled": true,
+      "anchorPair": [
+        3,
+        4
+      ],
+      "blendWeight": 0.47581826660340015
+    },
+    "nativeDaySolidTransfer": false,
+    "seconds": 151.33751678466797,
+    "resolution": 768,
+    "limits": "Integrated physical WIP; anonymous simulated activity and inferred PBR surfaces, fixed geometry with source-conditioned city textures. No matched photo at this eye height. No playable runtime or photoreal claim."
+  },
+  {
+    "case": "central-west-night",
+    "actual": true,
+    "cameraWorldM": [
+      16.72657908906785,
+      -0.26190098006174,
+      45.0
+    ],
+    "verifiedEnvelope": true,
+    "mode": "night",
+    "heading": "west",
+    "sky": {
+      "mode": "night",
+      "sourceWestHaze786": true
+    },
+    "nativeDaySolidTransfer": false,
+    "seconds": 155.64280581474304,
+    "resolution": 768,
+    "limits": "Integrated physical WIP; anonymous simulated activity and inferred PBR surfaces, fixed geometry with source-conditioned city textures. No matched photo at this eye height. No playable runtime or photoreal claim."
+  },
+  {
+    "case": "south-west-day",
+    "actual": true,
+    "cameraWorldM": [
+      39.850806786942044,
+      -0.30943529616149057,
+      180.0
+    ],
+    "verifiedEnvelope": true,
+    "mode": "day",
+    "heading": "west",
+    "sky": {
+      "mode": "day",
+      "enabled": false
+    },
+    "nativeDaySolidTransfer": true,
+    "seconds": 123.35728693008423,
+    "resolution": 768,
+    "limits": "Integrated physical WIP; anonymous simulated activity and inferred PBR surfaces, fixed geometry with source-conditioned city textures. No matched photo at this eye height. No playable runtime or photoreal claim."
+  },
+  {
+    "case": "north-east-day",
+    "actual": true,
+    "cameraWorldM": [
+      6.660448035617124,
+      -0.33432735322368545,
+      -155.0
+    ],
+    "verifiedEnvelope": true,
+    "mode": "day",
+    "heading": "east",
+    "sky": {
+      "mode": "day",
+      "enabled": false
+    },
+    "nativeDaySolidTransfer": true,
+    "seconds": 126.06473183631897,
+    "resolution": 768,
+    "limits": "Integrated physical WIP; anonymous simulated activity and inferred PBR surfaces, fixed geometry with source-conditioned city textures. No matched photo at this eye height. No playable runtime or photoreal claim."
+  }
+]

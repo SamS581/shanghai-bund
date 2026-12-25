@@ -1,0 +1,2 @@
+# Checkpoint 580
+Four integrated 768px walking-eye renders completed in day, dusk and night. The north facade candidate marginally improves the fixed whole-photo holdout roof/wall region (1.64% RGB MAE) but leaves major near-tree and architectural defects. Candidate not promoted globally. Full-route height audit prepared from 27 training camera masks (no holdout leakage). Native HSBC sources are being separately evaluated for the visible extreme daytime distortion. Photos, derivative textures and actual views remain in authorized private archive; no image assets committed.
