@@ -1,0 +1,30 @@
+{
+  "actualTests": [
+    {
+      "case": "public2024",
+      "variant": "day804",
+      "actual": true,
+      "resolution": [
+        800,
+        600
+      ],
+      "seconds": 69.78244614601135,
+      "limits": "Fixed same physical scene and camera; candidate fixed-surface color transfer only. Reference date and lighting differ."
+    },
+    {
+      "case": "eye--155",
+      "variant": "day804",
+      "actual": true,
+      "resolution": [
+        640,
+        640
+      ],
+      "seconds": 62.377944469451904,
+      "limits": "Fixed same physical scene and camera; candidate fixed-surface color transfer only. Reference date and lighting differ."
+    }
+  ],
+  "candidate": "same physical geometry, restricted native photo color on existing fixed city surface; no hole cutting. No inferred new geometry. Day only.",
+  "depthGate": "65m or 4.5% estimated forward depth, source alpha and mask",
+  "assessment": "Pearl upper texture and some tower details are improved without introduced cutout gaps on two actual positions. Existing geometry/silhouette and other daytime surfaces remain incomplete. Preferred WIP over 801, not proof of overall photorealism.",
+  "limits": "Both positions rendered actual baseline and two alternative versions. No direct numerical photo accuracy claim because external 2024 reference date, lighting and calibration differ."
+}
