@@ -1,0 +1,51 @@
+{
+  "object": "solid building 1196704494",
+  "previousRoofWorldM": 55.79999923706055,
+  "previousBaseWorldM": -3.4000000953674316,
+  "candidateRoofWorldM": 47.517913818359375,
+  "views": [
+    {
+      "station": 15,
+      "confirmedSkyRays": 168,
+      "hitHeightQuantilesM": [
+        49.75519561767578,
+        50.3890087890625,
+        50.83217544555664,
+        51.33326454162598,
+        52.368608474731445,
+        53.6763973236084,
+        54.80719184875488,
+        55.79650115966797
+      ]
+    },
+    {
+      "station": 40,
+      "confirmedSkyRays": 689,
+      "hitHeightQuantilesM": [
+        47.31580352783203,
+        47.935718383789066,
+        48.267913818359375,
+        48.70946350097656,
+        49.807525634765625,
+        51.80674743652344,
+        53.83003234863281,
+        55.791343688964844
+      ]
+    },
+    {
+      "station": 60,
+      "confirmedSkyRays": 580,
+      "hitHeightQuantilesM": [
+        47.6558837890625,
+        48.412262420654294,
+        48.84820976257324,
+        49.36430549621582,
+        50.619272232055664,
+        52.38105773925781,
+        54.11404514312744,
+        55.79150390625
+      ]
+    }
+  ],
+  "limits": "Recorded empty sky supplies an approximate upper-bound on height given a fixed mapped footprint. No claim of exact roof height; 5th percentile cap is robust heuristic. Test actual independent holdout images before selecting."
+}
