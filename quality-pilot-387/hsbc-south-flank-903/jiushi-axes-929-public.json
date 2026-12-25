@@ -1,0 +1,85 @@
+{
+  "identity": "Jiushi Commercial Building (mapped footprint candidate; source-confirmed address)",
+  "osmWay": 380339829,
+  "identitySources": [
+    "https://mapcarta.com/W380339829",
+    "https://tauruseco.com/projects/jiushi-business-building-huangpu-district-shanghai",
+    "https://visa.vfsglobal.com/chn/en/sgp/attend-centre/Shanghai"
+  ],
+  "mappedPodiumBlenderBounds": [
+    [
+      -288.72,
+      -225.57,
+      -3.4
+    ],
+    [
+      -195.28,
+      -144.88,
+      15.1
+    ]
+  ],
+  "roofCornerWorldM": [
+    -268.9818833241973,
+    82.38973406772823,
+    203.8611355890514
+  ],
+  "leftAxisWorld": [
+    -0.9886155958592979,
+    -0.0,
+    0.15046329660008545
+  ],
+  "rightAxisWorld": [
+    -0.15046329660008545,
+    0.0,
+    -0.9886155958592979
+  ],
+  "slopeMedianResidual": 0.01207303839543257,
+  "wallEdgeTracks": {
+    "mainGlassCornerBand": {
+      "worldM": [
+        -266.16438087028513,
+        74.24653967857226,
+        209.2966297068872
+      ],
+      "trainingMedianPx": 5.329546692015087,
+      "reserved305Px": 5.755567607849372,
+      "deltaAlongAxesM": [
+        -1.9675845036894954,
+        -5.797544963488396
+      ],
+      "deltaHeightM": -8.143194389155965,
+      "accepted": false
+    },
+    "leftShoulder": {
+      "worldM": [
+        -266.607758685813,
+        72.9662345070764,
+        219.43305939446893
+      ],
+      "trainingMedianPx": 0.9706216744574011,
+      "reserved305Px": 4.40195694711059,
+      "deltaAlongAxesM": [
+        -0.004093653852096366,
+        -15.751865351199227
+      ],
+      "deltaHeightM": -9.423499560651834,
+      "accepted": true
+    },
+    "rightWallUpper": {
+      "worldM": [
+        -250.25471625046706,
+        71.39006584657375,
+        155.95971364822762
+      ],
+      "trainingMedianPx": 0.4236148106776177,
+      "reserved305Px": 1.400313366059998,
+      "deltaAlongAxesM": [
+        -25.721375292400484,
+        44.53834150064112
+      ],
+      "deltaHeightM": -10.99966822115448,
+      "accepted": true
+    }
+  },
+  "limits": "Physical roof location measured. Axes approximate from silhouette. Exact hidden lower, rear, and rooftop machinery are not measured. Identity inferred from measured position inside mapped footprint and confirmed address, not asserted by photo signage."
+}

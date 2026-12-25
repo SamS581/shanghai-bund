@@ -1,0 +1,75 @@
+{
+  "worldRoofCornerM": [
+    -268.9818833241973,
+    82.38973406772823,
+    203.8611355890514
+  ],
+  "trainingCameras": [
+    244,
+    256,
+    268,
+    280
+  ],
+  "trainingMedianPx": 1.2097845321993985,
+  "reservePx": {
+    "292": 2.9911339880445755,
+    "305": 0.23794231127767684
+  },
+  "roofSilhouetteEvidence": {
+    "244": {
+      "cornerPx": [
+        505.6302828940504,
+        177.64609450567997
+      ],
+      "leftSlope": -0.6467898380971596,
+      "rightSlope": 0.07075353846957746,
+      "edgeSamples": 145
+    },
+    "256": {
+      "cornerPx": [
+        407.8863895039307,
+        173.4765499780873
+      ],
+      "leftSlope": -0.7117851395436725,
+      "rightSlope": 0.11012328370303104,
+      "edgeSamples": 145
+    },
+    "268": {
+      "cornerPx": [
+        321.78707202672,
+        170.35792486109406
+      ],
+      "leftSlope": -0.6751722996612494,
+      "rightSlope": 0.1014433137253069,
+      "edgeSamples": 145
+    },
+    "280": {
+      "cornerPx": [
+        266.7743901226839,
+        166.81995213973167
+      ],
+      "leftSlope": -0.6037015375390785,
+      "rightSlope": 0.12150106920603064,
+      "edgeSamples": 145
+    },
+    "292": {
+      "cornerPx": [
+        201.17036859057356,
+        164.39236081806052
+      ],
+      "leftSlope": -0.5576419532967358,
+      "rightSlope": 0.12608510463219105,
+      "edgeSamples": 145
+    },
+    "305": {
+      "cornerPx": [
+        184.5907071576855,
+        161.76779878012456
+      ],
+      "leftSlope": -0.69918379161476,
+      "rightSlope": 0.15699257218703097,
+      "edgeSamples": 145
+    }
+  },
+  "limits": "Unidentified rear mid-rise behind HSBC. Measured roof silhouette, not whole building; identification and footprint comparison still required."
+}

@@ -1,0 +1,44 @@
+{
+  "trainingFeatureStats": {
+    "244": {
+      "ratioMatches": 17,
+      "planeMatches": 9
+    },
+    "256": {
+      "ratioMatches": 17,
+      "planeMatches": 12
+    },
+    "268": {
+      "ratioMatches": 22,
+      "planeMatches": 16
+    },
+    "292": {
+      "ratioMatches": 27,
+      "planeMatches": 20
+    },
+    "305": {
+      "ratioMatches": 28,
+      "planeMatches": 18
+    }
+  },
+  "triangulatedTracks": 16,
+  "planeInliers": 16,
+  "medianReprojectionPx": 0.7755792400749909,
+  "planeMedianResidualM": 0.5701120683776812,
+  "reservedTrainingView": 305,
+  "reserveMatchedTracks": 11,
+  "reserveMedianPx": 0.7021404907769037,
+  "sidePlaneCenterXZ": [
+    -250.81835426999294,
+    216.9334625805496
+  ],
+  "southNormalXZ": [
+    0.1816756861189311,
+    0.9833585028224526
+  ],
+  "alongAxisXZ": [
+    0.9833585028224526,
+    -0.1816756861189311
+  ],
+  "limits": "Plane inferred from robust calibrated native training feature tracks, possible relief depth; physical fa\u00e7ade remains to be validated. Whole-photo holdouts excluded."
+}

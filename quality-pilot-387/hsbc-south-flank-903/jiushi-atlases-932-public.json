@@ -1,0 +1,64 @@
+{
+  "frontCornerXZ": [
+    -242.47668708236338,
+    215.3923378479738
+  ],
+  "frontLengthM": 59.91023197082608,
+  "sideDepthM": 24.463595302844663,
+  "frontAxisXZ": [
+    -0.09875945995130386,
+    -0.9951113350123828
+  ],
+  "sideAxisXZ": [
+    -0.9833585028224526,
+    0.1816756861189311
+  ],
+  "roofCornerWorldM": [
+    -268.9818833241973,
+    82.38973406772823,
+    203.8611355890514
+  ],
+  "bottomMassY": 15.1,
+  "mainRoofY": 74.67815017682507,
+  "assumedWallHeightRangeM": [
+    42.0,
+    76.0
+  ],
+  "planes": {
+    "front": {
+      "extentAlongHeightM": [
+        0,
+        59.91023197082608,
+        42.0,
+        76.0
+      ],
+      "corroboratedPixels": 998344,
+      "corroboratedCoverage": 0.47841271545114394,
+      "sourceKeys": [
+        244,
+        256,
+        268,
+        280,
+        292
+      ]
+    },
+    "side": {
+      "extentAlongHeightM": [
+        0,
+        24.463595302844663,
+        42.0,
+        76.0
+      ],
+      "corroboratedPixels": 603091,
+      "corroboratedCoverage": 0.7079330534895951,
+      "sourceKeys": [
+        244,
+        256,
+        268,
+        280,
+        292
+      ]
+    }
+  },
+  "limits": "Two independently calibrated visible planes; height and visible edge positions derived from real training photographs. Main roof cap and rear mass inferred, not measured closed mesh. 305 held out from color baking; original whole-photo holdouts excluded."
+}
