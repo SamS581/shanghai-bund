@@ -37,10 +37,12 @@ def add_cut(lo,hi,variant):
  restore=[]
  for ma in bpy.data.materials:
   if not ma.name.startswith('407 east dusk ') or not ma.use_nodes:continue
-  n=ma.node_tree.nodes;l=ma.node_tree.links;out=next(q for q in n if q.type=='OUTPUT_MATERIAL');old=out.inputs['Surface'].links[0].from_socket;prior=set(n);combined=0.
+  n=ma.node_tree.nodes;l=ma.node_tree.links;out=next(q for q in n if q.type=='OUTPUT_MATERIAL');old=out.inputs['Surface'].links[0].from_socket;prior=set(n);combined=0.;skyEvidence=[]
   for k in (lo,hi):
    im,occ,u,v,X=new_source_nodes(n,l,k,True)
    obs=im.outputs['Alpha']
+   if variant.startswith('local-gated'):
+    uv,u2,v2,X2,_=project(n,l,sources[k]);sk=tx(n,l,r/(k+'-sky-known.png'),uv,True);skyEvidence.append(sc(n,l,'MULTIPLY',sk.outputs['Color'],sc(n,l,'GREATER_THAN',X2,300.)))
    if variant=='local-full':
     # Actual source crop proves open sky above horizon outside the foreground
     # matte. Avoid replacing geometry in explicit lamp exclusion regions.
@@ -50,8 +52,16 @@ def add_cut(lo,hi,variant):
     gate=sc(n,l,'MULTIPLY',gate,sc(n,l,'LESS_THAN',v,.994))
     obs=sc(n,l,'MULTIPLY',gate,sc(n,l,'SUBTRACT',1.,occ.outputs['Color']))
    gate=sc(n,l,'MULTIPLY',obs,sc(n,l,'GREATER_THAN',X,300.));combined=sc(n,l,'MAXIMUM',combined,gate)
+  if len(skyEvidence)==2:combined=sc(n,l,'MAXIMUM',combined,sc(n,l,'MINIMUM',skyEvidence[0],skyEvidence[1]))
   tr=n.new('ShaderNodeBsdfTransparent');mix=n.new('ShaderNodeMixShader');l.new(combined,mix.inputs[0]);l.new(old,mix.inputs[1]);l.new(tr.outputs[0],mix.inputs[2]);l.new(mix.outputs[0],out.inputs['Surface']);restore.append((n,l,out,old,list(set(n)-prior)))
  return restore
+def add_water(lo,hi,t):
+ ma=bpy.data.materials['rough Huangpu water'];n=ma.node_tree.nodes;l=ma.node_tree.links;out=next(q for q in n if q.type=='OUTPUT_MATERIAL');old=out.inputs['Surface'].links[0].from_socket;prior=set(n)
+ im=[]
+ for k in (lo,hi):
+  uv,u,v,X,_=project(n,l,sources[k]);a=tx(n,l,r/(k+'-water.png'),uv);im.append(a)
+ A,B=im;w0=sc(n,l,'MULTIPLY',A.outputs['Alpha'],1-t);w1=sc(n,l,'MULTIPLY',B.outputs['Alpha'],t);den=sc(n,l,'MAXIMUM',sc(n,l,'ADD',w0,w1),.00001);mix=n.new('ShaderNodeMixRGB');l.new(sc(n,l,'DIVIDE',w1,den),mix.inputs[0]);l.new(A.outputs['Color'],mix.inputs[1]);l.new(B.outputs['Color'],mix.inputs[2]);em=n.new('ShaderNodeEmission');em.inputs['Strength'].default_value=1.;l.new(mix.outputs[0],em.inputs[0]);weight=sc(n,l,'MULTIPLY',sc(n,l,'MAXIMUM',A.outputs['Alpha'],B.outputs['Alpha']),.72);m=n.new('ShaderNodeMixShader');l.new(weight,m.inputs[0]);l.new(old,m.inputs[1]);l.new(em.outputs[0],m.inputs[2]);l.new(m.outputs[0],out.inputs['Surface']);return (n,l,out,old,list(set(n)-prior))
+
 def clear(o,restore):
  for n,l,out,old,added in restore:
   l.new(old,out.inputs['Surface'])
@@ -59,10 +69,11 @@ def clear(o,restore):
  me=o.data;mat=me.materials[0];bpy.data.objects.remove(o,do_unlink=True);bpy.data.meshes.remove(me);bpy.data.materials.remove(mat)
 args=sys.argv[sys.argv.index('--')+1:];variants=args[0].split(',');labels=args[1:];cases={q['label']:q for q in json.load(open(p/'skyline-holdouts-506/cases-private.json'))}
 s.render.use_persistent_data=True;s.cycles.use_denoising=False;s.cycles.samples=16;s.cycles.adaptive_threshold=.045;s.render.resolution_x=s.render.resolution_y=640;s.render.resolution_percentage=100
-for o in bpy.data.objects:
- if o.name.startswith(('crowd CC0','scanned visitor','HSRD visitor')):o.hide_render=True
+crowdState={o.name:o.hide_render for o in bpy.data.objects if o.name.startswith(('crowd CC0','scanned visitor','HSRD visitor'))}
+for name in crowdState:bpy.data.objects[name].hide_render=True
 for label in labels:
- name=label.split(':')[0];q=cases[name];cam=s.camera;C=Vector(q['C']);R=Matrix(q['RworldToCamera']);b=min(brackets,key=lambda q:abs(q['stationZ']-C.z));lo=b['lower'];hi=b['upper'];t=np.clip((C.z-sources[lo]['C'][2])/(sources[hi]['C'][2]-sources[lo]['C'][2]),0,1)
+ name=label.split(':')[0];q=cases[name]
+ for nm,hidden in crowdState.items():bpy.data.objects[nm].hide_render=hidden if ':' in label else True;cam=s.camera;C=Vector(q['C']);R=Matrix(q['RworldToCamera']);b=min(brackets,key=lambda q:abs(q['stationZ']-C.z));lo=b['lower'];hi=b['upper'];t=np.clip((C.z-sources[lo]['C'][2])/(sources[hi]['C'][2]-sources[lo]['C'][2]),0,1)
  if ':' in label:
   # Real lateral translated eye-height view, source brackets unchanged.
   C.x+=float(label.split(':')[1]);C.y=gy(C.x,C.z)+1.65
@@ -72,6 +83,7 @@ for label in labels:
   if file.exists() and file.stat().st_size>5000:continue
   if variant!='base':
    o=make_proxy(lo,hi,float(t),lo if t<.5 else hi);restore=add_cut(lo,hi,variant)
+   if variant.endswith('-water'):restore.append(add_water(lo,hi,float(t)))
   s.render.filepath=str(file);t0=time.time();bpy.ops.render.render(write_still=True);assert file.stat().st_size>5000
   report.append({'case':label,'variant':variant,'actual':True,'sourceSpanM':b['trainingSpanM'],'seconds':time.time()-t0});(qa/'report.json').write_text(json.dumps(report,indent=2));print(report[-1],flush=True)
   if variant!='base':clear(o,restore)

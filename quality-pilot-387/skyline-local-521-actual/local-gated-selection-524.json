@@ -1,0 +1,88 @@
+{
+  "actualWholePhotoHoldoutCount": 4,
+  "views": [
+    {
+      "case": "-40.70-holdout",
+      "fixedBuildingPixels": 56671,
+      "fixedWaterRectanglePixels": 32800,
+      "base": {
+        "buildingMAE": 0.10696916282176971,
+        "skylineBandMAE": 0.1051424965262413,
+        "waterRectangleMAE": 0.05975271016359329
+      },
+      "local-full": {
+        "buildingMAE": 0.0642087534070015,
+        "skylineBandMAE": 0.06573332101106644,
+        "waterRectangleMAE": 0.05677024647593498
+      },
+      "local-gated": {
+        "buildingMAE": 0.06435161828994751,
+        "skylineBandMAE": 0.06592506170272827,
+        "waterRectangleMAE": 0.056835759431123734
+      }
+    },
+    {
+      "case": "92.93-holdout",
+      "fixedBuildingPixels": 60748,
+      "fixedWaterRectanglePixels": 32800,
+      "base": {
+        "buildingMAE": 0.08129685372114182,
+        "skylineBandMAE": 0.08229835331439972,
+        "waterRectangleMAE": 0.055491432547569275
+      },
+      "local-full": {
+        "buildingMAE": 0.04373374208807945,
+        "skylineBandMAE": 0.046284276992082596,
+        "waterRectangleMAE": 0.04889223724603653
+      },
+      "local-gated": {
+        "buildingMAE": 0.04390200972557068,
+        "skylineBandMAE": 0.04588032886385918,
+        "waterRectangleMAE": 0.05091025307774544
+      }
+    },
+    {
+      "case": "142.73-holdout",
+      "fixedBuildingPixels": 25798,
+      "fixedWaterRectanglePixels": 32800,
+      "base": {
+        "buildingMAE": 0.1438368558883667,
+        "skylineBandMAE": 0.13574986159801483,
+        "waterRectangleMAE": 0.07609062641859055
+      },
+      "local-full": {
+        "buildingMAE": 0.05507682263851166,
+        "skylineBandMAE": 0.05294063314795494,
+        "waterRectangleMAE": 0.05598067119717598
+      },
+      "local-gated": {
+        "buildingMAE": 0.03733627870678902,
+        "skylineBandMAE": 0.039936959743499756,
+        "waterRectangleMAE": 0.06409110128879547
+      }
+    },
+    {
+      "case": "229.18-holdout",
+      "fixedBuildingPixels": 68993,
+      "fixedWaterRectanglePixels": 57225,
+      "base": {
+        "buildingMAE": 0.0511937141418457,
+        "skylineBandMAE": 0.052059952169656754,
+        "waterRectangleMAE": 0.053048182278871536
+      },
+      "local-full": {
+        "buildingMAE": 0.037143465131521225,
+        "skylineBandMAE": 0.03738601505756378,
+        "waterRectangleMAE": 0.04852735623717308
+      },
+      "local-gated": {
+        "buildingMAE": 0.033794619143009186,
+        "skylineBandMAE": 0.03472008556127548,
+        "waterRectangleMAE": 0.05247985199093819
+      }
+    }
+  ],
+  "meanBuildingErrorReduction": 0.5319955038757068,
+  "selection": "promising distant-only local radiance candidate, not global or complete; inspect actual walking eye-height and source seams before selection",
+  "limitations": "Local view-dependent depth proxy, not a reconstructed globally fixed city; only dusk so far. Foreground remains physical scene; water remains approximate."
+}

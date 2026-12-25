@@ -32,6 +32,9 @@ for k,q in m['sources'].items():
  # those gaps rather than invent colors. The bracket second source can fill.
  A[...,3]=cv2.GaussianBlur(np.uint8(a0)*255,(3,3),.55)
  Image.fromarray(A).save(p/(k+'-refined-rgba.png'));Image.fromarray(occ).save(p/(k+'-occ.png'))
+ # Confidence in actual unobstructed sky; low building holes remain unknown.
+ skyKnown=(diff<7)&(Y<.75*H)&(~a0)&(occ==0)
+ Image.fromarray(np.uint8(skyKnown)*255).save(p/(k+'-sky-known.png'))
  # Rectangular support across entire skyline angular extent, same existing
  # smooth depth grid; no added measured color or depth.
  D=np.load(p/(k+'-mesh-private.npz'));V=D['positions'];uv=D['uv'];nU=len(np.unique(uv[:,0]));nV=len(V)//nU;assert nU*nV==len(V);g=np.arange(len(V)).reshape(nV,nU);T=np.concatenate([np.stack([g[:-1,:-1],g[1:,:-1],g[:-1,1:]],-1).reshape(-1,3),np.stack([g[1:,:-1],g[1:,1:],g[:-1,1:]],-1).reshape(-1,3)]);np.savez_compressed(p/(k+'-proxy-private.npz'),positions=V,uv=uv,triangles=T.astype('i4'))
