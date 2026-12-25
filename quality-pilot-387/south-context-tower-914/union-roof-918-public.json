@@ -1,0 +1,99 @@
+{
+  "worldRoofCornerM": [
+    -59.86374407398168,
+    104.65155422109814,
+    499.9310388656799
+  ],
+  "trainingCameras": [
+    160,
+    180,
+    199,
+    220,
+    244,
+    260
+  ],
+  "trainingMedianPx": 2.1800958317034254,
+  "reservePx": {
+    "278": 2.919487303116911,
+    "294": 1.8378054132690778
+  },
+  "roofSilhouetteEvidence": {
+    "160": {
+      "peakPx": [
+        445.7977336174172,
+        154.15653364589951
+      ],
+      "leftSlope": -0.3792738452931904,
+      "rightSlope": 0.2063975468822098,
+      "boundarySamples": 91
+    },
+    "180": {
+      "peakPx": [
+        439.68198044452294,
+        143.72108571279523
+      ],
+      "leftSlope": -0.26443985367151746,
+      "rightSlope": 0.24169099715343004,
+      "boundarySamples": 91
+    },
+    "199": {
+      "peakPx": [
+        431.06274239449056,
+        131.03724818277368
+      ],
+      "leftSlope": -0.24488524149097393,
+      "rightSlope": 0.2781112144563086,
+      "boundarySamples": 91
+    },
+    "220": {
+      "peakPx": [
+        411.5656274178957,
+        118.48415144671469
+      ],
+      "leftSlope": -0.2849320796962323,
+      "rightSlope": 0.3349125957519745,
+      "boundarySamples": 91
+    },
+    "244": {
+      "peakPx": [
+        385.15859180831677,
+        99.02563036768429
+      ],
+      "leftSlope": -0.3174431082096344,
+      "rightSlope": 0.3807345528830032,
+      "boundarySamples": 91
+    },
+    "260": {
+      "peakPx": [
+        371.2288679214815,
+        87.57846882248694
+      ],
+      "leftSlope": -0.28538342230390096,
+      "rightSlope": 0.43996279819933604,
+      "boundarySamples": 91
+    },
+    "278": {
+      "peakPx": [
+        352.5468529823369,
+        69.97626271502193
+      ],
+      "leftSlope": -0.26361042595244133,
+      "rightSlope": 0.5217648070970905,
+      "boundarySamples": 91
+    },
+    "294": {
+      "peakPx": [
+        331.9652117317242,
+        57.30859854579195
+      ],
+      "leftSlope": -0.2301146649323536,
+      "rightSlope": 0.5905446584032223,
+      "boundarySamples": 91
+    }
+  },
+  "osmWay": 446933506,
+  "governmentHeritageSource": "https://english.shanghai.gov.cn/en-CultureHeritage/20240529/3f7be93757a54039a017ee4bd3114db6.html",
+  "reportedHeightM": 107,
+  "heightSource": "https://www.shobserver.cn/wx/detail.do?id=726728",
+  "limits": "Physical roof corner inferred from real silhouette, not entire tower geometry. OSM contains a three-level podium, not the tower. Whole-photo holdouts remain untouched."
+}

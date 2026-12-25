@@ -1,0 +1,130 @@
+{
+  "roofCornerWorldM": [
+    -59.86374407398168,
+    104.65155422109814,
+    499.9310388656799
+  ],
+  "leftAxisWorld": [
+    0.35551687946829996,
+    -0.0,
+    0.9346698606530127
+  ],
+  "rightAxisWorld": [
+    -0.9346698606530127,
+    0.0,
+    0.35551687946829996
+  ],
+  "slopeMedianAbsoluteResidual": 0.018647784261442646,
+  "capEndpointFits": {
+    "left": [
+      {
+        "station": 160,
+        "lengthM": 19.76426340629783,
+        "endPx": [
+          384.0,
+          177.59479770538158
+        ]
+      },
+      {
+        "station": 180,
+        "lengthM": 18.791185798777022,
+        "endPx": [
+          368.0,
+          162.67665813242945
+        ]
+      },
+      {
+        "station": 199,
+        "lengthM": 14.137667645359377,
+        "endPx": [
+          367.0,
+          146.72526832462256
+        ]
+      },
+      {
+        "station": 220,
+        "lengthM": 8.938720186698678,
+        "endPx": [
+          368.0,
+          130.89739627016692
+        ]
+      },
+      {
+        "station": 244,
+        "lengthM": 9.698343480990527,
+        "endPx": [
+          337.0,
+          114.3132434383154
+        ]
+      },
+      {
+        "station": 260,
+        "lengthM": 9.87454731227012,
+        "endPx": [
+          316.0,
+          103.33987215988945
+        ]
+      }
+    ],
+    "right": [
+      {
+        "station": 160,
+        "lengthM": 12.902077092868957,
+        "endPx": [
+          513.0,
+          168.0269165721894
+        ]
+      },
+      {
+        "station": 180,
+        "lengthM": 13.389677405210497,
+        "endPx": [
+          504.0,
+          159.2661719940923
+        ]
+      },
+      {
+        "station": 199,
+        "lengthM": 14.501192606599597,
+        "endPx": [
+          497.0,
+          149.37513897336038
+        ]
+      },
+      {
+        "station": 220,
+        "lengthM": 14.372150682571593,
+        "endPx": [
+          478.0,
+          140.73385961534103
+        ]
+      },
+      {
+        "station": 244,
+        "lengthM": 14.144680639295379,
+        "endPx": [
+          455.0,
+          125.61666768826412
+        ]
+      },
+      {
+        "station": 260,
+        "lengthM": 14.51263553757921,
+        "endPx": [
+          439.0,
+          117.39524572888874
+        ]
+      }
+    ]
+  },
+  "capLengthsM": [
+    12.006107478814748,
+    14.258415660933487
+  ],
+  "mainLengthsInferredM": [
+    24.006107478814748,
+    26.258415660933487
+  ],
+  "mainRoofY": 96.15155422109814,
+  "limits": "Axes fitted from actual multi-view roof slopes; cap lengths approximate from contiguous silhouette edges; larger main body dimensions/base positions inferred within mapped podium. Government source confirms >100m."
+}

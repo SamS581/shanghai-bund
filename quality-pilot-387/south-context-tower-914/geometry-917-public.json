@@ -1,0 +1,41 @@
+{
+  "osmWay": 378107180,
+  "identifiedName": "Waldorf Astoria hotel tower",
+  "osmBuildingLevels": 25,
+  "sourceArchitect": "https://portmanarchitects.com/project/waldorf-astoria-shanghai-on-the-bund/",
+  "sourcePublishedGuestroomFloors": 20,
+  "sourcePublishedPublicFloors": 3,
+  "mappedPreviousTopY": 89.1,
+  "cornerXZ": [
+    -64.22082349439772,
+    438.0265077610306
+  ],
+  "sideAxisXZ": [
+    -0.966311589447619,
+    0.2573750417177551
+  ],
+  "frontAxisXZ": [
+    0.2573750417177551,
+    0.966311589447619
+  ],
+  "visibleSideWidthM": 23.763227943187932,
+  "inferredFrontLengthM": 37.5,
+  "mainRoofY": 74.91888986492879,
+  "corniceY": 65.1597733454052,
+  "inferredRoofPavilionY": 79.91888986492879,
+  "logoWorldM": [
+    -59.75973702748383,
+    77.51115124119467,
+    454.7756048208542
+  ],
+  "strictAccepted": [
+    "farSideMainRoof",
+    "farSideCornice",
+    "roofLogoCenter"
+  ],
+  "nonAcceptedUsedOnlyForOrientation": [
+    "nearCornice",
+    "nearMainRoof"
+  ],
+  "limits": "Accepted far edge and logo constrain the observed volume; near edge approximate, front length and rear/lower geometry inferred. Native fixed projections only from training sources 199,220,244,260; actual validation required."
+}

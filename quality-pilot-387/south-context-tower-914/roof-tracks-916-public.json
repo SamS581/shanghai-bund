@@ -1,0 +1,157 @@
+{
+  "tracks": {
+    "nearCornice": {
+      "worldM": [
+        -62.6926731157846,
+        64.97796579937099,
+        436.8229015191681
+      ],
+      "trainingMedianPx": 2.315783476844117,
+      "trainingMaxPx": 3.1149744422686387,
+      "reservedPx": 9.549740400500074,
+      "accepted": false,
+      "trainingViews": [
+        160,
+        180,
+        199,
+        220,
+        244,
+        260
+      ]
+    },
+    "farSideCornice": {
+      "worldM": [
+        -87.28373152961296,
+        65.34158089143942,
+        444.0748467227986
+      ],
+      "trainingMedianPx": 2.7820022878958577,
+      "trainingMaxPx": 6.689552680540327,
+      "reservedPx": 6.8894380994315005,
+      "accepted": true,
+      "trainingViews": [
+        160,
+        180,
+        199,
+        220,
+        244,
+        260
+      ]
+    },
+    "nearMainRoof": {
+      "worldM": [
+        -63.87161921854263,
+        74.75536898860233,
+        438.7300845736808
+      ],
+      "trainingMedianPx": 5.16514446063783,
+      "trainingMaxPx": 7.875888555657994,
+      "reservedPx": 8.28302166448964,
+      "accepted": false,
+      "trainingViews": [
+        160,
+        180,
+        199,
+        220,
+        244,
+        260
+      ]
+    },
+    "farSideMainRoof": {
+      "worldM": [
+        -87.08328058755848,
+        75.08241074125523,
+        444.21029236571565
+      ],
+      "trainingMedianPx": 2.8576334578235185,
+      "trainingMaxPx": 6.1296165548892825,
+      "reservedPx": 6.858151497176383,
+      "accepted": true,
+      "trainingViews": [
+        160,
+        180,
+        199,
+        220,
+        244,
+        260
+      ]
+    },
+    "roofLogoCenter": {
+      "worldM": [
+        -59.75973702748383,
+        77.51115124119467,
+        454.7756048208542
+      ],
+      "trainingMedianPx": 3.030840144814835,
+      "trainingMaxPx": 6.89397706249509,
+      "reservedPx": 5.842504784658514,
+      "accepted": true,
+      "trainingViews": [
+        160,
+        180,
+        199,
+        220,
+        244,
+        260
+      ]
+    },
+    "nearRoofPavilionTop": {
+      "worldM": [
+        -74.1904493650878,
+        80.03662541206495,
+        447.3628494265999
+      ],
+      "trainingMedianPx": 3.620089183319285,
+      "trainingMaxPx": 7.646768505690916,
+      "reservedPx": 12.56509598079561,
+      "accepted": false,
+      "trainingViews": [
+        160,
+        180,
+        199,
+        220,
+        244,
+        260
+      ]
+    },
+    "frontBrightWindow": {
+      "worldM": [
+        -58.767778186686044,
+        69.12456046387135,
+        452.4812018129788
+      ],
+      "trainingMedianPx": 4.047104374230558,
+      "trainingMaxPx": 9.877043168819618,
+      "reservedPx": null,
+      "accepted": false,
+      "trainingViews": [
+        160,
+        180,
+        199,
+        220,
+        244,
+        260
+      ]
+    },
+    "darkTowerTopCorner": {
+      "worldM": [
+        -61.25826060602945,
+        106.07364809558867,
+        503.4799090512302
+      ],
+      "trainingMedianPx": 2.296399819545414,
+      "trainingMaxPx": 15.3374661450196,
+      "reservedPx": 5.709175388360711,
+      "accepted": false,
+      "trainingViews": [
+        160,
+        180,
+        199,
+        220,
+        244,
+        260
+      ]
+    }
+  },
+  "limits": "Actual native source feature estimates. Reject tracks exceeding fit/reserve thresholds. Heights in route metric coordinates; not new survey height above ground."
+}
