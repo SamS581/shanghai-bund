@@ -1,0 +1,70 @@
+{
+  "completePairs": 4,
+  "results": [
+    {
+      "case": "customs-0",
+      "fixedUpperRect": [
+        230,
+        190,
+        300,
+        300
+      ],
+      "upperPixels": 7700,
+      "baselineUpperRGBMAE": 0.2377755492925644,
+      "candidateUpperRGBMAE": 0.08076547086238861,
+      "upperRelativeReduction": 0.6603289484445142,
+      "baselineArchitectureRGBMAE": 0.10063822567462921,
+      "candidateArchitectureRGBMAE": 0.07618185132741928,
+      "architectureRelativeReduction": 0.24301277355861964
+    },
+    {
+      "case": "customs-1",
+      "fixedUpperRect": [
+        250,
+        200,
+        320,
+        310
+      ],
+      "upperPixels": 7700,
+      "baselineUpperRGBMAE": 0.20440030097961426,
+      "candidateUpperRGBMAE": 0.10146896541118622,
+      "upperRelativeReduction": 0.5035772211445708,
+      "baselineArchitectureRGBMAE": 0.2002555876970291,
+      "candidateArchitectureRGBMAE": 0.1854899674654007,
+      "architectureRelativeReduction": 0.07373387380315018
+    },
+    {
+      "case": "hsbc-0",
+      "fixedUpperRect": [
+        255,
+        171,
+        355,
+        260
+      ],
+      "upperPixels": 8900,
+      "baselineUpperRGBMAE": 0.22462496161460876,
+      "candidateUpperRGBMAE": 0.11503928154706955,
+      "upperRelativeReduction": 0.4878606512821867,
+      "baselineArchitectureRGBMAE": 0.14279788732528687,
+      "candidateArchitectureRGBMAE": 0.12737199664115906,
+      "architectureRelativeReduction": 0.10802604277322643
+    },
+    {
+      "case": "hsbc-1",
+      "fixedUpperRect": [
+        274,
+        195,
+        365,
+        272
+      ],
+      "upperPixels": 7007,
+      "baselineUpperRGBMAE": 0.16172996163368225,
+      "candidateUpperRGBMAE": 0.10613270848989487,
+      "upperRelativeReduction": 0.34376594529661086,
+      "baselineArchitectureRGBMAE": 0.1495038866996765,
+      "candidateArchitectureRGBMAE": 0.14512671530246735,
+      "architectureRelativeReduction": 0.0292779772742767
+    }
+  ],
+  "limits": "Actual rendered RGB; fixed landmark upper rectangles include surrounding sky; architecture semantic mask separate. Not entire-scene photorealism."
+}

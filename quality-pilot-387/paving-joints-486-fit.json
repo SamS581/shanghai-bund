@@ -1,0 +1,192 @@
+{
+  "tiles": [
+    {
+      "tile": "tile-10",
+      "boundsXZ": [
+        44.0,
+        192.0,
+        57.0,
+        214.0
+      ],
+      "orientationRadians": -0.24691142276119524,
+      "fits": [
+        {
+          "axis": "u",
+          "pitchM": 1.0250000000000006,
+          "phase": 0.925,
+          "trainingDarkLineContrast": 0.0014209023848462676,
+          "reservedSpatialDarkLineContrast": 0.00042694209298352196,
+          "reservedLinePixels": 1119,
+          "accepted": false
+        },
+        {
+          "axis": "v",
+          "pitchM": 0.42500000000000004,
+          "phase": 0.10833333333333334,
+          "trainingDarkLineContrast": 0.000673110530071028,
+          "reservedSpatialDarkLineContrast": -0.00011112415282249897,
+          "reservedLinePixels": 2862,
+          "accepted": false
+        }
+      ],
+      "samples": 95000
+    },
+    {
+      "tile": "tile-06",
+      "boundsXZ": [
+        10.0,
+        27.5,
+        19.0,
+        35.5
+      ],
+      "orientationRadians": -0.08477144778241244,
+      "fits": [
+        {
+          "axis": "u",
+          "pitchM": 1.2250000000000008,
+          "phase": 0.825,
+          "trainingDarkLineContrast": 0.0033936351310467367,
+          "reservedSpatialDarkLineContrast": 8.028428580763641e-05,
+          "reservedLinePixels": 1056,
+          "accepted": false
+        },
+        {
+          "axis": "v",
+          "pitchM": 1.2125000000000008,
+          "phase": 0.075,
+          "trainingDarkLineContrast": 0.007581866293133699,
+          "reservedSpatialDarkLineContrast": 0.0008552981022323298,
+          "reservedLinePixels": 680,
+          "accepted": false
+        }
+      ],
+      "samples": 95000
+    },
+    {
+      "tile": "tile-07",
+      "boundsXZ": [
+        14.0,
+        65.5,
+        25.0,
+        76.5
+      ],
+      "orientationRadians": -0.09549461893439334,
+      "fits": [
+        {
+          "axis": "u",
+          "pitchM": 0.9125000000000004,
+          "phase": 0.6416666666666667,
+          "trainingDarkLineContrast": 0.001505347331113139,
+          "reservedSpatialDarkLineContrast": 0.0008071807771120893,
+          "reservedLinePixels": 1524,
+          "accepted": true
+        },
+        {
+          "axis": "v",
+          "pitchM": 1.2375000000000007,
+          "phase": 0.5083333333333333,
+          "trainingDarkLineContrast": 0.002316774270243315,
+          "reservedSpatialDarkLineContrast": 0.0003675149767904028,
+          "reservedLinePixels": 957,
+          "accepted": false
+        }
+      ],
+      "samples": 95000
+    },
+    {
+      "tile": "tile-12",
+      "boundsXZ": [
+        68.0,
+        256.0,
+        81.0,
+        271.0
+      ],
+      "orientationRadians": -0.44350876461731964,
+      "fits": [
+        {
+          "axis": "u",
+          "pitchM": 1.2500000000000009,
+          "phase": 0.5916666666666667,
+          "trainingDarkLineContrast": 0.0015720143254650686,
+          "reservedSpatialDarkLineContrast": -0.000273719732358709,
+          "reservedLinePixels": 731,
+          "accepted": false
+        },
+        {
+          "axis": "v",
+          "pitchM": 0.6875000000000002,
+          "phase": 0.8916666666666667,
+          "trainingDarkLineContrast": 0.0012460195768825874,
+          "reservedSpatialDarkLineContrast": -0.001596098609665178,
+          "reservedLinePixels": 1700,
+          "accepted": false
+        }
+      ],
+      "samples": 95000
+    },
+    {
+      "tile": "tile-08",
+      "boundsXZ": [
+        17.189999999999998,
+        103.35000000000001,
+        34.69499999999999,
+        141.48000000000002
+      ],
+      "orientationRadians": -0.2637351054078052,
+      "fits": [
+        {
+          "axis": "u",
+          "pitchM": 0.7875000000000003,
+          "phase": 0.625,
+          "trainingDarkLineContrast": 0.001423613101120911,
+          "reservedSpatialDarkLineContrast": -0.00032798193030693183,
+          "reservedLinePixels": 1487,
+          "accepted": false
+        },
+        {
+          "axis": "v",
+          "pitchM": 1.2125000000000008,
+          "phase": 0.7916666666666666,
+          "trainingDarkLineContrast": 0.0020685578737036883,
+          "reservedSpatialDarkLineContrast": -0.001142763033448291,
+          "reservedLinePixels": 987,
+          "accepted": false
+        }
+      ],
+      "samples": 95000
+    },
+    {
+      "tile": "tile-09",
+      "boundsXZ": [
+        25.68,
+        141.475,
+        45.09,
+        179.62
+      ],
+      "orientationRadians": -0.17156848994814497,
+      "fits": [
+        {
+          "axis": "u",
+          "pitchM": 1.3750000000000009,
+          "phase": 0.525,
+          "trainingDarkLineContrast": 0.002090819475233823,
+          "reservedSpatialDarkLineContrast": 0.0010126585826996984,
+          "reservedLinePixels": 821,
+          "accepted": true
+        },
+        {
+          "axis": "v",
+          "pitchM": 1.0625000000000004,
+          "phase": 0.6083333333333333,
+          "trainingDarkLineContrast": 0.0020273436462146304,
+          "reservedSpatialDarkLineContrast": -0.0003118555143614423,
+          "reservedLinePixels": 1149,
+          "accepted": false
+        }
+      ],
+      "samples": 95000
+    }
+  ],
+  "acceptedLineFamilies": 2,
+  "limits": "Training-only native photographic ortho maps; independent spatial patch check not independent camera validation. Normal/grout depth estimated only; use actual reserved camera renders before selection."
+}
