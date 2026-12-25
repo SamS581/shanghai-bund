@@ -6,6 +6,7 @@ from mathutils import Matrix,Vector
 p=Path.cwd()/'quality-pilot-387';d=p/'bund-center-875-actual';src=(p/'render_route_radiance_527.py').read_text()
 exec(compile(src.split('\nargs=sys.argv')[0],'route_quality_shared','exec'));exec(compile((p/'smooth_route_sky_nodes_766.py').read_text(),'route_sky','exec'));exec(compile((p/'apply_east_day_transfer_804.py').read_text(),'day804','exec'));ds=install_day_proxy_804()
 exec(compile((p/'inspect_south_plaza_trees_876.py').read_text(),'vegetation audit','exec'),{'__name__':'__main__'})
+if not (p/'bund-center-871/neighbor-audit-883-public.json').exists():exec(compile((p/'audit_bund_center_neighbors_883.py').read_text(),'neighbor attribution','exec'),{'__name__':'__main__'})
 cases=json.load(open(d/'cases-private.json'));args=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [];eyes='day' in args
 if eyes:
  z=190.;E=np.array(json.load(open(p/'physical-walk-envelope-500.json'))['samples']);x=float(np.interp(z,E[:,0],E[:,1]))-.60;C=np.array([x,gy(x,z)+1.65,z]);assert np.interp(z,E[:,0],E[:,2])<=-.60<=np.interp(z,E[:,0],E[:,3]);R=np.array(cases[0]['R']);cases=[dict(C=C.tolist(),R=R.tolist(),station='eye',fov=76.)]

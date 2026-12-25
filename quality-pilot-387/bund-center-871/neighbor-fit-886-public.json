@@ -1,0 +1,84 @@
+{
+  "genericObject": "solid building ovt-9e06ddd7-85d2-440c-b583-c5bb7d8ad1c0",
+  "oldTopM": 107.5999984741211,
+  "skyContradictionRays": 8849,
+  "conservativeUpperRoofCapM": 74.90366287231446,
+  "tracks": {
+    "frontCornerUpperGlass": {
+      "worldM": [
+        -158.70906029121298,
+        66.1476185725039,
+        366.45836639991944
+      ],
+      "trainingMedianPx": 2.7566324490236718,
+      "reservedPx": 2.0205763072926137,
+      "maxTrainingPx": 3.262202619197479,
+      "accepted": true,
+      "errors": {
+        "160": 1.164572396061296,
+        "175": 2.7566324490236718,
+        "183": 3.064168700320624,
+        "199": 3.262202619197479,
+        "220": 2.0205763072926137,
+        "245": 1.5586742896691665
+      }
+    },
+    "frontCornerLowerGlass": {
+      "worldM": [
+        -159.4854027693775,
+        59.94082190013548,
+        367.51230807705264
+      ],
+      "trainingMedianPx": 2.9127327862872825,
+      "reservedPx": 2.932064152877176,
+      "maxTrainingPx": 3.3314576807716487,
+      "accepted": true,
+      "errors": {
+        "160": 1.0672162837333583,
+        "175": 2.9127327862872825,
+        "183": 3.001542081677869,
+        "199": 3.3314576807716487,
+        "220": 2.932064152877176,
+        "245": 0.7133912829852139
+      }
+    },
+    "leftUpperGlass": {
+      "worldM": [
+        -154.3292037195501,
+        67.9074675093844,
+        384.86462195803256
+      ],
+      "trainingMedianPx": 4.031954347434114,
+      "reservedPx": 2.571962033586974,
+      "maxTrainingPx": 6.84452769114317,
+      "accepted": false,
+      "errors": {
+        "175": 6.566778248268358,
+        "183": 6.84452769114317,
+        "199": 1.2224579211592037,
+        "220": 2.571962033586974,
+        "245": 1.4971304465998694
+      }
+    },
+    "rightUpperGlass": {
+      "worldM": [
+        -169.6915553589576,
+        65.09209298670962,
+        366.5955703507843
+      ],
+      "trainingMedianPx": 3.129366665707487,
+      "reservedPx": 3.833328854315073,
+      "maxTrainingPx": 10.707500848219407,
+      "accepted": false,
+      "errors": {
+        "160": 1.4687809475899152,
+        "175": 3.7089526453643473,
+        "183": 10.707500848219407,
+        "199": 3.129366665707487,
+        "220": 3.833328854315073,
+        "245": 1.6495220271829658
+      }
+    }
+  },
+  "limits": "Two front corner tracks pass a reserved training view. Side endpoints are approximate and not accepted as measurements. Old mapped lower mass retained; upper roof/wing inferred from actual source silhouette, 8m+ height reduction requires actual heldout validation."
+}
