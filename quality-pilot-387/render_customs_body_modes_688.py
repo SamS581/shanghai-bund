@@ -10,6 +10,7 @@ for z,lat,target,mode in [(45,1.,[-58,25,115],'day'),(145,-1.2,[-56,29,150],'day
 s.render.use_persistent_data=False;s.cycles.use_denoising=False;s.cycles.samples=18;s.cycles.adaptive_threshold=.045;s.render.resolution_percentage=100;s.render.resolution_x=s.render.resolution_y=512
 exec(compile((p/'actual_render_passes_417.py').read_text(),'actual_passes','exec'));outnodes=add_passes();rows=[]
 for name,P,R,FOV,mode in cases:
+ if len(sys.argv)>sys.argv.index("--")+2 and mode not in sys.argv[sys.argv.index("--")+2:]:continue
  mode_setup(mode);apply_optional_mode(mode,enable_near=True,enable_day_ground=True)
  for o in bpy.data.objects:
   if o.name in baseCrowd:o.hide_render=baseCrowd[o.name]

@@ -19,7 +19,7 @@ def mode_setup(mode):
  for o in bpy.data.objects:
   if o.name.startswith(('fixed source-material far skyline','fixed longitudinal city','clipped geographic longitudinal','measured gap surface','synthetic visitor')):o.hide_render=True
   if o.name.startswith(('solid east context','solid building','measured pearlLandmark','measured upperLandmarks','measured eastFacadeLandmarks','Shanghai Tower physical','SWFC physical','Jin Mao physical','Pearl support')):
-   o.hide_render=False
+   o.hide_render=bool(o.get("bund_replaced_by_physical",False))
    for i,old in enumerate(o.data.materials):
     if not old or not old.name.startswith('407 '):continue
     a=old.name.split(' ',3);new=f'{a[0]} {a[1]} {mode} {a[3]}'

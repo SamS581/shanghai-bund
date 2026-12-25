@@ -1,0 +1,6 @@
+# Checkpoint 552: actual translated day/night comparison, bounded estimated lighting
+- Two translated walking-eye positions each rendered in both day and night at 512×512. Night repeated after reducing the inferred, uniform Customs side/roof wash on 21 materials. The native observed east night source remains unchanged.
+- The unobserved side now has much more plausible variation rather than glowing uniformly orange. This remains an inferred lighting profile, not a measured nighttime wall. The daytime façades, vegetation and foreground remain imperfect, and no matched independent day/night eye-height photograph was used for this comparison.
+- Found that the shared lighting setup could re-show the previous generic body. Added an explicit replacement flag respected in mode changes; saved the new architectural WIP. Validate this guard in the next actual holdout batch.
+- Adjacent Art Deco Trade Union front: corrected front width 23.84 m; predeclared three independent holdouts. A nearly normal training view with carefully bounded silhouette now supplies clean native front radiance (466,898 supported texels at 800×960, 273,371 corroborated by multiple views). This is evidence/preparation, not yet a rendered model.
+- The separately verified interactive route and previous general fallback are preserved. No photorealism or final delivery claim.

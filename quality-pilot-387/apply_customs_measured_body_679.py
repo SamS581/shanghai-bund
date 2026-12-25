@@ -51,7 +51,7 @@ glasses={face:observed_mat(face+' glazing',face,True) for face in ('east','north
 trim=make_mat('limestone cornice',(.28,.235,.205));frame=make_mat('dark metal window frames',(.075,.064,.051),True);roof=make_mat('roof stone',(.17,.15,.14))
 # Existing generic wall is physically wrong and hides the actual façade.
 old=bpy.data.objects.get('solid building 178407318');assert old
-old.hide_render=True;old.hide_viewport=True
+old.hide_render=True;old.hide_viewport=True;old['bund_replaced_by_physical']=True
 # Old flat east plates. Move full width and plane using existing authored UVs,
 # preserving top and lower real texture fallback. Cut actual seven opening
 # rectangles instead of recessing the old projected window locations.
