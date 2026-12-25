@@ -1,0 +1,34 @@
+{
+  "completedPairs": 4,
+  "results": [
+    {
+      "case": "public-1024866179636730",
+      "fixedMaskPixels": 3343,
+      "baselineRGBMAE": 0.07349470257759094,
+      "candidateRGBMAE": 0.03968922421336174,
+      "relativeReduction": 0.459971633037627
+    },
+    {
+      "case": "public-1363901904894128",
+      "fixedMaskPixels": 11964,
+      "baselineRGBMAE": 0.09262975305318832,
+      "candidateRGBMAE": 0.05401194095611572,
+      "relativeReduction": 0.4169050529034458
+    },
+    {
+      "case": "public-1248772726769009",
+      "fixedMaskPixels": 9997,
+      "baselineRGBMAE": 0.09919525682926178,
+      "candidateRGBMAE": 0.06162489950656891,
+      "relativeReduction": 0.37875155046334763
+    },
+    {
+      "case": "public-1014061254034364",
+      "fixedMaskPixels": 56519,
+      "baselineRGBMAE": 0.10867489874362946,
+      "candidateRGBMAE": 0.06076747551560402,
+      "relativeReduction": 0.44083246252698977
+    }
+  ],
+  "limits": "Actual physical render pairs; fixed independent masks. Partial run if less than planned count."
+}

@@ -1,0 +1,11 @@
+{
+  "trainingCameras": 96,
+  "reservedDepthMapCameras": 25,
+  "crossSupportedVegetationSamples": 524203,
+  "trainSamples": 414934,
+  "reservedMapSamples": 109269,
+  "halfMeterVoxelsSupportedBy3UniqueTrainingCameras": 18281,
+  "medianReservedPointToVoxelM": 0.265283766935551,
+  "reservedPointsWithin1M": 0.9465905243024096,
+  "limits": "Semantic class 8, cross-supported actual training stereo, 0.5m voxels, not full canopy scan. Every fifth training depth map reserved."
+}
