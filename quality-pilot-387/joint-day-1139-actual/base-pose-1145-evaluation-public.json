@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "fixedMaskPixelsExcludingControls": 8350,
+      "oldPoseStaticMAE": 0.23351351916790009,
+      "registeredPoseStaticMAE": 0.20254409313201904,
+      "staticImageErrorReduction": 0.13262367248535156,
+      "oldPoseWholeMAE": 0.09183613210916519,
+      "registeredPoseWholeMAE": 0.06814341992139816
+    },
+    {
+      "sourceIndex": 3,
+      "fixedMaskPixelsExcludingControls": 9196,
+      "oldPoseStaticMAE": 0.2737405300140381,
+      "registeredPoseStaticMAE": 0.22501753270626068,
+      "staticImageErrorReduction": 0.17798972129821777,
+      "oldPoseWholeMAE": 0.0823788270354271,
+      "registeredPoseWholeMAE": 0.08094976842403412
+    }
+  ],
+  "limits": "Same physical scene, different camera registration, geometric control patches excluded from static score. This measures pose agreement, not a scene realism improvement. Source color never used for registration. Actual crowd is different."
+}
