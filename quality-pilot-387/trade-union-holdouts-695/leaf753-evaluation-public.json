@@ -1,0 +1,22 @@
+{
+  "actual": true,
+  "metrics": {
+    "candidate": {
+      "fullMAE": 0.13880328834056854,
+      "foliageMAE": 0.16673243045806885
+    },
+    "canopy706": {
+      "fullMAE": 0.13540752232074738,
+      "foliageMAE": 0.15319238603115082
+    },
+    "edge746": {
+      "fullMAE": 0.13355453312397003,
+      "foliageMAE": 0.1303568184375763
+    },
+    "leaf753": {
+      "fullMAE": 0.1368476301431656,
+      "foliageMAE": 0.13859115540981293
+    }
+  },
+  "decision": "Select as an experimental physical canopy candidate: the visible rectangular grid is gone, and foliage error is 16.9% lower than previous botanical trees. Additional translated eye-height/day/night validation required, not a final canopy selection."
+}
