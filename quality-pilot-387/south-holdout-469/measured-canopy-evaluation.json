@@ -1,0 +1,24 @@
+{
+  "completePairs": 2,
+  "results": [
+    {
+      "case": "south-0",
+      "maskPixels": 34378,
+      "baselineRGBMAE": 0.3373759984970093,
+      "candidateRGBMAE": 0.2176872342824936,
+      "relativeReduction": 0.3547637198488401,
+      "allFrameBaselineRGBMAE": 0.16611935198307037,
+      "allFrameCandidateRGBMAE": 0.15281060338020325
+    },
+    {
+      "case": "south-1",
+      "maskPixels": 19390,
+      "baselineRGBMAE": 0.23596720397472382,
+      "candidateRGBMAE": 0.21586811542510986,
+      "relativeReduction": 0.08517746623707469,
+      "allFrameBaselineRGBMAE": 0.11856738477945328,
+      "allFrameCandidateRGBMAE": 0.11683055758476257
+    }
+  ],
+  "limits": "Static foliage mask from independent reserved panorama; actual render. Tree species and shape remain analogues."
+}
