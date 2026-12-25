@@ -63,3 +63,12 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   for q in ma.node_tree.nodes:
    if q.name.startswith('584 night north observed facade toggle') or q.name=='584 Bank hip roof night illumination':
     q.outputs[0].default_value=float(mode=='night')
+
+# 590: bounded measured-neighborhood foliage core, actual dusk radiance blend.
+prior_mode_590=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_590(mode,enable_near,enable_day_ground)
+ ma=bpy.data.materials.get('590 dark evergreen core observed dusk radiance')
+ if ma and ma.use_nodes:
+  q=ma.node_tree.nodes.get('590 dusk foliage core observed toggle')
+  if q:q.outputs[0].default_value=.5 if mode=='dusk' else 0.

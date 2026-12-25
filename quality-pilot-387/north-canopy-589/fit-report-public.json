@@ -1,0 +1,15 @@
+{
+  "denseSupportCenters": 3472,
+  "gridPitchM": 0.275,
+  "occupiedVoxels": 46635,
+  "vertices": 27752,
+  "quads": 27782,
+  "medianNearestObservedDepthM": 0.3702916573859434,
+  "p95NearestObservedDepthM": 0.6403587455292675,
+  "medianObservedRGB": [
+    0.06274509803921569,
+    0.08235294117647059,
+    0.0392156862745098
+  ],
+  "limits": "Approximate foliage opacity core, tightly bounded by measured clustered training voxels; no exact leaf/branch survey. Preserve actual 3D CC0 foliage around core. Must validate rendered appearance and avoid visible solid blobs."
+}

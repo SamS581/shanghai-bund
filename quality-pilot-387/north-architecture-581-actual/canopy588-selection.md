@@ -1,0 +1,1 @@
+Select provisional dense foliage 588. Two wholly withheld actual views improve masked vegetation RGB error 25.9% and 5.3%, static error 19.9% and 2.9%; nonvegetation changes negligible. Day eye-height render is coherent. Still insufficient opacity compared to actual evergreen crowns. Core 590 is a trial only.
