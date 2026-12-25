@@ -1,0 +1,115 @@
+{
+  "extentAlongHeightM": [
+    -44.0,
+    44.0,
+    -5.3,
+    26.6
+  ],
+  "resolution": [
+    3520,
+    1276
+  ],
+  "normalOffsetM": 0.41562771274739757,
+  "sources": [
+    {
+      "name": "HSBC Building, Shanghai 20250501-1.jpg",
+      "credit": "Suicasmo",
+      "license": "CC0 1.0",
+      "points": [
+        [
+          448,
+          529
+        ],
+        [
+          442,
+          610
+        ],
+        [
+          1017,
+          503
+        ],
+        [
+          1022,
+          585
+        ]
+      ],
+      "sha256": "bbb15e71ba67f99daab1aa2827494db9c6af6f9b349a2f4ccea6f6609c9ec684",
+      "nativeDimensions": [
+        5184,
+        3456
+      ],
+      "homography": [
+        [
+          21.277155966565136,
+          3.6858397043094873,
+          729.3181905004685
+        ],
+        [
+          -1.352849242829669,
+          -17.902147808139027,
+          836.9057448591667
+        ],
+        [
+          -0.0006926782559241232,
+          0.004843650326963125,
+          1.0
+        ]
+      ],
+      "validTexels": 2652319
+    },
+    {
+      "name": "\u4e0a\u6d77\u5916\u6ee9\u6c47\u4e30\u94f6\u884c\u5927\u697c2021.jpg",
+      "credit": "ScareCriterion12",
+      "license": "CC BY-SA 4.0",
+      "points": [
+        [
+          581,
+          524
+        ],
+        [
+          581,
+          574
+        ],
+        [
+          917,
+          524
+        ],
+        [
+          918,
+          573
+        ]
+      ],
+      "sha256": "6fc3e84ab0bb95041a0dcb9e87cbdda6fdefdad96b3e65dfbbef60b877ef3051",
+      "nativeDimensions": [
+        5132,
+        3277
+      ],
+      "homography": [
+        [
+          12.629880940648361,
+          0.4175406018980765,
+          753.5842073155496
+        ],
+        [
+          0.37967171206550243,
+          -11.455416857260602,
+          710.0849529053515
+        ],
+        [
+          0.0007245643358702444,
+          0.0007186585229506649,
+          1.0
+        ]
+      ],
+      "validTexels": 3327584
+    }
+  ],
+  "commonTexels": 2485480,
+  "opaqueTexels": 3494423,
+  "source2Gain": [
+    0.9030612244897959,
+    0.873015873015873,
+    0.8
+  ],
+  "limits": "Measured four planar window centers anchor each homography. Exterior plane extrapolation and exposure balance are approximate; center colonnade omitted and independent oblique 2025 photo remains held out. Transient occlusions manually masked, not a true 3D scan. CC BY-SA source derivative remains separately attributed."
+}
