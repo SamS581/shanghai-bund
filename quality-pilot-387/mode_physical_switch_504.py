@@ -360,3 +360,13 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes and ma.name.startswith('789 physical leaf tone'):
    q=ma.node_tree.nodes.get('789 training leaf dusk')
    if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.
+
+# 796: Russo-Chinese Bank separate licensed photographic front modes.
+prior_mode_796=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_796(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes or not ma.name.startswith('796 '):continue
+  for q in ma.node_tree.nodes:
+   if q.name.startswith('796 observed '):q.outputs[0].default_value=float(q.get('modeWeight',.7)) if q.name.endswith(mode) else 0.
+   elif q.name=='796 inferred night':q.outputs[0].default_value=float(q.get('nightWeight',.1)) if mode=='night' else 0.

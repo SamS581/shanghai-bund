@@ -1,0 +1,37 @@
+{
+  "modes": {
+    "dusk": {
+      "corroboratedTexels": 242946,
+      "trainingViews": 3,
+      "source": "Mapillary CC BY-SA 4.0, three frozen training views only"
+    },
+    "day": {
+      "source": "J. Patrick Fischer 2012, CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2012_Bund_Shanghai-3.jpg",
+      "sourceSHA256": "364c65ac8af52ceea0491bdad81e06a4b3b67855386c3a08fee6f961ca84d4bb",
+      "nativeSize": [
+        4272,
+        2848
+      ],
+      "reservedMedianPx": 2.694355010986328,
+      "reservedMaxPx": 3.8954129219055176,
+      "coveredTexels": 393893,
+      "limits": "Same-source landmark reserve diagnostic, not an independent full photo. Older conditions and exposures differ; select only coherent static visible material."
+    },
+    "night": {
+      "source": "Siyuwj 2019, CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Bund_at_night,_2019-10-17_08.jpg",
+      "sourceSHA256": "430aa8344994935c55ee9e44f8b374e939894db12a7ebb1ec11fd1f29e61f11d",
+      "nativeSize": [
+        4798,
+        3199
+      ],
+      "reservedMedianPx": 13.031755447387695,
+      "reservedMaxPx": 16.022336959838867,
+      "coveredTexels": 210484,
+      "limits": "Same-source landmark reserve diagnostic, not an independent full photo. Older conditions and exposures differ; select only coherent static visible material."
+    }
+  },
+  "frontWidthM": 32.87242029371025,
+  "limits": "Rectified source textures only on the upright measured front plane. Actual cornice protrusions not perfectly planar; lower portions remain physically modeled. Share-alike source derivatives retained privately."
+}
