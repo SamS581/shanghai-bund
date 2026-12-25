@@ -1,0 +1,12 @@
+{
+  "railSamples": 1871,
+  "candidateChangedSamples": 316,
+  "candidateChangedLengthM": 63.2,
+  "medianCandidateShiftM": 0.2194420471214326,
+  "wholePhotoHoldoutSupportedChangedSamples": 38,
+  "trainingLineEvidenceBefore": 0.27619802951812744,
+  "trainingLineEvidenceAfter": 0.6974092125892639,
+  "holdoutLineEvidenceBefore": 0.2811601459980011,
+  "holdoutLineEvidenceAfter": 0.38592541217803955,
+  "limits": "Image line score is a hypothesis, not measured 3D ground truth. Require independent actual rendered inspection, preserve lamp anchors, do not select if weak. No heldout colors used in fit."
+}

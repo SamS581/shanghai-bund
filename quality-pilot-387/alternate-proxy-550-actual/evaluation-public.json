@@ -1,0 +1,85 @@
+{
+  "actualRenders": 2,
+  "decision": "Retain prior solid night field. New locally depth-gated photographic night radiance introduces double edges, softened buildings and uneven recoloring due to mismatched and far-separated source geometry. More accurate source registration needed.",
+  "sourcePreparation": [
+    {
+      "mode": "day",
+      "stationZ": -160.0,
+      "trainSourceCount": 28,
+      "contributingSources": 28,
+      "observedPixels": 56954,
+      "twoPlusSources": 47629,
+      "geometrySupportPixels": 30956,
+      "resolution": [
+        1024,
+        512
+      ]
+    },
+    {
+      "mode": "day",
+      "stationZ": 100.0,
+      "trainSourceCount": 28,
+      "contributingSources": 28,
+      "observedPixels": 46997,
+      "twoPlusSources": 39888,
+      "geometrySupportPixels": 26787,
+      "resolution": [
+        1024,
+        512
+      ]
+    },
+    {
+      "mode": "day",
+      "stationZ": 229.18,
+      "trainSourceCount": 28,
+      "contributingSources": 28,
+      "observedPixels": 40054,
+      "twoPlusSources": 30994,
+      "geometrySupportPixels": 22834,
+      "resolution": [
+        1024,
+        512
+      ]
+    },
+    {
+      "mode": "night",
+      "stationZ": -160.0,
+      "trainSourceCount": 7,
+      "contributingSources": 7,
+      "observedPixels": 42165,
+      "twoPlusSources": 29360,
+      "geometrySupportPixels": 27473,
+      "resolution": [
+        1024,
+        512
+      ]
+    },
+    {
+      "mode": "night",
+      "stationZ": 100.0,
+      "trainSourceCount": 7,
+      "contributingSources": 7,
+      "observedPixels": 39037,
+      "twoPlusSources": 27339,
+      "geometrySupportPixels": 24360,
+      "resolution": [
+        1024,
+        512
+      ]
+    },
+    {
+      "mode": "night",
+      "stationZ": 229.18,
+      "trainSourceCount": 7,
+      "contributingSources": 7,
+      "observedPixels": 35227,
+      "twoPlusSources": 25222,
+      "geometrySupportPixels": 20858,
+      "resolution": [
+        1024,
+        512
+      ]
+    }
+  ],
+  "limits": "Visual comparison at one actual translated eye-height station, no new ground truth or day/night improvement claim."
+}

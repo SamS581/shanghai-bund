@@ -1,0 +1,23 @@
+{
+  "selectedFaces": [
+    {
+      "faceIndex": 44,
+      "modeGate": {
+        "day": 0.0,
+        "dusk": 1.0,
+        "night": 0.0
+      },
+      "packedTexture": true
+    },
+    {
+      "faceIndex": 56,
+      "modeGate": {
+        "day": 0.0,
+        "dusk": 1.0,
+        "night": 0.0
+      },
+      "packedTexture": true
+    }
+  ],
+  "limits": "Two fixed faces only, verified mode shader gate. Independent dusk render tests performed before gate selection. No day/night realism claim."
+}
