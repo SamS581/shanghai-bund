@@ -1,0 +1,74 @@
+{
+  "views": [
+    {
+      "case": "142.73-holdout",
+      "maskPixels": 17700,
+      "reference": {
+        "waterRgbMAE": 0.0,
+        "waterMeanLuminance": 0.6297255205283643,
+        "waterRedExcess95": 0.06470584869384766,
+        "skylineMAE": 0.0
+      },
+      "baseline": {
+        "waterRgbMAE": 0.12390509992837906,
+        "waterMeanLuminance": 0.5120227739970238,
+        "waterRedExcess95": 0.07254904508590698,
+        "skylineMAE": 0.06304015964269638
+      },
+      "candidate": {
+        "waterRgbMAE": 0.05654207617044449,
+        "waterMeanLuminance": 0.5884589957275136,
+        "waterRedExcess95": 0.054901957511901855,
+        "skylineMAE": 0.06301480531692505
+      }
+    },
+    {
+      "case": "163.88-holdout",
+      "maskPixels": 20216,
+      "reference": {
+        "waterRgbMAE": 0.0,
+        "waterMeanLuminance": 0.5858802443934854,
+        "waterRedExcess95": 0.07647061347961426,
+        "skylineMAE": 0.0
+      },
+      "baseline": {
+        "waterRgbMAE": 0.11963409930467606,
+        "waterMeanLuminance": 0.4762553728724968,
+        "waterRedExcess95": 0.060784339904785156,
+        "skylineMAE": 0.07261797040700912
+      },
+      "candidate": {
+        "waterRgbMAE": 0.049414362758398056,
+        "waterMeanLuminance": 0.5713962992527799,
+        "waterRedExcess95": 0.04509800672531128,
+        "skylineMAE": 0.07260089367628098
+      }
+    },
+    {
+      "case": "247.60-holdout",
+      "maskPixels": 15015,
+      "reference": {
+        "waterRgbMAE": 0.0,
+        "waterMeanLuminance": 0.5928069882240397,
+        "waterRedExcess95": 0.08823525905609131,
+        "skylineMAE": 0.0
+      },
+      "baseline": {
+        "waterRgbMAE": 0.13005009293556213,
+        "waterMeanLuminance": 0.47828454171954543,
+        "waterRedExcess95": 0.06470587849617004,
+        "skylineMAE": 0.047356199473142624
+      },
+      "candidate": {
+        "waterRgbMAE": 0.06746865063905716,
+        "waterMeanLuminance": 0.5775633355434452,
+        "waterRedExcess95": 0.039215683937072754,
+        "skylineMAE": 0.04734080657362938
+      }
+    }
+  ],
+  "complete": true,
+  "limits": "Physically fitted dusk water albedo only; reference has changing conditions, and direct skyline geometry is still approximate.",
+  "waterMeanRelativeImprovement": 0.5357867765395552,
+  "skylineMeanRelativeImprovement": 0.0003159531615010147
+}
