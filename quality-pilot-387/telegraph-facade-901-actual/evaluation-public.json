@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "station": 265,
+      "facadePixels": 60585,
+      "baseFacadeMAE": 0.1513778269290924,
+      "newFacadeMAE": 0.09609529376029968,
+      "facadeReductionPct": 36.519569396972656,
+      "roofRegionReductionPct": 23.858488082885742,
+      "baseWholeMAE": 0.1491040587425232,
+      "newWholeMAE": 0.1376827508211136
+    },
+    {
+      "station": 282,
+      "facadePixels": 48010,
+      "baseFacadeMAE": 0.1459447294473648,
+      "newFacadeMAE": 0.10032248497009277,
+      "facadeReductionPct": 31.25994873046875,
+      "roofRegionReductionPct": 34.27545928955078,
+      "baseWholeMAE": 0.1442617028951645,
+      "newWholeMAE": 0.13239645957946777
+    }
+  ],
+  "limits": "Actual independent whole-photo dusk renders; masks fixed from source before render. Roof rectangle includes sky. Photometric metric is not full realism proof. Eye day/night separate geometry checks."
+}
