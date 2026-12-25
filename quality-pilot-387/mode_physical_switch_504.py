@@ -90,3 +90,36 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes and ma.name.startswith('landmark 603 true day architecture'):
    q=ma.node_tree.nodes.get('603 observed day architecture toggle')
    if q:q.outputs[0].default_value=float(mode=='day')
+
+# 617: fixed measured Customs tower with real photo walls; reversible
+# photo radiance and separate physical luminous clock disks at dusk/night.
+prior_mode_617=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_617(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('617 '):
+   for key,val in [('617 true day radiance',float(mode=='day')),('617 true dusk radiance',float(mode=='dusk')),('617 night masonry glow',.25 if mode=='night' else 0.)]:
+    q=ma.node_tree.nodes.get(key)
+    if q:q.outputs[0].default_value=val
+ for o in bpy.data.objects:
+  if o.name.startswith('landmark 178407318 part 617 luminous dial'):
+   o.hide_render=mode=='day'
+
+# 623: measured HSBC curved roof, observed dusk color and modeled night wash.
+prior_mode_623=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_623(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('623 '):
+   for key,val in [('623 actual dusk roof radiance',float(mode=='dusk')),('623 night architectural glow',.18 if mode=='night' else 0.)]:
+    q=ma.node_tree.nodes.get(key)
+    if q:q.outputs[0].default_value=val
+
+# 628: calibrated dusk-only fallback for newly measured masonry.
+prior_mode_628=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_628(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('617 '):
+   q=ma.node_tree.nodes.get('628 calibrated dusk stone')
+   if q:q.outputs[0].default_value=.78 if mode=='dusk' else 0.
