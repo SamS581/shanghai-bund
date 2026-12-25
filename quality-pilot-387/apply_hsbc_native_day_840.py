@@ -62,3 +62,4 @@ for o in bpy.data.objects:
   o.data.materials[j]=patch_mat(ma,'840 native recessed '+o.name+' '+str(j),recess,b['extentAlongHeightM'],False);report['materials'].append(o.data.materials[j].name)
 (d/'scene-840-report.json').write_text(json.dumps(report,indent=2));print('840 corrected fixed HSBC facade',len(report['materials']),report['geometry'],flush=True)
 exec(compile((p/"apply_hsbc_six_columns_843.py").read_text(),"843 source-anchored paired shafts","exec"),{"__name__":"__main__"})
+exec(compile((p/"recess_hsbc_duplicate_shell_847.py").read_text(),"847 keep generic shell behind actual columns","exec"),{"__name__":"__main__"})
