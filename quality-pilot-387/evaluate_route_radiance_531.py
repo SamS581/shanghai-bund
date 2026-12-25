@@ -11,7 +11,7 @@ for q in json.load(open(refs/'cases-private.json')):
  k=q['label'];B=base/(k+'-base.png')
  if not B.exists():continue
  A=arr(refs/(k+'.png'));mask=np.array(Image.open(refs/(k+'-mask.png')))>0;b=np.array(Image.open(refs/(k+'-skyline-band.png')))>0;x0,y0,x1,y1=boxes[k];water=(X>=x0)&(X<x1)&(Y>=y0)&(Y<y1);r={'case':k,'fixedBuildingPixels':int(mask.sum()),'fixedWaterRectanglePixels':int(water.sum())}
- for v in ('base','route-four','route-four-water'):
+ for v in ('base','route-four','route-four-water','route-smooth-virtual-water'):
   f=B if v=='base' else d/(k+'-'+v+'.png')
   if not f.exists():continue
   a=arr(f);err=abs(A-a);r[v]={'buildingMAE':float(err[mask].mean()),'skylineBandMAE':float(err[b].mean()),'waterRectangleMAE':float(err[water].mean())}

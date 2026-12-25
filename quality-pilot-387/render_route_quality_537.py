@@ -16,10 +16,10 @@ args=sys.argv[sys.argv.index('--')+1:]
 assert len(args)==7,'required: z heading mode lateral resolution samples variant'
 z=float(args[0]);head=args[1];mode=args[2];lateral=float(args[3]);resolution=int(args[4]);samples=int(args[5]);variant=args[6]
 assert mode in ('day','dusk','night') and head in refs
-assert variant in ('base','route-four','route-four-water','route-virtual-water','route-smooth-virtual-water')
-env=np.array(json.load(open(p/'physical-walk-envelope-500.json'))['samples'])
-assert env[0,0]<=z<=env[-1,0], 'station outside validated physical envelope'
-x0=float(np.interp(z,env[:,0],env[:,1]));lo=float(np.interp(z,env[:,0],env[:,2]));hi=float(np.interp(z,env[:,0],env[:,3]));assert lo<=lateral<=hi,'lateral outside conservative envelope'
+assert variant in ('base','route-four','route-four-water','route-virtual-water','route-smooth-virtual-water','route-smooth-virtual-consensus-water')
+envelope=np.array(json.load(open(p/'physical-walk-envelope-500.json'))['samples'])
+assert envelope[0,0]<=z<=envelope[-1,0], 'station outside validated physical envelope'
+x0=float(np.interp(z,envelope[:,0],envelope[:,1]));lo=float(np.interp(z,envelope[:,0],envelope[:,2]));hi=float(np.interp(z,envelope[:,0],envelope[:,3]));assert lo<=lateral<=hi,'lateral outside conservative envelope'
 x=x0+lateral;C=Vector((x,gy(x,z)+1.65,z));q=refs[head];R=Quaternion(q['quatWXYZ']).to_matrix()
 mode_setup(mode);apply_optional_mode(mode,enable_near=True,enable_day_ground=True)
 cam=s.camera;cam.location=M@C;cam.rotation_euler=(M@R.transposed()@Matrix(((1,0,0),(0,-1,0),(0,0,-1)))).to_euler();cam.data.sensor_fit='HORIZONTAL';cam.data.sensor_width=36;cam.data.lens=36/(2*math.tan(math.radians(q['fov'])/2));cam.data.shift_x=cam.data.shift_y=0.;cam.data.clip_end=5000.
@@ -31,7 +31,7 @@ if mode=='dusk' and variant!='base':
   nearest=sorted(sources.values(),key=lambda q:abs(q['C'][2]-C.z))[:4];assert len(nearest)==4 and max(abs(q['C'][2]-C.z) for q in nearest)<20
   ids=[q['sourceId'] for q in nearest];ds=np.array([abs(q['C'][2]-C.z) for q in nearest]);w=1/(ds+1.5)**1.75;weights=(w/w.sum()).tolist()
  o=new_proxy(ids,weights,virtualC=C if 'virtual' in variant else None);restore=cut_solid(ids)
- if variant.endswith('-water'):restore.append(water_sources(ids,weights))
+ if variant.endswith('-water'):restore.append(water_sources(ids,weights,consensus='consensus' in variant))
 else:variant='base'
 qa=p/'route-quality-537';qa.mkdir(exist_ok=True);s.render.use_persistent_data=False;s.cycles.use_denoising=False;s.cycles.samples=samples;s.cycles.adaptive_threshold=.035;s.render.resolution_x=s.render.resolution_y=resolution;s.render.resolution_percentage=100
 exec(compile((p/'actual_render_passes_417.py').read_text(),'actual_passes','exec'));outnodes=add_passes()

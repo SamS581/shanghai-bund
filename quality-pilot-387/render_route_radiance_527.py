@@ -70,8 +70,17 @@ def cut_solid(ids):
    alphaUnion=sc(n,l,'MAXIMUM',alphaUnion,sc(n,l,'MULTIPLY',im.outputs['Alpha'],far));sky=sc(n,l,'ADD',sky,sc(n,l,'MULTIPLY',sep.outputs[0],far))
   gate=sc(n,l,'MAXIMUM',alphaUnion,sc(n,l,'GREATER_THAN',sky,2.5));tr=n.new('ShaderNodeBsdfTransparent');m=n.new('ShaderNodeMixShader');l.new(gate,m.inputs[0]);l.new(old,m.inputs[1]);l.new(tr.outputs[0],m.inputs[2]);l.new(m.outputs[0],out.inputs['Surface']);restore.append((n,l,out,old,list(set(n)-prior)))
  return restore
-def water_sources(ids,weights):
- ma=bpy.data.materials['rough Huangpu water'];n=ma.node_tree.nodes;l=ma.node_tree.links;out=next(q for q in n if q.type=='OUTPUT_MATERIAL');old=out.inputs['Surface'].links[0].from_socket;prior=set(n);color,alpha=blend_sources(n,l,ids,weights,water=True);em=n.new('ShaderNodeEmission');l.new(color,em.inputs[0]);m=n.new('ShaderNodeMixShader');l.new(sc(n,l,'MULTIPLY',alpha,.82),m.inputs[0]);l.new(old,m.inputs[1]);l.new(em.outputs[0],m.inputs[2]);l.new(m.outputs[0],out.inputs['Surface']);return (n,l,out,old,list(set(n)-prior))
+def water_sources(ids,weights,consensus=False):
+ ma=bpy.data.materials['rough Huangpu water'];n=ma.node_tree.nodes;l=ma.node_tree.links;out=next(q for q in n if q.type=='OUTPUT_MATERIAL');old=out.inputs['Surface'].links[0].from_socket;prior=set(n);color,alpha=blend_sources(n,l,ids,weights,water=True)
+ if consensus:
+  # Suppress inconsistent photographed radiance from moving/wave/boat
+  # occlusions. Retain PBR when neighboring views disagree, not a ghost.
+  mean=n.new('ShaderNodeRGBToBW');l.new(color,mean.inputs[0]);variance=0.
+  for k,w in zip(ids,weights):
+   im,_,_=source_projection(n,l,k,water=True);v=n.new('ShaderNodeRGBToBW');l.new(im.outputs['Color'],v.inputs[0]);diff=sc(n,l,'SUBTRACT',v.outputs[0],mean.outputs[0]);weight=sc(n,l,'MULTIPLY',im.outputs['Alpha'],w);variance=sc(n,l,'ADD',variance,sc(n,l,'MULTIPLY',sc(n,l,'MULTIPLY',diff,diff),weight))
+  std=sc(n,l,'SQRT',sc(n,l,'DIVIDE',variance,sc(n,l,'MAXIMUM',alpha,.0001)),0.)
+  gate=n.new('ShaderNodeMapRange');gate.clamp=True;gate.inputs['From Min'].default_value=.025;gate.inputs['From Max'].default_value=.12;gate.inputs['To Min'].default_value=1.;gate.inputs['To Max'].default_value=0.;l.new(std,gate.inputs['Value']);alpha=sc(n,l,'MULTIPLY',alpha,gate.outputs[0])
+ em=n.new('ShaderNodeEmission');l.new(color,em.inputs[0]);m=n.new('ShaderNodeMixShader');l.new(sc(n,l,'MULTIPLY',alpha,.82),m.inputs[0]);l.new(old,m.inputs[1]);l.new(em.outputs[0],m.inputs[2]);l.new(m.outputs[0],out.inputs['Surface']);return (n,l,out,old,list(set(n)-prior))
 args=sys.argv[sys.argv.index('--')+1:];variants=args[0].split(',');labels=args[1:];cases={q['label']:q for q in json.load(open(p/'skyline-holdouts-506/cases-private.json'))};s.render.use_persistent_data=True;s.cycles.use_denoising=False;s.cycles.samples=16;s.cycles.adaptive_threshold=.045;s.render.resolution_x=s.render.resolution_y=640;s.render.resolution_percentage=100
 if os.environ.get('BUND_DIVERSIFY_CROWD')=='1':exec(compile((p/'apply_crowd_diversity_534.py').read_text(),'crowd_diversity','exec'))
 crowdState={o.name:o.hide_render for o in bpy.data.objects if o.name.startswith(('crowd CC0','scanned visitor','HSRD visitor'))}
@@ -87,7 +96,7 @@ for label in labels:
   if file.exists() and file.stat().st_size>5000:continue
   if variant!='base':
    o=new_proxy(ids,weights,virtualC=C if 'virtual' in variant else None);restore=cut_solid(ids)
-   if variant.endswith('-water'):restore.append(water_sources(ids,weights))
+   if variant.endswith('-water'):restore.append(water_sources(ids,weights,consensus='consensus' in variant))
   s.render.filepath=str(file);t=time.time();bpy.ops.render.render(write_still=True);assert file.stat().st_size>5000
   report.append({'case':label,'variant':variant,'actual':True,'nearestSourceDistanceM':float(abs(sources[ids[0]]['C'][2]-C.z)),'sourceSpanM':float(max(sources[k]['C'][2] for k in ids)-min(sources[k]['C'][2] for k in ids)),'sourceCount':len(ids),'seconds':time.time()-t});(qa/'report.json').write_text(json.dumps(report,indent=2));print(report[-1],flush=True)
   if variant!='base':clear(o,restore)

@@ -1,0 +1,120 @@
+{
+  "actualWholePhotoHoldouts": [
+    {
+      "case": "-40.70-holdout",
+      "fixedBuildingPixels": 56671,
+      "fixedWaterRectanglePixels": 32800,
+      "base": {
+        "buildingMAE": 0.10696916282176971,
+        "skylineBandMAE": 0.1051424965262413,
+        "waterRectangleMAE": 0.05975271016359329
+      },
+      "route-four": {
+        "buildingMAE": 0.06414178758859634,
+        "skylineBandMAE": 0.06551852822303772,
+        "waterRectangleMAE": 0.05610046908259392
+      },
+      "route-four-water": {
+        "buildingMAE": 0.06414293497800827,
+        "skylineBandMAE": 0.0655178427696228,
+        "waterRectangleMAE": 0.046793919056653976
+      },
+      "route-smooth-virtual-water": {
+        "buildingMAE": 0.06431709229946136,
+        "skylineBandMAE": 0.06572840362787247,
+        "waterRectangleMAE": 0.0466693751513958
+      }
+    },
+    {
+      "case": "29.97-holdout",
+      "fixedBuildingPixels": 57435,
+      "fixedWaterRectanglePixels": 31200,
+      "base": {
+        "buildingMAE": 0.08865965157747269,
+        "skylineBandMAE": 0.09198018908500671,
+        "waterRectangleMAE": 0.06757403165102005
+      },
+      "route-smooth-virtual-water": {
+        "buildingMAE": 0.057115837931632996,
+        "skylineBandMAE": 0.06024275720119476,
+        "waterRectangleMAE": 0.051391154527664185
+      }
+    },
+    {
+      "case": "69.38-holdout",
+      "fixedBuildingPixels": 58594,
+      "fixedWaterRectanglePixels": 32800,
+      "base": {
+        "buildingMAE": 0.087595134973526,
+        "skylineBandMAE": 0.08924692869186401,
+        "waterRectangleMAE": 0.06056675314903259
+      },
+      "route-smooth-virtual-water": {
+        "buildingMAE": 0.05745389312505722,
+        "skylineBandMAE": 0.05849684029817581,
+        "waterRectangleMAE": 0.04469002038240433
+      }
+    },
+    {
+      "case": "92.93-holdout",
+      "fixedBuildingPixels": 60748,
+      "fixedWaterRectanglePixels": 32800,
+      "base": {
+        "buildingMAE": 0.08129685372114182,
+        "skylineBandMAE": 0.08229835331439972,
+        "waterRectangleMAE": 0.055491432547569275
+      },
+      "route-smooth-virtual-water": {
+        "buildingMAE": 0.05193321779370308,
+        "skylineBandMAE": 0.054299090057611465,
+        "waterRectangleMAE": 0.031734175980091095
+      }
+    },
+    {
+      "case": "142.73-holdout",
+      "fixedBuildingPixels": 25798,
+      "fixedWaterRectanglePixels": 32800,
+      "base": {
+        "buildingMAE": 0.1438368558883667,
+        "skylineBandMAE": 0.13574986159801483,
+        "waterRectangleMAE": 0.07609062641859055
+      },
+      "route-smooth-virtual-water": {
+        "buildingMAE": 0.04931491240859032,
+        "skylineBandMAE": 0.05067926272749901,
+        "waterRectangleMAE": 0.03918403759598732
+      }
+    },
+    {
+      "case": "229.18-holdout",
+      "fixedBuildingPixels": 68993,
+      "fixedWaterRectanglePixels": 57225,
+      "base": {
+        "buildingMAE": 0.0511937141418457,
+        "skylineBandMAE": 0.052059952169656754,
+        "waterRectangleMAE": 0.053048182278871536
+      },
+      "route-four": {
+        "buildingMAE": 0.03517423942685127,
+        "skylineBandMAE": 0.03591746836900711,
+        "waterRectangleMAE": 0.052159570157527924
+      },
+      "route-four-water": {
+        "buildingMAE": 0.035176683217287064,
+        "skylineBandMAE": 0.03591917082667351,
+        "waterRectangleMAE": 0.040610797703266144
+      },
+      "route-smooth-virtual-water": {
+        "buildingMAE": 0.03507884219288826,
+        "skylineBandMAE": 0.035775452852249146,
+        "waterRectangleMAE": 0.04056056588888168
+      }
+    }
+  ],
+  "meanBuildingErrorReduction": 0.4366669248054712,
+  "meanWaterRectangleErrorReduction": 0.31754864236620806,
+  "buildingImprovedCount": 6,
+  "waterImprovedCount": 6,
+  "selection": "Smooth local virtual proxy selected as dusk distant quality experiment only, source coverage route-wide, six actual heldouts and structural eye-height transition tested. Existing physical city fallback and alternate modes retained. Foreground and overall realism still incomplete.",
+  "limits": "Metrics are fixed region; some water reflections/occlusions remain imperfect. This is view-dependent distant appearance, not a globally static surveyed 3D city, and not a verified realtime build."
+}
