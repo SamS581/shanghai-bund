@@ -1,0 +1,35 @@
+{
+  "cameraWorldM": [
+    171.20935680751094,
+    -0.43666419725091604,
+    422.0915475176465
+  ],
+  "R": [
+    [
+      -0.9987323786488213,
+      0.026086587020710223,
+      0.04304794787301914
+    ],
+    [
+      -0.01539351128885279,
+      -0.9725429477104164,
+      0.2322138123991207
+    ],
+    [
+      0.047923643941870916,
+      0.2312567941409397,
+      0.9717116956767514
+    ]
+  ],
+  "focalPx": 3667.653182889807,
+  "controlErrorsPx": [
+    8.801868052297591,
+    0.34473279202282076,
+    72.8950576129526
+  ],
+  "heldoutSilhouetteMedianPx": 7.097465905006402,
+  "heldoutSilhouetteMaxPx": 61.00615591665564,
+  "trainingSilhouetteMedianPx": 7.1666385924091855,
+  "accepted": false,
+  "limits": "Historical 2013 close source camera, estimated from approximate physical model and manual controls. Held-out silhouette rows in same photograph, not independent camera. Do not claim exact facade calibration or transfer if rejected."
+}

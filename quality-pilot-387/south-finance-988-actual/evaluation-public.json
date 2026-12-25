@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "case": "holdout-143",
+      "fixedRoi": [
+        320,
+        130,
+        422,
+        420
+      ],
+      "base": {
+        "fixedTowerMAE": 0.08327371877306251,
+        "wholeMAE": 0.1080925773740869
+      },
+      "candidate": {
+        "fixedTowerMAE": 0.07553116175476275,
+        "wholeMAE": 0.10808407343329489
+      }
+    },
+    {
+      "case": "holdout-229",
+      "fixedRoi": [
+        307,
+        85,
+        438,
+        445
+      ],
+      "base": {
+        "fixedTowerMAE": 0.0616630633027879,
+        "wholeMAE": 0.11307730680507498
+      },
+      "candidate": {
+        "fixedTowerMAE": 0.07496299622478339,
+        "wholeMAE": 0.11690107650903497
+      }
+    }
+  ],
+  "limits": "Matched whole-photo reserve views. Two held-out tower ROIs fixed before render. Compare apparent geometry, foreground occlusion and textures."
+}

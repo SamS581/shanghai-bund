@@ -1,0 +1,7 @@
+# Checkpoint 625 – actual southern tower independent render review
+
+Both 988 source-camera heldouts complete with actual Cycles on the newer geometry after correctly hiding the old 474 proxy. Fixed-region MAE improves 9.3% at 143m but worsens 21.6% at 229m. New crown silhouette is more coherent but smooth blue physical material loses native detail. Keep old dusk selection until new shape/material proves stronger. Night eye actual replacement is running separately. Neighboring oversized generic blocks still visibly dominate two heldouts; explicit scene ray-ID and mapped object export prepared.
+
+1001/1005 native crown atlas trials are too sparse/blurred, 1001 has sky leaks despite training gates. Reject both for now. 1002 physical glass-pane rib detail is staged. 1006 attempt to register licensed 2013 close historical photograph fails the reserved silhouette max (61px) and right corner (~73px) criteria; no projection or claim of calibrated texture. Use as geometry/material reference only.
+
+1003 higher-resolution calibrated longitudinal depth sweep at 1280×640, 156 log planes and subplane refinement running. 1004 composable core WIP selects verified Peace rear mass, native and coherent-window night candidates, and day/dusk paving; combined actual regression required before release. No final photoreal claim.

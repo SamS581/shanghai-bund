@@ -1,0 +1,37 @@
+{
+  "primary": "train-285",
+  "trainingViews": 6,
+  "sourceAgreementTexels": 69455,
+  "atlasSize": [
+    1024,
+    512
+  ],
+  "entireCrownCoverage": 0.1324748992919922,
+  "candidatePrimaryCounts": [
+    {
+      "view": "train-285",
+      "corroboratedTexels": 69546
+    },
+    {
+      "view": "train-235",
+      "corroboratedTexels": 76729
+    },
+    {
+      "view": "train-191",
+      "corroboratedTexels": 91782
+    },
+    {
+      "view": "train-150",
+      "corroboratedTexels": 99971
+    },
+    {
+      "view": "train-100",
+      "corroboratedTexels": 100277
+    },
+    {
+      "view": "train-59",
+      "corroboratedTexels": 62352
+    }
+  ],
+  "limits": "Resampled native photo pixels on measured/inferred crown. Back/unobserved sections not filled; manual conservative primary crown silhouette and single source plus one other color/semantic corroborating view, exact source registration not guaranteed. Dusk-only candidate."
+}
