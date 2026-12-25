@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "name": "train-ground-0",
+      "pixels": 9534,
+      "trainingMedianLinearRGBRatio": [
+        1.447602484671282,
+        1.0455848820664357,
+        0.6603254180804211
+      ],
+      "trainingMAE": 0.1511975604005301
+    },
+    {
+      "name": "train-ground-1",
+      "pixels": 42020,
+      "trainingMedianLinearRGBRatio": [
+        1.39846647758863,
+        1.093856047841551,
+        0.8474341979278154
+      ],
+      "trainingMAE": 0.1172797714247993
+    },
+    {
+      "name": "train-ground-2",
+      "pixels": 46388,
+      "trainingMedianLinearRGBRatio": [
+        1.0,
+        0.8212523959334628,
+        0.6456483201920833
+      ],
+      "trainingMAE": 0.12571814671448783
+    }
+  ],
+  "globalLinearDiffuseGain": [
+    1.2008781306717387,
+    0.9561369412561497,
+    0.7034246478383591
+  ],
+  "limits": "Fit using three existing frozen training photos only; actual holdout appearance test required. No post-processing gain to finished render."
+}

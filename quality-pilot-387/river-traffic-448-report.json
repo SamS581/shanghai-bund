@@ -1,0 +1,19 @@
+{
+  "vessels": [
+    {
+      "type": "Shanghai passenger ferry",
+      "lengthM": 30,
+      "beamM": 8.2,
+      "source": "Earlier photo-informed approximate authored vessel model, riverVessels.js"
+    },
+    {
+      "type": "historical Captain 8 cruise boat",
+      "lengthM": 66,
+      "beamM": 12.8,
+      "mastM": 31.7,
+      "source": "Earlier source-verified published dimensions, photo-informed procedural details"
+    }
+  ],
+  "animation": "Physical rigid vessel geometry travels mapped actual river cross section at approximate illustrative 2.9m/s; direct animated wake meshes",
+  "limits": "Representative traffic, not live vessel position or actual incident; materials and details estimated. No copied photo overlay of water or people."
+}

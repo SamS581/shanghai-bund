@@ -1,0 +1,52 @@
+{
+  "sourceModels": [
+    {
+      "slug": "walking-pedestrian-man",
+      "statureM": 1.77,
+      "sourceTriangles": 19204,
+      "sourceHeightM": 1.9022005796432495
+    },
+    {
+      "slug": "walking-pedestrian-woman",
+      "statureM": 1.64,
+      "sourceTriangles": 18878,
+      "sourceHeightM": 1.8977534770965576
+    },
+    {
+      "slug": "man-in-winter-coat",
+      "statureM": 1.8,
+      "sourceTriangles": 18888,
+      "sourceHeightM": 1.9024475812911987
+    },
+    {
+      "slug": "woman-in-winter-coat",
+      "statureM": 1.66,
+      "sourceTriangles": 19588,
+      "sourceHeightM": 1.902758002281189
+    },
+    {
+      "slug": "chinese-woman-in-casual-clothes",
+      "statureM": 1.65,
+      "sourceTriangles": 19348,
+      "sourceHeightM": 1.900014877319336
+    },
+    {
+      "slug": "tourist-with-camera",
+      "statureM": 1.76,
+      "sourceTriangles": 19592,
+      "sourceHeightM": 1.9106591939926147
+    }
+  ],
+  "instances": 291,
+  "densitySource": "Earlier frozen training camera anonymous pedestrian density bands; position samples are synthesized, not real visitor paths",
+  "excludedCartOverlap": 1,
+  "modelCounts": {
+    "walking-pedestrian-man": 69,
+    "walking-pedestrian-woman": 71,
+    "man-in-winter-coat": 42,
+    "woman-in-winter-coat": 32,
+    "chinese-woman-in-casual-clothes": 51,
+    "tourist-with-camera": 26
+  },
+  "limits": "Six actual freely released CC0 synthetic model meshes. Positions are anonymous population estimates. Static representative poses, no identity, animation or authentic individual reconstruction. No camera-facing cards."
+}

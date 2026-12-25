@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "case": "tile-08-held-0",
+      "maskPixels": 9366,
+      "radiance": {
+        "groundMAE": 0.10985919031289647,
+        "wholeMAE": 0.12831109295570078
+      },
+      "albedo": {
+        "groundMAE": 0.13356794636140454,
+        "wholeMAE": 0.1373450052764161
+      },
+      "calibrated-albedo": {
+        "groundMAE": 0.11743910319484048,
+        "wholeMAE": 0.13105337548792664
+      }
+    },
+    {
+      "case": "tile-09-held-0",
+      "maskPixels": 6648,
+      "radiance": {
+        "groundMAE": 0.07667921159639146,
+        "wholeMAE": 0.1297649441721133
+      },
+      "albedo": {
+        "groundMAE": 0.0673544748826125,
+        "wholeMAE": 0.12415038353304285
+      },
+      "calibrated-albedo": {
+        "groundMAE": 0.04810508639877933,
+        "wholeMAE": 0.1152523885711692
+      }
+    }
+  ],
+  "limits": "Training-only calibration, shared physical geometry and lights, frozen holdout masks. Mixed results against original radiance; do not globally select from two cases."
+}
