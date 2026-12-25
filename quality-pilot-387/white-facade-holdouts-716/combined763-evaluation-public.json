@@ -1,0 +1,48 @@
+{
+  "actual": true,
+  "results": [
+    {
+      "case": "white-29.97",
+      "candidate": {
+        "fullMAE": 0.12821979820728302,
+        "bottom120MAE": 0.21060049533843994
+      },
+      "street733": {
+        "fullMAE": 0.13159315288066864,
+        "bottom120MAE": 0.21157661080360413
+      },
+      "seat751": {
+        "fullMAE": 0.14123882353305817,
+        "bottom120MAE": 0.25136834383010864
+      },
+      "sky752": {
+        "fullMAE": 0.12273595482110977,
+        "bottom120MAE": 0.2100331038236618
+      },
+      "combined763": {
+        "fullMAE": 0.12477133423089981,
+        "bottom120MAE": 0.2039009928703308
+      }
+    },
+    {
+      "case": "white-49.75",
+      "candidate": {
+        "fullMAE": 0.1440020054578781,
+        "bottom120MAE": 0.24585723876953125
+      },
+      "street733": {
+        "fullMAE": 0.14638687670230865,
+        "bottom120MAE": 0.24797403812408447
+      },
+      "sky752": {
+        "fullMAE": 0.1391257345676422,
+        "bottom120MAE": 0.24469400942325592
+      },
+      "combined763": {
+        "fullMAE": 0.13746902346611023,
+        "bottom120MAE": 0.22754685580730438
+      }
+    }
+  ],
+  "limits": "Whole-photo independent source viewpoints; dynamic traffic and people differ, actual lower region includes unmodeled visitors. Translated views separate."
+}

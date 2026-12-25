@@ -1,0 +1,314 @@
+{
+  "trainingCameras": 144,
+  "wholePhotoHoldouts": 28,
+  "anchors": [
+    {
+      "stationM": -201.74618675486425,
+      "file": "anchor-00.png",
+      "trainingCameras": 18,
+      "supportedDirections": 31512
+    },
+    {
+      "stationM": -130.92093885136387,
+      "file": "anchor-01.png",
+      "trainingCameras": 36,
+      "supportedDirections": 31970
+    },
+    {
+      "stationM": -60.09569094786352,
+      "file": "anchor-02.png",
+      "trainingCameras": 38,
+      "supportedDirections": 25573
+    },
+    {
+      "stationM": 10.729556955636838,
+      "file": "anchor-03.png",
+      "trainingCameras": 36,
+      "supportedDirections": 24996
+    },
+    {
+      "stationM": 81.55480485913722,
+      "file": "anchor-04.png",
+      "trainingCameras": 38,
+      "supportedDirections": 31997
+    },
+    {
+      "stationM": 152.3800527626376,
+      "file": "anchor-05.png",
+      "trainingCameras": 43,
+      "supportedDirections": 32347
+    },
+    {
+      "stationM": 223.20530066613793,
+      "file": "anchor-06.png",
+      "trainingCameras": 38,
+      "supportedDirections": 31785
+    },
+    {
+      "stationM": 294.0305485696383,
+      "file": "anchor-07.png",
+      "trainingCameras": 18,
+      "supportedDirections": 15343
+    }
+  ],
+  "meanBase": 0.04608117521274835,
+  "meanGlobal764": 0.02814926064041044,
+  "meanSmooth766": 0.015099868161736854,
+  "improvedVsBase": 23,
+  "improvedVsGlobal": 25,
+  "results": [
+    {
+      "stationM": 281.91936264910646,
+      "skyPixels": 11574,
+      "base": 0.06502325087785721,
+      "global764": 0.052991438657045364,
+      "smooth766": 0.04870201274752617,
+      "anchorPair": 6,
+      "weight": 0.922276599019834
+    },
+    {
+      "stationM": 265.28639984022584,
+      "skyPixels": 12882,
+      "base": 0.008349188603460789,
+      "global764": 0.03986857086420059,
+      "smooth766": 0.013113154098391533,
+      "anchorPair": 6,
+      "weight": 0.6395615485658516
+    },
+    {
+      "stationM": 247.60370179337954,
+      "skyPixels": 13326,
+      "base": 0.008247379213571548,
+      "global764": 0.039117295295000076,
+      "smooth766": 0.010241161100566387,
+      "anchorPair": 6,
+      "weight": 0.2742529021850527
+    },
+    {
+      "stationM": 229.18002361203787,
+      "skyPixels": 11917,
+      "base": 0.007443861570209265,
+      "global764": 0.03846430405974388,
+      "smooth766": 0.009174066595733166,
+      "anchorPair": 6,
+      "weight": 0.020148492994081876
+    },
+    {
+      "stationM": 210.63573633663475,
+      "skyPixels": 12203,
+      "base": 0.009813294745981693,
+      "global764": 0.04038650915026665,
+      "smooth766": 0.011593088507652283,
+      "anchorPair": 5,
+      "weight": 0.9166896788195646
+    },
+    {
+      "stationM": 194.02469067501028,
+      "skyPixels": 15231,
+      "base": 0.009020732715725899,
+      "global764": 0.03613802418112755,
+      "smooth766": 0.01060446072369814,
+      "anchorPair": 5,
+      "weight": 0.6306245810459482
+    },
+    {
+      "stationM": 178.7333174300226,
+      "skyPixels": 30219,
+      "base": 0.01514395885169506,
+      "global764": 0.02922431007027626,
+      "smooth766": 0.009726295247673988,
+      "anchorPair": 5,
+      "weight": 0.3123184474524314
+    },
+    {
+      "stationM": 163.87768752095553,
+      "skyPixels": 25052,
+      "base": 0.02387295849621296,
+      "global764": 0.026922093704342842,
+      "smooth766": 0.012402891181409359,
+      "anchorPair": 5,
+      "weight": 0.07050455402868433
+    },
+    {
+      "stationM": 142.72852585640294,
+      "skyPixels": 16896,
+      "base": 0.020153511315584183,
+      "global764": 0.03680524602532387,
+      "smooth766": 0.010813749395310879,
+      "anchorPair": 4,
+      "weight": 0.9493506975192227
+    },
+    {
+      "stationM": 121.38968304146255,
+      "skyPixels": 28169,
+      "base": 0.022537359967827797,
+      "global764": 0.01908944919705391,
+      "smooth766": 0.009002395905554295,
+      "anchorPair": 4,
+      "weight": 0.5931715756721126
+    },
+    {
+      "stationM": 92.92993373975833,
+      "skyPixels": 11483,
+      "base": 0.04021187126636505,
+      "global764": 0.014129326678812504,
+      "smooth766": 0.009326402097940445,
+      "anchorPair": 4,
+      "weight": 0.06909935854046462
+    },
+    {
+      "stationM": 69.37667332666152,
+      "skyPixels": 11123,
+      "base": 0.04911908879876137,
+      "global764": 0.011568916030228138,
+      "smooth766": 0.007055320311337709,
+      "anchorPair": 3,
+      "weight": 0.9214708707351337
+    },
+    {
+      "stationM": 49.75304078479326,
+      "skyPixels": 11449,
+      "base": 0.05790875852108002,
+      "global764": 0.014264681376516819,
+      "smooth766": 0.010726102627813816,
+      "anchorPair": 3,
+      "weight": 0.5762089657284822
+    },
+    {
+      "stationM": 29.966851592726115,
+      "skyPixels": 11548,
+      "base": 0.057454533874988556,
+      "global764": 0.013457215391099453,
+      "smooth766": 0.0070257848128676414,
+      "anchorPair": 3,
+      "weight": 0.1812490809321897
+    },
+    {
+      "stationM": 20.340224778697717,
+      "skyPixels": 12435,
+      "base": 0.06710859388113022,
+      "global764": 0.022882597520947456,
+      "smooth766": 0.01343792024999857,
+      "anchorPair": 3,
+      "weight": 0.05024261468570518
+    },
+    {
+      "stationM": 10.290354944106852,
+      "skyPixels": 11842,
+      "base": 0.06482642889022827,
+      "global764": 0.02183421701192856,
+      "smooth766": 0.013475731946527958,
+      "anchorPair": 2,
+      "weight": 0.9998851120356941
+    },
+    {
+      "stationM": -12.200866607210642,
+      "skyPixels": 12320,
+      "base": 0.05518907681107521,
+      "global764": 0.013438163325190544,
+      "smooth766": 0.009164498187601566,
+      "anchorPair": 2,
+      "weight": 0.7534110156615763
+    },
+    {
+      "stationM": -31.09613134466322,
+      "skyPixels": 19213,
+      "base": 0.05012911558151245,
+      "global764": 0.01791093870997429,
+      "smooth766": 0.012044706381857395,
+      "anchorPair": 2,
+      "weight": 0.3656632090480615
+    },
+    {
+      "stationM": -40.70001819274397,
+      "skyPixels": 11359,
+      "base": 0.06481008231639862,
+      "global764": 0.022648822516202927,
+      "smooth766": 0.013090160675346851,
+      "anchorPair": 2,
+      "weight": 0.18391035994075752
+    },
+    {
+      "stationM": -52.822378706699816,
+      "skyPixels": 11388,
+      "base": 0.05418603494763374,
+      "global764": 0.018389267846941948,
+      "smooth766": 0.016595887020230293,
+      "anchorPair": 2,
+      "weight": 0.02947201613913723
+    },
+    {
+      "stationM": -66.07831052247171,
+      "skyPixels": 10893,
+      "base": 0.08123932033777237,
+      "global764": 0.035428643226623535,
+      "smooth766": 0.02516227960586548,
+      "anchorPair": 1,
+      "weight": 0.9797998034537685
+    },
+    {
+      "stationM": -82.5237932673948,
+      "skyPixels": 10305,
+      "base": 0.06124801188707352,
+      "global764": 0.015529361553490162,
+      "smooth766": 0.012495618313550949,
+      "anchorPair": 1,
+      "weight": 0.7626739617010866
+    },
+    {
+      "stationM": -98.2202327553146,
+      "skyPixels": 11858,
+      "base": 0.059061199426651,
+      "global764": 0.02492225542664528,
+      "smooth766": 0.026608966290950775,
+      "anchorPair": 1,
+      "weight": 0.4426768733553888
+    },
+    {
+      "stationM": -116.80300677150845,
+      "skyPixels": 11469,
+      "base": 0.047749292105436325,
+      "global764": 0.014585494995117188,
+      "smooth766": 0.02298172190785408,
+      "anchorPair": 1,
+      "weight": 0.10336214360856509
+    },
+    {
+      "stationM": -139.36926315784945,
+      "skyPixels": 12463,
+      "base": 0.05126557499170303,
+      "global764": 0.015552544966340065,
+      "smooth766": 0.018409833312034607,
+      "anchorPair": 0,
+      "weight": 0.9607084396346377
+    },
+    {
+      "stationM": -159.66846049455933,
+      "skyPixels": 30392,
+      "base": 0.06726477295160294,
+      "global764": 0.038790006190538406,
+      "smooth766": 0.01790451630949974,
+      "anchorPair": 0,
+      "weight": 0.6394926457800253
+    },
+    {
+      "stationM": -179.6912486585279,
+      "skyPixels": 30145,
+      "base": 0.0676530972123146,
+      "global764": 0.03869736194610596,
+      "smooth766": 0.017024673521518707,
+      "anchorPair": 0,
+      "weight": 0.2305161877964932
+    },
+    {
+      "stationM": -195.41082953095375,
+      "skyPixels": 30435,
+      "base": 0.10424255579710007,
+      "global764": 0.07514224201440811,
+      "smooth766": 0.024892909452319145,
+      "anchorPair": 0,
+      "weight": 0.022572742195082162
+    }
+  ],
+  "limits": "Training-only directional appearance anchors representing captured dusk progression. Position-conditioned smooth transition is an approximation of time/exposure variation, not an exact physical atmosphere at one instant. Actual renderer validation pending."
+}
