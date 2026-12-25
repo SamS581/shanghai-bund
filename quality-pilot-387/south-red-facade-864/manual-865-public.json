@@ -1,0 +1,87 @@
+{
+  "tracks": {
+    "leftGableApex": {
+      "worldM": [
+        -23.79701201183586,
+        11.320611587179561,
+        260.6987202937786
+      ],
+      "trainingMedianPx": 2.174279373360556,
+      "reservedPx": 25.146350169647093,
+      "errorsPx": {
+        "view-175": 0.3805525922307538,
+        "view-183": 2.730235472428639,
+        "view-191": 5.686279812093698,
+        "view-199": 1.618323274292473,
+        "view-207": 25.146350169647093
+      },
+      "accepted": false
+    },
+    "rightGableApex": {
+      "worldM": [
+        -31.514609471105064,
+        11.241874713295841,
+        244.96177969230965
+      ],
+      "trainingMedianPx": 8.238890214770379,
+      "reservedPx": 16.898270049000015,
+      "errorsPx": {
+        "view-175": 8.703172583672385,
+        "view-183": 7.774607845868374,
+        "view-191": 7.553570368203705,
+        "view-199": 11.701853036822122,
+        "view-207": 16.898270049000015
+      },
+      "accepted": false
+    },
+    "leftLowerBrightWindow": {
+      "worldM": [
+        -25.453279988985653,
+        1.6508012347015277,
+        260.4946439300866
+      ],
+      "trainingMedianPx": 1.0256425931256523,
+      "reservedPx": 2.8687712121055124,
+      "errorsPx": {
+        "view-175": 0.2854099472701092,
+        "view-183": 1.1934722697642914,
+        "view-191": 0.8578129164870132,
+        "view-199": 1.4681986017614441,
+        "view-207": 2.8687712121055124
+      },
+      "accepted": true
+    },
+    "rightLowerBrightWindow": {
+      "worldM": [
+        -30.053379373906083,
+        1.6404896318176871,
+        244.2795951766018
+      ],
+      "trainingMedianPx": 0.5888997377112768,
+      "reservedPx": 3.563243348222886,
+      "errorsPx": {
+        "view-175": 0.41745528739724114,
+        "view-183": 0.7603441880253123,
+        "view-191": 0.40973635858126645,
+        "view-199": 1.5631146347588911,
+        "view-207": 3.563243348222886
+      },
+      "accepted": true
+    }
+  },
+  "lowerWindowPlaneCenterXZ": [
+    -27.75332968144587,
+    252.3871195533442
+  ],
+  "eastNormalXZ": [
+    0.9620358660827,
+    -0.2729230521053678
+  ],
+  "alongAxisXZ": [
+    -0.2729230521053678,
+    -0.9620358660827
+  ],
+  "horizontalDistanceBetweenWindowCentersM": 16.8549316352525,
+  "accepted": false,
+  "limits": "Approximate manual identified architectural controls; if tracking ambiguous or reserved errors high, reject or refit from unambiguous exact features. No holdout texture. Gable peaks may lie behind facade plane; do not treat them as coplanar."
+}

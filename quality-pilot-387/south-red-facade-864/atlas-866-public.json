@@ -1,0 +1,75 @@
+{
+  "centerXZ": [
+    -27.75332968144587,
+    252.3871195533442
+  ],
+  "eastNormalXZ": [
+    0.9620358660827,
+    -0.2729230521053678
+  ],
+  "alongAxisXZ": [
+    -0.2729230521053678,
+    -0.9620358660827
+  ],
+  "boundsAlongHeightM": [
+    -14.224945044475131,
+    10.828396225274087,
+    -0.9069120380794571,
+    8.358763794538065
+  ],
+  "sourceEdgeBoundsPerView": [
+    [
+      -14.457919486457328,
+      11.443477796086647,
+      -0.8049281112083917,
+      9.033404039845024
+    ],
+    [
+      -14.341449540772663,
+      12.19100607561277,
+      -1.0088959649505225,
+      8.006129509612794
+    ],
+    [
+      -13.821869308671362,
+      10.19874099462279,
+      -1.4377553426084604,
+      8.116817983169994
+    ],
+    [
+      -14.108440548177597,
+      10.213314654461525,
+      0.6090238769671301,
+      8.600709605906136
+    ]
+  ],
+  "resolution": [
+    1024,
+    480
+  ],
+  "sourceCoverage": 0.8455952962239583,
+  "multipleSourcePixels": 334896,
+  "sources": [
+    {
+      "key": "view-175",
+      "validPixels": 386976,
+      "frontCosine": 0.8321160086563922
+    },
+    {
+      "key": "view-191",
+      "validPixels": 301746,
+      "frontCosine": 0.9003430795900386
+    },
+    {
+      "key": "view-183",
+      "validPixels": 246804,
+      "frontCosine": 0.8646288249237489
+    },
+    {
+      "key": "view-199",
+      "validPixels": 174907,
+      "frontCosine": 0.9363481199168563
+    }
+  ],
+  "limits": "Plane supported by two accepted manual window axes; edges approximate source rectangle intersections, native dusk appearances include captured illumination. Source semantic mask excludes non-building; no holdout used; existing map/actual rendered check required."
+}
