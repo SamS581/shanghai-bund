@@ -1,0 +1,99 @@
+{
+  "areaBoundsXZ": [
+    8,
+    99,
+    21,
+    123
+  ],
+  "priorTile": {
+    "tile": "tile-08",
+    "slopeDzDx": -0.2700249675543484,
+    "pitchM": 5.5,
+    "phaseCenter": 0.565,
+    "bandWidthFraction": 0.15,
+    "darkRGBGray": 0.4086274509803921,
+    "lightRGBGray": 0.5207843137254902,
+    "supportSamples": 23762,
+    "contrast": 0.11215686274509806,
+    "objective": 0.020244839632184066
+  },
+  "selectedSlopeDzDx": -0.185625,
+  "trainingProfileScore": 0.06355927240335746,
+  "bands": [
+    {
+      "centerPhaseZMinusSlopeXM": 106.0125,
+      "widthM": 1.575,
+      "reservedDarkSamples": 4809,
+      "reservedContrast": 0.20449831129826967,
+      "qualified": true
+    },
+    {
+      "centerPhaseZMinusSlopeXM": 111.4875,
+      "widthM": 0.6749999999999943,
+      "reservedDarkSamples": 2202,
+      "reservedContrast": 0.17284280102932514,
+      "qualified": true
+    },
+    {
+      "centerPhaseZMinusSlopeXM": 116.5125,
+      "widthM": 1.575,
+      "reservedDarkSamples": 5604,
+      "reservedContrast": 0.17395339890381795,
+      "qualified": true
+    },
+    {
+      "centerPhaseZMinusSlopeXM": 122.92500000000001,
+      "widthM": 0.7499999999999971,
+      "reservedDarkSamples": 2731,
+      "reservedContrast": 0.15945359090238775,
+      "qualified": true
+    }
+  ],
+  "qualifiedBands": 4,
+  "extensionStrips": [
+    {
+      "xRangeM": [
+        21,
+        23
+      ],
+      "samples": 27848,
+      "priorContrast": 0.11410463239565077,
+      "candidateContrast": 0.17090117461076304
+    },
+    {
+      "xRangeM": [
+        23,
+        25
+      ],
+      "samples": 26047,
+      "priorContrast": 0.05880580791390677,
+      "candidateContrast": 0.1353478371941676
+    },
+    {
+      "xRangeM": [
+        25,
+        27
+      ],
+      "samples": 23927,
+      "priorContrast": 0.0400881359406704,
+      "candidateContrast": 0.05916335319773536
+    }
+  ],
+  "priorReserved": {
+    "darkSamples": 11608,
+    "lightSamples": 70925,
+    "meanDarkRGBGray": 0.3929922155771641,
+    "meanLightRGBGray": 0.47971841746862875,
+    "darkLightContrast": 0.08672620189146468
+  },
+  "candidateReserved": {
+    "darkSamples": 15346,
+    "lightSamples": 67187,
+    "meanDarkRGBGray": 0.32299164467392166,
+    "meanLightRGBGray": 0.5005321359521367,
+    "darkLightContrast": 0.17754049127821508
+  },
+  "trainingPixels": 153469,
+  "reservedPixels": 82533,
+  "limits": "Actual 2026 native route training ground orthorectification, dark band fit to x=8\u201321/z=99\u2013123 only, reserved disjoint spatial strips not independent source camera checks. Lamp lighting/semantic noise may affect color and widths. Do not replace whole-tile stripe pattern before actual translated day/dusk comparison."
+}

@@ -1,0 +1,228 @@
+{
+  "gridM": 0.035,
+  "boundsXZ": [
+    7.0,
+    74.0,
+    36.400000000000006,
+    123.0
+  ],
+  "shape": [
+    1400,
+    840
+  ],
+  "sources": 6,
+  "connectedSources": [
+    0,
+    1,
+    2
+  ],
+  "qualifiedEdges": [
+    {
+      "from": 1,
+      "to": 0,
+      "matches": 74,
+      "trainInliers": 44,
+      "reserveMatches": 15,
+      "reserveMedianBeforeCm": 47.548484802246094,
+      "reserveMedianAfterCm": 10.369025254439912,
+      "scale": 0.9456882711740262,
+      "rotationDeg": -1.7852289962168677,
+      "shiftMAtMatchedCenter": 0.4637693654364906,
+      "qualified": true,
+      "A": [
+        [
+          0.9452292576611835,
+          0.029461104823251746,
+          -21.446860046279003
+        ],
+        [
+          -0.029461104823251746,
+          0.9452292576611835,
+          84.91420495451624
+        ]
+      ]
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "matches": 120,
+      "trainInliers": 83,
+      "reserveMatches": 23,
+      "reserveMedianBeforeCm": 22.18875503540039,
+      "reserveMedianAfterCm": 3.6808019176616398,
+      "scale": 0.9831903366251521,
+      "rotationDeg": -0.7293164526240553,
+      "shiftMAtMatchedCenter": 0.21166993862589284,
+      "qualified": true,
+      "A": [
+        [
+          0.9831106861265495,
+          0.012514665671323574,
+          -11.431050911331901
+        ],
+        [
+          -0.012514665671323574,
+          0.9831106861265495,
+          29.452245434582395
+        ]
+      ]
+    }
+  ],
+  "allPairwiseFits": [
+    {
+      "from": 1,
+      "to": 0,
+      "matches": 74,
+      "trainInliers": 44,
+      "reserveMatches": 15,
+      "reserveMedianBeforeCm": 47.548484802246094,
+      "reserveMedianAfterCm": 10.369025254439912,
+      "scale": 0.9456882711740262,
+      "rotationDeg": -1.7852289962168677,
+      "shiftMAtMatchedCenter": 0.4637693654364906,
+      "qualified": true,
+      "A": [
+        [
+          0.9452292576611835,
+          0.029461104823251746,
+          -21.446860046279003
+        ],
+        [
+          -0.029461104823251746,
+          0.9452292576611835,
+          84.91420495451624
+        ]
+      ]
+    },
+    {
+      "from": 2,
+      "to": 0,
+      "matches": 61,
+      "trainInliers": 29,
+      "reserveMatches": 12,
+      "reserveMedianBeforeCm": 77.80445098876953,
+      "reserveMedianAfterCm": 10.54897508185021,
+      "scale": 0.9103750976118419,
+      "rotationDeg": -1.9255983921654245,
+      "shiftMAtMatchedCenter": 0.7512518897022351,
+      "qualified": true,
+      "A": [
+        [
+          0.9098610117503312,
+          0.030590156070776482,
+          -13.893884648801794
+        ],
+        [
+          -0.030590156070776482,
+          0.9098610117503312,
+          132.12967875614243
+        ]
+      ]
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "matches": 120,
+      "trainInliers": 83,
+      "reserveMatches": 23,
+      "reserveMedianBeforeCm": 22.18875503540039,
+      "reserveMedianAfterCm": 3.6808019176616398,
+      "scale": 0.9831903366251521,
+      "rotationDeg": -0.7293164526240553,
+      "shiftMAtMatchedCenter": 0.21166993862589284,
+      "qualified": true,
+      "A": [
+        [
+          0.9831106861265495,
+          0.012514665671323574,
+          -11.431050911331901
+        ],
+        [
+          -0.012514665671323574,
+          0.9831106861265495,
+          29.452245434582395
+        ]
+      ]
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "matches": 78,
+      "trainInliers": 46,
+      "reserveMatches": 16,
+      "reserveMedianBeforeCm": 7.878970146179199,
+      "reserveMedianAfterCm": 5.2201540483468545,
+      "scale": 1.006114269161671,
+      "rotationDeg": 0.24698599650493236,
+      "shiftMAtMatchedCenter": 0.07251417817542134,
+      "qualified": true,
+      "A": [
+        [
+          1.006104921219082,
+          -0.004337062308505166,
+          -0.8935125454801642
+        ],
+        [
+          0.004337062308505166,
+          1.006104921219082,
+          -8.873083012334979
+        ]
+      ]
+    },
+    {
+      "from": 5,
+      "to": 3,
+      "matches": 28,
+      "trainInliers": 8,
+      "reserveMatches": 11,
+      "reserveMedianBeforeCm": 48.07910919189453,
+      "reserveMedianAfterCm": 57.47044703269781,
+      "scale": 1.0310781721332927,
+      "rotationDeg": 0.6579812024000448,
+      "shiftMAtMatchedCenter": 0.19303377119983228,
+      "qualified": false,
+      "A": [
+        [
+          1.0310101831521945,
+          -0.011840577950848972,
+          -6.102094824449398
+        ],
+        [
+          0.011840577950848972,
+          1.0310101831521945,
+          -42.706108900426784
+        ]
+      ]
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "matches": 33,
+      "trainInliers": 13,
+      "reserveMatches": 7,
+      "reserveMedianBeforeCm": 71.0169677734375,
+      "reserveMedianAfterCm": 96.65561841070136,
+      "scale": 1.0280964195190385,
+      "rotationDeg": -0.31663396761490215,
+      "shiftMAtMatchedCenter": 0.23653224171074505,
+      "qualified": false,
+      "A": [
+        [
+          1.0280807205010616,
+          0.005681545730249182,
+          -21.131475933528815
+        ],
+        [
+          -0.005681545730249182,
+          1.0280807205010616,
+          -32.01710423241365
+        ]
+      ]
+    }
+  ],
+  "crossStationOverlapM2": 0.0,
+  "corroboratedColorAreaM2": 0.0,
+  "overlapRGBMAE": null,
+  "corroboratedRGBMAE": null,
+  "limits": "Training public daytime photo masks manually exclude moving people/rail. Actual orthorectification on independently modeled pavement plane; bounded 2D similarity registrations from static features, reserved feature check from same source pairs. No ground source reserve colors. Cross-station intersection only; no fill, no physical albedo/radiance claim; exact pavement geometry and texture registration still candidate. Actual separately registered source/translated view tests needed."
+}

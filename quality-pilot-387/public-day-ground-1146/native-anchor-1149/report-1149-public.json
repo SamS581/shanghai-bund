@@ -1,0 +1,21 @@
+{
+  "nativeTrainingCameras": 9,
+  "nativeAnchorAreaM2": 725.3102500000001,
+  "nativeSourcesMeanRGBDisagreement": 0.03414874331514908,
+  "rows": [
+    {
+      "station": "A",
+      "matches": 12,
+      "qualified": false,
+      "reason": "insufficient spatial matches"
+    },
+    {
+      "station": "B",
+      "matches": 5,
+      "qualified": false,
+      "reason": "insufficient spatial matches"
+    }
+  ],
+  "qualifiedStations": 0,
+  "limits": "Actual independent dusk native route training ortho from same ground geometry, semantic road/pavement masks, cross-source color consistency. Day station registration uses spatially constrained static feature matches only, no public reserve images. Different time, low ground contrast and repetition can prevent reliable match; unqualified candidates not selected."
+}

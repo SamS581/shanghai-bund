@@ -1,0 +1,20 @@
+{
+  "variant": "B",
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "supportedStaticGroundPixels": 0,
+      "baselineActualRGBMAE": null,
+      "projectedSourceRGBMAE": null,
+      "diagnosticReduction": null
+    },
+    {
+      "sourceIndex": 3,
+      "supportedStaticGroundPixels": 7129,
+      "baselineActualRGBMAE": 0.06377193331718445,
+      "projectedSourceRGBMAE": 0.0530974455177784,
+      "diagnosticReduction": 0.16738533973693848
+    }
+  ],
+  "limits": "Direct source-color projection diagnostic, not actual Blender render. Same-station registered planar support tested against public appearance reserve, fixed source lower pavement and actual baseline upward normal, excluded model crowd boots; unmeasured camera/plane uncertainty remains. No color fitting from reserve."
+}

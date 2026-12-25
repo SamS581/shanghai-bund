@@ -1,0 +1,33 @@
+{
+  "gridM": 0.035,
+  "boundsXZ": [
+    7.0,
+    74.0,
+    36.400000000000006,
+    123.0
+  ],
+  "cropIndexBounds": [
+    0,
+    767,
+    673,
+    1310
+  ],
+  "qualifiedStationASources": [
+    0,
+    1,
+    2
+  ],
+  "qualifiedStationBSources": [
+    3,
+    4
+  ],
+  "excludedSource": 5,
+  "stationAObservedM2": 70.801325,
+  "stationBObservedM2": 41.384175000000006,
+  "overlapRemovedConflictM2": 2.9890000000000003,
+  "crossStationCompatibleColorButUnregisteredM2": 3.4153000000000007,
+  "totalObservedM2": 108.77020000000002,
+  "sameStationAgreementThresholdRGB": 0.07,
+  "crossStationConflictThresholdRGB": 0.055,
+  "limits": "Same-station photo consistency and source-plane registration only; cross-station geometric bridge failed qualification. Keep conflicting overlap transparent and same-station patches explicit. Source colors actual, no extrapolation; geographic alignment remains approximate and independent source/actual scene test required."
+}
