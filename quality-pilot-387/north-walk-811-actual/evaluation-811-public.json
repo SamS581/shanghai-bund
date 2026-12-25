@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "candidate": "775",
+      "foliageMAE": 0.1052355099706706,
+      "fullMAE": 0.07342023163839104
+    },
+    {
+      "candidate": "789",
+      "foliageMAE": 0.07596889875060997,
+      "fullMAE": 0.05974392859764349
+    },
+    {
+      "candidate": "810",
+      "foliageMAE": 0.08544244243322623,
+      "fullMAE": 0.06270704581067454
+    }
+  ],
+  "heldoutPixels": 127780,
+  "assessment": "810 opens some overly dense silhouettes in same translated eye-height view, but still forms a fairly continuous canopy and worsens frozen photograph error vs 789. 810 remains optional, not selected; 789 remains best isolated photo result, neither satisfies all-angle visual realism.",
+  "limits": "Actual 512px matched photo and 640px translated eye-height. No corresponding real eye-height photograph."
+}

@@ -1,0 +1,33 @@
+{
+  "trainingCameras": 11,
+  "rawStaticPairSupported": 62354,
+  "distinctCameraCorroborated": 58287,
+  "elevationResidualPercentilesM": [
+    -3.4624835641949967,
+    -0.811552762119838,
+    -0.1265543187210676,
+    0.009749229991480757,
+    0.2633683385299994,
+    0.9049548474904906,
+    4.292472187539101
+  ],
+  "boundsXZM": [
+    [
+      -25.46776666753015,
+      4.999780501832392
+    ],
+    [
+      -217.8038017967608,
+      -160.02369315756016
+    ]
+  ],
+  "labels": {
+    "0": 51359,
+    "1": 172,
+    "2": 1406,
+    "3": 4392,
+    "4": 751,
+    "5": 207
+  },
+  "limits": "Measured static stereo points separately corroborated within 22cm; vertical values relative to existing main promenade ground model. Need actual stair edge triangulation and robust target segmentation."
+}

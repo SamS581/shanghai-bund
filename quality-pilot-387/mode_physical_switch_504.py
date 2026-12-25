@@ -379,3 +379,15 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes and ma.name.startswith('810 physical leaf tone'):
    q=ma.node_tree.nodes.get('810 training leaf dusk')
    if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.
+
+# 819: inferred physically shaded northern stairs with three triangulated lamps.
+prior_mode_819=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_819(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('819 '):
+   q=ma.node_tree.nodes.get('819 mode light strength')
+   if q:q.outputs[0].default_value={'day':0.,'dusk':2.5,'night':4.0}[mode]
+ for o in bpy.data.objects:
+  if o.type=='LIGHT' and o.name.startswith('819 physical stair warm pool'):
+   o.data.energy=0. if mode=='day' else float(o.data.get(mode,8.))

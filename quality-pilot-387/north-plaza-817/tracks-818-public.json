@@ -1,0 +1,40 @@
+{
+  "trainingFitMedianPx": [
+    0.45000275005887835,
+    0.49794280237648536,
+    0.6561585912395196
+  ],
+  "leaveOneTrainingViewOutMedianPx": [
+    1.415693295665469,
+    0.7275682872169241,
+    1.0097499500201916
+  ],
+  "visibleReservedLights": 2,
+  "reservedLightErrorsPx": [
+    4.900092963538731,
+    4.483338320665415
+  ],
+  "upperReservedLight": "occluded by stair guard and people; excluded rather than infer reference",
+  "lightPositionsWorldM": [
+    [
+      1.0506774344669703,
+      -1.5125744975623312,
+      -207.12665285574337
+    ],
+    [
+      1.6890675848802237,
+      -1.7792722998222548,
+      -207.09706966073185
+    ],
+    [
+      2.366608158657926,
+      -2.066326533815993,
+      -206.9574533894294
+    ]
+  ],
+  "measuredSuccessiveLightSeparationM": [
+    0.6924917813967322,
+    0.7489686679569123
+  ],
+  "limits": "Three static warm step-light centers matched in three frozen training photos. Fourth training photo was reserved from feature fit as calibration check. Actual whole-photo holdout remains for rendering."
+}
