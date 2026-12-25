@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "case": "holdout--139",
+      "fixedRoiPixels": 41819,
+      "baseFixedRoiMAE": 0.09718542546033859,
+      "candidateFixedRoiMAE": 0.04556714743375778,
+      "baseWholeMAE": 0.1331847757101059,
+      "candidateWholeMAE": 0.129671111702919
+    },
+    {
+      "case": "holdout--83",
+      "fixedRoiPixels": 20176,
+      "baseFixedRoiMAE": 0.08261306583881378,
+      "candidateFixedRoiMAE": 0.09061967581510544,
+      "baseWholeMAE": 0.12315955013036728,
+      "candidateWholeMAE": 0.12336795032024384
+    }
+  ],
+  "selectedForDuskWIP": false,
+  "limits": "Actual held-out camera RGB comparison; source window state dynamic. New geometry not claimed."
+}

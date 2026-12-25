@@ -1,0 +1,75 @@
+{
+  "faces": [
+    {
+      "faceIndex": 0,
+      "planeOriginM": [
+        -82.05585479736328,
+        47.92054748535156,
+        -154.5093231201172
+      ],
+      "axisU": [
+        0.08060276976027221,
+        0.0,
+        -0.9967463034829739
+      ],
+      "axisV": [
+        -0.3773204366642799,
+        0.9255799719960159,
+        -0.0305123502099005
+      ],
+      "normalWorld": [
+        0.9225684156649033,
+        0.37855213041251595,
+        0.07460430937751407
+      ],
+      "sizeM": [
+        11.242558266227977,
+        15.318055442117394
+      ],
+      "texture": "peace-roof-face-0-1043-rgba.png",
+      "supportedTexels": 91166,
+      "faceCoverage": 0.9712976773918602,
+      "primarySource": "train--192",
+      "sourceCount": 7,
+      "medianSupportedSRGB": [
+        0.21960784494876862,
+        0.21176470816135406,
+        0.2862745225429535
+      ]
+    },
+    {
+      "faceIndex": 3,
+      "planeOriginM": [
+        -93.61659240722656,
+        47.92054748535156,
+        -155.43641662597656
+      ],
+      "axisU": [
+        0.9967999449905203,
+        0.0,
+        0.07993666034364934
+      ],
+      "axisV": [
+        0.024693415074375714,
+        0.9510905374554969,
+        -0.307923732139273
+      ],
+      "normalWorld": [
+        -0.07602700124863895,
+        0.30891226839122815,
+        0.9480469954166436
+      ],
+      "sizeM": [
+        11.59785137224624,
+        14.907187874121663
+      ],
+      "texture": "peace-roof-face-3-1043-rgba.png",
+      "supportedTexels": 0,
+      "faceCoverage": 0.0,
+      "primarySource": "train--95",
+      "sourceCount": 2,
+      "medianSupportedSRGB": null
+    }
+  ],
+  "limits": "Actual fixed roof triangles, two-source dark roof color agreement, no sky accepted; original rear and unknown regions unchanged. Dusk only candidate, no rendered test yet."
+}
