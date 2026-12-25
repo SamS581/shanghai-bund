@@ -1,0 +1,167 @@
+{
+  "source": "OpenStreetMap contributors ODbL 1.0 official map endpoint; CNBH-10m Wanben Wu CC BY4.0 DOI 10.5281/zenodo.7923866",
+  "sourceURLs": [
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.482453,31.222602,121.492959,31.233851",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.492959,31.222602,121.502415,31.233851"
+  ],
+  "extracts": [
+    {
+      "file": "box0.osm",
+      "nodes": 8660,
+      "ways": 1320,
+      "sha256": "3067a21e896c84165b5f1db97ce4b2f5aba9307731fafd5656df1dce0f99895a"
+    },
+    {
+      "file": "box1.osm",
+      "nodes": 4226,
+      "ways": 446,
+      "sha256": "ba223764b1f39c5e01eb3b077d97899e197e1cca2cc73d20996abf8bf1c4117e"
+    }
+  ],
+  "mappedFootprints": 591,
+  "heightSourceCounts": {
+    "CNBH-10m 2020 estimate": 349,
+    "OSM levels estimate": 208,
+    "OSM mapped height": 5,
+    "conservative unmeasured default": 15,
+    "multireference southern stereo candidate": 14
+  },
+  "topTaggedHeights": [],
+  "stereoCandidateHeights": [
+    {
+      "id": "206160228",
+      "oldHeightM": 153.0,
+      "heightM": 173.8,
+      "fitPoints": 67,
+      "reservedPoints": 50,
+      "fitViews": 5,
+      "reservedViews": 3
+    },
+    {
+      "id": "447024809",
+      "oldHeightM": 153.0,
+      "heightM": 179.5,
+      "fitPoints": 64,
+      "reservedPoints": 37,
+      "fitViews": 7,
+      "reservedViews": 3
+    },
+    {
+      "id": "447024817",
+      "oldHeightM": 153.0,
+      "heightM": 180.7,
+      "fitPoints": 170,
+      "reservedPoints": 88,
+      "fitViews": 8,
+      "reservedViews": 3
+    },
+    {
+      "id": "447024813",
+      "oldHeightM": 85.0,
+      "heightM": 161.6,
+      "fitPoints": 53,
+      "reservedPoints": 32,
+      "fitViews": 8,
+      "reservedViews": 3
+    },
+    {
+      "id": "447126698",
+      "oldHeightM": 40.8,
+      "heightM": 111.3,
+      "fitPoints": 80,
+      "reservedPoints": 54,
+      "fitViews": 5,
+      "reservedViews": 2
+    },
+    {
+      "id": "446933520",
+      "oldHeightM": 37.4,
+      "heightM": 85.5,
+      "fitPoints": 1097,
+      "reservedPoints": 461,
+      "fitViews": 9,
+      "reservedViews": 3
+    },
+    {
+      "id": "495105937",
+      "oldHeightM": 17.0,
+      "heightM": 71.5,
+      "fitPoints": 911,
+      "reservedPoints": 405,
+      "fitViews": 9,
+      "reservedViews": 3
+    },
+    {
+      "id": "1198569400",
+      "oldHeightM": 12.0,
+      "heightM": 67.2,
+      "fitPoints": 83,
+      "reservedPoints": 24,
+      "fitViews": 6,
+      "reservedViews": 3
+    },
+    {
+      "id": "1287050297",
+      "oldHeightM": 33.9,
+      "heightM": 129.6,
+      "fitPoints": 1118,
+      "reservedPoints": 596,
+      "fitViews": 9,
+      "reservedViews": 3
+    },
+    {
+      "id": "1287050298",
+      "oldHeightM": 34.4,
+      "heightM": 122.4,
+      "fitPoints": 1083,
+      "reservedPoints": 787,
+      "fitViews": 9,
+      "reservedViews": 3
+    },
+    {
+      "id": "447024807",
+      "oldHeightM": 38.1,
+      "heightM": 190.0,
+      "fitPoints": 65,
+      "reservedPoints": 33,
+      "fitViews": 3,
+      "reservedViews": 3
+    },
+    {
+      "id": "520214805",
+      "oldHeightM": 38.6,
+      "heightM": 169.6,
+      "fitPoints": 46,
+      "reservedPoints": 40,
+      "fitViews": 9,
+      "reservedViews": 3
+    },
+    {
+      "id": "520214806",
+      "oldHeightM": 38.7,
+      "heightM": 167.4,
+      "fitPoints": 47,
+      "reservedPoints": 20,
+      "fitViews": 6,
+      "reservedViews": 3
+    },
+    {
+      "id": "745677072",
+      "oldHeightM": 32.4,
+      "heightM": 108.9,
+      "fitPoints": 158,
+      "reservedPoints": 215,
+      "fitViews": 7,
+      "reservedViews": 3
+    }
+  ],
+  "rasterCells": 24639,
+  "rasterValidCells": 10057,
+  "rasterValidMaxM": 40.80260086,
+  "landRunRectangles": 460,
+  "rejected": {
+    "duplicate": 22,
+    "water": 2
+  },
+  "limits": "Actual OSM outlines and tagged heights, 2020 ML low/midrise estimate or explicitly approximate defaults; reserved-reference stereo height estimates tentative. Terrain derived from fetched OSM water polygon at 5m grid, approximate elevation and dock details."
+}
