@@ -1,0 +1,62 @@
+{
+  "calibrationFitMedianAt1800Px": 1.270558097264657,
+  "calibrationReservedMedianAt1800Px": 3.4364638922897304,
+  "reservedOutliersExcluded": [
+    "lower Pearl sphere",
+    "Gold tower crown"
+  ],
+  "actualSourceResolution": [
+    9733,
+    5474
+  ],
+  "supportedSourceTexels": 572606,
+  "boundedProxyTriangles": 16886,
+  "renders": [
+    {
+      "case": "public2024",
+      "variant": "base",
+      "actual": true,
+      "resolution": [
+        800,
+        600
+      ],
+      "seconds": 51.53920793533325,
+      "limits": "Fixed same physical scene and camera; candidate regional proxy only. Reference date and lighting differ."
+    },
+    {
+      "case": "public2024",
+      "variant": "day801",
+      "actual": true,
+      "resolution": [
+        800,
+        600
+      ],
+      "seconds": 54.52466082572937,
+      "limits": "Fixed same physical scene and camera; candidate regional proxy only. Reference date and lighting differ."
+    },
+    {
+      "case": "eye--155",
+      "variant": "base",
+      "actual": true,
+      "resolution": [
+        640,
+        640
+      ],
+      "seconds": 49.443140268325806,
+      "limits": "Fixed same physical scene and camera; candidate regional proxy only. Reference date and lighting differ."
+    },
+    {
+      "case": "eye--155",
+      "variant": "day801",
+      "actual": true,
+      "resolution": [
+        640,
+        640
+      ],
+      "seconds": 59.8822386264801,
+      "limits": "Fixed same physical scene and camera; candidate regional proxy only. Reference date and lighting differ."
+    }
+  ],
+  "status": "experimental, not selected",
+  "assessment": "Upper Pearl details and several facade surfaces more photographic across a second eye-height view. Independent 2024 photo has different sun/sky and imperfect camera registration. Visible disconnected bright cutouts and uncertain silhouette are regressions. No independent quantitative appearance comparison claimed. Follow-up fixed existing-surface transfer is being tested instead of cutting geometry."
+}

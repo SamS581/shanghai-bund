@@ -1,0 +1,78 @@
+{
+  "regions": [
+    {
+      "region": "pearl-upper",
+      "samples": 897,
+      "robustSamples": 828,
+      "medianForwardDepthM": 848.9279954352949,
+      "medianAbsoluteFitResidualM": 0.7592821836739176,
+      "photoMaskPixels": 17505,
+      "maskPixelsBeforeDepthLimit": 17931,
+      "triangleCount": 4948,
+      "depthSupportWithinPix": 43
+    },
+    {
+      "region": "shanghai-upper",
+      "samples": 2192,
+      "robustSamples": 1753,
+      "medianForwardDepthM": 1560.4930578647895,
+      "medianAbsoluteFitResidualM": 23.27581833285035,
+      "photoMaskPixels": 19245,
+      "maskPixelsBeforeDepthLimit": 19477,
+      "triangleCount": 4918,
+      "depthSupportWithinPix": 43
+    },
+    {
+      "region": "swfc-upper",
+      "samples": 570,
+      "robustSamples": 456,
+      "medianForwardDepthM": 1705.8031593665999,
+      "medianAbsoluteFitResidualM": 14.581681902410992,
+      "photoMaskPixels": 3724,
+      "maskPixelsBeforeDepthLimit": 3724,
+      "triangleCount": 1209,
+      "depthSupportWithinPix": 43
+    },
+    {
+      "region": "ifc-dark-upper",
+      "samples": 550,
+      "robustSamples": 484,
+      "medianForwardDepthM": 1149.7878644898346,
+      "medianAbsoluteFitResidualM": 3.7215760031191394,
+      "photoMaskPixels": 8473,
+      "maskPixelsBeforeDepthLimit": 8473,
+      "triangleCount": 2169,
+      "depthSupportWithinPix": 43
+    },
+    {
+      "region": "narrow-crown",
+      "samples": 344,
+      "robustSamples": 303,
+      "medianForwardDepthM": 1245.1138672415345,
+      "medianAbsoluteFitResidualM": 2.6064775394827393,
+      "photoMaskPixels": 6299,
+      "maskPixelsBeforeDepthLimit": 6299,
+      "triangleCount": 1743,
+      "depthSupportWithinPix": 43
+    },
+    {
+      "region": "hsbc-glass-front-upper",
+      "samples": 379,
+      "robustSamples": 303,
+      "medianForwardDepthM": 1655.505983737118,
+      "medianAbsoluteFitResidualM": 12.049509648839603,
+      "photoMaskPixels": 7116,
+      "maskPixelsBeforeDepthLimit": 10289,
+      "triangleCount": 1899,
+      "depthSupportWithinPix": 43
+    }
+  ],
+  "sourcePhoto": "Supanut Arunoprayote CC BY4.0; actual late 2025 photograph",
+  "sourceTextureSize": [
+    5400,
+    3036
+  ],
+  "actualSourceTexels": 572606,
+  "totalFaces": 16886,
+  "geometryLimits": "Depth support derived from stereo fusion of distinct frozen trained panoramas; bounded regional plane inference. A masked far-only candidate for novel view evaluation, not a full reconstruction. Excludes gold/lower Pearl with calibration outliers."
+}
