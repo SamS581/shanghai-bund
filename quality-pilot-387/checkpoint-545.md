@@ -1,0 +1,5 @@
+# Checkpoint 545 — measured landmark architecture in alternate lighting
+- Actual rendered translated eye-height viewpoints at two walking stations in daylight and one at night, using the measured tower/dome geometry on the same physical scene.
+- Two independent source photographs contribute lower-facade daytime color through mesh visibility checks; 24 materials modified. Source mask coverage 56.96%, 80.33%, 78.24%, 95.63%. This measures source-mask overlap, not reconstructed geometry accuracy.
+- New tower, roof and flag silhouettes are more structurally plausible; lower facade still shows geometrically incorrect columns. At night, clock light, facade and pavement are visible but sky is too black and roof appearance synthetic. No matched independent walking-height reference exists for these three render cameras, so no photographic accuracy improvement is claimed.
+- Retain earlier selected full-scene baseline and measured architecture WIP; use the lower-facade day candidate for ongoing structural work. Old portico component inspection motivates replacing demonstrably incorrect repeated columns with four measured axes and a physically recessed opening.
