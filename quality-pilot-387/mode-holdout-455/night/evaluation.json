@@ -1,0 +1,22 @@
+{
+  "mode": "night",
+  "pairs": [
+    {
+      "case": "night-held-00",
+      "staticSkylineMaskPixels": 16328,
+      "baselineMAE": 0.22808832335808732,
+      "candidateMAE": 0.10899213188460095,
+      "relativeChange": -0.5221494450924227
+    },
+    {
+      "case": "night-held-01",
+      "staticSkylineMaskPixels": 27910,
+      "baselineMAE": 0.20888003690667717,
+      "candidateMAE": 0.10207393981120456,
+      "relativeChange": -0.5113274522408818
+    }
+  ],
+  "meanBaselineMAE": 0.21848418013238224,
+  "meanCandidateMAE": 0.10553303584790276,
+  "limits": "Frozen entire held-out photo mask, exact pinhole render, MAE affected by illumination/weather; not an overall photoreal score. Reference pixels masked to static skyline."
+}

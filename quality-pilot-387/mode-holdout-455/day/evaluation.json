@@ -1,0 +1,22 @@
+{
+  "mode": "day",
+  "pairs": [
+    {
+      "case": "day-held-01",
+      "staticSkylineMaskPixels": 7669,
+      "baselineMAE": 0.08583065512030866,
+      "candidateMAE": 0.09735928621894274,
+      "relativeChange": 0.13431833978750862
+    },
+    {
+      "case": "day-held-04",
+      "staticSkylineMaskPixels": 20262,
+      "baselineMAE": 0.14979900557597436,
+      "candidateMAE": 0.14777390046598704,
+      "relativeChange": -0.01351881544340587
+    }
+  ],
+  "meanBaselineMAE": 0.11781483034814151,
+  "meanCandidateMAE": 0.12256659334246489,
+  "limits": "Frozen entire held-out photo mask, exact pinhole render, MAE affected by illumination/weather; not an overall photoreal score. Reference pixels masked to static skyline."
+}
