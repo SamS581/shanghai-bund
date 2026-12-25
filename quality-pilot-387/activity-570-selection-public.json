@@ -1,0 +1,82 @@
+{
+  "selected": "quality-pilot-570-activity-selected.blend",
+  "fallback": "quality-pilot-567-terrace-selected.blend",
+  "views": [
+    {
+      "actualRender": true,
+      "stationZ": -75.0,
+      "heading": "north",
+      "lightingMode": "dusk",
+      "lateralOffsetM": 1.0,
+      "eyeHeightM": 1.65,
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 22,
+      "variant": "route-smooth-virtual-water",
+      "seconds": 145.86443662643433,
+      "limits": "Offline physical scene quality pilot; preliminary walk envelope, not realtime/collision certified. Dusk local appearance only."
+    },
+    {
+      "actualRender": true,
+      "stationZ": -75.0,
+      "heading": "east",
+      "lightingMode": "night",
+      "lateralOffsetM": 1.0,
+      "eyeHeightM": 1.65,
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 28,
+      "variant": "base",
+      "seconds": 120.58762383460999,
+      "limits": "Offline physical scene quality pilot; preliminary walk envelope, not realtime/collision certified. Dusk local appearance only."
+    },
+    {
+      "actualRender": true,
+      "stationZ": -75.0,
+      "heading": "east",
+      "lightingMode": "day",
+      "lateralOffsetM": 1.0,
+      "eyeHeightM": 1.65,
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 24,
+      "variant": "base",
+      "seconds": 87.85398697853088,
+      "limits": "Offline physical scene quality pilot; preliminary walk envelope, not realtime/collision certified. Dusk local appearance only."
+    },
+    {
+      "actualRender": true,
+      "stationZ": -59.0,
+      "heading": "east",
+      "lightingMode": "dusk",
+      "lateralOffsetM": 1.5,
+      "eyeHeightM": 1.65,
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 22,
+      "variant": "route-smooth-virtual-water",
+      "seconds": 121.21627640724182,
+      "limits": "Offline physical scene quality pilot; preliminary walk envelope, not realtime/collision certified. Dusk local appearance only."
+    }
+  ],
+  "hashes": {
+    "long-dusk-oidn.png": "9046b5f93e9caa3fbfef88d46352f8385562b7c5ec9b801d01c16b321a2c73de",
+    "long-dusk-report.json": "9de249f3255f78f041da73f3ea6340442deb55b3405a2f8fe6697f24ff6d18d9",
+    "east-night-oidn.png": "9d8d7efb2f064d1a6b36b5d32d1f6ef35bd4ca779a5340cd2d3cf7fbe808b01d",
+    "east-night-report.json": "9cb8b7edcdabf9d6b9ffdf4293d681820ce832d969e21f41999c3d049bd4e4cf",
+    "east-day-oidn.png": "04ffb1fbe40b0130ee4740fcf1541c31d6963eb242fc991ebcd7ef07823ba8b5",
+    "east-day-report.json": "92e2baaffa181b6a5d347362ca44f8d646512373812495f9bcd0d31d5b7cf0af",
+    "actual-activity-private.jpg": "a7cdfbb8193da10c3d62038ddc12d2401520d5a592bbcb14d8ea8e9da436fa6c",
+    "same-dusk-report.json": "03c6e4bb2050c3ced0ec5cc6a5bcc121887ba9f6ae3127e1b58f4c4eaec84a5b",
+    "same-dusk-oidn.png": "7167cd45a5f5e72faeec5b410d4f04fcbb6c23c893a5666b79611978516bb9d0"
+  },
+  "assessment": "Four actual physical-scene renders inspectably show additional optional crowd and inferred cargo barge at translated 1.65 m eye level. Day and dusk visual continuity preserved; night near field still too dark, wall surfaces plain, visitor outfits and poses repetitive. This is optional simulation, not measured pedestrians/ship identity, no claim of real-time or lifelike realism. Recent public source pose candidates rejected due physically implausible seawards camera positions and weak reserved support."
+}
