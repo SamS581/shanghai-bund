@@ -1,0 +1,61 @@
+{
+  "sourceCameras": 6,
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "previousEyeHeightM": 3.982727143836924,
+      "candidateEyeHeightM": 1.3929218004664494,
+      "reserveThirdLampBeforePx512": 39.336566436756634,
+      "reserveThirdLampAfterPx512": 1.5824503930653855,
+      "controlsMeanErrorPx512": 1.9916934971078644,
+      "qualifiedCandidate": true
+    },
+    {
+      "sourceIndex": 1,
+      "previousEyeHeightM": 3.9801895533723464,
+      "candidateEyeHeightM": 1.5177109436205596,
+      "reserveThirdLampBeforePx512": 36.39713728103153,
+      "reserveThirdLampAfterPx512": 2.5211047072421073,
+      "controlsMeanErrorPx512": 1.7293293559728422,
+      "qualifiedCandidate": true
+    },
+    {
+      "sourceIndex": 2,
+      "previousEyeHeightM": 3.9820690387559448,
+      "candidateEyeHeightM": 1.5552441650396167,
+      "reserveThirdLampBeforePx512": 37.4703548873712,
+      "reserveThirdLampAfterPx512": 1.6008615863162425,
+      "controlsMeanErrorPx512": 1.7331899078795239,
+      "qualifiedCandidate": true
+    },
+    {
+      "sourceIndex": 3,
+      "previousEyeHeightM": 4.183361329229159,
+      "candidateEyeHeightM": 1.5245166541613273,
+      "reserveThirdLampBeforePx512": 39.31779747185056,
+      "reserveThirdLampAfterPx512": 4.337996354556079,
+      "controlsMeanErrorPx512": 2.2379953792399396,
+      "qualifiedCandidate": true
+    },
+    {
+      "sourceIndex": 4,
+      "previousEyeHeightM": 4.2628748928233104,
+      "candidateEyeHeightM": 1.5266992425588393,
+      "reserveThirdLampBeforePx512": 37.88129606472925,
+      "reserveThirdLampAfterPx512": 6.547479616151075,
+      "controlsMeanErrorPx512": 2.145912042821828,
+      "qualifiedCandidate": true
+    },
+    {
+      "sourceIndex": 5,
+      "previousEyeHeightM": 4.231402532152343,
+      "candidateEyeHeightM": 1.447498065304962,
+      "reserveThirdLampBeforePx512": 35.496337008530766,
+      "reserveThirdLampAfterPx512": 0.7854107519863227,
+      "controlsMeanErrorPx512": 2.182100668370724,
+      "qualifiedCandidate": true
+    }
+  ],
+  "qualifiedCandidateCameras": 6,
+  "limits": "Public train source images only; approximate landmark and cap geometry, third lamp reserved for independent registration check. Candidate pose is not surveyed. Do not reuse old visibility maps or atlas after pose changes; regenerate full color alpha/depth/identity, verify source visibility and holdout renders before selecting."
+}

@@ -1,0 +1,67 @@
+{
+  "rows": [
+    {
+      "case": "held-0",
+      "variants": {
+        "jointday": {
+          "maskedMAE": 0.23822131752967834,
+          "wholeMAE": 0.09189716726541519,
+          "maskedReduction": -0.016642212867736816
+        },
+        "jointmode": {
+          "maskedMAE": 0.23817944526672363,
+          "wholeMAE": 0.09186400473117828,
+          "maskedReduction": -0.016463518142700195
+        }
+      },
+      "novelEyeHeight": false,
+      "pixels": 8462,
+      "baseMaskedMAE": 0.2343216836452484,
+      "baseWholeMAE": 0.09183613210916519
+    },
+    {
+      "case": "held-3",
+      "variants": {
+        "jointday": {
+          "maskedMAE": 0.2765253782272339,
+          "wholeMAE": 0.08244763314723969,
+          "maskedReduction": -0.015587449073791504
+        },
+        "jointmode": {
+          "maskedMAE": 0.27664193511009216,
+          "wholeMAE": 0.0823664516210556,
+          "maskedReduction": -0.01601552963256836
+        }
+      },
+      "novelEyeHeight": false,
+      "pixels": 9254,
+      "baseMaskedMAE": 0.2722811996936798,
+      "baseWholeMAE": 0.0823788270354271
+    },
+    {
+      "case": "north-eye-day",
+      "variants": {
+        "jointday": {
+          "meanAbsChange": 0.0030622060876339674
+        },
+        "jointmode": {
+          "meanAbsChange": 0.00349609088152647
+        }
+      },
+      "novelEyeHeight": true
+    },
+    {
+      "case": "north-eye-night",
+      "variants": {
+        "jointday": {
+          "meanAbsChange": 0.001105274772271514
+        },
+        "jointmode": {
+          "meanAbsChange": 0.014240456745028496
+        }
+      },
+      "novelEyeHeight": true
+    }
+  ],
+  "limits": "Actual matched public daytime reserve, fixed prior masks; no night source at translated station. Descriptive whole photo error includes people/water and unrelated objects. No held-out colors used for fit. Inferred night emission not validated photometrically."
+}
