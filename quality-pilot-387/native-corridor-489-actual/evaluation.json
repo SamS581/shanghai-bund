@@ -1,0 +1,36 @@
+{
+  "views": [
+    {
+      "case": "tile-00-held-0",
+      "maskPixels": 4845,
+      "baselineMAE": 0.07144216448068619,
+      "candidateMAE": 0.08909933269023895,
+      "relativeImprovement": -0.2471533209821244
+    },
+    {
+      "case": "tile-00-held-1",
+      "maskPixels": 1720,
+      "baselineMAE": 0.08921568840742111,
+      "candidateMAE": 0.07021964341402054,
+      "relativeImprovement": 0.2129226970334116
+    },
+    {
+      "case": "tile-01-held-0",
+      "maskPixels": 10045,
+      "baselineMAE": 0.06043614447116852,
+      "candidateMAE": 0.057235121726989746,
+      "relativeImprovement": 0.05296536984926037
+    },
+    {
+      "case": "tile-01-held-1",
+      "maskPixels": 7609,
+      "baselineMAE": 0.10164467990398407,
+      "candidateMAE": 0.10878276824951172,
+      "relativeImprovement": -0.07022589231694609
+    }
+  ],
+  "complete": true,
+  "selected": false,
+  "selectionReason": "Actual candidate embeds persistent pedestrian shadows from dusk panoramas; not a physically valid reflectance material even if color error improves. Retain baseline unless a future de-illumination test succeeds.",
+  "meanRelativeImprovement": -0.008050441426893817
+}

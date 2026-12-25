@@ -1,0 +1,76 @@
+{
+  "pier": {
+    "trainingViews": 3,
+    "heldoutViews": 1,
+    "trainingCornerResidualPx": {
+      "86.43-train": [
+        1.2721288709465013,
+        1.3519841186298978,
+        1.768365049428369,
+        2.9851486369637796,
+        2.1107680984443062,
+        2.5059728398807257
+      ],
+      "90.46-train": [
+        2.0052333278663017,
+        0.8807158008359847,
+        2.072937926017434,
+        4.750949335081711,
+        4.240015241793276,
+        3.0682879839709
+      ],
+      "95.45-train": [
+        0.7017608990421107,
+        0.8990096034697835,
+        1.7807711054141162,
+        2.3803611177894544,
+        3.376750568515156,
+        1.2081499578376869
+      ]
+    },
+    "heldoutMedianPx": 2.3038160313571865,
+    "widthM": 1.4996879686562126,
+    "heightM": 0.9450151825094578,
+    "depthM": 0.36264075011131025
+  },
+  "rail": {
+    "trainTopY": -0.6599999999999997,
+    "trainMedianCrossViewSpreadM": 0.15398219563940252,
+    "supportedMeters": 5.520000000000209,
+    "count": 32,
+    "heldCount": 10,
+    "heldVerticalResidualPx": [
+      1.8867414362218256,
+      0.06297978133653714,
+      3.6445568835168274,
+      3.3383585201177652,
+      6.701303345039946,
+      8.125492709115463,
+      6.9319560861436,
+      9.395638795022023,
+      10.804928618481995,
+      10.555495850323837
+    ],
+    "heldMedianPx": 6.816629715591773
+  },
+  "texture": {
+    "trainingSources": [
+      "29638102085786099",
+      "2618393215330106",
+      "1017706827464308"
+    ],
+    "dimensions": [
+      512,
+      320
+    ],
+    "agreement2Plus": 0.981085205078125,
+    "sourceMeanRGB": [
+      97.813232421875,
+      86.52139282226562,
+      86.16737060546875
+    ],
+    "limits": "Actual pixels projected from three photographs. Some sharp marks remain; not a measured material BRDF and no unseen side texture."
+  },
+  "source": "Mapillary andreymaznyak / filipb CC BY-SA 4.0; train/holdout separation. No owner-provided imagery.",
+  "limits": "Manual source traces and static corner triangulation; texture is observed color, not a physically measured BRDF. No selected geometry yet."
+}
