@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "sourceIndex": 8,
+      "sourceLicense": "CC0",
+      "samplePixels": 12300,
+      "medianRGB": [
+        0.42352941632270813,
+        0.47843137383461,
+        0.5058823823928833
+      ],
+      "darkComponentRGB": [
+        0.16470588743686676,
+        0.2078431397676468,
+        0.250980406999588
+      ],
+      "lightComponentRGB": [
+        0.5372549295425415,
+        0.5843137502670288,
+        0.6196078658103943
+      ],
+      "localRibPeriodPxAt700": 7,
+      "localPeriodCorrelation": 0.2273409793387057,
+      "limits": "Perspective-dependent local image period and dark/light samples; exposure/reflection not intrinsic glass albedo."
+    },
+    {
+      "sourceIndex": 4,
+      "sourceLicense": "CC BY-SA 4.0",
+      "samplePixels": 5750,
+      "medianRGB": [
+        0.4313725531101227,
+        0.5333333611488342,
+        0.6039215922355652
+      ],
+      "darkComponentRGB": [
+        0.32156863808631897,
+        0.38823530077934265,
+        0.4156862795352936
+      ],
+      "lightComponentRGB": [
+        0.6196078658103943,
+        0.7098039388656616,
+        0.7411764860153198
+      ],
+      "localRibPeriodPxAt700": 20,
+      "localPeriodCorrelation": 0.2892348738877723,
+      "limits": "Perspective-dependent local image period and dark/light samples; exposure/reflection not intrinsic glass albedo."
+    },
+    {
+      "sourceIndex": 6,
+      "sourceLicense": "CC BY-SA 4.0",
+      "samplePixels": 6300,
+      "medianRGB": [
+        0.4745098054409027,
+        0.5803921818733215,
+        0.6529412269592285
+      ],
+      "darkComponentRGB": [
+        0.27450981736183167,
+        0.3294117748737335,
+        0.37254902720451355
+      ],
+      "lightComponentRGB": [
+        0.6666666865348816,
+        0.7647058963775635,
+        0.8352941274642944
+      ],
+      "localRibPeriodPxAt700": 9,
+      "localPeriodCorrelation": 0.5999747546377941,
+      "limits": "Perspective-dependent local image period and dark/light samples; exposure/reflection not intrinsic glass albedo."
+    },
+    {
+      "sourceIndex": 9,
+      "sourceLicense": "CC BY-SA 4.0",
+      "samplePixels": 11400,
+      "medianRGB": [
+        0.19607843458652496,
+        0.2823529541492462,
+        0.3529411852359772
+      ],
+      "darkComponentRGB": [
+        0.11372549086809158,
+        0.19607843458652496,
+        0.26274511218070984
+      ],
+      "lightComponentRGB": [
+        0.32549020648002625,
+        0.4274509847164154,
+        0.5254902243614197
+      ],
+      "localRibPeriodPxAt700": 26,
+      "localPeriodCorrelation": 0.16322695347606428,
+      "limits": "Perspective-dependent local image period and dark/light samples; exposure/reflection not intrinsic glass albedo."
+    }
+  ],
+  "architectHeightM": 319.5,
+  "architectFloors": 66,
+  "nominalFloorPitchM": 4.840909090909091,
+  "overcastPaletteSource": 8,
+  "physicalMaterialHypothesis": "continuous dark desaturated blue-grey curtain wall, horizontal metallic spandrel/rib bands at each nominal floor, narrow vertical mullions, no day LED emission",
+  "limits": "Source images establish visual morphology and overcast appearance; rib physical width, mullion width, roughness, reflectance are estimated, not surveyed. Preserve verified existing 3D envelope after rejected 1136 crown shape. Actual render and independent source comparison required."
+}
