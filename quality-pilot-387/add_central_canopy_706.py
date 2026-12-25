@@ -8,7 +8,7 @@ p=Path.cwd()/'quality-pilot-387';d=p/'central-canopy-703';D=np.load(d/'dense-can
 E=np.array(json.load(open(p/'physical-walk-envelope-500.json'))['samples']);rng=np.random.default_rng(706);lum=col@[.2126,.7152,.0722];base=float(np.median(lum[count>=3]));print('706 color baseline',base,flush=True)
 # Shared mesh instances, only 3 bounded color classes. Multiply existing
 # photographic leaf texture; preserve opacity, roughness and normals.
-tints=[(.72,.78,.70),(1.,1.,1.),(1.17,1.12,.97)];templates=[]
+tints=[(.82,.57,.39),(1.,.79,.64),(1.06,1.02,.89)];templates=[]
 for i in range(3):
  co=bpy.data.collections.get('measured foliage twig template 482 '+str(i));assert co
  ext=[]
@@ -45,7 +45,7 @@ indices=np.array(indices,'i4');selected=[]
 for i in indices:
  x,y,z=P[i]
  if x>np.interp(z,E[:,0],E[:,1])-4.2:continue
- j=int(rng.integers(3));cos,extent=templates[j];rank=1 if count[i]<3 else (0 if lum[i]<base*.75 else 2 if lum[i]>base*1.30 else 1)
+ j=int(rng.integers(3));cos,extent=templates[j];ratio=col[i,1]/max(col[i,0],1e-3);rank=1 if count[i]<3 else (0 if ratio<.62 or lum[i]<base*.60 else 2 if ratio>.80 and lum[i]>base*.83 else 1)
  o=bpy.data.objects.new(f'706 central actual foliage {i:05d}',None);bpy.context.collection.objects.link(o);o.instance_type='COLLECTION';o.instance_collection=cos[rank];o.location=(float(x),-float(z),float(y))
  width=float(rng.uniform(.85,1.10));s=width/max(extent[0],extent[1]);o.scale=(s,s,s);o.rotation_euler=Euler((float(rng.uniform(-.3,.3)),float(rng.uniform(-.3,.3)),float(rng.uniform(0,2*math.pi))),'XYZ');selected.append(i)
 rep={'actualNewClusters':len(selected),'sourceCandidates':len(P),'medianIndependentCameraDepthSupport':float(np.median(support[selected])),'sourceColorGatedCenters':int((count[selected]>=3).sum()),'leafTemplateCount':3,'toneClasses':3,'widthM':[.85,1.10],'limits':'Actual supported centers, scaled CC0 botanical twig analogue, relative source tone merely approximate. Leaves are physical 3D mesh instances, no planes/card impostors. Requires independent views and clearance check.'};(d/'scene-706-public.json').write_text(json.dumps(rep,indent=2));print('706',rep,flush=True)

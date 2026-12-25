@@ -1,0 +1,32 @@
+[
+  {
+    "case": "white-29.97",
+    "actual": true,
+    "metrics": {
+      "full": {
+        "pixels": 262144,
+        "beforeMAE": 0.13576674461364746,
+        "afterMAE": 0.12821979820728302,
+        "relativeImprovementPercent": 5.558759199714811
+      },
+      "visibleFacade": {
+        "pixels": 15440,
+        "beforeMAE": 0.14824165403842926,
+        "afterMAE": 0.10223391652107239,
+        "relativeImprovementPercent": 31.035634225607133
+      },
+      "fixedProjected": {
+        "pixels": 24370,
+        "beforeMAE": 0.16341403126716614,
+        "afterMAE": 0.10769965499639511,
+        "relativeImprovementPercent": 34.093997827936455
+      },
+      "lobby": {
+        "pixels": 2580,
+        "beforeMAE": 0.3138688802719116,
+        "afterMAE": 0.20565789937973022,
+        "relativeImprovementPercent": 34.476492476232686
+      }
+    }
+  }
+]

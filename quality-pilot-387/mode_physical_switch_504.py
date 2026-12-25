@@ -243,3 +243,15 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   for q in ma.node_tree.nodes:
    if q.name.startswith('700 observed '):q.outputs[0].default_value=float(q.get('modeWeight',.85)) if q.name.endswith(mode) else 0.
    elif q.name=='700 inferred night wash':q.outputs[0].default_value=float(q.get('nightWeight',.12)) if mode=='night' else 0.
+
+# 714: physical adjacent white historic frontage. Dusk is observed; day and
+# night inferred until separately aligned source imagery is available.
+prior_mode_714=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_714(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes or not ma.name.startswith('714 '):continue
+  q=ma.node_tree.nodes.get('714 observed dusk')
+  if q:q.outputs[0].default_value=.94 if mode=='dusk' else 0.
+  q=ma.node_tree.nodes.get('714 inferred night')
+  if q:q.outputs[0].default_value=float(q.get('nightWeight',.04)) if mode=='night' else 0.

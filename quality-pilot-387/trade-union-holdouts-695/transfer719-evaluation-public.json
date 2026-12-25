@@ -1,0 +1,54 @@
+[
+  {
+    "case": "trade-20.3",
+    "actual": true,
+    "metrics": {
+      "full": {
+        "beforeMAE": 0.13301272690296173,
+        "afterMAE": 0.13299743831157684,
+        "relativeImprovementPercent": 0.011494081612236515
+      },
+      "visibleFacade": {
+        "beforeMAE": 0.08025474101305008,
+        "afterMAE": 0.07942473888397217,
+        "relativeImprovementPercent": 1.034209466756545
+      },
+      "visibleCrown": {
+        "beforeMAE": 0.08920580893754959,
+        "afterMAE": 0.08846081793308258,
+        "relativeImprovementPercent": 0.8351373227146645
+      },
+      "fixedProjected": {
+        "beforeMAE": 0.07820703834295273,
+        "afterMAE": 0.07782146334648132,
+        "relativeImprovementPercent": 0.49301828152676663
+      }
+    }
+  },
+  {
+    "case": "trade-49.8",
+    "actual": true,
+    "metrics": {
+      "full": {
+        "beforeMAE": 0.12605367600917816,
+        "afterMAE": 0.12665878236293793,
+        "relativeImprovementPercent": -0.48003864140836866
+      },
+      "visibleFacade": {
+        "beforeMAE": 0.06420913338661194,
+        "afterMAE": 0.06368513405323029,
+        "relativeImprovementPercent": 0.816082238996408
+      },
+      "visibleCrown": {
+        "beforeMAE": 0.06182432174682617,
+        "afterMAE": 0.06126828491687775,
+        "relativeImprovementPercent": 0.8993820138058695
+      },
+      "fixedProjected": {
+        "beforeMAE": 0.06821735948324203,
+        "afterMAE": 0.06762150675058365,
+        "relativeImprovementPercent": 0.8734620295655986
+      }
+    }
+  }
+]
