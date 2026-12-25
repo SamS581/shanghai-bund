@@ -1,0 +1,39 @@
+{
+  "completePairs": 3,
+  "results": [
+    {
+      "case": "canopy-0",
+      "foliagePixels": 67238,
+      "staticPixels": 240424,
+      "baselineFoliageRGBMAE": 0.23312470316886902,
+      "candidateFoliageRGBMAE": 0.17616786062717438,
+      "foliageRelativeReduction": 0.2443192067055918,
+      "baselineStaticRGBMAE": 0.1170162558555603,
+      "candidateStaticRGBMAE": 0.09904250502586365,
+      "staticRelativeReduction": 0.15360046087855228
+    },
+    {
+      "case": "canopy-1",
+      "foliagePixels": 48506,
+      "staticPixels": 226781,
+      "baselineFoliageRGBMAE": 0.18198293447494507,
+      "candidateFoliageRGBMAE": 0.15575025975704193,
+      "foliageRelativeReduction": 0.14414909174637353,
+      "baselineStaticRGBMAE": 0.12837587296962738,
+      "candidateStaticRGBMAE": 0.12253379076719284,
+      "staticRelativeReduction": 0.04550763369544311
+    },
+    {
+      "case": "canopy-2",
+      "foliagePixels": 18241,
+      "staticPixels": 239337,
+      "baselineFoliageRGBMAE": 0.19461874663829803,
+      "candidateFoliageRGBMAE": 0.17527161538600922,
+      "foliageRelativeReduction": 0.09941041953294336,
+      "baselineStaticRGBMAE": 0.10692861676216125,
+      "candidateStaticRGBMAE": 0.10541865229606628,
+      "staticRelativeReduction": 0.014121238185036548
+    }
+  ],
+  "limits": "Three fully withheld panoramas with static/vegetation masks; true rendered RGB, no claim of exact branches or all-angles realism."
+}
