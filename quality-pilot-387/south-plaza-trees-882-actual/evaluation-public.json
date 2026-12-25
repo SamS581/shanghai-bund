@@ -1,0 +1,19 @@
+{
+  "rows": [
+    {
+      "station": 194,
+      "fixedRegionPixels": 68807,
+      "baseMAE": 0.2489059418439865,
+      "newMAE": 0.25898322463035583,
+      "reductionPct": -4.048633575439453
+    },
+    {
+      "station": 229,
+      "fixedRegionPixels": 46778,
+      "baseMAE": 0.24552296102046967,
+      "newMAE": 0.24978071451187134,
+      "reductionPct": -1.734161376953125
+    }
+  ],
+  "limits": "Independent source fixed broad plaza polygon includes dynamic elements and illumination; compare visual outline as well, no claim of exact material/vegetation reconstruction. At 194m earlier 18 samples vs candidate 16; minor denoiser variation possible."
+}

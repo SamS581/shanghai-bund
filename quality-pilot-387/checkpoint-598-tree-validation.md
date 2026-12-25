@@ -1,0 +1,3 @@
+# Checkpoint 598: independent ornamental-tree comparison
+
+The source-supported 15-tree candidate replaces repeated generic tree instances, but the two actual held-out renders do not improve the fixed region (4.05% and 1.73% higher error). The thinner branching silhouettes remove too much observed foliage and make the plaza even barer. Keep the earlier visible trees for now; preserve reliable candidate center/height evidence for a higher-density asymmetric canopy revision. The broad region includes crowds and lighting differences; do not interpret the metric as a botanical reconstruction score.
