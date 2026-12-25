@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "key": "roof--125",
+      "roofBandSkyPixels": 42389,
+      "roofBandBuildingPixels": 86607,
+      "basesky": 0.07480692863464355,
+      "basebuilding": 0.11552634835243225,
+      "basewhole": 0.12592653930187225,
+      "capsky": 0.03518239036202431,
+      "capbuilding": 0.11426351219415665,
+      "capwhole": 0.11866766959428787
+    },
+    {
+      "key": "roof--105",
+      "roofBandSkyPixels": 44713,
+      "roofBandBuildingPixels": 83137,
+      "basesky": 0.06825108826160431,
+      "basebuilding": 0.11843467503786087,
+      "basewhole": 0.1253056675195694,
+      "capsky": 0.03824092447757721,
+      "capbuilding": 0.11876809597015381,
+      "capwhole": 0.1201171875
+    }
+  ],
+  "limits": "Two predeclared station holdouts and semantic sky/building masks; geometry derived only from frozen training rays. No exact measured height claimed."
+}
