@@ -1,6 +1,26 @@
 {
-  "completedActualViews": 4,
+  "completedActualViews": 9,
   "rows": [
+    {
+      "key": "central-west-night",
+      "cameraWorldM": [
+        16.72657908906785,
+        -0.26190098006174,
+        45.0
+      ],
+      "mode": "night",
+      "heading": "west",
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 18,
+      "rawSHA256": "f89e8937a061b41f4b9e737d5c469078a8369672a4a85342a39b63913efeb7c9",
+      "denoisedSHA256": "af8187f270a124f92d34aaa2d85c4b3a561cf5e150ea46a063b6f5b7767f2696",
+      "displayMean": 0.1583908647298813,
+      "nearBlackPixelFraction": 0.0029052734375,
+      "nearClipPixelFraction": 7.568359375e-05
+    },
     {
       "key": "north-east-day",
       "cameraWorldM": [
@@ -22,6 +42,26 @@
       "nearClipPixelFraction": 0.0
     },
     {
+      "key": "north-longitudinal-day",
+      "cameraWorldM": [
+        6.460448035617124,
+        -0.335893023206157,
+        -155.0
+      ],
+      "mode": "day",
+      "heading": "north",
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 18,
+      "rawSHA256": "227e05af971cb3b098cd7efb7c8070c742348c81815e0637e2a3c5044d457440",
+      "denoisedSHA256": "b37c8c1e7fcb33e06be139bcdb07b87e7398fed8b68a198431dbbd12fbc1edc7",
+      "displayMean": 0.5184393525123596,
+      "nearBlackPixelFraction": 7.568359375e-05,
+      "nearClipPixelFraction": 0.0
+    },
+    {
       "key": "south-east-night",
       "cameraWorldM": [
         60.04612261948135,
@@ -39,6 +79,46 @@
       "denoisedSHA256": "7bc0140ee703240b9e8721f4ca94daa0520ce3f9e6db9781b27abb955166a493",
       "displayMean": 0.2162003517150879,
       "nearBlackPixelFraction": 0.0001953125,
+      "nearClipPixelFraction": 0.0
+    },
+    {
+      "key": "south-longitudinal-night",
+      "cameraWorldM": [
+        54.244669579063306,
+        -0.334487648465557,
+        215.0
+      ],
+      "mode": "night",
+      "heading": "south",
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 18,
+      "rawSHA256": "de0c8c758e56cd64e18c13db3f47da45e0391a94380c4eaf344a157ea7ff2160",
+      "denoisedSHA256": "e5ff6d742a7c999431e36f188496d797a012f4a1e29b24ec5617eb943337e067",
+      "displayMean": 0.14772160351276398,
+      "nearBlackPixelFraction": 0.24792236328125,
+      "nearClipPixelFraction": 0.00085205078125
+    },
+    {
+      "key": "south-west-day",
+      "cameraWorldM": [
+        39.850806786942044,
+        -0.30943529616149057,
+        180.0
+      ],
+      "mode": "day",
+      "heading": "west",
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 18,
+      "rawSHA256": "4e1406f2627fa33fac61b7efd5afd3dcc9b85125b1430b6455812a207a5ddd2e",
+      "denoisedSHA256": "b5614788c42193fca512dddfa04b9efb3a078d798ef05a3c6a5855e2d5b45e6b",
+      "displayMean": 0.601546049118042,
+      "nearBlackPixelFraction": 1.708984375e-05,
       "nearClipPixelFraction": 0.0
     },
     {
@@ -80,6 +160,26 @@
       "displayMean": 0.6213333010673523,
       "nearBlackPixelFraction": 8.056640625e-05,
       "nearClipPixelFraction": 7.32421875e-06
+    },
+    {
+      "key": "southern-architecture-night",
+      "cameraWorldM": [
+        63.3013293773785,
+        -0.37643646401927233,
+        244.0
+      ],
+      "mode": "night",
+      "heading": "west",
+      "resolution": [
+        640,
+        640
+      ],
+      "samples": 18,
+      "rawSHA256": "786d3615384d5bc300bed2c1df0a861a1c5aa92ef97662cd90252acf3ca7b11f",
+      "denoisedSHA256": "9c76288adc130fce9314daab7305f361cc4cc564d4325a7b7c4386d339f7bfa6",
+      "displayMean": 0.1387091875076294,
+      "nearBlackPixelFraction": 0.0093212890625,
+      "nearClipPixelFraction": 0.0
     }
   ],
   "limits": "Actual scene renders at independently selected walk-envelope positions. No matched reference at these eye heights. Display statistics diagnose exposure only, not lifelike realism."
