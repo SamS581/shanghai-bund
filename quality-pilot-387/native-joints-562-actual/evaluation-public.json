@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "case": "tile-07-92.93-east-holdout",
+      "staticMaskPixels": 30200,
+      "baselineRGBMAE": 0.06377007315067308,
+      "candidateRGBMAE": 0.06334588581569495,
+      "relativeRGBImprovement": 0.0066518245004343335,
+      "baselineDetailMAE": 0.03988739728512616,
+      "candidateDetailMAE": 0.039221525523982,
+      "relativeDetailImprovement": 0.016693788175355828
+    },
+    {
+      "case": "tile-07-92.93-west-holdout",
+      "staticMaskPixels": 85533,
+      "baselineRGBMAE": 0.06011205857250831,
+      "candidateRGBMAE": 0.059871674342869156,
+      "relativeRGBImprovement": 0.003998935244401869,
+      "baselineDetailMAE": 0.03141747925172909,
+      "candidateDetailMAE": 0.031088327371556528,
+      "relativeDetailImprovement": 0.0104767119454513
+    }
+  ],
+  "complete": true,
+  "limits": "Static mask fixed in 3D and labels; shadows not fully separable in independent photo. High-pass metric is relative luminance only; select only if visual quality improves and no baked transient artifacts."
+}

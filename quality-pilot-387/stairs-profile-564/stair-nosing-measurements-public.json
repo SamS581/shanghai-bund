@@ -1,0 +1,136 @@
+{
+  "medianGoingM": 0.4143327646136683,
+  "medianRiseM": 0.060336992779856935,
+  "outerTreadSpanM": 1.2422964463688402,
+  "outerTreadDropM": 0.18699965266773821,
+  "innerEdgeMeasured": false,
+  "limits": "Four consecutive outer tread edges triangulated across 3 native train views. Lower run and width remain ambiguous; no whole-photo holdout used.",
+  "featureTracks": [
+    {
+      "feature": "capFrontL",
+      "residualPx": [
+        2.2950791820549044,
+        1.1627297714711256,
+        1.2387334678726023
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "capBackL",
+      "residualPx": [
+        2.3024498013459738,
+        1.0359682734254012,
+        1.744087570291118
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "pierBaseL",
+      "residualPx": [
+        2.8643620709624145,
+        6.45940308924962,
+        4.116394842913693
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "post1Top",
+      "residualPx": [
+        3.8577365433317574,
+        2.4383188986150564,
+        1.701607923915319
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "post1Base",
+      "residualPx": [
+        2.73002280183551,
+        5.277012324322062,
+        3.210515589475739
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "post2Top",
+      "residualPx": [
+        12.87775317021572,
+        5.763439928885002,
+        5.922494953778197
+      ],
+      "accepted": false
+    },
+    {
+      "feature": "post2Base",
+      "residualPx": [
+        2.934188372278774,
+        6.123790534876332,
+        4.905837262163034
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "T1",
+      "residualPx": [
+        0.6029970370767925,
+        2.81800151336458,
+        3.2518208665567734
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "T2",
+      "residualPx": [
+        2.5155086547445333,
+        0.7903761465126753,
+        1.6754768346921955
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "T3",
+      "residualPx": [
+        4.763195860607633,
+        4.70929142606637,
+        3.50049856096334
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "T4",
+      "residualPx": [
+        4.974715485597737,
+        7.243441007611389,
+        4.8903815809244415
+      ],
+      "accepted": true
+    },
+    {
+      "feature": "T1inner",
+      "residualPx": [
+        15.237299409413678,
+        7.660341895856025,
+        17.61448578880535
+      ],
+      "accepted": false
+    },
+    {
+      "feature": "T2inner",
+      "residualPx": [
+        19.60400900359116,
+        8.109895138601797,
+        24.94160276162285
+      ],
+      "accepted": false
+    },
+    {
+      "feature": "T3inner",
+      "residualPx": [
+        17.656327962986417,
+        10.031073013835906,
+        21.82615331524413
+      ],
+      "accepted": false
+    }
+  ]
+}
