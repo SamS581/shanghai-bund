@@ -1,0 +1,78 @@
+{
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "originalEyeHeightAboveFittedGroundM": 3.9771374907442247,
+      "candidateEyeHeightAboveFittedGroundM": 1.3594963590548659,
+      "candidateHorizontalShiftM": 3.508537308906744,
+      "candidatePitchYawDeg": [
+        2.8686811442835807,
+        -0.6550354833641334
+      ],
+      "geometricControls": 5,
+      "reserveLampCount": 1,
+      "reserveIncludesMagnoliaRoof": true,
+      "oldReserveErrorPx512": [
+        37.781342349296295,
+        11.872505946400587
+      ],
+      "newReserveErrorPx512": [
+        1.3802711167117052,
+        0.9502364512153206
+      ],
+      "oldReserveMedianPx512": 24.82692414784844,
+      "newReserveMedianPx512": 1.1652537839635129,
+      "oldLampControlErrorPx512": [
+        78.75807248468477,
+        49.994835917636486
+      ],
+      "newLampControlErrorPx512": [
+        1.5213231070965845,
+        1.9204727863652393
+      ],
+      "candidateCapErrorPx512": [
+        3.0664779934245705,
+        1.0484442044861084
+      ]
+    },
+    {
+      "sourceIndex": 3,
+      "originalEyeHeightAboveFittedGroundM": 4.0671306317941704,
+      "candidateEyeHeightAboveFittedGroundM": 1.2495970745566396,
+      "candidateHorizontalShiftM": 3.122328729515612,
+      "candidatePitchYawDeg": [
+        2.439447236847893,
+        -0.209031355649054
+      ],
+      "geometricControls": 5,
+      "reserveLampCount": 2,
+      "reserveIncludesMagnoliaRoof": true,
+      "oldReserveErrorPx512": [
+        43.162672909750825,
+        37.39715597286578,
+        12.409563064232911
+      ],
+      "newReserveErrorPx512": [
+        6.139049209639221,
+        6.792618501211252,
+        3.548206498913824
+      ],
+      "oldReserveMedianPx512": 37.39715597286578,
+      "newReserveMedianPx512": 6.139049209639221,
+      "oldLampControlErrorPx512": [
+        80.93870566875154,
+        53.45276088761964
+      ],
+      "newLampControlErrorPx512": [
+        0.6959846165224327,
+        4.225745407959773
+      ],
+      "candidateCapErrorPx512": [
+        5.929397760169326,
+        5.207511637157672
+      ]
+    }
+  ],
+  "controlDefinition": "Two measured lamp positions with estimated shade tops/caps and approximate Pearl antenna tip; remaining lamp heads and Magnolia roof reserved. Fixed focal lengths, bounded pitch/yaw and translation.",
+  "limits": "Reference annotations used only for camera geometry, not colors. Approximate shade/pier heights and far landmarks; calibration not surveyed. Prior camera heights ~4m inconsistent with ground-level public source images. Neither old nor new calibration is exact. Compare actual baseline/candidate at same corrected pose; report old-pose scores separately. Geometry controls are not independent appearance holdout points."
+}
