@@ -1,0 +1,49 @@
+{
+  "views": [
+    {
+      "case": "29.97-holdout",
+      "maskPixels": 57435,
+      "base": {
+        "buildingMAE": 0.08865965157747269,
+        "bandMAE": 0.09198018908500671
+      },
+      "split": {
+        "buildingMAE": 0.06560233980417252,
+        "bandMAE": 0.0693066343665123
+      },
+      "continuous": {
+        "buildingMAE": 0.06221762299537659,
+        "bandMAE": 0.06534311175346375
+      }
+    },
+    {
+      "case": "69.38-holdout",
+      "maskPixels": 58594,
+      "base": {
+        "buildingMAE": 0.087595134973526,
+        "bandMAE": 0.08924692869186401
+      },
+      "split": {
+        "buildingMAE": 0.06311655044555664,
+        "bandMAE": 0.06626848876476288
+      },
+      "continuous": {
+        "buildingMAE": 0.05686751753091812,
+        "bandMAE": 0.059503331780433655
+      }
+    },
+    {
+      "case": "92.93-holdout",
+      "maskPixels": 60748,
+      "base": {
+        "buildingMAE": 0.08129685372114182,
+        "bandMAE": 0.08229835331439972
+      },
+      "continuous": {
+        "buildingMAE": 0.05999196693301201,
+        "bandMAE": 0.06198304146528244
+      }
+    }
+  ],
+  "limits": "Observed building pixels and fixed band only. Quality of silhouettes, stretching and parallax independently inspected."
+}

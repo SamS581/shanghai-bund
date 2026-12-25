@@ -1,0 +1,73 @@
+{
+  "trainOnly": true,
+  "regions": [
+    {
+      "region": "Pearl tower",
+      "supportedPixels": 2043,
+      "stereoMedianWorldX": 895.0701904296875,
+      "stereoMADWorldX": 0.0,
+      "acceptedPlanarSlope": true,
+      "fitMedianAbsResidualM": 3.3173760732071287
+    },
+    {
+      "region": "Shanghai Tower upper",
+      "supportedPixels": 1647,
+      "stereoMedianWorldX": 1481.258544921875,
+      "stereoMADWorldX": 43.413818359375,
+      "acceptedPlanarSlope": false,
+      "fitMedianAbsResidualM": 52.54927004741353
+    },
+    {
+      "region": "Financial Center upper",
+      "supportedPixels": 1244,
+      "stereoMedianWorldX": 1671.6549072265625,
+      "stereoMADWorldX": 55.5008544921875,
+      "acceptedPlanarSlope": false,
+      "fitMedianAbsResidualM": 71.81845047170827
+    },
+    {
+      "region": "IFC west upper fa\u00e7ade",
+      "supportedPixels": 1440,
+      "stereoMedianWorldX": 1127.9619140625,
+      "stereoMADWorldX": 24.99951171875,
+      "acceptedPlanarSlope": true,
+      "fitMedianAbsResidualM": 15.585702785243598
+    },
+    {
+      "region": "IFC east upper fa\u00e7ade",
+      "supportedPixels": 725,
+      "stereoMedianWorldX": 1037.9400634765625,
+      "stereoMADWorldX": 20.30419921875,
+      "acceptedPlanarSlope": true,
+      "fitMedianAbsResidualM": 20.79988143634796
+    },
+    {
+      "region": "central gold tower",
+      "supportedPixels": 1148,
+      "stereoMedianWorldX": 895.0701904296875,
+      "stereoMADWorldX": 29.77642822265625,
+      "acceptedPlanarSlope": true,
+      "fitMedianAbsResidualM": 23.425063130086244
+    },
+    {
+      "region": "central green fa\u00e7ade",
+      "supportedPixels": 434,
+      "stereoMedianWorldX": 851.1363525390625,
+      "stereoMADWorldX": 75.83258056640625,
+      "acceptedPlanarSlope": false,
+      "fitMedianAbsResidualM": 29.47089690754126
+    },
+    {
+      "region": "green lower tower",
+      "supportedPixels": 582,
+      "stereoMedianWorldX": 943.786376953125,
+      "stereoMADWorldX": 33.04608154296875,
+      "acceptedPlanarSlope": true,
+      "fitMedianAbsResidualM": 18.680992768044973
+    }
+  ],
+  "vertices": 8574,
+  "triangles": 12190,
+  "nativePhotoPixels": 74269,
+  "limits": "Frontage-only inverse-depth fits from photo training masks; partial tower surfaces, no unseen backs. Existing solid context remains outside overlap. Evaluate actual novel views."
+}

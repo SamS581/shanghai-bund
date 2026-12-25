@@ -11,8 +11,7 @@ mat=bpy.data.materials.new('505 fixed native dusk source radiance');mat.use_node
 surfaces={}
 for mode,fn in [('split','mesh-private.npz'),('continuous','mesh-continuous-private.npz')]:
  q=np.load(P/fn);a=q['positions'];positions=np.stack([a[:,0],-a[:,2],a[:,1]],axis=-1);mesh=bpy.data.meshes.new('505 '+mode+' measured skyline');mesh.from_pydata(positions.tolist(),[],q['triangles'].tolist());mesh.update();o=bpy.data.objects.new('505 fixed skyline '+mode,mesh);bpy.context.collection.objects.link(o);o.data.materials.append(mat);u=o.data.uv_layers.new(name='PhotoUV')
- for poly in mesh.polygons:
-  for li in poly.loop_indices:u.data[li].uv=q['uv'][mesh.loops[li].vertex_index]
+ li=np.empty(len(mesh.loops),dtype='i4');mesh.loops.foreach_get('vertex_index',li);u.data.foreach_set('uv',q['uv'][li].ravel());print('created skyline',mode,len(mesh.vertices),flush=True)
  o.hide_render=True;surfaces[mode]=o
 # Fixed source-angle cutout of previous dusk city materials. Keep unobserved
 # sky/occlusion context as existing geometry; no camera-dependent shader.
