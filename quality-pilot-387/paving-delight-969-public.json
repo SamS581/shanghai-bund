@@ -1,0 +1,95 @@
+{
+  "materials": [
+    {
+      "material": "physically tiled paving tile-00",
+      "targets": [
+        "Mix (Legacy).002"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-01",
+      "targets": [
+        "Mix (Legacy).002"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-02",
+      "targets": [
+        "Mix (Legacy).002"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-03",
+      "targets": [
+        "Mix (Legacy).002"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-04",
+      "targets": [
+        "Mix (Legacy).002"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-05",
+      "targets": [
+        "Mix (Legacy).002"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-06",
+      "targets": [
+        "Mix (Legacy).002",
+        "Mix (Legacy).003"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-07",
+      "targets": [
+        "Mix (Legacy).002",
+        "Mix (Legacy).003"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-08",
+      "targets": [
+        "Mix (Legacy).002",
+        "Mix (Legacy).003"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-09",
+      "targets": [
+        "Mix (Legacy).002",
+        "Mix (Legacy).003"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-10",
+      "targets": [
+        "Mix (Legacy).002",
+        "Mix (Legacy).003"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-11",
+      "targets": [
+        "Mix (Legacy).002"
+      ]
+    },
+    {
+      "material": "physically tiled paving tile-12",
+      "targets": [
+        "Mix (Legacy).002",
+        "Mix (Legacy).003"
+      ]
+    }
+  ],
+  "confidenceBounds": [
+    0.12,
+    0.6,
+    0.78,
+    0.12
+  ],
+  "limits": "Local shader confidence gate only; not physically measured albedo. Real-looking changes require actual comparison from the same walking poses."
+}

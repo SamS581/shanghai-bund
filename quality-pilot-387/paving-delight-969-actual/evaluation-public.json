@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "view": "southern-architecture-lateral-dusk",
+      "fixedRoi": [
+        90,
+        469,
+        550,
+        628
+      ],
+      "previous": {
+        "lumaMedian": 0.5966761112213135,
+        "lowFrequencyStd": 0.04664276912808418,
+        "highFrequencyStd": 0.018881728872656822,
+        "lumaP10P90": [
+          0.47175057232379913,
+          0.6196549534797668
+        ]
+      },
+      "candidate": {
+        "lumaMedian": 0.5888329744338989,
+        "lowFrequencyStd": 0.017433062195777893,
+        "highFrequencyStd": 0.01465222891420126,
+        "lumaP10P90": [
+          0.5532557368278503,
+          0.6120948791503906
+        ]
+      }
+    },
+    {
+      "view": "south-west-day",
+      "fixedRoi": [
+        85,
+        485,
+        555,
+        628
+      ],
+      "previous": {
+        "lumaMedian": 0.5244047045707703,
+        "lowFrequencyStd": 0.046063132584095,
+        "highFrequencyStd": 0.018074575811624527,
+        "lumaP10P90": [
+          0.4409192204475403,
+          0.548484742641449
+        ]
+      },
+      "candidate": {
+        "lumaMedian": 0.514312207698822,
+        "lowFrequencyStd": 0.03304649144411087,
+        "highFrequencyStd": 0.01753312721848488,
+        "lumaP10P90": [
+          0.46444863080978394,
+          0.5395247340202332
+        ]
+      }
+    }
+  ],
+  "limits": "Actual same-pose material trial; local variance does not establish photo accuracy. Retain actual stone seams and stripe geometry, reject visual homogenization."
+}
