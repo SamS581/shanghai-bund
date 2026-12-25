@@ -19,6 +19,7 @@ for j in range(len(levels)-1):
 F.append(tuple(range((len(levels)-1)*N,len(levels)*N)))
 key='solid south spire measured crown 474';m=bpy.data.meshes.new(key);m.from_pydata(V,[],F);m.update();o=bpy.data.objects.new(key,m);bpy.context.collection.objects.link(o);o.pass_index=5001
 ma=bpy.data.materials.get('context glass curtainwall')
+if ma is None and bpy.data.materials.get('southern physical modern'):ma=bpy.data.materials['southern physical modern']
 if ma is None:
  with bpy.data.libraries.load(str(p/'quality-pilot-442-height-candidate.blend'),link=False) as (source,target):target.materials=['context glass curtainwall']
  ma=bpy.data.materials['context glass curtainwall']

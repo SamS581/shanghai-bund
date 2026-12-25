@@ -1,0 +1,34 @@
+{
+  "completePairs": 2,
+  "results": [
+    {
+      "case": "south-0",
+      "referenceFixedRectXYXY": [
+        188,
+        217,
+        208,
+        263
+      ],
+      "referencePixels": 920,
+      "baselineRGBMAE": 0.1718996912240982,
+      "priorCandidateRGBMAE": 0.17231173813343048,
+      "spireRGBMAE": 0.1548096090555191,
+      "spireReductionVsPriorCandidate": 0.10157247130986813
+    },
+    {
+      "case": "south-1",
+      "referenceFixedRectXYXY": [
+        171,
+        199,
+        197,
+        245
+      ],
+      "referencePixels": 1196,
+      "baselineRGBMAE": 0.16260629892349243,
+      "priorCandidateRGBMAE": 0.16291341185569763,
+      "spireRGBMAE": 0.10657200962305069,
+      "spireReductionVsPriorCandidate": 0.34583648817417173
+    }
+  ],
+  "limits": "Two fully withheld native panorama crops; fixed tower rectangle and margins, actual raw Cycles images."
+}
