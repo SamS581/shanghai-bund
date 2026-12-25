@@ -21,6 +21,13 @@ def layer(old,name,file,uv=None):
  em=n.new('ShaderNodeEmission');l.new(tex.outputs['Color'],em.inputs[0]);em.inputs['Strength'].default_value=1.
  mix=n.new('ShaderNodeMixShader');l.new(weight.outputs[0],mix.inputs[0]);l.new(prev,mix.inputs[1]);l.new(em.outputs[0],mix.inputs[2]);l.new(mix.outputs[0],out.inputs['Surface'])
  return ma
+# The 724 selected base retained the older drum rather than the 644 trial.
+# Instantiate the measured geometry for THIS candidate without creating a
+# large duplicate .blend. The improved native photos now warrant retesting.
+if bpy.data.objects.get('landmark 178407325 part 643 measured flat wall face 0') is None:
+ src=(p/'apply_hsbc_measured_drum_local_644.py').read_text()
+ src=src.split(';bpy.ops.wm.save_as_mainfile(')[0]
+ exec(compile(src,'measured 644 geometry, no save','exec'),{'__name__':'__main__'})
 rows=[]
 for i in [0,6,7]:
  name=f'landmark 178407325 part 643 measured flat wall face {i}';o=bpy.data.objects.get(name)

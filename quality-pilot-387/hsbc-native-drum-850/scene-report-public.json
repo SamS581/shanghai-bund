@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "object": "landmark 178407325 part 643 measured flat wall face 0",
+      "faces": 1
+    },
+    {
+      "object": "landmark 178407325 part 643 measured flat wall face 6",
+      "faces": 1
+    },
+    {
+      "object": "landmark 178407325 part 643 measured flat wall face 7",
+      "faces": 1
+    },
+    {
+      "object": "landmark 178407325 part 5",
+      "faces": 2,
+      "boundsAlongY": [
+        -7.221332129091024,
+        6.923983916640282,
+        26.600000381469727,
+        31.97735023498535
+      ]
+    }
+  ],
+  "wingRoofGeometry": [
+    {
+      "part": 0,
+      "clampedWingTopVertices": 3
+    },
+    {
+      "part": 1,
+      "clampedWingTopVertices": 3
+    }
+  ],
+  "newCopingStrips": 4,
+  "observedParapetYApproxM": 25.45,
+  "limits": "Three source-visible fixed drum faces, one pedestal front. Cap, rear faces and old dusk/night material retained. Wing upper wall correction approximate from measured photographic plane silhouette and small stone backing. No result until actual renders."
+}

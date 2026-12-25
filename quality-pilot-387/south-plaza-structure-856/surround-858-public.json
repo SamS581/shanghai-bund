@@ -1,0 +1,90 @@
+{
+  "trainingViews": [
+    {
+      "source": "view-175",
+      "points": 177
+    },
+    {
+      "source": "view-183",
+      "points": 26
+    },
+    {
+      "source": "view-191",
+      "points": 231
+    },
+    {
+      "source": "view-199",
+      "points": 95
+    },
+    {
+      "source": "view-207",
+      "points": 20
+    },
+    {
+      "source": "view-215",
+      "points": 40
+    },
+    {
+      "source": "view-223",
+      "points": 40
+    },
+    {
+      "source": "view-231",
+      "points": 18
+    }
+  ],
+  "actualDepthPoints": 647,
+  "corroboratedVoxelCenters": 133,
+  "medianSupport": 2.0,
+  "observedSurroundAngularBins": [
+    {
+      "angleCenterDeg": 15.0,
+      "voxels": 19,
+      "radiusMedianM": 6.537630761885207,
+      "radiusP90M": 6.9826671727365195,
+      "topY90M": -2.3800000000000003,
+      "groundY10M": -3.22
+    },
+    {
+      "angleCenterDeg": 75.0,
+      "voxels": 13,
+      "radiusMedianM": 5.309565654411305,
+      "radiusP90M": 5.791068370355274,
+      "topY90M": -0.1959999999999998,
+      "groundY10M": -0.7000000000000001
+    },
+    {
+      "angleCenterDeg": 105.0,
+      "voxels": 6,
+      "radiusMedianM": 4.735357810119667,
+      "radiusP90M": 4.9009794559534505,
+      "topY90M": 0.14,
+      "groundY10M": -0.28
+    },
+    {
+      "angleCenterDeg": 255.0,
+      "voxels": 21,
+      "radiusMedianM": 6.821473049101322,
+      "radiusP90M": 7.597861272615566,
+      "topY90M": -0.7000000000000001,
+      "groundY10M": -2.66
+    },
+    {
+      "angleCenterDeg": 285.0,
+      "voxels": 55,
+      "radiusMedianM": 7.487278695187409,
+      "radiusP90M": 8.460198209352088,
+      "topY90M": -0.7000000000000001,
+      "groundY10M": -3.22
+    },
+    {
+      "angleCenterDeg": 345.0,
+      "voxels": 4,
+      "radiusMedianM": 8.048599278444998,
+      "radiusP90M": 8.233304615062403,
+      "topY90M": -2.4640000000000004,
+      "groundY10M": -2.66
+    }
+  ],
+  "limits": "Selected static source rays may include adjacent plaza and railing; sparse multiview depth on moving illuminated surfaces is uncertain. Radial profile evidence only, actual surround must be validated, no exact topology claim."
+}

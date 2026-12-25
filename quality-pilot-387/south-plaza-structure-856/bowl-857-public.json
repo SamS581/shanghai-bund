@@ -1,0 +1,46 @@
+{
+  "topRingCenterWorldM": [
+    14.79359350486537,
+    -0.42779371285574314,
+    209.6172847895652
+  ],
+  "topRadiusM": 3.640721938590437,
+  "topRimPlaneSlopeXZ": [
+    -0.12746829588771733,
+    0.07593482604439013
+  ],
+  "lowerRingHeightM": -1.5584315176543477,
+  "lowerRadiusM": 3.519850989668903,
+  "lowerRimPlaneSlopeXZ": [
+    -0.33236861490504693,
+    0.17532308081044512
+  ],
+  "bowlHeightM": 1.1306378047986045,
+  "minimumRimSeparationM": 0.3469194059055032,
+  "fitViews": [
+    "view-175",
+    "view-183",
+    "view-191",
+    "view-223"
+  ],
+  "reservedGeometryView": "view-231",
+  "topTrainingMedianPx": 1.3953969963746657,
+  "fullRimExtentConstraintsAt1152Px": {
+    "view-175": [
+      540,
+      663,
+      389,
+      415
+    ],
+    "view-191": [
+      515,
+      666,
+      381,
+      415
+    ]
+  },
+  "topReservedMedianPx": 4.159710189457796,
+  "bottomTrainingMedianPx": 2.742629420841772,
+  "bottomReservedMedianPx": 0.38311770424099534,
+  "limits": "Manual visible rim points, fit tilted circular plan rim and tapered lower apparent ring to actual calibrated source views. Reserved training geometry view not a wholly held-out evaluation photo. Central gold bowl capture-era installation; actual surround design, material and lower support not yet measured."
+}
