@@ -1,0 +1,460 @@
+{
+  "towers": {
+    "gold": {
+      "roofWorldM": [
+        -707.3250508275174,
+        128.75100523037216,
+        230.468141007355
+      ],
+      "trainCameras": [
+        238,
+        241,
+        249,
+        253,
+        256,
+        262,
+        268,
+        272
+      ],
+      "trainMedianPx": 1.7010807880492114,
+      "reservePx": {
+        "244": 3.8504513792363255,
+        "259": 1.6173028615139862,
+        "275": 3.164014150730608
+      },
+      "edges": {
+        "238": {
+          "leftSlope": -1.4781659456166003,
+          "rightSlope": 1.2273570874363686,
+          "roofApexPx": [
+            511.2814044959959,
+            369.1546100741597
+          ],
+          "edgePoints": 68
+        },
+        "241": {
+          "leftSlope": -1.4147135215182025,
+          "rightSlope": 1.2750478713346327,
+          "roofApexPx": [
+            513.6793557283302,
+            368.9450605451335
+          ],
+          "edgePoints": 68
+        },
+        "244": {
+          "leftSlope": -1.6886472807904402,
+          "rightSlope": 1.2467789841089536,
+          "roofApexPx": [
+            511.48684331279503,
+            365.41509082400887
+          ],
+          "edgePoints": 68
+        },
+        "249": {
+          "leftSlope": -1.2000937957662687,
+          "rightSlope": 1.3551541986971325,
+          "roofApexPx": [
+            517.7566541574876,
+            372.7615409696108
+          ],
+          "edgePoints": 68
+        },
+        "253": {
+          "leftSlope": -2.0212693646063578,
+          "rightSlope": 1.3181885677688108,
+          "roofApexPx": [
+            511.52326953511675,
+            365.2844273586361
+          ],
+          "edgePoints": 68
+        },
+        "256": {
+          "leftSlope": -1.3733358418489063,
+          "rightSlope": 1.3483340588164212,
+          "roofApexPx": [
+            512.7971046822101,
+            367.6414127467575
+          ],
+          "edgePoints": 68
+        },
+        "259": {
+          "leftSlope": -1.403138343817411,
+          "rightSlope": 1.2607823908519888,
+          "roofApexPx": [
+            513.3099745675554,
+            367.9012560901548
+          ],
+          "edgePoints": 68
+        },
+        "262": {
+          "leftSlope": -1.3778845795116603,
+          "rightSlope": 1.278735701108499,
+          "roofApexPx": [
+            513.8050025804248,
+            369.1091859335254
+          ],
+          "edgePoints": 68
+        },
+        "268": {
+          "leftSlope": -1.350571352216691,
+          "rightSlope": 1.2828678168218757,
+          "roofApexPx": [
+            511.56243247616294,
+            370.22262632935474
+          ],
+          "edgePoints": 68
+        },
+        "272": {
+          "leftSlope": -1.359466292845659,
+          "rightSlope": 1.2761668215256268,
+          "roofApexPx": [
+            513.5227746844745,
+            372.18504350940145
+          ],
+          "edgePoints": 68
+        },
+        "275": {
+          "leftSlope": -1.3220857233696952,
+          "rightSlope": 1.337619191120497,
+          "roofApexPx": [
+            515.5954953588101,
+            371.8792974205113
+          ],
+          "edgePoints": 68
+        }
+      },
+      "nearbyMapCandidates": [
+        {
+          "way": 292718781,
+          "tags": {
+            "building": "yes",
+            "building:levels": "33",
+            "name": "\u91d1\u878d\u5e7f\u573a",
+            "name:en": "Financial Square",
+            "name:zh": "\u91d1\u878d\u5e7f\u573a",
+            "name:zh-Hans": "\u91d1\u878d\u5e7f\u573a",
+            "name:zh-Hant": "\u91d1\u878d\u5ee3\u5834"
+          },
+          "distanceToFootprintM": 0.0,
+          "boundsXZ": [
+            [
+              -721.0204908807273,
+              218.39192873979135
+            ],
+            [
+              -678.0928676808984,
+              256.4983735497686
+            ]
+          ]
+        },
+        {
+          "way": 1197628883,
+          "tags": {
+            "building": "yes"
+          },
+          "distanceToFootprintM": 0.0,
+          "boundsXZ": [
+            [
+              -732.7089878407041,
+              186.8870386398371
+            ],
+            [
+              -678.0928676808984,
+              256.4983735497686
+            ]
+          ]
+        },
+        {
+          "way": 378107239,
+          "tags": {
+            "building": "stadium",
+            "building:levels": "8",
+            "leisure": "sports_centre",
+            "name": "\u9ec4\u6d66\u4f53\u80b2\u9986",
+            "name:en": "Huangpu Sports Center",
+            "name:zh": "\u9ec4\u6d66\u4f53\u80b2\u9986",
+            "name:zh-Hans": "\u9ec4\u6d66\u4f53\u80b2\u9986",
+            "name:zh-Hant": "\u9ec3\u6d66\u9ad4\u80b2\u9928",
+            "source": "Bing"
+          },
+          "distanceToFootprintM": 32.927506455846526,
+          "boundsXZ": [
+            [
+              -688.0775853605778,
+              163.09695024986365
+            ],
+            [
+              -605.8107456002465,
+              246.9578467598094
+            ]
+          ]
+        },
+        {
+          "way": 1197628884,
+          "tags": {
+            "building": "yes"
+          },
+          "distanceToFootprintM": 36.41150370359773,
+          "boundsXZ": [
+            [
+              -796.7863180801585,
+              212.59191187003862
+            ],
+            [
+              -742.4271925599744,
+              256.85461258997657
+            ]
+          ]
+        },
+        {
+          "way": 378107155,
+          "tags": {
+            "building": "yes",
+            "building:levels": "35",
+            "name": "\u534e\u76db\u5927\u53a6",
+            "name:en": "Huasheng Mansion",
+            "name:zh": "\u534e\u76db\u5927\u53a6",
+            "name:zh-Hans": "\u534e\u76db\u5927\u53a6",
+            "name:zh-Hant": "\u83ef\u76db\u5854\u6a13",
+            "source": "Bing"
+          },
+          "distanceToFootprintM": 39.614099833685,
+          "boundsXZ": [
+            [
+              -783.670073121081,
+              241.49180399000448
+            ],
+            [
+              -737.5062211199544,
+              279.87656055007005
+            ]
+          ]
+        }
+      ]
+    },
+    "green": {
+      "roofWorldM": [
+        -575.990977925823,
+        119.32199446015296,
+        195.01845249298867
+      ],
+      "trainCameras": [
+        253,
+        259,
+        262,
+        268,
+        275,
+        280
+      ],
+      "trainMedianPx": 1.6234462973698016,
+      "reservePx": {
+        "256": 1.6285625326499138,
+        "272": 0.49276869236229964
+      },
+      "edges": {
+        "253": {
+          "leftSlope": -1.1864851881890057,
+          "rightSlope": 0.5643940187274811,
+          "roofApexPx": [
+            660.0066816766393,
+            329.90561281660337
+          ],
+          "edgePoints": 68
+        },
+        "256": {
+          "leftSlope": -1.2109441004018122,
+          "rightSlope": 1.188218045013524,
+          "roofApexPx": [
+            665.5700763697062,
+            324.42034987593775
+          ],
+          "edgePoints": 68
+        },
+        "259": {
+          "leftSlope": -1.148065972523291,
+          "rightSlope": 1.1919112250451072,
+          "roofApexPx": [
+            668.8402945939675,
+            324.54890722043683
+          ],
+          "edgePoints": 68
+        },
+        "262": {
+          "leftSlope": -1.1758319649414724,
+          "rightSlope": 1.1487710291625246,
+          "roofApexPx": [
+            668.5243665854445,
+            325.69966014854367
+          ],
+          "edgePoints": 68
+        },
+        "268": {
+          "leftSlope": -1.2260720302818198,
+          "rightSlope": 1.2347541527743604,
+          "roofApexPx": [
+            669.5002052932255,
+            326.69702957197694
+          ],
+          "edgePoints": 68
+        },
+        "272": {
+          "leftSlope": -1.2110306601122056,
+          "rightSlope": 1.1705344412170768,
+          "roofApexPx": [
+            672.1446612435665,
+            328.3883878407921
+          ],
+          "edgePoints": 68
+        },
+        "275": {
+          "leftSlope": -1.2286670580211128,
+          "rightSlope": 1.0853543839204538,
+          "roofApexPx": [
+            673.7078395789498,
+            329.51614143230654
+          ],
+          "edgePoints": 68
+        },
+        "280": {
+          "leftSlope": -1.1736372739068024,
+          "rightSlope": 1.1304202975401325,
+          "roofApexPx": [
+            675.5765027463362,
+            329.15735732087853
+          ],
+          "edgePoints": 68
+        }
+      },
+      "nearbyMapCandidates": [
+        {
+          "way": 380339892,
+          "tags": {
+            "building": "yes",
+            "building:levels": "36",
+            "name": "\u89e3\u653e\u5927\u53a6",
+            "name:zh": "\u89e3\u653e\u5927\u53a6",
+            "name:zh-Hans": "\u89e3\u653e\u5927\u53a6",
+            "name:zh-Hant": "\u89e3\u653e\u5854\u6a13",
+            "source": "Bing"
+          },
+          "distanceToFootprintM": 0.0,
+          "boundsXZ": [
+            [
+              -593.7224792010085,
+              187.1987477999202
+            ],
+            [
+              -561.3697095209922,
+              217.52359607992705
+            ]
+          ]
+        },
+        {
+          "way": 1197841534,
+          "tags": {
+            "building": "yes"
+          },
+          "distanceToFootprintM": 0.0,
+          "boundsXZ": [
+            [
+              -601.3656901603775,
+              144.3721357097578
+            ],
+            [
+              -525.0858736803503,
+              217.52359607992705
+            ]
+          ]
+        },
+        {
+          "way": 378107239,
+          "tags": {
+            "building": "stadium",
+            "building:levels": "8",
+            "leisure": "sports_centre",
+            "name": "\u9ec4\u6d66\u4f53\u80b2\u9986",
+            "name:en": "Huangpu Sports Center",
+            "name:zh": "\u9ec4\u6d66\u4f53\u80b2\u9986",
+            "name:zh-Hans": "\u9ec4\u6d66\u4f53\u80b2\u9986",
+            "name:zh-Hant": "\u9ec3\u6d66\u9ad4\u80b2\u9928",
+            "source": "Bing"
+          },
+          "distanceToFootprintM": 33.09900198911642,
+          "boundsXZ": [
+            [
+              -688.0775853605778,
+              163.09695024986365
+            ],
+            [
+              -605.8107456002465,
+              246.9578467598094
+            ]
+          ]
+        },
+        {
+          "way": 414733200,
+          "tags": {
+            "addr:housenumber": "309",
+            "addr:street": "\u6c49\u53e3\u8def",
+            "building": "yes",
+            "building:levels": "5",
+            "heritage": "4",
+            "heritage:operator": "\u4e0a\u6d77\u5e02\u4f18\u79c0\u5386\u53f2\u5efa\u7b51",
+            "heritage:ref": "A-\u2162-034",
+            "name": "\u7533\u62a5\u9986",
+            "name:en": "Shun Pao Building",
+            "name:zh": "\u7533\u62a5\u9986",
+            "name:zh-Hans": "\u7533\u62a5\u9986",
+            "name:zh-Hant": "\u7533\u5831\u9928",
+            "source": "Bing",
+            "start_date": "1918"
+          },
+          "distanceToFootprintM": 52.66175514423381,
+          "boundsXZ": [
+            [
+              -638.6584679206362,
+              238.76434883977154
+            ],
+            [
+              -596.0449492810964,
+              280.95641014003314
+            ]
+          ]
+        },
+        {
+          "way": 494086374,
+          "tags": {
+            "building": "retail",
+            "building:levels": "8",
+            "check_date": "2025-08-22",
+            "heritage": "yes",
+            "heritage:operator": "\u4e0a\u6d77\u5e02\u4f18\u79c0\u5386\u53f2\u5efa\u7b51",
+            "heritage:ref": "A-\u2162-027",
+            "name": "353\u5e7f\u573a",
+            "name:en": "Mosaic Mall",
+            "name:es": "Mosaic Mall",
+            "name:zh": "353\u5e7f\u573a",
+            "name:zh-Hans": "353\u5e7f\u573a",
+            "name:zh-Hant": "353\u5ee3\u5834",
+            "old_name": "\u6148\u6dd1\u5927\u697c",
+            "shop": "mall",
+            "start_date": "1932"
+          },
+          "distanceToFootprintM": 65.44100010022306,
+          "boundsXZ": [
+            [
+              -724.4851593606367,
+              74.99458266978976
+            ],
+            [
+              -615.3290656005624,
+              170.38871810004244
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "mapSource": "https://api.openstreetmap.org/api/0.6/map.json?bbox=121.4775,31.2371,121.4800,31.2386",
+  "limits": "Measured peak location from partly occluded source-only viewpoints. Limited depth baseline makes geographic identity uncertain; compare real footprint, published name/roof shape, and reserved reprojection before building. Whole-panorama holdouts excluded."
+}

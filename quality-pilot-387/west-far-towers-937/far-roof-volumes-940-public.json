@@ -1,0 +1,181 @@
+{
+  "towers": {
+    "gold": {
+      "osmWay": 292718781,
+      "name": "Financial Square",
+      "osmLevels": "33",
+      "footprintXZ": [
+        [
+          -687.544559441112,
+          218.39192873979135
+        ],
+        [
+          -678.0928676808984,
+          244.7424852300238
+        ],
+        [
+          -711.8638670405802,
+          256.4983735497686
+        ],
+        [
+          -721.0204908807273,
+          229.7025182598694
+        ]
+      ],
+      "apexWorldM": [
+        -707.3250508275174,
+        128.75100523037216,
+        230.468141007355
+      ],
+      "roofBaseCornersWorldM": [
+        [
+          -697.6675713161414,
+          105.98523580365043,
+          214.6463578413632
+        ],
+        [
+          -689.1508052154702,
+          105.98523580365043,
+          238.39041678269714
+        ],
+        [
+          -712.4980300271195,
+          105.98523580365043,
+          246.76484228896376
+        ],
+        [
+          -721.0147961277908,
+          105.98523580365043,
+          223.02078334762982
+        ]
+      ],
+      "roofHeightM": 22.765769426721736,
+      "reserveSlopeResiduals": [
+        {
+          "station": 244,
+          "slopeAbsResidual": 0.17676112311292813
+        },
+        {
+          "station": 259,
+          "slopeAbsResidual": 0.02730584041039208
+        },
+        {
+          "station": 275,
+          "slopeAbsResidual": 0.05142382057173156
+        }
+      ],
+      "mainBaseY": -3.4,
+      "inferredMainBodyRoofY": 104.48523580365043,
+      "mainBodyFootprintXZ": [
+        [
+          -687.544559441112,
+          218.39192873979135
+        ],
+        [
+          -678.0928676808984,
+          244.7424852300238
+        ],
+        [
+          -711.8638670405802,
+          256.4983735497686
+        ],
+        [
+          -721.0204908807273,
+          229.7025182598694
+        ]
+      ],
+      "limits": "Apex triangulated from actual images; roof base optimized from source slope and approximate shoulder marks, mapped footprint orientation. Lower mass and detailed roof profile inferred; actual independent testing required."
+    },
+    "green": {
+      "osmWay": 380339892,
+      "name": "\u89e3\u653e\u5927\u53a6",
+      "osmLevels": "36",
+      "footprintXZ": [
+        [
+          -567.3281778402865,
+          187.1987477999202
+        ],
+        [
+          -562.8831224004175,
+          204.87711016005778
+        ],
+        [
+          -561.3697095209922,
+          210.8886439599093
+        ],
+        [
+          -587.7640108803615,
+          217.52359607992705
+        ],
+        [
+          -593.7224792010085,
+          193.83369991993797
+        ]
+      ],
+      "apexWorldM": [
+        -575.990977925823,
+        119.32199446015296,
+        195.01845249298867
+      ],
+      "roofBaseCornersWorldM": [
+        [
+          -576.1611690732459,
+          103.938827490445,
+          181.69758870671015
+        ],
+        [
+          -570.2040711056122,
+          103.938827490445,
+          205.38947239888992
+        ],
+        [
+          -580.3231040891562,
+          103.938827490445,
+          207.93380663604407
+        ],
+        [
+          -586.2802020567899,
+          103.938827490445,
+          184.2419229438643
+        ]
+      ],
+      "roofHeightM": 15.383166969707965,
+      "reserveSlopeResiduals": [
+        {
+          "station": 256,
+          "slopeAbsResidual": 0.026852596805976847
+        },
+        {
+          "station": 272,
+          "slopeAbsResidual": 0.01958900816307052
+        }
+      ],
+      "mainBaseY": -3.4,
+      "inferredMainBodyRoofY": 102.438827490445,
+      "mainBodyFootprintXZ": [
+        [
+          -567.3281778402865,
+          187.1987477999202
+        ],
+        [
+          -562.8831224004175,
+          204.87711016005778
+        ],
+        [
+          -561.3697095209922,
+          210.8886439599093
+        ],
+        [
+          -587.7640108803615,
+          217.52359607992705
+        ],
+        [
+          -593.7224792010085,
+          193.83369991993797
+        ]
+      ],
+      "limits": "Apex triangulated from actual images; roof base optimized from source slope and approximate shoulder marks, mapped footprint orientation. Lower mass and detailed roof profile inferred; actual independent testing required."
+    }
+  },
+  "license": "OpenStreetMap contributors ODbL for footprints; geometry informed by owner-authorized Mapillary training captures CC BY-SA4.0. No source imagery published."
+}
