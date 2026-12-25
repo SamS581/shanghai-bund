@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "case": "north-holdout--195.41",
+      "baseWholeMAE": 0.15864257514476776,
+      "candidateWholeMAE": 0.1544734090566635,
+      "groundPixels": 27207,
+      "groundBaseMAE": 0.057410985231399536,
+      "groundCandidateMAE": 0.05749871954321861,
+      "staticPixels": 53757,
+      "staticBaseMAE": 0.15115386247634888,
+      "staticCandidateMAE": 0.15117555856704712
+    },
+    {
+      "case": "north-eye",
+      "novelEyeHeight": true,
+      "meanAbsChange": 0.00413016090169549,
+      "matchedReference": false
+    }
+  ],
+  "limits": "Matched source poses frozen; dynamic people differ and are excluded from static/ground masks. Eye-height views are actual same-camera visual comparisons only. Candidate exterior geometry not new navigation."
+}

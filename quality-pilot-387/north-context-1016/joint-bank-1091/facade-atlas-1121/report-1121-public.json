@@ -1,0 +1,7 @@
+{
+  "trainingViews": 32,
+  "qualifiedFaces": 43,
+  "denseQualifiedTexels": 560177,
+  "densePreviouslyLowAlphaTexels": 81227,
+  "limits": "Chosen actual training source bracketed by two color-matching cameras each >=5m away; all four source sampling taps verify same depth/object/alpha. Prior RGBA bytes preserved outside qualification. Real source RGB fixed per face, no inferred geometry or additional material fill beyond prior. Low-alpha areas newly supported by direct photos. Not an actual render or claim of superresolution."
+}
