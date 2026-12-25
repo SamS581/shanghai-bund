@@ -1,0 +1,127 @@
+{
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "trainingCameraStationM": -173.8297882080078,
+      "exactPoseDistanceM": 2.71371300148228e-07,
+      "nativeSourceReprojectionMeanRGBError": 0.021582545712590218,
+      "sourceAlphaPixels": 312489,
+      "retainedBuildingAlphaPixels": 113797,
+      "originalSemanticCounts": {
+        "0": 295,
+        "2": 113799,
+        "7": 71,
+        "8": 152313,
+        "9": 1548,
+        "10": 44463
+      }
+    },
+    {
+      "sourceIndex": 1,
+      "trainingCameraStationM": 33.9460563659668,
+      "exactPoseDistanceM": 9.315673938976696e-07,
+      "nativeSourceReprojectionMeanRGBError": 0.021570269018411636,
+      "sourceAlphaPixels": 286660,
+      "retainedBuildingAlphaPixels": 72458,
+      "originalSemanticCounts": {
+        "0": 635,
+        "2": 72459,
+        "3": 590,
+        "4": 6908,
+        "5": 220,
+        "6": 295,
+        "7": 199,
+        "8": 139570,
+        "9": 2689,
+        "10": 62874,
+        "11": 11,
+        "18": 210
+      }
+    },
+    {
+      "sourceIndex": 2,
+      "trainingCameraStationM": 231.96107482910156,
+      "exactPoseDistanceM": 3.5006985494041016e-06,
+      "nativeSourceReprojectionMeanRGBError": 0.027338583022356033,
+      "sourceAlphaPixels": 221508,
+      "retainedBuildingAlphaPixels": 86866,
+      "originalSemanticCounts": {
+        "0": 343,
+        "2": 86867,
+        "3": 6290,
+        "4": 4807,
+        "5": 102,
+        "7": 180,
+        "8": 92227,
+        "10": 30138,
+        "13": 156,
+        "18": 398
+      }
+    },
+    {
+      "sourceIndex": 3,
+      "trainingCameraStationM": -173.8297882080078,
+      "exactPoseDistanceM": 2.71371300148228e-07,
+      "nativeSourceReprojectionMeanRGBError": 0.02352796494960785,
+      "sourceAlphaPixels": 215654,
+      "retainedBuildingAlphaPixels": 99439,
+      "originalSemanticCounts": {
+        "0": 677,
+        "2": 99439,
+        "4": 1072,
+        "8": 74015,
+        "9": 820,
+        "10": 39437,
+        "11": 194
+      }
+    },
+    {
+      "sourceIndex": 4,
+      "trainingCameraStationM": 33.9460563659668,
+      "exactPoseDistanceM": 9.315673938976696e-07,
+      "nativeSourceReprojectionMeanRGBError": 0.027486812323331833,
+      "sourceAlphaPixels": 172513,
+      "retainedBuildingAlphaPixels": 62804,
+      "originalSemanticCounts": {
+        "0": 918,
+        "2": 62806,
+        "3": 8236,
+        "4": 16373,
+        "5": 240,
+        "6": 282,
+        "7": 259,
+        "8": 59389,
+        "9": 3227,
+        "10": 20188,
+        "11": 52,
+        "13": 286,
+        "18": 257
+      }
+    },
+    {
+      "sourceIndex": 5,
+      "trainingCameraStationM": 231.96107482910156,
+      "exactPoseDistanceM": 3.5006985494041016e-06,
+      "nativeSourceReprojectionMeanRGBError": 0.03142537176609039,
+      "sourceAlphaPixels": 158796,
+      "retainedBuildingAlphaPixels": 63654,
+      "originalSemanticCounts": {
+        "0": 368,
+        "2": 63655,
+        "3": 11290,
+        "4": 7973,
+        "5": 432,
+        "6": 219,
+        "7": 316,
+        "8": 56007,
+        "9": 457,
+        "10": 16985,
+        "11": 93,
+        "13": 648,
+        "14": 1,
+        "18": 352
+      }
+    }
+  ],
+  "limits": "Exact original shader source camera geometry verified against source image colors. Training semantic segmentation imperfect, retained RGB unchanged, non-building alpha suppressed. Actual comparison still required."
+}
