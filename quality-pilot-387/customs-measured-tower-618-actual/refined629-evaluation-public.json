@@ -1,0 +1,53 @@
+{
+  "regions": [
+    {
+      "case": "customs-0",
+      "region": "fixedTowerROI",
+      "pixels": 9750,
+      "baselineRGBMAE": 0.07974191755056381,
+      "candidateRGBMAE": 0.09296999871730804,
+      "relativeReduction": -0.16588616844279414
+    },
+    {
+      "case": "customs-0",
+      "region": "actualArchitectureWithinROI",
+      "pixels": 3717,
+      "baselineRGBMAE": 0.09463005512952805,
+      "candidateRGBMAE": 0.1274603009223938,
+      "relativeReduction": -0.3469325442950262
+    },
+    {
+      "case": "customs-0",
+      "region": "wholeArchitectureMask",
+      "pixels": 22632,
+      "baselineRGBMAE": 0.07517384737730026,
+      "candidateRGBMAE": 0.08053961396217346,
+      "relativeReduction": -0.07137810251938048
+    },
+    {
+      "case": "customs-1",
+      "region": "fixedTowerROI",
+      "pixels": 11060,
+      "baselineRGBMAE": 0.09302899241447449,
+      "candidateRGBMAE": 0.09682149440050125,
+      "relativeReduction": -0.040766882319115405
+    },
+    {
+      "case": "customs-1",
+      "region": "actualArchitectureWithinROI",
+      "pixels": 5413,
+      "baselineRGBMAE": 0.1354294717311859,
+      "candidateRGBMAE": 0.1382933109998703,
+      "relativeReduction": -0.021146351913480244
+    },
+    {
+      "case": "customs-1",
+      "region": "wholeArchitectureMask",
+      "pixels": 18846,
+      "baselineRGBMAE": 0.1863374263048172,
+      "candidateRGBMAE": 0.18717482686042786,
+      "relativeReduction": -0.0044940008683000965
+    }
+  ],
+  "limits": "Actual denoised same-calibration render comparisons; fixed tower ROI includes surrounding sky, actual architecture mask established independently earlier. RGB error includes illumination and remaining modeling differences. No matched daytime holdout."
+}

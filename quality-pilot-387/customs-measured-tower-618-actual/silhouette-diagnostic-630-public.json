@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "case": "customs-0",
+      "variant": "old",
+      "silhouetteIoU": 0.8816091954022989,
+      "referencePixels": 3334,
+      "candidatePixels": 3214
+    },
+    {
+      "case": "customs-0",
+      "variant": "upright",
+      "silhouetteIoU": 0.879295154185022,
+      "referencePixels": 3334,
+      "candidatePixels": 3065
+    },
+    {
+      "case": "customs-0",
+      "variant": "refined629",
+      "silhouetteIoU": 0.875366568914956,
+      "referencePixels": 3334,
+      "candidatePixels": 3061
+    },
+    {
+      "case": "customs-1",
+      "variant": "old",
+      "silhouetteIoU": 0.8564062902810002,
+      "referencePixels": 3776,
+      "candidatePixels": 3425
+    },
+    {
+      "case": "customs-1",
+      "variant": "upright",
+      "silhouetteIoU": 0.8460756921513843,
+      "referencePixels": 3776,
+      "candidatePixels": 3492
+    },
+    {
+      "case": "customs-1",
+      "variant": "refined629",
+      "silhouetteIoU": 0.8446700507614213,
+      "referencePixels": 3776,
+      "candidatePixels": 3492
+    }
+  ],
+  "limits": "Approximate image-derived silhouette from RGB contrast to local sky, not exact geometry pass; predefined regions, no fit. Can miss thin pole and include podium edge."
+}
