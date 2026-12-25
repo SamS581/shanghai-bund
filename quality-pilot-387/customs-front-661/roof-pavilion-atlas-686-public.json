@@ -1,0 +1,109 @@
+{
+  "rows": {
+    "south": [
+      {
+        "face": 1,
+        "sourceCamera": 195,
+        "angleCos": 0.663086168524715,
+        "nativeProjectedAreaPx": 872.1575386859477,
+        "sourceCorrectionPx": [
+          0.8677700622123439,
+          -1.8801804754256182
+        ]
+      },
+      {
+        "face": 2,
+        "sourceCamera": 170,
+        "angleCos": 0.9835721356470841,
+        "nativeProjectedAreaPx": 532.7473982740194,
+        "sourceCorrectionPx": [
+          -5.0,
+          0.026145323379296315
+        ]
+      },
+      {
+        "face": 3,
+        "sourceCamera": 120,
+        "angleCos": 0.9999896511900742,
+        "nativeProjectedAreaPx": 2877.206350121647,
+        "sourceCorrectionPx": [
+          3.5734823533596227,
+          2.767240898753414
+        ]
+      },
+      {
+        "face": 4,
+        "sourceCamera": 45,
+        "angleCos": 0.9984860068888964,
+        "nativeProjectedAreaPx": 459.42408015951514,
+        "sourceCorrectionPx": [
+          -0.5504890940260339,
+          1.6228740436876024
+        ]
+      },
+      {
+        "face": 5,
+        "sourceCamera": 20,
+        "angleCos": 0.7998892058806891,
+        "nativeProjectedAreaPx": 898.6643374636769,
+        "sourceCorrectionPx": [
+          -5.0,
+          -1.4429915833297855
+        ]
+      }
+    ],
+    "north": [
+      {
+        "face": 1,
+        "sourceCamera": 170,
+        "angleCos": 0.6964161987924449,
+        "nativeProjectedAreaPx": 886.3935354724526,
+        "sourceCorrectionPx": [
+          -5.0,
+          2.359034919557871
+        ]
+      },
+      {
+        "face": 2,
+        "sourceCamera": 120,
+        "angleCos": 0.9434800030861547,
+        "nativeProjectedAreaPx": 684.7354090679437,
+        "sourceCorrectionPx": [
+          5.0,
+          1.0215421791801305
+        ]
+      },
+      {
+        "face": 3,
+        "sourceCamera": 120,
+        "angleCos": 0.9149108860841445,
+        "nativeProjectedAreaPx": 2179.449854959734,
+        "sourceCorrectionPx": [
+          5.0,
+          1.0215421791801305
+        ]
+      },
+      {
+        "face": 4,
+        "sourceCamera": 45,
+        "angleCos": 0.978151122832822,
+        "nativeProjectedAreaPx": 629.870316170156,
+        "sourceCorrectionPx": [
+          -2.1322307854522933,
+          -1.7738137915831658
+        ]
+      },
+      {
+        "face": 5,
+        "sourceCamera": 20,
+        "angleCos": 0.6689477792400564,
+        "nativeProjectedAreaPx": 1123.1402935050428,
+        "sourceCorrectionPx": [
+          2.359550396585746,
+          2.020137285649753
+        ]
+      }
+    ]
+  },
+  "limits": "Actual training-source pavilion walls on fitted shape. Source views chosen by angle and projected area; unobserved sides remain inferred stone."
+}

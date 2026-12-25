@@ -222,3 +222,14 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   for q in ma.node_tree.nodes:
    if q.name.startswith('682 observed '):
     q.outputs[0].default_value=float(q.get('modeWeight',.8)) if q.name.endswith(mode) else 0.
+
+# 687: physical roof cap pavilions with actual native dusk color.
+prior_mode_687=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_687(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes or not ma.name.startswith('687 '):continue
+  q=ma.node_tree.nodes.get('687 inferred night wash')
+  if q:q.outputs[0].default_value=float(q.get('nightWeight',.5)) if mode=='night' else 0.
+  q=ma.node_tree.nodes.get('687 observed dusk')
+  if q:q.outputs[0].default_value=float(q.get('targetDuskWeight',.83)) if mode=='dusk' else 0.

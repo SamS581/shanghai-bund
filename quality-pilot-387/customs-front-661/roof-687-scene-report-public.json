@@ -1,0 +1,49 @@
+{
+  "roofDeckHeightM": 31.731525200296392,
+  "previousDeckHeightM": 36.6,
+  "frontPavilionsMeasured": 2,
+  "rearPavilionsInferred": 2,
+  "removedOrClippedParts": [
+    {
+      "object": "landmark 178407318 part 0",
+      "clippedFaces": 20
+    },
+    {
+      "object": "landmark 178407318 part 1",
+      "clippedFaces": 20
+    },
+    {
+      "object": "landmark 178407318 part 679 inferred reconstructed rear wall",
+      "clippedFaces": 1
+    },
+    {
+      "object": "landmark 178407318 part 679 north measured body masonry",
+      "clippedFaces": 11
+    },
+    {
+      "object": "landmark 178407318 part 679 roof closure",
+      "hidden": true
+    },
+    {
+      "object": "landmark 178407318 part 679 south measured body masonry",
+      "clippedFaces": 3
+    },
+    {
+      "object": "landmark 178407318 part 679 upper roof rim",
+      "hidden": true
+    },
+    {
+      "object": "landmark 178407318 part 679 upper roof rim top edges",
+      "hidden": true
+    },
+    {
+      "object": "landmark 178407318 part 3",
+      "removedFormerRoofFaces": 48
+    },
+    {
+      "object": "landmark 178407318 part 13",
+      "removedFormerRoofFaces": 14
+    }
+  ],
+  "limits": "Fit based on actual native training silhouette measurements; lower deck inferred from their base rims. Rear pavilions and trim are modeled. Existing independently measured tower/podium and entrance preserved. Needs actual independent and walking-height mode comparison."
+}

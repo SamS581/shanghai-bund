@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "case": "customs-main-20.3",
+      "region": "fixedWindowPlaneROI",
+      "pixels": 7496,
+      "baselineRGBMAE": 0.12002672255039215,
+      "candidateRGBMAE": 0.10626669973134995,
+      "relativeReduction": 0.11464132758657297
+    },
+    {
+      "case": "customs-main-20.3",
+      "region": "trainingProjectedRoofPavilions",
+      "pixels": 4280,
+      "baselineRGBMAE": 0.21637223660945892,
+      "candidateRGBMAE": 0.1970973163843155,
+      "relativeReduction": 0.08908222481396122
+    },
+    {
+      "case": "customs-main-20.3",
+      "region": "referenceVisibleArchitecture",
+      "pixels": 7496,
+      "baselineRGBMAE": 0.12002672255039215,
+      "candidateRGBMAE": 0.10626669973134995,
+      "relativeReduction": 0.11464132758657297
+    },
+    {
+      "case": "customs-main-194",
+      "region": "fixedWindowPlaneROI",
+      "pixels": 6108,
+      "baselineRGBMAE": 0.10805822163820267,
+      "candidateRGBMAE": 0.10554014891386032,
+      "relativeReduction": 0.02330292583171767
+    },
+    {
+      "case": "customs-main-194",
+      "region": "trainingProjectedRoofPavilions",
+      "pixels": 3518,
+      "baselineRGBMAE": 0.1896914839744568,
+      "candidateRGBMAE": 0.1738777607679367,
+      "relativeReduction": 0.08336548839825353
+    },
+    {
+      "case": "customs-main-194",
+      "region": "referenceVisibleArchitecture",
+      "pixels": 5970,
+      "baselineRGBMAE": 0.1082272008061409,
+      "candidateRGBMAE": 0.10620707273483276,
+      "relativeReduction": 0.018665622470700693
+    },
+    {
+      "case": "customs-main-229.2",
+      "region": "fixedWindowPlaneROI",
+      "pixels": 3279,
+      "baselineRGBMAE": 0.09629909694194794,
+      "candidateRGBMAE": 0.09226669371128082,
+      "relativeReduction": 0.041873738785919934
+    },
+    {
+      "case": "customs-main-229.2",
+      "region": "trainingProjectedRoofPavilions",
+      "pixels": 2472,
+      "baselineRGBMAE": 0.1843005120754242,
+      "candidateRGBMAE": 0.17457908391952515,
+      "relativeReduction": 0.05274770019044006
+    },
+    {
+      "case": "customs-main-229.2",
+      "region": "referenceVisibleArchitecture",
+      "pixels": 3138,
+      "baselineRGBMAE": 0.09445048123598099,
+      "candidateRGBMAE": 0.09007736295461655,
+      "relativeReduction": 0.04630064584253801
+    }
+  ],
+  "limits": "Fixed projected geometry ROIs and independent actual photographs. Visible roof includes actual sky/distant context; no candidate-dependent mask."
+}
