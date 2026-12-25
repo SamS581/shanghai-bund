@@ -1,0 +1,154 @@
+{
+  "originalTriangles": 70946,
+  "retainedTriangles": 37106,
+  "nearRejected": 8998,
+  "stretchedRejected": 28182,
+  "depthJumpRejected": 10875,
+  "maxOriginalEdgeM": 1009.4923102441276,
+  "medianOriginalEdgeM": 16.507928667036765,
+  "medianRetainedEdgeM": 3.8775105378896733,
+  "removedAtlasAlphaPixels": 11845,
+  "rayAudit": [
+    {
+      "region": "giantBakedWarmLamp",
+      "faceIndex": 31222,
+      "kept": false,
+      "near": true,
+      "stretch": false,
+      "jump": false,
+      "minRoutePlanDistanceM": 74.76957846274563,
+      "maxTriangleEdgeM": 2.086337136368512
+    },
+    {
+      "region": "giantBakedWarmLamp",
+      "faceIndex": 67173,
+      "kept": false,
+      "near": true,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 74.40403643116386,
+      "maxTriangleEdgeM": 190.60799519954236
+    },
+    {
+      "region": "giantBakedWarmLamp",
+      "faceIndex": 66280,
+      "kept": false,
+      "near": true,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 46.31129723359658,
+      "maxTriangleEdgeM": 128.0273773499967
+    },
+    {
+      "region": "giantBakedWarmLamp",
+      "faceIndex": 66280,
+      "kept": false,
+      "near": true,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 46.31129723359658,
+      "maxTriangleEdgeM": 128.0273773499967
+    },
+    {
+      "region": "giantBakedWarmLamp",
+      "faceIndex": 31225,
+      "kept": false,
+      "near": true,
+      "stretch": false,
+      "jump": false,
+      "minRoutePlanDistanceM": 77.43956155118661,
+      "maxTriangleEdgeM": 1.1114554765277087
+    },
+    {
+      "region": "brokenCrown",
+      "faceIndex": 4890,
+      "kept": false,
+      "near": false,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 426.51545487356543,
+      "maxTriangleEdgeM": 114.4908919686852
+    },
+    {
+      "region": "brokenCrown",
+      "faceIndex": 5450,
+      "kept": true,
+      "near": false,
+      "stretch": false,
+      "jump": false,
+      "minRoutePlanDistanceM": 591.0029805819595,
+      "maxTriangleEdgeM": 6.7194731159382775
+    },
+    {
+      "region": "distortedTwinTowers",
+      "faceIndex": 14512,
+      "kept": false,
+      "near": false,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 312.8827286876572,
+      "maxTriangleEdgeM": 269.8280162360618
+    },
+    {
+      "region": "distortedTwinTowers",
+      "faceIndex": 44688,
+      "kept": false,
+      "near": false,
+      "stretch": true,
+      "jump": false,
+      "minRoutePlanDistanceM": 581.8868676768476,
+      "maxTriangleEdgeM": 53.545849455710865
+    },
+    {
+      "region": "genericLowerBlock",
+      "faceIndex": 66254,
+      "kept": false,
+      "near": true,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 33.552728000622594,
+      "maxTriangleEdgeM": 112.7148748770804
+    },
+    {
+      "region": "genericLowerBlock",
+      "faceIndex": 30771,
+      "kept": false,
+      "near": true,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 46.31129723359658,
+      "maxTriangleEdgeM": 174.57280399981352
+    },
+    {
+      "region": "genericLowerBlock",
+      "faceIndex": 30771,
+      "kept": false,
+      "near": true,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 46.31129723359658,
+      "maxTriangleEdgeM": 174.57280399981352
+    },
+    {
+      "region": "genericLowerBlock",
+      "faceIndex": 31215,
+      "kept": false,
+      "near": true,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 46.36387831104437,
+      "maxTriangleEdgeM": 128.04759874780277
+    },
+    {
+      "region": "skyHole",
+      "faceIndex": 56890,
+      "kept": false,
+      "near": false,
+      "stretch": true,
+      "jump": true,
+      "minRoutePlanDistanceM": 265.3986993715342,
+      "maxTriangleEdgeM": 344.13404226135
+    }
+  ],
+  "limits": "Actual old radiance mesh geometry, route proximity and stretch heuristic; may remove valid surfaces, actual A/B required. Alpha exclusions target observed old source-atlas near lamps, retained RGB unchanged. Candidate is not complete geometry."
+}

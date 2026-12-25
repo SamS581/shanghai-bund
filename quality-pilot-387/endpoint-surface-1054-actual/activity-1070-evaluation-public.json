@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "case": "north-holdout--195.41",
+      "deckWholeMAE": 0.15864257514476776,
+      "activityWholeMAE": 0.16679711639881134,
+      "ground": {
+        "pixels": 27207,
+        "deckMAE": 0.057410985231399536,
+        "activityMAE": 0.1227683573961258
+      },
+      "static": {
+        "pixels": 53757,
+        "deckMAE": 0.15115386247634888,
+        "activityMAE": 0.19106030464172363
+      }
+    },
+    {
+      "case": "south-holdout-281.92",
+      "deckWholeMAE": 0.19043304026126862,
+      "activityWholeMAE": 0.18447615206241608,
+      "ground": {
+        "pixels": 27238,
+        "deckMAE": 0.10333992540836334,
+        "activityMAE": 0.11964015662670135
+      },
+      "static": {
+        "pixels": 31033,
+        "deckMAE": 0.10748803615570068,
+        "activityMAE": 0.12231012433767319
+      }
+    },
+    {
+      "case": "north-eye",
+      "meanAbsChange": 0.03585018962621689,
+      "novelEyeHeight": true
+    },
+    {
+      "case": "south-eye",
+      "meanAbsChange": 0.017160741612315178,
+      "novelEyeHeight": true
+    }
+  ],
+  "limits": "Actual matched physical renderer. Crowd and tree locations inferred, dynamic people cannot match independent snapshots. Static masks exclude source people, but synthetic people may occlude source static regions; image errors are descriptive. No new navigation."
+}

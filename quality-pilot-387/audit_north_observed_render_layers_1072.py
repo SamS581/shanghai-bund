@@ -14,11 +14,11 @@ for k,regions in groups.items():
  for name,points in regions.items():
   for px,py in points:
    ray=np.array([(2*px+.5-700)/q['F'],(2*py+.5-425)/q['F'],1.])@np.asarray(q['R']);ray/=np.linalg.norm(ray);ok,loc,n,fi,ob,matrix=s.ray_cast(dg,M@Vector(C),M@Vector(ray),distance=4000.)
-   ma=None
+   material_name=None
    if ok and ob and ob.type=='MESH' and 0<=fi<len(ob.data.polygons):
     mi=ob.data.polygons[fi].material_index
-    if mi<len(ob.data.materials) and ob.data.materials[mi]:ma=ob.data.materials[mi].name
-   row={'case':k,'region':name,'imagePixel700x425':[px,py],'hit':bool(ok),'object':ob.name if ok else None,'faceIndex':fi if ok else None,'material':ma,'worldM':[float(loc.x),float(loc.z),float(-loc.y)] if ok else None}
+    if mi<len(ob.data.materials) and ob.data.materials[mi]:material_name=ob.data.materials[mi].name
+   row={'case':k,'region':name,'imagePixel700x425':[px,py],'hit':bool(ok),'object':ob.name if ok else None,'faceIndex':fi if ok else None,'material':material_name,'worldM':[float(loc.x),float(loc.z),float(-loc.y)] if ok else None}
    rows.append(row);print(row,flush=True)
 (p/'endpoint-surface-1052/actual-render-layer-audit-1072-private.json').write_text(json.dumps(rows,indent=2))
 from collections import Counter
@@ -32,7 +32,7 @@ for row in rows:
 dest=p/'north-context-1016'/'legacy-projection-1072';dest.mkdir(exist_ok=True)
 materials=[];saved={}
 for ma in bpy.data.materials:
- if not ma.use_nodes or not ma.node_tree.nodes.get('Northern observed dusk toggle 463'):continue
+ if not ma.use_nodes or not (ma.node_tree.nodes.get('Northern observed dusk toggle 463') or ma.name.startswith(('fixed north native far-city radiance','fixed south native far-city radiance'))):continue
  nr=ma.node_tree.nodes;lr=ma.node_tree.links;nrows=[]
  for node in nr:
   row={'name':node.name,'type':node.type}
@@ -56,3 +56,9 @@ for ma in bpy.data.materials:
  materials.append({'material':ma.name,'nodes':nrows,'links':[{'sourceNode':l.from_node.name,'sourceSocket':l.from_socket.name,'destNode':l.to_node.name,'destSocket':l.to_socket.name} for l in lr]})
 (dest/'projection-1072-private.json').write_text(json.dumps({'materials':materials,'packedImages':saved,'limits':'Exact selected scene legacy projected material node and image inventory. No source modifications or sharing.'},indent=2))
 print('1072 legacy projection materials',len(materials),'packed images',len(saved),flush=True)
+
+# Export actual culprit mesh and exact UVs/indices to permit geometry-based cleanup.
+for direction in ('north','south'):
+ ob=bpy.data.objects.get('fixed longitudinal city '+direction)
+ if not ob or ob.type!='MESH':continue
+ me=ob.data;world=np.array([ob.matrix_world@v.co for v in me.vertices],dtype='f4');world=world[:,[0,2,1]]*[1,1,-1];me.calc_loop_triangles();T=np.asarray([q.vertices[:] for q in me.loop_triangles],dtype='i4');L=np.asarray([q.loops[:] for q in me.loop_triangles],dtype='i4');UV={q.name:np.array([v.uv[:] for v in q.data],dtype='f4') for q in me.uv_layers};np.savez_compressed(dest/(direction+'-actual-radiance-mesh-1072-private.npz'),world=world,T=T,loops=L,**{'uv_'+k:v for k,v in UV.items()});print('1072 actual radiance mesh',direction,len(world),len(T),list(UV),flush=True)

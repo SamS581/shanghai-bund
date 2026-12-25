@@ -1,0 +1,43 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "towerId": 98,
+      "baseMeanRoofEdgePx": 45.83635898289137,
+      "candidateMeanRoofEdgePx": 1.6964409950961512
+    },
+    {
+      "case": "holdout--160",
+      "towerId": 99,
+      "baseMeanRoofEdgePx": 42.97860766411195,
+      "candidateMeanRoofEdgePx": 5.288097525778796
+    },
+    {
+      "case": "holdout--83",
+      "towerId": 98,
+      "baseMeanRoofEdgePx": 42.591373559121735,
+      "candidateMeanRoofEdgePx": 0.3769243558672405
+    },
+    {
+      "case": "holdout--83",
+      "towerId": 99,
+      "baseMeanRoofEdgePx": 40.84863960223924,
+      "candidateMeanRoofEdgePx": 3.4837928581806716
+    },
+    {
+      "case": "holdout-121",
+      "towerId": 98,
+      "baseMeanRoofEdgePx": 33.887777760466186,
+      "candidateMeanRoofEdgePx": 9.574002796529804
+    },
+    {
+      "case": "holdout-121",
+      "towerId": 99,
+      "baseMeanRoofEdgePx": 31.675987418491506,
+      "candidateMeanRoofEdgePx": 6.624926331796553
+    }
+  ],
+  "baseMeanEdgePx": 39.636457497886994,
+  "candidateMeanEdgePx": 4.507364143874869,
+  "limits": "Approximate held-out visible roof edge annotations, independent of fit. Does not establish correct full tower volume or visual occlusion."
+}

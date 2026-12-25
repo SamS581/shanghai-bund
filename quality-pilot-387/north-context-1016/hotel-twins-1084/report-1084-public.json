@@ -1,0 +1,108 @@
+{
+  "towers": [
+    {
+      "object": "solid north context 446937834",
+      "fit": {
+        "deltaX": 1.2337743632120353,
+        "deltaZ": -13.999999999999956,
+        "scaleX": 0.7858246147993394,
+        "scaleZ": 0.8642503271642381,
+        "roofHeightM": 126.30250989295186,
+        "roofSlopeX": -0.014980069972280706,
+        "roofSlopeZ": -0.024354203806225785
+      },
+      "medianEdgeErrorPx": 4.550508979506349,
+      "rows": [
+        {
+          "case": "train--189",
+          "leftErrorPx": 3.7365988797656446,
+          "rightErrorPx": 2.5751824035151434
+        },
+        {
+          "case": "train--142",
+          "leftErrorPx": 1.6831774579057663,
+          "rightErrorPx": 2.389931491819608
+        },
+        {
+          "case": "train--91",
+          "leftErrorPx": 4.9441231712016265,
+          "rightErrorPx": 4.156894787811071
+        },
+        {
+          "case": "train--21",
+          "leftErrorPx": 9.883058102153015,
+          "rightErrorPx": 10.05024732696016
+        },
+        {
+          "case": "train-59",
+          "leftErrorPx": 2.6688348987879253,
+          "rightErrorPx": 2.853170541656302
+        },
+        {
+          "case": "train-150",
+          "leftErrorPx": 12.411941277841334,
+          "rightErrorPx": 13.372209546137404
+        },
+        {
+          "case": "train-250",
+          "leftErrorPx": 15.474342447162583,
+          "rightErrorPx": 19.60496317730925
+        }
+      ]
+    },
+    {
+      "object": "solid north context 446937836",
+      "fit": {
+        "deltaX": -4.474039813863949,
+        "deltaZ": -13.999999999999858,
+        "scaleX": 0.918200486096945,
+        "scaleZ": 0.9611976000930368,
+        "roofHeightM": 124.65164967515835,
+        "roofSlopeX": -0.018232217867283664,
+        "roofSlopeZ": -0.009484079496266685
+      },
+      "medianEdgeErrorPx": 4.433547254245894,
+      "rows": [
+        {
+          "case": "train--189",
+          "leftErrorPx": 2.6424854364445913,
+          "rightErrorPx": 4.498693643181954
+        },
+        {
+          "case": "train--142",
+          "leftErrorPx": 1.5285687221354136,
+          "rightErrorPx": 4.368400865309833
+        },
+        {
+          "case": "train--91",
+          "leftErrorPx": 3.588800151960609,
+          "rightErrorPx": 2.795177828922854
+        },
+        {
+          "case": "train--21",
+          "leftErrorPx": 13.79112136899435,
+          "rightErrorPx": 10.866184372172222
+        },
+        {
+          "case": "train-59",
+          "leftErrorPx": 4.000275526299339,
+          "rightErrorPx": 3.116213591938668
+        },
+        {
+          "case": "train-150",
+          "leftErrorPx": 12.114703628935741,
+          "rightErrorPx": 9.850415888294197
+        },
+        {
+          "case": "train-250",
+          "leftErrorPx": 16.23247731944586,
+          "rightErrorPx": 18.459467442707453
+        }
+      ]
+    }
+  ],
+  "podiumMappedLevels": 4,
+  "priorPodiumHeightM": 118.4,
+  "candidatePodiumHeightM": 17.5,
+  "limits": "Individual roof silhouette fit is approximate: envelope and roof not detailed glass/actual structure. Map podium level count supports reducing erroneous 118.4m wrapper; 17.5m actual podium height is estimated, not measured. Other foreground objects may falsely occlude the twins."
+}

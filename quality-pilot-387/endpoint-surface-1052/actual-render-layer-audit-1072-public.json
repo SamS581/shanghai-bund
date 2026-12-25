@@ -1,0 +1,111 @@
+{
+  "groups": {
+    "north-holdout--195.41 giantBakedWarmLamp": [
+      {
+        "object": "fixed longitudinal city north",
+        "material": "fixed north native far-city radiance",
+        "sampleCount": 5
+      }
+    ],
+    "north-holdout--195.41 brokenCrown": [
+      {
+        "object": "fixed longitudinal city north",
+        "material": "fixed north native far-city radiance",
+        "sampleCount": 2
+      },
+      {
+        "object": "solid north context 293504473",
+        "material": "northern physical modern",
+        "sampleCount": 1
+      }
+    ],
+    "north-holdout--195.41 distortedTwinTowers": [
+      {
+        "object": "fixed longitudinal city north",
+        "material": "fixed north native far-city radiance",
+        "sampleCount": 2
+      },
+      {
+        "object": "solid north context 446933542",
+        "material": "northern physical modern",
+        "sampleCount": 1
+      },
+      {
+        "object": "solid north context 1561003242",
+        "material": "northern physical modern",
+        "sampleCount": 1
+      }
+    ],
+    "north-holdout--195.41 genericLowerBlock": [
+      {
+        "object": "fixed longitudinal city north",
+        "material": "fixed north native far-city radiance",
+        "sampleCount": 4
+      }
+    ],
+    "north-holdout--195.41 skyHole": [
+      {
+        "object": "solid north context 446933542",
+        "material": "northern physical modern",
+        "sampleCount": 1
+      },
+      {
+        "object": "fixed longitudinal city north",
+        "material": "fixed north native far-city radiance",
+        "sampleCount": 1
+      },
+      {
+        "object": "solid north context 1561003242",
+        "material": "northern physical modern",
+        "sampleCount": 1
+      }
+    ],
+    "south-holdout-281.92 genericRightCity": [
+      {
+        "object": "solid building 178410323",
+        "material": "407 west dusk context masonry with modeled window relief",
+        "sampleCount": 2
+      },
+      {
+        "object": "solid building 439877626",
+        "material": "407 west dusk context masonry with modeled window relief",
+        "sampleCount": 1
+      },
+      {
+        "object": "fixed longitudinal city south",
+        "material": "fixed south native far-city radiance",
+        "sampleCount": 1
+      }
+    ],
+    "south-holdout-281.92 projectedDistantLights": [
+      {
+        "object": "solid south context 447024815",
+        "material": "southern physical modern",
+        "sampleCount": 1
+      },
+      {
+        "object": "solid south context 520214802",
+        "material": "southern physical modern",
+        "sampleCount": 1
+      },
+      {
+        "object": "fixed longitudinal city south",
+        "material": "fixed south native far-city radiance",
+        "sampleCount": 1
+      }
+    ],
+    "south-holdout-281.92 southernHighRise": [
+      {
+        "object": "fixed longitudinal city south",
+        "material": "fixed south native far-city radiance",
+        "sampleCount": 2
+      },
+      {
+        "object": "solid south context 446933520",
+        "material": "southern physical modern",
+        "sampleCount": 1
+      }
+    ]
+  },
+  "limits": "Fixed visually selected sample rays after exact selected scene dusk mode, not surface color attribution or full visibility proof. Transparent shader may allow other layers to affect visible color."
+}
