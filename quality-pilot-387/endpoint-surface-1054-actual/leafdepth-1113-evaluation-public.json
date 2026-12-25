@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "case": "north-holdout--195.41",
+      "previousWholeMAE": 0.16679711639881134,
+      "candidateWholeMAE": 0.1666685789823532,
+      "ground": {
+        "pixels": 27207,
+        "previousMAE": 0.1227683573961258,
+        "candidateMAE": 0.12286596745252609,
+        "relativeErrorReduction": -0.0007951259613037109
+      },
+      "static": {
+        "pixels": 53757,
+        "previousMAE": 0.19106030464172363,
+        "candidateMAE": 0.19111368060112,
+        "relativeErrorReduction": -0.00027942657470703125
+      },
+      "foliage": {
+        "pixels": 12981,
+        "previousMAE": 0.20955625176429749,
+        "candidateMAE": 0.20961758494377136,
+        "relativeErrorReduction": -0.00029265880584716797
+      }
+    },
+    {
+      "case": "south-holdout-281.92",
+      "previousWholeMAE": 0.18447615206241608,
+      "candidateWholeMAE": 0.1714235097169876,
+      "ground": {
+        "pixels": 27238,
+        "previousMAE": 0.11964015662670135,
+        "candidateMAE": 0.12216786295175552,
+        "relativeErrorReduction": -0.02112758159637451
+      },
+      "static": {
+        "pixels": 31033,
+        "previousMAE": 0.12231012433767319,
+        "candidateMAE": 0.12465269863605499,
+        "relativeErrorReduction": -0.01915276050567627
+      },
+      "foliage": {
+        "pixels": 35187,
+        "previousMAE": 0.3220391571521759,
+        "candidateMAE": 0.22054368257522583,
+        "relativeErrorReduction": 0.3151649832725525
+      }
+    },
+    {
+      "case": "north-eye",
+      "meanAbsChange": 0.0010704329470172524,
+      "novelEyeHeight": true
+    },
+    {
+      "case": "south-eye",
+      "meanAbsChange": 0.02030603028833866,
+      "novelEyeHeight": true
+    }
+  ],
+  "limits": "Matched physical renders; source-only broad foliage mask, frozen ground/static areas. Outside surveyed endpoint boundary; stereo voxels corroborated, individual leaves/branches not measured. Eye-height scenes have no matching source photos. No new navigation."
+}

@@ -1,10 +1,11 @@
 """Optional source-conditioned exterior visual crowd and physical foliage.
 Use generic existing licensed person/tree analogues, not captured identities.
 No population claim, all placements beyond original navigation. Test only."""
-import bpy,json,numpy as np,math
+import bpy,json,numpy as np,math,os
 from pathlib import Path
 from mathutils import Vector,Euler
 p=Path.cwd()/'quality-pilot-387/endpoint-surface-1052'
+replaceMeasured=os.environ.get('BUND_MEASURED_FOLIAGE_REPLACE')=='1'
 veg=json.load(open(p/'endpoint-tree-context-1068-public.json'))['directions'];rng=np.random.default_rng(1067)
 existing=[o for o in bpy.data.objects if o.instance_collection and o.name.startswith(('crowd CC0','scanned visitor','HSRD visitor')) and not o.hide_render]
 scan={o.instance_collection.name:o.instance_collection for o in existing if 'HSR' in o.instance_collection.name and 'Rocketbox' not in o.instance_collection.name}
@@ -77,11 +78,20 @@ for direction,target in [('north',100),('south',155)]:
    assert twig,'No existing botanical assets for safe inferred tree crown'
    # 3D twig clusters placed in bounded irregular ellipsoids, avoid
    # random cards. Root cylinder is physical trunk approximation.
-   bpy.ops.mesh.primitive_cone_add(vertices=10,radius1=.18,radius2=.07,depth=h*.68,location=(x,-z,y+h*.34));o=bpy.context.object;o.name=f'1067 {direction} approximate tree trunk {len(trees)}';o.data.materials.append(bark);objects.append(o)
+   if replaceMeasured:
+    # Same ten-sided tapered trunk without scene-wide operator updates.
+    a=np.arange(10)*2*math.pi/10;v=[(float(r*math.cos(th)),float(r*math.sin(th)),zz) for zz,r in ((-h*.34,.18),(h*.34,.07)) for th in a];f=[(j,(j+1)%10,(j+1)%10+10,j+10) for j in range(10)]+[tuple(reversed(range(10))),tuple(range(10,20))];me=bpy.data.meshes.new('1067 equivalent trunk mesh');me.from_pydata(v,[],f);me.update();o=bpy.data.objects.new(f'1067 {direction} approximate tree trunk {len(trees)}',me);bpy.context.collection.objects.link(o);o.location=(x,-z,y+h*.34)
+   else:
+    bpy.ops.mesh.primitive_cone_add(vertices=10,radius1=.18,radius2=.07,depth=h*.68,location=(x,-z,y+h*.34));o=bpy.context.object;o.name=f'1067 {direction} approximate tree trunk {len(trees)}'
+   o.data.materials.append(bark);objects.append(o)
    for j in range(135):
     vec=rng.normal(size=3);vec/=np.linalg.norm(vec);r=rng.random()**.35
     pos=np.array([x,-z,y+h*.68])+vec*r*np.array([h*.34,h*.31,h*.35])
-    co,ext=twig[int(rng.integers(len(twig)))];o=bpy.data.objects.new(f'1067 {direction} twig {len(trees)} {j}',None);o.instance_type='COLLECTION';o.instance_collection=co;bpy.context.collection.objects.link(o);o.location=pos;scale=float(rng.uniform(.83,1.4)/ext);o.scale=(scale,)*3;o.rotation_euler=Euler((rng.uniform(-.3,.3),rng.uniform(-.3,.3),rng.uniform(0,2*math.pi)),'XYZ');objects.append(o)
+    co,ext=twig[int(rng.integers(len(twig)))];scale=float(rng.uniform(.83,1.4)/ext);rotation=Euler((rng.uniform(-.3,.3),rng.uniform(-.3,.3),rng.uniform(0,2*math.pi)),'XYZ')
+    # Measured south foliage replaces inferred exterior twig instances. Keep
+    # RNG draws and all visitor positions identical; north remains sparse.
+    if replaceMeasured and direction=='south':continue
+    o=bpy.data.objects.new(f'1067 {direction} twig {len(trees)} {j}',None);o.instance_type='COLLECTION';o.instance_collection=co;bpy.context.collection.objects.link(o);o.location=pos;o.scale=(scale,)*3;o.rotation_euler=rotation;objects.append(o)
    method='existing 3D twig analogues'
   trees.append({'direction':direction,'stationM':z,'xM':x,'approxHeightM':h,'sourceRelativeSupport':q['relativeVegetationCoverage'],'method':method})
 prev=bpy.app.driver_namespace['apply_selected_923']
@@ -89,4 +99,4 @@ def mode(mode):
  prev(mode)
  for o in objects:o.hide_render=mode!='dusk'
 bpy.app.driver_namespace['apply_selected_923']=mode
-(p/'endpoint-activity-1067-scene-public.json').write_text(json.dumps({'anonymousVisitors':len(human),'northVisitors':sum(q['direction']=='north' for q in human),'southVisitors':sum(q['direction']=='south' for q in human),'uniqueGenericTemplates':len(set(q['genericTemplate'] for q in human)),'visualTreeAnalogues':trees,'inferredNorthTiers':tiers,'limits':'Design population cap, not measured counts. Relative training semantic evidence and generic licensed existing instances only. All new objects visual-only outside walk and optional dusk; no actual identity, exact tree survey or collision claim.'},indent=2));print('1067 visitors',len(human),'trees',len(trees),'objects',len(objects),flush=True)
+(p/'endpoint-activity-1067-scene-public.json').write_text(json.dumps({'anonymousVisitors':len(human),'northVisitors':sum(q['direction']=='north' for q in human),'southVisitors':sum(q['direction']=='south' for q in human),'uniqueGenericTemplates':len(set(q['genericTemplate'] for q in human)),'visualTreeAnalogues':trees,'inferredNorthTiers':tiers,'replacedSparseSouthTwigInstances':replaceMeasured,'limits':'Design population cap, not measured counts. Relative training semantic evidence and generic licensed existing instances only. All new objects visual-only outside walk and optional dusk; no actual identity, exact tree survey or collision claim.'},indent=2));print('1067 visitors',len(human),'trees',len(trees),'objects',len(objects),flush=True)

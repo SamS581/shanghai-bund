@@ -1,0 +1,11 @@
+# Checkpoint 647 — bounded endpoint foliage and alternate lighting material preparation
+
+The earlier sparse tree model gave the southern approach a thin, wrong silhouette. The first dense modeled leaf attempt exceeded the cloud memory budget, so this candidate replaces most unnecessary southern twig instances rather than stacking a second canopy over them. It keeps the same anonymous visitor distribution, and models 98,146 individual leaf quads inside 6,031 stereo-supported voxel centers.
+
+Four actual physical-render comparisons completed at the same cameras, two completely withheld photographs and two ordinary walking-eye views. On the southern held-out image, the fixed reference-only broad foliage area's RGB error decreases 31.5% and whole-frame mean RGB error decreases 7.1%. Static region and ground errors outside the foliage worsen about 1.9% and 2.1%, respectively. North is essentially unchanged. The south canopy is more coherent, but still porous, synthetic, and too light compared to the reference. Retain as a promising reversible dusk candidate, do not claim final realism or a new playable release.
+
+For the next test, calibrated training-only stereo sample colors give reliable photographic dusk radiance at 5,992 of the 6,031 centers. The southern canopy has an observed median RGB of (0.105, 0.102, 0.025), not the previous generic green. A separate inferred reflectance and bounded interior-clump test is prepared; it requires an actual render before selection. No held-out colors were used for that fit.
+
+The corrected northern bank has also been prepared for day/night: patch 7,042 source visibility pixels in six public training photographs with exactly unchanged old depth/ID bytes outside affected regions; 15 building palettes, 43 fixed metric façade maps across 13 objects, 465,430 structural texels, and 40,905 *inferred* nighttime bright-window texels. The new day and night candidates require matched held-out daytime and ordinary translated nighttime renders. They are not claimed to be directly measured all-time reflectance or lights. The prior playable experience stays intact.
+
+All private photos, photo derivatives, image comparisons and geometry/source maps remain owner-only; code and aggregate reports are checkpointed here.

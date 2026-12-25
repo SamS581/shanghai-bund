@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "direction": "north",
+      "voxels": 164,
+      "qualified": 158,
+      "medianRGB": [
+        0.21274510025978088,
+        0.1882352977991104,
+        0.13431373238563538
+      ],
+      "medianCameraSupport": 4.0,
+      "medianAbsoluteDispersion": 0.02843138575553894
+    },
+    {
+      "direction": "south",
+      "voxels": 5867,
+      "qualified": 5834,
+      "medianRGB": [
+        0.10490196943283081,
+        0.10196078568696976,
+        0.02549019828438759
+      ],
+      "medianCameraSupport": 11.0,
+      "medianAbsoluteDispersion": 0.011764707043766975
+    }
+  ],
+  "limits": "Training-only photographic dusk radiance, not calibrated reflectance. Actual labelled stereo matches within 1.2m of corroborated voxels, camera-balanced median, >=3 independent viewpoints and color agreement. No exact leaf identity or filled invisible geometry."
+}
