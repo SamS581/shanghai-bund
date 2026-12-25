@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "case": "magnolia-eye-night",
+      "stationM": -175.0,
+      "projectedTowerEnvelopePixels": 3638,
+      "variants": {
+        "base": {
+          "towerEnvelopeMeanRGB": [
+            0.04928518831729889,
+            0.0548311322927475,
+            0.05643078684806824
+          ],
+          "towerEnvelopeMeanLuminance": 0.05376830491398969,
+          "goldDominantPixelsInEnvelope": 0,
+          "upperSkyMedianRGB": [
+            0.03529411926865578,
+            0.03529411926865578,
+            0.0470588244497776
+          ]
+        },
+        "magnolia": {
+          "towerEnvelopeMeanRGB": [
+            0.20105859637260437,
+            0.2283133864402771,
+            0.2686327397823334
+          ],
+          "towerEnvelopeMeanLuminance": 0.22542703788585736,
+          "goldDominantPixelsInEnvelope": 164,
+          "upperSkyMedianRGB": [
+            0.03529411926865578,
+            0.03529411926865578,
+            0.0470588244497776
+          ]
+        },
+        "magnolia-haze": {
+          "towerEnvelopeMeanRGB": [
+            0.20267784595489502,
+            0.2302200347185135,
+            0.27082502841949463
+          ],
+          "towerEnvelopeMeanLuminance": 0.2272933605367891,
+          "goldDominantPixelsInEnvelope": 163,
+          "upperSkyMedianRGB": [
+            0.10980392247438431,
+            0.12941177189350128,
+            0.15294118225574493
+          ]
+        }
+      }
+    }
+  ],
+  "limits": "Actual OIDN physical night renders at the listed source-independent walking positions. Projected full tower envelope may contain occluders, so descriptive framebuffer photometry only. Upper sky rectangle approximate unobstructed region; no matched nighttime reference at these poses. Review actual visual quality, not a claimed photometric accuracy gain."
+}
