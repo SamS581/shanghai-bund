@@ -7,7 +7,7 @@ from mathutils import Matrix,Vector
 p=Path.cwd()/'quality-pilot-387';src=(p/'render_route_radiance_527.py').read_text();exec(compile(src.split('\nargs=sys.argv')[0],'route_quality_shared','exec'))
 exec(compile((p/'smooth_route_sky_nodes_766.py').read_text(),'sky766','exec'));exec(compile((p/'apply_east_day_transfer_804.py').read_text(),'day804','exec'));ds=install_day_proxy_804()
 d=p/'hsbc-native-day-845-actual';d.mkdir(exist_ok=True);r=json.load(open(p/'hsbc-native-day-838/oblique-844-calibration.json'));assert r['accepted']
-key='native843' if bpy.data.objects.get('landmark 178407325 part 843 paired actual measured 24-flute shaft 0') else 'baseline'
+key='native843' if bpy.data.objects.get('landmark 178407325 843 2 shaft 0') else 'baseline'
 C=np.array(r['worldCameraM']);R=Matrix(r['worldToCamera']);mode_setup('day');apply_optional_mode('day',enable_near=True,enable_day_ground=True);toggle_day_proxy_804(ds,True);sky=set_route_sky_766(C[2],'day',True)
 for mat in bpy.data.materials:
  if mat.use_nodes:

@@ -1,0 +1,22 @@
+{
+  "trainingCameras": 27,
+  "auditedSolidsAndLandmarkMeshes": 1022,
+  "plausibleCaps": 3,
+  "selectedForActualHoldoutTest": 1,
+  "baselineSkyContradictions": 5980,
+  "provisionalSkyContradictions": 4180,
+  "baselineBuildingHits": 188040,
+  "provisionalBuildingHits": 187528,
+  "limits": "Source training ray audit and simultaneous provisional caps, not measured real heights. Stage only plausible mapped generic objects where clear-sky hit reduction and actual-building coverage pass thresholds. Landmark meshes not edited. Actual independent whole-photo and translated tests required.",
+  "stagedGenericSolids": [
+    {
+      "name": "solid building 177998986",
+      "candidateCap": 38.379513549804685,
+      "previousTop": 44.599998474121094,
+      "deltaM": 6.220484924316409,
+      "rays": 1505,
+      "skyRaysCleared": 1346,
+      "buildingRaysLost": 116
+    }
+  ]
+}
