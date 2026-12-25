@@ -1,0 +1,62 @@
+{
+  "source": "Actual HDR beauty/normal/albedo, official OIDN CPU",
+  "cases": [
+    {
+      "case": "shore435--175-east-dusk-512",
+      "size": [
+        512,
+        512
+      ],
+      "linearDifferenceMean": 0.007130924146622419
+    },
+    {
+      "case": "shore435-100-north-dusk-512",
+      "size": [
+        512,
+        512
+      ],
+      "linearDifferenceMean": 0.009128797799348831
+    },
+    {
+      "case": "shore435-100-south-dusk-512",
+      "size": [
+        512,
+        512
+      ],
+      "linearDifferenceMean": 0.009432976134121418
+    },
+    {
+      "case": "shore435-121.4-east-dusk-512",
+      "size": [
+        512,
+        512
+      ],
+      "linearDifferenceMean": 0.010789015330374241
+    },
+    {
+      "case": "shore435-229.18-east-day-512",
+      "size": [
+        512,
+        512
+      ],
+      "linearDifferenceMean": 0.004529620986431837
+    },
+    {
+      "case": "shore435-229.18-east-dusk-512",
+      "size": [
+        512,
+        512
+      ],
+      "linearDifferenceMean": 0.008763434365391731
+    },
+    {
+      "case": "shore435-229.18-east-night-512",
+      "size": [
+        512,
+        512
+      ],
+      "linearDifferenceMean": 0.01525112334638834
+    }
+  ],
+  "limits": "Render-noise removal only, not a change in scene reconstruction."
+}
