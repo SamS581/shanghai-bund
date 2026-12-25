@@ -1,0 +1,13 @@
+{
+  "source": "Lloyd Tudor 2024 CC BY-SA4.0, separately calibrated 784; existing previous east night sky haze 365",
+  "trainingSkySamples": 41542,
+  "reservedSkySamples": 13290,
+  "reservedBlockMAE": 0.006694324289600435,
+  "supportedAzimuthSpanDeg": 37.057637916713546,
+  "supportedElevationDeg": [
+    8.576787024725858,
+    18.40239118642401
+  ],
+  "westViewAzimuthDeg": 248.5482351034074,
+  "limits": "Source exposures/dates differ, directional haze extrapolated smoothly outside actual sky samples; not photometrically calibrated or true contemporaneous atmosphere. No scene image in sky. Actual matched render required."
+}

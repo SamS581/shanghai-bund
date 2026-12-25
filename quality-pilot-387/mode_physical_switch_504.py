@@ -341,3 +341,22 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes and ma.name.startswith('714 '):
    q=ma.node_tree.nodes.get('781 observed daylight only')
    if q:q.outputs[0].default_value=.80 if mode=='day' else 0.
+
+# 783: exact white facade 2024 observed nighttime radiance, separate from
+# the historic daytime texture and measured dusk material.
+prior_mode_783=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_783(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('714 '):
+   q=ma.node_tree.nodes.get('783 observed night only')
+   if q:q.outputs[0].default_value=.86 if mode=='night' else 0.
+
+# 789: physical volume foliage analogue in existing bounded support.
+prior_mode_789=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_789(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('789 physical leaf tone'):
+   q=ma.node_tree.nodes.get('789 training leaf dusk')
+   if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.

@@ -1,0 +1,39 @@
+{
+  "day-stone": {
+    "measuredClassPixels": 133011,
+    "nonzeroAlphaPixels": 287161,
+    "medianMeasuredRGB": [
+      0.5176470875740051,
+      0.4588235318660736,
+      0.4156862795352936
+    ]
+  },
+  "day-glass": {
+    "measuredClassPixels": 78712,
+    "nonzeroAlphaPixels": 196808,
+    "medianMeasuredRGB": [
+      0.1764705926179886,
+      0.1725490242242813,
+      0.1764705926179886
+    ]
+  },
+  "night-stone": {
+    "measuredClassPixels": 205047,
+    "nonzeroAlphaPixels": 380588,
+    "medianMeasuredRGB": [
+      0.9960784316062927,
+      0.800000011920929,
+      0.5372549295425415
+    ]
+  },
+  "night-glass": {
+    "measuredClassPixels": 89316,
+    "nonzeroAlphaPixels": 192424,
+    "medianMeasuredRGB": [
+      0.5882353186607361,
+      0.364705890417099,
+      0.1764705926179886
+    ]
+  },
+  "limits": "Separate photo stone and glazing only, source class masks inferred from brightness and day window appearance. Nearest same-material edge fill explicitly inferred, avoids projecting window onto stone; 2012 day and 2024 night CC BY-SA4.0, exposure and geometry imperfect."
+}
