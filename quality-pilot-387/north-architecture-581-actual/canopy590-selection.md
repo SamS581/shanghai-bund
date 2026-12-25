@@ -1,0 +1,1 @@
+Reject 590 smooth foliage core despite vegetation error reductions 29.7% and 9.6%. Large visible solid blobs and occasional miscolored patches fail visual realism. Keep selected 588. Prepare 595 masked actual native photographic face atlas for a different surface trial; unsupported facets transparent. Actual candidate 584 night comparison in progress.

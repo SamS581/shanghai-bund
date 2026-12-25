@@ -72,3 +72,12 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
  if ma and ma.use_nodes:
   q=ma.node_tree.nodes.get('590 dusk foliage core observed toggle')
   if q:q.outputs[0].default_value=.5 if mode=='dusk' else 0.
+
+# 595: supported actual photo radiance on bounded 3D canopy facets.
+prior_mode_595=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_595(mode,enable_near,enable_day_ground)
+ ma=bpy.data.materials.get('595 actual masked 3D foliage surface')
+ if ma and ma.use_nodes:
+  q=ma.node_tree.nodes.get('595 native foliage dusk radiance toggle')
+  if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.
