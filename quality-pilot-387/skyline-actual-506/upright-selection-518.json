@@ -1,0 +1,55 @@
+{
+  "trial": "piecewise independently constrained upright planar facade",
+  "actualWholePhotoHoldouts": [
+    {
+      "case": "-40.70-holdout",
+      "maskPixels": 56671,
+      "base": {
+        "buildingMAE": 0.10696916282176971,
+        "bandMAE": 0.1051424965262413
+      },
+      "upright": {
+        "buildingMAE": 0.1014072373509407,
+        "bandMAE": 0.0998690277338028
+      }
+    },
+    {
+      "case": "92.93-holdout",
+      "maskPixels": 60748,
+      "base": {
+        "buildingMAE": 0.08129685372114182,
+        "bandMAE": 0.08229835331439972
+      },
+      "upright": {
+        "buildingMAE": 0.07570159435272217,
+        "bandMAE": 0.07706055790185928
+      }
+    },
+    {
+      "case": "142.73-holdout",
+      "maskPixels": 25798,
+      "base": {
+        "buildingMAE": 0.1438368558883667,
+        "bandMAE": 0.13574986159801483
+      },
+      "upright": {
+        "buildingMAE": 0.1424092799425125,
+        "bandMAE": 0.13626375794410706
+      }
+    },
+    {
+      "case": "229.18-holdout",
+      "maskPixels": 68993,
+      "base": {
+        "buildingMAE": 0.0511937141418457,
+        "bandMAE": 0.052059952169656754
+      },
+      "upright": {
+        "buildingMAE": 0.05550012364983559,
+        "bandMAE": 0.05616838112473488
+      }
+    }
+  ],
+  "selection": "not selected; slight improvement in three views but degraded northern holdout; old solid scene retained",
+  "limits": "No rear surfaces; independent rendering identifies incomplete building bases and original geometry registration problems."
+}

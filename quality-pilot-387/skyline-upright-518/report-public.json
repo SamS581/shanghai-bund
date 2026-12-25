@@ -1,0 +1,146 @@
+{
+  "trainingOnly": true,
+  "nativeTextureSize": [
+    2048,
+    1024
+  ],
+  "regionsAttempted": 36,
+  "regionsAccepted": 12,
+  "regions": [
+    {
+      "region": "Pearl tower silhouette",
+      "samples": 2535,
+      "flowSamples": 1708,
+      "weightedInlierFraction": 0.9389582842328541,
+      "medianInlierDepthResidualM": 6.341360190868443,
+      "edgeDepthM": [
+        864.5406239109323,
+        893.0981948340328
+      ]
+    },
+    {
+      "region": "gold rounded tower",
+      "samples": 1611,
+      "flowSamples": 859,
+      "weightedInlierFraction": 0.797165991902834,
+      "medianInlierDepthResidualM": 8.451431777837342,
+      "edgeDepthM": [
+        877.6970844784249,
+        856.4150951414013
+      ]
+    },
+    {
+      "region": "brick lower center",
+      "samples": 267,
+      "flowSamples": 44,
+      "weightedInlierFraction": 0.5530546623794212,
+      "medianInlierDepthResidualM": 7.065235780955618,
+      "edgeDepthM": [
+        819.3563443291716,
+        737.8555656583634
+      ]
+    },
+    {
+      "region": "lower dark cube",
+      "samples": 406,
+      "flowSamples": 72,
+      "weightedInlierFraction": 0.5732217573221757,
+      "medianInlierDepthResidualM": 7.831868366316144,
+      "edgeDepthM": [
+        536.4747102177448,
+        532.3123421674725
+      ]
+    },
+    {
+      "region": "Pearl base arch",
+      "samples": 948,
+      "flowSamples": 270,
+      "weightedInlierFraction": 0.6313628899835796,
+      "medianInlierDepthResidualM": 7.483527915188461,
+      "edgeDepthM": [
+        533.9465751303151,
+        579.2674505229389
+      ]
+    },
+    {
+      "region": "left rose cylinder",
+      "samples": 936,
+      "flowSamples": 341,
+      "weightedInlierFraction": 0.7314017227877838,
+      "medianInlierDepthResidualM": 14.415227158227935,
+      "edgeDepthM": [
+        1143.711722476506,
+        1134.770193651716
+      ]
+    },
+    {
+      "region": "left rose east side",
+      "samples": 578,
+      "flowSamples": 78,
+      "weightedInlierFraction": 0.6539634146341463,
+      "medianInlierDepthResidualM": 11.69489435514879,
+      "edgeDepthM": [
+        1286.484864989502,
+        1326.6723811807808
+      ]
+    },
+    {
+      "region": "left narrow gray",
+      "samples": 273,
+      "flowSamples": 163,
+      "weightedInlierFraction": 0.9678899082568807,
+      "medianInlierDepthResidualM": 6.677355240273073,
+      "edgeDepthM": [
+        1250.0264730434828,
+        1238.992981947573
+      ]
+    },
+    {
+      "region": "left central glass",
+      "samples": 241,
+      "flowSamples": 48,
+      "weightedInlierFraction": 0.7889273356401384,
+      "medianInlierDepthResidualM": 10.77490623328481,
+      "edgeDepthM": [
+        1357.5554679676227,
+        1303.2552952615208
+      ]
+    },
+    {
+      "region": "Jin Mao",
+      "samples": 813,
+      "flowSamples": 336,
+      "weightedInlierFraction": 0.7406440382941688,
+      "medianInlierDepthResidualM": 5.514471761139021,
+      "edgeDepthM": [
+        927.2555308419427,
+        925.3379244404605
+      ]
+    },
+    {
+      "region": "IFC dark west",
+      "samples": 1536,
+      "flowSamples": 947,
+      "weightedInlierFraction": 0.8441401530406766,
+      "medianInlierDepthResidualM": 5.765834461860436,
+      "edgeDepthM": [
+        1116.4913049092186,
+        1106.3233109708074
+      ]
+    },
+    {
+      "region": "IFC light east",
+      "samples": 1098,
+      "flowSamples": 674,
+      "weightedInlierFraction": 0.8194130925507901,
+      "medianInlierDepthResidualM": 8.660100012944667,
+      "edgeDepthM": [
+        1006.8325415563417,
+        1017.8838726713267
+      ]
+    }
+  ],
+  "triangles": 11822,
+  "nativePhotoPixels": 73234,
+  "limits": "Front-facing upright plane per manually bounded source region; only observed native pixels; room-scale plausible parallax not independently verified. Unseen sides remain old solid context."
+}
