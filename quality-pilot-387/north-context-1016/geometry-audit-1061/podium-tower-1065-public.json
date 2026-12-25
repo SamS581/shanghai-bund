@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "oldTargetSkyFalse": 8030,
+      "newTargetSkyFalse": 3137,
+      "allOldSkyFalse": 10873,
+      "allNewSkyFalse": 6315,
+      "allOldBuildingOverlap": 202247,
+      "allNewBuildingOverlap": 201895,
+      "oldTargetBuildingOverlap": 40956,
+      "newTargetBuildingOverlap": 39923
+    },
+    {
+      "case": "holdout--83",
+      "oldTargetSkyFalse": 7633,
+      "newTargetSkyFalse": 2919,
+      "allOldSkyFalse": 11446,
+      "allNewSkyFalse": 7977,
+      "allOldBuildingOverlap": 176287,
+      "allNewBuildingOverlap": 176153,
+      "oldTargetBuildingOverlap": 32805,
+      "newTargetBuildingOverlap": 32671
+    },
+    {
+      "case": "holdout-121",
+      "oldTargetSkyFalse": 52,
+      "newTargetSkyFalse": 0,
+      "allOldSkyFalse": 774,
+      "allNewSkyFalse": 774,
+      "allOldBuildingOverlap": 119435,
+      "allNewBuildingOverlap": 117841,
+      "oldTargetBuildingOverlap": 27671,
+      "newTargetBuildingOverlap": 24842
+    }
+  ],
+  "oldAllTargetSkyFalse": 15715,
+  "newAllTargetSkyFalse": 6056,
+  "oldAllBuildingOverlap": 497969,
+  "newAllBuildingOverlap": 495889,
+  "limits": "Reserved source geometry mask comparison on identical 244 mesh subset, not actual full shader or render. No holdout used to fit. Candidate remains experimental."
+}

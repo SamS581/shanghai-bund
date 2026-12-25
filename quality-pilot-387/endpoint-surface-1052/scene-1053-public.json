@@ -1,0 +1,252 @@
+{
+  "directions": [
+    {
+      "direction": "north",
+      "actualDeckSeamZ": -201.75,
+      "seamWidthM": 11.611401081085205,
+      "seamElevationM": -2.1006877422332764,
+      "railSeamZ": -201.0,
+      "railSeamX": 13.171784400939941,
+      "railTopM": -0.9767385125160217,
+      "finalWidthRangeM": [
+        11.518877898708055,
+        22.671965599060062
+      ],
+      "newVisualStations": 186,
+      "deckFaces": 2960,
+      "posts": 132,
+      "lamps": 17
+    },
+    {
+      "direction": "south",
+      "actualDeckSeamZ": 294.0249938964844,
+      "seamWidthM": 18.72875213623047,
+      "seamElevationM": -2.0962835550308228,
+      "railSeamZ": 294.0,
+      "railSeamX": 89.4032974243164,
+      "railTopM": -0.9991906881332397,
+      "finalWidthRangeM": [
+        18.72875213623047,
+        24.45502471923828
+      ],
+      "newVisualStations": 154,
+      "deckFaces": 2448,
+      "posts": 108,
+      "lamps": 13
+    }
+  ],
+  "lampAnchors": [
+    {
+      "direction": "north",
+      "stationM": -211.24618675486425,
+      "xM": 14.080777536886526,
+      "shadeCenterM": 2.1197170551621305,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -221.49618675486425,
+      "xM": 15.570492804641127,
+      "shadeCenterM": 2.1313790675478947,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -231.74618675486425,
+      "xM": 17.061572826563577,
+      "shadeCenterM": 2.14305176370683,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -241.99618675486425,
+      "xM": 18.55297513310419,
+      "shadeCenterM": 2.154726982822527,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -252.24618675486425,
+      "xM": 20.0443774396448,
+      "shadeCenterM": 2.166402201938224,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -262.49618675486425,
+      "xM": 21.535779746185415,
+      "shadeCenterM": 2.1780774210539215,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -272.74618675486425,
+      "xM": 23.251715997187123,
+      "shadeCenterM": 2.191510370454062,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -282.99618675486425,
+      "xM": 25.753440057357736,
+      "shadeCenterM": 2.211094741781242,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -293.24618675486425,
+      "xM": 28.255164117528345,
+      "shadeCenterM": 2.2306791131084216,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -303.49618675486425,
+      "xM": 30.756888177698954,
+      "shadeCenterM": 2.2502634844356013,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -313.74618675486425,
+      "xM": 33.25861223786956,
+      "shadeCenterM": 2.269847855762781,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -323.99618675486425,
+      "xM": 35.76033629804017,
+      "shadeCenterM": 2.2894322270899607,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -334.24618675486425,
+      "xM": 38.22565528338951,
+      "shadeCenterM": 2.308731606752854,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -344.49618675486425,
+      "xM": 40.350773696484026,
+      "shadeCenterM": 2.325367777295752,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -354.74618675486425,
+      "xM": 42.52316040505755,
+      "shadeCenterM": 2.3423739805954207,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -364.99618675486425,
+      "xM": 45.428509096831945,
+      "shadeCenterM": 2.3651180667720415,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "north",
+      "stationM": -375.24618675486425,
+      "xM": 48.35210557451004,
+      "shadeCenterM": 2.388005003001842,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 312.58154505184,
+      "xM": 98.84375973005024,
+      "shadeCenterM": 2.0957253757576826,
+      "status": "two-view-plus reserve supported shade anchor"
+    },
+    {
+      "direction": "south",
+      "stationM": 322.84859249044854,
+      "xM": 103.60811286007655,
+      "shadeCenterM": 2.0890208130462793,
+      "status": "two-view-plus reserve supported shade anchor"
+    },
+    {
+      "direction": "south",
+      "stationM": 329.1923851758222,
+      "xM": 105.84669559559192,
+      "shadeCenterM": 2.0820083409871,
+      "status": "provisional shade anchor"
+    },
+    {
+      "direction": "south",
+      "stationM": 339.4423851758222,
+      "xM": 111.16570480752586,
+      "shadeCenterM": 2.1314154068962,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 349.6923851758222,
+      "xM": 115.94186183458018,
+      "shadeCenterM": 2.1403288547170445,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 359.9423851758222,
+      "xM": 120.71801886163449,
+      "shadeCenterM": 2.149242302537889,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 370.1923851758222,
+      "xM": 125.50117439093421,
+      "shadeCenterM": 2.1581688112326196,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 380.4423851758222,
+      "xM": 130.33768506269698,
+      "shadeCenterM": 2.167194893344979,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 390.6923851758222,
+      "xM": 135.59900503776393,
+      "shadeCenterM": 2.1770137709071875,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 400.9423851758222,
+      "xM": 141.3279283116005,
+      "shadeCenterM": 2.187705307718417,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 411.1923851758222,
+      "xM": 147.05685158543704,
+      "shadeCenterM": 2.1983968445296473,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 421.4423851758222,
+      "xM": 152.7857748592736,
+      "shadeCenterM": 2.209088381340877,
+      "status": "estimated repeated style"
+    },
+    {
+      "direction": "south",
+      "stationM": 431.6923851758222,
+      "xM": 158.51469813311016,
+      "shadeCenterM": 2.2197799181521067,
+      "status": "estimated repeated style"
+    }
+  ],
+  "newObjects": 112,
+  "limits": "Actual old deck endpoint seam, approximate exterior mapped strip, estimated rail/lamps/stone profile and sparse training photo alpha. Source geometry outside survey not exact, no walkable extension. Scene WIP candidate pending actual reserved camera and walking-eye render."
+}

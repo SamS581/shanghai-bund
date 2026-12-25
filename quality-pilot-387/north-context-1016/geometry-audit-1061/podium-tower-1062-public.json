@@ -1,0 +1,81 @@
+{
+  "object": "solid north context 1561003242",
+  "originalFootprintOriginXZ": [
+    271.3500061035156,
+    -792.9099731445312
+  ],
+  "axisU": [
+    28.6099853515625,
+    44.77996826171875
+  ],
+  "axisV": [
+    -58.459991455078125,
+    37.21002197265625
+  ],
+  "candidatePodiumTopM": 74.69211306087918,
+  "candidateTowerTopM": 106.2165847981133,
+  "upperExtentUV": [
+    0.0670007862900055,
+    0.6284561782518698,
+    0.19686424784125434,
+    1
+  ],
+  "trainingSkyFalseBase": 40437,
+  "trainingSkyFalseCandidate": 19829,
+  "trainingCoveredBuildingPixels": 189499,
+  "trainingLostBuildingPixels": 8163,
+  "sparseHighPointSupportCount": 31,
+  "sparseHighPointWithinCandidateApproxFraction": 1.0,
+  "rows": [
+    {
+      "case": "train--189",
+      "baseSkyFalse": 11946,
+      "candidateSkyFalse": 6703,
+      "baseCoveredBuilding": 36092,
+      "lostBuilding": 1204
+    },
+    {
+      "case": "train--142",
+      "baseSkyFalse": 12745,
+      "candidateSkyFalse": 7102,
+      "baseCoveredBuilding": 32626,
+      "lostBuilding": 25
+    },
+    {
+      "case": "train--91",
+      "baseSkyFalse": 7449,
+      "candidateSkyFalse": 3268,
+      "baseCoveredBuilding": 32135,
+      "lostBuilding": 388
+    },
+    {
+      "case": "train--21",
+      "baseSkyFalse": 6568,
+      "candidateSkyFalse": 2756,
+      "baseCoveredBuilding": 29325,
+      "lostBuilding": 167
+    },
+    {
+      "case": "train-59",
+      "baseSkyFalse": 1690,
+      "candidateSkyFalse": 0,
+      "baseCoveredBuilding": 23940,
+      "lostBuilding": 1474
+    },
+    {
+      "case": "train-150",
+      "baseSkyFalse": 0,
+      "candidateSkyFalse": 0,
+      "baseCoveredBuilding": 18678,
+      "lostBuilding": 2778
+    },
+    {
+      "case": "train-250",
+      "baseSkyFalse": 39,
+      "candidateSkyFalse": 0,
+      "baseCoveredBuilding": 16703,
+      "lostBuilding": 2127
+    }
+  ],
+  "limits": "Frozen training-only within original footprint two-volume silhouette hypothesis. Geometry identity and sparse depth uncertain; conservative lost-building penalty. No reserve validation or actual render yet."
+}

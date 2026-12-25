@@ -1,0 +1,17 @@
+{
+  "rows": [
+    {
+      "case": "north-holdout--195.41",
+      "groundPixels": 108587,
+      "lowerStaticPixels": 214784,
+      "sourcePersonAreaFraction": 0.31711840881011577
+    },
+    {
+      "case": "south-holdout-281.92",
+      "groundPixels": 109198,
+      "lowerStaticPixels": 123089,
+      "sourcePersonAreaFraction": 0.5016566620682799
+    }
+  ],
+  "limits": "Source-only manually bounded pavement, dynamic-label erosion and estimated captured-grade ray intersection outside surveyed route. Uncertain semantic boundaries and elevation; evaluation only, never training."
+}

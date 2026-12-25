@@ -1,0 +1,25 @@
+{
+  "surfaces": [
+    {
+      "surface": "front",
+      "validTexels": 49299,
+      "eligibleTexels": 49826,
+      "coverage": 0.989423192710633,
+      "minAgreeingViews": 2,
+      "medianAgreementCount": 5.0
+    },
+    {
+      "surface": "curve",
+      "validTexels": 22857,
+      "eligibleTexels": 71680,
+      "coverage": 0.31887555803571427,
+      "minAgreeingViews": 2,
+      "medianAgreementCount": 4.0
+    }
+  ],
+  "resolution": [
+    320,
+    224
+  ],
+  "limits": "Training-only native color projected on proposed 1049 parametric geometry, not a measured independent 3D surface. Unsupported rear/side surface remains inferred. No reserve images used or final render selected."
+}
