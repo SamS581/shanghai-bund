@@ -1,0 +1,1341 @@
+{
+  "cameras": 121,
+  "points": 915014,
+  "globalMedianResidualM": -0.004084369310435432,
+  "globalMedianAbsoluteM": 0.07128425160731577,
+  "captureMedianHeightAbovePlaneM": 3.991236562279637,
+  "stationResiduals": [
+    {
+      "station": 294.0,
+      "points": 1487,
+      "calibratedCaptureHeightAbovePlaneM": 4.024293258793247,
+      "medianMeasuredMinusPlaneM": -0.03757733674766506,
+      "medianAbsM": 0.08276418795592555,
+      "p10p90M": [
+        -0.3335561533604908,
+        0.10791751594757039
+      ]
+    },
+    {
+      "station": 290.9,
+      "points": 1871,
+      "calibratedCaptureHeightAbovePlaneM": 3.997262798943952,
+      "medianMeasuredMinusPlaneM": -0.05695273384765187,
+      "medianAbsM": 0.09349163197245947,
+      "p10p90M": [
+        -0.3560516470857502,
+        0.11343778310519448
+      ]
+    },
+    {
+      "station": 288.3,
+      "points": 2543,
+      "calibratedCaptureHeightAbovePlaneM": 4.014208443294489,
+      "medianMeasuredMinusPlaneM": -0.049490806551558464,
+      "medianAbsM": 0.10111359418232801,
+      "p10p90M": [
+        -0.33743584021525236,
+        0.13865640667787807
+      ]
+    },
+    {
+      "station": 285.2,
+      "points": 2258,
+      "calibratedCaptureHeightAbovePlaneM": 4.0600669278974575,
+      "medianMeasuredMinusPlaneM": -0.06803340419255832,
+      "medianAbsM": 0.1275544371798265,
+      "p10p90M": [
+        -3.7273594074074587,
+        0.15105874553481768
+      ]
+    },
+    {
+      "station": 278.4,
+      "points": 3752,
+      "calibratedCaptureHeightAbovePlaneM": 4.0668297590507105,
+      "medianMeasuredMinusPlaneM": 0.02703420666908718,
+      "medianAbsM": 0.11684358998353139,
+      "p10p90M": [
+        -0.2667322773528021,
+        0.23344528787940133
+      ]
+    },
+    {
+      "station": 275.0,
+      "points": 7456,
+      "calibratedCaptureHeightAbovePlaneM": 4.072111828674528,
+      "medianMeasuredMinusPlaneM": 0.025623200305856075,
+      "medianAbsM": 0.08543321770521883,
+      "p10p90M": [
+        -0.2013327128258744,
+        0.2437563907114768
+      ]
+    },
+    {
+      "station": 272.0,
+      "points": 6228,
+      "calibratedCaptureHeightAbovePlaneM": 4.089324279788164,
+      "medianMeasuredMinusPlaneM": 0.04249429755969203,
+      "medianAbsM": 0.08581146965897424,
+      "p10p90M": [
+        -0.10279585725591338,
+        0.41941862439243677
+      ]
+    },
+    {
+      "station": 269.1,
+      "points": 7660,
+      "calibratedCaptureHeightAbovePlaneM": 4.101940378797632,
+      "medianMeasuredMinusPlaneM": 0.04076704134215059,
+      "medianAbsM": 0.08352274557664319,
+      "p10p90M": [
+        -0.09856183958966423,
+        0.5560405937889302
+      ]
+    },
+    {
+      "station": 262.1,
+      "points": 8289,
+      "calibratedCaptureHeightAbovePlaneM": 4.002471800332999,
+      "medianMeasuredMinusPlaneM": 0.036371615413824276,
+      "medianAbsM": 0.11170296740270858,
+      "p10p90M": [
+        -0.15828619373245817,
+        0.4790278625976207
+      ]
+    },
+    {
+      "station": 259.1,
+      "points": 8627,
+      "calibratedCaptureHeightAbovePlaneM": 4.045865532819802,
+      "medianMeasuredMinusPlaneM": 0.009733876105526118,
+      "medianAbsM": 0.093685681987413,
+      "p10p90M": [
+        -0.20587919541578587,
+        0.2225131579043998
+      ]
+    },
+    {
+      "station": 256.5,
+      "points": 9548,
+      "calibratedCaptureHeightAbovePlaneM": 4.035884857744463,
+      "medianMeasuredMinusPlaneM": 0.012940297037001836,
+      "medianAbsM": 0.07028742805687971,
+      "p10p90M": [
+        -0.15787371506777043,
+        0.19445707867875076
+      ]
+    },
+    {
+      "station": 253.2,
+      "points": 4164,
+      "calibratedCaptureHeightAbovePlaneM": 4.041205265502445,
+      "medianMeasuredMinusPlaneM": 0.020406047537004035,
+      "medianAbsM": 0.05934162944342991,
+      "p10p90M": [
+        -0.10741897529551374,
+        0.16600034525118154
+      ]
+    },
+    {
+      "station": 249.6,
+      "points": 343,
+      "calibratedCaptureHeightAbovePlaneM": 4.002451379491644,
+      "medianMeasuredMinusPlaneM": -0.10814103230302141,
+      "medianAbsM": 0.18346846956222063,
+      "p10p90M": [
+        -0.48117049751980767,
+        0.11751481013590706
+      ]
+    },
+    {
+      "station": 244.3,
+      "points": 1548,
+      "calibratedCaptureHeightAbovePlaneM": 3.9761707592034456,
+      "medianMeasuredMinusPlaneM": -0.20550052111780936,
+      "medianAbsM": 0.23166476858374985,
+      "p10p90M": [
+        -0.5881198710186957,
+        0.06615928137546435
+      ]
+    },
+    {
+      "station": 241.1,
+      "points": 4713,
+      "calibratedCaptureHeightAbovePlaneM": 4.046572802855533,
+      "medianMeasuredMinusPlaneM": -0.04580021560420766,
+      "medianAbsM": 0.08394459777876984,
+      "p10p90M": [
+        -0.33013239616791434,
+        0.11897759235036268
+      ]
+    },
+    {
+      "station": 238.5,
+      "points": 11113,
+      "calibratedCaptureHeightAbovePlaneM": 4.050693497529893,
+      "medianMeasuredMinusPlaneM": -0.04028660664651351,
+      "medianAbsM": 0.08733015055917681,
+      "p10p90M": [
+        -0.2829705884172025,
+        0.12889121065189085
+      ]
+    },
+    {
+      "station": 235.2,
+      "points": 7486,
+      "calibratedCaptureHeightAbovePlaneM": 4.054896349352636,
+      "medianMeasuredMinusPlaneM": -0.025972673937928903,
+      "medianAbsM": 0.08933518362023929,
+      "p10p90M": [
+        -0.25552221139448084,
+        0.18771828313967198
+      ]
+    },
+    {
+      "station": 232.0,
+      "points": 2609,
+      "calibratedCaptureHeightAbovePlaneM": 4.067699921458535,
+      "medianMeasuredMinusPlaneM": 0.0013295562798156801,
+      "medianAbsM": 0.0743938951837062,
+      "p10p90M": [
+        -0.1476566504842,
+        0.20701155142625907
+      ]
+    },
+    {
+      "station": 226.0,
+      "points": 5805,
+      "calibratedCaptureHeightAbovePlaneM": 4.0684434526071005,
+      "medianMeasuredMinusPlaneM": 0.012146099523290266,
+      "medianAbsM": 0.09382932095942342,
+      "p10p90M": [
+        -0.17131031047597664,
+        0.2493301243732538
+      ]
+    },
+    {
+      "station": 222.7,
+      "points": 3609,
+      "calibratedCaptureHeightAbovePlaneM": 3.9898082161809008,
+      "medianMeasuredMinusPlaneM": 0.038017961156103564,
+      "medianAbsM": 0.11699352266593044,
+      "p10p90M": [
+        -0.15445395647170762,
+        0.3927260144704448
+      ]
+    },
+    {
+      "station": 219.8,
+      "points": 5192,
+      "calibratedCaptureHeightAbovePlaneM": 4.0268920966668045,
+      "medianMeasuredMinusPlaneM": 0.005258075071101209,
+      "medianAbsM": 0.11151469914748025,
+      "p10p90M": [
+        -0.2359350441490476,
+        1.0589495845731407
+      ]
+    },
+    {
+      "station": 216.4,
+      "points": 8004,
+      "calibratedCaptureHeightAbovePlaneM": 4.024838932552459,
+      "medianMeasuredMinusPlaneM": -0.0034286164029359023,
+      "medianAbsM": 0.09206599068488219,
+      "p10p90M": [
+        -0.2504055265829392,
+        0.4199645995061479
+      ]
+    },
+    {
+      "station": 213.5,
+      "points": 2295,
+      "calibratedCaptureHeightAbovePlaneM": 4.06348344376007,
+      "medianMeasuredMinusPlaneM": 0.044355083492266356,
+      "medianAbsM": 0.07199147375695691,
+      "p10p90M": [
+        -0.09257383561039231,
+        0.18958662115017574
+      ]
+    },
+    {
+      "station": 207.4,
+      "points": 6396,
+      "calibratedCaptureHeightAbovePlaneM": 4.0359320027765015,
+      "medianMeasuredMinusPlaneM": 0.039566547463442014,
+      "medianAbsM": 0.1346463483794138,
+      "p10p90M": [
+        -0.18342130459935746,
+        0.6899109361821217
+      ]
+    },
+    {
+      "station": 204.4,
+      "points": 3695,
+      "calibratedCaptureHeightAbovePlaneM": 4.012007965259591,
+      "medianMeasuredMinusPlaneM": 0.04815479134343903,
+      "medianAbsM": 0.13732781096306423,
+      "p10p90M": [
+        -0.20442980763789892,
+        0.3316356177879014
+      ]
+    },
+    {
+      "station": 201.9,
+      "points": 8374,
+      "calibratedCaptureHeightAbovePlaneM": 3.990219045109368,
+      "medianMeasuredMinusPlaneM": -0.022279577183945132,
+      "medianAbsM": 0.10878651575304865,
+      "p10p90M": [
+        -0.1937012044944399,
+        0.2311173916364067
+      ]
+    },
+    {
+      "station": 199.1,
+      "points": 17045,
+      "calibratedCaptureHeightAbovePlaneM": 3.9674916359384587,
+      "medianMeasuredMinusPlaneM": -0.029547535467570274,
+      "medianAbsM": 0.09997297719041365,
+      "p10p90M": [
+        -0.22415091267654894,
+        0.18402367668537664
+      ]
+    },
+    {
+      "station": 196.6,
+      "points": 11137,
+      "calibratedCaptureHeightAbovePlaneM": 3.978630676093559,
+      "medianMeasuredMinusPlaneM": -0.00932967988161515,
+      "medianAbsM": 0.09179941441761108,
+      "p10p90M": [
+        -0.22503870978193072,
+        0.19295891808029197
+      ]
+    },
+    {
+      "station": 191.2,
+      "points": 1860,
+      "calibratedCaptureHeightAbovePlaneM": 4.0818840460706225,
+      "medianMeasuredMinusPlaneM": 0.021684410429759327,
+      "medianAbsM": 0.07710754003447706,
+      "p10p90M": [
+        -0.17863775473811022,
+        0.1676215049072641
+      ]
+    },
+    {
+      "station": 188.3,
+      "points": 2244,
+      "calibratedCaptureHeightAbovePlaneM": 4.074072825197774,
+      "medianMeasuredMinusPlaneM": 0.017569255352612445,
+      "medianAbsM": 0.07059064237953117,
+      "p10p90M": [
+        -0.15111204729153133,
+        0.18311975302419634
+      ]
+    },
+    {
+      "station": 184.9,
+      "points": 708,
+      "calibratedCaptureHeightAbovePlaneM": 4.092816060960944,
+      "medianMeasuredMinusPlaneM": 0.005094932603273872,
+      "medianAbsM": 0.09532941591753974,
+      "p10p90M": [
+        -0.1843659851515299,
+        0.1757034389097035
+      ]
+    },
+    {
+      "station": 183.1,
+      "points": 1854,
+      "calibratedCaptureHeightAbovePlaneM": 4.058304677099782,
+      "medianMeasuredMinusPlaneM": 0.029779911465074527,
+      "medianAbsM": 0.10811338536412696,
+      "p10p90M": [
+        -0.25243437337061114,
+        0.20591921079945893
+      ]
+    },
+    {
+      "station": 182.8,
+      "points": 2561,
+      "calibratedCaptureHeightAbovePlaneM": 3.790406106571153,
+      "medianMeasuredMinusPlaneM": 0.01984861877832267,
+      "medianAbsM": 0.10976019896805278,
+      "p10p90M": [
+        -0.1979082472353817,
+        0.22005172414372587
+      ]
+    },
+    {
+      "station": 182.0,
+      "points": 2483,
+      "calibratedCaptureHeightAbovePlaneM": 4.064482061220361,
+      "medianMeasuredMinusPlaneM": -0.02804911640920915,
+      "medianAbsM": 0.13556693318987145,
+      "p10p90M": [
+        -0.25076967972050657,
+        0.20033250534865218
+      ]
+    },
+    {
+      "station": 175.5,
+      "points": 2669,
+      "calibratedCaptureHeightAbovePlaneM": 4.059537914828729,
+      "medianMeasuredMinusPlaneM": -0.016226122941411347,
+      "medianAbsM": 0.13037068208504676,
+      "p10p90M": [
+        -0.30644511854919976,
+        0.2258898320640221
+      ]
+    },
+    {
+      "station": 172.0,
+      "points": 2991,
+      "calibratedCaptureHeightAbovePlaneM": 4.0146224442557,
+      "medianMeasuredMinusPlaneM": -0.0024943848829608317,
+      "medianAbsM": 0.09441282418413732,
+      "p10p90M": [
+        -0.19816755223301108,
+        0.20818765237644277
+      ]
+    },
+    {
+      "station": 169.7,
+      "points": 3999,
+      "calibratedCaptureHeightAbovePlaneM": 4.041864064687656,
+      "medianMeasuredMinusPlaneM": -0.03349098716424481,
+      "medianAbsM": 0.10585499024897094,
+      "p10p90M": [
+        -0.217706922196179,
+        0.26504975996994573
+      ]
+    },
+    {
+      "station": 167.1,
+      "points": 3128,
+      "calibratedCaptureHeightAbovePlaneM": 4.005621070411107,
+      "medianMeasuredMinusPlaneM": -0.052178933221765256,
+      "medianAbsM": 0.11959470390016413,
+      "p10p90M": [
+        -0.20778533708294789,
+        0.754782868412182
+      ]
+    },
+    {
+      "station": 161.0,
+      "points": 11019,
+      "calibratedCaptureHeightAbovePlaneM": 4.026310893301948,
+      "medianMeasuredMinusPlaneM": 0.06400640847152639,
+      "medianAbsM": 0.10504262919099605,
+      "p10p90M": [
+        -0.10597028033179168,
+        0.5323887508006974
+      ]
+    },
+    {
+      "station": 158.4,
+      "points": 14734,
+      "calibratedCaptureHeightAbovePlaneM": 4.079330046162163,
+      "medianMeasuredMinusPlaneM": 0.048220827306065805,
+      "medianAbsM": 0.08395734363929475,
+      "p10p90M": [
+        -0.09178425799683976,
+        0.8597662789230431
+      ]
+    },
+    {
+      "station": 155.8,
+      "points": 17320,
+      "calibratedCaptureHeightAbovePlaneM": 4.079562244468077,
+      "medianMeasuredMinusPlaneM": 0.04860309594289247,
+      "medianAbsM": 0.07713458750838575,
+      "p10p90M": [
+        -0.10374951843233965,
+        0.3484584100975157
+      ]
+    },
+    {
+      "station": 152.7,
+      "points": 27019,
+      "calibratedCaptureHeightAbovePlaneM": 4.071309430100522,
+      "medianMeasuredMinusPlaneM": 0.053895635302767975,
+      "medianAbsM": 0.0824812839314033,
+      "p10p90M": [
+        -0.10121817380938551,
+        0.2916990109609541
+      ]
+    },
+    {
+      "station": 150.2,
+      "points": 23759,
+      "calibratedCaptureHeightAbovePlaneM": 4.050551512317028,
+      "medianMeasuredMinusPlaneM": 0.0610480255068091,
+      "medianAbsM": 0.08157479278288648,
+      "p10p90M": [
+        -0.07329161123668015,
+        0.4587650508113615
+      ]
+    },
+    {
+      "station": 148.0,
+      "points": 15844,
+      "calibratedCaptureHeightAbovePlaneM": 4.011263054669113,
+      "medianMeasuredMinusPlaneM": 0.07548850873985469,
+      "medianAbsM": 0.09213078424757892,
+      "p10p90M": [
+        -0.060930624969085204,
+        0.33383031411226954
+      ]
+    },
+    {
+      "station": 145.4,
+      "points": 9625,
+      "calibratedCaptureHeightAbovePlaneM": 4.026958304480361,
+      "medianMeasuredMinusPlaneM": 0.020226360967922297,
+      "medianAbsM": 0.07268814882555796,
+      "p10p90M": [
+        -0.11082909008808235,
+        0.23873312687320136
+      ]
+    },
+    {
+      "station": 140.3,
+      "points": 8341,
+      "calibratedCaptureHeightAbovePlaneM": 4.026663330256966,
+      "medianMeasuredMinusPlaneM": -0.0261309727399881,
+      "medianAbsM": 0.0666356178104055,
+      "p10p90M": [
+        -0.16968376690452658,
+        0.10508490778524004
+      ]
+    },
+    {
+      "station": 137.6,
+      "points": 5884,
+      "calibratedCaptureHeightAbovePlaneM": 3.96956205164897,
+      "medianMeasuredMinusPlaneM": -0.04895566166830867,
+      "medianAbsM": 0.0749801880485127,
+      "p10p90M": [
+        -0.19412248479560867,
+        0.08900971054946383
+      ]
+    },
+    {
+      "station": 135.5,
+      "points": 7408,
+      "calibratedCaptureHeightAbovePlaneM": 3.993655561304692,
+      "medianMeasuredMinusPlaneM": -0.057025913137226825,
+      "medianAbsM": 0.07936941524273766,
+      "p10p90M": [
+        -0.18943131297863627,
+        0.08778477306516215
+      ]
+    },
+    {
+      "station": 132.6,
+      "points": 14018,
+      "calibratedCaptureHeightAbovePlaneM": 4.000521014040287,
+      "medianMeasuredMinusPlaneM": -0.043700022445773756,
+      "medianAbsM": 0.07175220839349239,
+      "p10p90M": [
+        -0.21689642905027945,
+        0.09652912952524872
+      ]
+    },
+    {
+      "station": 129.9,
+      "points": 12231,
+      "calibratedCaptureHeightAbovePlaneM": 3.992961180862464,
+      "medianMeasuredMinusPlaneM": -0.03931037918399305,
+      "medianAbsM": 0.06375163177778509,
+      "p10p90M": [
+        -0.1864819016930368,
+        0.0757647037271274
+      ]
+    },
+    {
+      "station": 126.9,
+      "points": 9583,
+      "calibratedCaptureHeightAbovePlaneM": 3.9184018406908185,
+      "medianMeasuredMinusPlaneM": -0.02788167223051552,
+      "medianAbsM": 0.059650297263945884,
+      "p10p90M": [
+        -0.16757895385592744,
+        0.10864508186869254
+      ]
+    },
+    {
+      "station": 124.6,
+      "points": 8041,
+      "calibratedCaptureHeightAbovePlaneM": 3.9492086360950456,
+      "medianMeasuredMinusPlaneM": -0.04930119850943715,
+      "medianAbsM": 0.0786873907498098,
+      "p10p90M": [
+        -0.23498082658813657,
+        0.10785778342448982
+      ]
+    },
+    {
+      "station": 119.2,
+      "points": 4985,
+      "calibratedCaptureHeightAbovePlaneM": 3.9863660822142446,
+      "medianMeasuredMinusPlaneM": -0.05936875154863608,
+      "medianAbsM": 0.08156181200922163,
+      "p10p90M": [
+        -0.227449741843521,
+        0.08334471993075807
+      ]
+    },
+    {
+      "station": 115.9,
+      "points": 4573,
+      "calibratedCaptureHeightAbovePlaneM": 3.9500972578384372,
+      "medianMeasuredMinusPlaneM": -0.0569787539922082,
+      "medianAbsM": 0.07252543815589862,
+      "p10p90M": [
+        -0.23022634758504235,
+        0.058258412971710936
+      ]
+    },
+    {
+      "station": 113.3,
+      "points": 6986,
+      "calibratedCaptureHeightAbovePlaneM": 3.9448632481408628,
+      "medianMeasuredMinusPlaneM": -0.07438775566497946,
+      "medianAbsM": 0.09113703923453587,
+      "p10p90M": [
+        -0.25482034635122564,
+        0.0711539417869731
+      ]
+    },
+    {
+      "station": 110.0,
+      "points": 9063,
+      "calibratedCaptureHeightAbovePlaneM": 4.055404195698882,
+      "medianMeasuredMinusPlaneM": -0.0906108238348311,
+      "medianAbsM": 0.10190044023667388,
+      "p10p90M": [
+        -0.22325237170518478,
+        0.049933314710512634
+      ]
+    },
+    {
+      "station": 106.9,
+      "points": 8332,
+      "calibratedCaptureHeightAbovePlaneM": 3.9805226061910814,
+      "medianMeasuredMinusPlaneM": -0.09149114156038407,
+      "medianAbsM": 0.0994738774541426,
+      "p10p90M": [
+        -0.21361783835998518,
+        0.03757206293179665
+      ]
+    },
+    {
+      "station": 104.8,
+      "points": 10950,
+      "calibratedCaptureHeightAbovePlaneM": 3.98720515314006,
+      "medianMeasuredMinusPlaneM": -0.09642640580827078,
+      "medianAbsM": 0.10659649068779753,
+      "p10p90M": [
+        -0.24100441906184286,
+        0.036843351897870205
+      ]
+    },
+    {
+      "station": 103.6,
+      "points": 3437,
+      "calibratedCaptureHeightAbovePlaneM": 3.9648057400423005,
+      "medianMeasuredMinusPlaneM": -0.04149950476068209,
+      "medianAbsM": 0.08231461240816107,
+      "p10p90M": [
+        -0.20903957057187986,
+        0.10910172796735278
+      ]
+    },
+    {
+      "station": 100.4,
+      "points": 9418,
+      "calibratedCaptureHeightAbovePlaneM": 3.92464974834769,
+      "medianMeasuredMinusPlaneM": 0.008205336258997775,
+      "medianAbsM": 0.06322646317751301,
+      "p10p90M": [
+        -0.15202989095831973,
+        0.11857147433389484
+      ]
+    },
+    {
+      "station": 97.4,
+      "points": 11301,
+      "calibratedCaptureHeightAbovePlaneM": 3.7985775708474843,
+      "medianMeasuredMinusPlaneM": 0.0018046456361946461,
+      "medianAbsM": 0.050657885090904076,
+      "p10p90M": [
+        -0.12291996729259846,
+        0.1161747851323498
+      ]
+    },
+    {
+      "station": 95.4,
+      "points": 11127,
+      "calibratedCaptureHeightAbovePlaneM": 3.9298395006793125,
+      "medianMeasuredMinusPlaneM": 0.001444401062538958,
+      "medianAbsM": 0.05903151515817262,
+      "p10p90M": [
+        -0.12395702063896381,
+        0.14542104806363237
+      ]
+    },
+    {
+      "station": 90.5,
+      "points": 15525,
+      "calibratedCaptureHeightAbovePlaneM": 3.9344823519248777,
+      "medianMeasuredMinusPlaneM": -0.002643634384928095,
+      "medianAbsM": 0.06488221236284986,
+      "p10p90M": [
+        -0.16302886600893904,
+        0.16397829828632796
+      ]
+    },
+    {
+      "station": 86.4,
+      "points": 16789,
+      "calibratedCaptureHeightAbovePlaneM": 3.9217005903745186,
+      "medianMeasuredMinusPlaneM": -0.018750530384128217,
+      "medianAbsM": 0.05866321361726934,
+      "p10p90M": [
+        -0.18362481861453708,
+        0.11680055843307133
+      ]
+    },
+    {
+      "station": 83.0,
+      "points": 20479,
+      "calibratedCaptureHeightAbovePlaneM": 3.8990785739223464,
+      "medianMeasuredMinusPlaneM": -0.026708556589168486,
+      "medianAbsM": 0.053688508576723804,
+      "p10p90M": [
+        -0.17910945425858177,
+        0.08195546569075292
+      ]
+    },
+    {
+      "station": 79.6,
+      "points": 15262,
+      "calibratedCaptureHeightAbovePlaneM": 3.9439963185447775,
+      "medianMeasuredMinusPlaneM": -0.03256168416247107,
+      "medianAbsM": 0.05636296127097007,
+      "p10p90M": [
+        -0.18544409826821837,
+        0.07613075136122797
+      ]
+    },
+    {
+      "station": 76.3,
+      "points": 11847,
+      "calibratedCaptureHeightAbovePlaneM": 3.979374664231806,
+      "medianMeasuredMinusPlaneM": -0.030378386760421483,
+      "medianAbsM": 0.06112429307492073,
+      "p10p90M": [
+        -0.16981592158742814,
+        0.08588539418821459
+      ]
+    },
+    {
+      "station": 73.0,
+      "points": 17503,
+      "calibratedCaptureHeightAbovePlaneM": 3.9906241128434856,
+      "medianMeasuredMinusPlaneM": -0.018473526888703296,
+      "medianAbsM": 0.06771916696008207,
+      "p10p90M": [
+        -0.16611801009623925,
+        0.12417141731833639
+      ]
+    },
+    {
+      "station": 66.1,
+      "points": 3718,
+      "calibratedCaptureHeightAbovePlaneM": 3.9550472997759156,
+      "medianMeasuredMinusPlaneM": -0.037349544547205404,
+      "medianAbsM": 0.07151874660882851,
+      "p10p90M": [
+        -0.1954717967174097,
+        0.1170889420109232
+      ]
+    },
+    {
+      "station": 62.4,
+      "points": 10748,
+      "calibratedCaptureHeightAbovePlaneM": 3.9588970564362733,
+      "medianMeasuredMinusPlaneM": -0.03468767880475465,
+      "medianAbsM": 0.06056765866167457,
+      "p10p90M": [
+        -0.17951500432453496,
+        0.08117928508774282
+      ]
+    },
+    {
+      "station": 58.7,
+      "points": 7774,
+      "calibratedCaptureHeightAbovePlaneM": 3.954546951698954,
+      "medianMeasuredMinusPlaneM": -0.025588236714129464,
+      "medianAbsM": 0.05677512410914465,
+      "p10p90M": [
+        -0.15627650812374347,
+        0.09490306896114671
+      ]
+    },
+    {
+      "station": 55.4,
+      "points": 10866,
+      "calibratedCaptureHeightAbovePlaneM": 3.933463778128619,
+      "medianMeasuredMinusPlaneM": -0.02183488645944398,
+      "medianAbsM": 0.056218700209559436,
+      "p10p90M": [
+        -0.14960289022784012,
+        0.10733812663258802
+      ]
+    },
+    {
+      "station": 52.6,
+      "points": 13212,
+      "calibratedCaptureHeightAbovePlaneM": 3.9595668209248513,
+      "medianMeasuredMinusPlaneM": 2.9227352904559467e-07,
+      "medianAbsM": 0.04940071995347872,
+      "p10p90M": [
+        -0.1292779656440452,
+        0.13159622121136405
+      ]
+    },
+    {
+      "station": 47.2,
+      "points": 11106,
+      "calibratedCaptureHeightAbovePlaneM": 3.991236562279637,
+      "medianMeasuredMinusPlaneM": -0.006499088837181866,
+      "medianAbsM": 0.049479180732557415,
+      "p10p90M": [
+        -0.1143569043969469,
+        0.12007145971315736
+      ]
+    },
+    {
+      "station": 44.4,
+      "points": 13477,
+      "calibratedCaptureHeightAbovePlaneM": 3.960751786923139,
+      "medianMeasuredMinusPlaneM": 0.022244063519820667,
+      "medianAbsM": 0.05545580919437443,
+      "p10p90M": [
+        -0.09501611817117386,
+        0.19629734122549608
+      ]
+    },
+    {
+      "station": 41.7,
+      "points": 28449,
+      "calibratedCaptureHeightAbovePlaneM": 3.9579560264694127,
+      "medianMeasuredMinusPlaneM": 0.03431485028745307,
+      "medianAbsM": 0.062088537206642425,
+      "p10p90M": [
+        -0.09400228168042347,
+        0.29041180060323096
+      ]
+    },
+    {
+      "station": 38.4,
+      "points": 22716,
+      "calibratedCaptureHeightAbovePlaneM": 3.9403753293883703,
+      "medianMeasuredMinusPlaneM": 0.02265722751915733,
+      "medianAbsM": 0.0560271240491802,
+      "p10p90M": [
+        -0.0958401301622559,
+        0.1857048325007742
+      ]
+    },
+    {
+      "station": 36.1,
+      "points": 30168,
+      "calibratedCaptureHeightAbovePlaneM": 4.017330925601454,
+      "medianMeasuredMinusPlaneM": -0.01126864865356314,
+      "medianAbsM": 0.047950257014598985,
+      "p10p90M": [
+        -0.10629545503009347,
+        0.09484629018756285
+      ]
+    },
+    {
+      "station": 33.9,
+      "points": 21197,
+      "calibratedCaptureHeightAbovePlaneM": 3.942689591416833,
+      "medianMeasuredMinusPlaneM": -0.02139019225133265,
+      "medianAbsM": 0.05251562932563991,
+      "p10p90M": [
+        -0.13023511507557486,
+        0.0958195470391593
+      ]
+    },
+    {
+      "station": 25.8,
+      "points": 4623,
+      "calibratedCaptureHeightAbovePlaneM": 4.0203982235314495,
+      "medianMeasuredMinusPlaneM": -0.005919296503739346,
+      "medianAbsM": 0.04418026781599149,
+      "p10p90M": [
+        -0.1511188207156403,
+        0.08260529244762328
+      ]
+    },
+    {
+      "station": 22.9,
+      "points": 1429,
+      "calibratedCaptureHeightAbovePlaneM": 3.9895678249507247,
+      "medianMeasuredMinusPlaneM": -0.01485932054774608,
+      "medianAbsM": 0.1527919192888203,
+      "p10p90M": [
+        -1.5072389358635887,
+        0.1890771131493158
+      ]
+    },
+    {
+      "station": 17.5,
+      "points": 2336,
+      "calibratedCaptureHeightAbovePlaneM": 4.0007521267374955,
+      "medianMeasuredMinusPlaneM": 0.009455210797319924,
+      "medianAbsM": 0.05653887231399801,
+      "p10p90M": [
+        -0.1900866740366628,
+        0.11393270014694434
+      ]
+    },
+    {
+      "station": 15.1,
+      "points": 3054,
+      "calibratedCaptureHeightAbovePlaneM": 4.048751871576361,
+      "medianMeasuredMinusPlaneM": 0.01906563934214034,
+      "medianAbsM": 0.05715464108866952,
+      "p10p90M": [
+        -0.14287325670504022,
+        0.10490256333632011
+      ]
+    },
+    {
+      "station": 12.5,
+      "points": 2555,
+      "calibratedCaptureHeightAbovePlaneM": 4.033172082334067,
+      "medianMeasuredMinusPlaneM": 0.019037618887330687,
+      "medianAbsM": 0.05929548064684287,
+      "p10p90M": [
+        -0.17106105977367764,
+        0.11365371511935393
+      ]
+    },
+    {
+      "station": 7.2,
+      "points": 2007,
+      "calibratedCaptureHeightAbovePlaneM": 4.012704756651317,
+      "medianMeasuredMinusPlaneM": -0.03708054454415355,
+      "medianAbsM": 0.08082903669521269,
+      "p10p90M": [
+        -0.33800017190254034,
+        0.1121051558672189
+      ]
+    },
+    {
+      "station": 4.5,
+      "points": 6819,
+      "calibratedCaptureHeightAbovePlaneM": 4.0272988591783445,
+      "medianMeasuredMinusPlaneM": -0.009822827441566151,
+      "medianAbsM": 0.05384257781222335,
+      "p10p90M": [
+        -0.12613062225086943,
+        0.10471072178150286
+      ]
+    },
+    {
+      "station": 1.7,
+      "points": 12338,
+      "calibratedCaptureHeightAbovePlaneM": 4.04431298506437,
+      "medianMeasuredMinusPlaneM": 0.002113108031283839,
+      "medianAbsM": 0.04814158487989273,
+      "p10p90M": [
+        -0.10401637287839856,
+        0.11559093039964817
+      ]
+    },
+    {
+      "station": -1.2,
+      "points": 15784,
+      "calibratedCaptureHeightAbovePlaneM": 4.004165502543199,
+      "medianMeasuredMinusPlaneM": -0.01277202725994564,
+      "medianAbsM": 0.051244231082995584,
+      "p10p90M": [
+        -0.12715777739817677,
+        0.1043092058507484
+      ]
+    },
+    {
+      "station": -3.4,
+      "points": 12544,
+      "calibratedCaptureHeightAbovePlaneM": 3.961310043796769,
+      "medianMeasuredMinusPlaneM": -0.016099514737527243,
+      "medianAbsM": 0.057299984443158536,
+      "p10p90M": [
+        -0.12820171964247315,
+        0.1415232376196538
+      ]
+    },
+    {
+      "station": -6.4,
+      "points": 10712,
+      "calibratedCaptureHeightAbovePlaneM": 3.977916061665204,
+      "medianMeasuredMinusPlaneM": -0.014863370979504742,
+      "medianAbsM": 0.06034991414137114,
+      "p10p90M": [
+        -0.1455064640436181,
+        0.12994544200342578
+      ]
+    },
+    {
+      "station": -9.3,
+      "points": 9311,
+      "calibratedCaptureHeightAbovePlaneM": 4.0000494429666595,
+      "medianMeasuredMinusPlaneM": -0.014330266874930775,
+      "medianAbsM": 0.061131206490710355,
+      "p10p90M": [
+        -0.14869053669987076,
+        0.13070111173700405
+      ]
+    },
+    {
+      "station": -15.2,
+      "points": 9981,
+      "calibratedCaptureHeightAbovePlaneM": 3.9518158166705764,
+      "medianMeasuredMinusPlaneM": -0.00027770060402554364,
+      "medianAbsM": 0.06362790090241299,
+      "p10p90M": [
+        -0.1080366210461432,
+        0.17515055127528245
+      ]
+    },
+    {
+      "station": -17.8,
+      "points": 22533,
+      "calibratedCaptureHeightAbovePlaneM": 3.9401454092633235,
+      "medianMeasuredMinusPlaneM": 0.012858763803456519,
+      "medianAbsM": 0.07270978992163846,
+      "p10p90M": [
+        -0.11278219815926986,
+        0.1606502460649512
+      ]
+    },
+    {
+      "station": -20.6,
+      "points": 21056,
+      "calibratedCaptureHeightAbovePlaneM": 3.959355833587916,
+      "medianMeasuredMinusPlaneM": 0.018175487565739612,
+      "medianAbsM": 0.0695832574442461,
+      "p10p90M": [
+        -0.13290968397550929,
+        0.14408827573389205
+      ]
+    },
+    {
+      "station": -107.2,
+      "points": 3033,
+      "calibratedCaptureHeightAbovePlaneM": 3.8937905302454565,
+      "medianMeasuredMinusPlaneM": -0.04754122808228867,
+      "medianAbsM": 0.07387684047264242,
+      "p10p90M": [
+        -0.16274613385800538,
+        0.09528453173909002
+      ]
+    },
+    {
+      "station": -110.6,
+      "points": 2062,
+      "calibratedCaptureHeightAbovePlaneM": 3.876557921202376,
+      "medianMeasuredMinusPlaneM": -0.028526820378143136,
+      "medianAbsM": 0.07596462719137809,
+      "p10p90M": [
+        -0.16639062207884628,
+        0.11344073764773238
+      ]
+    },
+    {
+      "station": -113.9,
+      "points": 809,
+      "calibratedCaptureHeightAbovePlaneM": 3.879884966038007,
+      "medianMeasuredMinusPlaneM": -0.007984974879176487,
+      "medianAbsM": 0.06358925400942828,
+      "p10p90M": [
+        -0.13386777973467354,
+        0.14132317444748393
+      ]
+    },
+    {
+      "station": -119.9,
+      "points": 628,
+      "calibratedCaptureHeightAbovePlaneM": 3.953157298562214,
+      "medianMeasuredMinusPlaneM": -0.01116159406535977,
+      "medianAbsM": 0.11304177646151059,
+      "p10p90M": [
+        -4.712827868258494,
+        0.13613258295662417
+      ]
+    },
+    {
+      "station": -122.7,
+      "points": 1305,
+      "calibratedCaptureHeightAbovePlaneM": 3.9646611476477087,
+      "medianMeasuredMinusPlaneM": 0.01424565292108193,
+      "medianAbsM": 0.08285411294659117,
+      "p10p90M": [
+        -4.803859026106977,
+        0.14888678279515805
+      ]
+    },
+    {
+      "station": -125.0,
+      "points": 1625,
+      "calibratedCaptureHeightAbovePlaneM": 3.9698413932615577,
+      "medianMeasuredMinusPlaneM": 0.006506939412574297,
+      "medianAbsM": 0.08479795655334854,
+      "p10p90M": [
+        -0.3173231510638926,
+        0.1485454183113245
+      ]
+    },
+    {
+      "station": -128.0,
+      "points": 2605,
+      "calibratedCaptureHeightAbovePlaneM": 3.9936408936434327,
+      "medianMeasuredMinusPlaneM": -0.02860733971107776,
+      "medianAbsM": 0.06930152178841964,
+      "p10p90M": [
+        -0.43607804825739144,
+        0.12496908205383973
+      ]
+    },
+    {
+      "station": -130.6,
+      "points": 3727,
+      "calibratedCaptureHeightAbovePlaneM": 4.0120667784949555,
+      "medianMeasuredMinusPlaneM": -0.03563644012447886,
+      "medianAbsM": 0.07104033460472081,
+      "p10p90M": [
+        -0.23479227696326133,
+        0.10876902119301875
+      ]
+    },
+    {
+      "station": -133.5,
+      "points": 5476,
+      "calibratedCaptureHeightAbovePlaneM": 4.058451157861722,
+      "medianMeasuredMinusPlaneM": -0.015572425381130683,
+      "medianAbsM": 0.08523798779154468,
+      "p10p90M": [
+        -0.18174246769904057,
+        0.1612429108147676
+      ]
+    },
+    {
+      "station": -136.3,
+      "points": 4926,
+      "calibratedCaptureHeightAbovePlaneM": 4.017595932309352,
+      "medianMeasuredMinusPlaneM": 0.0601026160831315,
+      "medianAbsM": 0.09315663118913486,
+      "p10p90M": [
+        -0.09261379246539148,
+        0.250167829257427
+      ]
+    },
+    {
+      "station": -142.3,
+      "points": 1864,
+      "calibratedCaptureHeightAbovePlaneM": 3.992778227521619,
+      "medianMeasuredMinusPlaneM": 0.00601614587370114,
+      "medianAbsM": 0.05996409569721339,
+      "p10p90M": [
+        -0.18522809435381068,
+        0.11210793633548634
+      ]
+    },
+    {
+      "station": -144.9,
+      "points": 2904,
+      "calibratedCaptureHeightAbovePlaneM": 3.9902232502392403,
+      "medianMeasuredMinusPlaneM": 0.004164886144848112,
+      "medianAbsM": 0.05211498460671593,
+      "p10p90M": [
+        -0.13120750560018563,
+        0.11391262633713094
+      ]
+    },
+    {
+      "station": -147.9,
+      "points": 1618,
+      "calibratedCaptureHeightAbovePlaneM": 4.003580982740953,
+      "medianMeasuredMinusPlaneM": -0.01828436448272086,
+      "medianAbsM": 0.09138353893423312,
+      "p10p90M": [
+        -0.31798819158963426,
+        0.13673106454575903
+      ]
+    },
+    {
+      "station": -149.9,
+      "points": 687,
+      "calibratedCaptureHeightAbovePlaneM": 3.961342095316552,
+      "medianMeasuredMinusPlaneM": -0.14491294324482062,
+      "medianAbsM": 0.18682351359842575,
+      "p10p90M": [
+        -0.46068433582659724,
+        0.10807105081894974
+      ]
+    },
+    {
+      "station": -153.0,
+      "points": 523,
+      "calibratedCaptureHeightAbovePlaneM": 3.988933831453612,
+      "medianMeasuredMinusPlaneM": -0.00027525776260617363,
+      "medianAbsM": 0.11149650227866736,
+      "p10p90M": [
+        -0.4177849047485122,
+        0.18009665100933311
+      ]
+    },
+    {
+      "station": -156.6,
+      "points": 144,
+      "calibratedCaptureHeightAbovePlaneM": 3.9903993808214815,
+      "medianMeasuredMinusPlaneM": -0.08261275412796643,
+      "medianAbsM": 0.10725913613007176,
+      "p10p90M": [
+        -0.4478024761857469,
+        0.047482285996922675
+      ]
+    },
+    {
+      "station": -162.7,
+      "points": 595,
+      "calibratedCaptureHeightAbovePlaneM": 3.944399095512569,
+      "medianMeasuredMinusPlaneM": -0.06331666044859752,
+      "medianAbsM": 0.08050948596516205,
+      "p10p90M": [
+        -0.271937909583963,
+        0.053435561251247786
+      ]
+    },
+    {
+      "station": -166.4,
+      "points": 155,
+      "calibratedCaptureHeightAbovePlaneM": 3.950734840044684,
+      "medianMeasuredMinusPlaneM": -0.09486350095082097,
+      "medianAbsM": 0.14642140479448185,
+      "p10p90M": [
+        -0.2405356652525812,
+        0.24063362889531864
+      ]
+    },
+    {
+      "station": -170.3,
+      "points": 319,
+      "calibratedCaptureHeightAbovePlaneM": 3.8890712530634683,
+      "medianMeasuredMinusPlaneM": -0.11671242711319252,
+      "medianAbsM": 0.1515773954951487,
+      "p10p90M": [
+        -0.6296762966170535,
+        0.1276350102533871
+      ]
+    },
+    {
+      "station": -173.8,
+      "points": 1345,
+      "calibratedCaptureHeightAbovePlaneM": 3.8203583361848557,
+      "medianMeasuredMinusPlaneM": -0.15806293321297593,
+      "medianAbsM": 0.1791636142862716,
+      "p10p90M": [
+        -0.584496876813548,
+        0.07504150949763172
+      ]
+    },
+    {
+      "station": -176.3,
+      "points": 1179,
+      "calibratedCaptureHeightAbovePlaneM": 3.8026666365145045,
+      "medianMeasuredMinusPlaneM": -0.3166025791095892,
+      "medianAbsM": 0.32044441425074277,
+      "p10p90M": [
+        -2.4439681141852647,
+        -0.025816415376538584
+      ]
+    },
+    {
+      "station": -183.2,
+      "points": 1184,
+      "calibratedCaptureHeightAbovePlaneM": 3.8681989664186354,
+      "medianMeasuredMinusPlaneM": -0.040410030265884744,
+      "medianAbsM": 0.08796059482440066,
+      "p10p90M": [
+        -0.29306327371424173,
+        0.4017193235337409
+      ]
+    },
+    {
+      "station": -185.7,
+      "points": 2172,
+      "calibratedCaptureHeightAbovePlaneM": 3.8890748359217056,
+      "medianMeasuredMinusPlaneM": -0.0354004072205274,
+      "medianAbsM": 0.0663542104933259,
+      "p10p90M": [
+        -0.36516965928230816,
+        0.10173075163368046
+      ]
+    },
+    {
+      "station": -189.0,
+      "points": 3535,
+      "calibratedCaptureHeightAbovePlaneM": 3.895530351548289,
+      "medianMeasuredMinusPlaneM": -0.031494153538471625,
+      "medianAbsM": 0.08746435436192623,
+      "p10p90M": [
+        -0.22588907624622526,
+        0.13624686388328677
+      ]
+    },
+    {
+      "station": -192.5,
+      "points": 1356,
+      "calibratedCaptureHeightAbovePlaneM": 3.8924391157312908,
+      "medianMeasuredMinusPlaneM": 0.006788354193046686,
+      "medianAbsM": 0.11480201714926874,
+      "p10p90M": [
+        -0.2993501607452087,
+        0.17558410800686075
+      ]
+    },
+    {
+      "station": -198.5,
+      "points": 3503,
+      "calibratedCaptureHeightAbovePlaneM": 3.966539797919096,
+      "medianMeasuredMinusPlaneM": -0.006884824886333352,
+      "medianAbsM": 0.12503540219656184,
+      "p10p90M": [
+        -0.19397564355121802,
+        0.4521414934378381
+      ]
+    },
+    {
+      "station": -201.7,
+      "points": 5075,
+      "calibratedCaptureHeightAbovePlaneM": 3.9685895933780504,
+      "medianMeasuredMinusPlaneM": 0.007729325978712787,
+      "medianAbsM": 0.13060280427199977,
+      "p10p90M": [
+        -0.19192481092509928,
+        0.4544165967160244
+      ]
+    }
+  ],
+  "limits": "Frozen training stereo near semantic road/sidewalk, correct spherical rays, 6.5m horizontal radius. Ground grade compared to existing physical floor; capture height does not imply walking-eye setting."
+}
