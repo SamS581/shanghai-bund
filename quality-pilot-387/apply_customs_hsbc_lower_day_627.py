@@ -12,7 +12,7 @@ groups={name:make_group('603 true day '+name,[v for v in rows if v['target']==na
 count=0
 for name,idx in vis['objectNames'].items():
  o=bpy.data.objects.get(name)
- if o is None or o.hide_render or o.pass_index!=idx or any('part '+str(k)+' ' in name for k in [617,623,626]):continue
+ if o is None or o.hide_render or o.pass_index!=idx or any('part '+str(k)+' ' in name for k in [617,623,626,636,637]):continue
  group=groups['customs' if name.startswith('landmark 178407318') else 'hsbc']
  for j,ma in enumerate(o.data.materials):
   if not ma or not ma.use_nodes:continue

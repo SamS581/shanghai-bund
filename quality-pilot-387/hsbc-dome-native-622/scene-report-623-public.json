@@ -1,0 +1,24 @@
+{
+  "removedOldFaces": [
+    {
+      "part": 3,
+      "removedFaces": 224
+    },
+    {
+      "part": 6,
+      "removedFaces": 0
+    }
+  ],
+  "roofCenterXZ": [
+    -54.84386468494707,
+    184.42984416954567
+  ],
+  "trimBaseY": 38.35,
+  "upperRoofY": 45.05278629748632,
+  "canopyRingHeightM": 46.71995673174167,
+  "canopyRingRadiusM": 3.252892951444749,
+  "measuredMedianEdgePx": 1.8757870334066524,
+  "ringMedianEdgePx": 0.9239728410511816,
+  "newColumns": 8,
+  "limits": "Upper silhouette and canopy ring measured from actual training views. Lower cap trimmed behind existing ornamental drum, column size and profile modeled. Source texture support partial. Actual validation required."
+}

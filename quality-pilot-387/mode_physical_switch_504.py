@@ -123,3 +123,13 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes and ma.name.startswith('617 '):
    q=ma.node_tree.nodes.get('628 calibrated dusk stone')
    if q:q.outputs[0].default_value=.78 if mode=='dusk' else 0.
+
+# 636: observed true podium dusk texture and physical night masonry.
+prior_mode_636=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_636(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('636 '):
+   for name,val in [('636 actual podium dusk',float(mode=='dusk')),('636 podium night illumination',.20 if mode=='night' else 0.)]:
+    q=ma.node_tree.nodes.get(name)
+    if q:q.outputs[0].default_value=val

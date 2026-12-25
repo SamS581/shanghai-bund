@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "case": "hsbc-0",
+      "region": "fixedDomeROI",
+      "pixels": 14478,
+      "baselineRGBMAE": 0.08843591064214706,
+      "candidateRGBMAE": 0.08145593106746674,
+      "relativeReduction": 0.07892698253455632
+    },
+    {
+      "case": "hsbc-0",
+      "region": "actualArchitectureInROI",
+      "pixels": 6096,
+      "baselineRGBMAE": 0.1386142075061798,
+      "candidateRGBMAE": 0.13491177558898926,
+      "relativeReduction": 0.026710334992359863
+    },
+    {
+      "case": "hsbc-0",
+      "region": "wholeArchitectureMask",
+      "pixels": 49488,
+      "baselineRGBMAE": 0.12429928034543991,
+      "candidateRGBMAE": 0.12384486198425293,
+      "relativeReduction": 0.00365584064464497
+    },
+    {
+      "case": "hsbc-1",
+      "region": "fixedDomeROI",
+      "pixels": 11448,
+      "baselineRGBMAE": 0.07922028005123138,
+      "candidateRGBMAE": 0.07231277972459793,
+      "relativeReduction": 0.08719358631611007
+    },
+    {
+      "case": "hsbc-1",
+      "region": "actualArchitectureInROI",
+      "pixels": 5019,
+      "baselineRGBMAE": 0.1295393854379654,
+      "candidateRGBMAE": 0.12349413335323334,
+      "relativeReduction": 0.04666729013954629
+    },
+    {
+      "case": "hsbc-1",
+      "region": "wholeArchitectureMask",
+      "pixels": 38799,
+      "baselineRGBMAE": 0.14627431333065033,
+      "candidateRGBMAE": 0.14548730850219727,
+      "relativeReduction": 0.005380335142466608
+    }
+  ],
+  "limits": "Actual matched render comparisons, fixed ROI and independent static mask. RGB MAE includes global color differences and remaining modeling gaps; no matching independent daytime photo."
+}
