@@ -1,0 +1,21 @@
+{
+  "referenceRelativeHighpassRMS": 0.054759252816438675,
+  "views": [
+    {
+      "case": "92.93-holdout",
+      "baseline": {
+        "fixedRGBMAE": 0.05478189140558243,
+        "relativeHighpassRMS": 0.004499903414398432
+      },
+      "candidate": {
+        "fixedRGBMAE": 0.05457368120551109,
+        "relativeHighpassRMS": 0.007316745351999998
+      }
+    },
+    {
+      "case": "walk"
+    }
+  ],
+  "complete": false,
+  "limits": "Native material-style grain is not a spatially exact photographed surface. Compare OIDN denoised actual renders of equal settings. Reference resolution is 384; translated view has no true low-height source."
+}
