@@ -1,0 +1,63 @@
+{
+  "rows": [
+    {
+      "case": "held-0",
+      "variants": {
+        "jointday": {
+          "maskedMAE": 0.19922414422035217,
+          "wholeMAE": 0.06801208853721619,
+          "maskedReduction": 0.016391217708587646
+        },
+        "jointmode": {
+          "maskedMAE": 0.19760087132453918,
+          "wholeMAE": 0.06797699630260468,
+          "maskedReduction": 0.02440565824508667
+        },
+        "corrected": {
+          "maskedMAE": 0.17522163689136505,
+          "wholeMAE": 0.06760073453187943,
+          "maskedReduction": 0.13489633798599243
+        },
+        "fixeddayatlas": {
+          "maskedMAE": 0.17469407618045807,
+          "wholeMAE": 0.0675911083817482,
+          "maskedReduction": 0.13750100135803223
+        }
+      },
+      "novelEyeHeight": false,
+      "pixels": 8350,
+      "baseMaskedMAE": 0.20254409313201904,
+      "baseWholeMAE": 0.06814341992139816
+    },
+    {
+      "case": "held-3",
+      "variants": {
+        "jointday": {
+          "maskedMAE": 0.22390028834342957,
+          "wholeMAE": 0.08089414983987808,
+          "maskedReduction": 0.0049651265144348145
+        },
+        "jointmode": {
+          "maskedMAE": 0.2223687767982483,
+          "wholeMAE": 0.08082246780395508,
+          "maskedReduction": 0.011771321296691895
+        },
+        "corrected": {
+          "maskedMAE": 0.21745246648788452,
+          "wholeMAE": 0.08072558790445328,
+          "maskedReduction": 0.03361988067626953
+        },
+        "fixeddayatlas": {
+          "maskedMAE": 0.21809950470924377,
+          "wholeMAE": 0.08074712008237839,
+          "maskedReduction": 0.03074437379837036
+        }
+      },
+      "novelEyeHeight": false,
+      "pixels": 9196,
+      "baseMaskedMAE": 0.22501753270626068,
+      "baseWholeMAE": 0.08094976842403412
+    }
+  ],
+  "limits": "Public daytime appearance reserve with geometry-only registered camera from 1138; same corrected pose and fixed masks for all variants. Exclude 5 annotated controls from photometric score. Descriptive whole photo error includes people/water and unrelated objects. No held-out colors used for fit. Inferred night emission not validated photometrically."
+}
