@@ -1,0 +1,17 @@
+{
+  "actualDayCropSameCamera": true,
+  "sameShape": true,
+  "meanRGBChange": 0.0045824721455574036,
+  "hairHorizontalGradientRms": [
+    0.03642801195383072,
+    0.038869306445121765
+  ],
+  "clothingHorizontalGradientRms": [
+    0.03184233978390694,
+    0.033828798681497574
+  ],
+  "nightAndDayActual": true,
+  "selected": true,
+  "reason": "Higher native face geometry and source texture increase visible hair and garment detail in close daylight crop, preserve identical pose/placement; night close frame remains stable. No objective real-person comparison because simulated anonymous visitors. Optional static layer only; not animated.",
+  "limits": "Real licensed scan templates, repeated synthetic placements, baked texture illumination, not Shanghai-person reconstruction or lifelike movement."
+}

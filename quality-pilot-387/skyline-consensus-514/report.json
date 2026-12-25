@@ -1,0 +1,35 @@
+{
+  "views": [
+    {
+      "trainingAnchorId": "1481212556789424",
+      "initialAccepted": 35500,
+      "directProjectedConsensusPixels": 14470,
+      "originalAcceptedAdjusted": 28830,
+      "priorInferredNowNearConsensus": 18315,
+      "consensusCoverageWithin7px": 47145,
+      "maxNearestPixelDistance": 7,
+      "medianChangeAdjustedM": 9.9525146484375
+    },
+    {
+      "trainingAnchorId": "4867414900153417",
+      "initialAccepted": 25994,
+      "directProjectedConsensusPixels": 16904,
+      "originalAcceptedAdjusted": 21068,
+      "priorInferredNowNearConsensus": 25621,
+      "consensusCoverageWithin7px": 46689,
+      "maxNearestPixelDistance": 7,
+      "medianChangeAdjustedM": 7.8238525390625
+    },
+    {
+      "trainingAnchorId": "29351604007836193",
+      "initialAccepted": 39107,
+      "directProjectedConsensusPixels": 18569,
+      "originalAcceptedAdjusted": 33549,
+      "priorInferredNowNearConsensus": 20435,
+      "consensusCoverageWithin7px": 53984,
+      "maxNearestPixelDistance": 7,
+      "medianChangeAdjustedM": 1.43927001953125
+    }
+  ],
+  "limits": "Visibility approximate z-buffer with prior source-depth agreement. Near-consensus fills remain inferred spatially; not new direct depth measurements. Finish shared surface merging and actual held-out validation."
+}
