@@ -1,0 +1,276 @@
+{
+  "trainingCameras": 144,
+  "stations": 658,
+  "lateralOffsetsM": [
+    -2.8,
+    -1.9,
+    -1.0,
+    0.0,
+    1.0,
+    1.9,
+    2.8
+  ],
+  "medianEligibleViews": 10.0,
+  "meanCoverageByOffset": [
+    0.30162541416942146,
+    0.3147129596004367,
+    0.3476013723498568,
+    0.34343711485668926,
+    0.3290237043429918,
+    0.31770849395261885,
+    0.2869745589203082
+  ],
+  "bandStatistics": [
+    {
+      "startM": -200.24618675486425,
+      "endM": -180.24618675486425,
+      "meanCoverage": 0.30621059375706616,
+      "leftEdgeMean": 0.26155964959176436,
+      "centerMean": 0.3012078527895792,
+      "rightEdgeMean": 0.35836564937359855,
+      "sampleCount": 27,
+      "medianEligibleViews": 7.0
+    },
+    {
+      "startM": -180.24618675486425,
+      "endM": -160.24618675486425,
+      "meanCoverage": 0.35126852535835096,
+      "leftEdgeMean": 0.38476904561840747,
+      "centerMean": 0.33691503176630616,
+      "rightEdgeMean": 0.33929824548636184,
+      "sampleCount": 27,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": -160.24618675486425,
+      "endM": -140.24618675486425,
+      "meanCoverage": 0.34044761929724093,
+      "leftEdgeMean": 0.3437354832230255,
+      "centerMean": 0.3711644885596064,
+      "rightEdgeMean": 0.2910844514779081,
+      "sampleCount": 26,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": -140.24618675486425,
+      "endM": -120.24618675486425,
+      "meanCoverage": 0.37204382282170034,
+      "leftEdgeMean": 0.3491087546859597,
+      "centerMean": 0.41440819069267004,
+      "rightEdgeMean": 0.3314323391509863,
+      "sampleCount": 27,
+      "medianEligibleViews": 11.0
+    },
+    {
+      "startM": -120.24618675486425,
+      "endM": -100.24618675486425,
+      "meanCoverage": 0.3533437941772005,
+      "leftEdgeMean": 0.269842081507663,
+      "centerMean": 0.4045806393833352,
+      "rightEdgeMean": 0.3599902390375363,
+      "sampleCount": 27,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": -100.24618675486425,
+      "endM": -80.24618675486425,
+      "meanCoverage": 0.19874477612455643,
+      "leftEdgeMean": 0.2025957297992334,
+      "centerMean": 0.231298479976116,
+      "rightEdgeMean": 0.14606326667254008,
+      "sampleCount": 26,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": -80.24618675486425,
+      "endM": -60.246186754864254,
+      "meanCoverage": 0.15076661973029293,
+      "leftEdgeMean": 0.21853657667749532,
+      "centerMean": 0.14915694547276956,
+      "rightEdgeMean": 0.08541117416937559,
+      "sampleCount": 27,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": -60.246186754864254,
+      "endM": -40.246186754864254,
+      "meanCoverage": 0.31696889295077896,
+      "leftEdgeMean": 0.33498047552053634,
+      "centerMean": 0.29665707917992357,
+      "rightEdgeMean": 0.32942503103730475,
+      "sampleCount": 27,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": -40.246186754864254,
+      "endM": -20.246186754864254,
+      "meanCoverage": 0.3398252692579842,
+      "leftEdgeMean": 0.3914342804571383,
+      "centerMean": 0.3353352849593519,
+      "rightEdgeMean": 0.2949512345067784,
+      "sampleCount": 26,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": -20.246186754864254,
+      "endM": -0.24618675486425445,
+      "meanCoverage": 0.3190927440930897,
+      "leftEdgeMean": 0.287347641693469,
+      "centerMean": 0.31572174802248604,
+      "rightEdgeMean": 0.3558943405986157,
+      "sampleCount": 27,
+      "medianEligibleViews": 12.0
+    },
+    {
+      "startM": -0.24618675486425445,
+      "endM": 19.753813245135746,
+      "meanCoverage": 0.3914226562698617,
+      "leftEdgeMean": 0.3326929140002094,
+      "centerMean": 0.4127664941354387,
+      "rightEdgeMean": 0.41813664174114845,
+      "sampleCount": 27,
+      "medianEligibleViews": 11.0
+    },
+    {
+      "startM": 19.753813245135746,
+      "endM": 39.753813245135746,
+      "meanCoverage": 0.2813914761578736,
+      "leftEdgeMean": 0.21611807417319448,
+      "centerMean": 0.2859255884667048,
+      "rightEdgeMean": 0.3398637096793059,
+      "sampleCount": 26,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": 39.753813245135746,
+      "endM": 59.753813245135746,
+      "meanCoverage": 0.25566243833839003,
+      "leftEdgeMean": 0.36285654928297895,
+      "centerMean": 0.22423821973252148,
+      "rightEdgeMean": 0.19560465530260387,
+      "sampleCount": 27,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": 59.753813245135746,
+      "endM": 79.75381324513575,
+      "meanCoverage": 0.27486459731289153,
+      "leftEdgeMean": 0.21709342629067332,
+      "centerMean": 0.2833251695237893,
+      "rightEdgeMean": 0.3199449100187634,
+      "sampleCount": 27,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": 79.75381324513575,
+      "endM": 99.75381324513575,
+      "meanCoverage": 0.20658044133262707,
+      "leftEdgeMean": 0.18004988380079906,
+      "centerMean": 0.21016034934567507,
+      "rightEdgeMean": 0.22774113684488295,
+      "sampleCount": 26,
+      "medianEligibleViews": 11.0
+    },
+    {
+      "startM": 99.75381324513575,
+      "endM": 119.75381324513575,
+      "meanCoverage": 0.3954985238305118,
+      "leftEdgeMean": 0.3256679463654589,
+      "centerMean": 0.43246666267633166,
+      "rightEdgeMean": 0.40987689302683517,
+      "sampleCount": 27,
+      "medianEligibleViews": 12.0
+    },
+    {
+      "startM": 119.75381324513575,
+      "endM": 139.75381324513575,
+      "meanCoverage": 0.4185696331700474,
+      "leftEdgeMean": 0.3200658840408199,
+      "centerMean": 0.5513063383902216,
+      "rightEdgeMean": 0.3179683244690136,
+      "sampleCount": 27,
+      "medianEligibleViews": 11.0
+    },
+    {
+      "startM": 139.75381324513575,
+      "endM": 159.75381324513575,
+      "meanCoverage": 0.3720991984666267,
+      "leftEdgeMean": 0.3958014887571513,
+      "centerMean": 0.4647774804332097,
+      "rightEdgeMean": 0.20937948522622743,
+      "sampleCount": 26,
+      "medianEligibleViews": 11.0
+    },
+    {
+      "startM": 159.75381324513575,
+      "endM": 179.75381324513575,
+      "meanCoverage": 0.2843948298143653,
+      "leftEdgeMean": 0.3357112305409969,
+      "centerMean": 0.28299041623449145,
+      "rightEdgeMean": 0.23518504945754462,
+      "sampleCount": 27,
+      "medianEligibleViews": 12.0
+    },
+    {
+      "startM": 179.75381324513575,
+      "endM": 199.75381324513575,
+      "meanCoverage": 0.312516901221889,
+      "leftEdgeMean": 0.2692344653986678,
+      "centerMean": 0.35814166643194045,
+      "rightEdgeMean": 0.28736218923003315,
+      "sampleCount": 27,
+      "medianEligibleViews": 11.0
+    },
+    {
+      "startM": 199.75381324513575,
+      "endM": 219.75381324513575,
+      "meanCoverage": 0.32233703994441326,
+      "leftEdgeMean": 0.34042250736161567,
+      "centerMean": 0.3454380245625731,
+      "rightEdgeMean": 0.26960009559997133,
+      "sampleCount": 26,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": 219.75381324513575,
+      "endM": 239.75381324513575,
+      "meanCoverage": 0.34539010701471323,
+      "leftEdgeMean": 0.36252168193934936,
+      "centerMean": 0.3842565465583626,
+      "rightEdgeMean": 0.26995887277460295,
+      "sampleCount": 27,
+      "medianEligibleViews": 10.0
+    },
+    {
+      "startM": 239.75381324513575,
+      "endM": 259.75381324513575,
+      "meanCoverage": 0.367930974229047,
+      "leftEdgeMean": 0.31734100416653593,
+      "centerMean": 0.3702727720144731,
+      "rightEdgeMean": 0.4150082476134191,
+      "sampleCount": 27,
+      "medianEligibleViews": 9.0
+    },
+    {
+      "startM": 259.75381324513575,
+      "endM": 279.75381324513575,
+      "meanCoverage": 0.3361598082114753,
+      "leftEdgeMean": 0.2624342670588542,
+      "centerMean": 0.3722664619619005,
+      "rightEdgeMean": 0.35572536873845845,
+      "sampleCount": 26,
+      "medianEligibleViews": 9.0
+    },
+    {
+      "startM": 279.75381324513575,
+      "endM": 299.75381324513575,
+      "meanCoverage": 0.4163389500572398,
+      "leftEdgeMean": 0.47200269734501415,
+      "centerMean": 0.3728334829914696,
+      "rightEdgeMean": 0.4259334033681206,
+      "sampleCount": 18,
+      "medianEligibleViews": 7.0
+    }
+  ],
+  "limits": "Projected anonymous person-class torso occupancy, susceptible to occlusion, camera elevation and semantic label uncertainty; not count, identity, exact attendance, or actual tracked trajectories. Training dusk capture only, alternate times synthetic."
+}

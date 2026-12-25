@@ -1,0 +1,14 @@
+{
+  "views": {
+    "base": {
+      "fixedCapRoiMeanAbsoluteError": 0.3273964822292328,
+      "wholeFrameMAE": 0.12432334572076797
+    },
+    "candidate": {
+      "fixedCapRoiMeanAbsoluteError": 0.13001270592212677,
+      "wholeFrameMAE": 0.12084218114614487
+    }
+  },
+  "fixedPixels": 3550,
+  "limits": "Night/dusk source photo independent, eye render no matched source. Actual physical cap geometry; compare images visually before selecting."
+}
