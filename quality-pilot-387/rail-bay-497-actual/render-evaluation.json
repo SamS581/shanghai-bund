@@ -1,0 +1,28 @@
+{
+  "views": [
+    {
+      "view": "142.73-holdout",
+      "maskPixels": 629,
+      "baselineMAE": 0.20099963247776031,
+      "candidateMAE": 0.18462546169757843,
+      "relativeImprovement": 0.08146368517362146
+    },
+    {
+      "view": "163.88-holdout",
+      "maskPixels": 407,
+      "baselineMAE": 0.13912416994571686,
+      "candidateMAE": 0.11391819268465042,
+      "relativeImprovement": 0.18117611965556557
+    },
+    {
+      "view": "247.60-holdout",
+      "maskPixels": 407,
+      "baselineMAE": 0.15881870687007904,
+      "candidateMAE": 0.16466093063354492,
+      "relativeImprovement": -0.03678548880419408
+    }
+  ],
+  "complete": true,
+  "limits": "Actual render color error near fixed visible cap trace positions, photometric lighting still approximate.",
+  "meanImprovement": 0.07162733904630247
+}

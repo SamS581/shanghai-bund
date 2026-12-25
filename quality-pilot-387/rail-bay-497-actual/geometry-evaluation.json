@@ -1,0 +1,50 @@
+{
+  "views": [
+    {
+      "view": "142.73-holdout",
+      "n": 17,
+      "baselineMedianPx": 3.1421714221235026,
+      "candidateMedianPx": 1.2044391346467886,
+      "baselineMeanPx": 6.562576230503916,
+      "candidateMeanPx": 1.2772428874295376,
+      "exploratory": false
+    },
+    {
+      "view": "163.88-holdout",
+      "n": 11,
+      "baselineMedianPx": 7.9574457332568445,
+      "candidateMedianPx": 5.470885118064037,
+      "baselineMeanPx": 6.086935854043682,
+      "candidateMeanPx": 5.318427459488774,
+      "exploratory": false
+    },
+    {
+      "view": "247.60-holdout",
+      "n": 11,
+      "baselineMedianPx": 6.229588226678673,
+      "candidateMedianPx": 2.883555650369614,
+      "baselineMeanPx": 5.354587189794189,
+      "candidateMeanPx": 2.898587442194519,
+      "exploratory": false
+    },
+    {
+      "view": "49.75-holdout",
+      "n": 17,
+      "baselineMedianPx": 6.861273997770412,
+      "candidateMedianPx": 5.417232360863009,
+      "baselineMeanPx": 10.183898071433285,
+      "candidateMeanPx": 6.976936381759716,
+      "exploratory": true
+    },
+    {
+      "view": "281.92-holdout",
+      "n": 16,
+      "baselineMedianPx": 3.498966485278259,
+      "candidateMedianPx": 3.444484601545077,
+      "baselineMeanPx": 3.7091045915297034,
+      "candidateMeanPx": 3.5928928689915534,
+      "exploratory": true
+    }
+  ],
+  "limits": "Approximate manually traced cap top centerlines in withheld whole photos. Nearest projected polyline distance; projected cap geometry, not color or exact occlusion."
+}
