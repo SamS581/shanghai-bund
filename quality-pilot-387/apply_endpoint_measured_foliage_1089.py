@@ -26,3 +26,5 @@ def mode(mode):
  for o in objects:o.hide_render=mode!='dusk'
 bpy.app.driver_namespace['apply_selected_923']=mode
 (p/'scene-1089-public.json').write_text(json.dumps({'rows':rows,'limits':'Bounded 3-D modeled leaf geometry in 0.75m stereo-supported foliage voxels; no exact individual leaf or canopy completeness claim. Outside route, dusk candidate only.'},indent=2));print('1089',rows,flush=True)
+# Read-only daytime material audit reused after this actual render.
+exec(compile((Path.cwd()/'quality-pilot-387/export_active_north_day_1104.py').read_text(),'north_day_source_export','exec'),{'__name__':'__main__'})
