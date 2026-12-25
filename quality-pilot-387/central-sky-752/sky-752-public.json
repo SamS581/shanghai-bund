@@ -1,0 +1,81 @@
+{
+  "regionalTrainingViews": 49,
+  "supportPixels": 128984,
+  "wholePhotoHoldouts": 10,
+  "results": [
+    {
+      "stationM": 121.38968304146255,
+      "pixels": 115646,
+      "existing": 0.022467482835054398,
+      "global485": 0.028622111305594444,
+      "local752": 0.02134227752685547
+    },
+    {
+      "stationM": 92.92993373975833,
+      "pixels": 48896,
+      "existing": 0.03943993151187897,
+      "global485": 0.016387000679969788,
+      "local752": 0.018358692526817322
+    },
+    {
+      "stationM": 69.37667332666152,
+      "pixels": 46827,
+      "existing": 0.04834393039345741,
+      "global485": 0.013416956178843975,
+      "local752": 0.010629000142216682
+    },
+    {
+      "stationM": 49.75304078479326,
+      "pixels": 48173,
+      "existing": 0.05708233639597893,
+      "global485": 0.013947851024568081,
+      "local752": 0.00810548197478056
+    },
+    {
+      "stationM": 29.966851592726115,
+      "pixels": 48426,
+      "existing": 0.05673598498106003,
+      "global485": 0.012792943976819515,
+      "local752": 0.008161148056387901
+    },
+    {
+      "stationM": 20.340224778697717,
+      "pixels": 52382,
+      "existing": 0.0663830041885376,
+      "global485": 0.021692853420972824,
+      "local752": 0.017727063968777657
+    },
+    {
+      "stationM": 10.290354944106852,
+      "pixels": 49983,
+      "existing": 0.06384646892547607,
+      "global485": 0.020551666617393494,
+      "local752": 0.01693621650338173
+    },
+    {
+      "stationM": -12.200866607210642,
+      "pixels": 51908,
+      "existing": 0.05447952076792717,
+      "global485": 0.013490837067365646,
+      "local752": 0.008679861202836037
+    },
+    {
+      "stationM": -31.09613134466322,
+      "pixels": 81815,
+      "existing": 0.04986947029829025,
+      "global485": 0.016177210956811905,
+      "local752": 0.015249117277562618
+    },
+    {
+      "stationM": -40.70001819274397,
+      "pixels": 47743,
+      "existing": 0.06402572989463806,
+      "global485": 0.022002389654517174,
+      "local752": 0.02045026235282421
+    }
+  ],
+  "meanExisting": 0.05226738601922989,
+  "meanGlobal485": 0.017908182088285686,
+  "meanLocal": 0.014563912153244018,
+  "limits": "World directional local source-level comparison, not actual render. Existing sky retained where local evidence is missing. The captured sky changes over time; geographic interpolation is an approximate replay of dusk appearance."
+}

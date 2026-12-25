@@ -1,0 +1,27 @@
+{
+  "actual": true,
+  "metrics": {
+    "candidate": {
+      "fullMAE": 0.13880328834056854,
+      "foliageMAE": 0.16673243045806885
+    },
+    "canopy706": {
+      "fullMAE": 0.13540752232074738,
+      "foliageMAE": 0.15319238603115082
+    },
+    "central742": {
+      "fullMAE": 0.13336321711540222,
+      "foliageMAE": 0.13294346630573273
+    },
+    "edge746": {
+      "fullMAE": 0.13355453312397003,
+      "foliageMAE": 0.1303568184375763
+    },
+    "other49.8": {
+      "priorFullMAE": 0.12605367600917816,
+      "newFullMAE": 0.12275407463312149,
+      "limits": "Previous architecture baseline differs, so this whole-image result cannot be attributed to canopy alone."
+    }
+  },
+  "decision": "Reject photographic shell as visibly unnatural even without face fade. Test physical individual leaves instead."
+}

@@ -1,0 +1,24 @@
+{
+  "seatLengthM": 86.0,
+  "solidFaces": 1378,
+  "supportedNativeTexels": 9729,
+  "shrubInstances": 27,
+  "leafShapesPerShrub": 4300,
+  "localizedOldHedgeChanges": [
+    {
+      "object": "continuous physical hedge",
+      "modifiedVertices": 0
+    },
+    {
+      "object": "continuous physical hedge north extension",
+      "modifiedVertices": 1144
+    },
+    {
+      "object": "measured hedge profile full route leaf extension",
+      "modifiedVertices": 130536
+    }
+  ],
+  "oldLeafInstancesHidden": 0,
+  "minimumRearCopingClearanceM": 0.07999999999999985,
+  "limits": "Solid calibrated seat profile, inferred width and stone joint interval; observed dusk radiance on corroborated pixels only, physically shaded unobserved material. Shrub arrangement is based on observed density and height, inferred leaf and species structure. Need independent actual render."
+}

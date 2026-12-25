@@ -276,3 +276,21 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes:
    q=ma.node_tree.nodes.get('742 measured dusk foliage')
    if q:q.outputs[0].default_value=.95 if mode=='dusk' else 0.
+
+# 751: localized solid garden ledge, actual corroborated dusk surface.
+prior_mode_751=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_751(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name=='751 photo-supported stone seat':
+   q=ma.node_tree.nodes.get('751 observed seat dusk')
+   if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.
+
+# 753: physical individual leaf geometry, training-derived dusk color.
+prior_mode_753=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_753(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('753 physical leaf tone'):
+   q=ma.node_tree.nodes.get('753 training leaf dusk')
+   if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.
