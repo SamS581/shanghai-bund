@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "case": "tile-07-92.93-east-holdout",
+      "staticMaskPixels": 30200,
+      "baselineRGBMAE": 0.06377007315067308,
+      "candidateRGBMAE": 0.06352819980089167,
+      "relativeRGBImprovement": 0.0037928974804518623,
+      "baselineDetailMAE": 0.03988739728512616,
+      "candidateDetailMAE": 0.039092957474455105,
+      "relativeDetailImprovement": 0.01991706315135522
+    },
+    {
+      "case": "tile-07-92.93-west-holdout",
+      "staticMaskPixels": 85533,
+      "baselineRGBMAE": 0.06011205857250831,
+      "candidateRGBMAE": 0.060300236525305494,
+      "relativeRGBImprovement": -0.0031304526457067716,
+      "baselineDetailMAE": 0.03141747925172909,
+      "candidateDetailMAE": 0.030640177745356136,
+      "relativeDetailImprovement": 0.024741052588748702
+    },
+    {
+      "case": "tile-11-247.60-east-holdout",
+      "staticMaskPixels": 1694,
+      "baselineRGBMAE": 0.13260565934362725,
+      "candidateRGBMAE": 0.13437584400151245,
+      "relativeRGBImprovement": -0.013349239139922586,
+      "baselineDetailMAE": 0.1469169163210461,
+      "candidateDetailMAE": 0.14722579940678968,
+      "relativeDetailImprovement": -0.0021024337665012105
+    },
+    {
+      "case": "tile-11-247.60-west-holdout",
+      "staticMaskPixels": 5710,
+      "baselineRGBMAE": 0.07567253871776383,
+      "candidateRGBMAE": 0.07617389512722778,
+      "relativeRGBImprovement": -0.006625341477360269,
+      "baselineDetailMAE": 0.06699668731435278,
+      "candidateDetailMAE": 0.06729947069142891,
+      "relativeDetailImprovement": -0.004519378333669888
+    }
+  ],
+  "complete": true,
+  "limits": "Static mask fixed in 3D and labels; shadows not fully separable in independent photo. High-pass metric is relative luminance only; select only if visual quality improves and no baked transient artifacts."
+}

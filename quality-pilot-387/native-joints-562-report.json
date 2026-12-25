@@ -1,0 +1,67 @@
+{
+  "tiles": [
+    {
+      "tile": "tile-07",
+      "boundsXZ": [
+        14.01,
+        82.93,
+        26.235,
+        102.92500000000001
+      ],
+      "orientationRadians": -0.1554946189343934,
+      "fits": [
+        {
+          "axis": "u",
+          "pitchM": 1.1600000000000006,
+          "phase": 0.74375,
+          "trainRidgeContrast": 0.01901315525174141,
+          "reservedSpatialRidgeContrast": 0.0201369971036911,
+          "reservedLinePixels": 920,
+          "accepted": true
+        },
+        {
+          "axis": "v",
+          "pitchM": 1.1750000000000007,
+          "phase": 0.01875,
+          "trainRidgeContrast": 0.01164268795400858,
+          "reservedSpatialRidgeContrast": 0.0017613655654713511,
+          "reservedLinePixels": 1678,
+          "accepted": false
+        }
+      ],
+      "samples": 150000
+    },
+    {
+      "tile": "tile-11",
+      "boundsXZ": [
+        56.28,
+        237.6,
+        72.375,
+        255.9
+      ],
+      "orientationRadians": -0.32314869446202776,
+      "fits": [
+        {
+          "axis": "u",
+          "pitchM": 0.6950000000000003,
+          "phase": 0.66875,
+          "trainRidgeContrast": 0.001986259361729026,
+          "reservedSpatialRidgeContrast": 0.0011112868087366223,
+          "reservedLinePixels": 1875,
+          "accepted": false
+        },
+        {
+          "axis": "v",
+          "pitchM": 0.9500000000000004,
+          "phase": 0.99375,
+          "trainRidgeContrast": 0.0047822738997638226,
+          "reservedSpatialRidgeContrast": -0.000566411588806659,
+          "reservedLinePixels": 1062,
+          "accepted": false
+        }
+      ],
+      "samples": 100381
+    }
+  ],
+  "limits": "New native normalized multi-view training detail; orientation and lattice fitted using training spatial patches only; reserve spatial blocks for contrast. Actual camera validation required."
+}
