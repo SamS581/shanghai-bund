@@ -370,3 +370,12 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   for q in ma.node_tree.nodes:
    if q.name.startswith('796 observed '):q.outputs[0].default_value=float(q.get('modeWeight',.7)) if q.name.endswith(mode) else 0.
    elif q.name=='796 inferred night':q.outputs[0].default_value=float(q.get('nightWeight',.1)) if mode=='night' else 0.
+
+# 810: visibility-carved, spatially varying physical leaves.
+prior_mode_810=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_810(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('810 physical leaf tone'):
+   q=ma.node_tree.nodes.get('810 training leaf dusk')
+   if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.

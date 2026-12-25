@@ -1,0 +1,34 @@
+{
+  "trainingCameras": 29,
+  "layers": [
+    {
+      "layer": 765,
+      "previousLeaves": 36530,
+      "visibilityAccepted": 28028,
+      "retainedLeaves": 23721,
+      "skyVeto": 5186,
+      "depthVeto": 4050,
+      "medianActualDepthSupportKept": 1.0
+    },
+    {
+      "layer": 775,
+      "previousLeaves": 81718,
+      "visibilityAccepted": 65289,
+      "retainedLeaves": 54082,
+      "skyVeto": 11768,
+      "depthVeto": 6368,
+      "medianActualDepthSupportKept": 1.0
+    },
+    {
+      "layer": 789,
+      "previousLeaves": 171974,
+      "visibilityAccepted": 165860,
+      "retainedLeaves": 89288,
+      "skyVeto": 3785,
+      "depthVeto": 2771,
+      "medianActualDepthSupportKept": 3.0
+    }
+  ],
+  "totalRetained": 167091,
+  "limits": "Physical leaf positions and forms inferred from observed foliage neighborhoods. Multi-view source semantic/depth carving and density thinning, not actual leaf counts or topology. Independent heldout and translated rendering needed."
+}
