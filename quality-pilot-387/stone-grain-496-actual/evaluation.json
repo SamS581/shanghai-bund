@@ -13,9 +13,15 @@
       }
     },
     {
-      "case": "walk"
+      "case": "walk",
+      "baseline": {
+        "translatedGroundRelativeHighpassRMS": 0.004783628974109888
+      },
+      "candidate": {
+        "translatedGroundRelativeHighpassRMS": 0.010384474880993366
+      }
     }
   ],
-  "complete": false,
+  "complete": true,
   "limits": "Native material-style grain is not a spatially exact photographed surface. Compare OIDN denoised actual renders of equal settings. Reference resolution is 384; translated view has no true low-height source."
 }

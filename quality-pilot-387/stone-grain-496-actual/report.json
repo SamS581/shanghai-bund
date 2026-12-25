@@ -18,5 +18,25 @@
       512,
       512
     ]
+  },
+  {
+    "case": "walk",
+    "variant": "baseline",
+    "actual": true,
+    "seconds": 60.228785037994385,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "case": "walk",
+    "variant": "candidate",
+    "actual": true,
+    "seconds": 52.090587854385376,
+    "resolution": [
+      512,
+      512
+    ]
   }
 ]
