@@ -12,12 +12,15 @@ p=Path.cwd()/'quality-pilot-387'
 src=(p/'render_local_skyline_521.py').read_text();exec(compile(src.split("args=sys.argv")[0],'route_shared', 'exec'))
 r=p/'skyline-route-525';manifest=json.load(open(r/'manifest-private.json'));sources={q['sourceId']:{**q,'nativeTextureSize':q['nativeSize']} for q in manifest['sources']}
 qa=p/('skyline-route-534-diverse-actual' if os.environ.get('BUND_DIVERSIFY_CROWD')=='1' else 'skyline-route-527-actual');qa.mkdir(exist_ok=True);report=json.load(open(qa/'report.json')) if (qa/'report.json').exists() else []
-def select(z):
+def select(z,smooth=False):
  # Require complete bracketing training positions before choosing extra
  # neighbors; future full route uses all 144 sources. No missing wide gaps.
- q=sorted(sources.values(),key=lambda q:abs(q['C'][2]-z))[:4];assert len(q)==4 and min(x['C'][2] for x in q)<=z<=max(x['C'][2] for x in q)
+ nearest=sorted(sources.values(),key=lambda q:abs(q['C'][2]-z))[:5];q=nearest[:4];assert len(q)==4 and min(x['C'][2] for x in q)<=z<=max(x['C'][2] for x in q)
  assert max(abs(x['C'][2]-z) for x in q)<20.
- ds=np.array([abs(x['C'][2]-z) for x in q]);w=1/(ds+1.5)**1.75;w/=w.sum()
+ ds=np.array([abs(x['C'][2]-z) for x in q]);w=1/(ds+1.5)**1.75
+ if smooth and len(nearest)==5:
+  d5=abs(nearest[4]['C'][2]-z);t=np.clip((d5-ds)/max(1.5,.4*d5),0,1);w*=t*t*(3-2*t)
+ w/=w.sum()
  return [x['sourceId'] for x in q],w.tolist()
 def source_projection(n,l,k,water=False,confidence=False):
  uv,u,v,X,_=project(n,l,sources[k]);im=tx(n,l,r/(k+('-water-feather.webp' if water else '-city.webp')),uv)
@@ -79,6 +82,7 @@ for label in labels:
  for nm,hidden in crowdState.items():bpy.data.objects[nm].hide_render=hidden if ':' in label else True
  ids,weights=select(C.z);cam=s.camera;cam.location=M@C;cam.rotation_euler=(M@R.transposed()@Matrix(((1,0,0),(0,-1,0),(0,0,-1)))).to_euler();cam.data.sensor_fit='HORIZONTAL';cam.data.sensor_width=36;cam.data.lens=36/(2*math.tan(math.radians(85)/2));cam.data.shift_x=cam.data.shift_y=0.;cam.data.clip_end=5000.
  for variant in variants:
+  ids,weights=select(C.z,smooth='smooth' in variant)
   file=qa/(label.replace(':','_')+'-'+variant+'.png')
   if file.exists() and file.stat().st_size>5000:continue
   if variant!='base':

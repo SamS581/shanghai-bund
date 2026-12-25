@@ -1,0 +1,12 @@
+{
+  "physicalEnvelopeSamples": 1982,
+  "maxNearestSourceDistanceM": 3.965173335654903,
+  "p95NearestSourceDistanceM": 2.562176057960016,
+  "maxFourthSourceDistanceM": 12.227090507599968,
+  "candidateSetSwitches": 140,
+  "oldMaxWeightL1ChangePerQuarterM": 0.3885796933888772,
+  "smoothMaxWeightL1ChangePerQuarterM": 0.3108322536000079,
+  "oldMedianSetSwitchWeightL1Change": 0.24036014906793085,
+  "smoothMedianSetSwitchWeightL1Change": 0.10470383033788241,
+  "limits": "Analytical interpolation weights; no actual image or novel-view metric. Physical envelope is preliminary; source taper suppresses discrete fourth-source selection changes only. Actual renderer seam checks still required."
+}

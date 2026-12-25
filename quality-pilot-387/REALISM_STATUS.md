@@ -30,3 +30,14 @@ Recommended next quality work: test full-route local far appearance with stable 
 ## Source / sharing notes
 
 Source imagery from the Mapillary survey (andreymaznyak and filipb) is subject to CC BY-SA 4.0; map-derived data from OpenStreetMap is subject to ODbL. Actual human-scan models from HSRD-100/Digital Reality Lab are CC BY 4.0. Preserve detailed credits and license metadata. Owner-supplied original photographs and their derivatives are private; do not publish camera poses, original private imagery, derived private textures or credentials in the public GitHub repository. The actual private quality assets are retained separately.
+
+## Offline render a station
+
+The quality pilot is a reproducible offline Cycles scene, not the final realtime experience. With the retained private scene and route-source assets restored, render a walking-height view from the conservative path envelope:
+
+```sh
+blender -b quality-pilot-387/quality-pilot-535-diverse-selected.blend -t 8 \
+  -P quality-pilot-387/render_route_quality_537.py -- 92.93 east dusk 0 896 32 route-four-water
+```
+
+Arguments: geographic local Z station (m), compass heading (east/west/north/south), lighting mode (day/dusk/night), lateral offset in meters, square output size, Cycles samples, and distant mode. Use `base` for the fixed physical scene or for day/night. The dusk local appearance uses four actual nearby training sources; its depth-virtual option is experimental. All camera positions are constrained to the preliminary physical envelope. The source and scene data are intentionally private because they contain or reference owner-supplied photo derivatives; the repository contains code and aggregate verification.

@@ -1,0 +1,23 @@
+{
+  "actualTests": [
+    {
+      "variant": "route-four-water",
+      "actualDistanceM": 0.3,
+      "fixedSkylinePixels": 22668,
+      "meanAbsoluteRGBChange": 0.00963125191628933,
+      "medianAbsoluteRGBChange": 0.00247086095623672,
+      "p95AbsoluteRGBChange": 0.03451555594801903,
+      "largeChangeFraction": 0.02289571201694018
+    },
+    {
+      "variant": "route-virtual-water",
+      "actualDistanceM": 0.3,
+      "fixedSkylinePixels": 22668,
+      "meanAbsoluteRGBChange": 0.007206200622022152,
+      "medianAbsoluteRGBChange": 0.002177988411858678,
+      "p95AbsoluteRGBChange": 0.018113967031240463,
+      "largeChangeFraction": 0.013719781189341803
+    }
+  ],
+  "limits": "0.3m eye-height translation around nearest source switch. Fixed far skyline mask excludes a close lamp. Actual geometric parallax and path-tracing noise are part of change, so not an absolute ground truth."
+}
