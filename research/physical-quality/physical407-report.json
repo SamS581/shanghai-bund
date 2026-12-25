@@ -1,0 +1,14 @@
+{
+  "eastPhysicalObjects": 315,
+  "westPhysicalShells": 460,
+  "westDetailedLandmarkGroupsIncludedInVisibility": 566,
+  "sourceCounts": {
+    "eastDusk": 5,
+    "eastDay": 2,
+    "eastNight": 1,
+    "westDusk": 7
+  },
+  "exactIdentityBits": 16,
+  "selection": "static multiview source angle/distance, exact authored physical depth and identity, alpha mask, sharpest color on disagreement; no viewer-dependent selection",
+  "limits": "Mapped heights/footprints plus approximate detailed geometry, not a city survey. West day/night missing source radiance beyond native atlas; fallback PBR with estimated color. Incomplete texture coverage."
+}
