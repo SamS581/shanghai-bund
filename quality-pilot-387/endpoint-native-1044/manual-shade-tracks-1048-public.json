@@ -1,0 +1,68 @@
+{
+  "southAnchors": [
+    {
+      "anchor": 1,
+      "worldM": [
+        98.84375973005024,
+        2.0957253757576826,
+        312.58154505184
+      ],
+      "medianTrainingReprojectionPx": 3.8413333526639524,
+      "maxTrainingReprojectionPx": 10.086456675894917,
+      "nearestReserveManualCenterPx": [
+        325,
+        377
+      ],
+      "nearestReservePredictedPx": [
+        323.60797091031094,
+        376.77196931240337
+      ],
+      "nearestReserveResidualPx": 1.4105824970650764,
+      "distanceEastOfMappedBankM": 2.5352479306096996,
+      "status": "approximate anchor for visual context"
+    },
+    {
+      "anchor": 2,
+      "worldM": [
+        103.60811286007655,
+        2.0890208130462793,
+        322.84859249044854
+      ],
+      "medianTrainingReprojectionPx": 1.6974673711746084,
+      "maxTrainingReprojectionPx": 2.753692521661413,
+      "nearestReserveManualCenterPx": [
+        385,
+        378
+      ],
+      "nearestReservePredictedPx": [
+        381.6843079898787,
+        378.21772988569154
+      ],
+      "nearestReserveResidualPx": 3.3228330997968647,
+      "distanceEastOfMappedBankM": 2.921769345840943,
+      "status": "approximate anchor for visual context"
+    },
+    {
+      "anchor": 3,
+      "worldM": [
+        105.84669559559192,
+        2.0820083409871,
+        329.1923851758222
+      ],
+      "medianTrainingReprojectionPx": 3.194283680210014,
+      "maxTrainingReprojectionPx": 8.554815228427996,
+      "nearestReserveManualCenterPx": [
+        416,
+        379
+      ],
+      "nearestReservePredictedPx": [
+        422.6544948934319,
+        378.87588341749904
+      ],
+      "nearestReserveResidualPx": 6.655652275529634,
+      "distanceEastOfMappedBankM": 2.3415638917089012,
+      "status": "provisional, wider uncertainty"
+    }
+  ],
+  "limits": "Three manually inspected training tracks fit using six source images. Nearest whole-photo reserve at 281.92m has visible individual shades; two more distant reserves are saturated and overlap so no numerical identity claim. Approximate centers only, not lamp model or new walkability. Full-color auto candidate lists had repeated horizon ambiguities; no automatic candidates selected."
+}

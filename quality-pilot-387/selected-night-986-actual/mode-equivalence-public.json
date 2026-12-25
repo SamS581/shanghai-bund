@@ -1,0 +1,28 @@
+{
+  "dayModeNonRegression": [
+    {
+      "file": "north-east-day.png",
+      "shape": [
+        640,
+        640,
+        4
+      ],
+      "pixelIdentical": true,
+      "meanAbs8bitDifference": 0.0,
+      "maxAbs8bitDifference": 0.0
+    },
+    {
+      "file": "north-east-day-oidn.png",
+      "shape": [
+        640,
+        640,
+        3
+      ],
+      "pixelIdentical": false,
+      "meanAbs8bitDifference": 2.44140625e-06,
+      "maxAbs8bitDifference": 1.0
+    }
+  ],
+  "nightActualRendered": true,
+  "limits": "Day exact actual raw image; one channel one 8-bit unit differs after OIDN. Actual night qualitative only versus earlier 925 physical scene; daylight test does not alone establish all dusk viewpoints. No photoreal claim."
+}

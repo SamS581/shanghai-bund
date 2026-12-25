@@ -8,6 +8,7 @@ hook=bpy.app.driver_namespace['apply_selected_923'];hook('dusk')
 G=[];bpy.context.view_layer.update()
 for o in bpy.data.objects:
  if o.type!='MESH' or o.hide_render or not o.name.startswith(('solid ','landmark ','873 ','887 ','921 ','868 ','894 ')):continue
+ if not len(o.data.vertices):continue
  V=np.asarray([o.matrix_world@v.co for v in o.data.vertices],dtype='f4');P=np.c_[V[:,0],V[:,2],-V[:,1]]
  if P[:,0].max()<30 or P[:,0].min()>1000 or P[:,2].min()>-520 or P[:,2].max()<-1850 or P[:,1].max()<10 or len(P)>50000:continue
  G.append({'object':o.name,'V':P.tolist(),'F':[list(f.vertices) for f in o.data.polygons],'boundsM':[P.min(0).tolist(),P.max(0).tolist()],'materials':[ma.name if ma else '' for ma in o.data.materials]})
