@@ -313,3 +313,22 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
   if ma.use_nodes and ma.name.startswith('765 physical leaf tone'):
    q=ma.node_tree.nodes.get('765 training leaf dusk')
    if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.
+
+# 775 northern further physical-leaf density experimental layer.
+prior_mode_775=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_775(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('775 physical leaf tone'):
+   q=ma.node_tree.nodes.get('775 training leaf dusk')
+   if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.
+
+# 777 inferred day material transfer, never mix dusk source radiance into
+# the physical daylight emission. Dusk and night remain prior materials.
+prior_mode_777=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_777(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('714 '):
+   q=ma.node_tree.nodes.get('777 inferred day facade albedo')
+   if q:q.outputs[0].default_value=1. if mode=='day' else 0.

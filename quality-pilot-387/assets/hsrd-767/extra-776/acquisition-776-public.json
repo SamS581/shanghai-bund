@@ -1,0 +1,56 @@
+{
+  "sourcePage": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+  "license": "CC BY 4.0",
+  "credit": "3D scans by Digital Reality Lab (www.digitalrealitylab.com), adapted from HSRD-100.",
+  "assets": [
+    {
+      "poseId": "HSR0015-Body-009",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0015/HSR0015-Body-009/scans/HSR0015-Body-009-Scan-LOD2.zip",
+      "zipSHA256": "52bb322f9a50577a13bdeb888e4bbf37295e92b4d03e510531d611911120645a",
+      "zipBytes": 18412365,
+      "obj": "HSR0015-Body-009_LOD2.obj",
+      "previewTexture": "diffuse-preview2k.jpg"
+    },
+    {
+      "poseId": "HSR0028-Body-010",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0028/HSR0028-Body-010/scans/HSR0028-Body-010-Scan-LOD2.zip",
+      "zipSHA256": "e481bfbd2ae4f029d6afde7fca15f2ecd4601c449972a0177679dd68beb9ff3e",
+      "zipBytes": 21532441,
+      "obj": "HSR0028-Body-010_LOD2.obj",
+      "previewTexture": "diffuse-preview2k.jpg"
+    },
+    {
+      "poseId": "HSR0040-Body-023",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0040/HSR0040-Body-023/scans/HSR0040-Body-023-Scan-LOD2.zip",
+      "zipSHA256": "e21f180b3f94c350cb54e100db56d99ad8ab43f593c5378345cd9dc786bc070b",
+      "zipBytes": 26836510,
+      "obj": "HSR0040-Body-023_LOD2.obj",
+      "previewTexture": "diffuse-preview2k.jpg"
+    },
+    {
+      "poseId": "HSR0042-Body-007",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0042/HSR0042-Body-007/scans/HSR0042-Body-007-Scan-LOD2.zip",
+      "zipSHA256": "02cf0cb0d1e7ae5de6f465670c6e79c3e3041372922a6b1508325ea31dd0c6c2",
+      "zipBytes": 17977980,
+      "obj": "HSR0042-Body-007_LOD2.obj",
+      "previewTexture": "diffuse-preview2k.jpg"
+    },
+    {
+      "poseId": "HSR0112-Body-007",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0112/HSR0112-Body-007/scans/HSR0112-Body-007-Scan-LOD2.zip",
+      "zipSHA256": "166c6ce7eb23dced11726f4f3439b1a674f22b4dcf3b8bfa2768523550e6112b",
+      "zipBytes": 14028997,
+      "obj": "HSR0112-Body-007_LOD2.obj",
+      "previewTexture": "diffuse-preview2k.jpg"
+    },
+    {
+      "poseId": "HSR0161-Body-012",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0161/HSR0161-Body-012/scans/HSR0161-Body-012-Scan-LOD2.zip",
+      "zipSHA256": "c0aa436a4d94b983d16b2a8988c8a722b7a556a902b45fd2e4014139a4d9a6b4",
+      "zipBytes": 14606724,
+      "obj": "HSR0161-Body-012_LOD2.obj",
+      "previewTexture": "diffuse-preview2k.jpg"
+    }
+  ],
+  "limits": "Licensed scan meshes, selected by clothing/standing poses; no identification or relation to actual Shanghai people."
+}
