@@ -1,0 +1,43 @@
+{
+  "trainingCameraCount": 8,
+  "faces": {
+    "bankEast": {
+      "eligibleTexels": 559886,
+      "corroboratedTexels": 543682,
+      "medianAgreeingSources": 4.0,
+      "size": [
+        542,
+        1033
+      ]
+    },
+    "bankSouth": {
+      "eligibleTexels": 537160,
+      "corroboratedTexels": 196689,
+      "medianAgreeingSources": 3.0,
+      "size": [
+        520,
+        1033
+      ]
+    },
+    "peaceEast": {
+      "eligibleTexels": 128520,
+      "corroboratedTexels": 128473,
+      "medianAgreeingSources": 6.0,
+      "size": [
+        460,
+        560
+      ]
+    },
+    "peaceSouth": {
+      "eligibleTexels": 128520,
+      "corroboratedTexels": 25683,
+      "medianAgreeingSources": 2.0,
+      "size": [
+        460,
+        560
+      ]
+    }
+  },
+  "source": "Mapillary native-route training CC BY-SA 4.0 (previous authorized survey); eight frozen train cameras, no holdouts or owner images.",
+  "limits": "Existing measured approximate planes; medoid source colors with semantic and coarse depth gates. Not actual surface geometry and no claim of exact texture accuracy. Must compare new whole-photo and walking views."
+}

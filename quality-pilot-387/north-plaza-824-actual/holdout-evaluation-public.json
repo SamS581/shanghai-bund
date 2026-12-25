@@ -1,0 +1,17 @@
+{
+  "rows": {
+    "Independent photo": {
+      "stairROI": 0.0,
+      "full": 0.0
+    },
+    "819 first staircase": {
+      "stairROI": 0.19753999016501506,
+      "full": 0.1379587131076389
+    },
+    "824/826 extended terrace and lamp row": {
+      "stairROI": 0.20962270091431662,
+      "full": 0.13898685470281863
+    }
+  },
+  "limits": "Same predeclared whole-photo holdout and static ROI as 820. All new geometry and three lamps inferred/measured only from training views. Do not claim independent second holdout."
+}

@@ -409,3 +409,12 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
    if q:q.outputs[0].default_value={'day':0.,'dusk':5.,'night':8.}[mode]
  for la in bpy.data.lights:
   if la.name.startswith('826 terrace measured-head inferred-power'):la.energy=float(la.get(mode,0.))
+
+# 830: bounded true dusk native source color transfer (day/night untouched).
+prior_mode_830=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_830(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes:continue
+  for q in ma.node_tree.nodes:
+   if q.name.startswith('830 dusk native north facade toggle'):q.outputs[0].default_value=1. if mode=='dusk' else 0.
