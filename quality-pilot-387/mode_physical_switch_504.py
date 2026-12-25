@@ -81,3 +81,12 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
  if ma and ma.use_nodes:
   q=ma.node_tree.nodes.get('595 native foliage dusk radiance toggle')
   if q:q.outputs[0].default_value=.80 if mode=='dusk' else 0.
+
+# 603: source-specific registered daylight on existing authored architecture.
+prior_mode_603=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_603(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('landmark 603 true day architecture'):
+   q=ma.node_tree.nodes.get('603 observed day architecture toggle')
+   if q:q.outputs[0].default_value=float(mode=='day')

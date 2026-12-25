@@ -1,0 +1,73 @@
+{
+  "base": "canopy588",
+  "candidate": "canopy596",
+  "results": [
+    {
+      "case": "holdout-0",
+      "region": "vegetation",
+      "pixels": 200209,
+      "baselineRGBMAE": 0.15017690173898993,
+      "candidateRGBMAE": 0.12929061026651983,
+      "relativeReduction": 0.139077922307725,
+      "referenceMean": 0.07916076719436031,
+      "baselineMean": 0.19752756408768524,
+      "candidateMean": 0.17156221421816814
+    },
+    {
+      "case": "holdout-0",
+      "region": "static",
+      "pixels": 409600,
+      "baselineRGBMAE": 0.10025030956392975,
+      "candidateRGBMAE": 0.09132691546670753,
+      "relativeReduction": 0.08901113758189204,
+      "referenceMean": 0.4436927051419526,
+      "baselineMean": 0.4905120059742647,
+      "candidateMean": 0.4763962545955882
+    },
+    {
+      "case": "holdout-0",
+      "region": "nonvegetationStatic",
+      "pixels": 204333,
+      "baselineRGBMAE": 0.04660678683895112,
+      "candidateRGBMAE": 0.04796095851354266,
+      "relativeReduction": -0.029055246380121667,
+      "referenceMean": 0.7938261294543902,
+      "baselineMean": 0.7775888000840868,
+      "candidateMean": 0.776192188395279
+    },
+    {
+      "case": "holdout-1",
+      "region": "vegetation",
+      "pixels": 87332,
+      "baselineRGBMAE": 0.22243126597651994,
+      "candidateRGBMAE": 0.20876082825991357,
+      "relativeReduction": 0.06145915528822027,
+      "referenceMean": 0.29911095783830255,
+      "baselineMean": 0.3088252208011558,
+      "candidateMean": 0.30082276364644395
+    },
+    {
+      "case": "holdout-1",
+      "region": "static",
+      "pixels": 400885,
+      "baselineRGBMAE": 0.09632132045105107,
+      "candidateRGBMAE": 0.09322128711793784,
+      "relativeReduction": 0.03218429023394275,
+      "referenceMean": 0.5973040204103975,
+      "baselineMean": 0.599170309546338,
+      "candidateMean": 0.5972451800065558
+    },
+    {
+      "case": "holdout-1",
+      "region": "nonvegetationStatic",
+      "pixels": 308205,
+      "baselineRGBMAE": 0.05912072147039897,
+      "candidateRGBMAE": 0.059118634751316214,
+      "relativeReduction": 3.529590016593044e-05,
+      "referenceMean": 0.6854673990965822,
+      "baselineMean": 0.6843062671659949,
+      "candidateMean": 0.6842462782336645
+    }
+  ],
+  "limits": "Actual renderer and whole-photo labels, static/vegetation masks independently determined. Image appearance metrics include exposure/occlusion; actual shape and eye-height review required."
+}
