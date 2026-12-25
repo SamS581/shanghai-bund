@@ -1,0 +1,132 @@
+{
+  "heightEvidence": [
+    {
+      "object": "solid north context 1561003242",
+      "withinFootprintPointCount": 514,
+      "heightQuantilesM": [
+        28.038694381713867,
+        32.760786056518555,
+        38.248741149902344,
+        49.379659271240236,
+        80.19156066894536,
+        83.35775581359863,
+        88.49130249023438
+      ],
+      "originalTopM": 106.30000305175781,
+      "candidateTopM": 52.0
+    },
+    {
+      "object": "solid north context 446933542",
+      "withinFootprintPointCount": 206,
+      "heightQuantilesM": [
+        12.171183586120605,
+        25.352697372436523,
+        30.66010093688965,
+        31.091605186462402,
+        33.005546188354494,
+        33.430715560913086,
+        33.830039978027344
+      ],
+      "originalTopM": 103.30000305175781,
+      "candidateTopM": 33.0
+    },
+    {
+      "object": "solid north context 446933519",
+      "withinFootprintPointCount": 75,
+      "heightQuantilesM": [
+        19.335298538208008,
+        33.09133529663086,
+        33.86536178588867,
+        34.968645858764646,
+        36.12670639038086,
+        36.18298942565918,
+        36.22062683105469
+      ],
+      "originalTopM": 22.799999237060547,
+      "candidateTopM": 37.0
+    }
+  ],
+  "rows": [
+    {
+      "case": "train--189",
+      "role": "train",
+      "baseTargetSkyFalse": 12037,
+      "candidateTargetSkyFalse": 3593,
+      "baseAllBuilding": 199704,
+      "candidateAllBuilding": 197662
+    },
+    {
+      "case": "train--142",
+      "role": "train",
+      "baseTargetSkyFalse": 13214,
+      "candidateTargetSkyFalse": 5350,
+      "baseAllBuilding": 183327,
+      "candidateAllBuilding": 183261
+    },
+    {
+      "case": "train--91",
+      "role": "train",
+      "baseTargetSkyFalse": 7514,
+      "candidateTargetSkyFalse": 2928,
+      "baseAllBuilding": 168565,
+      "candidateAllBuilding": 167385
+    },
+    {
+      "case": "train--21",
+      "role": "train",
+      "baseTargetSkyFalse": 6971,
+      "candidateTargetSkyFalse": 3646,
+      "baseAllBuilding": 115954,
+      "candidateAllBuilding": 114831
+    },
+    {
+      "case": "train-59",
+      "role": "train",
+      "baseTargetSkyFalse": 1690,
+      "candidateTargetSkyFalse": 0,
+      "baseAllBuilding": 131604,
+      "candidateAllBuilding": 128588
+    },
+    {
+      "case": "train-150",
+      "role": "train",
+      "baseTargetSkyFalse": 0,
+      "candidateTargetSkyFalse": 0,
+      "baseAllBuilding": 103287,
+      "candidateAllBuilding": 100029
+    },
+    {
+      "case": "train-250",
+      "role": "train",
+      "baseTargetSkyFalse": 55,
+      "candidateTargetSkyFalse": 39,
+      "baseAllBuilding": 79361,
+      "candidateAllBuilding": 77093
+    },
+    {
+      "case": "holdout--160",
+      "role": "holdout",
+      "baseTargetSkyFalse": 8030,
+      "candidateTargetSkyFalse": 1127,
+      "baseAllBuilding": 202247,
+      "candidateAllBuilding": 200382
+    },
+    {
+      "case": "holdout--83",
+      "role": "holdout",
+      "baseTargetSkyFalse": 7638,
+      "candidateTargetSkyFalse": 3258,
+      "baseAllBuilding": 176287,
+      "candidateAllBuilding": 174967
+    },
+    {
+      "case": "holdout-121",
+      "role": "holdout",
+      "baseTargetSkyFalse": 70,
+      "candidateTargetSkyFalse": 70,
+      "baseAllBuilding": 119435,
+      "candidateAllBuilding": 116187
+    }
+  ],
+  "limits": "Training-only height quantiles restricted to actual mapped footprint, independent source-camera z-buffer comparison on frozen candidate. Sparse samples and inferred margins; no whole-scene render or exact height assertion."
+}

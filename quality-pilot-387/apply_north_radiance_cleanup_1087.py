@@ -8,8 +8,14 @@ p=Path.cwd()/'quality-pilot-387/north-context-1016/legacy-projection-1072/cleanu
 M=bpy.data.meshes.new('1087 geometry-gated northern radiance');M.from_pydata((W[:,[0,2,1]]*[1,-1,1]).tolist(),[],T.tolist());M.update();o=bpy.data.objects.new('1087 geometry-gated fixed longitudinal city north',M);bpy.context.collection.objects.link(o);M.materials.append(ma);uv=M.uv_layers.new(name='UVMap');uv.data.foreach_set('uv',UV.reshape(-1,2).ravel());o.visible_shadow=False
 prev=bpy.app.driver_namespace['apply_selected_923']
 def mode(mode):
- prev(mode);on=mode=='dusk'
+ prev(mode);original_visible=not old.hide_render;on=mode=='dusk' and original_visible
  if on:old.hide_render=True
  o.hide_render=not on;o.hide_viewport=not on
+ (p/'visibility-1087-public.json').write_text(json.dumps({'mode':mode,'originalRenderVisibleBeforeReplacement':original_visible,'candidateEnabled':on,'limits':'A viewport ray hit alone is not evidence of render visibility.'},indent=2))
 bpy.app.driver_namespace['apply_selected_923']=mode
 (p/'scene-1087-public.json').write_text(json.dumps({'originalObject':old.name,'candidateTriangles':len(T),'mode':'dusk only','limits':'Actual 1072 source mesh with 1086 world geometry filtering and source atlas alpha repair. Original and all solid geometry retained. Actual validation required.'},indent=2));print('1087 radiance triangles',len(T),flush=True)
+# Corrected diagnosis: original legacy mesh may be render-hidden; actual
+# no-projection A/B confirms active 463 source layer carries the ghost.
+# Use exact active source alpha repair in this queued comparison instead of
+# revealing a dormant layer. Original visibility state is logged above.
+exec(compile((Path.cwd()/'quality-pilot-387/apply_active_north_lamps_1095.py').read_text(),'active_lamp_alpha','exec'),{'__name__':'__main__'})

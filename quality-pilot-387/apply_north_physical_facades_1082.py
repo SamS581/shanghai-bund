@@ -63,3 +63,6 @@ def mode(mode):
   o.data.polygons.foreach_set('material_index',new if enabled else old);o.data.update();em.outputs[0].default_value={'day':0.,'dusk':1.3,'night':3.0}.get(mode,0.)
 bpy.app.driver_namespace['apply_selected_923']=mode
 (p/'scene-1082-public.json').write_text(json.dumps({'buildings':len(objects),'verticalFaces':sum(x[-1] for x in objects),'projectorDisabledControls':len(controls),'sourceHorizontalCandidates':data['sourceHorizontalCandidates'],'sourceVerticalCandidates':data['sourceVerticalCandidates'],'mode':'dusk isolated experiment','limits':'Procedural facade appearance with limited native source style candidates, most exact window dimensions unavailable. Actual A/B required.'},indent=2));print('1082 physical facade buildings',len(objects),flush=True)
+# Export exact original 463 source projection node constants to infer true
+# source semantic masks. This is read-only and does not change the A/B.
+exec(compile((Path.cwd()/'quality-pilot-387/export_projector_camera_1092.py').read_text(),'indexed_projector_export','exec'),{'__name__':'__main__'})

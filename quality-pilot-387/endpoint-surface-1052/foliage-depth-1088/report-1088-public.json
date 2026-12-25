@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "direction": "north",
+      "trainingCameras": 17,
+      "rawStereoVegetationPoints": 682,
+      "supportedBeforeSemanticGate": 164,
+      "qualifiedVoxelCenters": 164,
+      "pitchM": 0.75,
+      "medianIndependentCameraSupport": 4.0,
+      "maxStationDistanceM": 43.628813245135746
+    },
+    {
+      "direction": "south",
+      "trainingCameras": 17,
+      "rawStereoVegetationPoints": 64125,
+      "supportedBeforeSemanticGate": 6118,
+      "qualifiedVoxelCenters": 5867,
+      "pitchM": 0.75,
+      "medianIndependentCameraSupport": 11.0,
+      "maxStationDistanceM": 73.12118675486425
+    }
+  ],
+  "limits": "Measured stereo points within estimated exterior planting strip; independent source camera neighborhoods and semantic gating. Exact botanical crowns and leaf geometry not measured, no new navigation."
+}

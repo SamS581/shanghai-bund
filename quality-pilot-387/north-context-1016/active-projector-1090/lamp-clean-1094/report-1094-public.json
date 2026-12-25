@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "explicitLampMasks": 4,
+      "originalAlphaPixels": 312489,
+      "affectedAlphaPixels": 18183,
+      "affectedFraction": 0.058187648205216824
+    },
+    {
+      "sourceIndex": 1,
+      "explicitLampMasks": 4,
+      "originalAlphaPixels": 286660,
+      "affectedAlphaPixels": 12016,
+      "affectedFraction": 0.04191725388962534
+    },
+    {
+      "sourceIndex": 2,
+      "explicitLampMasks": 4,
+      "originalAlphaPixels": 221508,
+      "affectedAlphaPixels": 13860,
+      "affectedFraction": 0.06257110352673492
+    },
+    {
+      "sourceIndex": 3,
+      "explicitLampMasks": 4,
+      "originalAlphaPixels": 215654,
+      "affectedAlphaPixels": 17318,
+      "affectedFraction": 0.08030456193717714
+    },
+    {
+      "sourceIndex": 4,
+      "explicitLampMasks": 5,
+      "originalAlphaPixels": 172513,
+      "affectedAlphaPixels": 22218,
+      "affectedFraction": 0.1287902940647951
+    },
+    {
+      "sourceIndex": 5,
+      "explicitLampMasks": 5,
+      "originalAlphaPixels": 158796,
+      "affectedAlphaPixels": 18225,
+      "affectedFraction": 0.11476989344819769
+    }
+  ],
+  "limits": "Actual source-atlas manual foreground lamp alpha exclusion; preserves original retained RGB byte-for-byte, does not fix misregistered geometry. Actual holdout evaluation pending."
+}

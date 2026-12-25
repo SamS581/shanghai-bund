@@ -28,3 +28,5 @@ def mode(mode):
  prev(mode);strength.outputs[0].default_value={'day':0.,'dusk':.14,'night':.23}.get(mode,.1)
 bpy.app.driver_namespace['apply_selected_923']=mode
 (p/'scene-1080-public.json').write_text(json.dumps({'objects':len(objs),'pylons':3,'mapTerraces':3,'estimatedInnerBraces':3,'sharedGeometryModes':['day','dusk','night'],'limits':'Approximate solid stone geometry, hand-read native source fit, procedural material; visible structure candidate only, no new navigation.'},indent=2));print('1080 memorial geometry',len(objs),flush=True)
+# Read-only exact active-source audit; isolated globals prevent mode changes.
+exec(compile((Path.cwd()/'quality-pilot-387/export_active_north_projector_1090.py').read_text(),'active_source_audit','exec'),{'__name__':'__main__'})
