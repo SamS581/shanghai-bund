@@ -1,0 +1,31 @@
+{
+  "corrections": [
+    {
+      "object": "landmark 178407325 part 3",
+      "verticesAdjusted": 48,
+      "oldAdjustedHeightRangeM": [
+        26.420000076293945,
+        27.06999969482422
+      ],
+      "oldAlongRangeM": [
+        -41.957879304885864,
+        43.55328804254532
+      ]
+    },
+    {
+      "object": "solid building 178407325",
+      "verticesAdjusted": 9,
+      "oldAdjustedHeightRangeM": [
+        26.600000381469727,
+        26.600000381469727
+      ],
+      "oldAlongRangeM": [
+        -39.933649972081184,
+        43.34999108314514
+      ]
+    }
+  ],
+  "physicalClosureStrips": 2,
+  "parapetHeightM": 25.44,
+  "limits": "Corrects duplicate floating cornice induced by 851 wing edit; conservative front roof edge only, original rear roof remains inferred. Verify actual rendering before selecting."
+}

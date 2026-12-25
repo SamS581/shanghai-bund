@@ -1,0 +1,297 @@
+{
+  "trainingCameras": 48,
+  "rawVegetationDepthPoints": 50648,
+  "independentlySupportedVoxels": 8216,
+  "aboveHedgeCrownVoxels": 2417,
+  "clusters": [
+    {
+      "cluster": 1,
+      "weightedCenterXZ": [
+        13.445,
+        213.69500000000002
+      ],
+      "crownVoxels": 13,
+      "allLocalVoxels": 113,
+      "medianCameraSupport": 3.0,
+      "localBoundsP05P95": [
+        [
+          11.475,
+          -2.025,
+          212.175
+        ],
+        [
+          15.525,
+          0.225,
+          215.775
+        ]
+      ],
+      "highestSupportedY": 0.225,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 2,
+      "weightedCenterXZ": [
+        21.15,
+        212.85
+      ],
+      "crownVoxels": 4,
+      "allLocalVoxels": 129,
+      "medianCameraSupport": 3.0,
+      "localBoundsP05P95": [
+        [
+          19.125,
+          -2.9250000000000003,
+          210.82500000000002
+        ],
+        [
+          21.825,
+          -0.225,
+          214.425
+        ]
+      ],
+      "highestSupportedY": 0.225,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 4,
+      "weightedCenterXZ": [
+        21.238953488372093,
+        156.82500000000002
+      ],
+      "crownVoxels": 10,
+      "allLocalVoxels": 226,
+      "medianCameraSupport": 4.5,
+      "localBoundsP05P95": [
+        [
+          19.575,
+          -1.575,
+          155.025
+        ],
+        [
+          22.725,
+          -0.225,
+          158.625
+        ]
+      ],
+      "highestSupportedY": 0.225,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 5,
+      "weightedCenterXZ": [
+        24.956458003169573,
+        174.5741125198098
+      ],
+      "crownVoxels": 532,
+      "allLocalVoxels": 205,
+      "medianCameraSupport": 6.0,
+      "localBoundsP05P95": [
+        [
+          24.075,
+          -1.125,
+          172.57500000000002
+        ],
+        [
+          26.775000000000002,
+          1.575,
+          176.625
+        ]
+      ],
+      "highestSupportedY": 2.025,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 6,
+      "weightedCenterXZ": [
+        26.70778008298755,
+        155.925622406639
+      ],
+      "crownVoxels": 83,
+      "allLocalVoxels": 94,
+      "medianCameraSupport": 10.0,
+      "localBoundsP05P95": [
+        [
+          25.267500000000002,
+          -0.225,
+          155.025
+        ],
+        [
+          27.675,
+          2.025,
+          156.98250000000002
+        ]
+      ],
+      "highestSupportedY": 2.025,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 7,
+      "weightedCenterXZ": [
+        30.892029288702933,
+        171.93596234309624
+      ],
+      "crownVoxels": 154,
+      "allLocalVoxels": 138,
+      "medianCameraSupport": 8.0,
+      "localBoundsP05P95": [
+        [
+          29.925,
+          0.225,
+          169.875
+        ],
+        [
+          31.725,
+          2.025,
+          173.475
+        ]
+      ],
+      "highestSupportedY": 2.025,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 8,
+      "weightedCenterXZ": [
+        29.150064935064933,
+        163.28863636363636
+      ],
+      "crownVoxels": 136,
+      "allLocalVoxels": 123,
+      "medianCameraSupport": 6.0,
+      "localBoundsP05P95": [
+        [
+          28.125,
+          0.675,
+          161.775
+        ],
+        [
+          29.925,
+          2.9250000000000003,
+          164.925
+        ]
+      ],
+      "highestSupportedY": 3.375,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 9,
+      "weightedCenterXZ": [
+        64.06366768759572,
+        281.69035222052065
+      ],
+      "crownVoxels": 185,
+      "allLocalVoxels": 246,
+      "medianCameraSupport": 6.0,
+      "localBoundsP05P95": [
+        [
+          62.775,
+          -1.125,
+          279.675
+        ],
+        [
+          65.8125,
+          2.475,
+          282.825
+        ]
+      ],
+      "highestSupportedY": 2.475,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 10,
+      "weightedCenterXZ": [
+        35.14077518760977,
+        206.82457688008944
+      ],
+      "crownVoxels": 742,
+      "allLocalVoxels": 196,
+      "medianCameraSupport": 7.0,
+      "localBoundsP05P95": [
+        [
+          33.525,
+          -1.125,
+          204.975
+        ],
+        [
+          36.675000000000004,
+          1.6875,
+          209.025
+        ]
+      ],
+      "highestSupportedY": 2.025,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 11,
+      "weightedCenterXZ": [
+        44.031122448979595,
+        232.93469387755104
+      ],
+      "crownVoxels": 17,
+      "allLocalVoxels": 96,
+      "medianCameraSupport": 6.0,
+      "localBoundsP05P95": [
+        [
+          42.975,
+          -1.125,
+          231.07500000000002
+        ],
+        [
+          45.337500000000006,
+          0.225,
+          234.675
+        ]
+      ],
+      "highestSupportedY": 0.225,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 12,
+      "weightedCenterXZ": [
+        48.012334743521954,
+        242.63983342147014
+      ],
+      "crownVoxels": 262,
+      "allLocalVoxels": 365,
+      "medianCameraSupport": 7.0,
+      "localBoundsP05P95": [
+        [
+          47.025,
+          -1.575,
+          240.525
+        ],
+        [
+          49.725,
+          2.025,
+          244.57500000000002
+        ]
+      ],
+      "highestSupportedY": 2.475,
+      "candidateOnly": true
+    },
+    {
+      "cluster": 13,
+      "weightedCenterXZ": [
+        55.15892766174223,
+        260.89374681609786
+      ],
+      "crownVoxels": 277,
+      "allLocalVoxels": 294,
+      "medianCameraSupport": 6.0,
+      "localBoundsP05P95": [
+        [
+          54.675000000000004,
+          -1.575,
+          258.975
+        ],
+        [
+          56.925000000000004,
+          2.475,
+          263.02500000000003
+        ]
+      ],
+      "highestSupportedY": 2.9250000000000003,
+      "candidateOnly": true
+    }
+  ],
+  "limits": "Physical scene lower plaza only; sparse stereo support is not maximum true crown height. No blanket tree removal/scale solely from missing data. Use visible silhouette correspondences and modeled-object matching before change."
+}

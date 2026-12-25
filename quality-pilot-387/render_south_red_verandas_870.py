@@ -6,6 +6,7 @@ from pathlib import Path
 from mathutils import Matrix,Vector
 p=Path.cwd()/'quality-pilot-387';d=p/'south-red-verandas-870-actual';src=(p/'render_route_radiance_527.py').read_text()
 exec(compile(src.split('\nargs=sys.argv')[0],'route_quality_shared','exec'));exec(compile((p/'smooth_route_sky_nodes_766.py').read_text(),'route_sky','exec'));exec(compile((p/'apply_east_day_transfer_804.py').read_text(),'day804','exec'));ds=install_day_proxy_804()
+exec(compile((p/'inspect_south_plaza_trees_876.py').read_text(),'vegetation audit','exec'),{'__name__':'__main__'})
 cases=json.load(open(d/'cases-private.json'));args=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []
 eyes='day' in args
 if eyes:
