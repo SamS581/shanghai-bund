@@ -1,0 +1,21 @@
+{
+  "rows": [
+    {
+      "case": "russo-29.97",
+      "roiPixels": 12638,
+      "beforeROI": 0.14061524171835746,
+      "afterROI": 0.11499296136664298,
+      "beforeFull": 0.15848155302159925,
+      "afterFull": 0.15557963552038653
+    },
+    {
+      "case": "russo-49.75",
+      "roiPixels": 15463,
+      "beforeROI": 0.16044219407998603,
+      "afterROI": 0.12971043253577272,
+      "beforeFull": 0.15471619749380872,
+      "afterFull": 0.15238558700661253
+    }
+  ],
+  "limits": "Two independently frozen whole-photo holdout crop tests, fixed ROI. New upper stone more faithful; lower plain arches and side/roof relief not sufficient, WIP not selected. Compare same camera and sky."
+}
