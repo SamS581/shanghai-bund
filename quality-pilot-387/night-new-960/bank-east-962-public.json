@@ -1,0 +1,62 @@
+{
+  "homographyAtlasToPhoto1800": [
+    [
+      0.274894959631784,
+      -0.0032982229532678383,
+      686.7953979829595
+    ],
+    [
+      -0.08231444572778412,
+      0.42745002846403846,
+      281.2654403320223
+    ],
+    [
+      -6.370250705755727e-05,
+      -1.2547102904063141e-05,
+      1.0
+    ]
+  ],
+  "trainingIndices": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13
+  ],
+  "trainingInliers": 10,
+  "reservedIndices": [
+    2,
+    4,
+    9,
+    11,
+    14
+  ],
+  "trainingMedianPx": 0.5711430311203003,
+  "reservedMedianPx": 0.5543628334999084,
+  "errorsPx": [
+    0.36317968368530273,
+    0.6158285140991211,
+    0.40491989254951477,
+    0.8347088098526001,
+    0.20250463485717773,
+    0.9951581954956055,
+    0.9823133945465088,
+    0.921882152557373,
+    0.3605172038078308,
+    0.9448704123497009,
+    0.5264575481414795,
+    0.5543628334999084,
+    0.32161378860473633,
+    0.41884443163871765,
+    2.9565985202789307
+  ],
+  "limits": "Homography to existing day atlas; source is a new capture of same visible physical fa\u00e7ade, not a new global camera or shape. Actual night lighting and window states approximate 2026 observation.",
+  "accepted": true,
+  "supportedResampledTexels": 677021,
+  "coverage": 0.8034064802156907
+}

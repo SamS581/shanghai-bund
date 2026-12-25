@@ -1,0 +1,71 @@
+{
+  "faces": {
+    "east": {
+      "southCorner": [
+        -82.05426829822149,
+        48.1600627398155,
+        -154.50694719721852
+      ],
+      "northCorner": [
+        -81.14969303191546,
+        47.68103238246803,
+        -165.71661534847863
+      ],
+      "peak": [
+        -87.46592197402293,
+        62.0986334249801,
+        -159.5615738515517
+      ],
+      "texture": "quality-pilot-387/night-new-960/peace-east-963-rgba.png",
+      "sourceTriangle1800": [
+        [
+          314,
+          535
+        ],
+        [
+          450,
+          520
+        ],
+        [
+          438,
+          334
+        ]
+      ],
+      "supportedResampledTexels": 239600
+    },
+    "north": {
+      "southCorner": [
+        -81.14969303191546,
+        47.68103238246803,
+        -165.71661534847863
+      ],
+      "northCorner": [
+        -92.71347505468366,
+        47.68103238246803,
+        -166.64976618413246
+      ],
+      "peak": [
+        -87.46592197402293,
+        62.0986334249801,
+        -159.5615738515517
+      ],
+      "texture": "quality-pilot-387/night-new-960/peace-north-963-rgba.png",
+      "sourceTriangle1800": [
+        [
+          450,
+          520
+        ],
+        [
+          550,
+          533
+        ],
+        [
+          438,
+          334
+        ]
+      ],
+      "supportedResampledTexels": 239600
+    }
+  },
+  "limits": "Three manually identified source corners, affine triangle texture approximation. North modeled rear/edge inferred from prior roof center and span. Actual 2026 radiance not absolute illumination; validate in rendered scene."
+}
