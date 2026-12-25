@@ -1,0 +1,24 @@
+{
+  "independentWholePhotoPairs": 2,
+  "results": [
+    {
+      "case": "south-0",
+      "maskPixels": 3051,
+      "baselineRGBMAE": 0.1575504094362259,
+      "candidateRGBMAE": 0.17613297700881958,
+      "relativeReduction": -0.11794680597206345,
+      "fullFrameBaselineRGBMAE": 0.16759131848812103,
+      "fullFrameCandidateRGBMAE": 0.16841785609722137
+    },
+    {
+      "case": "south-1",
+      "maskPixels": 6591,
+      "baselineRGBMAE": 0.21249455213546753,
+      "candidateRGBMAE": 0.18968626856803894,
+      "relativeReduction": 0.10733585091107685,
+      "fullFrameBaselineRGBMAE": 0.11903484910726547,
+      "fullFrameCandidateRGBMAE": 0.11924754828214645
+    }
+  ],
+  "limits": "Fixed far-building pixels from reserved photos; actual Cycles renders. Not an all-static or all-angles realism score."
+}
