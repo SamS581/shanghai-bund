@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "case": "hsbc-0",
+      "region": "fixedFlankROI",
+      "pixels": 20306,
+      "baselineRGBMAE": 0.10988123714923859,
+      "candidateRGBMAE": 0.08914587646722794,
+      "relativeReduction": 0.18870701877744867
+    },
+    {
+      "case": "hsbc-0",
+      "region": "actualArchitectureFlanks",
+      "pixels": 15620,
+      "baselineRGBMAE": 0.10074959695339203,
+      "candidateRGBMAE": 0.07537463307380676,
+      "relativeReduction": 0.25186169123161883
+    },
+    {
+      "case": "hsbc-0",
+      "region": "wholeArchitectureMask",
+      "pixels": 49488,
+      "baselineRGBMAE": 0.12005346268415451,
+      "candidateRGBMAE": 0.11144889146089554,
+      "relativeReduction": 0.07167282834562227
+    },
+    {
+      "case": "hsbc-1",
+      "region": "fixedFlankROI",
+      "pixels": 10034,
+      "baselineRGBMAE": 0.11655222624540329,
+      "candidateRGBMAE": 0.11527591198682785,
+      "relativeReduction": 0.010950578120130672
+    },
+    {
+      "case": "hsbc-1",
+      "region": "actualArchitectureFlanks",
+      "pixels": 8930,
+      "baselineRGBMAE": 0.1061667799949646,
+      "candidateRGBMAE": 0.10468203574419022,
+      "relativeReduction": 0.013985017261000099
+    },
+    {
+      "case": "hsbc-1",
+      "region": "wholeArchitectureMask",
+      "pixels": 38799,
+      "baselineRGBMAE": 0.1440611481666565,
+      "candidateRGBMAE": 0.14291167259216309,
+      "relativeReduction": 0.007979081029977908
+    }
+  ],
+  "limits": "Actual same-camera wholly withheld photos; fixed reference flank regions and predeclared architecture mask. New masonry geometry inferred from measured plane; no whole scene lifelike claim."
+}

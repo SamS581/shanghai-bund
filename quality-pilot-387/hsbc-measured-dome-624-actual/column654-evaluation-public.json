@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "case": "hsbc-0",
+      "region": "fixedPorticoROI",
+      "pixels": 11193,
+      "baselineRGBMAE": 0.13120315968990326,
+      "candidateRGBMAE": 0.1297670304775238,
+      "relativeReduction": 0.010945843192905813
+    },
+    {
+      "case": "hsbc-0",
+      "region": "actualArchitectureInROI",
+      "pixels": 10835,
+      "baselineRGBMAE": 0.12888020277023315,
+      "candidateRGBMAE": 0.12739700078964233,
+      "relativeReduction": 0.011508377149553883
+    },
+    {
+      "case": "hsbc-0",
+      "region": "wholeArchitectureMask",
+      "pixels": 49488,
+      "baselineRGBMAE": 0.1204032450914383,
+      "candidateRGBMAE": 0.12005346268415451,
+      "relativeReduction": 0.0029050911959901393
+    },
+    {
+      "case": "hsbc-1",
+      "region": "fixedPorticoROI",
+      "pixels": 10028,
+      "baselineRGBMAE": 0.16127274930477142,
+      "candidateRGBMAE": 0.16106079518795013,
+      "relativeReduction": 0.0013142587184443721
+    },
+    {
+      "case": "hsbc-1",
+      "region": "actualArchitectureInROI",
+      "pixels": 7884,
+      "baselineRGBMAE": 0.1267300844192505,
+      "candidateRGBMAE": 0.12648800015449524,
+      "relativeReduction": 0.0019102351731604683
+    },
+    {
+      "case": "hsbc-1",
+      "region": "wholeArchitectureMask",
+      "pixels": 38799,
+      "baselineRGBMAE": 0.14416445791721344,
+      "candidateRGBMAE": 0.1440611481666565,
+      "relativeReduction": 0.0007166104048771382
+    }
+  ],
+  "limits": "Actual same-camera RGB comparison. Fixed portico region predetermined from reference; independent source architecture mask, illumination differences remain."
+}

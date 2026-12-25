@@ -153,3 +153,36 @@ def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
    for key,val in [('650 column dusk observed tone',.60 if mode=='dusk' else 0.),('650 column night stone wash',.20 if mode=='night' else 0.)]:
     q=ma.node_tree.nodes.get(key)
     if q:q.outputs[0].default_value=val
+
+# 654: source color on actual physical shafts, not projected onto old facade.
+prior_mode_654=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_654(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if not ma.use_nodes or not ma.name.startswith('654 '):continue
+  q=ma.node_tree.nodes.get('650 column dusk observed tone')
+  if q:q.outputs[0].default_value=.35 if mode=='dusk' else 0.
+  q=ma.node_tree.nodes.get('650 column night stone wash')
+  if q:q.outputs[0].default_value=.20 if mode=='night' else 0.
+  q=ma.node_tree.nodes.get('654 observed shaft texture dusk')
+  if q:q.outputs[0].default_value=.60 if mode=='dusk' else 0.
+
+# 657: measured flank facade with native observed dusk radiance.
+prior_mode_657=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_657(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes and ma.name.startswith('657 '):
+   q=ma.node_tree.nodes.get('657 native facade dusk')
+   if q:q.outputs[0].default_value=.95 if mode=='dusk' else 0.
+   q=ma.node_tree.nodes.get('603 observed day architecture toggle')
+   if q:q.outputs[0].default_value=float(mode=='day')
+
+# 660: actual oblique 2025 night tower face UV, bounded inferred illumination.
+prior_mode_660=apply_optional_mode
+def apply_optional_mode(mode,enable_near=True,enable_day_ground=True):
+ prior_mode_660(mode,enable_near,enable_day_ground)
+ for ma in bpy.data.materials:
+  if ma.use_nodes:
+   q=ma.node_tree.nodes.get('660 night only')
+   if q:q.outputs[0].default_value=float(mode=='night')
