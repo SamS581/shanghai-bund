@@ -1,0 +1,57 @@
+{
+  "actualSameCameraBeforeAfter": true,
+  "regions": {
+    "far_city_fixed": {
+      "rectPx": [
+        220,
+        145,
+        570,
+        205
+      ],
+      "before": {
+        "meanLuminanceLinear": 0.0620443235734102,
+        "localStructureContrastRMS": 0.011548184838787112
+      },
+      "after": {
+        "meanLuminanceLinear": 0.2917683809098157,
+        "localStructureContrastRMS": 0.006963276151416668
+      },
+      "contrastRatio": 0.6029758138291117
+    },
+    "middle_city_fixed": {
+      "rectPx": [
+        220,
+        215,
+        570,
+        270
+      ],
+      "before": {
+        "meanLuminanceLinear": 0.08815660277042633,
+        "localStructureContrastRMS": 0.019162189776701442
+      },
+      "after": {
+        "meanLuminanceLinear": 0.21678373249419014,
+        "localStructureContrastRMS": 0.014554020271704554
+      },
+      "contrastRatio": 0.7595175938295016
+    },
+    "near_roof_and_facade_fixed": {
+      "rectPx": [
+        210,
+        325,
+        550,
+        420
+      ],
+      "before": {
+        "meanLuminanceLinear": 0.047999251184165745,
+        "localStructureContrastRMS": 0.01652508045271367
+      },
+      "after": {
+        "meanLuminanceLinear": 0.12371686874392589,
+        "localStructureContrastRMS": 0.013922410592427704
+      },
+      "contrastRatio": 0.8425018342431992
+    }
+  },
+  "limits": "Fixed same-camera rendered region statistics only, not comparison to independent photo. Far haze visually improves horizon; close material and geometry still incomplete."
+}
