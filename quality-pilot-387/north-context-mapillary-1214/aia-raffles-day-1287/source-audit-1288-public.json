@@ -1,0 +1,98 @@
+{
+  "originalPhotos": 9,
+  "totalBytes": 11736939,
+  "sources": [
+    {
+      "id": "1159067326965807",
+      "role": "train-candidate",
+      "captureTimeMs": 1798087749173,
+      "sha256": "e201c1bd33857cd1e7278101510a252f2929ca6a3095242822782db6333f8a40",
+      "width": 4032,
+      "height": 3024,
+      "creator": "badaku",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1159067326965807"
+    },
+    {
+      "id": "1179505654901721",
+      "role": "holdout",
+      "captureTimeMs": 1798087748163,
+      "sha256": "1c80ab3f44f52b4dc458064b4967795acc49c0c3693d1350adb33b3c34d55d96",
+      "width": 4032,
+      "height": 3024,
+      "creator": "badaku",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1179505654901721"
+    },
+    {
+      "id": "1206844298587494",
+      "role": "train-candidate",
+      "captureTimeMs": 1798087753025,
+      "sha256": "1ab819df5da4f0aa15eb1982c7075eafdbeaf55d5561fec129262038bb0a55a6",
+      "width": 4032,
+      "height": 3024,
+      "creator": "badaku",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1206844298587494"
+    },
+    {
+      "id": "1801031701123420",
+      "role": "train-candidate",
+      "captureTimeMs": 1795324075959,
+      "sha256": "4fe6eef86d4f3748f703fd763c33effdc3feaba1b5638587ad45a6cd632e2175",
+      "width": 4032,
+      "height": 3024,
+      "creator": "deleted_user",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1801031701123420"
+    },
+    {
+      "id": "1850790609282162",
+      "role": "train-candidate",
+      "captureTimeMs": 1795324069963,
+      "sha256": "e7068fa02d00330da619acc5bdb9cc4aa15da43b4ab2844d9bc94b8454c9f86b",
+      "width": 4032,
+      "height": 3024,
+      "creator": "deleted_user",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1850790609282162"
+    },
+    {
+      "id": "1384900323530139",
+      "role": "train-candidate",
+      "captureTimeMs": 1795240952518,
+      "sha256": "0261ca43abc3367dd5c028f59f428e3fb2eeb843030b632a3fe2828b2e59e5ee",
+      "width": 4032,
+      "height": 3024,
+      "creator": "deleted_user",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1384900323530139"
+    },
+    {
+      "id": "970505165828839",
+      "role": "holdout",
+      "captureTimeMs": 1795240949519,
+      "sha256": "ebc219d545126f6891b246b56a72d59924c74a18e2091312db5d3d5c25c9eefc",
+      "width": 4032,
+      "height": 3024,
+      "creator": "deleted_user",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=970505165828839"
+    },
+    {
+      "id": "1723556189437664",
+      "role": "train-candidate",
+      "captureTimeMs": 1795240942531,
+      "sha256": "de917890c6f8dbc5bb952bec73f7026fd0b5f362afdecde694bdd22676caeecc",
+      "width": 4032,
+      "height": 3024,
+      "creator": "deleted_user",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1723556189437664"
+    },
+    {
+      "id": "1857562262337209",
+      "role": "train-candidate",
+      "captureTimeMs": 1795240940549,
+      "sha256": "19100b35aae6ec214109f4fb685e036a1f1caa5dca5bffffa9a0b14a0cb28da0",
+      "width": 4032,
+      "height": 3024,
+      "creator": "deleted_user",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1857562262337209"
+    }
+  ],
+  "sourceLicense": "Mapillary imagery CC BY-SA 4.0",
+  "visualAudit": "Recent Dec24 photos rainy and nearby upper towers partly occluded. Nov21 three rear/side approach photographs show clearly identifiable Raffles lower/middle facades and AIA roof; raw provider pose projected geometry agrees visually. Source-facing only; calibrate fixed world faces and prevent occlusion/sky sampling. Two whole photo reserves excluded from material fitting. No daytime appearance yet selected."
+}
