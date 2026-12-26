@@ -1,0 +1,186 @@
+{
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai,_30_June_2024_(166).jpg",
+  "creator": "\u30e1\u30a4\u30c9\u7406\u4e16",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceSHA256": "3068d5309952a3f1c8f88ca4afafbf378ebe8481d042962521c967a6547593ca",
+  "maps": [
+    {
+      "name": "red-ceramic-brick",
+      "sourceQuadPreview1200": [
+        [
+          1005,
+          34
+        ],
+        [
+          1114,
+          45
+        ],
+        [
+          1114,
+          78
+        ],
+        [
+          1005,
+          65
+        ]
+      ],
+      "sourceMedianEncodedSRGB": [
+        0.50482177734375,
+        0.3832678198814392,
+        0.354092001914978
+      ],
+      "sourceMedianSceneLinearApproxFromJPEG": [
+        0.21853132545948029,
+        0.12144206464290619,
+        0.10293532907962799
+      ],
+      "basecolor": "red-ceramic-brick-basecolor-private.png",
+      "height": "red-ceramic-brick-height-private.png",
+      "roughness": "red-ceramic-brick-roughness-private.png",
+      "textureRepeatM": [
+        0.68,
+        0.22
+      ],
+      "physicalBumpStrengthM": 0.0012,
+      "materialIdsPriorCP763": [
+        1,
+        10
+      ],
+      "roughnessBaseInferred": 0.82,
+      "limits": "Source-derived texture variation with broad illumination normalization and reflected seamless tiling; color approximate, height/roughness inferred, no measured relief."
+    },
+    {
+      "name": "pale-masonry",
+      "sourceQuadPreview1200": [
+        [
+          1066,
+          89
+        ],
+        [
+          1176,
+          101
+        ],
+        [
+          1176,
+          134
+        ],
+        [
+          1066,
+          121
+        ]
+      ],
+      "sourceMedianEncodedSRGB": [
+        0.878892183303833,
+        0.8703945875167847,
+        0.8357417583465576
+      ],
+      "sourceMedianSceneLinearApproxFromJPEG": [
+        0.7462878227233887,
+        0.7300941944122314,
+        0.6661906242370605
+      ],
+      "basecolor": "pale-masonry-basecolor-private.png",
+      "height": "pale-masonry-height-private.png",
+      "roughness": "pale-masonry-roughness-private.png",
+      "textureRepeatM": [
+        0.68,
+        0.22
+      ],
+      "physicalBumpStrengthM": 0.00085,
+      "materialIdsPriorCP763": [
+        0
+      ],
+      "roughnessBaseInferred": 0.8,
+      "limits": "Source-derived texture variation with broad illumination normalization and reflected seamless tiling; color approximate, height/roughness inferred, no measured relief."
+    },
+    {
+      "name": "pale-moulded-stone",
+      "sourceQuadPreview1200": [
+        [
+          1054,
+          518
+        ],
+        [
+          1168,
+          516
+        ],
+        [
+          1168,
+          548
+        ],
+        [
+          1054,
+          550
+        ]
+      ],
+      "sourceMedianEncodedSRGB": [
+        0.8279961347579956,
+        0.811351478099823,
+        0.7657871842384338
+      ],
+      "sourceMedianSceneLinearApproxFromJPEG": [
+        0.6523720026016235,
+        0.6232467293739319,
+        0.5474538207054138
+      ],
+      "basecolor": "pale-moulded-stone-basecolor-private.png",
+      "height": "pale-moulded-stone-height-private.png",
+      "roughness": "pale-moulded-stone-roughness-private.png",
+      "textureRepeatM": [
+        0.68,
+        0.24
+      ],
+      "physicalBumpStrengthM": 0.0008,
+      "materialIdsPriorCP763": [
+        2,
+        7
+      ],
+      "roughnessBaseInferred": 0.75,
+      "limits": "Source-derived texture variation with broad illumination normalization and reflected seamless tiling; color approximate, height/roughness inferred, no measured relief."
+    },
+    {
+      "name": "dark-door-metal",
+      "sourceQuadPreview1200": [
+        [
+          479,
+          241
+        ],
+        [
+          504,
+          242
+        ],
+        [
+          504,
+          292
+        ],
+        [
+          479,
+          291
+        ]
+      ],
+      "sourceMedianEncodedSRGB": [
+        0.21375034749507904,
+        0.2441834658384323,
+        0.250980406999588
+      ],
+      "sourceMedianSceneLinearApproxFromJPEG": [
+        0.0375518836081028,
+        0.048578523099422455,
+        0.05126946419477463
+      ],
+      "basecolor": "dark-door-metal-basecolor-private.png",
+      "height": "dark-door-metal-height-private.png",
+      "roughness": "dark-door-metal-roughness-private.png",
+      "textureRepeatM": [
+        0.18,
+        0.32
+      ],
+      "physicalBumpStrengthM": 0.00025,
+      "materialIdsPriorCP763": [],
+      "roughnessBaseInferred": 0.59,
+      "limits": "Source-derived texture variation with broad illumination normalization and reflected seamless tiling; color approximate, height/roughness inferred, no measured relief."
+    }
+  ],
+  "limits": "Use world-coordinate planar/local material UV with physical repeat, not photo projection. No source-derived pixels in public GitHub. Existing brick-band geometry retained, source door metal not automatically applied to nonmatching panels."
+}

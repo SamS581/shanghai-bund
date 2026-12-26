@@ -1,0 +1,131 @@
+{
+  "independentWholePhotoCount": 4,
+  "nManualVisibleCenters": 14,
+  "medianPxOldNewFreePanelNewNominalWall": [
+    14.328293424931871,
+    6.055783927053212,
+    4.8607973889874305
+  ],
+  "meanPxOldNewFreePanelNewNominalWall": [
+    14.764768968988607,
+    6.208356019917007,
+    6.934878941640383
+  ],
+  "rows": [
+    {
+      "reserveIndex": 0,
+      "visibleCenters": 3,
+      "errorsPxOldNewFreePanelNewNominalWall": {
+        "northTop": [
+          21.60122036014253,
+          14.435275354123283,
+          15.973492848925904
+        ],
+        "northBottom": [
+          21.586006752993292,
+          15.201215643167897,
+          17.5151626679909
+        ],
+        "southTop": [
+          12.523375749432821,
+          12.491234731377807,
+          15.156529495056652
+        ]
+      },
+      "medianPxOldNewFreePanelNewNominalWall": [
+        21.586006752993292,
+        14.435275354123283,
+        15.973492848925904
+      ]
+    },
+    {
+      "reserveIndex": 1,
+      "visibleCenters": 3,
+      "errorsPxOldNewFreePanelNewNominalWall": {
+        "northTop": [
+          28.746545627594074,
+          6.01105149398236,
+          6.80072925984673
+        ],
+        "southTop": [
+          25.84489704814728,
+          7.781236724885837,
+          10.164721233714845
+        ],
+        "southBottom": [
+          27.674363407628178,
+          0.9009790353166666,
+          4.997906242997462
+        ]
+      },
+      "medianPxOldNewFreePanelNewNominalWall": [
+        27.674363407628178,
+        6.01105149398236,
+        6.80072925984673
+      ]
+    },
+    {
+      "reserveIndex": 2,
+      "visibleCenters": 4,
+      "errorsPxOldNewFreePanelNewNominalWall": {
+        "northTop": [
+          13.334272933425453,
+          0.9060264744784642,
+          1.827694965426161
+        ],
+        "northBottom": [
+          14.426144626451425,
+          1.922966255038075,
+          2.46715176737688
+        ],
+        "southTop": [
+          14.33672912844496,
+          0.5765765969984045,
+          6.05633812693921
+        ],
+        "southBottom": [
+          14.319857721418781,
+          1.6914243332908174,
+          4.7236885349773985
+        ]
+      },
+      "medianPxOldNewFreePanelNewNominalWall": [
+        14.328293424931871,
+        1.2987254038846408,
+        3.595420151177139
+      ]
+    },
+    {
+      "reserveIndex": 3,
+      "visibleCenters": 4,
+      "errorsPxOldNewFreePanelNewNominalWall": {
+        "northTop": [
+          2.2825869298103325,
+          6.100516360124064,
+          3.6249024481707726
+        ],
+        "northBottom": [
+          2.6416304129142016,
+          6.465242132078337,
+          3.8217100379746713
+        ],
+        "southTop": [
+          4.134916619816149,
+          5.331023547645182,
+          0.25746493312574104
+        ],
+        "southBottom": [
+          3.254218247621022,
+          7.10221559633091,
+          3.700812620442037
+        ]
+      },
+      "medianPxOldNewFreePanelNewNominalWall": [
+        2.947924330267612,
+        6.2828792461012,
+        3.6628575343064047
+      ]
+    }
+  ],
+  "limits": "Raw CP1505 reserve poses, earlier shaft residuals vary by view. Training-only 2026 actual panel centers versus unchanged old model and alternative retaining nominal wall T. Source manual visible centers only; no whole-image appearance evidence. Do not modify forecourt, access, shaft, wall outline or unseen faces based solely on these points."
+}

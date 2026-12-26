@@ -1,0 +1,41 @@
+{
+  "name": "Landward west annex side source-supported selective appearance atlas",
+  "atlas": "landward-163-165-corroborated-day-atlas-private.png",
+  "dimensionsWH": [
+    1536,
+    1031
+  ],
+  "axisXZ": [
+    152.8409564739268,
+    495.9301533384496
+  ],
+  "longitudinalXZ": [
+    0.5908963454757143,
+    0.8067474876957752
+  ],
+  "transverseXZ": [
+    0.8067474876957752,
+    -0.5908963454757143
+  ],
+  "wallT": -3.1,
+  "streetGradeY": -5.5602907484100275,
+  "SHBounds": [
+    2.05,
+    15.064493498488076,
+    0,
+    8.735875619637673
+  ],
+  "uvFormula": "u=(dot(worldXZ-axis,longitudinal)-s0)/(s1-s0); v=(worldY-streetGradeY-h0)/(h1-h0); PNG rows top h1; Blender UV v up. Apply only existing planar west face t~-3.1 and red/cream material IDs1/10/0, not roof/side/door/drum. Alpha0 physical material fallback.",
+  "sourcePhotoIds": [
+    163,
+    165
+  ],
+  "sourceAgreementThresholdEncodedRGBEuclidean": 0.12,
+  "candidateWallPlanAreaM2": 113.69299645537498,
+  "projectedMaskOverlapM2": 16.441021468123047,
+  "qualifiedHardAreaM2": 0.2873167307064406,
+  "weightedSupportAreaM2": 0.08588011057263754,
+  "qualifiedTexels": 4002,
+  "rawMeanEncodedRGBDisagreementSupported": 0.06521676480770111,
+  "limits": "Cross-source support between two same-date source photos aligned by approximate window geometry, not exact surveyed planar camera. Existing stripe phase mismatch, occlusions, moldings and surface discontinuities rejected. No exact full-photo independent pose claim. Owner-private texture derivative CC BY-SA4 attribution \u30e1\u30a4\u30c9\u7406\u4e16, 30 June 2024 (163),(165). Test integrated render before promotion; fallback physically shaded surface."
+}

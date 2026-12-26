@@ -1,0 +1,57 @@
+{
+  "old": {
+    "triangleCount": 55973,
+    "finite": true,
+    "invalidFaceIndices": 0,
+    "minTriangleAreaM2": 6.210426363395527e-05,
+    "zeroOrNegligibleAreaFaces": 0,
+    "exactDuplicateTriangleCountIncludingInherited": 0,
+    "eastSolidWallPlaneM2": 98.967529296875,
+    "eastRecessedGlazingPlaneM2": 14.725539207458496,
+    "eastWallFaceNormalSignCounts": {
+      "positiveTowardEast": 0,
+      "negativeTowardWest": 136
+    },
+    "eastGlazingNormalSignCounts": {
+      "positiveTowardEast": 0,
+      "negativeTowardWest": 8
+    }
+  },
+  "new": {
+    "triangleCount": 55993,
+    "finite": true,
+    "invalidFaceIndices": 0,
+    "minTriangleAreaM2": 6.210426363395527e-05,
+    "zeroOrNegligibleAreaFaces": 0,
+    "exactDuplicateTriangleCountIncludingInherited": 0,
+    "eastSolidWallPlaneM2": 98.57728576660156,
+    "eastRecessedGlazingPlaneM2": 15.115665435791016,
+    "eastWallFaceNormalSignCounts": {
+      "positiveTowardEast": 0,
+      "negativeTowardWest": 140
+    },
+    "eastGlazingNormalSignCounts": {
+      "positiveTowardEast": 0,
+      "negativeTowardWest": 8
+    }
+  },
+  "unchangedTrianglePrefixExact": 11656,
+  "unchangedTriangleSuffixExact": 39753,
+  "changedEastBlockTriangleCountOldNew": [
+    4564,
+    4584
+  ],
+  "openingAreaExpectedOldNew": [
+    14.725600000000002,
+    15.115641212197371
+  ],
+  "solidWallMinusExpectedAreaAbsM2OldNew": [
+    0.0001328415000187988,
+    6.947657604428059e-05
+  ],
+  "glazingMinusExpectedAreaAbsM2OldNew": [
+    6.0792541505705344e-05,
+    2.4223593644734365e-05
+  ],
+  "limits": "Original authored mesh has layered surfaces/open cylindrical rings and intentionally overlapping trim; cannot claim manifold or fully watertight. Compare inherited duplicate and normal signs; candidate changes only east facade generator block. Plane coverage audit verifies unchanged nominal wall outline and no holes beyond designed window openings, exact recessed pane coverage. No actual render or collider change."
+}

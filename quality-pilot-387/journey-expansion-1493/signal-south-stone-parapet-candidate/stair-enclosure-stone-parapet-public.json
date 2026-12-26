@@ -1,0 +1,313 @@
+{
+  "status": "unselected straight pale-gray staircase-enclosure parapet, bounded visible three courses; not welded to selected staircase",
+  "sourcePerspective": {
+    "size": [
+      900,
+      900
+    ],
+    "focalPx": 600,
+    "yawRightDeg": 38,
+    "cameraCalibration": "1559 corrected C/R and 1666 orientation delta"
+  },
+  "trainingCameras": [
+    66,
+    67
+  ],
+  "wholePhotoGeometryReserve": 68,
+  "excludedReserve65": "source65 original pano not restored; existing east-facing crop projects candidate beyond right image edge",
+  "excludedReserve70": "corner behind / out of frame, no same-feature point verification",
+  "fittedTopCornersXYZ": [
+    [
+      219.28019746451065,
+      -0.2860236818457835,
+      548.3909715758397
+    ],
+    [
+      217.40744014227786,
+      -0.2730448712749219,
+      549.9258727619999
+    ],
+    [
+      219.6567770035846,
+      -0.2860236818457835,
+      548.8504422541887
+    ],
+    [
+      217.78401968135182,
+      -0.2730448712749219,
+      550.385343440349
+    ]
+  ],
+  "lengthM": 2.4213925000405516,
+  "copingWidthM": 0.5940752927968549,
+  "visibleCourseHeightM": 0.2994983799426765,
+  "boundedBodyHeightM": 0.8984951398280294,
+  "topYRange": [
+    -0.2860236818457835,
+    -0.2730448712749219
+  ],
+  "planFootprintXZ": [
+    [
+      219.28019746451065,
+      548.3909715758397
+    ],
+    [
+      217.40744014227786,
+      549.9258727619999
+    ],
+    [
+      217.78401968135182,
+      550.385343440349
+    ],
+    [
+      219.6567770035846,
+      548.8504422541887
+    ]
+  ],
+  "projectedLineSignedErrorsPx": {
+    "66": {
+      "line0": [
+        2.3637073716243884,
+        2.0097078072677053,
+        1.977565198595161,
+        1.9454225899226174,
+        1.5914230255659336
+      ],
+      "line1": [
+        1.247610281829987,
+        1.5688431384135952,
+        1.054192056797058,
+        0.5395409751805197,
+        0.860773831764128
+      ],
+      "line2": [
+        0.08239010303831204,
+        0.08081910905512527,
+        1.0734920280530738,
+        0.0761061271055645,
+        0.07453513312237905
+      ],
+      "line3": [
+        -2.1243888198252314,
+        -2.448836936296192,
+        -2.935509111002633,
+        -3.422181285709074,
+        -3.7466294021800337
+      ]
+    },
+    "67": {
+      "line0": [
+        4.532513432133058,
+        4.273581094872932,
+        3.928337978526094,
+        3.496784083092549,
+        3.0652301876590027,
+        3.610796833938544,
+        3.265553717591711
+      ],
+      "line1": [
+        2.3181737196178203,
+        2.483950030278845,
+        1.4130766830689072,
+        2.0123476411934433,
+        1.6426872782494981,
+        1.273026915305553,
+        0.20215356809561721
+      ],
+      "line2": [
+        -1.0108373526917431,
+        -0.4324600664298308,
+        -0.30103430054463565,
+        -0.6165600550361551,
+        -0.9320858095276779,
+        -2.2072274877152283,
+        -2.0758017218300315
+      ],
+      "line3": [
+        -5.4120287366872475,
+        -4.434466265764429,
+        -5.978793832980166,
+        -7.19726724322163
+      ]
+    },
+    "68": {
+      "line0": [
+        -6.355457765047951,
+        -7.142036830397479,
+        -8.48583037460478,
+        -9.501774026446059,
+        -11.40278204951113,
+        -13.43466935319369
+      ],
+      "line1": [
+        -11.44555230209465,
+        -12.389438286888693,
+        -12.508134915022525,
+        -16.075959754964487,
+        -17.079194053825447,
+        -18.96696602341353,
+        -20.7953896789347
+      ],
+      "line2": [
+        -16.656739318344936,
+        -13.643063009725395,
+        -18.407163941541913,
+        -20.245570101636353,
+        -22.083976261730797,
+        -23.466719652908886,
+        -26.584132582854917
+      ],
+      "line3": [
+        -3.7360245148502353,
+        -1.042895185179203,
+        -17.23096003544072,
+        -30.14784663436648,
+        -32.77970317591767
+      ]
+    }
+  },
+  "cornerErrorsPx": {
+    "66": [
+      6.330450280515182,
+      16.716884909601074,
+      0.9980300354733148,
+      3.0349131396899804
+    ],
+    "67": [
+      9.396074166798861,
+      1.6174168328575085,
+      1.4886422555900316,
+      5.158481482523022
+    ],
+    "68": [
+      29.503978217169784,
+      31.03832706508214,
+      4.0349307857925725,
+      8.509057922187402
+    ]
+  },
+  "trainingTopAndSeam1_2MedianPx": 1.5801330819897643,
+  "reserve68TopAndSeam1_2MedianPx": 14.859511382344941,
+  "reserve68ThirdSeamMedianPx": 17.23096003544072,
+  "rejectedContinuation": {
+    "angledReturn": "anchored same bend matched 66/67 but reserve68 29\u201339px, not built",
+    "longUpperParapet": "near/top/back/base fit training67\u201369 median1.23px but whole reserve70 median22.26px, max24.55px; map-parallel fit worsened, no accepted line mesh. See independent rejection evidence."
+  },
+  "materials": [
+    {
+      "name": "dark stone joint recess",
+      "rgb": [
+        0.24,
+        0.235,
+        0.22
+      ],
+      "roughness": 0.92
+    },
+    {
+      "name": "pale gray warm granite front panel A",
+      "rgb": [
+        0.44,
+        0.435,
+        0.4
+      ],
+      "roughness": 0.86
+    },
+    {
+      "name": "pale gray warm granite front panel B",
+      "rgb": [
+        0.47,
+        0.46,
+        0.425
+      ],
+      "roughness": 0.86
+    },
+    {
+      "name": "gray pale stone coping",
+      "rgb": [
+        0.54,
+        0.53,
+        0.5
+      ],
+      "roughness": 0.8
+    },
+    {
+      "name": "inferred gray core/occluded rear",
+      "rgb": [
+        0.36,
+        0.36,
+        0.34
+      ],
+      "roughness": 0.91
+    }
+  ],
+  "mesh": {
+    "vertices": 72,
+    "triangles": 108,
+    "closedComponents": 9,
+    "parts": [
+      {
+        "name": "straight bounded stone body, three revealed courses only",
+        "volumeM3": 1.2043534334539778,
+        "triangles": 12
+      },
+      {
+        "name": "visible front granite course 1 panel 1",
+        "volumeM3": 0.00565564209541984,
+        "triangles": 12
+      },
+      {
+        "name": "visible front granite course 1 panel 2",
+        "volumeM3": 0.005655642095419848,
+        "triangles": 12
+      },
+      {
+        "name": "visible front granite course 2 panel 1",
+        "volumeM3": 0.004084822669394869,
+        "triangles": 12
+      },
+      {
+        "name": "visible front granite course 2 panel 2",
+        "volumeM3": 0.006482205753802435,
+        "triangles": 12
+      },
+      {
+        "name": "visible front granite course 2 panel 3",
+        "volumeM3": 0.0026197552289235694,
+        "triangles": 12
+      },
+      {
+        "name": "visible front granite course 3 panel 1",
+        "volumeM3": 0.0066153937029360226,
+        "triangles": 12
+      },
+      {
+        "name": "visible front granite course 3 panel 2",
+        "volumeM3": 0.006615393702936016,
+        "triangles": 12
+      },
+      {
+        "name": "pale gray continuous coping",
+        "volumeM3": 0.06767401751724762,
+        "triangles": 12
+      }
+    ],
+    "minDoubleAreaM2": 0.00469281105324626,
+    "boundsXYZ": [
+      [
+        217.39793395996094,
+        -1.184518814086914,
+        548.37939453125
+      ],
+      [
+        219.6643829345703,
+        -0.2730448842048645,
+        550.3946533203125
+      ]
+    ]
+  },
+  "limitations": [
+    "Three visible horizontal stone courses and front coping line source supported; individual vertical panel spacing and exact base shape are estimates. Actual lower enclosure wall and hidden stair structure omitted.",
+    "This straight portion is separated from measured 1703 stair rail and longer southern parapet. No unsupported turn or bridge across gap. Actual scene support needs to be checked before promoting, no access claims.",
+    "No source pixels copied, physical gray masonry colors independently authored from appearance."
+  ]
+}

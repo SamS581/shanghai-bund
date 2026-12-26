@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "lamp": "A",
+      "camera": 51,
+      "view": "lower-east",
+      "reserve": false,
+      "predictedShadeWidthPx": 50.79878336746424,
+      "manualVisibleShadeWidthPx": 54.0,
+      "absWidthDifferencePx": 3.201216632535761
+    },
+    {
+      "lamp": "A",
+      "camera": 52,
+      "view": "north",
+      "reserve": true,
+      "predictedShadeWidthPx": 37.28910172300476,
+      "manualVisibleShadeWidthPx": 37.0,
+      "absWidthDifferencePx": 0.28910172300476233
+    },
+    {
+      "lamp": "A",
+      "camera": 53,
+      "view": "north",
+      "reserve": false,
+      "predictedShadeWidthPx": 30.97542156504562,
+      "manualVisibleShadeWidthPx": 28.0,
+      "absWidthDifferencePx": 2.9754215650456217
+    },
+    {
+      "lamp": "A",
+      "camera": 54,
+      "view": "north",
+      "reserve": false,
+      "predictedShadeWidthPx": 23.999650020346905,
+      "manualVisibleShadeWidthPx": 24.0,
+      "absWidthDifferencePx": 0.0003499796530945787
+    },
+    {
+      "lamp": "B",
+      "camera": 51,
+      "view": "south",
+      "reserve": false,
+      "predictedShadeWidthPx": 19.51164717088494,
+      "manualVisibleShadeWidthPx": 17.0,
+      "absWidthDifferencePx": 2.5116471708849417
+    },
+    {
+      "lamp": "B",
+      "camera": 52,
+      "view": "south",
+      "reserve": true,
+      "predictedShadeWidthPx": 27.660609625053894,
+      "manualVisibleShadeWidthPx": 24.0,
+      "absWidthDifferencePx": 3.660609625053894
+    },
+    {
+      "lamp": "B",
+      "camera": 53,
+      "view": "south",
+      "reserve": false,
+      "predictedShadeWidthPx": 41.92468066794754,
+      "manualVisibleShadeWidthPx": 41.0,
+      "absWidthDifferencePx": 0.9246806679475412
+    },
+    {
+      "lamp": "B",
+      "camera": 54,
+      "view": "lower-east",
+      "reserve": false,
+      "predictedShadeWidthPx": 47.67049649162408,
+      "manualVisibleShadeWidthPx": 54.0,
+      "absWidthDifferencePx": 6.329503508375922
+    },
+    {
+      "lamp": "B",
+      "camera": 55,
+      "view": "north",
+      "reserve": false,
+      "predictedShadeWidthPx": 41.06562196492973,
+      "manualVisibleShadeWidthPx": 42.0,
+      "absWidthDifferencePx": 0.9343780350702673
+    },
+    {
+      "lamp": "B",
+      "camera": 56,
+      "view": "north",
+      "reserve": true,
+      "predictedShadeWidthPx": 34.33358085869497,
+      "manualVisibleShadeWidthPx": 29.000000000000004,
+      "absWidthDifferencePx": 5.333580858694969
+    }
+  ],
+  "reserveMedianShadeWidthAbsErrorPx": 3.660609625053894,
+  "limits": "Illustrative actual mesh projected into registered source crops; near-field source registration has uncertainty. Widths are matched model silhouette extent, not photometric accuracy."
+}

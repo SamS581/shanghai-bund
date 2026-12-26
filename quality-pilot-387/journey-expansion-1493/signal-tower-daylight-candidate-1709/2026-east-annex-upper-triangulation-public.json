@@ -1,0 +1,89 @@
+{
+  "points": {
+    "northTop": {
+      "xyz": [
+        159.4631224492844,
+        1.5458360690232003,
+        500.53969193321376
+      ],
+      "observedSTH": [
+        7.631747354735128,
+        2.6186562537487874,
+        7.1061268174332275
+      ],
+      "oldSTH": [
+        5.433768309606929,
+        3.099999999999976,
+        7.18
+      ],
+      "trainMedianPx": 2.3628990116345694,
+      "oldTrainMedianPx": 9.649879698312859,
+      "leaveOneCameraMedianPx": 3.290609769192095,
+      "maxLOOPositionChangeM": 0.20377074228956987
+    },
+    "southTop": {
+      "xyz": [
+        162.0528238137913,
+        1.5378615367684902,
+        504.6222542550715
+      ],
+      "observedSTH": [
+        12.455589323415861,
+        2.295520167284458,
+        7.098152285178518
+      ],
+      "oldSTH": [
+        11.160145448941655,
+        3.0999999999999948,
+        7.18
+      ],
+      "trainMedianPx": 2.254989094427419,
+      "oldTrainMedianPx": 10.612590522885093,
+      "leaveOneCameraMedianPx": 3.157040983745282,
+      "maxLOOPositionChangeM": 0.21064596311970726
+    },
+    "northBottom": {
+      "xyz": [
+        159.4330380307073,
+        -1.0676100935242505,
+        500.57861396611355
+      ],
+      "observedSTH": [
+        7.645370834000073,
+        2.5713868376439484,
+        4.492680654885777
+      ],
+      "oldSTH": [
+        5.433768309606929,
+        3.099999999999976,
+        4.68
+      ],
+      "trainMedianPx": 0.8366493689205612,
+      "oldTrainMedianPx": 10.099375233818755,
+      "leaveOneCameraMedianPx": 1.0521389705796336,
+      "maxLOOPositionChangeM": 0.16022149799811614
+    },
+    "southBottom": {
+      "xyz": [
+        162.2510436806379,
+        -1.0955538273912544,
+        504.7516761958773
+      ],
+      "observedSTH": [
+        12.677127543933999,
+        2.3789585950278345,
+        4.464736921018773
+      ],
+      "oldSTH": [
+        11.160145448941655,
+        3.0999999999999948,
+        4.68
+      ],
+      "trainMedianPx": 0.881531110545168,
+      "oldTrainMedianPx": 10.245595149982783,
+      "leaveOneCameraMedianPx": 2.005993714792789,
+      "maxLOOPositionChangeM": 0.8096253266443693
+    }
+  },
+  "limits": "Same fixed CP1559 corrected training cameras and manual approximate center picks. Some northern narrower views ambiguous; independent reserves not used. Do not claim physically corrected annex until cross-source geometry consistency and reserve check."
+}
