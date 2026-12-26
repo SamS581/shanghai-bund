@@ -1,0 +1,744 @@
+{
+  "status": "unselected source-observed glass pavilion exact map plan; current tenant identity inferred from map, not a current store survey",
+  "osmBuildingWay": "160074079",
+  "osmCafeNode": "4760955330",
+  "cafeNodeInsideMappedFootprint": true,
+  "ambiguousOlderNeighborCafeNode": "842083629",
+  "ambiguousOlderNodeOutsideFootprint": true,
+  "exactFootprintXZ": [
+    [
+      678.0868842394067,
+      306.31617679976125
+    ],
+    [
+      700.3597530399837,
+      329.61643650994307
+    ],
+    [
+      688.8140308796465,
+      340.6487142799328
+    ],
+    [
+      666.5411620790694,
+      317.34845456975097
+    ]
+  ],
+  "footprintAreaM2": 514.7388002199732,
+  "mappedDimensionsM": [
+    32.23325591946368,
+    15.969184481303753
+  ],
+  "overtureBuildingID": "86cc4c77-0874-4ae7-a9b4-ef22753094eb",
+  "existingCNBHHeightM": 21.19476318359375,
+  "candidateEaveHeightM": 3.35,
+  "candidateRidgeHeightM": 4.4,
+  "candidateBaseY": -3.43,
+  "mesh": {
+    "verts": 2018,
+    "triangles": 3028,
+    "closedPositiveComponents": 252,
+    "minTriangleDoubleAreaM2": 0.0007212844211608171,
+    "materialTriangles": {
+      "dark charcoal pavilion frame": 1440,
+      "cool gray reflective tall glass": 588,
+      "warmer glass variation": 84,
+      "light gray translucent roof glazing approximation": 6,
+      "dark roof grid mullions": 828,
+      "gray stone floor plinth": 12,
+      "warm ochre interior backdrop behind exterior glass": 12,
+      "warm dark fascia": 58
+    },
+    "boundsXYZ": [
+      [
+        666.2122192382812,
+        -3.430000066757202,
+        305.9872741699219
+      ],
+      [
+        700.688720703125,
+        1.0127487182617188,
+        340.9776306152344
+      ]
+    ]
+  },
+  "materials": [
+    {
+      "name": "dark charcoal pavilion frame",
+      "rgb": [
+        0.068,
+        0.087,
+        0.084
+      ],
+      "roughness": 0.48,
+      "metallic": 0.32
+    },
+    {
+      "name": "cool gray reflective tall glass",
+      "rgb": [
+        0.12,
+        0.18,
+        0.17
+      ],
+      "roughness": 0.17,
+      "metallic": 0.38
+    },
+    {
+      "name": "warmer glass variation",
+      "rgb": [
+        0.2,
+        0.22,
+        0.18
+      ],
+      "roughness": 0.24,
+      "metallic": 0.28
+    },
+    {
+      "name": "light gray translucent roof glazing approximation",
+      "rgb": [
+        0.42,
+        0.47,
+        0.46
+      ],
+      "roughness": 0.32,
+      "metallic": 0.19
+    },
+    {
+      "name": "dark roof grid mullions",
+      "rgb": [
+        0.21,
+        0.24,
+        0.23
+      ],
+      "roughness": 0.43,
+      "metallic": 0.32
+    },
+    {
+      "name": "gray stone floor plinth",
+      "rgb": [
+        0.42,
+        0.42,
+        0.39
+      ],
+      "roughness": 0.82
+    },
+    {
+      "name": "warm ochre interior backdrop behind exterior glass",
+      "rgb": [
+        0.38,
+        0.23,
+        0.1
+      ],
+      "roughness": 0.65
+    },
+    {
+      "name": "warm dark fascia",
+      "rgb": [
+        0.085,
+        0.105,
+        0.095
+      ],
+      "roughness": 0.4,
+      "metallic": 0.2
+    },
+    {
+      "name": "green hedge leaves",
+      "rgb": [
+        0.18,
+        0.3,
+        0.055
+      ],
+      "roughness": 0.9
+    },
+    {
+      "name": "deep green hedge leaves",
+      "rgb": [
+        0.085,
+        0.17,
+        0.035
+      ],
+      "roughness": 0.94
+    },
+    {
+      "name": "red-brown mixed clipped hedge leaves",
+      "rgb": [
+        0.21,
+        0.073,
+        0.042
+      ],
+      "roughness": 0.91
+    },
+    {
+      "name": "earth hedge inner shadow",
+      "rgb": [
+        0.08,
+        0.1,
+        0.032
+      ],
+      "roughness": 0.96
+    }
+  ],
+  "actual1620CameraPotentialScreenBounds": [
+    249.55992101259523,
+    155.1761978505308,
+    345.468809099964,
+    177.00115776467234
+  ],
+  "optionalHedges": {
+    "sourceStyle": "operator/customer dated photos show low clipped green and reddish hedge outside cafe on grass",
+    "sourceSatelliteDateUTC": "2026-11-30T02:49:08.792000Z",
+    "sourceSatelliteLicense": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+    "attribution": "Contains modified Copernicus Sentinel data 2026. Sentinel-2 L2A COG via Element 84 Earth Search; source item ID above.",
+    "sourceVegetationPixelCount": 8,
+    "hedgeComponentCentersXZ": [
+      [
+        700.9325052766145,
+        330.8672182156913
+      ],
+      [
+        700.5854652231008,
+        331.19882521389434
+      ],
+      [
+        700.238425169587,
+        331.5304322120973
+      ],
+      [
+        699.8913851160734,
+        331.86203921030034
+      ],
+      [
+        699.5443450625596,
+        332.1936462085033
+      ],
+      [
+        699.197305009046,
+        332.52525320670634
+      ],
+      [
+        698.8502649555322,
+        332.8568602049093
+      ],
+      [
+        698.5032249020185,
+        333.18846720311234
+      ],
+      [
+        698.1561848485048,
+        333.5200742013153
+      ],
+      [
+        697.8091447949911,
+        333.85168119951834
+      ],
+      [
+        697.4621047414774,
+        334.1832881977213
+      ],
+      [
+        697.1150646879637,
+        334.51489519592434
+      ],
+      [
+        696.76802463445,
+        334.8465021941273
+      ],
+      [
+        696.4209845809363,
+        335.17810919233034
+      ],
+      [
+        696.0739445274226,
+        335.5097161905333
+      ],
+      [
+        695.7269044739089,
+        335.84132318873634
+      ],
+      [
+        695.3798644203952,
+        336.1729301869393
+      ],
+      [
+        695.0328243668814,
+        336.50453718514234
+      ],
+      [
+        694.6857843133678,
+        336.8361441833453
+      ],
+      [
+        694.338744259854,
+        337.16775118154834
+      ],
+      [
+        693.9917042063404,
+        337.4993581797513
+      ],
+      [
+        693.6446641528266,
+        337.83096517795434
+      ],
+      [
+        693.2976240993129,
+        338.1625721761573
+      ],
+      [
+        692.9505840457992,
+        338.49417917436034
+      ],
+      [
+        692.6035439922855,
+        338.8257861725633
+      ],
+      [
+        692.2565039387719,
+        339.15739317076634
+      ],
+      [
+        691.9094638852581,
+        339.4890001689693
+      ],
+      [
+        691.5624238317444,
+        339.82060716717234
+      ],
+      [
+        691.2153837782307,
+        340.1522141653753
+      ],
+      [
+        690.868343724717,
+        340.48382116357834
+      ],
+      [
+        690.5213036712033,
+        340.8154281617813
+      ],
+      [
+        690.1742636176896,
+        341.14703515998434
+      ],
+      [
+        687.5633620460598,
+        341.22171294371395
+      ],
+      [
+        687.2316866778938,
+        340.8747382326009
+      ],
+      [
+        686.9000113097278,
+        340.52776352148794
+      ],
+      [
+        686.5683359415618,
+        340.1807888103749
+      ],
+      [
+        686.2366605733959,
+        339.83381409926193
+      ],
+      [
+        685.9049852052298,
+        339.48683938814895
+      ],
+      [
+        685.5733098370638,
+        339.1398646770359
+      ],
+      [
+        685.2416344688978,
+        338.79288996592294
+      ],
+      [
+        684.9099591007318,
+        338.44591525480996
+      ],
+      [
+        684.5782837325659,
+        338.0989405436969
+      ],
+      [
+        684.2466083643998,
+        337.75196583258395
+      ],
+      [
+        683.9149329962338,
+        337.40499112147097
+      ],
+      [
+        683.5832576280678,
+        337.05801641035794
+      ],
+      [
+        683.2515822599019,
+        336.71104169924496
+      ],
+      [
+        682.9199068917359,
+        336.3640669881319
+      ],
+      [
+        682.5882315235698,
+        336.01709227701895
+      ],
+      [
+        682.2565561554038,
+        335.67011756590597
+      ],
+      [
+        681.9248807872378,
+        335.32314285479293
+      ],
+      [
+        681.5932054190719,
+        334.97616814367996
+      ],
+      [
+        681.2615300509058,
+        334.629193432567
+      ],
+      [
+        680.9298546827398,
+        334.28221872145394
+      ],
+      [
+        680.5981793145738,
+        333.93524401034097
+      ],
+      [
+        680.2665039464079,
+        333.58826929922793
+      ],
+      [
+        679.9348285782419,
+        333.24129458811495
+      ],
+      [
+        679.6031532100758,
+        332.894319877002
+      ],
+      [
+        679.2714778419098,
+        332.54734516588894
+      ],
+      [
+        678.9398024737438,
+        332.20037045477596
+      ],
+      [
+        678.6081271055779,
+        331.853395743663
+      ],
+      [
+        678.2764517374119,
+        331.50642103254995
+      ],
+      [
+        677.9447763692458,
+        331.159446321437
+      ],
+      [
+        677.6131010010798,
+        330.81247161032394
+      ],
+      [
+        677.2814256329139,
+        330.46549689921096
+      ],
+      [
+        676.9497502647479,
+        330.118522188098
+      ],
+      [
+        676.6180748965818,
+        329.77154747698495
+      ],
+      [
+        676.2863995284158,
+        329.42457276587197
+      ],
+      [
+        675.9547241602498,
+        329.077598054759
+      ],
+      [
+        675.6230487920839,
+        328.73062334364596
+      ],
+      [
+        675.2913734239179,
+        328.383648632533
+      ],
+      [
+        674.9596980557518,
+        328.03667392141995
+      ],
+      [
+        674.6280226875858,
+        327.68969921030697
+      ],
+      [
+        674.2963473194199,
+        327.342724499194
+      ],
+      [
+        673.9646719512539,
+        326.99574978808096
+      ],
+      [
+        673.3013212149218,
+        326.301800365855
+      ],
+      [
+        672.9696458467558,
+        325.95482565474197
+      ],
+      [
+        672.6379704785899,
+        325.607850943629
+      ],
+      [
+        672.3062951104239,
+        325.260876232516
+      ],
+      [
+        671.9746197422579,
+        324.913901521403
+      ],
+      [
+        671.6429443740918,
+        324.56692681029
+      ],
+      [
+        671.3112690059259,
+        324.21995209917696
+      ],
+      [
+        670.9795936377599,
+        323.872977388064
+      ],
+      [
+        670.6479182695939,
+        323.526002676951
+      ],
+      [
+        670.3162429014278,
+        323.179027965838
+      ],
+      [
+        669.9845675332618,
+        322.832053254725
+      ],
+      [
+        669.6528921650959,
+        322.485078543612
+      ],
+      [
+        669.3212167969299,
+        322.138103832499
+      ],
+      [
+        668.9895414287639,
+        321.791129121386
+      ],
+      [
+        668.6578660605978,
+        321.444154410273
+      ],
+      [
+        668.3261906924319,
+        321.09717969916
+      ],
+      [
+        667.9945153242659,
+        320.750204988047
+      ],
+      [
+        667.6628399560999,
+        320.403230276934
+      ],
+      [
+        667.3311645879339,
+        320.056255565821
+      ],
+      [
+        666.9994892197678,
+        319.709280854708
+      ],
+      [
+        666.6678138516019,
+        319.362306143595
+      ],
+      [
+        666.3361384834359,
+        319.015331432482
+      ],
+      [
+        666.0044631152699,
+        318.668356721369
+      ],
+      [
+        665.9684098424386,
+        316.09767286400273
+      ],
+      [
+        666.3154498959524,
+        315.7660658657997
+      ],
+      [
+        666.6624899494661,
+        315.43445886759673
+      ],
+      [
+        667.0095300029798,
+        315.1028518693937
+      ],
+      [
+        667.3565700564935,
+        314.77124487119073
+      ],
+      [
+        667.7036101100072,
+        314.4396378729877
+      ],
+      [
+        668.0506501635209,
+        314.10803087478473
+      ],
+      [
+        668.3976902170347,
+        313.7764238765817
+      ],
+      [
+        668.7447302705483,
+        313.44481687837873
+      ],
+      [
+        669.091770324062,
+        313.1132098801757
+      ],
+      [
+        669.4388103775757,
+        312.78160288197273
+      ],
+      [
+        669.7858504310894,
+        312.4499958837697
+      ],
+      [
+        670.1328904846032,
+        312.11838888556673
+      ],
+      [
+        670.4799305381168,
+        311.7867818873637
+      ],
+      [
+        670.8269705916306,
+        311.45517488916073
+      ],
+      [
+        671.1740106451442,
+        311.1235678909577
+      ],
+      [
+        671.521050698658,
+        310.79196089275473
+      ],
+      [
+        671.8680907521717,
+        310.4603538945517
+      ],
+      [
+        672.2151308056854,
+        310.12874689634873
+      ],
+      [
+        672.5621708591991,
+        309.7971398981457
+      ],
+      [
+        672.9092109127128,
+        309.46553289994273
+      ],
+      [
+        673.2562509662265,
+        309.1339259017397
+      ],
+      [
+        673.6032910197403,
+        308.80231890353673
+      ],
+      [
+        676.0325713943362,
+        306.4810699161157
+      ],
+      [
+        676.3796114478498,
+        306.14946291791273
+      ],
+      [
+        676.7266515013636,
+        305.8178559197097
+      ]
+    ],
+    "nominalRunLengthM": 59.04,
+    "nominalHeightM": 0.75,
+    "minimumRouteClearanceM": 13.053631933807472,
+    "mesh": {
+      "verts": 70356,
+      "triangles": 93972,
+      "closedPositiveComponents": 11685,
+      "minTriangleDoubleAreaM2": 0.0005017397343181074,
+      "materialTriangles": {
+        "green hedge leaves": 45528,
+        "deep green hedge leaves": 34288,
+        "red-brown mixed clipped hedge leaves": 12680,
+        "earth hedge inner shadow": 1476
+      },
+      "boundsXYZ": [
+        [
+          665.6083374023438,
+          -3.369999885559082,
+          305.45684814453125
+        ],
+        [
+          701.2925415039062,
+          -2.6620917320251465,
+          341.5817565917969
+        ]
+      ]
+    },
+    "limits": "Actual hedge position, plant species and arrangement not measured; only source-observed style and broad satellite vegetation gate. Keep optional."
+  },
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/160074079",
+      "license": "ODbL1.0 \u00a9 OpenStreetMap contributors",
+      "claim": "mapped exact cafe pavilion footprint, unlabelled building"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4760955330",
+      "license": "ODbL1.0 \u00a9 OpenStreetMap contributors",
+      "claim": "Starbucks cafe POI strictly inside this mapped polygon; older mixed POI outside; current tenant not independently checked"
+    },
+    {
+      "url": "https://us.trip.com/restaurant/china/shanghai/detail/starbucks-shanghai-binjiang-11144863/",
+      "claim": "dated May 6 2021 customer images (0105d120008n3uhsb91FE and 0105r120008n3vigk5A54) show single-storey dark-framed full-height glass, shallow gray hipped grid roof, low clipped hedges; Nov2024 review confirms venue in Fudu Park. Source viewed as factual references only; not acquired or copied."
+    },
+    {
+      "url": "https://www.dianping.com/shop/1901965/photos/album/p7",
+      "claim": "listed address Binjiang Avenue south segment leisure facility F4"
+    },
+    {
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g308272-d2491428-Reviews-Starbucks_ShangHai_BinJiang-Shanghai.html",
+      "claim": "named venue Binjiang Park Fudu riverside glass views and outdoor seating"
+    }
+  ],
+  "limitations": [
+    "Single-storey roof form and colors supported by dated reference; exact roof pitch, dimensions, window layout and base grade estimated. No signage/branding artwork recreated, no source images embedded.",
+    "No storefront interior/access/door certification. Neighbor way160074074 ambiguous tenant, deliberately not remodeled.",
+    "Location plan and silhouette hypothesis are distinct from visual validation; actual renderer testing pending. No shared scene changes."
+  ]
+}

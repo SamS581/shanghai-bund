@@ -1,0 +1,337 @@
+{
+  "status": "unidentified source footprint; scoped hide-only candidate diagnostic, NOT correction of real building identity",
+  "overtureBuildingID": "23eb4ba8-fa08-4dc6-8f2b-b469717ab83a",
+  "exactWorldRingXZ": [
+    [
+      757.3744898394147,
+      379.3451800000815
+    ],
+    [
+      759.8587713593646,
+      376.8849041298068
+    ],
+    [
+      752.6914764001465,
+      369.68219603987774
+    ],
+    [
+      750.2071948801967,
+      372.1424719097569
+    ],
+    [
+      757.3744898394147,
+      379.3451800000815
+    ]
+  ],
+  "exactWGS84RingLonLat": [
+    [
+      121.4940917,
+      31.2362923
+    ],
+    [
+      121.4941178,
+      31.2363144
+    ],
+    [
+      121.4940425,
+      31.2363791
+    ],
+    [
+      121.4940164,
+      31.236357
+    ],
+    [
+      121.4940917,
+      31.2362923
+    ]
+  ],
+  "sourceFootprintAreaM2": 35.527076721191406,
+  "oldCNBHHeightM": 22.818490982055664,
+  "sourceRecords": [
+    {
+      "property": "",
+      "dataset": "doi:10.5281/zenodo.8174931",
+      "license": "CC-BY-4.0",
+      "record_id": null,
+      "update_time": null,
+      "confidence": null,
+      "between": null,
+      "provider": "zenodo",
+      "resource": "east_asian_buildings",
+      "version": "2024-11-01"
+    }
+  ],
+  "names": null,
+  "classValue": null,
+  "heightValue": null,
+  "numFloors": null,
+  "oldHeightMethod": "cnbh_2020_est",
+  "actual1620CameraXYZ": [
+    779.5606802913456,
+    0.58,
+    391.56795685740286
+  ],
+  "actual1620PlanRayHits": [
+    {
+      "pixelX": 220,
+      "planDistanceM": null
+    },
+    {
+      "pixelX": 225,
+      "planDistanceM": null
+    },
+    {
+      "pixelX": 230,
+      "planDistanceM": null
+    },
+    {
+      "pixelX": 235,
+      "planDistanceM": null
+    },
+    {
+      "pixelX": 240,
+      "planDistanceM": null
+    },
+    {
+      "pixelX": 245,
+      "planDistanceM": null
+    },
+    {
+      "pixelX": 250,
+      "planDistanceM": 25.294296384760496
+    },
+    {
+      "pixelX": 255,
+      "planDistanceM": 25.225579831563913
+    },
+    {
+      "pixelX": 260,
+      "planDistanceM": 25.159202276576988
+    },
+    {
+      "pixelX": 265,
+      "planDistanceM": 25.095180187762164
+    },
+    {
+      "pixelX": 270,
+      "planDistanceM": 25.03352954147603
+    },
+    {
+      "pixelX": 275,
+      "planDistanceM": 24.97426580104878
+    },
+    {
+      "pixelX": 280,
+      "planDistanceM": 24.91740389567271
+    },
+    {
+      "pixelX": 285,
+      "planDistanceM": 24.86295819965917
+    },
+    {
+      "pixelX": 290,
+      "planDistanceM": 24.81094251212339
+    },
+    {
+      "pixelX": 295,
+      "planDistanceM": 24.761370037157096
+    },
+    {
+      "pixelX": 300,
+      "planDistanceM": 24.71425336454876
+    },
+    {
+      "pixelX": 305,
+      "planDistanceM": 24.66960445111071
+    },
+    {
+      "pixelX": 310,
+      "planDistanceM": 24.627434602671997
+    },
+    {
+      "pixelX": 315,
+      "planDistanceM": 24.587754456794478
+    },
+    {
+      "pixelX": 320,
+      "planDistanceM": 25.561759523769194
+    },
+    {
+      "pixelX": 325,
+      "planDistanceM": 27.51208034325662
+    },
+    {
+      "pixelX": 330,
+      "planDistanceM": 29.793936892116815
+    },
+    {
+      "pixelX": 335,
+      "planDistanceM": 32.49880175137606
+    },
+    {
+      "pixelX": 340,
+      "planDistanceM": null
+    },
+    {
+      "pixelX": 345,
+      "planDistanceM": null
+    },
+    {
+      "pixelX": 350,
+      "planDistanceM": null
+    },
+    {
+      "pixelX": 355,
+      "planDistanceM": null
+    }
+  ],
+  "sourceSatelliteContext": {
+    "sourceItemId": "S2A_51RUQ_20261130_1_L2A",
+    "sourceDateUTC": "2026-11-30T02:49:08.792000Z",
+    "resolutionM": 10,
+    "vertexAndCenterSourcePixels": [
+      [
+        705,
+        709
+      ],
+      [
+        705,
+        709
+      ],
+      [
+        704,
+        708
+      ],
+      [
+        704,
+        708
+      ],
+      [
+        705,
+        708
+      ]
+    ],
+    "sceneClassValues": [
+      5,
+      5,
+      4,
+      4,
+      5
+    ],
+    "limits": "Tiny 35.5m\u00b2 footprint smaller than one 10m pixel. Mixed vegetation/nonvegetation classification cannot prove height or structure identity."
+  },
+  "recommendedCafeViews": [
+    {
+      "index": 165,
+      "stationM": 74.22247042688662,
+      "cameraXYZ": [
+        739.4872759001454,
+        0.58,
+        352.1246482718014
+      ],
+      "forwardXYZ": [
+        -0.6876025646417565,
+        -0.11914522061843065,
+        -0.7162451601943741
+      ],
+      "lensMM": 23,
+      "resolution": [
+        768,
+        432
+      ],
+      "distanceToCafeCenterM": 62.93250977895203,
+      "approxProjectedBoundsPx": [
+        57.68833109188313,
+        152.6356623839875,
+        302.32129227822776,
+        202.67256070154798
+      ],
+      "viewType": "walking forward"
+    },
+    {
+      "index": 250,
+      "stationM": 112.45828852558577,
+      "cameraXYZ": [
+        712.9858581828134,
+        0.58,
+        324.56353986345124
+      ],
+      "forwardXYZ": [
+        -0.9978227029142301,
+        -0.05491700075713548,
+        -0.036523644078605845
+      ],
+      "lensMM": 23,
+      "resolution": [
+        768,
+        432
+      ],
+      "distanceToCafeCenterM": 29.555179832215323,
+      "approxProjectedBoundsPx": [
+        30.069315292193778,
+        173.5485806710305,
+        618.6060162915721,
+        344.98160636313844
+      ],
+      "viewType": "turn toward cafe"
+    },
+    {
+      "index": 255,
+      "stationM": 114.7074542960975,
+      "cameraXYZ": [
+        711.4252616130217,
+        0.58,
+        322.94388403285143
+      ],
+      "forwardXYZ": [
+        -0.9983059406580649,
+        -0.05491700075713548,
+        0.0192190497854913
+      ],
+      "lensMM": 23,
+      "resolution": [
+        768,
+        432
+      ],
+      "distanceToCafeCenterM": 27.979987675627513,
+      "approxProjectedBoundsPx": [
+        13.91031030599521,
+        171.8305884122727,
+        641.188103292753,
+        361.9408415336087
+      ],
+      "viewType": "turn toward cafe"
+    },
+    {
+      "index": 340,
+      "stationM": 152.94327239479665,
+      "cameraXYZ": [
+        684.8922404503389,
+        0.58,
+        295.412523365002
+      ],
+      "forwardXYZ": [
+        -0.05121894680907907,
+        -0.05491700075713548,
+        0.9971763848565657
+      ],
+      "lensMM": 23,
+      "resolution": [
+        768,
+        432
+      ],
+      "distanceToCafeCenterM": 28.106925637751566,
+      "approxProjectedBoundsPx": [
+        130.4896697088249,
+        171.9018136235408,
+        754.3101640392554,
+        361.239167772026
+      ],
+      "viewType": "turn toward cafe"
+    }
+  ],
+  "limitations": [
+    "Footprint source East Asian buildings CC BY4, no OSM counterpart or verified object identity. CNBH 22.8m is estimated and uncorroborated, not proven false; hide-only test is diagnostic.",
+    "Plan intersections are not actual renderer object hits. Exact suspect footprint may be replaced only after visual/source evidence; no invented kiosk or landmark."
+  ]
+}

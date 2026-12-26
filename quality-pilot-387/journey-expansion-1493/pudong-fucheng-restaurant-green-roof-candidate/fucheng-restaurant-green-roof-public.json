@@ -1,0 +1,585 @@
+{
+  "status": "unselected evidence-guided semi-buried green roof/restaurant row hypothesis; exact plan and cover evidence, real height unknown",
+  "osmRelation": "6651434",
+  "outerWay": "448072315",
+  "innerWay": "448072316",
+  "exactOuterXZ": [
+    [
+      726.5827246400562,
+      322.56958299985786
+    ],
+    [
+      728.1913207192413,
+      320.9219774399835
+    ],
+    [
+      737.1861331195263,
+      311.7154247499721
+    ],
+    [
+      718.1590114396819,
+      290.519201869857
+    ],
+    [
+      724.8027988002217,
+      286.4335853799682
+    ],
+    [
+      726.2019918396649,
+      262.44311253002604
+    ],
+    [
+      719.0537335193167,
+      235.50253513001763
+    ],
+    [
+      706.9273938396337,
+      214.1838550800535
+    ],
+    [
+      665.8272880795191,
+      171.2904481699015
+    ],
+    [
+      622.8044816799305,
+      190.69434338003308
+    ],
+    [
+      614.5140249597608,
+      196.95079151997817
+    ]
+  ],
+  "exactInnerHoleXZ": [
+    [
+      681.7799923992804,
+      216.51054130995354
+    ],
+    [
+      668.9207420798248,
+      227.46489178982358
+    ],
+    [
+      680.6949039201263,
+      241.2802870599057
+    ],
+    [
+      693.554154239582,
+      230.33706904977024
+    ]
+  ],
+  "exactFootprintAreaM2": 6916.862370628398,
+  "meshTriangulatedPlanAreaM2": 6916.862370628252,
+  "sourceParkRelation": "12980921",
+  "sourceParkOuterWay": "40779292",
+  "entireOuterBoundaryInsidePark": true,
+  "tenantNodes": [
+    {
+      "nodeId": "4451234431",
+      "xz": [
+        708.3361051998644,
+        229.50213379990072
+      ],
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "Vapiano",
+        "brand:wikidata": "Q506252",
+        "brand:wikipedia": "en:Vapiano",
+        "check_date": "2026-12-16",
+        "cuisine": "lebanese",
+        "name:en": "Eli Falafel"
+      }
+    },
+    {
+      "nodeId": "4451359095",
+      "xz": [
+        680.9709351999704,
+        194.02295190977657
+      ],
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "\u84dd\u86d9",
+        "brand:en": "Blue Frog",
+        "brand:wikidata": "Q114448902",
+        "brand:zh": "\u84dd\u86d9",
+        "check_date": "2026-12-16",
+        "cuisine": "western",
+        "name:en": "Don Quixote",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "nodeId": "8474294612",
+      "xz": [
+        718.5111892790633,
+        245.92252704997122
+      ],
+      "tags": {
+        "addr:housenumber": "35",
+        "addr:street": "\u5bcc\u57ce\u8def",
+        "amenity": "restaurant",
+        "cuisine": "burger;salad",
+        "description": "Salads. Burgers. Sundaes",
+        "name": "Fat Cow",
+        "opening_hours": "Mo-Su 11:00-00:00",
+        "phone": "+86 21 5077 7631"
+      }
+    },
+    {
+      "nodeId": "13123512703",
+      "xz": [
+        721.1953555193201,
+        269.82394014005905
+      ],
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name:en": "Brownstone Tapas & Bar"
+      }
+    }
+  ],
+  "elevatedLayer1Footways": [
+    {
+      "wayId": "160074069",
+      "tags": {
+        "highway": "footway",
+        "layer": "1"
+      },
+      "sampledPlanInFootprintCount": 403,
+      "lengthM": 93.03887957782322,
+      "approxPlanInsideLengthM": 80.36083482848466,
+      "mappedXZ": [
+        [
+          679.6193337590545,
+          168.50733066980914
+        ],
+        [
+          663.9236240789149,
+          175.2647399600714
+        ],
+        [
+          668.2639779995892,
+          191.60720592002227
+        ],
+        [
+          652.0542790402062,
+          193.65558039983398
+        ],
+        [
+          637.6245059193052,
+          201.94927054985618
+        ],
+        [
+          628.8105415991046,
+          199.76730643006533
+        ],
+        [
+          623.594502239018,
+          193.2659439500267
+        ],
+        [
+          616.8174583996263,
+          198.6317944898473
+        ]
+      ]
+    },
+    {
+      "wayId": "448072318",
+      "tags": {
+        "highway": "footway",
+        "layer": "1"
+      },
+      "sampledPlanInFootprintCount": 222,
+      "lengthM": 44.16425492935703,
+      "approxPlanInsideLengthM": 44.16425492935703,
+      "mappedXZ": [
+        [
+          663.9236240789149,
+          175.2647399600714
+        ],
+        [
+          623.594502239018,
+          193.2659439500267
+        ]
+      ]
+    },
+    {
+      "wayId": "448072320",
+      "tags": {
+        "highway": "steps",
+        "layer": "1"
+      },
+      "sampledPlanInFootprintCount": 136,
+      "lengthM": 26.934039639785762,
+      "approxPlanInsideLengthM": 26.934039639785762,
+      "mappedXZ": [
+        [
+          718.9299953598996,
+          298.4343880398065
+        ],
+        [
+          731.1800731989996,
+          311.581835109993
+        ],
+        [
+          724.4315843192652,
+          317.4820442101256
+        ]
+      ]
+    },
+    {
+      "wayId": "448072322",
+      "tags": {
+        "highway": "footway",
+        "layer": "1"
+      },
+      "sampledPlanInFootprintCount": 633,
+      "lengthM": 126.2477042728616,
+      "approxPlanInsideLengthM": 126.2477042728616,
+      "mappedXZ": [
+        [
+          637.6245059193052,
+          201.94927054985618
+        ],
+        [
+          652.1780171996234,
+          219.97273948007162
+        ],
+        [
+          694.753462560071,
+          272.7406472801306
+        ],
+        [
+          698.0087279988859,
+          276.20284544985316
+        ],
+        [
+          718.9299953598996,
+          298.4343880398065
+        ]
+      ]
+    },
+    {
+      "wayId": "448072323",
+      "tags": {
+        "highway": "footway",
+        "layer": "1"
+      },
+      "sampledPlanInFootprintCount": 576,
+      "lengthM": 114.88275109562211,
+      "approxPlanInsideLengthM": 114.88275109562211,
+      "mappedXZ": [
+        [
+          668.2639779995892,
+          191.60720592002227
+        ],
+        [
+          678.4580987190105,
+          203.84179044982406
+        ],
+        [
+          687.3958011999808,
+          218.1470144000933
+        ],
+        [
+          704.2527459201644,
+          236.52672237012126
+        ],
+        [
+          710.8870149599167,
+          238.44150720995384
+        ],
+        [
+          715.7318398390468,
+          251.8450010899685
+        ],
+        [
+          707.0606503198383,
+          262.5655696998751
+        ],
+        [
+          706.6703992000121,
+          276.10265321986884
+        ],
+        [
+          698.0087279988859,
+          276.20284544985316
+        ]
+      ]
+    }
+  ],
+  "overtureBuildingID": "f238526b-f0f0-4a00-a744-0cac9fbd5a72",
+  "existingCNBHHeightM": 19.990732192993164,
+  "candidateNominalBodyHeightM": 3.85,
+  "candidateRoofY": -1.0700000000000003,
+  "candidateBaseY": -4.92,
+  "roofLevelHypothesis": "same nominal 6.9m relative design datum as adjacent candidate upper route; actual local roof and Fucheng road level not surveyed",
+  "materials": [
+    {
+      "name": "neutral gray stone retaining wall inferred",
+      "rgb": [
+        0.43,
+        0.43,
+        0.4
+      ],
+      "roughness": 0.87
+    },
+    {
+      "name": "broad Sentinel-classified vegetation roof cover",
+      "rgb": [
+        0.145,
+        0.255,
+        0.066
+      ],
+      "roughness": 0.95
+    },
+    {
+      "name": "unknown nonvegetated roof neutral paving hypothesis",
+      "rgb": [
+        0.46,
+        0.455,
+        0.42
+      ],
+      "roughness": 0.91
+    },
+    {
+      "name": "dark base below adjacent grade",
+      "rgb": [
+        0.27,
+        0.28,
+        0.25
+      ],
+      "roughness": 0.93
+    },
+    {
+      "name": "pale stone roof edge trim inferred",
+      "rgb": [
+        0.58,
+        0.57,
+        0.51
+      ],
+      "roughness": 0.82
+    },
+    {
+      "name": "dark warm storefront frame inferred",
+      "rgb": [
+        0.1,
+        0.09,
+        0.07
+      ],
+      "roughness": 0.42,
+      "metallic": 0.25
+    },
+    {
+      "name": "cool gray storefront glass inferred",
+      "rgb": [
+        0.12,
+        0.19,
+        0.18
+      ],
+      "roughness": 0.19,
+      "metallic": 0.35
+    },
+    {
+      "name": "warm neutral storefront glazing variation",
+      "rgb": [
+        0.19,
+        0.22,
+        0.17
+      ],
+      "roughness": 0.24,
+      "metallic": 0.28
+    }
+  ],
+  "mesh": {
+    "verts": 6544,
+    "triangles": 13088,
+    "closedPositiveComponents": 1,
+    "minTriangleDoubleAreaM2": 0.610015869140625,
+    "materialTriangles": {
+      "neutral gray stone retaining wall inferred": 662,
+      "broad Sentinel-classified vegetation roof cover": 4055,
+      "unknown nonvegetated roof neutral paving hypothesis": 2158,
+      "dark base below adjacent grade": 6213
+    },
+    "boundsXYZ": [
+      [
+        614.5140380859375,
+        -4.920000076293945,
+        171.2904510498047
+      ],
+      [
+        737.1861572265625,
+        -1.0700000524520874,
+        322.569580078125
+      ]
+    ]
+  },
+  "sourceVegetation": {
+    "sourceItemId": "S2A_51RUQ_20261130_1_L2A",
+    "sourceDateUTC": "2026-11-30T02:49:08.792000Z",
+    "license": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+    "attribution": "Contains modified Copernicus Sentinel data 2026. Sentinel-2 L2A COG via Element 84 Earth Search; source item ID above.",
+    "rawSCL1mAreaSampleCount": 6920,
+    "vegetationSamples": 4519,
+    "vegetationFraction": 0.6530346820809249,
+    "sourceUniquePixels": 98,
+    "roofTiledVegetationAreaM2": 4530.956575696895,
+    "roofTiledNeutralAreaM2": 2385.9057949313137,
+    "limits": "Original 10m SCL class4, ground vegetation vs green roof vs tree canopy not distinguishable. 1m sampling estimates area coverage only, 1.5m mesh tessellation not new source detail."
+  },
+  "optionalEstimatedRoadFacade": {
+    "mesh": {
+      "verts": 2872,
+      "triangles": 4308,
+      "closedPositiveComponents": 359,
+      "minTriangleDoubleAreaM2": 0.002337152138352394,
+      "materialTriangles": {
+        "pale stone roof edge trim inferred": 60,
+        "dark warm storefront frame inferred": 3540,
+        "cool gray storefront glass inferred": 516,
+        "warm neutral storefront glazing variation": 192
+      },
+      "boundsXYZ": [
+        [
+          665.8272705078125,
+          -4.46999979019165,
+          171.2316436767578
+        ],
+        [
+          737.2493896484375,
+          -1.0800000429153442,
+          311.7154235839844
+        ]
+      ]
+    },
+    "edges": [
+      {
+        "outerEdgeIndex": 2,
+        "lengthM": 59.40591763328364,
+        "roadDistanceM": 30.036262773896354,
+        "xz": [
+          [
+            665.8272880795191,
+            171.2904481699015
+          ],
+          [
+            706.9273938396337,
+            214.1838550800535
+          ]
+        ]
+      },
+      {
+        "outerEdgeIndex": 3,
+        "lengthM": 24.52619483531418,
+        "roadDistanceM": 21.090723011149688,
+        "xz": [
+          [
+            706.9273938396337,
+            214.1838550800535
+          ],
+          [
+            719.0537335193167,
+            235.50253513001763
+          ]
+        ]
+      },
+      {
+        "outerEdgeIndex": 4,
+        "lengthM": 27.87278794201023,
+        "roadDistanceM": 23.716512315592823,
+        "xz": [
+          [
+            719.0537335193167,
+            235.50253513001763
+          ],
+          [
+            726.2019918396649,
+            262.44311253002604
+          ]
+        ]
+      },
+      {
+        "outerEdgeIndex": 5,
+        "lengthM": 24.031240682191942,
+        "roadDistanceM": 32.86916964422283,
+        "xz": [
+          [
+            726.2019918396649,
+            262.44311253002604
+          ],
+          [
+            724.8027988002217,
+            286.4335853799682
+          ]
+        ]
+      },
+      {
+        "outerEdgeIndex": 7,
+        "lengthM": 28.483525480584742,
+        "roadDistanceM": 43.20513219909222,
+        "xz": [
+          [
+            718.1590114396819,
+            290.519201869857
+          ],
+          [
+            737.1861331195263,
+            311.7154247499721
+          ]
+        ]
+      }
+    ],
+    "limits": "Road frontage confirmed venue row, exact window bays are explicitly visual hypotheses. No logo, door access or tenant unit layout claimed."
+  },
+  "actual1620CameraOldApproxProjectedBoundsPx": [
+    428.81016771103435,
+    62.6894919349989,
+    609.9671725606648,
+    180.15909027840968
+  ],
+  "actual1620CameraCandidateProjectedBoundsPx": [
+    428.77872226453525,
+    160.34910091402034,
+    606.8374550467295,
+    188.6546647611409
+  ],
+  "upperRoutePlanSamples": 649,
+  "upperRouteInsideFootprintSamples": 0,
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/relation/6651434",
+      "license": "ODbL1.0 \u00a9 OpenStreetMap contributors",
+      "claim": "exact mapped building multipolygon and courtyard hole"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/12980921",
+      "license": "ODbL1.0 \u00a9 OpenStreetMap contributors",
+      "claim": "named Binjiang Park fully encloses outer building relation"
+    },
+    {
+      "url": "https://www.caapai.com/ljz-pic/",
+      "claim": "2019 China Academy of Art site reference describes Fudu riverside Happy Square as semi-underground structural space; photographs show broad low landscaped grounds, no building-specific survey"
+    },
+    {
+      "url": "https://www.shobserver.cn/wxShare/html/234012.htm",
+      "claim": "primary original developer describes green waterfront public park, natural paving and wide sloped landscape"
+    },
+    {
+      "url": "https://www.poetshg.com/brownstone.html",
+      "claim": "primary Brownstone Fucheng location section: 28 Fucheng Road, source operator map shows row in multilevel green landscape. No image reused."
+    },
+    {
+      "url": "https://english.shanghai.gov.cn/en-MidEastTaste-travelinshanghai/20240726/ee791139e3ba4388b2adc414458282ff.html",
+      "claim": "municipal tourism guide Eli Falafel 24 Fucheng Road confirms actual establishment adjacent mixed restaurant row"
+    },
+    {
+      "url": "https://www.meet-in-shanghai.net/en/news/new-pedestrian-streets-to-open-in-lujiazui-915751/",
+      "claim": "official tourism website confirms restaurant/bar row on Fucheng Road including Fat Cow, Eli Falafel and Roof P.M; public events separate from permanent access"
+    }
+  ],
+  "limitations": [
+    "No survey of relation height/roof contour. 3.85m low shell is a testable hypothesis based on venue function, raised paths crossing footprint and actual vegetation classification, not authoritative building height.",
+    "Exact individual tenant units, retaining edges, roof access, courtyard condition and Fucheng street grade unverified. Do not claim this is a playable roof or restaurant interior.",
+    "Source raw 10m vegetation evidence does not locate individual trees; no invented tree geometry or private access. No photos or signage embedded. No actual render yet."
+  ]
+}
