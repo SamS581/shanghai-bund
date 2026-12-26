@@ -1,0 +1,147 @@
+{
+  "format": "V=(X,Y,Z), F=(triangle indices), M=material index, UV triangle-corner per wall. Wall UV v0 bottom, v1 top. Blender coordinate=(X,-Z,Y); render hide generic mapped proxies with exact way ID only in new candidate.",
+  "vertexCount": 20217,
+  "triangleCount": 6739,
+  "minTriangleAreaM2": 0.0007805688073858619,
+  "maxTriangleAreaM2": 941.6834716796875,
+  "inferredUnsupportedWindowFills": 66,
+  "materials": [
+    {
+      "name": "inferred limestone/stone fa\u00e7ade",
+      "rgb": [
+        0.56,
+        0.52,
+        0.45
+      ],
+      "roughness": 0.82
+    },
+    {
+      "name": "lighter pale carved limestone",
+      "rgb": [
+        0.63,
+        0.6,
+        0.54
+      ],
+      "roughness": 0.8
+    },
+    {
+      "name": "shadowed carved stone trim",
+      "rgb": [
+        0.38,
+        0.35,
+        0.31
+      ],
+      "roughness": 0.83
+    },
+    {
+      "name": "inferred Asia roof warm gray",
+      "rgb": [
+        0.25,
+        0.24,
+        0.23
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "inferred Club slate roof",
+      "rgb": [
+        0.1,
+        0.115,
+        0.12
+      ],
+      "roughness": 0.76
+    },
+    {
+      "name": "unobserved dark window fallback",
+      "rgb": [
+        0.032,
+        0.04,
+        0.044
+      ],
+      "roughness": 0.31
+    },
+    {
+      "name": "inferred window sash",
+      "rgb": [
+        0.17,
+        0.15,
+        0.13
+      ],
+      "roughness": 0.62
+    },
+    {
+      "name": "178410323 wall1 observed dusk atlas",
+      "rgb": [
+        0.56,
+        0.52,
+        0.45
+      ],
+      "roughness": 0.82,
+      "observedAtlas": "178410323-edge-01-dusk-private.png",
+      "atlasAlphaMeaning": "Static support, alpha0 physical fallback not transparent",
+      "fallbackMaterialIndex": 0
+    },
+    {
+      "name": "178410323 wall2 observed dusk atlas",
+      "rgb": [
+        0.56,
+        0.52,
+        0.45
+      ],
+      "roughness": 0.82,
+      "observedAtlas": "178410323-edge-02-dusk-private.png",
+      "atlasAlphaMeaning": "Static support, alpha0 physical fallback not transparent",
+      "fallbackMaterialIndex": 0
+    },
+    {
+      "name": "178410325 wall4 observed dusk atlas",
+      "rgb": [
+        0.56,
+        0.52,
+        0.45
+      ],
+      "roughness": 0.82,
+      "observedAtlas": "178410325-edge-04-dusk-private.png",
+      "atlasAlphaMeaning": "Static support, alpha0 physical fallback not transparent",
+      "fallbackMaterialIndex": 0
+    }
+  ],
+  "bodies": [
+    {
+      "way": "178410323",
+      "roofTopYInferred": 26.45,
+      "pavilionCrestYFromTraining": 28.82807757036868,
+      "pavilionWidthsAndInsetsInferred": true
+    },
+    {
+      "way": "178410325",
+      "roofTopYInferred": 20.2,
+      "southCupolaPeakXYZTrainingFit": [
+        72.15986036284153,
+        24.411788029436615,
+        436.4932588159004
+      ],
+      "northCupolaCenterXZInferred": [
+        61.264594210570934,
+        407.6084148935267
+      ],
+      "cupolaRadiusInferred": 1.95,
+      "wallCorniceYInferred": 16.9
+    }
+  ],
+  "contextualArchitectureReferences": [
+    {
+      "url": "https://portmanarchitects.com/project/waldorf-astoria-shanghai-on-the-bund/",
+      "evidence": "Restored No.2 historic Shanghai Club separate from new rear hotel block."
+    },
+    {
+      "url": "https://www.classicist.org/articles/the-bund-the-perfect-setting-to-admire-classical-architecture-in-the-far-east/",
+      "evidence": "No.2 Renaissance revival, Baroque ornamentation and five above-ground stories."
+    },
+    {
+      "url": "https://www.politesi.polimi.it/retrieve/a81cb05c-4f1f-616b-e053-1605fe0a889a/Bund%2520Urban%2520Museum.pdf#page=61",
+      "evidence": "No.2 six Ionic columns centrally and twin decorative Baroque rooftop corner towers; historical descriptive reference only."
+    }
+  ],
+  "limits": "All windows outside observed alpha, roof widths, ledges, stone material and rear geometry authored assumptions; no measured optical material or day/night calibration. Source supported texture is dusk appearance, not photometric albedo. No access or render claim."
+}

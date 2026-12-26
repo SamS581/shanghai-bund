@@ -1,0 +1,923 @@
+{
+  "title": "West Bund Asia Building & Shanghai Club mapped/photo-supported facade candidate",
+  "gradeYInferred": -5.5602907484100275,
+  "axisTangentXZ": [
+    -0.2885178129930322,
+    -0.9574745279043813
+  ],
+  "outwardNormalXZ": [
+    0.9574745279043813,
+    -0.2885178129930322
+  ],
+  "sharedTangentialOffsetM": 5.651835868501553,
+  "buildings": [
+    {
+      "way": "178410323",
+      "originalMappedFootprintXZ": [
+        [
+          34.25820111959212,
+          458.96460543989906
+        ],
+        [
+          45.8991064796891,
+          497.63880621978757
+        ],
+        [
+          83.90575823949806,
+          486.1834945899958
+        ],
+        [
+          72.25533455996617,
+          447.5204262798419
+        ]
+      ],
+      "candidateFootprintXZ": [
+        [
+          34.54249485122524,
+          452.9760809339264
+        ],
+        [
+          46.18340021132222,
+          491.65028171381493
+        ],
+        [
+          84.19005197113117,
+          480.19497008402317
+        ],
+        [
+          72.53962829159929,
+          441.53190177386927
+        ]
+      ],
+      "normalOffsetM": 2.0,
+      "corniceTopY": 24.45,
+      "corniceStatus": "Training triangulated front cornice"
+    },
+    {
+      "way": "178410325",
+      "originalMappedFootprintXZ": [
+        [
+          7.073879199782629,
+          426.4466605699713
+        ],
+        [
+          16.706419040080753,
+          458.93120802990427
+        ],
+        [
+          54.27522808018358,
+          447.7876055598001
+        ],
+        [
+          55.12235855993847,
+          450.63751787988207
+        ],
+        [
+          70.84662319973545,
+          445.984145420082
+        ],
+        [
+          60.36695287968244,
+          410.64968564006705
+        ]
+      ],
+      "candidateFootprintXZ": [
+        [
+          7.35817293141575,
+          420.45813606399867
+        ],
+        [
+          16.990712771713874,
+          452.94268352393163
+        ],
+        [
+          54.5595218118167,
+          441.7990810538275
+        ],
+        [
+          55.40665229157159,
+          444.64899337390943
+        ],
+        [
+          71.13091693136856,
+          439.99562091410934
+        ],
+        [
+          60.65124661131556,
+          404.6611611340944
+        ]
+      ],
+      "normalOffsetM": 2.0,
+      "corniceTopY": 16.9,
+      "corniceStatus": "Illustrative wall cornice below observed dome"
+    }
+  ],
+  "fitResults": [
+    {
+      "way": "178410323",
+      "edge": 2,
+      "trial": [
+        {
+          "normalShiftM": -5.0,
+          "fit": {
+            "error": 0.044556051531840786,
+            "support": 0.9707717569786535,
+            "median": 0.04074074452122052,
+            "meanObservation": 17.264884979702302
+          }
+        },
+        {
+          "normalShiftM": -4.5,
+          "fit": {
+            "error": 0.04344188330674617,
+            "support": 0.9760262725779967,
+            "median": 0.04030501842498779,
+            "meanObservation": 17.279946164199192
+          }
+        },
+        {
+          "normalShiftM": -4.0,
+          "fit": {
+            "error": 0.0447976897614742,
+            "support": 0.9671592775041051,
+            "median": 0.04030501594146093,
+            "meanObservation": 17.273005093378607
+          }
+        },
+        {
+          "normalShiftM": -3.5,
+          "fit": {
+            "error": 0.04526797100660661,
+            "support": 0.9655172413793104,
+            "median": 0.040915030241012576,
+            "meanObservation": 17.276530612244898
+          }
+        },
+        {
+          "normalShiftM": -3.0,
+          "fit": {
+            "error": 0.04586394364179049,
+            "support": 0.9566502463054187,
+            "median": 0.040196094661951065,
+            "meanObservation": 17.290078956402333
+          }
+        },
+        {
+          "normalShiftM": -2.5,
+          "fit": {
+            "error": 0.045710176758148965,
+            "support": 0.9533661740558292,
+            "median": 0.039542488753795624,
+            "meanObservation": 17.295556321047194
+          }
+        },
+        {
+          "normalShiftM": -2.0,
+          "fit": {
+            "error": 0.04639684475916688,
+            "support": 0.948440065681445,
+            "median": 0.03973856121301651,
+            "meanObservation": 17.281509695290858
+          }
+        },
+        {
+          "normalShiftM": -1.5,
+          "fit": {
+            "error": 0.04440075490956803,
+            "support": 0.960919540229885,
+            "median": 0.03960784176985423,
+            "meanObservation": 17.30416951469583
+          }
+        },
+        {
+          "normalShiftM": -1.0,
+          "fit": {
+            "error": 0.04149730919608392,
+            "support": 0.9760262725779967,
+            "median": 0.03812636062502861,
+            "meanObservation": 17.301816958277254
+          }
+        },
+        {
+          "normalShiftM": -0.5,
+          "fit": {
+            "error": 0.04012353408061251,
+            "support": 0.9855500821018063,
+            "median": 0.03790849447250366,
+            "meanObservation": 17.288237254248585
+          }
+        },
+        {
+          "normalShiftM": 0.0,
+          "fit": {
+            "error": 0.039386266304962426,
+            "support": 0.9855500821018063,
+            "median": 0.03692810237407684,
+            "meanObservation": 17.305564811729422
+          }
+        },
+        {
+          "normalShiftM": 0.5,
+          "fit": {
+            "error": 0.03821800710803681,
+            "support": 0.993103448275862,
+            "median": 0.037047935028870896,
+            "meanObservation": 17.298941798941797
+          }
+        },
+        {
+          "normalShiftM": 1.0,
+          "fit": {
+            "error": 0.03694814329476376,
+            "support": 0.9973727422003285,
+            "median": 0.03611111268401146,
+            "meanObservation": 17.290418175831412
+          }
+        },
+        {
+          "normalShiftM": 1.5,
+          "fit": {
+            "error": 0.03655281949629346,
+            "support": 0.9980295566502463,
+            "median": 0.03599128325780233,
+            "meanObservation": 17.30174399473511
+          }
+        },
+        {
+          "normalShiftM": 2.0,
+          "fit": {
+            "error": 0.036459347358725136,
+            "support": 0.9990147783251232,
+            "median": 0.03622537649663767,
+            "meanObservation": 17.303418803418804
+          }
+        },
+        {
+          "normalShiftM": 2.5,
+          "fit": {
+            "error": 0.037139234084317796,
+            "support": 0.9967159277504105,
+            "median": 0.0364705890417099,
+            "meanObservation": 17.292257001647446
+          }
+        },
+        {
+          "normalShiftM": 3.0,
+          "fit": {
+            "error": 0.038505473997541055,
+            "support": 0.9944170771756978,
+            "median": 0.03740922092563576,
+            "meanObservation": 17.282364597093792
+          }
+        },
+        {
+          "normalShiftM": 3.5,
+          "fit": {
+            "error": 0.04007135744508797,
+            "support": 0.986863711001642,
+            "median": 0.03790850148481481,
+            "meanObservation": 17.289517470881865
+          }
+        },
+        {
+          "normalShiftM": 4.0,
+          "fit": {
+            "error": 0.0412036919887841,
+            "support": 0.9802955665024631,
+            "median": 0.038071900606155396,
+            "meanObservation": 17.252261306532663
+          }
+        },
+        {
+          "normalShiftM": 4.5,
+          "fit": {
+            "error": 0.04228878024626666,
+            "support": 0.9756978653530378,
+            "median": 0.0384313702583313,
+            "meanObservation": 17.277347694378996
+          }
+        },
+        {
+          "normalShiftM": 5.0,
+          "fit": {
+            "error": 0.04303429054542573,
+            "support": 0.9701149425287356,
+            "median": 0.03856208920478821,
+            "meanObservation": 17.262356127285038
+          }
+        },
+        {
+          "normalShiftM": 5.5,
+          "fit": {
+            "error": 0.0440715674704505,
+            "support": 0.9619047619047619,
+            "median": 0.03877996404965719,
+            "meanObservation": 17.236258108569476
+          }
+        },
+        {
+          "normalShiftM": 6.0,
+          "fit": {
+            "error": 0.044145922103710655,
+            "support": 0.9586206896551724,
+            "median": 0.03856208920478821,
+            "meanObservation": 17.225419664268586
+          }
+        },
+        {
+          "normalShiftM": 6.5,
+          "fit": {
+            "error": 0.04245349284862771,
+            "support": 0.9697865353037767,
+            "median": 0.03830065429210663,
+            "meanObservation": 17.206569590247206
+          }
+        },
+        {
+          "normalShiftM": 7.0,
+          "fit": {
+            "error": 0.0420642652722034,
+            "support": 0.9727422003284072,
+            "median": 0.03816993633906046,
+            "meanObservation": 17.107697501688047
+          }
+        }
+      ],
+      "normalFitM": 2.0,
+      "selectedNormalM": 2.0,
+      "boundaryFitRejected": false,
+      "fitDomain": "[-5,7]m",
+      "validationAtZeroNormal": {
+        "error": 0.04693922875215507,
+        "support": 0.8912972085385878,
+        "median": 0.03157485365158036,
+        "meanObservation": 6.057111274871039
+      },
+      "validationAtFitNormal": {
+        "error": 0.03798697327731827,
+        "support": 0.9556650246305419,
+        "median": 0.03058823347091675,
+        "meanObservation": 6.130584192439863
+      },
+      "validationUsedForCandidateSelection": true
+    },
+    {
+      "way": "178410325",
+      "edge": 4,
+      "trial": [
+        {
+          "normalShiftM": 0.0,
+          "fit": {
+            "error": 0.11239055229751935,
+            "support": 0.3727144866385373,
+            "median": 0.030936817328135174,
+            "meanObservation": 7.311949685534591
+          }
+        },
+        {
+          "normalShiftM": 0.5,
+          "fit": {
+            "error": 0.11249324469479847,
+            "support": 0.37130801687763715,
+            "median": 0.03219697472046722,
+            "meanObservation": 7.141414141414141
+          }
+        },
+        {
+          "normalShiftM": 1.0,
+          "fit": {
+            "error": 0.11202387714288879,
+            "support": 0.37130801687763715,
+            "median": 0.03006536141037941,
+            "meanObservation": 6.8813131313131315
+          }
+        },
+        {
+          "normalShiftM": 1.5,
+          "fit": {
+            "error": 0.11276678716976005,
+            "support": 0.3652133145804032,
+            "median": 0.02919389804204305,
+            "meanObservation": 6.622593068035943
+          }
+        },
+        {
+          "normalShiftM": 2.0,
+          "fit": {
+            "error": 0.11278878961758704,
+            "support": 0.36380684481950304,
+            "median": 0.029411766678094864,
+            "meanObservation": 6.376288659793815
+          }
+        },
+        {
+          "normalShiftM": 2.5,
+          "fit": {
+            "error": 0.1139420168827658,
+            "support": 0.3534927332395687,
+            "median": 0.02788671354452769,
+            "meanObservation": 6.1923076923076925
+          }
+        },
+        {
+          "normalShiftM": 3.0,
+          "fit": {
+            "error": 0.11433478577786296,
+            "support": 0.3492733239568683,
+            "median": 0.02810457907617092,
+            "meanObservation": 5.995973154362416
+          }
+        },
+        {
+          "normalShiftM": 3.5,
+          "fit": {
+            "error": 0.11459138391516256,
+            "support": 0.3483356774496015,
+            "median": 0.029281044006347658,
+            "meanObservation": 5.69179004037685
+          }
+        },
+        {
+          "normalShiftM": 4.0,
+          "fit": {
+            "error": 0.11475624013166225,
+            "support": 0.346460384435068,
+            "median": 0.02832244336605072,
+            "meanObservation": 5.412719891745602
+          }
+        },
+        {
+          "normalShiftM": 4.5,
+          "fit": {
+            "error": 0.11589275489316518,
+            "support": 0.336615096108767,
+            "median": 0.02788671230276426,
+            "meanObservation": 5.252089136490251
+          }
+        },
+        {
+          "normalShiftM": 5.0,
+          "fit": {
+            "error": 0.11565392544103761,
+            "support": 0.3389592123769339,
+            "median": 0.0277777761220932,
+            "meanObservation": 5.022130013831259
+          }
+        }
+      ],
+      "normalFitM": 1.0,
+      "selectedNormalM": 2.0,
+      "boundaryFitRejected": false,
+      "fitDomain": "Geometry prior0\u20135m from observed turret, conservative shared registration fallback",
+      "validationAtZeroNormal": {
+        "error": 0.14602893426712205,
+        "support": 0.1045475855602438,
+        "median": 0.025708059469858806,
+        "meanObservation": 3.991031390134529
+      },
+      "validationAtFitNormal": {
+        "error": 0.14865340484435605,
+        "support": 0.08626347866854196,
+        "median": 0.02614379208534956,
+        "meanObservation": 3.869565217391304
+      },
+      "validationUsedForCandidateSelection": true
+    }
+  ],
+  "faces": [
+    {
+      "way": "178410323",
+      "edge": 0,
+      "startXZ": [
+        34.54249485122524,
+        452.9760809339264
+      ],
+      "endXZ": [
+        46.18340021132222,
+        491.65028171381493
+      ],
+      "topY": 24.45,
+      "bottomY": -5.5602907484100275,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "atlas": null
+    },
+    {
+      "way": "178410323",
+      "edge": 1,
+      "startXZ": [
+        46.18340021132222,
+        491.65028171381493
+      ],
+      "endXZ": [
+        84.19005197113117,
+        480.19497008402317
+      ],
+      "topY": 24.45,
+      "bottomY": -5.5602907484100275,
+      "atlas": "178410323-edge-01-dusk-private.png",
+      "supportMap": "178410323-edge-01-contributors-private.png",
+      "widthTexels": 379,
+      "heightTexels": 286,
+      "supportedTexels": 57245,
+      "supportedAreaM2": 629.134332774365,
+      "faceAreaM2": 1191.2723708052147,
+      "trainSupportViews": 13,
+      "medianCorroborationSpanM": 67.0367487945914,
+      "appearanceCameraReserve": [
+        {
+          "viewIndex": 48,
+          "samples": 38436,
+          "consensusRGBMAE": 0.1719934493303299,
+          "oneSupportedSourceRGBMAE": 0.1723390519618988
+        },
+        {
+          "viewIndex": 56,
+          "samples": 28936,
+          "consensusRGBMAE": 0.185225248336792,
+          "oneSupportedSourceRGBMAE": 0.18561851978302002
+        },
+        {
+          "viewIndex": 60,
+          "samples": 46775,
+          "consensusRGBMAE": 0.08926310390233994,
+          "oneSupportedSourceRGBMAE": 0.0897936001420021
+        },
+        {
+          "viewIndex": 64,
+          "samples": 55511,
+          "consensusRGBMAE": 0.1063886508345604,
+          "oneSupportedSourceRGBMAE": 0.10674038529396057
+        },
+        {
+          "viewIndex": 69,
+          "samples": 56107,
+          "consensusRGBMAE": 0.03662416711449623,
+          "oneSupportedSourceRGBMAE": 0.037340812385082245
+        },
+        {
+          "viewIndex": 75,
+          "samples": 42123,
+          "consensusRGBMAE": 0.04043456166982651,
+          "oneSupportedSourceRGBMAE": 0.04080946370959282
+        }
+      ]
+    },
+    {
+      "way": "178410323",
+      "edge": 2,
+      "startXZ": [
+        84.19005197113117,
+        480.19497008402317
+      ],
+      "endXZ": [
+        72.53962829159929,
+        441.53190177386927
+      ],
+      "topY": 24.45,
+      "bottomY": -5.5602907484100275,
+      "atlas": "178410323-edge-02-dusk-private.png",
+      "supportMap": "178410323-edge-02-contributors-private.png",
+      "widthTexels": 385,
+      "heightTexels": 286,
+      "supportedTexels": 60911,
+      "supportedAreaM2": 670.3602551940037,
+      "faceAreaM2": 1211.8232782159503,
+      "trainSupportViews": 22,
+      "medianCorroborationSpanM": 144.891042198528,
+      "appearanceCameraReserve": [
+        {
+          "viewIndex": 40,
+          "samples": 45414,
+          "consensusRGBMAE": 0.08602452278137207,
+          "oneSupportedSourceRGBMAE": 0.08577746897935867
+        },
+        {
+          "viewIndex": 48,
+          "samples": 44431,
+          "consensusRGBMAE": 0.06156341731548309,
+          "oneSupportedSourceRGBMAE": 0.06203879788517952
+        },
+        {
+          "viewIndex": 56,
+          "samples": 31346,
+          "consensusRGBMAE": 0.07025796175003052,
+          "oneSupportedSourceRGBMAE": 0.07102227210998535
+        },
+        {
+          "viewIndex": 60,
+          "samples": 23607,
+          "consensusRGBMAE": 0.07366348803043365,
+          "oneSupportedSourceRGBMAE": 0.07428476959466934
+        },
+        {
+          "viewIndex": 64,
+          "samples": 52876,
+          "consensusRGBMAE": 0.07679115235805511,
+          "oneSupportedSourceRGBMAE": 0.07780035585165024
+        },
+        {
+          "viewIndex": 69,
+          "samples": 51690,
+          "consensusRGBMAE": 0.06359399855136871,
+          "oneSupportedSourceRGBMAE": 0.06485357135534286
+        },
+        {
+          "viewIndex": 75,
+          "samples": 42108,
+          "consensusRGBMAE": 0.07433448731899261,
+          "oneSupportedSourceRGBMAE": 0.07538853585720062
+        }
+      ]
+    },
+    {
+      "way": "178410323",
+      "edge": 3,
+      "startXZ": [
+        72.53962829159929,
+        441.53190177386927
+      ],
+      "endXZ": [
+        34.54249485122524,
+        452.9760809339264
+      ],
+      "topY": 24.45,
+      "bottomY": -5.5602907484100275,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "atlas": null
+    },
+    {
+      "way": "178410325",
+      "edge": 0,
+      "startXZ": [
+        7.35817293141575,
+        420.45813606399867
+      ],
+      "endXZ": [
+        16.990712771713874,
+        452.94268352393163
+      ],
+      "topY": 16.9,
+      "bottomY": -5.5602907484100275,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "atlas": null
+    },
+    {
+      "way": "178410325",
+      "edge": 1,
+      "startXZ": [
+        16.990712771713874,
+        452.94268352393163
+      ],
+      "endXZ": [
+        54.5595218118167,
+        441.7990810538275
+      ],
+      "topY": 16.9,
+      "bottomY": -5.5602907484100275,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "atlas": null
+    },
+    {
+      "way": "178410325",
+      "edge": 2,
+      "startXZ": [
+        54.5595218118167,
+        441.7990810538275
+      ],
+      "endXZ": [
+        55.40665229157159,
+        444.64899337390943
+      ],
+      "topY": 16.9,
+      "bottomY": -5.5602907484100275,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "atlas": null
+    },
+    {
+      "way": "178410325",
+      "edge": 3,
+      "startXZ": [
+        55.40665229157159,
+        444.64899337390943
+      ],
+      "endXZ": [
+        71.13091693136856,
+        439.99562091410934
+      ],
+      "topY": 16.9,
+      "bottomY": -5.5602907484100275,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "atlas": null
+    },
+    {
+      "way": "178410325",
+      "edge": 4,
+      "startXZ": [
+        71.13091693136856,
+        439.99562091410934
+      ],
+      "endXZ": [
+        60.65124661131556,
+        404.6611611340944
+      ],
+      "topY": 16.9,
+      "bottomY": -5.5602907484100275,
+      "atlas": "178410325-edge-04-dusk-private.png",
+      "supportMap": "178410325-edge-04-contributors-private.png",
+      "widthTexels": 352,
+      "heightTexels": 214,
+      "supportedTexels": 9340,
+      "supportedAreaM2": 102.63872848930828,
+      "faceAreaM2": 827.7912355077746,
+      "trainSupportViews": 33,
+      "medianCorroborationSpanM": 78.91315830720134,
+      "appearanceCameraReserve": [
+        {
+          "viewIndex": 12,
+          "samples": 3619,
+          "consensusRGBMAE": 0.08979085087776184,
+          "oneSupportedSourceRGBMAE": 0.0900992825627327
+        },
+        {
+          "viewIndex": 48,
+          "samples": 4825,
+          "consensusRGBMAE": 0.07076632231473923,
+          "oneSupportedSourceRGBMAE": 0.07024145871400833
+        },
+        {
+          "viewIndex": 56,
+          "samples": 6213,
+          "consensusRGBMAE": 0.08289077132940292,
+          "oneSupportedSourceRGBMAE": 0.08346445858478546
+        },
+        {
+          "viewIndex": 64,
+          "samples": 726,
+          "consensusRGBMAE": 0.27138227224349976,
+          "oneSupportedSourceRGBMAE": 0.27132827043533325
+        },
+        {
+          "viewIndex": 69,
+          "samples": 1850,
+          "consensusRGBMAE": 0.057440176606178284,
+          "oneSupportedSourceRGBMAE": 0.058177001774311066
+        },
+        {
+          "viewIndex": 75,
+          "samples": 3257,
+          "consensusRGBMAE": 0.07535810768604279,
+          "oneSupportedSourceRGBMAE": 0.07606261968612671
+        }
+      ]
+    },
+    {
+      "way": "178410325",
+      "edge": 5,
+      "startXZ": [
+        60.65124661131556,
+        404.6611611340944
+      ],
+      "endXZ": [
+        7.35817293141575,
+        420.45813606399867
+      ],
+      "topY": 16.9,
+      "bottomY": -5.5602907484100275,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "atlas": null
+    }
+  ],
+  "wholeAppearanceReserveFixedUpperWall": [
+    {
+      "way": "178410323",
+      "edge": 1,
+      "views": [
+        {
+          "samples": 45594,
+          "RGBMAE": 0.158552885055542
+        },
+        {
+          "samples": 45594,
+          "RGBMAE": 0.16339077055454254
+        },
+        {
+          "samples": 45594,
+          "RGBMAE": 0.1779131144285202
+        },
+        {
+          "samples": 6736,
+          "RGBMAE": 0.16596262156963348
+        },
+        {
+          "samples": 45594,
+          "RGBMAE": 0.2136414796113968
+        }
+      ]
+    },
+    {
+      "way": "178410323",
+      "edge": 2,
+      "views": [
+        {
+          "samples": 46278,
+          "RGBMAE": 0.13218596577644348
+        },
+        {
+          "samples": 46278,
+          "RGBMAE": 0.1559140682220459
+        },
+        {
+          "samples": 46278,
+          "RGBMAE": 0.22276219725608826
+        },
+        {
+          "samples": 46278,
+          "RGBMAE": 0.3049079179763794
+        },
+        {
+          "samples": 46278,
+          "RGBMAE": 0.13731321692466736
+        },
+        {
+          "samples": 31347,
+          "RGBMAE": 0.13671518862247467
+        },
+        {
+          "samples": 27096,
+          "RGBMAE": 0.11409644037485123
+        },
+        {
+          "samples": 46278,
+          "RGBMAE": 0.12661124765872955
+        },
+        {
+          "samples": 46278,
+          "RGBMAE": 0.12787090241909027
+        },
+        {
+          "samples": 46278,
+          "RGBMAE": 0.16251587867736816
+        }
+      ]
+    },
+    {
+      "way": "178410325",
+      "edge": 4,
+      "views": [
+        {
+          "samples": 8651,
+          "RGBMAE": 0.38999035954475403
+        },
+        {
+          "samples": 8651,
+          "RGBMAE": 0.4423864185810089
+        },
+        {
+          "samples": 8651,
+          "RGBMAE": 0.46359431743621826
+        },
+        {
+          "samples": 8651,
+          "RGBMAE": 0.45485180616378784
+        },
+        {
+          "samples": 3827,
+          "RGBMAE": 0.19149523973464966
+        },
+        {
+          "samples": 5296,
+          "RGBMAE": 0.17509356141090393
+        },
+        {
+          "samples": 8651,
+          "RGBMAE": 0.141876682639122
+        },
+        {
+          "samples": 8651,
+          "RGBMAE": 0.15652231872081757
+        },
+        {
+          "samples": 8651,
+          "RGBMAE": 0.1737212836742401
+        },
+        {
+          "samples": 8651,
+          "RGBMAE": 0.20452991127967834
+        }
+      ]
+    }
+  ],
+  "totalSupportedTexels": 127496,
+  "totalSupportedAreaM2": 1402.133316457677,
+  "trainBakeViews": 22,
+  "refinedValidationViews": 7,
+  "wholeReservedPhotographsWithAvailableSource": 10,
+  "limits": "Mapped translated footprint candidate, not measured survey; regularized source camera positions and source dusk appearance not albedo. Lower walls often unobserved/occluded; transparency marks unsupported samples, not physical holes. Refined validation used for shift selection, true whole reserved registered poses evaluated without static masks at upper wall, includes occlusions/pose errors. No actual render or exact roof/back architecture claim."
+}
