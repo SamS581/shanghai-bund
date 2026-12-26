@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "patchMaskPixels": 3514,
+      "allModeledLowBankPixels": 97529,
+      "role": "whole-photo native holdout"
+    },
+    {
+      "case": "holdout--83",
+      "patchMaskPixels": 2947,
+      "allModeledLowBankPixels": 84721,
+      "role": "whole-photo native holdout"
+    },
+    {
+      "case": "holdout-121",
+      "patchMaskPixels": 2038,
+      "allModeledLowBankPixels": 64213,
+      "role": "whole-photo native holdout"
+    }
+  ],
+  "limits": "Projected visible authored geometry ROI for source-trained light cells. Holdout RGB never used to choose lights. Model occlusion only."
+}

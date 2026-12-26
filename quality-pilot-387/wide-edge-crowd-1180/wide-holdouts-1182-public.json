@@ -1,0 +1,19 @@
+{
+  "views": [
+    {
+      "key": "north-reserve",
+      "wideROIPixels": 48261,
+      "wideSourceCoverage": 0.2560659745964651,
+      "edgeROIPixels": 31292,
+      "edgeSourceCoverage": 0.1581873961395884
+    },
+    {
+      "key": "south-reserve",
+      "wideROIPixels": 59580,
+      "wideSourceCoverage": 0.29991607922121516,
+      "edgeROIPixels": 43418,
+      "edgeSourceCoverage": 0.30114238334331384
+    }
+  ],
+  "limits": "Fixed world-projected full promenade volume and outside-navigation side subvolume over 4\u201342m. Regions may overlap in image; aggregate person-class coverage only. Whole-photo holds excluded from placement."
+}

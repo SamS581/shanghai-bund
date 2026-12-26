@@ -1,0 +1,54 @@
+{
+  "regions": {
+    "upperClockStone": {
+      "pixels": 3051,
+      "baseMAE": 0.22933529317378998,
+      "prior2025AtlasMAE": 0.229361429810524,
+      "modernProjectionMAE": 0.2241840958595276,
+      "relativeImprovementVsBasePct": 2.246142424471409
+    },
+    "lantern": {
+      "pixels": 3177,
+      "baseMAE": 0.2553981840610504,
+      "prior2025AtlasMAE": 0.25532615184783936,
+      "modernProjectionMAE": 0.3147471249103546,
+      "relativeImprovementVsBasePct": -23.237808470524367
+    },
+    "upperShaft": {
+      "pixels": 6522,
+      "baseMAE": 0.14018073678016663,
+      "prior2025AtlasMAE": 0.1402049958705902,
+      "modernProjectionMAE": 0.305775910615921,
+      "relativeImprovementVsBasePct": -118.129764216779
+    },
+    "terraceCornice": {
+      "pixels": 20960,
+      "baseMAE": 0.21413074433803558,
+      "prior2025AtlasMAE": 0.2141798734664917,
+      "modernProjectionMAE": 0.24561798572540283,
+      "relativeImprovementVsBasePct": -14.704680303945604
+    },
+    "HSBCDome": {
+      "pixels": 5201,
+      "baseMAE": 0.5334135293960571,
+      "prior2025AtlasMAE": 0.5335808992385864,
+      "modernProjectionMAE": 0.46055975556373596,
+      "relativeImprovementVsBasePct": 13.65802886829809
+    },
+    "front": {
+      "pixels": 16693,
+      "baseMAE": 0.14458395540714264,
+      "prior2025AtlasMAE": 0.15536503493785858,
+      "modernProjectionMAE": 0.15291361510753632,
+      "relativeImprovementVsBasePct": -5.761123132188284
+    },
+    "side": {
+      "pixels": 6421,
+      "baseMAE": 0.05808086693286896,
+      "prior2025AtlasMAE": 0.06757626682519913,
+      "modernProjectionMAE": 0.05755888670682907,
+      "relativeImprovementVsBasePct": 0.8987128698392244
+    }
+  },
+  "limits": "Independent 2014 CC0 reserve: modern 2025 lights differ in time/exposure. Region metrics are descriptive. Translated walking-eye is actual rendered candidate, not matched reference."
+}

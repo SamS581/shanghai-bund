@@ -1,0 +1,111 @@
+{
+  "trainViews": 16,
+  "supportedPixelObservations": 365725,
+  "brightPixelObservations": 40093,
+  "qualifiedLightCells": 420,
+  "objects": 20,
+  "medianBrightViews": 4.0,
+  "rankedObjects": [
+    {
+      "object": "solid north context 1561003242",
+      "cells": 144,
+      "independentViewMedian": 4.0
+    },
+    {
+      "object": "solid north context 446933527",
+      "cells": 62,
+      "independentViewMedian": 5.0
+    },
+    {
+      "object": "solid north context 446933519",
+      "cells": 48,
+      "independentViewMedian": 5.0
+    },
+    {
+      "object": "solid north context 656626139",
+      "cells": 41,
+      "independentViewMedian": 3.0
+    },
+    {
+      "object": "solid north context 534041306",
+      "cells": 33,
+      "independentViewMedian": 3.0
+    },
+    {
+      "object": "solid north context 293504473",
+      "cells": 27,
+      "independentViewMedian": 4.0
+    },
+    {
+      "object": "solid building ovt-9c6ad63c-fb4f-4a90-b90d-4df1eddcc2cb",
+      "cells": 13,
+      "independentViewMedian": 3.0
+    },
+    {
+      "object": "solid north context 446937832",
+      "cells": 8,
+      "independentViewMedian": 4.0
+    },
+    {
+      "object": "solid north context 177714724",
+      "cells": 7,
+      "independentViewMedian": 3.0
+    },
+    {
+      "object": "solid north context 446933531",
+      "cells": 6,
+      "independentViewMedian": 4.0
+    },
+    {
+      "object": "solid north context 442978949",
+      "cells": 5,
+      "independentViewMedian": 4.0
+    },
+    {
+      "object": "solid north context 446933529",
+      "cells": 5,
+      "independentViewMedian": 3.0
+    },
+    {
+      "object": "solid north context 612410366",
+      "cells": 4,
+      "independentViewMedian": 3.5
+    },
+    {
+      "object": "solid building ovt-bc69001b-d777-4fd3-a146-dd56e8083768",
+      "cells": 4,
+      "independentViewMedian": 3.5
+    },
+    {
+      "object": "solid north context 446939503",
+      "cells": 4,
+      "independentViewMedian": 3.5
+    },
+    {
+      "object": "solid north context 446937834",
+      "cells": 4,
+      "independentViewMedian": 4.0
+    },
+    {
+      "object": "solid north context 446933532",
+      "cells": 2,
+      "independentViewMedian": 4.5
+    },
+    {
+      "object": "solid north context 1318376929",
+      "cells": 1,
+      "independentViewMedian": 3.0
+    },
+    {
+      "object": "solid north context 292818817",
+      "cells": 1,
+      "independentViewMedian": 3.0
+    },
+    {
+      "object": "solid building ovt-2b8b21d3-9790-4e21-b700-49c104c0f78e",
+      "cells": 1,
+      "independentViewMedian": 3.0
+    }
+  ],
+  "limits": "Native train dusk color/contrast on projected authored low-bank faces, semantic building and closer stereo occluder gate, \u22653 independent bright views per fixed cell. Not measured true facade or absolute night radiance. Actual heldout render required."
+}
