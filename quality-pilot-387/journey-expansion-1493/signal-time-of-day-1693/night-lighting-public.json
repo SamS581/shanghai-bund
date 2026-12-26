@@ -1,0 +1,278 @@
+{
+  "mode": "night",
+  "sourceEvidence": "CP834 nearby actual six night and six day photos; no camera pose or direct texture projection for alternate light",
+  "convertedProjectedRadianceMaterials": [
+    "1637 dark granite promenade setts",
+    "1637 dark granite seating band",
+    "1637 pale gray stone slabs",
+    "1651 upper promenade observed atlas and fine stone",
+    "1656 Jin Yan building facade 2",
+    "1656 Jin Yan building facade 3",
+    "1656 Jin Yan building facade 4",
+    "1656 adjacent mapped building south of Bright facade 1",
+    "1672 projected 407 east dusk Pearl structural concrete",
+    "1672 projected 407 east dusk context glass curtainwall",
+    "1672 projected 407 east dusk context masonry with modeled windo",
+    "1672 projected 407 east dusk measured eastFacadeLandmarks",
+    "1672 projected 407 east dusk measured pearlLandmark",
+    "1672 projected 407 east dusk measured upperLandmarks",
+    "1678 architecture 1665 blue construction perimeter barrier",
+    "1678 architecture 1665 carved pale limestone trim",
+    "1678 architecture 1665 construction fabric subtle horizontal se",
+    "1678 architecture 1665 covered facade support seam",
+    "1678 architecture 1665 dark painted metal sash",
+    "1678 architecture 1665 historical dark glass",
+    "1678 architecture 1665 inferred warm interior behind glass",
+    "1678 architecture 1665 observed blue-gray construction fabric",
+    "1678 architecture 1665 shadowed limestone plinth",
+    "1678 architecture 1665 unobserved warm gray roof",
+    "1678 architecture 1665 warm gray heritage limestone",
+    "1678 architecture 1679 dark historic recess",
+    "1678 architecture 1679 dark iron frame",
+    "1678 architecture 1679 estimated rear roof",
+    "1678 architecture 1679 gray observed scaffold fabric",
+    "1678 architecture 1679 limestone trim",
+    "1678 architecture 1679 warm historic ashlar",
+    "1688 landmark 873 blue grey glazed offices",
+    "1688 landmark 873 crown pale metallic bands",
+    "1688 landmark 873 crown stainless ribs",
+    "1688 landmark 873 dark concrete spandrels",
+    "1688 landmark 873 dark upper roof",
+    "1688 landmark 873 occupied window subtle warm light",
+    "1688 landmark 873 silver limestone vertical piers",
+    "1688 landmark 921 Union aluminium corners",
+    "1688 landmark 921 Union dark glazed panel",
+    "1688 landmark 921 Union occupied offices",
+    "1688 landmark 921 Union roof cap",
+    "1688 landmark 921 Union smoked glass",
+    "1688 landmark Gaodeng dark window frame recess estimated",
+    "1688 landmark Gaodeng dark window glazing estimated",
+    "1688 landmark Gaodeng lighter horizontal masonry bands estimate",
+    "1688 landmark Gaodeng muted reddish-brown masonry, estimated ph",
+    "1688 landmark Gaodeng shaded roof flat concrete estimated"
+  ],
+  "emissionAdjustedMaterials": [
+    "1651 Signal Tower dim warm evening window/door highlight",
+    "1661 warm luminaire diffuser",
+    "1672 projected 407 east dusk Pearl structural concrete",
+    "1672 projected 407 east dusk context glass curtainwall",
+    "1672 projected 407 east dusk context masonry with modeled windo",
+    "1672 projected 407 east dusk measured pearlLandmark",
+    "1678 architecture 1665 inferred warm interior behind glass",
+    "1688 landmark 873 occupied window subtle warm light",
+    "1688 landmark 921 Union occupied offices"
+  ],
+  "disabledDuskLights": [
+    "soft physical daylight",
+    "1661 warm city street pool",
+    "1661 warm city street pool.001",
+    "1661 warm city street pool.002",
+    "1661 warm city street pool.003",
+    "1661 warm city street pool.004",
+    "1661 warm city street pool.005",
+    "1661 warm city street pool.006"
+  ],
+  "explicitLights": [
+    {
+      "kind": "SPOT",
+      "name": "1693 modeled fixture warm pool 0",
+      "locXYZ": [
+        133.8760528564453,
+        1.1499997973442078,
+        521.9921752929688
+      ],
+      "targetXYZ": [
+        133.8760528564453,
+        -4.850000202655792,
+        521.9921752929688
+      ],
+      "energy": 1000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 modeled fixture warm pool 1",
+      "locXYZ": [
+        126.39286956787109,
+        1.1499997973442078,
+        527.6809204101562
+      ],
+      "targetXYZ": [
+        126.39286956787109,
+        -4.850000202655792,
+        527.6809204101562
+      ],
+      "energy": 1000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 modeled fixture warm pool 2",
+      "locXYZ": [
+        140.9076385498047,
+        1.1499997973442078,
+        545.9486389160156
+      ],
+      "targetXYZ": [
+        140.9076385498047,
+        -4.850000202655792,
+        545.9486389160156
+      ],
+      "energy": 1000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 modeled fixture warm pool 3",
+      "locXYZ": [
+        187.57790832519532,
+        1.1499997973442078,
+        596.9563293457031
+      ],
+      "targetXYZ": [
+        187.57790832519532,
+        -4.850000202655792,
+        596.9563293457031
+      ],
+      "energy": 1000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 modeled fixture warm pool 4",
+      "locXYZ": [
+        224.01275634765625,
+        1.2329103350639343,
+        597.5926132202148
+      ],
+      "targetXYZ": [
+        224.01275634765625,
+        -4.767089664936066,
+        597.5926132202148
+      ],
+      "energy": 1000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 modeled fixture warm pool 5",
+      "locXYZ": [
+        224.01275634765625,
+        1.2329103350639343,
+        597.7961120605469
+      ],
+      "targetXYZ": [
+        224.01275634765625,
+        -4.767089664936066,
+        597.7961120605469
+      ],
+      "energy": 1000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 modeled fixture warm pool 6",
+      "locXYZ": [
+        200.8741943359375,
+        1.1499997973442078,
+        588.5797607421875
+      ],
+      "targetXYZ": [
+        200.8741943359375,
+        -4.850000202655792,
+        588.5797607421875
+      ],
+      "energy": 1000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 modeled fixture warm pool 7",
+      "locXYZ": [
+        207.35648193359376,
+        1.1499997973442078,
+        581.7723999023438
+      ],
+      "targetXYZ": [
+        207.35648193359376,
+        -4.850000202655792,
+        581.7723999023438
+      ],
+      "energy": 1000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 inferred historic facade wash 0",
+      "locXYZ": [
+        175.0,
+        -2.0,
+        522.0
+      ],
+      "targetXYZ": [
+        145.0,
+        9.0,
+        522.0
+      ],
+      "energy": 28000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 inferred historic facade wash 1",
+      "locXYZ": [
+        175.0,
+        -2.0,
+        544.0
+      ],
+      "targetXYZ": [
+        145.0,
+        9.0,
+        544.0
+      ],
+      "energy": 28000.0,
+      "inferred": true
+    },
+    {
+      "kind": "SPOT",
+      "name": "1693 inferred historic facade wash 2",
+      "locXYZ": [
+        175.0,
+        -2.0,
+        563.0
+      ],
+      "targetXYZ": [
+        145.0,
+        9.0,
+        563.0
+      ],
+      "energy": 28000.0,
+      "inferred": true
+    },
+    {
+      "kind": "AREA",
+      "locXYZ": [
+        205.5,
+        4.0,
+        541.0
+      ],
+      "energy": 550.0,
+      "inferred": true
+    }
+  ],
+  "limits": "Same physical geometry and existing mask/depth gates. Source dusk radiance approximates diffuse reflectance in alternate illumination; material albedo not photometrically recovered. Day sun real same-date direction; night lamps and architecture wash approximate, not surveyed exact fixtures or a verified city lighting program. Actual 3D preview, not concept art.",
+  "actualPreviewViews": [
+    {
+      "view": "east-walk",
+      "seconds": 17.482097148895264
+    },
+    {
+      "view": "west-walk",
+      "seconds": 9.009317636489868
+    },
+    {
+      "view": "north-walk",
+      "seconds": 6.9194114208221436
+    }
+  ]
+}
