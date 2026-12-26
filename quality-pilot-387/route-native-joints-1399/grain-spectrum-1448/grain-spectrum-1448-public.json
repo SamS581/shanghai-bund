@@ -1,0 +1,85 @@
+{
+  "metricPatchSizeM": 0.32,
+  "texelM": 0.005,
+  "physicalBands": [
+    "fine 5\u201315 mm",
+    "medium 15\u201340 mm",
+    "coarse 40\u2013100 mm"
+  ],
+  "uniqueTrainingCameras": 32,
+  "classes": {
+    "light": {
+      "fitCameraCount": 24,
+      "cameraReserveCount": 8,
+      "fitPatchCount": 118,
+      "cameraReservePatchCount": 57,
+      "fitRelativeLogBandRMS": [
+        0.023340965155512094,
+        0.025775310583412647,
+        0.02400905266404152
+      ],
+      "reserveRelativeLogBandRMS": [
+        0.029326767660677433,
+        0.02811512676998973,
+        0.026838399935513735
+      ],
+      "existingPhysicalTextureBandRMS": [
+        0.11753314360976219,
+        0.038750505074858665,
+        0.012105449102818966
+      ],
+      "fitToExistingBandRatios": [
+        0.19859049489061242,
+        0.6651606355483525,
+        1.9833260592083768
+      ],
+      "fitReserveRelativeDifference": [
+        0.2564505137334374,
+        0.09077741969413314,
+        0.11784501917102891
+      ],
+      "independentBandQualified": [
+        false,
+        true,
+        true
+      ]
+    },
+    "dark": {
+      "fitCameraCount": 6,
+      "cameraReserveCount": 3,
+      "fitPatchCount": 9,
+      "cameraReservePatchCount": 5,
+      "fitRelativeLogBandRMS": [
+        0.015438488684594631,
+        0.015139528084546328,
+        0.019720869604498148
+      ],
+      "reserveRelativeLogBandRMS": [
+        0.012238855473697186,
+        0.015869808848947287,
+        0.019714525900781155
+      ],
+      "existingPhysicalTextureBandRMS": [
+        0.07765008509159088,
+        0.017798805609345436,
+        0.005255590658634901
+      ],
+      "fitToExistingBandRatios": [
+        0.19882127194560592,
+        0.8505923609052267,
+        3.7523602741200723
+      ],
+      "fitReserveRelativeDifference": [
+        0.20725041655730297,
+        0.04823669273723222,
+        0.00032167464438517416
+      ],
+      "independentBandQualified": [
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "limits": "Actual source radiance relative spectrum, not absolute albedo or exact same-patch texture. Source camera interior patches, semantic and geometry grid exclusion; existing physical texture resampled at same metric scale. Candidate material changes require actual rendered source comparison."
+}

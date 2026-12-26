@@ -1,0 +1,5 @@
+# CP720 — physical-scale stone texture spectrum
+
+Rectified 189 valid 32 cm native source patches from 32 TRAIN-role cameras, at 5 mm sampling. The stronger light-stone sample distribution was 118 fit and 57 reserved patches, from 24 fit and eight reserved source cameras. The existing physical texture has excessive very fine contrast, but too little 40–100 mm coarse variation. Fine-band agreement and dark-stone camera support did not qualify. The medium and coarse light-stone source bands independently agreed within 9–12%.
+
+A constrained periodic filter of the existing source-native light stone texture, trained only on fit source camera aggregates, reduced its separately reserved source-spectrum error by 68.7% (intermediate band) and 33.0% (coarse band); fine band change was only -0.0045 log RMS. This is a relative material spectrum comparison, not whole scene rendering or absolute reflectance. The original dark texture and global color remain unchanged. 1450 actual same-camera test queued only if corrected 1437 dusk color passes its own whole-photo appearance gates. No new material selection yet.
