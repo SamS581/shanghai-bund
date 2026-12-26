@@ -1,0 +1,151 @@
+{
+  "oldFixtureTrianglesRemoved": 2944,
+  "newFixtureTriangles": 20958,
+  "actualFourTowerTargetRays": {
+    "jin-tip": [
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.1748060637075175,
+        "positionWorld": [
+          1437.4964599609375,
+          543.4889526367188,
+          430.88507080078125
+        ]
+      },
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.2157221620460479,
+        "positionWorld": [
+          1437.49951171875,
+          543.4635009765625,
+          430.8531799316406
+        ]
+      },
+      {
+        "name": "1619 real mapped twin crown candidate",
+        "mat": 5,
+        "distanceM": 204.34278590547632,
+        "positionWorld": [
+          1452.6734619140625,
+          417.07000732421875,
+          272.5653381347656
+        ]
+      }
+    ],
+    "jin-crown": [
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.3760744849206046,
+        "positionWorld": [
+          1437.4964599609375,
+          543.1963500976562,
+          430.88507080078125
+        ]
+      },
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.4240002102985656,
+        "positionWorld": [
+          1437.49951171875,
+          543.1607055664062,
+          430.8531799316406
+        ]
+      },
+      {
+        "name": "1619 real mapped twin crown candidate",
+        "mat": 7,
+        "distanceM": 232.0624902028134,
+        "positionWorld": [
+          1452.2083740234375,
+          371.594482421875,
+          277.41656494140625
+        ]
+      }
+    ],
+    "swfc-crest": [
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.8567779580113781,
+        "positionWorld": [
+          1439.009765625,
+          543.701171875,
+          431.01629638671875
+        ]
+      },
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.9183698339687891,
+        "positionWorld": [
+          1439.0628662109375,
+          543.6839599609375,
+          430.9902648925781
+        ]
+      },
+      {
+        "name": "1619 real mapped twin crown candidate",
+        "mat": 0,
+        "distanceM": 206.15086395874624,
+        "positionWorld": [
+          1615.169189453125,
+          486.62115478515625,
+          344.72723388671875
+        ]
+      }
+    ],
+    "swfc-97roof": [
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 2.0258296244325926,
+        "positionWorld": [
+          1439.009765625,
+          543.2579345703125,
+          431.01629638671875
+        ]
+      },
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 2.0930619176708727,
+        "positionWorld": [
+          1439.0628662109375,
+          543.2259521484375,
+          430.9902648925781
+        ]
+      },
+      {
+        "name": "1619 real mapped twin crown candidate",
+        "mat": 4,
+        "distanceM": 217.3114079998448,
+        "positionWorld": [
+          1609.154541015625,
+          441.0199890136719,
+          347.67340087890625
+        ]
+      }
+    ]
+  },
+  "camera": {
+    "name": "fixture-wide-panel40",
+    "cameraWorldXYZ": [
+      1444.2801109640454,
+      544.22,
+      437.79704904452535
+    ],
+    "forwardWorld": [
+      0.9248434305892687,
+      -0.1518483325209501,
+      -0.3487215404968263
+    ],
+    "horizontalFovDeg": 84
+  },
+  "limits": "Original procedural PBR material textures, reference-informed dimensions and locations, not exact surveyed current gallery or actual 118F elevator connection.",
+  "boundedPreviewTextureLimit": 1024,
+  "actualComparisonAssessment": "Same exact camera; isolated physical panel, polished floor and binocular geometry visible. Actual before 16spp native texture; after 16spp 1024 cap to avoid CPU OOM. Both RGB-only OIDN (raw PNGs retained). Not independent held-out-photo comparison; distant context and empty interior remain synthetic."
+}

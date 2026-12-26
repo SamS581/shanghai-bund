@@ -1,0 +1,104 @@
+{
+  "source": "Chatterjee.kaushik, View from the Shanghai Tower observatory deck (2019), CC BY-SA 4.0",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_the_Shanghai_Tower_observatory_deck.jpg",
+  "sourceSHA256": "1724a84cd3d3902b1d1d66b8863e05da65236363126d376c39d26ba7e895a6b5",
+  "exposure": "Canon EOS 5D Mark IV, 50 mm, 10 s at f/16 ISO100; historical single long exposure, tonemapped pixel stats not absolute radiance",
+  "regions": {
+    "far-west-illuminated-city": {
+      "normalizedBounds": [
+        0.011428571428571429,
+        0.0,
+        0.225,
+        0.14255091103965703
+      ],
+      "pixels": 916965,
+      "medianSRGBLuminance": 0.11541960895210504,
+      "p75": 0.18165883077085018,
+      "p95": 0.6309741392123693,
+      "brightFractionAbove025": 0.14482886478764184,
+      "brightFractionAbove06": 0.0526257817910171,
+      "medianBrightSRGB": [
+        0.5607843399047852,
+        0.4117647111415863,
+        0.29411765933036804
+      ]
+    },
+    "far-east-illuminated-city": {
+      "normalizedBounds": [
+        0.7014285714285714,
+        0.012861736334405145,
+        0.9464285714285714,
+        0.13719185423365488
+      ],
+      "pixels": 916822,
+      "medianSRGBLuminance": 0.06561411906033754,
+      "p75": 0.09827216057777405,
+      "p95": 0.33946824486255645,
+      "brightFractionAbove025": 0.07184927935847962,
+      "brightFractionAbove06": 0.02401338536815216,
+      "medianBrightSRGB": [
+        0.49803921580314636,
+        0.4274509847164154,
+        0.4431372582912445
+      ]
+    },
+    "near-white-facade": {
+      "normalizedBounds": [
+        0.12285714285714286,
+        0.7416934619506966,
+        0.17714285714285713,
+        0.8595927116827439
+      ],
+      "pixels": 192192,
+      "medianSRGBLuminance": 0.3879451047182083,
+      "p75": 0.7863270715594292,
+      "p95": 0.9211215733289719,
+      "brightFractionAbove025": 0.6650797119547119,
+      "brightFractionAbove06": 0.38874666999667,
+      "medianBrightSRGB": [
+        0.686274528503418,
+        0.6823529601097107,
+        0.7372549176216125
+      ]
+    },
+    "near-striped-facade": {
+      "normalizedBounds": [
+        0.27214285714285713,
+        0.8252947481243301,
+        0.3492857142857143,
+        0.9764201500535906
+      ],
+      "pixels": 350686,
+      "medianSRGBLuminance": 0.2923874622792006,
+      "p75": 0.5979561007812619,
+      "p95": 0.98404627546072,
+      "brightFractionAbove025": 0.5906052708120655,
+      "brightFractionAbove06": 0.24925431867824777,
+      "medianBrightSRGB": [
+        0.545098066329956,
+        0.48627451062202454,
+        0.3529411852359772
+      ]
+    },
+    "water-interior-excluding-shore": {
+      "normalizedBounds": [
+        0.125,
+        0.35476956055734193,
+        0.36428571428571427,
+        0.4758842443729904
+      ],
+      "pixels": 873144,
+      "medianSRGBLuminance": 0.07398588539361954,
+      "p75": 0.08322902263551951,
+      "p95": 0.11123058959394692,
+      "brightFractionAbove025": 0.0014201552092209303,
+      "brightFractionAbove06": 9.1622916723931e-06,
+      "medianBrightSRGB": [
+        0.27843138575553894,
+        0.3294117748737335,
+        0.30980393290519714
+      ]
+    }
+  },
+  "limits": "Selected visual regions broadly characterize historically photographed city/river appearance, not exact current window patterns, lighting output or individual building light positions. No reference image pixels are applied to geometry."
+}

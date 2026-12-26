@@ -41,8 +41,13 @@ A1=np.load(D7/'gallery-fixture-mesh.npz');V1=A1['vertices'];F1=A1['triangles'];M
 bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get()
 # Recheck actual four tower targets through glazing from same validated
 # camera C2, without moving that established camera.
+v=json.load(open(J/'shanghai-twin-upper-roofs-candidate/twin-upper-roofs-public.json'))['variants']['geographic']
 targets={'jin-tip':[v['jin']['centerXZ'][0],v['jin']['topWorldY'],v['jin']['centerXZ'][1]],'jin-crown':[v['jin']['centerXZ'][0],v['jin']['crown369_6WorldY'],v['jin']['centerXZ'][1]],'swfc-crest':[v['swfc']['centerXZ'][0],v['swfc']['topWorldY'],v['swfc']['centerXZ'][1]],'swfc-97roof':[v['swfc']['centerXZ'][0],v['swfc']['lowerBridgeRoofMaxWorldY'],v['swfc']['centerXZ'][1]]}
 # v is geographic report object from twin setup if still present, fixed
 # via explicit lookup below for robust script use.
 r={'oldFixtureTrianglesRemoved':cnt,'newFixtureTriangles':len(F1),'actualFourTowerTargetRays':{k:through(t)for k,t in targets.items()},'camera':ca,'limits':'Original procedural PBR material textures, reference-informed dimensions and locations, not exact surveyed current gallery or actual 118F elevator connection.'};(O/'fixture-integration-audit-public.json').write_text(json.dumps(r,indent=2));print(r,flush=True)
+# Bounded CPU preview: cap GPU/CPU texture working sets after two prior OOMs.
+# Retain original native textures on disk; this is not the quality target.
+s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.samples=16;s.cycles.use_denoising=False
+r['boundedPreviewTextureLimit']=1024;(O/'fixture-integration-audit-public.json').write_text(json.dumps(r,indent=2))
 if 'fixture-after'in sys.argv or '--'not in sys.argv:renderfixture('fixture-after')
