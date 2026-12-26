@@ -1,0 +1,92 @@
+{
+  "status": "geometry-only triangle audit of current candidate; no actual Blender scene collision or accessibility",
+  "meshChecks": {
+    "raised-far-guard-unselected.npz": {
+      "triangles": 204,
+      "finite": true,
+      "undirectedAllTwo": true,
+      "directedCancellation": true,
+      "minimumDoubleArea": 0.0002796300436959293,
+      "upwardTopTriangles": 34
+    },
+    "raised-far-curb-unselected.npz": {
+      "triangles": 24,
+      "finite": true,
+      "undirectedAllTwo": true,
+      "directedCancellation": true,
+      "minimumDoubleArea": 0.012481048448634055,
+      "upwardTopTriangles": 4
+    },
+    "raised-near-guard-unselected.npz": {
+      "triangles": 276,
+      "finite": true,
+      "undirectedAllTwo": true,
+      "directedCancellation": true,
+      "minimumDoubleArea": 0.0002802495010523852,
+      "upwardTopTriangles": 46
+    },
+    "raised-landing-strip-unselected.npz": {
+      "triangles": 12,
+      "finite": true,
+      "undirectedAllTwo": true,
+      "directedCancellation": true,
+      "minimumDoubleArea": 0.3870068703025222,
+      "upwardTopTriangles": 2
+    },
+    "separate-stair-side-inclined-rail-unselected.npz": {
+      "triangles": 84,
+      "finite": true,
+      "undirectedAllTwo": true,
+      "directedCancellation": true,
+      "minimumDoubleArea": 0.00032394224875575305,
+      "upwardTopTriangles": 14
+    }
+  },
+  "physicalFloorRays": {
+    "samples": 975,
+    "supported": 975,
+    "maxErrorM": 0.0011851428282432241,
+    "p95ErrorM": 0.0009980492296942645
+  },
+  "priorAvailableSurfaceOverlap": {
+    "west-full-ground-hires-1573/full-west-ground-mesh-private.npz": {
+      "projectedSamplesHit": 935,
+      "aboveNewFloor": 0,
+      "within2cm": 0,
+      "medianDeltaYIfHitM": -0.5209301410236507,
+      "minMaxDeltaIfHitM": [
+        -0.8028830590858391,
+        -0.15629554330877982
+      ]
+    },
+    "signal-outer-deck-1690/outer-deck-visual-candidate-private.npz": {
+      "projectedSamplesHit": 0
+    },
+    "signal-plaza-paving-bands-candidate/continuous-plaza-geometry-v1-private.npz": {
+      "projectedSamplesHit": 0
+    },
+    "signal-lower-terrace-1605/lower-terrace-mesh-private.npz": {
+      "projectedSamplesHit": 0
+    },
+    "signal-expanded-plane-1627/candidate-plane-mesh-private.npz": {
+      "projectedSamplesHit": 0
+    },
+    "signal-local-grade-candidate/local-grade-geometry-v1-private.npz": {
+      "projectedSamplesHit": 0
+    },
+    "signal-local-grade-candidate/upper-stair-visible-geometry-v1-private.npz": {
+      "projectedSamplesHit": 0
+    }
+  },
+  "existingSceneObjectCandidatesFromSourceScripts": {
+    "1651 retaining edges and inferred non-notch guard": "Combined earlier retaining/rail mesh; inspect local above-deck material IDs1/2 only. Previous 1692 clipping only 7.77m outer span, not new raised inland footprint. DO NOT hide globally.",
+    "actual west land underlying existing promenade": "Possible generic terrain, clip only cells actually occluding raised floor or visible stairs, not global underlying land.",
+    "1606 lower-terrace supported patches": "Preserve if below new elevated floor, no automatic cut.",
+    "1608 inferred local lower stone cell": "Same; clip only overlapping above candidate surface after actual ray test.",
+    "1626 inferred near-hull visibility skirt": "Same; may be legacy broad filler.",
+    "1690 limited mapped outer deck extension": "Retain. Prior separate bank-aligned 7.77m stretch lies outside new footprint; no weld.",
+    "1690 source-fit east bank rail 7.77m": "Retain; independent old bank segment, no overlap expected.",
+    "1690 inferred shallow stone curb 7.77m": "Retain."
+  },
+  "sceneLimit": "Exact current .blend object geometries not exported for local shore; available prior NPZ ray checks only. Native night export1695 is east skyline only, not local guard/ground. Parent should inspect current raycaster and scoped bmesh if needed."
+}

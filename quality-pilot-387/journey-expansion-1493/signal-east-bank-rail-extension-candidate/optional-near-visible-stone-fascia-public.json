@@ -1,0 +1,19 @@
+{
+  "status": "optional visible-side skirt only, not measured retaining wall or support certification",
+  "lengthM": 6.370235838657003,
+  "widthM": 0.1,
+  "groundHits": 65,
+  "groundSource": "1573 previous modeled west ground triangles; not real surveyed terrain",
+  "heightRangeM": [
+    0.15746211468068205,
+    0.638637461837825
+  ],
+  "triangles": 516,
+  "closedComponents": 1,
+  "positiveVolumeM3": 0.2693680576736062,
+  "limitations": [
+    "Actual near side source images show stone retaining face, but dimensions/stone pattern unknown. This narrow fascia simply fills a small visible void between source-line based terrace and previous modeled surface. Use only if actual render shows floating edge.",
+    "No far bank wall built; actual map shore and water untouched. No navigation or outside-deck extension.",
+    "Material2 gray stone and material6 concrete from terrace report. Geometry does not modify previous ground; no Blender render."
+  ]
+}

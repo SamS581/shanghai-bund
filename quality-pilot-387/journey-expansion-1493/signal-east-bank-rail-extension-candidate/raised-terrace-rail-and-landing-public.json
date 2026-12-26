@@ -1,0 +1,411 @@
+{
+  "status": "unselected source-fitted inland raised terrace rails and bounded visual landing; not shore edge or navigable stair/route",
+  "sourceMap": "\u00a9 OSM contributors ODbL1.0 way160033684; exact map segment69 used only as geographic reference for inland arrangement",
+  "sourceImages": {
+    "trainingFar": [
+      66,
+      67,
+      68
+    ],
+    "trainingNear": [
+      66,
+      67,
+      68
+    ],
+    "untouchedReserveForBoth": [
+      65
+    ],
+    "nearBaseTraining": [
+      66,
+      67
+    ],
+    "nearBaseReserve": [
+      65
+    ]
+  },
+  "perspective900wide": {
+    "W": 900,
+    "H": 900,
+    "F": 600,
+    "calibration": "same 1559 corrected C/R and 1666 orientation; larger vertical crop, y old+150"
+  },
+  "farRail": {
+    "anchorXZ": [
+      215.07457971003302,
+      538.2403584950018
+    ],
+    "tangentXZ": [
+      0.5423259086512041,
+      0.8401682026866083
+    ],
+    "inlandSetbackAtMapVertexM": 5.339734537810571,
+    "topY": -1.2408294909919677,
+    "lowestMetalY": -1.6449203933335206,
+    "curbFootY": -1.8547105767045227,
+    "extentSourceStationsM": {
+      "65": [
+        0.3162809439249652,
+        3.561904950365362
+      ],
+      "66": [
+        0.9604562052883814,
+        5.659591660859985
+      ],
+      "67": [
+        2.0851923729076303,
+        6.612596213510106
+      ],
+      "68": [
+        4.634038937295669,
+        7.347324787056345
+      ]
+    },
+    "chosenEndpointsXZ": [
+      [
+        215.6006358414247,
+        539.0553216516079
+      ],
+      [
+        219.05525187953285,
+        544.4071931027215
+      ]
+    ],
+    "trainingMedianPx": 0.9212448295081855,
+    "reserveMedianPx": 5.645770552532437,
+    "reserveMaxPx": 8.263336461792957,
+    "bankDistancesAtEndpointsM": [
+      5.400376706270562,
+      5.9118234534935565
+    ]
+  },
+  "nearRail": {
+    "anchorXZ": [
+      213.09714599741042,
+      539.4384245933331
+    ],
+    "tangentXZ": [
+      0.5350763523500379,
+      0.8448037033274524
+    ],
+    "topY": -1.2835041469350408,
+    "visiblePostFootY": -2.0454090593091134,
+    "extentSourceStationsRelativeFarM": {
+      "65": [
+        0.2935428886039732,
+        1.8667413521438176
+      ],
+      "66": [
+        0.8176181949789064,
+        4.760992397791312
+      ],
+      "67": [
+        3.1263450421024475,
+        7.494355728378611
+      ],
+      "68": [
+        5.977533018937701,
+        9.119289639110331
+      ]
+    },
+    "chosenEndpointsXZ": [
+      [
+        213.65141813074183,
+        540.3135354982219
+      ],
+      [
+        217.05998068689993,
+        545.6951343257886
+      ]
+    ],
+    "trainingMedianPx": 1.3560979095503045,
+    "reserveMedianPx": 2.7366062783314793,
+    "reserveMaxPx": 3.6559578796481635,
+    "postFootTrainingErrorsPx": [
+      1.3666758383107196,
+      -0.35679621372868375,
+      -0.7194089599722072,
+      -1.399573236024479,
+      6.63717010151743
+    ],
+    "postFootReserveErrorsPx": [
+      -6.380421628765084,
+      -2.998685162247986
+    ]
+  },
+  "landing": {
+    "lengthM": 6.37,
+    "widthMAtEnds": [
+      2.320032708271794,
+      2.374847305875934
+    ],
+    "grossAreaM2": 14.953192845060514,
+    "curbInsetM": 0.17,
+    "floorBoundaryXYZ": [
+      [
+        215.45780724696797,
+        -1.8547105767045227,
+        539.1475170560785
+      ],
+      [
+        218.91242328507613,
+        -1.8547105767045227,
+        544.4993885071922
+      ],
+      [
+        217.05998068689993,
+        -2.0454090593091134,
+        545.6951343257886
+      ],
+      [
+        213.65141813074183,
+        -2.0454090593091134,
+        540.3135354982219
+      ]
+    ],
+    "floorCrossHeightDifferenceM": 0.19069848260459077,
+    "nominalCrossSlopePct": [
+      8.219646297428419,
+      8.02992605599348
+    ],
+    "terrainClipRingXZ": [
+      [
+        215.45780724696797,
+        539.1475170560785
+      ],
+      [
+        218.91242328507613,
+        544.4993885071922
+      ],
+      [
+        217.05998068689993,
+        545.6951343257886
+      ],
+      [
+        213.65141813074183,
+        540.3135354982219
+      ]
+    ],
+    "nominalRaisedAbovePriorCentralCurbedDeckM": 0.8470624862816116,
+    "notNavigable": true
+  },
+  "separateStairSide": {
+    "lowerTopXYZ": [
+      216.30394412074318,
+      -2.1827006414499768,
+      536.6853080375254
+    ],
+    "upperTopXYZ": [
+      217.3410043892043,
+      -1.7327006414499768,
+      538.0159687856066
+    ],
+    "nominalRiseM": 0.44999999999999996,
+    "nominalRunM": 1.6870542453948034,
+    "fittingTrainingLower": [
+      64,
+      66
+    ],
+    "fittingTrainingUpper": [
+      64,
+      66,
+      67
+    ],
+    "sameFeatureReserve": [
+      65
+    ],
+    "pointErrorsPx": {
+      "lower_64": 10.739597935756999,
+      "lower_65": 4.4251941707487275,
+      "lower_66": 9.64084898020034,
+      "upper_64": 3.7283521391544925,
+      "upper_65": 8.084599498687535,
+      "upper_66": 4.769320490600349,
+      "upper_67": 12.893475206544052
+    },
+    "upperKinkDistanceToIndependentFarLineM": 2.0258703022636757,
+    "reasonSeparated": "Source point fit differs from independent straight-line solution near upper kink by meters; no welded stair or landing access created. 0.45m climb is consistent with three visible noses but counted risers/width unverified. Only the sloped guard diagnostic is built; actual staircase tread geometry remains unresolved."
+  },
+  "rejectedBankExtrusion": {
+    "actualSegment": 69,
+    "reason": "Forcing observed far raised rail to outer mapped shoreline yields lower, not higher, deck; train 7.77px, reserve65 15.04px, contradicts rising stair photographs. Preserved distinction."
+  },
+  "materials": [
+    {
+      "name": "far charcoal rectangular steel rail",
+      "rgb": [
+        0.045,
+        0.05,
+        0.052
+      ],
+      "roughness": 0.39,
+      "metallic": 0.68
+    },
+    {
+      "name": "six thin dark metal infill rods",
+      "rgb": [
+        0.115,
+        0.119,
+        0.12
+      ],
+      "roughness": 0.42,
+      "metallic": 0.68
+    },
+    {
+      "name": "stone curb gray",
+      "rgb": [
+        0.41,
+        0.41,
+        0.385
+      ],
+      "roughness": 0.88,
+      "metallic": 0.0
+    },
+    {
+      "name": "slightly lighter curb coping",
+      "rgb": [
+        0.49,
+        0.48,
+        0.45
+      ],
+      "roughness": 0.83,
+      "metallic": 0.0
+    },
+    {
+      "name": "near charcoal cap / painted uprights",
+      "rgb": [
+        0.058,
+        0.061,
+        0.073
+      ],
+      "roughness": 0.39,
+      "metallic": 0.68
+    },
+    {
+      "name": "nominal cool grey stone landing paving",
+      "rgb": [
+        0.43,
+        0.435,
+        0.43
+      ],
+      "roughness": 0.86,
+      "metallic": 0.0
+    },
+    {
+      "name": "earth/concrete terrace foundation",
+      "rgb": [
+        0.36,
+        0.355,
+        0.34
+      ],
+      "roughness": 0.9,
+      "metallic": 0.0
+    },
+    {
+      "name": "source-visible dark grey landing stripe hypothesis",
+      "rgb": [
+        0.27,
+        0.29,
+        0.3
+      ],
+      "roughness": 0.83,
+      "metallic": 0.0
+    }
+  ],
+  "meshes": {
+    "farGuard": {
+      "vertices": 136,
+      "triangles": 204,
+      "closedComponents": 17,
+      "boundsXYZ": [
+        [
+          215.56703186035156,
+          -1.664920449256897,
+          539.0336303710938
+        ],
+        [
+          219.08885192871094,
+          -1.2128294706344604,
+          544.4288940429688
+        ]
+      ],
+      "minTriangleDoubleAreaM2": 0.0002796300395857543
+    },
+    "farCurb": {
+      "vertices": 16,
+      "triangles": 24,
+      "closedComponents": 2,
+      "boundsXYZ": [
+        [
+          215.44940185546875,
+          -1.854710578918457,
+          538.9793701171875
+        ],
+        [
+          219.17288208007812,
+          -1.6409204006195068,
+          544.5048217773438
+        ]
+      ],
+      "minTriangleDoubleAreaM2": 0.01248104777187109
+    },
+    "nearGuard": {
+      "vertices": 184,
+      "triangles": 276,
+      "closedComponents": 23,
+      "boundsXYZ": [
+        [
+          213.6011505126953,
+          -2.0454089641571045,
+          540.2741088867188
+        ],
+        [
+          217.11024475097656,
+          -1.2545042037963867,
+          545.7345581054688
+        ]
+      ],
+      "minTriangleDoubleAreaM2": 0.00028024951461702585
+    },
+    "landingFloor": {
+      "vertices": 8,
+      "triangles": 12,
+      "closedComponents": 1,
+      "boundsXYZ": [
+        [
+          213.6514129638672,
+          -2.2254090309143066,
+          539.1475219726562
+        ],
+        [
+          218.9124298095703,
+          -1.854710578918457,
+          545.6951293945312
+        ]
+      ],
+      "minTriangleDoubleAreaM2": 0.38700684905052185
+    },
+    "separateStairSideRail": {
+      "vertices": 56,
+      "triangles": 84,
+      "closedComponents": 7,
+      "boundsXYZ": [
+        [
+          216.2774200439453,
+          -2.7313966751098633,
+          536.6624145507812
+        ],
+        [
+          217.36752319335938,
+          -1.7056465148925781,
+          538.0388793945312
+        ]
+      ],
+      "minTriangleDoubleAreaM2": 0.0003239422512706369
+    }
+  },
+  "limitations": [
+    "Floor is bounded by adjacent observed guard line extents, not a scanned real surface. The ~0.19m cross-height discrepancy is unresolved pose/grade uncertainty; cross-slope interpolation is visual only. No collision/navigation extension.",
+    "No opening or continuous joining inferred to the older bank-aligned 7.77m deck or real ferry landing. The visual staircase transition remains separate; no unsupported steps or crossing.",
+    "No protected image copied; independent 65 whole-photo reserve for both straight-line rails. No actual renderer/test or shared scene changes."
+  ]
+}
