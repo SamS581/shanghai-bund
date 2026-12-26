@@ -1,0 +1,88 @@
+{
+  "centerXZ": [
+    945.973656366784,
+    -50.304087190093924
+  ],
+  "osmWay": "https://www.openstreetmap.org/way/48876367",
+  "mapPolylineLengthM": 368.0555230870663,
+  "publishedDiameterM": 117.5,
+  "publishedDeckWidthM": 9.7,
+  "publishedReference": "https://www.cnssce.org/32/201301/1596.html",
+  "diameterCircumferenceM": 369.1371367968007,
+  "deckY": 4.470000000000001,
+  "assumedGradeY": -3.43,
+  "publishedDeckHeightPriorM": 7.9,
+  "girderHeightM": 1.7,
+  "clearanceM": 6.200000000000001,
+  "candidateClearWidthM": 7.5,
+  "routeSamples": 721,
+  "routeClosed": true,
+  "branchCandidates": [
+    {
+      "way": "63127625",
+      "kind": "mapped stairs/conveying candidate; estimated treads",
+      "centerlineLengthM": 26.816161929611745,
+      "treads": 46,
+      "widthM": 3.8,
+      "validatedPublicAccess": false
+    },
+    {
+      "way": "104439072",
+      "kind": "mapped elevated footway candidate",
+      "centerlineLengthM": 414.2992071419501,
+      "widthM": 9.0,
+      "validatedPublicAccess": false
+    },
+    {
+      "way": "104439075",
+      "kind": "mapped elevated footway candidate",
+      "centerlineLengthM": 9.9161419869804,
+      "widthM": 3.8,
+      "validatedPublicAccess": false
+    },
+    {
+      "way": "104441053",
+      "kind": "mapped stairs/conveying candidate; estimated treads",
+      "centerlineLengthM": 27.86932828347058,
+      "treads": 46,
+      "widthM": 3.8,
+      "validatedPublicAccess": false
+    },
+    {
+      "way": "104441056",
+      "kind": "mapped stairs/conveying candidate; estimated treads",
+      "centerlineLengthM": 35.25659245455295,
+      "treads": 46,
+      "widthM": 3.8,
+      "validatedPublicAccess": false
+    },
+    {
+      "way": "166125933",
+      "kind": "mapped stairs/conveying candidate; estimated treads",
+      "centerlineLengthM": 36.23361017550141,
+      "treads": 46,
+      "widthM": 3.8,
+      "validatedPublicAccess": false
+    },
+    {
+      "way": "166125934",
+      "kind": "mapped stairs/conveying candidate; estimated treads",
+      "centerlineLengthM": 33.91900801336602,
+      "treads": 46,
+      "widthM": 3.8,
+      "validatedPublicAccess": false
+    },
+    {
+      "way": "166125936",
+      "kind": "mapped stairs/conveying candidate; estimated treads",
+      "centerlineLengthM": 20.470073500000474,
+      "treads": 46,
+      "widthM": 3.8,
+      "validatedPublicAccess": false
+    }
+  ],
+  "vertices": 140840,
+  "quads": 107070,
+  "edgeIncidenceTwo": true,
+  "limits": "Map/published ring center and dimensions; railing, 2026 flower trays, pier placement and connector stair dimensions inferred from actual source appearance/OSM; no surveyed 3D access, no whole route playable. Piers need road conflict audit before selection. No source imagery baked."
+}
