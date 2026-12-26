@@ -1,0 +1,63 @@
+{
+  "mode": "dusk",
+  "limits": "Selected annex geometry only: preserve existing mode-specific materials. Append exact previously validated measured lamp/pier mesh, alternate day no emission / dusk small approximate shade glow; no new route. No new lights in day/dusk.",
+  "appendedObjects": [
+    "1712 measured B opal shade",
+    "1712 measured B dark lantern frame",
+    "1712 measured B bounded stone pier",
+    "1712 measured A opal shade",
+    "1712 measured A dark lantern frame",
+    "1712 measured A bounded stone pier"
+  ],
+  "plantSelectedByCaller": true,
+  "appendedPlantObjects": [],
+  "terrainSelected": true,
+  "terrainChanges": {},
+  "canopySelected": true,
+  "appendedCanopyObjects": [],
+  "crowdSelected": true,
+  "appendedCrowdInstances": [],
+  "towerTriangles": 55993,
+  "physicalFixtureObjects": [
+    "1712 measured B opal shade",
+    "1712 measured B dark lantern frame",
+    "1712 measured B bounded stone pier",
+    "1712 measured A opal shade",
+    "1712 measured A dark lantern frame",
+    "1712 measured A bounded stone pier"
+  ],
+  "actualViews": [
+    {
+      "label": "nearA",
+      "seconds": 94.96920609474182,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "tower-walk",
+      "seconds": 34.8501193523407,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "planting-upper-walk",
+      "seconds": 98.29040193557739,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "canopy-crowd-walk",
+      "seconds": 67.88463139533997,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ]
+}

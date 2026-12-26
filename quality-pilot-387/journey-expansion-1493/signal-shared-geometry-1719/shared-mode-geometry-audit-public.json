@@ -1,0 +1,913 @@
+{
+  "limits": "Quantized geometry world positions at 10 micrometre, polygon connectivity and root transform/collection counts only. Matching geometry is not final photorealism, collision validation, motion capture or survey. Day/dusk/night materials may intentionally differ.",
+  "modes": {
+    "day": {
+      "1651 Signal Tower source-constrained": {
+        "worldVertexHash1e5": "d17b49303538537a0bfdb6d91dac54206da05ea5615500a56d3bf6c5c5b9e979",
+        "topologySHA256": "24618bf0d29c959685f0d3216431e95420ae61450cac93cff9ed1b77cc11ebaf",
+        "vertices": 39267,
+        "polygons": 55993,
+        "visible": true
+      },
+      "1656 continuous graded mapped terrain": {
+        "worldVertexHash1e5": "80138a71b2d40f989bf37e03be31723a03f5e2f8f3e3c584409838775fd87f45",
+        "topologySHA256": "644dc3a61b91335663dff6b419439ce46c9ea408c46f98c4b2701096e09d6b6f",
+        "vertices": 149334,
+        "polygons": 48739,
+        "visible": true
+      },
+      "1712 measured B opal shade": {
+        "worldVertexHash1e5": "81397e7aca47ef6a0c28db5aace95cca5a2db1585e968fcc536948de3dc9544d",
+        "topologySHA256": "54906a541c986b88acfeea89e046062cf430f1a1497cc8e0c1c62e47ef5a1164",
+        "vertices": 1336,
+        "polygons": 556,
+        "visible": true
+      },
+      "1712 measured B dark lantern frame": {
+        "worldVertexHash1e5": "81397e7aca47ef6a0c28db5aace95cca5a2db1585e968fcc536948de3dc9544d",
+        "topologySHA256": "ec2c2a62c36c60d9d373727a70c8b6052ac1707d2ec2b5169e47621c51c1f392",
+        "vertices": 1336,
+        "polygons": 2012,
+        "visible": true
+      },
+      "1712 measured B bounded stone pier": {
+        "worldVertexHash1e5": "cf56c0250f3e6e86019e1bf0dad22c3b7f0d57af20a3d33c5be771ba340207a7",
+        "topologySHA256": "ecdceb5cbe67e016a8eac83fe0715825da8286cc723fa203d648e944d638a60d",
+        "vertices": 40,
+        "polygons": 60,
+        "visible": true
+      },
+      "1712 measured A opal shade": {
+        "worldVertexHash1e5": "abbde455597e58960dee8124ed26d8ea798785deee5db6eaab3e35568199348d",
+        "topologySHA256": "54906a541c986b88acfeea89e046062cf430f1a1497cc8e0c1c62e47ef5a1164",
+        "vertices": 1336,
+        "polygons": 556,
+        "visible": true
+      },
+      "1712 measured A dark lantern frame": {
+        "worldVertexHash1e5": "abbde455597e58960dee8124ed26d8ea798785deee5db6eaab3e35568199348d",
+        "topologySHA256": "ec2c2a62c36c60d9d373727a70c8b6052ac1707d2ec2b5169e47621c51c1f392",
+        "vertices": 1336,
+        "polygons": 2012,
+        "visible": true
+      },
+      "1712 measured A bounded stone pier": {
+        "worldVertexHash1e5": "2e0a4ae5d621706a96245daba747c4af12ab028223579e8c22dc562bf1de3f42",
+        "topologySHA256": "2bce6cb8c712186cdf8352f71729d40c1cd2b4bddc0cecf3f0817880d2c1a9c3",
+        "vertices": 8,
+        "polygons": 12,
+        "visible": true
+      },
+      "1718 inferred near-path fascia only": {
+        "worldVertexHash1e5": "af7b4297fc5463f8cb0dfcf74652941c33477b85acf201b6930711d867fa019a",
+        "topologySHA256": "32a04134d7d8025747094ae3a6e9046de1d919799d87c01bec2c3e87382c35f5",
+        "vertices": 120,
+        "polygons": 180,
+        "visible": true
+      },
+      "1718 inferred closed foundation under measured planted border": {
+        "worldVertexHash1e5": "d1d2963795fb0ee033b8d7da4881da48e203b56b29fdcff7d9d0a1e266c93ef8",
+        "topologySHA256": "5bbfaf0f2d1b339d979aa2adeec0fbfa1ec91ce706f95dbd62d5efac2c4e8bc3",
+        "vertices": 76,
+        "polygons": 148,
+        "visible": true
+      },
+      "1718 detailed source-fit six shrub crowns": {
+        "worldVertexHash1e5": "1afa88d7c9c4041c07e0e60d28641ad6a1aa47f760664e8ad173b5415d1b89fa",
+        "topologySHA256": "d268e99d0163516a2978369be6c9afaca5d2c5015003f0955e90cfc903a33cd9",
+        "vertices": 69912,
+        "polygons": 65232,
+        "visible": true
+      },
+      "1718 detailed source-fit grass surface": {
+        "worldVertexHash1e5": "a65ae45132ec4f60285f6e1e80766bd1dc65440bd7a1e85bab4dc0bce541a5c4",
+        "topologySHA256": "b274febab171831d058bdda70acd402fa464d54c175acaa520408662effce678",
+        "vertices": 34560,
+        "polygons": 17280,
+        "visible": true
+      },
+      "1729 main measured canopy physical leaves": {
+        "worldVertexHash1e5": "148f0ec3d9d79081c3c043861d429d16b3b76744bd31698439b602b8e6d99c4b",
+        "topologySHA256": "44220c5fcb7e180d59cd2c81b9493ea6474ad32747e9886142420f71e2c7c3f7",
+        "vertices": 647110,
+        "polygons": 517688,
+        "visible": true
+      },
+      "1732 main source-supported continuous inner foliage": {
+        "worldVertexHash1e5": "d0ab710a560286cc1d82b2c99ac55bc054d8d5e5d917d86f1c80505c19ecfca3",
+        "topologySHA256": "8a862a279e9398f564d7ec461cfa0cdbd4b01f17f265505b5368439650ff7c3e",
+        "vertices": 58916,
+        "polygons": 117808,
+        "visible": true
+      },
+      "1732 OPTIONAL inferred main supporting stem and forks": {
+        "worldVertexHash1e5": "b3e07c463a1f528806e3346ca65f1052952d9719f58716372e73f7dad626592a",
+        "topologySHA256": "b507af9a5aa3e11bd391fc0e65ac8e0f410f99c9c954a21eb26651909b2d6960",
+        "vertices": 120,
+        "polygons": 220,
+        "visible": true
+      },
+      "1732 OPTIONAL inferred small ground patch under main stem": {
+        "worldVertexHash1e5": "d3fc86d02df20d1365352128e20778f7658e65c3040ba6156beaf2471869e398",
+        "topologySHA256": "1fff47b24f9bebde40a2844578c5eaaef8af7af57de9af5ae6fdb433ed9e5bc4",
+        "vertices": 25,
+        "polygons": 24,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 025": {
+        "matrixHash1e5": "5e430e1b4ba74f823906d73f0e38bf2e6814a644dfd5b13a40200be2ecdb6481",
+        "collection": "776 HSRD visitor HSR0042-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5002,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 024": {
+        "matrixHash1e5": "dd7d8bb22d587ba323255e8ad276763064c4dc8dcd626e995558165d2265ff34",
+        "collection": "HSRD scanned visitor HSR0102-Body-019",
+        "instanceMeshes": 1,
+        "instanceVertices": 5006,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 023": {
+        "matrixHash1e5": "36f3d0d918ed3cbbc67469e0ba02be234514f173ab9c01a37360581368d293be",
+        "collection": "HSRD LOD1 visitor HSR0161-Body-006",
+        "instanceMeshes": 1,
+        "instanceVertices": 49944,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 022": {
+        "matrixHash1e5": "d0de62f5abac32b4e2b8a29167e85d7d65c588dcdbe07f5c373b3d0a91cf9f70",
+        "collection": "HSRD scanned visitor HSR0028-Body-052",
+        "instanceMeshes": 1,
+        "instanceVertices": 4991,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 021": {
+        "matrixHash1e5": "4aeb033737fd84a6ea070d812781c740868996ff38802e1ba1b498c1a30cd17d",
+        "collection": "HSRD LOD1 visitor HSR0112-Body-044",
+        "instanceMeshes": 1,
+        "instanceVertices": 49976,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 020": {
+        "matrixHash1e5": "d1583f63fc9b1099c3a357f9757e207920d76e4fc8e2e564f9615e5563242873",
+        "collection": "HSRD scanned visitor HSR0040-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 4989,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 019": {
+        "matrixHash1e5": "e7920bb26f59c8984b15493eff551a3bf457f78cebbf99910ac8a61db9a9404b",
+        "collection": "776 HSRD visitor HSR0015-Body-009",
+        "instanceMeshes": 1,
+        "instanceVertices": 4995,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 018": {
+        "matrixHash1e5": "50b3ad222e49c677411847d6a33a67afc22e9f04c2bbbfed0187dcd02d20c71f",
+        "collection": "HSRD scanned visitor HSR0023-Body-054",
+        "instanceMeshes": 1,
+        "instanceVertices": 4999,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 017": {
+        "matrixHash1e5": "d52b9af8d1a83e0eeaaa1dc27c10a645d866ea36dc48283b0d50b12365c3435a",
+        "collection": "776 HSRD visitor HSR0112-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 016": {
+        "matrixHash1e5": "53ee8e9e0810ae2830f30f0a5ef8df9d4d881db5a142c663d3ff583bb0565a9e",
+        "collection": "776 HSRD visitor HSR0161-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 015": {
+        "matrixHash1e5": "3c19ab3dbebf37306a99b69fc81e809941db6423ad57727bd8dcb71ab826967f",
+        "collection": "HSRD scanned visitor HSR0042-Body-018",
+        "instanceMeshes": 1,
+        "instanceVertices": 5004,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 014": {
+        "matrixHash1e5": "0f98e5a00ee52ee81a4da611a0676aa6053aebac10c56bd117e52ca9357f71bd",
+        "collection": "HSRD scanned visitor HSR0042-Body-018",
+        "instanceMeshes": 1,
+        "instanceVertices": 5004,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 013": {
+        "matrixHash1e5": "a06b5e941492e1c42bdaa6390f997c3c7e1e1e2849c5f63e56f9ba9baff8490a",
+        "collection": "HSRD scanned visitor HSR0028-Body-052",
+        "instanceMeshes": 1,
+        "instanceVertices": 4991,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 012": {
+        "matrixHash1e5": "fbddc64cc072919ff38e58e423c5cee37d23d6e1a8d9634c87cedbd6c6abd46c",
+        "collection": "776 HSRD visitor HSR0112-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 011": {
+        "matrixHash1e5": "bdd301a81d15586ae1d1dfa33ff370242166492d33034e3df7fee2d835406508",
+        "collection": "776 HSRD visitor HSR0042-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5002,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 010": {
+        "matrixHash1e5": "4add44dc46604dff623fd960451f6a8bf5d80efc8674f78a409fbd1fd0f2e2f3",
+        "collection": "776 HSRD visitor HSR0161-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 009": {
+        "matrixHash1e5": "bdd8e875de9e9e29366eabd45d72f48efb540418bf1a3619905a4c080386a63e",
+        "collection": "776 HSRD visitor HSR0040-Body-023",
+        "instanceMeshes": 1,
+        "instanceVertices": 5000,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 008": {
+        "matrixHash1e5": "e98b290517ebc1b1bbfc20766bf3f1793f21f6998b89f84b5520785b4202c820",
+        "collection": "HSRD LOD1 visitor HSR0015-Body-015",
+        "instanceMeshes": 1,
+        "instanceVertices": 49966,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 007": {
+        "matrixHash1e5": "6495c1b8c49dd0fda9fe0481b00de14f75797a3f009cae6e90a631b10f909b89",
+        "collection": "HSRD scanned visitor HSR0040-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 4989,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 006": {
+        "matrixHash1e5": "531570531335348b13e9adbf959bcf8478e6082cb6d66f304f037ccc48a4e712",
+        "collection": "776 HSRD visitor HSR0015-Body-009",
+        "instanceMeshes": 1,
+        "instanceVertices": 4995,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 005": {
+        "matrixHash1e5": "19d1534567b4aa1a9e58691bf98c5dcaf68ec686086120a82be884d07ed36304",
+        "collection": "HSRD LOD1 visitor HSR0112-Body-044",
+        "instanceMeshes": 1,
+        "instanceVertices": 49976,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 004": {
+        "matrixHash1e5": "b1a1e255c5f62d9d07c9669eee97c06ef8f4dadf03491ea94d858a1703f7ff7c",
+        "collection": "HSRD LOD1 visitor HSR0081-Body-004",
+        "instanceMeshes": 1,
+        "instanceVertices": 49974,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 003": {
+        "matrixHash1e5": "ea0f3fb8e6cc663a207c68471dacadec583f2d90363e3a5ae95d162b1bf327ce",
+        "collection": "HSRD scanned visitor HSR0102-Body-019",
+        "instanceMeshes": 1,
+        "instanceVertices": 5006,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 002": {
+        "matrixHash1e5": "308ce5812f4b2b66f1899ab911a7dc5a99233ddf68b9c091da35d3c383ce685a",
+        "collection": "HSRD scanned visitor HSR0028-Body-052",
+        "instanceMeshes": 1,
+        "instanceVertices": 4991,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 001": {
+        "matrixHash1e5": "070079bb70b282a92cd5a4a86be60687dc9e7c8511501d88ea8c71ba246f0784",
+        "collection": "HSRD LOD1 visitor HSR0081-Body-004",
+        "instanceMeshes": 1,
+        "instanceVertices": 49974,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 000": {
+        "matrixHash1e5": "2e6572489749c2deeeb67ae472b4075db4eac49111297dd298a8dd855e34fde6",
+        "collection": "776 HSRD visitor HSR0042-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5002,
+        "visible": true
+      }
+    },
+    "dusk": {
+      "1651 Signal Tower source-constrained": {
+        "worldVertexHash1e5": "d17b49303538537a0bfdb6d91dac54206da05ea5615500a56d3bf6c5c5b9e979",
+        "topologySHA256": "24618bf0d29c959685f0d3216431e95420ae61450cac93cff9ed1b77cc11ebaf",
+        "vertices": 39267,
+        "polygons": 55993,
+        "visible": true
+      },
+      "1656 continuous graded mapped terrain": {
+        "worldVertexHash1e5": "80138a71b2d40f989bf37e03be31723a03f5e2f8f3e3c584409838775fd87f45",
+        "topologySHA256": "644dc3a61b91335663dff6b419439ce46c9ea408c46f98c4b2701096e09d6b6f",
+        "vertices": 149334,
+        "polygons": 48739,
+        "visible": true
+      },
+      "1718 inferred closed foundation under measured planted border": {
+        "worldVertexHash1e5": "d1d2963795fb0ee033b8d7da4881da48e203b56b29fdcff7d9d0a1e266c93ef8",
+        "topologySHA256": "5bbfaf0f2d1b339d979aa2adeec0fbfa1ec91ce706f95dbd62d5efac2c4e8bc3",
+        "vertices": 76,
+        "polygons": 148,
+        "visible": true
+      },
+      "1718 detailed source-fit grass surface": {
+        "worldVertexHash1e5": "a65ae45132ec4f60285f6e1e80766bd1dc65440bd7a1e85bab4dc0bce541a5c4",
+        "topologySHA256": "b274febab171831d058bdda70acd402fa464d54c175acaa520408662effce678",
+        "vertices": 34560,
+        "polygons": 17280,
+        "visible": true
+      },
+      "1718 detailed source-fit six shrub crowns": {
+        "worldVertexHash1e5": "1afa88d7c9c4041c07e0e60d28641ad6a1aa47f760664e8ad173b5415d1b89fa",
+        "topologySHA256": "d268e99d0163516a2978369be6c9afaca5d2c5015003f0955e90cfc903a33cd9",
+        "vertices": 69912,
+        "polygons": 65232,
+        "visible": true
+      },
+      "1718 inferred near-path fascia only": {
+        "worldVertexHash1e5": "af7b4297fc5463f8cb0dfcf74652941c33477b85acf201b6930711d867fa019a",
+        "topologySHA256": "32a04134d7d8025747094ae3a6e9046de1d919799d87c01bec2c3e87382c35f5",
+        "vertices": 120,
+        "polygons": 180,
+        "visible": true
+      },
+      "1729 main measured canopy physical leaves": {
+        "worldVertexHash1e5": "148f0ec3d9d79081c3c043861d429d16b3b76744bd31698439b602b8e6d99c4b",
+        "topologySHA256": "44220c5fcb7e180d59cd2c81b9493ea6474ad32747e9886142420f71e2c7c3f7",
+        "vertices": 647110,
+        "polygons": 517688,
+        "visible": true
+      },
+      "1732 main source-supported continuous inner foliage": {
+        "worldVertexHash1e5": "d0ab710a560286cc1d82b2c99ac55bc054d8d5e5d917d86f1c80505c19ecfca3",
+        "topologySHA256": "8a862a279e9398f564d7ec461cfa0cdbd4b01f17f265505b5368439650ff7c3e",
+        "vertices": 58916,
+        "polygons": 117808,
+        "visible": true
+      },
+      "1732 OPTIONAL inferred main supporting stem and forks": {
+        "worldVertexHash1e5": "b3e07c463a1f528806e3346ca65f1052952d9719f58716372e73f7dad626592a",
+        "topologySHA256": "b507af9a5aa3e11bd391fc0e65ac8e0f410f99c9c954a21eb26651909b2d6960",
+        "vertices": 120,
+        "polygons": 220,
+        "visible": true
+      },
+      "1732 OPTIONAL inferred small ground patch under main stem": {
+        "worldVertexHash1e5": "d3fc86d02df20d1365352128e20778f7658e65c3040ba6156beaf2471869e398",
+        "topologySHA256": "1fff47b24f9bebde40a2844578c5eaaef8af7af57de9af5ae6fdb433ed9e5bc4",
+        "vertices": 25,
+        "polygons": 24,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 000": {
+        "matrixHash1e5": "2e6572489749c2deeeb67ae472b4075db4eac49111297dd298a8dd855e34fde6",
+        "collection": "776 HSRD visitor HSR0042-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5002,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 001": {
+        "matrixHash1e5": "070079bb70b282a92cd5a4a86be60687dc9e7c8511501d88ea8c71ba246f0784",
+        "collection": "HSRD LOD1 visitor HSR0081-Body-004",
+        "instanceMeshes": 1,
+        "instanceVertices": 49974,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 002": {
+        "matrixHash1e5": "308ce5812f4b2b66f1899ab911a7dc5a99233ddf68b9c091da35d3c383ce685a",
+        "collection": "HSRD scanned visitor HSR0028-Body-052",
+        "instanceMeshes": 1,
+        "instanceVertices": 4991,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 003": {
+        "matrixHash1e5": "ea0f3fb8e6cc663a207c68471dacadec583f2d90363e3a5ae95d162b1bf327ce",
+        "collection": "HSRD scanned visitor HSR0102-Body-019",
+        "instanceMeshes": 1,
+        "instanceVertices": 5006,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 004": {
+        "matrixHash1e5": "b1a1e255c5f62d9d07c9669eee97c06ef8f4dadf03491ea94d858a1703f7ff7c",
+        "collection": "HSRD LOD1 visitor HSR0081-Body-004",
+        "instanceMeshes": 1,
+        "instanceVertices": 49974,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 005": {
+        "matrixHash1e5": "19d1534567b4aa1a9e58691bf98c5dcaf68ec686086120a82be884d07ed36304",
+        "collection": "HSRD LOD1 visitor HSR0112-Body-044",
+        "instanceMeshes": 1,
+        "instanceVertices": 49976,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 006": {
+        "matrixHash1e5": "531570531335348b13e9adbf959bcf8478e6082cb6d66f304f037ccc48a4e712",
+        "collection": "776 HSRD visitor HSR0015-Body-009",
+        "instanceMeshes": 1,
+        "instanceVertices": 4995,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 007": {
+        "matrixHash1e5": "6495c1b8c49dd0fda9fe0481b00de14f75797a3f009cae6e90a631b10f909b89",
+        "collection": "HSRD scanned visitor HSR0040-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 4989,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 008": {
+        "matrixHash1e5": "e98b290517ebc1b1bbfc20766bf3f1793f21f6998b89f84b5520785b4202c820",
+        "collection": "HSRD LOD1 visitor HSR0015-Body-015",
+        "instanceMeshes": 1,
+        "instanceVertices": 49966,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 009": {
+        "matrixHash1e5": "bdd8e875de9e9e29366eabd45d72f48efb540418bf1a3619905a4c080386a63e",
+        "collection": "776 HSRD visitor HSR0040-Body-023",
+        "instanceMeshes": 1,
+        "instanceVertices": 5000,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 010": {
+        "matrixHash1e5": "4add44dc46604dff623fd960451f6a8bf5d80efc8674f78a409fbd1fd0f2e2f3",
+        "collection": "776 HSRD visitor HSR0161-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 011": {
+        "matrixHash1e5": "bdd301a81d15586ae1d1dfa33ff370242166492d33034e3df7fee2d835406508",
+        "collection": "776 HSRD visitor HSR0042-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5002,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 012": {
+        "matrixHash1e5": "fbddc64cc072919ff38e58e423c5cee37d23d6e1a8d9634c87cedbd6c6abd46c",
+        "collection": "776 HSRD visitor HSR0112-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 013": {
+        "matrixHash1e5": "a06b5e941492e1c42bdaa6390f997c3c7e1e1e2849c5f63e56f9ba9baff8490a",
+        "collection": "HSRD scanned visitor HSR0028-Body-052",
+        "instanceMeshes": 1,
+        "instanceVertices": 4991,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 014": {
+        "matrixHash1e5": "0f98e5a00ee52ee81a4da611a0676aa6053aebac10c56bd117e52ca9357f71bd",
+        "collection": "HSRD scanned visitor HSR0042-Body-018",
+        "instanceMeshes": 1,
+        "instanceVertices": 5004,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 015": {
+        "matrixHash1e5": "3c19ab3dbebf37306a99b69fc81e809941db6423ad57727bd8dcb71ab826967f",
+        "collection": "HSRD scanned visitor HSR0042-Body-018",
+        "instanceMeshes": 1,
+        "instanceVertices": 5004,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 016": {
+        "matrixHash1e5": "53ee8e9e0810ae2830f30f0a5ef8df9d4d881db5a142c663d3ff583bb0565a9e",
+        "collection": "776 HSRD visitor HSR0161-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 017": {
+        "matrixHash1e5": "d52b9af8d1a83e0eeaaa1dc27c10a645d866ea36dc48283b0d50b12365c3435a",
+        "collection": "776 HSRD visitor HSR0112-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 018": {
+        "matrixHash1e5": "50b3ad222e49c677411847d6a33a67afc22e9f04c2bbbfed0187dcd02d20c71f",
+        "collection": "HSRD scanned visitor HSR0023-Body-054",
+        "instanceMeshes": 1,
+        "instanceVertices": 4999,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 019": {
+        "matrixHash1e5": "e7920bb26f59c8984b15493eff551a3bf457f78cebbf99910ac8a61db9a9404b",
+        "collection": "776 HSRD visitor HSR0015-Body-009",
+        "instanceMeshes": 1,
+        "instanceVertices": 4995,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 020": {
+        "matrixHash1e5": "d1583f63fc9b1099c3a357f9757e207920d76e4fc8e2e564f9615e5563242873",
+        "collection": "HSRD scanned visitor HSR0040-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 4989,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 021": {
+        "matrixHash1e5": "4aeb033737fd84a6ea070d812781c740868996ff38802e1ba1b498c1a30cd17d",
+        "collection": "HSRD LOD1 visitor HSR0112-Body-044",
+        "instanceMeshes": 1,
+        "instanceVertices": 49976,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 022": {
+        "matrixHash1e5": "d0de62f5abac32b4e2b8a29167e85d7d65c588dcdbe07f5c373b3d0a91cf9f70",
+        "collection": "HSRD scanned visitor HSR0028-Body-052",
+        "instanceMeshes": 1,
+        "instanceVertices": 4991,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 023": {
+        "matrixHash1e5": "36f3d0d918ed3cbbc67469e0ba02be234514f173ab9c01a37360581368d293be",
+        "collection": "HSRD LOD1 visitor HSR0161-Body-006",
+        "instanceMeshes": 1,
+        "instanceVertices": 49944,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 024": {
+        "matrixHash1e5": "dd7d8bb22d587ba323255e8ad276763064c4dc8dcd626e995558165d2265ff34",
+        "collection": "HSRD scanned visitor HSR0102-Body-019",
+        "instanceMeshes": 1,
+        "instanceVertices": 5006,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 025": {
+        "matrixHash1e5": "5e430e1b4ba74f823906d73f0e38bf2e6814a644dfd5b13a40200be2ecdb6481",
+        "collection": "776 HSRD visitor HSR0042-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5002,
+        "visible": true
+      },
+      "1712 measured B opal shade": {
+        "worldVertexHash1e5": "81397e7aca47ef6a0c28db5aace95cca5a2db1585e968fcc536948de3dc9544d",
+        "topologySHA256": "54906a541c986b88acfeea89e046062cf430f1a1497cc8e0c1c62e47ef5a1164",
+        "vertices": 1336,
+        "polygons": 556,
+        "visible": true
+      },
+      "1712 measured B dark lantern frame": {
+        "worldVertexHash1e5": "81397e7aca47ef6a0c28db5aace95cca5a2db1585e968fcc536948de3dc9544d",
+        "topologySHA256": "ec2c2a62c36c60d9d373727a70c8b6052ac1707d2ec2b5169e47621c51c1f392",
+        "vertices": 1336,
+        "polygons": 2012,
+        "visible": true
+      },
+      "1712 measured B bounded stone pier": {
+        "worldVertexHash1e5": "cf56c0250f3e6e86019e1bf0dad22c3b7f0d57af20a3d33c5be771ba340207a7",
+        "topologySHA256": "ecdceb5cbe67e016a8eac83fe0715825da8286cc723fa203d648e944d638a60d",
+        "vertices": 40,
+        "polygons": 60,
+        "visible": true
+      },
+      "1712 measured A opal shade": {
+        "worldVertexHash1e5": "abbde455597e58960dee8124ed26d8ea798785deee5db6eaab3e35568199348d",
+        "topologySHA256": "54906a541c986b88acfeea89e046062cf430f1a1497cc8e0c1c62e47ef5a1164",
+        "vertices": 1336,
+        "polygons": 556,
+        "visible": true
+      },
+      "1712 measured A dark lantern frame": {
+        "worldVertexHash1e5": "abbde455597e58960dee8124ed26d8ea798785deee5db6eaab3e35568199348d",
+        "topologySHA256": "ec2c2a62c36c60d9d373727a70c8b6052ac1707d2ec2b5169e47621c51c1f392",
+        "vertices": 1336,
+        "polygons": 2012,
+        "visible": true
+      },
+      "1712 measured A bounded stone pier": {
+        "worldVertexHash1e5": "2e0a4ae5d621706a96245daba747c4af12ab028223579e8c22dc562bf1de3f42",
+        "topologySHA256": "2bce6cb8c712186cdf8352f71729d40c1cd2b4bddc0cecf3f0817880d2c1a9c3",
+        "vertices": 8,
+        "polygons": 12,
+        "visible": true
+      }
+    },
+    "night": {
+      "1651 Signal Tower source-constrained": {
+        "worldVertexHash1e5": "d17b49303538537a0bfdb6d91dac54206da05ea5615500a56d3bf6c5c5b9e979",
+        "topologySHA256": "24618bf0d29c959685f0d3216431e95420ae61450cac93cff9ed1b77cc11ebaf",
+        "vertices": 39267,
+        "polygons": 55993,
+        "visible": true
+      },
+      "1656 continuous graded mapped terrain": {
+        "worldVertexHash1e5": "80138a71b2d40f989bf37e03be31723a03f5e2f8f3e3c584409838775fd87f45",
+        "topologySHA256": "644dc3a61b91335663dff6b419439ce46c9ea408c46f98c4b2701096e09d6b6f",
+        "vertices": 149334,
+        "polygons": 48739,
+        "visible": true
+      },
+      "1712 measured A bounded stone pier": {
+        "worldVertexHash1e5": "2e0a4ae5d621706a96245daba747c4af12ab028223579e8c22dc562bf1de3f42",
+        "topologySHA256": "2bce6cb8c712186cdf8352f71729d40c1cd2b4bddc0cecf3f0817880d2c1a9c3",
+        "vertices": 8,
+        "polygons": 12,
+        "visible": true
+      },
+      "1712 measured A dark lantern frame": {
+        "worldVertexHash1e5": "abbde455597e58960dee8124ed26d8ea798785deee5db6eaab3e35568199348d",
+        "topologySHA256": "ec2c2a62c36c60d9d373727a70c8b6052ac1707d2ec2b5169e47621c51c1f392",
+        "vertices": 1336,
+        "polygons": 2012,
+        "visible": true
+      },
+      "1712 measured A opal shade": {
+        "worldVertexHash1e5": "abbde455597e58960dee8124ed26d8ea798785deee5db6eaab3e35568199348d",
+        "topologySHA256": "54906a541c986b88acfeea89e046062cf430f1a1497cc8e0c1c62e47ef5a1164",
+        "vertices": 1336,
+        "polygons": 556,
+        "visible": true
+      },
+      "1712 measured B bounded stone pier": {
+        "worldVertexHash1e5": "cf56c0250f3e6e86019e1bf0dad22c3b7f0d57af20a3d33c5be771ba340207a7",
+        "topologySHA256": "ecdceb5cbe67e016a8eac83fe0715825da8286cc723fa203d648e944d638a60d",
+        "vertices": 40,
+        "polygons": 60,
+        "visible": true
+      },
+      "1712 measured B dark lantern frame": {
+        "worldVertexHash1e5": "81397e7aca47ef6a0c28db5aace95cca5a2db1585e968fcc536948de3dc9544d",
+        "topologySHA256": "ec2c2a62c36c60d9d373727a70c8b6052ac1707d2ec2b5169e47621c51c1f392",
+        "vertices": 1336,
+        "polygons": 2012,
+        "visible": true
+      },
+      "1712 measured B opal shade": {
+        "worldVertexHash1e5": "81397e7aca47ef6a0c28db5aace95cca5a2db1585e968fcc536948de3dc9544d",
+        "topologySHA256": "54906a541c986b88acfeea89e046062cf430f1a1497cc8e0c1c62e47ef5a1164",
+        "vertices": 1336,
+        "polygons": 556,
+        "visible": true
+      },
+      "1718 inferred near-path fascia only": {
+        "worldVertexHash1e5": "af7b4297fc5463f8cb0dfcf74652941c33477b85acf201b6930711d867fa019a",
+        "topologySHA256": "32a04134d7d8025747094ae3a6e9046de1d919799d87c01bec2c3e87382c35f5",
+        "vertices": 120,
+        "polygons": 180,
+        "visible": true
+      },
+      "1718 inferred closed foundation under measured planted border": {
+        "worldVertexHash1e5": "d1d2963795fb0ee033b8d7da4881da48e203b56b29fdcff7d9d0a1e266c93ef8",
+        "topologySHA256": "5bbfaf0f2d1b339d979aa2adeec0fbfa1ec91ce706f95dbd62d5efac2c4e8bc3",
+        "vertices": 76,
+        "polygons": 148,
+        "visible": true
+      },
+      "1718 detailed source-fit six shrub crowns": {
+        "worldVertexHash1e5": "1afa88d7c9c4041c07e0e60d28641ad6a1aa47f760664e8ad173b5415d1b89fa",
+        "topologySHA256": "d268e99d0163516a2978369be6c9afaca5d2c5015003f0955e90cfc903a33cd9",
+        "vertices": 69912,
+        "polygons": 65232,
+        "visible": true
+      },
+      "1718 detailed source-fit grass surface": {
+        "worldVertexHash1e5": "a65ae45132ec4f60285f6e1e80766bd1dc65440bd7a1e85bab4dc0bce541a5c4",
+        "topologySHA256": "b274febab171831d058bdda70acd402fa464d54c175acaa520408662effce678",
+        "vertices": 34560,
+        "polygons": 17280,
+        "visible": true
+      },
+      "1729 main measured canopy physical leaves": {
+        "worldVertexHash1e5": "148f0ec3d9d79081c3c043861d429d16b3b76744bd31698439b602b8e6d99c4b",
+        "topologySHA256": "44220c5fcb7e180d59cd2c81b9493ea6474ad32747e9886142420f71e2c7c3f7",
+        "vertices": 647110,
+        "polygons": 517688,
+        "visible": true
+      },
+      "1732 main source-supported continuous inner foliage": {
+        "worldVertexHash1e5": "d0ab710a560286cc1d82b2c99ac55bc054d8d5e5d917d86f1c80505c19ecfca3",
+        "topologySHA256": "8a862a279e9398f564d7ec461cfa0cdbd4b01f17f265505b5368439650ff7c3e",
+        "vertices": 58916,
+        "polygons": 117808,
+        "visible": true
+      },
+      "1732 OPTIONAL inferred main supporting stem and forks": {
+        "worldVertexHash1e5": "b3e07c463a1f528806e3346ca65f1052952d9719f58716372e73f7dad626592a",
+        "topologySHA256": "b507af9a5aa3e11bd391fc0e65ac8e0f410f99c9c954a21eb26651909b2d6960",
+        "vertices": 120,
+        "polygons": 220,
+        "visible": true
+      },
+      "1732 OPTIONAL inferred small ground patch under main stem": {
+        "worldVertexHash1e5": "d3fc86d02df20d1365352128e20778f7658e65c3040ba6156beaf2471869e398",
+        "topologySHA256": "1fff47b24f9bebde40a2844578c5eaaef8af7af57de9af5ae6fdb433ed9e5bc4",
+        "vertices": 25,
+        "polygons": 24,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 025": {
+        "matrixHash1e5": "5e430e1b4ba74f823906d73f0e38bf2e6814a644dfd5b13a40200be2ecdb6481",
+        "collection": "776 HSRD visitor HSR0042-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5002,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 024": {
+        "matrixHash1e5": "dd7d8bb22d587ba323255e8ad276763064c4dc8dcd626e995558165d2265ff34",
+        "collection": "HSRD scanned visitor HSR0102-Body-019",
+        "instanceMeshes": 1,
+        "instanceVertices": 5006,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 023": {
+        "matrixHash1e5": "36f3d0d918ed3cbbc67469e0ba02be234514f173ab9c01a37360581368d293be",
+        "collection": "HSRD LOD1 visitor HSR0161-Body-006",
+        "instanceMeshes": 1,
+        "instanceVertices": 49944,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 022": {
+        "matrixHash1e5": "d0de62f5abac32b4e2b8a29167e85d7d65c588dcdbe07f5c373b3d0a91cf9f70",
+        "collection": "HSRD scanned visitor HSR0028-Body-052",
+        "instanceMeshes": 1,
+        "instanceVertices": 4991,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 021": {
+        "matrixHash1e5": "4aeb033737fd84a6ea070d812781c740868996ff38802e1ba1b498c1a30cd17d",
+        "collection": "HSRD LOD1 visitor HSR0112-Body-044",
+        "instanceMeshes": 1,
+        "instanceVertices": 49976,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 020": {
+        "matrixHash1e5": "d1583f63fc9b1099c3a357f9757e207920d76e4fc8e2e564f9615e5563242873",
+        "collection": "HSRD scanned visitor HSR0040-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 4989,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 019": {
+        "matrixHash1e5": "e7920bb26f59c8984b15493eff551a3bf457f78cebbf99910ac8a61db9a9404b",
+        "collection": "776 HSRD visitor HSR0015-Body-009",
+        "instanceMeshes": 1,
+        "instanceVertices": 4995,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 018": {
+        "matrixHash1e5": "50b3ad222e49c677411847d6a33a67afc22e9f04c2bbbfed0187dcd02d20c71f",
+        "collection": "HSRD scanned visitor HSR0023-Body-054",
+        "instanceMeshes": 1,
+        "instanceVertices": 4999,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 017": {
+        "matrixHash1e5": "d52b9af8d1a83e0eeaaa1dc27c10a645d866ea36dc48283b0d50b12365c3435a",
+        "collection": "776 HSRD visitor HSR0112-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 016": {
+        "matrixHash1e5": "53ee8e9e0810ae2830f30f0a5ef8df9d4d881db5a142c663d3ff583bb0565a9e",
+        "collection": "776 HSRD visitor HSR0161-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 015": {
+        "matrixHash1e5": "3c19ab3dbebf37306a99b69fc81e809941db6423ad57727bd8dcb71ab826967f",
+        "collection": "HSRD scanned visitor HSR0042-Body-018",
+        "instanceMeshes": 1,
+        "instanceVertices": 5004,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 014": {
+        "matrixHash1e5": "0f98e5a00ee52ee81a4da611a0676aa6053aebac10c56bd117e52ca9357f71bd",
+        "collection": "HSRD scanned visitor HSR0042-Body-018",
+        "instanceMeshes": 1,
+        "instanceVertices": 5004,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 013": {
+        "matrixHash1e5": "a06b5e941492e1c42bdaa6390f997c3c7e1e1e2849c5f63e56f9ba9baff8490a",
+        "collection": "HSRD scanned visitor HSR0028-Body-052",
+        "instanceMeshes": 1,
+        "instanceVertices": 4991,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 012": {
+        "matrixHash1e5": "fbddc64cc072919ff38e58e423c5cee37d23d6e1a8d9634c87cedbd6c6abd46c",
+        "collection": "776 HSRD visitor HSR0112-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 011": {
+        "matrixHash1e5": "bdd301a81d15586ae1d1dfa33ff370242166492d33034e3df7fee2d835406508",
+        "collection": "776 HSRD visitor HSR0042-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5002,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 010": {
+        "matrixHash1e5": "4add44dc46604dff623fd960451f6a8bf5d80efc8674f78a409fbd1fd0f2e2f3",
+        "collection": "776 HSRD visitor HSR0161-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 5009,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 009": {
+        "matrixHash1e5": "bdd8e875de9e9e29366eabd45d72f48efb540418bf1a3619905a4c080386a63e",
+        "collection": "776 HSRD visitor HSR0040-Body-023",
+        "instanceMeshes": 1,
+        "instanceVertices": 5000,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 008": {
+        "matrixHash1e5": "e98b290517ebc1b1bbfc20766bf3f1793f21f6998b89f84b5520785b4202c820",
+        "collection": "HSRD LOD1 visitor HSR0015-Body-015",
+        "instanceMeshes": 1,
+        "instanceVertices": 49966,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 007": {
+        "matrixHash1e5": "6495c1b8c49dd0fda9fe0481b00de14f75797a3f009cae6e90a631b10f909b89",
+        "collection": "HSRD scanned visitor HSR0040-Body-012",
+        "instanceMeshes": 1,
+        "instanceVertices": 4989,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 006": {
+        "matrixHash1e5": "531570531335348b13e9adbf959bcf8478e6082cb6d66f304f037ccc48a4e712",
+        "collection": "776 HSRD visitor HSR0015-Body-009",
+        "instanceMeshes": 1,
+        "instanceVertices": 4995,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 005": {
+        "matrixHash1e5": "19d1534567b4aa1a9e58691bf98c5dcaf68ec686086120a82be884d07ed36304",
+        "collection": "HSRD LOD1 visitor HSR0112-Body-044",
+        "instanceMeshes": 1,
+        "instanceVertices": 49976,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 004": {
+        "matrixHash1e5": "b1a1e255c5f62d9d07c9669eee97c06ef8f4dadf03491ea94d858a1703f7ff7c",
+        "collection": "HSRD LOD1 visitor HSR0081-Body-004",
+        "instanceMeshes": 1,
+        "instanceVertices": 49974,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 003": {
+        "matrixHash1e5": "ea0f3fb8e6cc663a207c68471dacadec583f2d90363e3a5ae95d162b1bf327ce",
+        "collection": "HSRD scanned visitor HSR0102-Body-019",
+        "instanceMeshes": 1,
+        "instanceVertices": 5006,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 002": {
+        "matrixHash1e5": "308ce5812f4b2b66f1899ab911a7dc5a99233ddf68b9c091da35d3c383ce685a",
+        "collection": "HSRD scanned visitor HSR0028-Body-052",
+        "instanceMeshes": 1,
+        "instanceVertices": 4991,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 001": {
+        "matrixHash1e5": "070079bb70b282a92cd5a4a86be60687dc9e7c8511501d88ea8c71ba246f0784",
+        "collection": "HSRD LOD1 visitor HSR0081-Body-004",
+        "instanceMeshes": 1,
+        "instanceVertices": 49974,
+        "visible": true
+      },
+      "1733 anonymous source-density visitor 000": {
+        "matrixHash1e5": "2e6572489749c2deeeb67ae472b4075db4eac49111297dd298a8dd855e34fde6",
+        "collection": "776 HSRD visitor HSR0042-Body-007",
+        "instanceMeshes": 1,
+        "instanceVertices": 5002,
+        "visible": true
+      }
+    }
+  },
+  "comparison": {
+    "day": {
+      "matched": 42,
+      "missing": [],
+      "extra": [],
+      "differences": {}
+    },
+    "dusk": {
+      "matched": 42,
+      "missing": [],
+      "extra": [],
+      "differences": {}
+    },
+    "night": {
+      "matched": 42,
+      "missing": [],
+      "extra": [],
+      "differences": {}
+    }
+  }
+}

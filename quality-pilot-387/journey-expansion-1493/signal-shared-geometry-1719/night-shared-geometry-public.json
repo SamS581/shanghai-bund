@@ -1,0 +1,102 @@
+{
+  "mode": "night",
+  "limits": "Selected annex geometry only: preserve existing mode-specific materials. Append exact previously validated measured lamp/pier mesh, alternate day no emission / dusk small approximate shade glow; no new route. No new lights in day/dusk.",
+  "appendedObjects": [],
+  "plantSelectedByCaller": true,
+  "appendedPlantObjects": [
+    "1718 inferred near-path fascia only",
+    "1718 inferred closed foundation under measured planted border",
+    "1718 detailed source-fit six shrub crowns",
+    "1718 detailed source-fit grass surface"
+  ],
+  "terrainSelected": true,
+  "terrainChanges": {
+    "1651 mapped carriageway micro-asphalt": {
+      "vertices": 67524,
+      "worldVerticalM": 0.008
+    },
+    "1651 mapped footway stone backing": {
+      "vertices": 42867,
+      "worldVerticalM": 0.013
+    }
+  },
+  "canopySelected": true,
+  "appendedCanopyObjects": [
+    "1729 main measured canopy physical leaves",
+    "1732 main source-supported continuous inner foliage",
+    "1732 OPTIONAL inferred main supporting stem and forks",
+    "1732 OPTIONAL inferred small ground patch under main stem"
+  ],
+  "crowdSelected": true,
+  "appendedCrowdInstances": [
+    "1733 anonymous source-density visitor 025",
+    "1733 anonymous source-density visitor 024",
+    "1733 anonymous source-density visitor 023",
+    "1733 anonymous source-density visitor 022",
+    "1733 anonymous source-density visitor 021",
+    "1733 anonymous source-density visitor 020",
+    "1733 anonymous source-density visitor 019",
+    "1733 anonymous source-density visitor 018",
+    "1733 anonymous source-density visitor 017",
+    "1733 anonymous source-density visitor 016",
+    "1733 anonymous source-density visitor 015",
+    "1733 anonymous source-density visitor 014",
+    "1733 anonymous source-density visitor 013",
+    "1733 anonymous source-density visitor 012",
+    "1733 anonymous source-density visitor 011",
+    "1733 anonymous source-density visitor 010",
+    "1733 anonymous source-density visitor 009",
+    "1733 anonymous source-density visitor 008",
+    "1733 anonymous source-density visitor 007",
+    "1733 anonymous source-density visitor 006",
+    "1733 anonymous source-density visitor 005",
+    "1733 anonymous source-density visitor 004",
+    "1733 anonymous source-density visitor 003",
+    "1733 anonymous source-density visitor 002",
+    "1733 anonymous source-density visitor 001",
+    "1733 anonymous source-density visitor 000"
+  ],
+  "towerTriangles": 55993,
+  "physicalFixtureObjects": [
+    "1712 measured A bounded stone pier",
+    "1712 measured A dark lantern frame",
+    "1712 measured A opal shade",
+    "1712 measured B bounded stone pier",
+    "1712 measured B dark lantern frame",
+    "1712 measured B opal shade"
+  ],
+  "actualViews": [
+    {
+      "label": "nearA",
+      "seconds": 44.3732123374939,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "tower-walk",
+      "seconds": 40.81095004081726,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "planting-upper-walk",
+      "seconds": 57.19023513793945,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "canopy-crowd-walk",
+      "seconds": 25.764784574508667,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ]
+}
