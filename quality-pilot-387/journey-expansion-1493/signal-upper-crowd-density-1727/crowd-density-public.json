@@ -1,0 +1,1227 @@
+{
+  "scope": "anonymous visible shoe-contact lower bounds; no identity/tracking or duplicate aggregation; fixed 48m x9m assessment corridor; ray-intersects current 1656 physical upper path only; camera 55 excluded no observable pavement; reserve2 approximate pose not fit",
+  "originXZ": [
+    184.0141841063823,
+    488.2891992188043
+  ],
+  "stationAxisXZ": [
+    0.4817454064859616,
+    0.876311225153299
+  ],
+  "lateralPositiveRiverXZ": [
+    0.876311225153299,
+    -0.4817454064859616
+  ],
+  "centerlineStationOffset": [
+    [
+      0.0,
+      2.5292524977685837,
+      6.1798793117587865,
+      9.084054827626762,
+      16.268557944778042,
+      19.23278331424545,
+      22.2290650750199,
+      25.60276937423001,
+      29.145514614833008,
+      34.97223220036207,
+      38.29367895142019,
+      40.971496496691486,
+      43.92142890708693,
+      49.24513400774906,
+      52.711871280139086,
+      55.79534593946243,
+      58.93760897340279,
+      65.5759361128434
+    ],
+    [
+      0.0,
+      -0.05686546856060374,
+      -0.011091665530500854,
+      0.12302852467539784,
+      0.5327629298987181,
+      0.8539829060424252,
+      1.4262750785839156,
+      1.1971911430334188,
+      1.360211378887865,
+      2.8506387897495356,
+      2.268170707304765,
+      1.1982934467921231,
+      1.834053992879747e-15,
+      -3.844602964042524,
+      -5.603109921127021,
+      -5.339479589020222,
+      -4.979958372661671,
+      -4.7832477471483905
+    ]
+  ],
+  "rows": [
+    {
+      "view": 58,
+      "role": "train",
+      "manuallyVisibleFeetTotal": 10,
+      "manualSeatedFeetTotal": 0,
+      "corridorAcceptedStanding": 5,
+      "corridorAcceptedSeated": 0,
+      "visibleCorridorUpperBoundM2": 45.160000000000004,
+      "lowerBoundPeoplePerM2": 0.11071744906997343,
+      "bins": [
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 29.200000000000003,
+          "countStanding": 3,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 13.56,
+          "countStanding": 2,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 2.2800000000000002,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.12000000000000002,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        }
+      ]
+    },
+    {
+      "view": 62,
+      "role": "train",
+      "manuallyVisibleFeetTotal": 20,
+      "manualSeatedFeetTotal": 3,
+      "corridorAcceptedStanding": 8,
+      "corridorAcceptedSeated": 0,
+      "visibleCorridorUpperBoundM2": 87.80000000000001,
+      "lowerBoundPeoplePerM2": 0.09111617312072892,
+      "bins": [
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 23.360000000000003,
+          "countStanding": 1,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 24.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 7.0,
+          "countStanding": 2,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 17.8,
+          "countStanding": 1,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 15.4,
+          "countStanding": 4,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.24000000000000005,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        }
+      ]
+    },
+    {
+      "view": 65,
+      "role": "train",
+      "manuallyVisibleFeetTotal": 17,
+      "manualSeatedFeetTotal": 0,
+      "corridorAcceptedStanding": 3,
+      "corridorAcceptedSeated": 0,
+      "visibleCorridorUpperBoundM2": 54.6,
+      "lowerBoundPeoplePerM2": 0.054945054945054944,
+      "bins": [
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 23.400000000000002,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 12.240000000000002,
+          "countStanding": 1,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.24000000000000005,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 18.6,
+          "countStanding": 2,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.12000000000000002,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        }
+      ]
+    },
+    {
+      "view": 68,
+      "role": "train",
+      "manuallyVisibleFeetTotal": 27,
+      "manualSeatedFeetTotal": 0,
+      "corridorAcceptedStanding": 8,
+      "corridorAcceptedSeated": 0,
+      "visibleCorridorUpperBoundM2": 66.28000000000002,
+      "lowerBoundPeoplePerM2": 0.12070006035003014,
+      "bins": [
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 22.8,
+          "countStanding": 3,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 22.6,
+          "countStanding": 4,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 20.880000000000003,
+          "countStanding": 1,
+          "countSeated": 0
+        }
+      ]
+    },
+    {
+      "view": 69,
+      "role": "reserve",
+      "manuallyVisibleFeetTotal": 23,
+      "manualSeatedFeetTotal": 0,
+      "corridorAcceptedStanding": 1,
+      "corridorAcceptedSeated": 0,
+      "visibleCorridorUpperBoundM2": 38.56,
+      "lowerBoundPeoplePerM2": 0.025933609958506222,
+      "bins": [
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 12.600000000000001,
+          "countStanding": 1,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 13.440000000000001,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 12.520000000000001,
+          "countStanding": 0,
+          "countSeated": 0
+        }
+      ]
+    },
+    {
+      "view": "reserve2",
+      "role": "reserve",
+      "manuallyVisibleFeetTotal": 29,
+      "manualSeatedFeetTotal": 8,
+      "corridorAcceptedStanding": 12,
+      "corridorAcceptedSeated": 1,
+      "visibleCorridorUpperBoundM2": 107.80000000000001,
+      "lowerBoundPeoplePerM2": 0.12059369202226344,
+      "bins": [
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 21.840000000000003,
+          "countStanding": 4,
+          "countSeated": 1
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 23.6,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            0,
+            12
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 7.800000000000001,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 28.840000000000003,
+          "countStanding": 3,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 21.64,
+          "countStanding": 4,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            12,
+            24
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 4.080000000000001,
+          "countStanding": 1,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            24,
+            36
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -6,
+            -3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            -3,
+            0
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        },
+        {
+          "stationRange": [
+            36,
+            48
+          ],
+          "offsetRange": [
+            0,
+            3
+          ],
+          "visM2": 0.0,
+          "countStanding": 0,
+          "countSeated": 0
+        }
+      ]
+    }
+  ],
+  "trainMedianDensityPeoplePerM2": 0.10091681109535117,
+  "trainBinSummaries": [
+    {
+      "stationRange": [
+        0,
+        12
+      ],
+      "offsetRange": [
+        -6,
+        -3
+      ],
+      "independentViewCount": 1,
+      "seenAreaM2": 29.200000000000003,
+      "medianConservativeDensity": 0.10273972602739725
+    },
+    {
+      "stationRange": [
+        0,
+        12
+      ],
+      "offsetRange": [
+        -3,
+        0
+      ],
+      "independentViewCount": 1,
+      "seenAreaM2": 13.56,
+      "medianConservativeDensity": 0.14749262536873156
+    },
+    {
+      "stationRange": [
+        0,
+        12
+      ],
+      "offsetRange": [
+        0,
+        3
+      ],
+      "independentViewCount": 0,
+      "seenAreaM2": 0,
+      "medianConservativeDensity": null
+    },
+    {
+      "stationRange": [
+        12,
+        24
+      ],
+      "offsetRange": [
+        -6,
+        -3
+      ],
+      "independentViewCount": 1,
+      "seenAreaM2": 23.360000000000003,
+      "medianConservativeDensity": 0.04280821917808219
+    },
+    {
+      "stationRange": [
+        12,
+        24
+      ],
+      "offsetRange": [
+        -3,
+        0
+      ],
+      "independentViewCount": 1,
+      "seenAreaM2": 24.0,
+      "medianConservativeDensity": 0.0
+    },
+    {
+      "stationRange": [
+        12,
+        24
+      ],
+      "offsetRange": [
+        0,
+        3
+      ],
+      "independentViewCount": 1,
+      "seenAreaM2": 7.0,
+      "medianConservativeDensity": 0.2857142857142857
+    },
+    {
+      "stationRange": [
+        24,
+        36
+      ],
+      "offsetRange": [
+        -6,
+        -3
+      ],
+      "independentViewCount": 2,
+      "seenAreaM2": 41.2,
+      "medianConservativeDensity": 0.028089887640449437
+    },
+    {
+      "stationRange": [
+        24,
+        36
+      ],
+      "offsetRange": [
+        -3,
+        0
+      ],
+      "independentViewCount": 2,
+      "seenAreaM2": 27.64,
+      "medianConservativeDensity": 0.17071980307274423
+    },
+    {
+      "stationRange": [
+        24,
+        36
+      ],
+      "offsetRange": [
+        0,
+        3
+      ],
+      "independentViewCount": 0,
+      "seenAreaM2": 0,
+      "medianConservativeDensity": null
+    },
+    {
+      "stationRange": [
+        36,
+        48
+      ],
+      "offsetRange": [
+        -6,
+        -3
+      ],
+      "independentViewCount": 2,
+      "seenAreaM2": 41.400000000000006,
+      "medianConservativeDensity": 0.11955291454442557
+    },
+    {
+      "stationRange": [
+        36,
+        48
+      ],
+      "offsetRange": [
+        -3,
+        0
+      ],
+      "independentViewCount": 1,
+      "seenAreaM2": 22.6,
+      "medianConservativeDensity": 0.17699115044247787
+    },
+    {
+      "stationRange": [
+        36,
+        48
+      ],
+      "offsetRange": [
+        0,
+        3
+      ],
+      "independentViewCount": 1,
+      "seenAreaM2": 20.880000000000003,
+      "medianConservativeDensity": 0.047892720306513405
+    }
+  ],
+  "limits": "Visibility-area upper bound ignores person-to-person occlusion; counts only discernible foot contacts within polygon and <28m. Counts understate actual crowd; repeated views are independent snapshots not summed as persons. Current represented mesh is not surveyed; stair and people occlusion remains uncertain. No figure placement exact."
+}

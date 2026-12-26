@@ -1,0 +1,59 @@
+{
+  "limits": "Anonymous source lower-bound density target, static representative figures reused from existing licensed HSRD collection assets; no photo identity, actual schedule, gait, animation or new navigation claim. Reserve densities from visible shoe contacts underestimate total pedestrians. Actual placement excludes centerline |offset|<1.25m and requires nine actual physical upper-path support rays. An actual collision system remains separate.",
+  "existingInFixed48x9Patch": 22,
+  "targetTotal": 48,
+  "added": 26,
+  "total": 48,
+  "actualNominalDensity": 0.1111111111111111,
+  "uniqueAvailableCollections": 16,
+  "uniqueAddedCollections": 14,
+  "minNewCentreClearanceM": 1.3893399422536008,
+  "binsAdded": {
+    "0": 6,
+    "1": 7,
+    "2": 3,
+    "3": 10
+  },
+  "actualViews": [
+    {
+      "label": "reserve2-candidate",
+      "seconds": 55.659271478652954,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "walkA-baseline",
+      "seconds": 37.416627168655396,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walkA-candidate",
+      "seconds": 60.11568570137024,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walkB-baseline",
+      "seconds": 52.70096468925476,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walkB-candidate",
+      "seconds": 44.76894783973694,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ]
+}
