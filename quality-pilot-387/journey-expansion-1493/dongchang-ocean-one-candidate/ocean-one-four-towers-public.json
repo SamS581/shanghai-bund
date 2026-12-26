@@ -1,0 +1,634 @@
+{
+  "status": "unselected source-informed apartment geometry candidate, not facade photogrammetry",
+  "materials": [
+    {
+      "name": "pale champagne silver facade cladding",
+      "rgb": [
+        0.68,
+        0.68,
+        0.63
+      ],
+      "roughness": 0.63,
+      "metallic": 0.08
+    },
+    {
+      "name": "blue-gray reflective glass",
+      "rgb": [
+        0.13,
+        0.23,
+        0.28
+      ],
+      "roughness": 0.19,
+      "metallic": 0.37
+    },
+    {
+      "name": "blue-gray glass variation A",
+      "rgb": [
+        0.2,
+        0.3,
+        0.35
+      ],
+      "roughness": 0.2,
+      "metallic": 0.33
+    },
+    {
+      "name": "blue-gray glass variation B",
+      "rgb": [
+        0.1,
+        0.18,
+        0.24
+      ],
+      "roughness": 0.25,
+      "metallic": 0.25
+    },
+    {
+      "name": "ivory balcony fascia",
+      "rgb": [
+        0.74,
+        0.74,
+        0.69
+      ],
+      "roughness": 0.62
+    },
+    {
+      "name": "dark balcony reveal",
+      "rgb": [
+        0.16,
+        0.18,
+        0.18
+      ],
+      "roughness": 0.67
+    },
+    {
+      "name": "silvery mullions",
+      "rgb": [
+        0.46,
+        0.48,
+        0.46
+      ],
+      "roughness": 0.37,
+      "metallic": 0.35
+    },
+    {
+      "name": "glass balcony guard",
+      "rgb": [
+        0.24,
+        0.36,
+        0.4
+      ],
+      "roughness": 0.25,
+      "metallic": 0.25
+    },
+    {
+      "name": "weathered roof paving",
+      "rgb": [
+        0.36,
+        0.37,
+        0.35
+      ],
+      "roughness": 0.82
+    },
+    {
+      "name": "pale niche equipment screen",
+      "rgb": [
+        0.6,
+        0.62,
+        0.59
+      ],
+      "roughness": 0.59
+    },
+    {
+      "name": "base stone cladding",
+      "rgb": [
+        0.32,
+        0.33,
+        0.31
+      ],
+      "roughness": 0.72
+    }
+  ],
+  "mesh": {
+    "verts": 332618,
+    "triangles": 498968,
+    "closedPositiveComponents": 41567,
+    "minTriangleDoubleAreaM2": 0.001672014594078064,
+    "materialTriangles": {
+      "pale champagne silver facade cladding": 847,
+      "blue-gray reflective glass": 89064,
+      "blue-gray glass variation A": 32436,
+      "blue-gray glass variation B": 22896,
+      "ivory balcony fascia": 31200,
+      "silvery mullions": 309132,
+      "glass balcony guard": 12660,
+      "weathered roof paving": 49,
+      "base stone cladding": 684
+    },
+    "boundsXYZ": [
+      [
+        1148.85302734375,
+        -3.430000066757202,
+        612.038330078125
+      ],
+      [
+        1289.1173095703125,
+        118.37000274658203,
+        790.6394653320312
+      ]
+    ]
+  },
+  "towers": [
+    {
+      "osmWay": "961322841",
+      "overtureBuildingID": "f0b7bf87-5ee5-47f0-99b3-adcd09b0fe10",
+      "identification": "mapped building named Ocean One serviced apartment No.5",
+      "existingCNBHHeightM": 39.2923,
+      "candidateFloors": 31,
+      "possibleSourceGroupFloors": [
+        31,
+        40
+      ],
+      "candidateFloorToFloorM": 3.1,
+      "candidateCoreHeightM": 96.10000000000001,
+      "candidateRoofY": 92.67,
+      "footprintXZ": [
+        [
+          1218.2229892794203,
+          612.7151486098646
+        ],
+        [
+          1218.004067918891,
+          620.018048929778
+        ],
+        [
+          1229.1119473595222,
+          620.3520230301214
+        ],
+        [
+          1238.9348535993397,
+          625.2725747698797
+        ],
+        [
+          1241.914087759663,
+          619.3167033198877
+        ],
+        [
+          1251.5371092791736,
+          624.1481952997917
+        ],
+        [
+          1248.4912468801006,
+          630.2265239200283
+        ],
+        [
+          1258.685367599522,
+          635.3363276500207
+        ],
+        [
+          1256.7055570393804,
+          647.3148653699944
+        ],
+        [
+          1226.760922319777,
+          631.7739372499183
+        ],
+        [
+          1194.1321213599165,
+          631.0391942300331
+        ],
+        [
+          1197.2826852795367,
+          619.3501007298825
+        ],
+        [
+          1208.1621250402036,
+          619.6729423600956
+        ],
+        [
+          1208.3715280799454,
+          612.4257043900417
+        ]
+      ],
+      "areaM2": 900.2338161722291,
+      "boundsXYZ": [
+        [
+          1193.6827096366742,
+          -3.43,
+          612.038358396691
+        ],
+        [
+          1259.188300544598,
+          93.57000000000001,
+          647.6338894687955
+        ]
+      ],
+      "closedComponents": 11849,
+      "triangles": 142228,
+      "geometryConfidence": "mapped plan only; exact footprint survey not claimed",
+      "heightConfidence": "estimated from reported 31\u201340 storeys group, individual assignment and floor spacing not verified"
+    },
+    {
+      "osmWay": "961322843",
+      "overtureBuildingID": "5556f7b7-552e-4617-b0fe-16d73eb5c278",
+      "identification": "western apartment footprint within Ocean One landuse",
+      "existingCNBHHeightM": 35.69175,
+      "candidateFloors": 36,
+      "possibleSourceGroupFloors": [
+        31,
+        40
+      ],
+      "candidateFloorToFloorM": 3.1,
+      "candidateCoreHeightM": 111.60000000000001,
+      "candidateRoofY": 108.17,
+      "footprintXZ": [
+        [
+          1159.713876239434,
+          648.2277279099836
+        ],
+        [
+          1170.6504259194155,
+          675.3130274201012
+        ],
+        [
+          1179.4929451992737,
+          671.7506370199987
+        ],
+        [
+          1183.281236558907,
+          681.124176759984
+        ],
+        [
+          1174.7242668796807,
+          684.5752424599721
+        ],
+        [
+          1180.949248159384,
+          699.982580940069
+        ],
+        [
+          1170.307766399469,
+          704.2797143600567
+        ],
+        [
+          1162.68359207897,
+          691.176797169995
+        ],
+        [
+          1155.8970299201433,
+          677.2278122599338
+        ],
+        [
+          1151.6328225590062,
+          665.104552429851
+        ],
+        [
+          1149.3484257593632,
+          652.4246690999869
+        ]
+      ],
+      "areaM2": 838.6028455950436,
+      "boundsXYZ": [
+        [
+          1148.8529697703677,
+          -3.43,
+          648.0164693175525
+        ],
+        [
+          1183.492845659975,
+          109.07000000000001,
+          704.4914813508125
+        ]
+      ],
+      "closedComponents": 12518,
+      "triangles": 150244,
+      "geometryConfidence": "mapped plan only; exact footprint survey not claimed",
+      "heightConfidence": "estimated from reported 31\u201340 storeys group, individual assignment and floor spacing not verified"
+    },
+    {
+      "osmWay": "961322842",
+      "overtureBuildingID": "f148809d-465f-4a44-8e01-81197e3d4cf8",
+      "identification": "eastern apartment footprint within Ocean One landuse",
+      "existingCNBHHeightM": 37.5195656,
+      "candidateFloors": 37,
+      "possibleSourceGroupFloors": [
+        31,
+        40
+      ],
+      "candidateFloorToFloorM": 3.1,
+      "candidateCoreHeightM": 114.7,
+      "candidateRoofY": 111.27,
+      "footprintXZ": [
+        [
+          1262.3308841595158,
+          680.4339636198282
+        ],
+        [
+          1261.4171254396585,
+          679.1091996897716
+        ],
+        [
+          1267.318483839638,
+          675.0235831998828
+        ],
+        [
+          1271.915832399934,
+          681.6585353199006
+        ],
+        [
+          1273.7433498396483,
+          680.3894337400989
+        ],
+        [
+          1277.8743007192281,
+          685.1541309000135
+        ],
+        [
+          1281.4436707196849,
+          690.1860073398863
+        ],
+        [
+          1285.4318467996252,
+          695.9303618597795
+        ],
+        [
+          1288.2968611199665,
+          701.3964046299799
+        ],
+        [
+          1284.9273758398167,
+          701.051298059902
+        ],
+        [
+          1283.1093767195373,
+          719.085899459852
+        ],
+        [
+          1281.2628226396005,
+          718.8966474700135
+        ],
+        [
+          1280.8630531989866,
+          722.8486743199232
+        ],
+        [
+          1270.2691630389513,
+          721.7799572000902
+        ],
+        [
+          1272.2775285601028,
+          701.819438489782
+        ],
+        [
+          1259.0470637596907,
+          682.7049874998688
+        ]
+      ],
+      "areaM2": 634.4882993447245,
+      "boundsXYZ": [
+        [
+          1258.812043638543,
+          -3.43,
+          674.9312454746442
+        ],
+        [
+          1288.4022906056148,
+          112.17,
+          723.2039966407491
+        ]
+      ],
+      "closedComponents": 8313,
+      "triangles": 99804,
+      "geometryConfidence": "mapped plan only; exact footprint survey not claimed",
+      "heightConfidence": "estimated from reported 31\u201340 storeys group, individual assignment and floor spacing not verified"
+    },
+    {
+      "osmWay": "961322844",
+      "overtureBuildingID": "90510c55-403a-41d1-816f-20e4bdde40f5",
+      "identification": "southeastern apartment footprint within Ocean One landuse",
+      "existingCNBHHeightM": 35.2997169,
+      "candidateFloors": 39,
+      "possibleSourceGroupFloors": [
+        31,
+        40
+      ],
+      "candidateFloorToFloorM": 3.1,
+      "candidateCoreHeightM": 120.9,
+      "candidateRoofY": 117.47,
+      "footprintXZ": [
+        [
+          1258.3807813600204,
+          782.2404017698698
+        ],
+        [
+          1273.0865857594129,
+          764.2391977799145
+        ],
+        [
+          1272.6487430397067,
+          744.1784868400174
+        ],
+        [
+          1283.3092614398442,
+          743.9558374397885
+        ],
+        [
+          1283.394926320169,
+          747.9189967598284
+        ],
+        [
+          1285.2414804001057,
+          747.8855993498336
+        ],
+        [
+          1285.6317315199321,
+          765.9981280399033
+        ],
+        [
+          1289.0202534389516,
+          765.9202007497837
+        ],
+        [
+          1285.7269147196919,
+          771.1413291798906
+        ],
+        [
+          1281.2913775992579,
+          776.551709599836
+        ],
+        [
+          1277.3412747997625,
+          781.2941418198859
+        ],
+        [
+          1272.8486277600136,
+          785.713732410118
+        ],
+        [
+          1271.125811839494,
+          784.2999087198116
+        ],
+        [
+          1266.0144739999546,
+          790.5563568597566
+        ],
+        [
+          1260.4557751199216,
+          786.014309100071
+        ],
+        [
+          1261.4742353589734,
+          784.7674724601341
+        ]
+      ],
+      "areaM2": 634.3680320160347,
+      "boundsXYZ": [
+        [
+          1258.2004917380661,
+          -3.43,
+          743.5647990194584
+        ],
+        [
+          1289.1173248488305,
+          118.37,
+          790.6394584541824
+        ]
+      ],
+      "closedComponents": 8887,
+      "triangles": 106692,
+      "geometryConfidence": "mapped plan only; exact footprint survey not claimed",
+      "heightConfidence": "estimated from reported 31\u201340 storeys group, individual assignment and floor spacing not verified"
+    }
+  ],
+  "cameras": [
+    {
+      "stationM": 304.0,
+      "cameraXYZ": [
+        1200.0877671758963,
+        3.5487999999999995,
+        788.4590464899971
+      ],
+      "towerScreenBounds": {
+        "961322841": {
+          "horizontalPixelBounds": [
+            602.0427855477576,
+            934.8137155634417
+          ],
+          "verticalPixelBounds": [
+            -229.1581514783735,
+            250.5104231840641
+          ],
+          "potentiallyInFrame": true
+        },
+        "961322843": {
+          "horizontalPixelBounds": [
+            415.9143947942052,
+            534.058311368275
+          ],
+          "verticalPixelBounds": [
+            -396.6010288883251,
+            256.51527143745375
+          ],
+          "potentiallyInFrame": true
+        },
+        "961322842": {
+          "horizontalPixelBounds": [
+            1098.4774795623614,
+            2460.4432636522647
+          ],
+          "verticalPixelBounds": [
+            -2016.2856158456939,
+            359.42204703928815
+          ],
+          "potentiallyInFrame": false
+        },
+        "961322844": {
+          "horizontalPixelBounds": [
+            5128.132833276259,
+            41409.054334350476
+          ],
+          "verticalPixelBounds": [
+            -50631.64885406262,
+            3306.5056890428964
+          ],
+          "potentiallyInFrame": false
+        }
+      }
+    },
+    {
+      "stationM": 255.0,
+      "cameraXYZ": [
+        1169.5362426503234,
+        3.3039999999999994,
+        751.0159556457091
+      ],
+      "towerScreenBounds": {
+        "961322841": {
+          "horizontalPixelBounds": [
+            1194.2096135071915,
+            8040.319909640861
+          ],
+          "verticalPixelBounds": [
+            -4896.892766302257,
+            597.4306592546407
+          ],
+          "potentiallyInFrame": false
+        },
+        "961322843": {
+          "horizontalPixelBounds": [
+            733.9535519250801,
+            1227.1005725914827
+          ],
+          "verticalPixelBounds": [
+            -1778.9973244323098,
+            343.0191931502295
+          ],
+          "potentiallyInFrame": true
+        },
+        "961322842": {
+          "behind": true
+        },
+        "961322844": {
+          "behind": true
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nbd.com.cn/articles/2023-09-28/3039416.html",
+      "claim": "Ocean One group four buildings/six units, 31\u201340 floors; individual mapped footprint assignment unverified"
+    },
+    {
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0927/2023092701725.pdf#page=4",
+      "claim": "owner filing Ocean One target properties 5/6/7, completed 2008\u201309; construction timing only"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/729214970",
+      "claim": "Ocean One mapped named landuse; exactly four rectangular apartment footprint groups identified, clubhouse footprints excluded",
+      "license": "ODbL 1.0; \u00a9 OpenStreetMap contributors"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Shanghai,_China,_December_2015_-_042.JPG",
+      "author": "Another Believer",
+      "date": "2015-12-02",
+      "license": "CC BY-SA 4.0",
+      "sha256": "203044474942ef34aa5074d29593779481035accf4aebfed28aab0e0c1e0b56e",
+      "claim": "visible repeated silver-white balcony bands, gray-blue glazing, white cladding; used as visual reference only, no source photo pixels or calibrated facade dimensions embedded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Shanghai,_China,_December_2015_-_044.JPG",
+      "author": "Another Believer",
+      "date": "2015-12-02",
+      "license": "CC BY-SA 4.0",
+      "sha256": "91349f35638ab19234bc630e482ced0b88306c943dfd835ee75ec9e93482ea43",
+      "claim": "visible repeated silver-white balcony bands, gray-blue glazing, white cladding; used as visual reference only, no source photo pixels or calibrated facade dimensions embedded"
+    }
+  ],
+  "limitations": [
+    "Potentially relevant mapped volumes only (not proven all artifacts in actual-1591 renders).",
+    "Four individual heights within reported group range, assignment approximate; nominal 3.1m storey height and balcony/mullion layout are not measured.",
+    "Existing CNBH 35\u201339m estimates conflict with group reported 31\u201340-storey range.",
+    "2015 references are outdated for present appearance; do not imply exact current condition.",
+    "Clip only these exact existing Overture records after visual test; no generic tower replacement elsewhere.",
+    "No actual browser/Blender visual validation or integration performed."
+  ]
+}

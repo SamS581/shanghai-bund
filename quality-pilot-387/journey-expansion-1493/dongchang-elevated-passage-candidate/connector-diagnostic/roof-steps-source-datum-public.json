@@ -1,0 +1,145 @@
+{
+  "status": "source-constrained local stepped route and nominal roof-plane hypothesis, unselected and NOT a verified continuous passage",
+  "sources": [
+    {
+      "url": "https://www.archiposition.com/items/20220919022057",
+      "claim": "built-architect description identifies separate stepped north pedestrian walkway and Fudu Greenbelt parking rooftop platform; roof C-form 9m cantilever, exact local steps and junction dimensions not supplied"
+    },
+    {
+      "url": "https://www.gooood.cn/dongchang-elevated-passage-by-atelier-z.htm",
+      "claim": "same built-architect account and rooftop platform relationship"
+    },
+    {
+      "url": "https://www.archdaily.com/989259/dongchang-elevated-passage-atelier-z-plus",
+      "claim": "built architect reference project, source illustrations not embedded"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/964420084",
+      "claim": "exact map plan length 47.997728m; ODbL attribution required"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/964420086",
+      "claim": "mapped intermediate roof connector bridge, layer=1; neighboring footpaths share exact nodes, but their vertical geometry unspecified"
+    }
+  ],
+  "engineeringReference": {
+    "map": "\u00a9 OpenStreetMap contributors, ODbL1.0, existing Dec 2026 corridor export",
+    "architectDesignReferenceOnly": "https://www.archdaily.com/989259/dongchang-elevated-passage-atelier-z-plus",
+    "architectChineseReferenceOnly": "https://www.archiposition.com/items/20220919022057",
+    "structureConsultantReferenceOnly": "https://and-structure.com/ch/project-79",
+    "engineeringDimensions": "https://journals.viserdata.com/index.php/ec/article/viewFile/219/209#page=3",
+    "officialFerryAddress": "https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html",
+    "sourcePhotoCandidate": "https://commons.wikimedia.org/wiki/File:Shanghai,_30_June_2024_(170).jpg",
+    "historicalPierOnly": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dongchang_Road_Pier_Building.jpg",
+        "license": "CC BY-SA 3.0",
+        "creator": "WQL",
+        "date": "2018-12-01",
+        "role": "prior to final bridge completion"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:\u9646\u5bb6\u5634\u4e1c\u660c\u8def\u6e21\u53e3.jpg",
+        "license": "CC BY-SA 4.0",
+        "creator": "\u9489\u9489",
+        "date": "2022-06-26",
+        "role": "prior to documented 2026 landing replacement"
+      }
+    ]
+  },
+  "steppedApproach": {
+    "wayId": "964420084",
+    "exactPlanLengthM": 47.99772830408543,
+    "publishedLengthM": 48.0,
+    "relativeDatumStartM": 5.37,
+    "relativeDatumEndM": 9.6,
+    "endpointElevationRiseM": 4.2299999999999995,
+    "adoptedSceneYStart": -2.6,
+    "adoptedSceneYEnd": 1.63,
+    "hypotheticalDiscreteRisers": 27,
+    "hypotheticalTypicalRiserM": 0.15666666666666665,
+    "hypotheticalBroadTreadM": 1.7142045822887653,
+    "widthM": 2.7,
+    "mesh": {
+      "verts": 20552,
+      "triangles": 35588,
+      "closedPositiveComponents": 1379,
+      "minTriangleDoubleAreaM2": 0.0003916298446711153,
+      "materialTriangles": {
+        "silver-gray steel box fascia": 1488,
+        "pale green fin face": 5304,
+        "silver-gray rectangular tube edge": 27420,
+        "dark gray underside steel": 688,
+        "inferred stair stone/concrete tread": 688
+      },
+      "boundsXYZ": [
+        [
+          1055.33740234375,
+          -3.2200000286102295,
+          696.4185791015625
+        ],
+        [
+          1099.326416015625,
+          2.799790143966675,
+          710.2700805664062
+        ]
+      ]
+    },
+    "overlapPairsOriginalSymmetricalMain": 1194,
+    "overlapPairsHypotheticalAsymmetricEnvelope": 0,
+    "minCenterlineDistanceM": 3.0170811107478768,
+    "hypothesisOnly": "A dedicated cycling centerline with 1.55m external extent (3.1m effective cycle envelope) and remaining combined deck inward avoids overlap in conservative centerline screen. Actual offset orientation/width and junction not sourced; original main unchanged."
+  },
+  "roofConnector": {
+    "wayIds": [
+      "964420085",
+      "964420086",
+      "964420082"
+    ],
+    "exactMappedPlanLengthM": 94.17694512557603,
+    "candidateSurfaceLengthM": 89.18082071573114,
+    "unrenderedMainJunctionGapAlongPathM": 4.996124409844882,
+    "acceptedLevelHypothesisSceneY": 1.63,
+    "candidateWidthM": 2.0,
+    "exactStairTopMatchM": 0.0,
+    "mainCenterlineEndpointXZ": [
+      1140.1727652789937,
+      722.5814950399649
+    ],
+    "deckMeshEndXZ": [
+      1136.6983048131897,
+      726.1716738085241
+    ],
+    "mesh": {
+      "verts": 2148,
+      "triangles": 4292,
+      "closedPositiveComponents": 1,
+      "minTriangleDoubleAreaM2": 0.02638193964958191,
+      "materialTriangles": {
+        "warm gray paving": 2142,
+        "silver-gray steel box fascia": 1436,
+        "dark gray underside steel": 714
+      },
+      "boundsXYZ": [
+        [
+          1096.166259765625,
+          1.409999966621399,
+          703.6708374023438
+        ],
+        [
+          1137.4168701171875,
+          1.6299999952316284,
+          749.8323364257812
+        ]
+      ]
+    },
+    "description": "Exact horizontal OSM leg, nominal flat roof 9.60m relative design datum adopted from north branch endpoint, main shared node at same nominal datum. Source narrative supports roof deck, but middle bridge slope, roof parapet, rooftop height continuity, stair exit handrail openings and structural platform footprint unverified. Existing main guard remains; final 4m-class junction deliberately not constructed."
+  },
+  "limitations": [
+    "No actual surveyed stair count or as-built elevation profile. The 48m ramp diagnostic is superseded as a geometry hypothesis by architect-described steps.",
+    "No unsupported crossing through main guard, no fake ramp accessibility, no source-guaranteed continuous traversal.",
+    "The map layer tag 0 on roof footpaths does not establish ground height; exact roof/road transitions still require calibrated building plan/photography.",
+    "Both candidates remain disconnected from lower ferry access and the later greenway pending verified grades.",
+    "No Blender or browser rendering performed; closed-component geometry only."
+  ]
+}

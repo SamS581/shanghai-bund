@@ -1,0 +1,243 @@
+{
+  "status": "experimental geometry only; no actual render or certified survey",
+  "coordinateFrame": "world x east y up z south; Blender [x,-z,y]",
+  "floorY": 542.57,
+  "ceilingY": 546.82,
+  "nominalPublishedElevationM": 546,
+  "previousPrototypeFloorDatumPreserved": true,
+  "perimeterM": 177.8512559241394,
+  "panelCount": 144,
+  "panelPitchM": [
+    1.2337380127833448,
+    1.2354310520298466
+  ],
+  "walkableRingGrossAreaM2": 1117.6015913383453,
+  "ringWidthM": 7.2,
+  "outerBoundsXZ": [
+    [
+      1413.8739391563388,
+      430.82899875383475
+    ],
+    [
+      1470.9644292265975,
+      487.25541893471353
+    ]
+  ],
+  "centerEstimateXZ": [
+    1440.6817349069486,
+    461.4545047418858
+  ],
+  "publishedDesign": {
+    "source": "https://www.gensler.com/uploads/document/242/file/Shanghai_Tower_Facade_Design_Process_11_10_2011.pdf",
+    "zone9NoInnerCurtain": true,
+    "zone9DesignPanelMaxM": 1.25,
+    "designUnitsPerFloor": 144,
+    "zone9AluminumMullionDepthM": 0.25,
+    "outwardReflectance": 0.12,
+    "note": "2011 design paper, not verified as-built detailed room measurements; V-strike sub-panel offsets omitted."
+  },
+  "inferred": {
+    "mullionVisibleFaceM": 0.085,
+    "glassEffectiveSlabThicknessM": 0.032,
+    "sillHeightM": 0.2,
+    "railHeightM": 1.04,
+    "glassIOR": 1.49,
+    "clearGlassRoughness": 0.018,
+    "ceilingPerforationPitchM": 0.027,
+    "ceilingPerforationRadiusM": 0.004,
+    "scope": "Interior geometry approximates observed 2016 photograph; no exact as-built floor plan or current fixture count; roof lines, floor elevations and perimeter inherited from old model."
+  },
+  "materials": {
+    "0": "dark polished stone; roughness .24",
+    "1": "ceiling solid backing",
+    "2": "satin grey aluminum metalness .85 rough .28",
+    "3": "dark rail steel rough .24",
+    "4": "clear transmissive low-iron effective slab, IOR 1.49, transmission weight 1, rough .018; not opaque blue material",
+    "5": "light-grey tiled sill",
+    "6": "opaque estimated central core walls; no second continuous glass facade",
+    "7": "ceiling channels",
+    "8": "perforated acoustic ceiling dark grey render shader",
+    "9": "dark satin binocular pedestal approximations"
+  },
+  "counts": {
+    "vertices": 12240,
+    "triangles": 18496,
+    "nondegenerate": 18496,
+    "uniqueEdges": 27744,
+    "closedEdgeCounts": 27744,
+    "trianglesByMaterial": {
+      "0": 1728,
+      "1": 1728,
+      "2": 3456,
+      "3": 3456,
+      "4": 1728,
+      "5": 1728,
+      "6": 1728,
+      "7": 576,
+      "8": 1728,
+      "9": 640
+    }
+  },
+  "cameras": {
+    "north-near": {
+      "cameraWorldM": [
+        1440.8312066647043,
+        544.22,
+        432.34883307067787
+      ],
+      "forwardWorld": [
+        0.252503756881987,
+        -0.37139067635410367,
+        -0.8934824107265479
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 35
+    },
+    "north-wide": {
+      "cameraWorldM": [
+        1440.0017422636352,
+        544.22,
+        435.28388584704294
+      ],
+      "forwardWorld": [
+        0.26503502815397934,
+        -0.2241476929214269,
+        -0.9378242082658248
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 35
+    },
+    "east-near": {
+      "cameraWorldM": [
+        1469.3507588360676,
+        544.22,
+        462.3670373886036
+      ],
+      "forwardWorld": [
+        0.8893780911571294,
+        -0.37139067635410367,
+        -0.2666000309207446
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 70
+    },
+    "east-wide": {
+      "cameraWorldM": [
+        1466.4291937588969,
+        544.22,
+        463.2428059145601
+      ],
+      "forwardWorld": [
+        0.933516199283834,
+        -0.22414769292142694,
+        -0.27983087290838204
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 70
+    },
+    "south-near": {
+      "cameraWorldM": [
+        1439.838908487831,
+        544.22,
+        484.990705764094
+      ],
+      "forwardWorld": [
+        0.17498569172840442,
+        -0.3713906763541038,
+        0.9118382385092069
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 106
+    },
+    "south-wide": {
+      "cameraWorldM": [
+        1439.2640889514687,
+        544.22,
+        481.9953612400954
+      ],
+      "forwardWorld": [
+        0.18366989191172248,
+        -0.2241476929214269,
+        0.9570910001473935
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 106
+    },
+    "west-near": {
+      "cameraWorldM": [
+        1416.6553000590025,
+        544.22,
+        460.5847794127178
+      ],
+      "forwardWorld": [
+        -0.8877502443951968,
+        -0.3713906763541038,
+        -0.271971449041089
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 0
+    },
+    "west-wide": {
+      "cameraWorldM": [
+        1419.5715206209961,
+        544.22,
+        461.47819367757023
+      ],
+      "forwardWorld": [
+        -0.9318075656472199,
+        -0.22414769292142694,
+        -0.28546886408258965
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 0
+    },
+    "northwest-near": {
+      "cameraWorldM": [
+        1423.313856088276,
+        544.22,
+        442.11480069241946
+      ],
+      "forwardWorld": [
+        -0.8435582448307481,
+        -0.3713906763541038,
+        -0.38791552314300204
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 16
+    },
+    "northwest-wide": {
+      "cameraWorldM": [
+        1426.0849061164188,
+        544.22,
+        443.3890853407051
+      ],
+      "forwardWorld": [
+        -0.8854224029336942,
+        -0.2241476929214269,
+        -0.40716701750157097
+      ],
+      "horizontalFovDeg": 76,
+      "panel": 16
+    },
+    "1555-exact-location": {
+      "cameraWorldM": [
+        1436.959665637347,
+        544.22,
+        435.1740470491617
+      ],
+      "forwardWorld": [
+        0,
+        -0.14,
+        -0.99015
+      ],
+      "horizontalFovDeg": 76,
+      "note": "match position; prior lens/pitch not in report"
+    }
+  },
+  "limits": [
+    "Use exactly one glazing skin at observation level. Do NOT retain old ring alongside candidate.",
+    "Existing measured upperLandmarks and any Shanghai Tower shell overlapping floor band cause occlusion; clip only Shanghai Tower faces within candidate footprint and floor band, preserve SWFC and Jin Mao. Audit visibility with actual renderer before selection.",
+    "Interior high-level floor-height discrepancy between nominal 546m and scene world floorY 542.57 inherited; do not raise candidate arbitrarily without datum audit.",
+    "No newly acquired photos embedded, no renderer test."
+  ]
+}

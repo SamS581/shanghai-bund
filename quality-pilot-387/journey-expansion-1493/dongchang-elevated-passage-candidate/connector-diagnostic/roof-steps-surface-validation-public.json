@@ -1,0 +1,79 @@
+{
+  "status": "actual triangle support only; grade and access unverified",
+  "steppedLateralOffsetsM": [
+    -0.75,
+    0,
+    0.75
+  ],
+  "steppedResults": [
+    {
+      "sampleCount": 224,
+      "surfaceHitCount": 224,
+      "medianAbsHeightErrorM": 2.70207720642901e-08,
+      "maxAbsHeightErrorM": 0.15666666547457408,
+      "within1cmCount": 223
+    },
+    {
+      "sampleCount": 224,
+      "surfaceHitCount": 224,
+      "medianAbsHeightErrorM": 2.622604367008563e-08,
+      "maxAbsHeightErrorM": 1.144409176312422e-07,
+      "within1cmCount": 224
+    },
+    {
+      "sampleCount": 224,
+      "surfaceHitCount": 224,
+      "medianAbsHeightErrorM": 2.622604367008563e-08,
+      "maxAbsHeightErrorM": 1.144409176312422e-07,
+      "within1cmCount": 224
+    }
+  ],
+  "roofLateralOffsetsM": [
+    -0.6,
+    0,
+    0.6
+  ],
+  "roofResults": [
+    {
+      "sampleCount": 450,
+      "surfaceHitCount": 450,
+      "medianAbsHeightErrorM": 4.76837147544984e-09,
+      "maxAbsHeightErrorM": 4.76837147544984e-09,
+      "within1cmCount": 450
+    },
+    {
+      "sampleCount": 450,
+      "surfaceHitCount": 450,
+      "medianAbsHeightErrorM": 4.76837147544984e-09,
+      "maxAbsHeightErrorM": 4.76837147544984e-09,
+      "within1cmCount": 450
+    },
+    {
+      "sampleCount": 450,
+      "surfaceHitCount": 450,
+      "medianAbsHeightErrorM": 4.76837147544984e-09,
+      "maxAbsHeightErrorM": 4.76837147544984e-09,
+      "within1cmCount": 450
+    }
+  ],
+  "roofMainConservativeOverlapPairs": 4,
+  "roofMainPotentialConflictsStationsM": [
+    [
+      89.18082071573114,
+      212.98044427555095
+    ],
+    [
+      89.18082071573114,
+      213.73037541736628
+    ],
+    [
+      89.18082071573114,
+      214.4803065591816
+    ],
+    [
+      89.18082071573114,
+      215.23023770099692
+    ]
+  ],
+  "limitations": "Guard openings and physical structure still unverified. Conservative radial screen finds possible overlap near roof strip termination; no conclusion of collision or continuous route. Keep both candidates unselected."
+}

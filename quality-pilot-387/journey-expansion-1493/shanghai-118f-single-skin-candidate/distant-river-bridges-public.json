@@ -1,0 +1,118 @@
+{
+  "bridgeCandidates": {
+    "yangpu": {
+      "id": "729895039",
+      "span": 602,
+      "width": 30.35,
+      "towerHeight": 208,
+      "deckY": 49.0,
+      "cablesEachSideEachPlane": 32,
+      "type": "inverted-Y cable-stayed",
+      "source": [
+        "https://shmc.tongji.edu.cn/iabse/list.htm",
+        "https://www.chinasmcc.com/en/scg_jsen_clp/2021-06-03/454E8BCE1A744F3195BB0CFF6154C8CF.htm",
+        "https://liveshanghai.com/en/places/topic-yangpu-bridge/"
+      ],
+      "mapWayURL": "https://www.openstreetmap.org/way/729895039",
+      "mappedFootprintWidthPcaM": 35.77473244325975,
+      "mappedLengthPcaM": 1079.684700200456,
+      "centerXZ": [
+        5260.645957606338,
+        -1940.9480374788186
+      ],
+      "axisXZ": [
+        0.7310445257727001,
+        0.6823297599678385
+      ],
+      "towerSpanM": 602,
+      "cameraDeckCenterBearingDegTrue": 57.833922052267965,
+      "cameraHorizontalDistanceM": 4512.611732421619,
+      "approxAngleBelowEyeHorizonToTowerTopDeg": 4.304355994479079,
+      "uncertainties": "Published main span, tower/arch height and broad bridge type. Pylon profiles, piers, cable anchorage, deck elevation/dimensions where unclear, appearance and side road approach intentionally approximate. Map outline may omit part of full bridge and cannot validate precise tower placement."
+    },
+    "nanpu": {
+      "id": "729895038",
+      "span": 423,
+      "width": 30.0,
+      "towerHeight": 150,
+      "deckY": 45.0,
+      "cablesEachSideEachPlane": 22,
+      "type": "H-pylon cable-stayed",
+      "source": [
+        "https://shmc.tongji.edu.cn/iabse/list.htm",
+        "https://gfzpublic.gfz.de/pubman/item/item_412890_5/component/file_412896/IUGG_GA_IAG_Symposia_Workshops_2007.pdf",
+        "https://lepetitjournal.com/shanghai/a-voir-a-faire/lupu-yangpu-nanpu-waibaiduvous-avez-devine-zoom-sur-quatre-grands-ponts-de-shanghai-45425"
+      ],
+      "mapWayURL": "https://www.openstreetmap.org/way/729895038",
+      "mappedFootprintWidthPcaM": 29.428005340302086,
+      "mappedLengthPcaM": 760.6662441745009,
+      "centerXZ": [
+        1407.8374419996578,
+        3581.4498871548994
+      ],
+      "axisXZ": [
+        0.9191616973647683,
+        0.39388040583090483
+      ],
+      "towerSpanM": 423,
+      "cameraDeckCenterBearingDegTrue": 180.60313221753316,
+      "cameraHorizontalDistanceM": 3120.168255336713,
+      "approxAngleBelowEyeHorizonToTowerTopDeg": 7.26291039755006,
+      "uncertainties": "Published main span, tower/arch height and broad bridge type. Pylon profiles, piers, cable anchorage, deck elevation/dimensions where unclear, appearance and side road approach intentionally approximate. Map outline may omit part of full bridge and cannot validate precise tower placement."
+    },
+    "lupu": {
+      "id": "729895037",
+      "span": 550,
+      "width": 41.0,
+      "archTopHeight": 100,
+      "deckY": 43.5,
+      "type": "steel tied double arch",
+      "source": [
+        "https://esales.baosteel.com/portal/download/manual/Bridge.pdf",
+        "https://www.mdpi.com/2072-4292/15/14/3503",
+        "https://www.mdpi.com/2072-4292/9/9/897",
+        "https://ptmc.tongji.edu.cn/yyljsen/article/abstract/200706003"
+      ],
+      "mapWayURL": "https://www.openstreetmap.org/way/729895037",
+      "mappedFootprintWidthPcaM": 33.57516967724878,
+      "mappedLengthPcaM": 763.6107184023213,
+      "centerXZ": [
+        -925.9356430002691,
+        5402.911231144825
+      ],
+      "axisXZ": [
+        0.3270565587880033,
+        0.9450047657836171
+      ],
+      "towerSpanM": 550,
+      "cameraDeckCenterBearingDegTrue": 205.59121048590447,
+      "cameraHorizontalDistanceM": 5478.948110254022,
+      "approxAngleBelowEyeHorizonToTowerTopDeg": 4.670898634534282,
+      "uncertainties": "Published main span, tower/arch height and broad bridge type. Pylon profiles, piers, cable anchorage, deck elevation/dimensions where unclear, appearance and side road approach intentionally approximate. Map outline may omit part of full bridge and cannot validate precise tower placement."
+    }
+  },
+  "counts": {
+    "vertices": 17796,
+    "triangles": 29144,
+    "nondegenerate": 29144,
+    "edgeCountsAllTwo": true,
+    "byBridge": {
+      "yangpu": 11972,
+      "nanpu": 9364,
+      "lupu": 7808
+    }
+  },
+  "mapAttribution": "\u00a9 OpenStreetMap contributors, Open Database License 1.0; three exact full ways acquired via API. If distributed, include applicable attribution and ODbL data requirements.",
+  "materialSlots": {
+    "0": "asphalt grey",
+    "1": "light muted concrete",
+    "2": "dark grey girders",
+    "3": "pale cable",
+    "4": "white arch painted steel",
+    "5": "grey rail/median",
+    "6": "muted dark crimson Yangpu painted pylons",
+    "7": "muted dark red Nanpu girder underside"
+  },
+  "appearanceEvidence": "Verified licensed photos: Gribeco 2007 Yangpu red pylons with pale fan cables; Nanpu 2022 light grey H pylons with red steel deck underside; Glabb 2025 Lupu white arch. See bridge-reference-public.json. No photo pixels applied.",
+  "limits": "Distant appearance-only geometric candidate, no close-range recreation, no navigation, no render or existing scene occlusion tests, no photo textures. Actual full-scene render and visibility required before selection."
+}

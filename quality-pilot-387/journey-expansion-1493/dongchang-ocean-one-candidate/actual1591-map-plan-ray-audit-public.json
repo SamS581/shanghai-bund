@@ -1,0 +1,803 @@
+{
+  "status": "geographic line-of-sight plan audit, not actual renderer hit test",
+  "camera": [
+    {
+      "stationM": 304.0,
+      "actual1591CameraXYZ": [
+        1200.0877671758963,
+        3.5487999999999995,
+        788.4590464899971
+      ],
+      "actual1591Heading": [
+        -0.4262709005304996,
+        -0.01476989756715372,
+        -0.9044749689664013
+      ],
+      "rays": [
+        {
+          "pixelX": 384,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 190.25337847929222,
+              "wayId": "964405396",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 270.51259766004546,
+              "wayId": "964405391",
+              "tags": {
+                "building": "apartments"
+              }
+            },
+            {
+              "distanceM": 318.3274748559743,
+              "wayId": "964405392",
+              "tags": {
+                "building": "apartments"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 420,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 108.18728523448638,
+              "wayId": "961322843",
+              "tags": {
+                "building": "apartments"
+              }
+            },
+            {
+              "distanceM": 192.31831148055264,
+              "wayId": "964405396",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 253.68996733716543,
+              "wayId": "964405391",
+              "tags": {
+                "building": "apartments"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 460,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 89.57479345442357,
+              "wayId": "961322843",
+              "tags": {
+                "building": "apartments"
+              }
+            },
+            {
+              "distanceM": 199.90418641755707,
+              "wayId": "964405396",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 397.7471231316454,
+              "wayId": "446935274",
+              "tags": {
+                "building": "yes",
+                "building:levels": "42",
+                "building:levels:underground": "3",
+                "building:material": "glass",
+                "height": "197.7",
+                "name": "\u4e1c\u4e9a\u94f6\u884c\u91d1\u878d\u5927\u53a6",
+                "name:en": "BEA Financial Tower",
+                "wikidata": "Q15983954"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 500,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 90.45251532080451,
+              "wayId": "961322843",
+              "tags": {
+                "building": "apartments"
+              }
+            },
+            {
+              "distanceM": 374.18499676082797,
+              "wayId": "446935274",
+              "tags": {
+                "building": "yes",
+                "building:levels": "42",
+                "building:levels:underground": "3",
+                "building:material": "glass",
+                "height": "197.7",
+                "name": "\u4e1c\u4e9a\u94f6\u884c\u91d1\u878d\u5927\u53a6",
+                "name:en": "BEA Financial Tower",
+                "wikidata": "Q15983954"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 540,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 314.7627447668285,
+              "wayId": "964446742",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 375.7125075961977,
+              "wayId": "964446750",
+              "tags": {
+                "building": "yes"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 580,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 536.6749331378935,
+              "wayId": "165166878",
+              "tags": {
+                "building": "yes",
+                "building:levels": "25",
+                "height": "69",
+                "name": "\u4e0a\u6d77\u56fd\u91d1\u6c47",
+                "name:en": "Shanghai IFC Residence",
+                "name:zh": "\u4e0a\u6d77\u56fd\u91d1\u6c47",
+                "name:zh-Hans": "\u4e0a\u6d77\u56fd\u91d1\u6c47",
+                "name:zh-Hant": "\u4e0a\u6d77\u570b\u91d1\u532f",
+                "website": "http://www.ifcresidence.com/en/welcome.html"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 620,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 64.11054860494949,
+              "wayId": "961322860",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 157.3213612805912,
+              "wayId": "961322841",
+              "tags": {
+                "addr:city": "\u4e0a\u6d77\u5e02",
+                "addr:district": "\u6d66\u4e1c\u65b0\u533a",
+                "addr:housenumber": "600\u5f045\u53f7",
+                "addr:province": "\u4e0a\u6d77",
+                "addr:street": "\u94f6\u57ce\u4e2d\u8def",
+                "building": "apartments",
+                "name": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hans": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hant": "\u4e0a\u6d77\u4e2d\u7ce7\u6d77\u666f\u58f9\u865f\u9152\u5e97\u516c\u5bd3"
+              }
+            },
+            {
+              "distanceM": 303.158433263444,
+              "wayId": "375966620",
+              "tags": {
+                "addr:city": "Shanghai",
+                "addr:housenumber": "333",
+                "addr:postcode": "200120",
+                "addr:street": "\u9646\u5bb6\u5634\u73af\u8def",
+                "building": "commercial",
+                "building:levels": "31",
+                "building:levels:underground": "4",
+                "building:material": "glass",
+                "description": "New Development Bank",
+                "height": "200",
+                "name": "\u91d1\u7816\u5927\u53a6",
+                "name:en": "Oriental Financial Centre",
+                "name:zh": "\u91d1\u7816\u5927\u53a6",
+                "wikidata": "Q27831948"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 660,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 57.34079933954601,
+              "wayId": "961322860",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 99.07375205580551,
+              "wayId": "961322837",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 157.32402682305906,
+              "wayId": "961322841",
+              "tags": {
+                "addr:city": "\u4e0a\u6d77\u5e02",
+                "addr:district": "\u6d66\u4e1c\u65b0\u533a",
+                "addr:housenumber": "600\u5f045\u53f7",
+                "addr:province": "\u4e0a\u6d77",
+                "addr:street": "\u94f6\u57ce\u4e2d\u8def",
+                "building": "apartments",
+                "name": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hans": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hant": "\u4e0a\u6d77\u4e2d\u7ce7\u6d77\u666f\u58f9\u865f\u9152\u5e97\u516c\u5bd3"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 700,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 54.80515413633078,
+              "wayId": "961322860",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 95.23845238129137,
+              "wayId": "961322837",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 157.88599567292462,
+              "wayId": "961322841",
+              "tags": {
+                "addr:city": "\u4e0a\u6d77\u5e02",
+                "addr:district": "\u6d66\u4e1c\u65b0\u533a",
+                "addr:housenumber": "600\u5f045\u53f7",
+                "addr:province": "\u4e0a\u6d77",
+                "addr:street": "\u94f6\u57ce\u4e2d\u8def",
+                "building": "apartments",
+                "name": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hans": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hant": "\u4e0a\u6d77\u4e2d\u7ce7\u6d77\u666f\u58f9\u865f\u9152\u5e97\u516c\u5bd3"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 740,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 54.21092340626723,
+              "wayId": "961322860",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 93.80121194170813,
+              "wayId": "961322837",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 158.90639327029885,
+              "wayId": "961322841",
+              "tags": {
+                "addr:city": "\u4e0a\u6d77\u5e02",
+                "addr:district": "\u6d66\u4e1c\u65b0\u533a",
+                "addr:housenumber": "600\u5f045\u53f7",
+                "addr:province": "\u4e0a\u6d77",
+                "addr:street": "\u94f6\u57ce\u4e2d\u8def",
+                "building": "apartments",
+                "name": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hans": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hant": "\u4e0a\u6d77\u4e2d\u7ce7\u6d77\u666f\u58f9\u865f\u9152\u5e97\u516c\u5bd3"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 767,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 53.9230531501671,
+              "wayId": "961322860",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 94.05381222095552,
+              "wayId": "961322837",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 157.34924211817494,
+              "wayId": "961322841",
+              "tags": {
+                "addr:city": "\u4e0a\u6d77\u5e02",
+                "addr:district": "\u6d66\u4e1c\u65b0\u533a",
+                "addr:housenumber": "600\u5f045\u53f7",
+                "addr:province": "\u4e0a\u6d77",
+                "addr:street": "\u94f6\u57ce\u4e2d\u8def",
+                "building": "apartments",
+                "name": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hans": "\u4e0a\u6d77\u4e2d\u7cae\u6d77\u666f\u58f9\u53f7\u9152\u5e97\u516c\u5bd3",
+                "name:zh-Hant": "\u4e0a\u6d77\u4e2d\u7ce7\u6d77\u666f\u58f9\u865f\u9152\u5e97\u516c\u5bd3"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stationM": 255.0,
+      "actual1591CameraXYZ": [
+        1169.5362426503234,
+        3.3039999999999994,
+        751.0159556457091
+      ],
+      "actual1591Heading": [
+        -0.7208014493503665,
+        -0.011076249292432588,
+        -0.6930530912679221
+      ],
+      "rays": [
+        {
+          "pixelX": 384,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 312.307414330319,
+              "wayId": "964420090",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 381.28936206937266,
+              "wayId": "964420091",
+              "tags": {
+                "building": "yes"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 420,
+          "nearestThreePlanHits": []
+        },
+        {
+          "pixelX": 460,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 259.42402776449336,
+              "wayId": "964405399",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 305.7411201025025,
+              "wayId": "964405395",
+              "tags": {
+                "building": "apartments",
+                "relation": "12966761"
+              }
+            },
+            {
+              "distanceM": 376.1535111058455,
+              "wayId": "520990202",
+              "tags": {
+                "building": "yes",
+                "building:levels": "42",
+                "name": "\u82b1\u65d7\u96c6\u56e2\u5927\u53a6",
+                "name:en": "Citigroup Tower",
+                "wikidata": "Q5122507",
+                "wikipedia": "en:Citigroup Tower"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 500,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 175.32251536813715,
+              "wayId": "964405390",
+              "tags": {
+                "building": "apartments",
+                "relation": "12966760"
+              }
+            },
+            {
+              "distanceM": 227.6216084176092,
+              "wayId": "964405399",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 379.4063966526105,
+              "wayId": "520990202",
+              "tags": {
+                "building": "yes",
+                "building:levels": "42",
+                "name": "\u82b1\u65d7\u96c6\u56e2\u5927\u53a6",
+                "name:en": "Citigroup Tower",
+                "wikidata": "Q5122507",
+                "wikipedia": "en:Citigroup Tower"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 540,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 143.32307474411132,
+              "wayId": "964405397",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 179.67602645521822,
+              "wayId": "964405390",
+              "tags": {
+                "building": "apartments",
+                "relation": "12966760"
+              }
+            },
+            {
+              "distanceM": 304.5869211068472,
+              "wayId": "964405398",
+              "tags": {
+                "building": "yes"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 580,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 293.8680541322974,
+              "wayId": "964405392",
+              "tags": {
+                "building": "apartments"
+              }
+            },
+            {
+              "distanceM": 314.58263589329846,
+              "wayId": "964405398",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 392.0718553720143,
+              "wayId": "520990202",
+              "tags": {
+                "building": "yes",
+                "building:levels": "42",
+                "name": "\u82b1\u65d7\u96c6\u56e2\u5927\u53a6",
+                "name:en": "Citigroup Tower",
+                "wikidata": "Q5122507",
+                "wikipedia": "en:Citigroup Tower"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 620,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 148.2707409670308,
+              "wayId": "964405396",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 208.9843235131243,
+              "wayId": "964405391",
+              "tags": {
+                "building": "apartments"
+              }
+            },
+            {
+              "distanceM": 273.7855120094594,
+              "wayId": "964405392",
+              "tags": {
+                "building": "apartments"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 660,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 143.72399860875288,
+              "wayId": "964405396",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 207.58065002812828,
+              "wayId": "964405391",
+              "tags": {
+                "building": "apartments"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 700,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 148.56571887961067,
+              "wayId": "964405396",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 227.0216628715414,
+              "wayId": "964405391",
+              "tags": {
+                "building": "apartments"
+              }
+            },
+            {
+              "distanceM": 363.9726743695764,
+              "wayId": "446935274",
+              "tags": {
+                "building": "yes",
+                "building:levels": "42",
+                "building:levels:underground": "3",
+                "building:material": "glass",
+                "height": "197.7",
+                "name": "\u4e1c\u4e9a\u94f6\u884c\u91d1\u878d\u5927\u53a6",
+                "name:en": "BEA Financial Tower",
+                "wikidata": "Q15983954"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 740,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 82.78031876626387,
+              "wayId": "961322843",
+              "tags": {
+                "building": "apartments"
+              }
+            },
+            {
+              "distanceM": 153.87610667742229,
+              "wayId": "964405396",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 320.96702042614237,
+              "wayId": "446935274",
+              "tags": {
+                "building": "yes",
+                "building:levels": "42",
+                "building:levels:underground": "3",
+                "building:material": "glass",
+                "height": "197.7",
+                "name": "\u4e1c\u4e9a\u94f6\u884c\u91d1\u878d\u5927\u53a6",
+                "name:en": "BEA Financial Tower",
+                "wikidata": "Q15983954"
+              }
+            }
+          ]
+        },
+        {
+          "pixelX": 767,
+          "nearestThreePlanHits": [
+            {
+              "distanceM": 69.98607349451521,
+              "wayId": "961322843",
+              "tags": {
+                "building": "apartments"
+              }
+            },
+            {
+              "distanceM": 157.70059038635702,
+              "wayId": "964405396",
+              "tags": {
+                "building": "yes"
+              }
+            },
+            {
+              "distanceM": 326.4139880107679,
+              "wayId": "446935274",
+              "tags": {
+                "building": "yes",
+                "building:levels": "42",
+                "building:levels:underground": "3",
+                "building:material": "glass",
+                "height": "197.7",
+                "name": "\u4e1c\u4e9a\u94f6\u884c\u91d1\u878d\u5927\u53a6",
+                "name:en": "BEA Financial Tower",
+                "wikidata": "Q15983954"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parcelChecks": [
+    {
+      "wayId": "964405396",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 0,
+        "OceanOne": 0
+      },
+      "vertexCount": 6,
+      "relationId": null
+    },
+    {
+      "wayId": "964405397",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 0,
+        "OceanOne": 0
+      },
+      "vertexCount": 5,
+      "relationId": null
+    },
+    {
+      "wayId": "964405398",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 21,
+        "OceanOne": 0
+      },
+      "vertexCount": 21,
+      "relationId": null
+    },
+    {
+      "wayId": "964405399",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 30,
+        "OceanOne": 0
+      },
+      "vertexCount": 30,
+      "relationId": null
+    },
+    {
+      "wayId": "964405390",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 21,
+        "OceanOne": 0
+      },
+      "vertexCount": 21,
+      "relationId": "12966760"
+    },
+    {
+      "wayId": "964405395",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 21,
+        "OceanOne": 0
+      },
+      "vertexCount": 21,
+      "relationId": "12966761"
+    },
+    {
+      "wayId": "964405391",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 30,
+        "OceanOne": 0
+      },
+      "vertexCount": 30,
+      "relationId": null
+    },
+    {
+      "wayId": "964405392",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 32,
+        "OceanOne": 0
+      },
+      "vertexCount": 32,
+      "relationId": null
+    },
+    {
+      "wayId": "961322841",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 0,
+        "OceanOne": 15
+      },
+      "vertexCount": 15,
+      "relationId": null
+    },
+    {
+      "wayId": "961322842",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 0,
+        "OceanOne": 17
+      },
+      "vertexCount": 17,
+      "relationId": null
+    },
+    {
+      "wayId": "961322843",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 0,
+        "OceanOne": 12
+      },
+      "vertexCount": 12,
+      "relationId": null
+    },
+    {
+      "wayId": "961322844",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 0,
+        "OceanOne": 17
+      },
+      "vertexCount": 17,
+      "relationId": null
+    },
+    {
+      "wayId": "961322837",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 0,
+        "OceanOne": 21
+      },
+      "vertexCount": 21,
+      "relationId": null
+    },
+    {
+      "wayId": "961322838",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 0,
+        "OceanOne": 20
+      },
+      "vertexCount": 20,
+      "relationId": null
+    },
+    {
+      "wayId": "961322860",
+      "parcelVertexCounts": {
+        "TomsonRiviera": 0,
+        "OceanOne": 11
+      },
+      "vertexCount": 11,
+      "relationId": null
+    }
+  ],
+  "limitations": [
+    "No height, scene occlusion or texture proof.",
+    "Four Ocean One and four Tomson apartment candidates are geographically source-informed; unlabelled neighboring structures not inferred as same buildings."
+  ]
+}
