@@ -1,0 +1,97 @@
+{
+  "trainCameraIndices": [
+    64,
+    65,
+    68
+  ],
+  "reserveGeometricCameraIndices": [
+    66
+  ],
+  "medianTrainImageLineErrorPx": 1.7377100922839266,
+  "medianSeparateImageLineErrorPx": 7.374474929880959,
+  "candidateBaseY": -5.435719728911573,
+  "lineOriginXZ": [
+    178.3443429527035,
+    546.7833569821653
+  ],
+  "directionXZ": [
+    0.6898101091439003,
+    0.7239903406281609
+  ],
+  "directlyVisibleSpanM": 31.764533180146326,
+  "approxSpacingM": 2.3409872578333815,
+  "observedAdjacentGapsM": [
+    8.716486735901928,
+    2.544485794292269,
+    2.046695643503516,
+    4.883387435529411,
+    2.2873420250335528,
+    2.52449551188374,
+    2.449795424251775,
+    3.5018371206561074,
+    5.947876957619865,
+    2.2424459500507083,
+    2.39463249063321,
+    2.215628574803513,
+    5.3601572689008705
+  ],
+  "candidateCentersXZ": [
+    [
+      166.25674044022287,
+      534.0968113018627
+    ],
+    [
+      167.8715771160534,
+      535.7916634640676
+    ],
+    [
+      169.4864137918839,
+      537.4865156262725
+    ],
+    [
+      171.10125046771444,
+      539.1813677884775
+    ],
+    [
+      172.71608714354497,
+      540.8762199506825
+    ],
+    [
+      174.3309238193755,
+      542.5710721128875
+    ],
+    [
+      175.945760495206,
+      544.2659242750924
+    ],
+    [
+      177.56059717103653,
+      545.9607764372975
+    ],
+    [
+      179.17543384686707,
+      547.6556285995024
+    ],
+    [
+      180.7902705226976,
+      549.3504807617073
+    ],
+    [
+      182.4051071985281,
+      551.0453329239124
+    ],
+    [
+      184.01994387435863,
+      552.7401850861173
+    ],
+    [
+      185.63478055018916,
+      554.4350372483223
+    ],
+    [
+      187.2496172260197,
+      556.1298894105273
+    ]
+  ],
+  "limits": "Visible planter bases manually picked; camera ray line fit with prior ground height bounded, not exact individual correspondence or current count. Repeating shell and flower geometry authored from earlier source-linked row, inferred individual spacing/height and anchor. Reserve66 approximate line only, no whole-photo holdout or certified walk route."
+}

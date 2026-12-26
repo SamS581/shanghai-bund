@@ -1,0 +1,393 @@
+{
+  "stationRangeM": [
+    225.0,
+    265.0
+  ],
+  "lateralRangeM": [
+    -5.0,
+    2.35
+  ],
+  "texelPitchM": 0.0125,
+  "dimensions": [
+    588,
+    3200
+  ],
+  "trainingCameras": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    63,
+    64,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "materialFitReservedCameras": [
+    62,
+    68
+  ],
+  "crossSupportedTexels": 1466324,
+  "selectedSupportedTexels": 0,
+  "blocks": [
+    {
+      "stationRangeM": [
+        225.00625,
+        227.99375
+      ],
+      "trainingCameras": [
+        60,
+        61,
+        59,
+        58,
+        63,
+        57
+      ],
+      "crossSupportedTexels": 131819,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 62,
+          "fixedTexels": 82318,
+          "oldRGBMAE": 0.037714067846536636,
+          "newRGBMAE": 0.04750290513038635
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        228.00625,
+        230.99375
+      ],
+      "trainingCameras": [
+        61,
+        60,
+        59,
+        63,
+        58,
+        64
+      ],
+      "crossSupportedTexels": 129204,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 62,
+          "fixedTexels": 124879,
+          "oldRGBMAE": 0.03426289185881615,
+          "newRGBMAE": 0.04578355327248573
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        231.00625,
+        233.99375
+      ],
+      "trainingCameras": [
+        61,
+        60,
+        63,
+        59,
+        64,
+        65
+      ],
+      "crossSupportedTexels": 138903,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 62,
+          "fixedTexels": 133704,
+          "oldRGBMAE": 0.035700950771570206,
+          "newRGBMAE": 0.05086255818605423
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        234.00625,
+        236.99375
+      ],
+      "trainingCameras": [
+        63,
+        61,
+        64,
+        60,
+        65,
+        66
+      ],
+      "crossSupportedTexels": 107775,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 62,
+          "fixedTexels": 69178,
+          "oldRGBMAE": 0.041153911501169205,
+          "newRGBMAE": 0.06516049802303314
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        237.00625,
+        239.99375
+      ],
+      "trainingCameras": [
+        63,
+        64,
+        65,
+        61,
+        66,
+        60
+      ],
+      "crossSupportedTexels": 110682,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 62,
+          "fixedTexels": 57349,
+          "oldRGBMAE": 0.05283470079302788,
+          "newRGBMAE": 0.06927567720413208
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        240.00625,
+        242.99375
+      ],
+      "trainingCameras": [
+        64,
+        63,
+        65,
+        66,
+        61,
+        67
+      ],
+      "crossSupportedTexels": 85646,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 62,
+          "fixedTexels": 15577,
+          "oldRGBMAE": 0.11038187146186829,
+          "newRGBMAE": 0.11778058111667633
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        243.00625,
+        245.99375
+      ],
+      "trainingCameras": [
+        65,
+        64,
+        66,
+        63,
+        67,
+        61
+      ],
+      "crossSupportedTexels": 101739,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 62,
+          "fixedTexels": 15634,
+          "oldRGBMAE": 0.07411817461252213,
+          "newRGBMAE": 0.08597226440906525
+        },
+        {
+          "cameraIndex": 68,
+          "fixedTexels": 15420,
+          "oldRGBMAE": 0.09255369752645493,
+          "newRGBMAE": 0.10962175577878952
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        246.00625,
+        248.99375
+      ],
+      "trainingCameras": [
+        66,
+        65,
+        64,
+        63,
+        67,
+        69
+      ],
+      "crossSupportedTexels": 117496,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 62,
+          "fixedTexels": 3879,
+          "oldRGBMAE": 0.2071809619665146,
+          "newRGBMAE": 0.24867472052574158
+        },
+        {
+          "cameraIndex": 68,
+          "fixedTexels": 111653,
+          "oldRGBMAE": 0.13990315794944763,
+          "newRGBMAE": 0.1550554782152176
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        249.00625,
+        251.99375
+      ],
+      "trainingCameras": [
+        66,
+        65,
+        67,
+        64,
+        63,
+        69
+      ],
+      "crossSupportedTexels": 118456,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 68,
+          "fixedTexels": 102791,
+          "oldRGBMAE": 0.11379121989011765,
+          "newRGBMAE": 0.13103437423706055
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        252.00625,
+        254.99375
+      ],
+      "trainingCameras": [
+        67,
+        66,
+        65,
+        69,
+        64,
+        70
+      ],
+      "crossSupportedTexels": 119245,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 68,
+          "fixedTexels": 86293,
+          "oldRGBMAE": 0.07638479024171829,
+          "newRGBMAE": 0.09457351267337799
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        255.00625,
+        257.99375
+      ],
+      "trainingCameras": [
+        67,
+        69,
+        66,
+        70,
+        65,
+        71
+      ],
+      "crossSupportedTexels": 100613,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 68,
+          "fixedTexels": 86824,
+          "oldRGBMAE": 0.06011338159441948,
+          "newRGBMAE": 0.08662136644124985
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        258.00625,
+        260.99375
+      ],
+      "trainingCameras": [
+        69,
+        67,
+        70,
+        71,
+        66,
+        72
+      ],
+      "crossSupportedTexels": 99497,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 68,
+          "fixedTexels": 52143,
+          "oldRGBMAE": 0.06047600507736206,
+          "newRGBMAE": 0.07657396793365479
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        261.00625,
+        263.99375
+      ],
+      "trainingCameras": [
+        69,
+        70,
+        67,
+        71,
+        72,
+        66
+      ],
+      "crossSupportedTexels": 73941,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 68,
+          "fixedTexels": 44906,
+          "oldRGBMAE": 0.09007477760314941,
+          "newRGBMAE": 0.10463958978652954
+        }
+      ]
+    },
+    {
+      "stationRangeM": [
+        264.00625,
+        264.99375
+      ],
+      "trainingCameras": [
+        70,
+        69,
+        71,
+        72,
+        67,
+        73
+      ],
+      "crossSupportedTexels": 31308,
+      "selectedInValidatedCandidate": false,
+      "reservedMaterialFitChecks": [
+        {
+          "cameraIndex": 68,
+          "fixedTexels": 13512,
+          "oldRGBMAE": 0.06353065371513367,
+          "newRGBMAE": 0.08025343716144562
+        }
+      ]
+    }
+  ],
+  "limits": "Native color chosen from one agreeing calibrated source for sharpness. Cross-supported not surveyed geometry; pose/grade errors and source occlusions remain. Selection compares separate training-camera photos, not globally withheld originals; old baseline used full training network. No photorealism claim."
+}
