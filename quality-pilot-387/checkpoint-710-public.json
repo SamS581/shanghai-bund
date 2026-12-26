@@ -1,0 +1,1572 @@
+{
+  "checkpoint": 710,
+  "nativePanoramaCount": 144,
+  "usableCameras": 144,
+  "directLineSegments": 7995,
+  "straightGrid": {
+    "tiles": [
+      {
+        "tile": "tile-00",
+        "usableCameras": 9,
+        "trainCameras": 6,
+        "geometryReservedCameras": 3,
+        "orientationRadians": 0.09526897589507259,
+        "orientationDegModulo90": 5.458510237321234,
+        "reservedOrientationMedianDeg": 0.5414897626787684,
+        "reservedOrientationMaxDeg": 1.4585102373212346,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1730260538050135,
+            "phase": 0.7682317682317682,
+            "trainingSeparateFits": 4,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.028935270489930498,
+            "reservedFixedPhaseMeanInlierFraction": 0.9166666666666666,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.594418799367221,
+            "phase": 0.8451548451548452,
+            "trainingSeparateFits": 5,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 2,
+            "reservedFixedPhaseMedianM": 0.09303535482784109,
+            "reservedFixedPhaseMeanInlierFraction": 0.611111111111111,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          }
+        ]
+      },
+      {
+        "tile": "tile-01",
+        "usableCameras": 11,
+        "trainCameras": 7,
+        "geometryReservedCameras": 4,
+        "orientationRadians": 0.056726051823175264,
+        "orientationDegModulo90": 3.2501633579083316,
+        "reservedOrientationMedianDeg": 0.6249999999999991,
+        "reservedOrientationMaxDeg": 1.2501633579083287,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1936341354595938,
+            "phase": 0.04095904095904096,
+            "trainingSeparateFits": 7,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.09049853576946851,
+            "reservedFixedPhaseMeanInlierFraction": 0.5044642857142857,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6022892190215069,
+            "phase": 0.24075924075924077,
+            "trainingSeparateFits": 6,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.07545378462684242,
+            "reservedFixedPhaseMeanInlierFraction": 0.7589285714285714,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          }
+        ]
+      },
+      {
+        "tile": "tile-02",
+        "usableCameras": 11,
+        "trainCameras": 7,
+        "geometryReservedCameras": 4,
+        "orientationRadians": 0.012463182961033107,
+        "orientationDegModulo90": 0.7140877829665574,
+        "reservedOrientationMedianDeg": 0.4999999999999976,
+        "reservedOrientationMaxDeg": 0.7140877829665574,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1809567737258593,
+            "phase": 0.6663336663336663,
+            "trainingSeparateFits": 6,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.02787764615079007,
+            "reservedFixedPhaseMeanInlierFraction": 0.8888888888888888,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6031819650598222,
+            "phase": 0.34265734265734266,
+            "trainingSeparateFits": 5,
+            "trainingPitchConsensusFraction": 0.8,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.18284909865999277,
+            "reservedFixedPhaseMeanInlierFraction": 0.11785714285714287,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-03",
+        "usableCameras": 9,
+        "trainCameras": 6,
+        "geometryReservedCameras": 3,
+        "orientationRadians": -0.00436110733853389,
+        "orientationDegModulo90": -0.249873044501523,
+        "reservedOrientationMedianDeg": 0.249873044501523,
+        "reservedOrientationMaxDeg": 0.249873044501523,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1465582849527332,
+            "phase": 0.9100899100899101,
+            "trainingSeparateFits": 4,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 2,
+            "pitchQualifiedReservedCameras": 2,
+            "reservedFixedPhaseMedianM": 0.04634253292312613,
+            "reservedFixedPhaseMeanInlierFraction": 1.0,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5722226201605017,
+            "phase": 0.6713286713286714,
+            "trainingSeparateFits": 5,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 2,
+            "pitchQualifiedReservedCameras": 1,
+            "reservedFixedPhaseMedianM": 0.1281105760586678,
+            "reservedFixedPhaseMeanInlierFraction": 0.3,
+            "qualifiedPitch": false,
+            "qualifiedWorldGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-04",
+        "usableCameras": 10,
+        "trainCameras": 7,
+        "geometryReservedCameras": 3,
+        "orientationRadians": -0.05174199436448505,
+        "orientationDegModulo90": -2.9645979006746837,
+        "reservedOrientationMedianDeg": 0.5354020993253149,
+        "reservedOrientationMaxDeg": 1.2145979006746843,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1756477359421906,
+            "phase": 0.6173826173826173,
+            "trainingSeparateFits": 7,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.047695856552353866,
+            "reservedFixedPhaseMeanInlierFraction": 0.7212962962962962,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5782738840820169,
+            "phase": 0.5314685314685315,
+            "trainingSeparateFits": 7,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.1820201598888786,
+            "reservedFixedPhaseMeanInlierFraction": 0.3333333333333333,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-05",
+        "usableCameras": 12,
+        "trainCameras": 8,
+        "geometryReservedCameras": 4,
+        "orientationRadians": -0.08508446869804856,
+        "orientationDegModulo90": -4.874980958511145,
+        "reservedOrientationMedianDeg": 0.2500000000000008,
+        "reservedOrientationMaxDeg": 0.37501904148885384,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1994259807595853,
+            "phase": 0.8911088911088911,
+            "trainingSeparateFits": 8,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.022283760450663933,
+            "reservedFixedPhaseMeanInlierFraction": 0.7777777777777778,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6088547483738908,
+            "phase": 0.15084915084915085,
+            "trainingSeparateFits": 8,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.07798810980682377,
+            "reservedFixedPhaseMeanInlierFraction": 0.6205128205128205,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          }
+        ]
+      },
+      {
+        "tile": "tile-06",
+        "usableCameras": 10,
+        "trainCameras": 7,
+        "geometryReservedCameras": 3,
+        "orientationRadians": -0.10596588398198763,
+        "orientationDegModulo90": -6.071397924540825,
+        "reservedOrientationMedianDeg": 0.3213979245408264,
+        "reservedOrientationMaxDeg": 0.4286020754591715,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1881944823015396,
+            "phase": 0.5424575424575424,
+            "trainingSeparateFits": 7,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.03420186400082755,
+            "reservedFixedPhaseMeanInlierFraction": 0.9166666666666666,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6023440443815199,
+            "phase": 0.35264735264735264,
+            "trainingSeparateFits": 7,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.15840942541165748,
+            "reservedFixedPhaseMeanInlierFraction": 0.2857142857142857,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-07",
+        "usableCameras": 10,
+        "trainCameras": 7,
+        "geometryReservedCameras": 3,
+        "orientationRadians": -0.15647516503011955,
+        "orientationDegModulo90": -8.9653665548389,
+        "reservedOrientationMedianDeg": 0.5346334451611017,
+        "reservedOrientationMaxDeg": 1.465366554838901,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1784218280106664,
+            "phase": 0.5954045954045954,
+            "trainingSeparateFits": 6,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.03973807043953603,
+            "reservedFixedPhaseMeanInlierFraction": 0.8974358974358975,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5859872087749913,
+            "phase": 0.4875124875124875,
+            "trainingSeparateFits": 6,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.1514676601404581,
+            "reservedFixedPhaseMeanInlierFraction": 0.5925925925925926,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-08",
+        "usableCameras": 14,
+        "trainCameras": 9,
+        "geometryReservedCameras": 5,
+        "orientationRadians": -0.20459305234596728,
+        "orientationDegModulo90": -11.722318417123052,
+        "reservedOrientationMedianDeg": 1.0276815828769508,
+        "reservedOrientationMaxDeg": 1.7776815828769486,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1803372530224119,
+            "phase": 0.37662337662337664,
+            "trainingSeparateFits": 7,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 5,
+            "pitchQualifiedReservedCameras": 5,
+            "reservedFixedPhaseMedianM": 0.0702468986637019,
+            "reservedFixedPhaseMeanInlierFraction": 0.5983333333333334,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5920680683699305,
+            "phase": 0.15684315684315683,
+            "trainingSeparateFits": 7,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 5,
+            "pitchQualifiedReservedCameras": 5,
+            "reservedFixedPhaseMedianM": 0.11195736938178968,
+            "reservedFixedPhaseMeanInlierFraction": 0.5266666666666666,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-09",
+        "usableCameras": 11,
+        "trainCameras": 7,
+        "geometryReservedCameras": 4,
+        "orientationRadians": -0.2512016408970479,
+        "orientationDegModulo90": -14.39279383016174,
+        "reservedOrientationMedianDeg": 0.3750000000000021,
+        "reservedOrientationMaxDeg": 1.3572061698382611,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.2045331147266862,
+            "phase": 0.9010989010989011,
+            "trainingSeparateFits": 6,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.05894678071884392,
+            "reservedFixedPhaseMeanInlierFraction": 0.7862103174603174,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6042544419994931,
+            "phase": 0.6903096903096904,
+            "trainingSeparateFits": 5,
+            "trainingPitchConsensusFraction": 0.8,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.18051757280070851,
+            "reservedFixedPhaseMeanInlierFraction": 0.33744747899159666,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-10",
+        "usableCameras": 13,
+        "trainCameras": 9,
+        "geometryReservedCameras": 4,
+        "orientationRadians": -0.30688739058796155,
+        "orientationDegModulo90": -17.58335226647302,
+        "reservedOrientationMedianDeg": 0.66664773352698,
+        "reservedOrientationMaxDeg": 1.3333522664730195,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.2108230789675023,
+            "phase": 0.056943056943056944,
+            "trainingSeparateFits": 4,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.09615633941280029,
+            "reservedFixedPhaseMeanInlierFraction": 0.4642857142857143,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6053943550294993,
+            "phase": 0.7272727272727273,
+            "trainingSeparateFits": 9,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.09978758826956846,
+            "reservedFixedPhaseMeanInlierFraction": 0.5713972431077694,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-11",
+        "usableCameras": 10,
+        "trainCameras": 7,
+        "geometryReservedCameras": 3,
+        "orientationRadians": -0.37212658309167096,
+        "orientationDegModulo90": -21.321282655777086,
+        "reservedOrientationMedianDeg": 0.178717344222914,
+        "reservedOrientationMaxDeg": 1.321282655777088,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.2137832586659796,
+            "phase": 0.8781218781218781,
+            "trainingSeparateFits": 5,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.12173651511006431,
+            "reservedFixedPhaseMeanInlierFraction": 0.5,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6025032295595265,
+            "phase": 0.7402597402597403,
+            "trainingSeparateFits": 6,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.08935870707738357,
+            "reservedFixedPhaseMeanInlierFraction": 0.47321428571428575,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-12",
+        "usableCameras": 10,
+        "trainCameras": 7,
+        "geometryReservedCameras": 3,
+        "orientationRadians": -0.41139942552388375,
+        "orientationDegModulo90": -23.571450776625177,
+        "reservedOrientationMedianDeg": 0.17854922337482595,
+        "reservedOrientationMaxDeg": 0.5714507766251751,
+        "qualifiedOrientation": true,
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.2167450704656833,
+            "phase": 0.6383616383616384,
+            "trainingSeparateFits": 7,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.01887195092942234,
+            "reservedFixedPhaseMeanInlierFraction": 0.75,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.60161465081807,
+            "phase": 0.6783216783216783,
+            "trainingSeparateFits": 7,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "pitchQualifiedReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.07049478827619977,
+            "reservedFixedPhaseMeanInlierFraction": 0.653968253968254,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true
+          }
+        ]
+      }
+    ],
+    "qualifiedOrientationTiles": 13,
+    "qualifiedPitchFamilies": 25,
+    "qualifiedFixedWorldFamilies": 14,
+    "limits": "Direct individual original camera lines, route tile fit with held-out geometry camera groups, prior ground surface calibration approximate. Separate pitch vs fixed phase; no selected physical material nor actual image appearance test."
+  },
+  "curvedGrid": {
+    "orientationFitCameras": 94,
+    "orientationReserveCameras": 46,
+    "orientationReserveMedianDeg": 0.41269857922730685,
+    "orientationReserveP95Deg": 1.0343850657246718,
+    "tiles": [
+      {
+        "tile": "tile-00",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1740280605729305,
+            "phase": 0.7912087912087912,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.06613609750583171,
+            "reservedFixedPhaseMeanInlierFraction": 0.8888888888888888,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true,
+            "straightTilePreviousPitchM": 1.1730260538050135,
+            "straightTilePreviousFixedPhaseMedianM": 0.028935270489930498,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5894678206901753,
+            "phase": 0.03696303696303696,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 2,
+            "reservedFixedPhaseMedianM": 0.14169012703065453,
+            "reservedFixedPhaseMeanInlierFraction": 0.3333333333333333,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.594418799367221,
+            "straightTilePreviousFixedPhaseMedianM": 0.09303535482784109,
+            "straightTilePreviousQualifiedGrid": true
+          }
+        ]
+      },
+      {
+        "tile": "tile-01",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.201776897493668,
+            "phase": 0.6163836163836164,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.12442489355099048,
+            "reservedFixedPhaseMeanInlierFraction": 0.3273809523809524,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 1.1936341354595938,
+            "straightTilePreviousFixedPhaseMedianM": 0.09049853576946851,
+            "straightTilePreviousQualifiedGrid": false
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6042361679644385,
+            "phase": 0.7852147852147852,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.1001601442635153,
+            "reservedFixedPhaseMeanInlierFraction": 0.41558441558441556,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.6022892190215069,
+            "straightTilePreviousFixedPhaseMedianM": 0.07545378462684242,
+            "straightTilePreviousQualifiedGrid": true
+          }
+        ]
+      },
+      {
+        "tile": "tile-02",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1827127985868038,
+            "phase": 0.7432567432567433,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.08098796209519421,
+            "reservedFixedPhaseMeanInlierFraction": 0.5476190476190477,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 1.1809567737258593,
+            "straightTilePreviousFixedPhaseMedianM": 0.02787764615079007,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.594100512258949,
+            "phase": 0.7102897102897103,
+            "trainingPitchConsensusFraction": 0.8571428571428571,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.08893671318125214,
+            "reservedFixedPhaseMeanInlierFraction": 0.7903846153846154,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true,
+            "straightTilePreviousPitchM": 0.6031819650598222,
+            "straightTilePreviousFixedPhaseMedianM": 0.18284909865999277,
+            "straightTilePreviousQualifiedGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-03",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1466314139443268,
+            "phase": 0.6463536463536463,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 2,
+            "qualifiedPitchReservedCameras": 2,
+            "reservedFixedPhaseMedianM": 0.05490042744786766,
+            "reservedFixedPhaseMeanInlierFraction": 0.8,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true,
+            "straightTilePreviousPitchM": 1.1465582849527332,
+            "straightTilePreviousFixedPhaseMedianM": 0.04634253292312613,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5649207144999431,
+            "phase": 0.6593406593406593,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 2,
+            "qualifiedPitchReservedCameras": 1,
+            "reservedFixedPhaseMedianM": 0.17904053410876306,
+            "reservedFixedPhaseMeanInlierFraction": 0.225,
+            "qualifiedPitch": false,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.5722226201605017,
+            "straightTilePreviousFixedPhaseMedianM": 0.1281105760586678,
+            "straightTilePreviousQualifiedGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-04",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1749935991626046,
+            "phase": 0.5594405594405595,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.06875460143024181,
+            "reservedFixedPhaseMeanInlierFraction": 0.7416666666666667,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true,
+            "straightTilePreviousPitchM": 1.1756477359421906,
+            "straightTilePreviousFixedPhaseMedianM": 0.047695856552353866,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5770360547666641,
+            "phase": 0.017982017982017984,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.13355047123875335,
+            "reservedFixedPhaseMeanInlierFraction": 0.3611111111111111,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.5782738840820169,
+            "straightTilePreviousFixedPhaseMedianM": 0.1820201598888786,
+            "straightTilePreviousQualifiedGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-05",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1941829567131041,
+            "phase": 0.8071928071928072,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.05788357724908583,
+            "reservedFixedPhaseMeanInlierFraction": 0.737012987012987,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true,
+            "straightTilePreviousPitchM": 1.1994259807595853,
+            "straightTilePreviousFixedPhaseMedianM": 0.022283760450663933,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.605239449567663,
+            "phase": 0.988011988011988,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.07348724341276315,
+            "reservedFixedPhaseMeanInlierFraction": 0.610576923076923,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true,
+            "straightTilePreviousPitchM": 0.6088547483738908,
+            "straightTilePreviousFixedPhaseMedianM": 0.07798810980682377,
+            "straightTilePreviousQualifiedGrid": true
+          }
+        ]
+      },
+      {
+        "tile": "tile-06",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1964087203822111,
+            "phase": 0.7822177822177823,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.13008304805251064,
+            "reservedFixedPhaseMeanInlierFraction": 0.43452380952380953,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 1.1881944823015396,
+            "straightTilePreviousFixedPhaseMedianM": 0.03420186400082755,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.595686835821142,
+            "phase": 0.6023976023976024,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.1419133684383005,
+            "reservedFixedPhaseMeanInlierFraction": 0.5190476190476191,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.6023440443815199,
+            "straightTilePreviousFixedPhaseMedianM": 0.15840942541165748,
+            "straightTilePreviousQualifiedGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-07",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.1762254709279698,
+            "phase": 0.24375624375624375,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.03878549575617723,
+            "reservedFixedPhaseMeanInlierFraction": 0.9629629629629629,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": true,
+            "straightTilePreviousPitchM": 1.1784218280106664,
+            "straightTilePreviousFixedPhaseMedianM": 0.03973807043953603,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5893469648989927,
+            "phase": 0.3906093906093906,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.09591315988079607,
+            "reservedFixedPhaseMeanInlierFraction": 0.4351851851851852,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.5859872087749913,
+            "straightTilePreviousFixedPhaseMedianM": 0.1514676601404581,
+            "straightTilePreviousQualifiedGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-08",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.182548437599544,
+            "phase": 0.25774225774225773,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 5,
+            "qualifiedPitchReservedCameras": 5,
+            "reservedFixedPhaseMedianM": 0.13203225708006036,
+            "reservedFixedPhaseMeanInlierFraction": 0.49444444444444446,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 1.1803372530224119,
+            "straightTilePreviousFixedPhaseMedianM": 0.0702468986637019,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5914037457912666,
+            "phase": 0.8901098901098901,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 5,
+            "qualifiedPitchReservedCameras": 5,
+            "reservedFixedPhaseMedianM": 0.09622604507490717,
+            "reservedFixedPhaseMeanInlierFraction": 0.5625641025641025,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.5920680683699305,
+            "straightTilePreviousFixedPhaseMedianM": 0.11195736938178968,
+            "straightTilePreviousQualifiedGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-09",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.201422075557337,
+            "phase": 0.35264735264735264,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.06630608309515233,
+            "reservedFixedPhaseMeanInlierFraction": 0.5669642857142857,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 1.2045331147266862,
+            "straightTilePreviousFixedPhaseMedianM": 0.05894678071884392,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6059324340350233,
+            "phase": 0.5104895104895105,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.1308373003688198,
+            "reservedFixedPhaseMeanInlierFraction": 0.4226190476190476,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.6042544419994931,
+            "straightTilePreviousFixedPhaseMedianM": 0.18051757280070851,
+            "straightTilePreviousQualifiedGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-10",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.210101849858534,
+            "phase": 0.9090909090909091,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.08835293100151818,
+            "reservedFixedPhaseMeanInlierFraction": 0.4642857142857143,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 1.2108230789675023,
+            "straightTilePreviousFixedPhaseMedianM": 0.09615633941280029,
+            "straightTilePreviousQualifiedGrid": false
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5994948947012798,
+            "phase": 0.4965034965034965,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 4,
+            "qualifiedPitchReservedCameras": 4,
+            "reservedFixedPhaseMedianM": 0.1482399563598791,
+            "reservedFixedPhaseMeanInlierFraction": 0.2465686274509804,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.6053943550294993,
+            "straightTilePreviousFixedPhaseMedianM": 0.09978758826956846,
+            "straightTilePreviousQualifiedGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-11",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.2104184248714072,
+            "phase": 0.9330669330669331,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.09886261991020731,
+            "reservedFixedPhaseMeanInlierFraction": 0.5,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 1.2137832586659796,
+            "straightTilePreviousFixedPhaseMedianM": 0.12173651511006431,
+            "straightTilePreviousQualifiedGrid": false
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.6012289748177925,
+            "phase": 0.5044955044955045,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.2435174165402805,
+            "reservedFixedPhaseMeanInlierFraction": 0.2800925925925926,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.6025032295595265,
+            "straightTilePreviousFixedPhaseMedianM": 0.08935870707738357,
+            "straightTilePreviousQualifiedGrid": false
+          }
+        ]
+      },
+      {
+        "tile": "tile-12",
+        "axes": [
+          {
+            "axis": 0,
+            "pitchM": 1.2065565295597587,
+            "phase": 0.07892107892107893,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.07524442104551612,
+            "reservedFixedPhaseMeanInlierFraction": 0.5555555555555556,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 1.2167450704656833,
+            "straightTilePreviousFixedPhaseMedianM": 0.01887195092942234,
+            "straightTilePreviousQualifiedGrid": true
+          },
+          {
+            "axis": 1,
+            "pitchM": 0.5993463465268893,
+            "phase": 0.6223776223776224,
+            "trainingPitchConsensusFraction": 1.0,
+            "reservedCameras": 3,
+            "qualifiedPitchReservedCameras": 3,
+            "reservedFixedPhaseMedianM": 0.12562747607036406,
+            "reservedFixedPhaseMeanInlierFraction": 0.45634920634920634,
+            "qualifiedPitch": true,
+            "qualifiedWorldGrid": false,
+            "straightTilePreviousPitchM": 0.60161465081807,
+            "straightTilePreviousFixedPhaseMedianM": 0.07049478827619977,
+            "straightTilePreviousQualifiedGrid": true
+          }
+        ]
+      }
+    ],
+    "qualifiedCurvedPitchFamilies": 25,
+    "qualifiedCurvedWorldGridFamilies": 7,
+    "limits": "Source-measured smooth orientation, numerical curvilinear coordinate inversion; navigation geometry unchanged. Slab pitch and phase evaluated on reserved training-role cameras. Curved material coordinate approximation, no actual appearance render."
+  },
+  "limits": "Direct original camera geometric evidence only, no physical render or exact phase claim. Curve phase weaker than local. Full native source data and per-camera line geometry remain owner-only.",
+  "directStripeFit": {
+    "qualifiedTiles": 12,
+    "tiles": [
+      {
+        "tile": "tile-00",
+        "directionRadians": 0.09526897589507259,
+        "fitCameras": 7,
+        "geometryReservedCameras": 3,
+        "profileSupportBins": 343,
+        "bands": [
+          {
+            "centerVM": -192.0005031382338,
+            "widthM": 0.45,
+            "fitRelativeContrast": 0.13032644628535342,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -187.57550313823378,
+            "widthM": 0.6000000000000056,
+            "fitRelativeContrast": 0.07737950656519414,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -179.3630031382338,
+            "widthM": 0.6750000000000227,
+            "fitRelativeContrast": 0.1235765126279123,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -174.8630031382338,
+            "widthM": 1.4250000000000227,
+            "fitRelativeContrast": 0.1774148403078021,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -169.2755031382338,
+            "widthM": 1.5000000000000113,
+            "fitRelativeContrast": 0.13972833682895033,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -164.2130031382338,
+            "widthM": 0.3750000000000114,
+            "fitRelativeContrast": 0.07929224046038033,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 3,
+        "reservedWinsBothMetrics": 2,
+        "meanPriorF1": 0.35964537951117365,
+        "meanCandidateF1": 0.4220130607951456,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-01",
+        "directionRadians": 0.056726051823175264,
+        "fitCameras": 7,
+        "geometryReservedCameras": 4,
+        "profileSupportBins": 376,
+        "bands": [
+          {
+            "centerVM": -154.33273741801545,
+            "widthM": 0.5999999999999772,
+            "fitRelativeContrast": 0.16138563788078314,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -152.49523741801545,
+            "widthM": 0.825,
+            "fitRelativeContrast": 0.06341427760583758,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -149.49523741801545,
+            "widthM": 1.575,
+            "fitRelativeContrast": 0.122992094213351,
+            "medianCameraSupport": 4.0
+          },
+          {
+            "centerVM": -144.09523741801547,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.22756260484773438,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": -136.78273741801547,
+            "widthM": 1.499999999999983,
+            "fitRelativeContrast": 0.13268463890446655,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": -130.37023741801545,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.13965616899942507,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 4,
+        "reservedWinsBothMetrics": 3,
+        "meanPriorF1": 0.25980442581303437,
+        "meanCandidateF1": 0.5543088937875245,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-02",
+        "directionRadians": 0.012463182961033107,
+        "fitCameras": 7,
+        "geometryReservedCameras": 4,
+        "profileSupportBins": 377,
+        "bands": [
+          {
+            "centerVM": -119.86198254641113,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.160268265482906,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -114.87448254641112,
+            "widthM": 1.4999999999999971,
+            "fitRelativeContrast": 0.11252619705256725,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -109.99948254641113,
+            "widthM": 0.6000000000000056,
+            "fitRelativeContrast": 0.17158819670029424,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": -105.61198254641113,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.10117751951186452,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -104.86198254641113,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.09598323461768718,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -94.09948254641114,
+            "widthM": 1.4999999999999971,
+            "fitRelativeContrast": 0.1867504456540415,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 4,
+        "reservedWinsBothMetrics": 3,
+        "meanPriorF1": 0.4101338071359168,
+        "meanCandidateF1": 0.675209409628469,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-03",
+        "directionRadians": -0.00436110733853389,
+        "fitCameras": 7,
+        "geometryReservedCameras": 4,
+        "profileSupportBins": 76,
+        "bands": [
+          {
+            "centerVM": -58.75858947213128,
+            "widthM": 0.6000000000000056,
+            "fitRelativeContrast": 0.14083965389698366,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 0,
+        "reservedWinsBothMetrics": 0,
+        "meanPriorF1": null,
+        "meanCandidateF1": null,
+        "qualifiedBandCandidate": false
+      },
+      {
+        "tile": "tile-04",
+        "directionRadians": -0.05174199436448505,
+        "fitCameras": 7,
+        "geometryReservedCameras": 3,
+        "profileSupportBins": 388,
+        "bands": [
+          {
+            "centerVM": -42.67417624611676,
+            "widthM": 1.0500000000000014,
+            "fitRelativeContrast": 0.10514203944816392,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -37.31167624611675,
+            "widthM": 0.6750000000000014,
+            "fitRelativeContrast": 0.22671800992227936,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -32.099176246116755,
+            "widthM": 1.0499999999999978,
+            "fitRelativeContrast": 0.1488397236600045,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": -26.774176246116753,
+            "widthM": 0.5999999999999985,
+            "fitRelativeContrast": 0.2122990123269482,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": -21.899176246116753,
+            "widthM": 1.5000000000000007,
+            "fitRelativeContrast": 0.1762159704105557,
+            "medianCameraSupport": 4.0
+          },
+          {
+            "centerVM": -16.836676246116756,
+            "widthM": 0.6750000000000014,
+            "fitRelativeContrast": 0.26368647668413575,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": -11.661676246116752,
+            "widthM": 1.4250000000000014,
+            "fitRelativeContrast": 0.18867127914285525,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 3,
+        "reservedWinsBothMetrics": 2,
+        "meanPriorF1": 0.15150187256238354,
+        "meanCandidateF1": 0.7465936952989741,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-05",
+        "directionRadians": -0.08508446869804856,
+        "fitCameras": 8,
+        "geometryReservedCameras": 4,
+        "profileSupportBins": 420,
+        "bands": [
+          {
+            "centerVM": -5.683170039242379,
+            "widthM": 0.6750000000000005,
+            "fitRelativeContrast": 0.2636662003627554,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": -0.3956700392423782,
+            "widthM": 1.499999999999999,
+            "fitRelativeContrast": 0.23599595986943914,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 4.666829960757621,
+            "widthM": 0.6749999999999978,
+            "fitRelativeContrast": 0.24608442897199426,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 9.95432996075762,
+            "widthM": 1.2,
+            "fitRelativeContrast": 0.25363933046743065,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 15.466829960757622,
+            "widthM": 0.6749999999999978,
+            "fitRelativeContrast": 0.23857106132696299,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 20.82932996075762,
+            "widthM": 1.4999999999999971,
+            "fitRelativeContrast": 0.25209372521235385,
+            "medianCameraSupport": 3.0
+          }
+        ],
+        "validReservedComparisons": 4,
+        "reservedWinsBothMetrics": 4,
+        "meanPriorF1": 0.30957148094658404,
+        "meanCandidateF1": 0.7413401695194343,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-06",
+        "directionRadians": -0.10596588398198763,
+        "fitCameras": 7,
+        "geometryReservedCameras": 3,
+        "profileSupportBins": 422,
+        "bands": [
+          {
+            "centerVM": 36.44189177946767,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.26260924107383904,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 41.87939177946767,
+            "widthM": 1.4999999999999971,
+            "fitRelativeContrast": 0.18119432408704855,
+            "medianCameraSupport": 4.0
+          },
+          {
+            "centerVM": 51.85439177946767,
+            "widthM": 1.4999999999999971,
+            "fitRelativeContrast": 0.2974917619898954,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 57.29189177946767,
+            "widthM": 0.6750000000000085,
+            "fitRelativeContrast": 0.23829973063354185,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 62.57939177946766,
+            "widthM": 1.4999999999999971,
+            "fitRelativeContrast": 0.2076303748602168,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 3,
+        "reservedWinsBothMetrics": 3,
+        "meanPriorF1": 0.6509225816060713,
+        "meanCandidateF1": 0.8030331718397803,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-07",
+        "directionRadians": -0.15647516503011955,
+        "fitCameras": 7,
+        "geometryReservedCameras": 3,
+        "profileSupportBins": 460,
+        "bands": [
+          {
+            "centerVM": 72.94352195993775,
+            "widthM": 1.4250000000000085,
+            "fitRelativeContrast": 0.21748964112428562,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 78.34352195993776,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.246463533779435,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 83.70602195993777,
+            "widthM": 1.4999999999999971,
+            "fitRelativeContrast": 0.19144470658148205,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 88.76852195993776,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.21586466628287382,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 93.75602195993775,
+            "widthM": 1.4999999999999971,
+            "fitRelativeContrast": 0.18871246678585923,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 99.00602195993777,
+            "widthM": 0.6000000000000056,
+            "fitRelativeContrast": 0.2523803658597233,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 104.14352195993776,
+            "widthM": 1.4249999999999943,
+            "fitRelativeContrast": 0.16853851918964977,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 3,
+        "reservedWinsBothMetrics": 3,
+        "meanPriorF1": 0.5081044741384699,
+        "meanCandidateF1": 0.7745809747589463,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-08",
+        "directionRadians": -0.20459305234596728,
+        "fitCameras": 9,
+        "geometryReservedCameras": 5,
+        "profileSupportBins": 532,
+        "bands": [
+          {
+            "centerVM": 109.6185625507521,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.23814250278244029,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 114.4935625507521,
+            "widthM": 1.4249999999999943,
+            "fitRelativeContrast": 0.19059033099781242,
+            "medianCameraSupport": 4.0
+          },
+          {
+            "centerVM": 120.6060625507521,
+            "widthM": 0.6000000000000056,
+            "fitRelativeContrast": 0.2791618223470905,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 125.85606255075211,
+            "widthM": 1.4999999999999971,
+            "fitRelativeContrast": 0.25039485985346094,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 130.69356255075212,
+            "widthM": 0.6749999999999943,
+            "fitRelativeContrast": 0.2547085537903982,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 135.4560625507521,
+            "widthM": 1.5000000000000113,
+            "fitRelativeContrast": 0.15053499209549892,
+            "medianCameraSupport": 3.0
+          }
+        ],
+        "validReservedComparisons": 5,
+        "reservedWinsBothMetrics": 4,
+        "meanPriorF1": 0.4095733985797219,
+        "meanCandidateF1": 0.5776324107128301,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-09",
+        "directionRadians": -0.2512016408970479,
+        "fitCameras": 7,
+        "geometryReservedCameras": 4,
+        "profileSupportBins": 464,
+        "bands": [
+          {
+            "centerVM": 146.4434026448934,
+            "widthM": 0.2999999999999943,
+            "fitRelativeContrast": 0.14540101119850204,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 156.26840264489343,
+            "widthM": 1.5000000000000113,
+            "fitRelativeContrast": 0.18159549204936554,
+            "medianCameraSupport": 4.0
+          },
+          {
+            "centerVM": 166.76840264489343,
+            "widthM": 1.5000000000000113,
+            "fitRelativeContrast": 0.17319398785679346,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 175.43090264489342,
+            "widthM": 1.4250000000000227,
+            "fitRelativeContrast": 0.13401947525341154,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 4,
+        "reservedWinsBothMetrics": 4,
+        "meanPriorF1": 0.4612848031788247,
+        "meanCandidateF1": 0.6024696452180954,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-10",
+        "directionRadians": -0.30688739058796155,
+        "fitCameras": 9,
+        "geometryReservedCameras": 4,
+        "profileSupportBins": 548,
+        "bands": [
+          {
+            "centerVM": 185.64172659260555,
+            "widthM": 1.499999999999983,
+            "fitRelativeContrast": 0.17489011963210957,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 193.10422659260558,
+            "widthM": 1.4249999999999943,
+            "fitRelativeContrast": 0.14591040443750392,
+            "medianCameraSupport": 4.0
+          },
+          {
+            "centerVM": 203.75422659260556,
+            "widthM": 1.4250000000000227,
+            "fitRelativeContrast": 0.1916484231473578,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 212.90422659260554,
+            "widthM": 1.4249999999999943,
+            "fitRelativeContrast": 0.13741851237627795,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 223.40422659260557,
+            "widthM": 0.5249999999999886,
+            "fitRelativeContrast": 0.17111324288632596,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 4,
+        "reservedWinsBothMetrics": 4,
+        "meanPriorF1": 0.38492386973427556,
+        "meanCandidateF1": 0.6529132934571059,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-11",
+        "directionRadians": -0.37212658309167096,
+        "fitCameras": 7,
+        "geometryReservedCameras": 3,
+        "profileSupportBins": 493,
+        "bands": [
+          {
+            "centerVM": 232.3677672850843,
+            "widthM": 1.3500000000000056,
+            "fitRelativeContrast": 0.1931712781487661,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 243.46776728508434,
+            "widthM": 1.5000000000000113,
+            "fitRelativeContrast": 0.17400638264130416,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 253.44276728508436,
+            "widthM": 0.2999999999999943,
+            "fitRelativeContrast": 0.19644030294212525,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 3,
+        "reservedWinsBothMetrics": 3,
+        "meanPriorF1": 0.48657513110152983,
+        "meanCandidateF1": 0.5988445655231106,
+        "qualifiedBandCandidate": true
+      },
+      {
+        "tile": "tile-12",
+        "directionRadians": -0.41139942552388375,
+        "fitCameras": 7,
+        "geometryReservedCameras": 3,
+        "profileSupportBins": 468,
+        "bands": [
+          {
+            "centerVM": 263.133186146557,
+            "widthM": 1.5000000000000113,
+            "fitRelativeContrast": 0.14341892406605783,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 272.958186146557,
+            "widthM": 1.3499999999999772,
+            "fitRelativeContrast": 0.2423222180646943,
+            "medianCameraSupport": 2.0
+          },
+          {
+            "centerVM": 283.98318614655705,
+            "widthM": 1.5000000000000113,
+            "fitRelativeContrast": 0.1814307761840159,
+            "medianCameraSupport": 3.0
+          },
+          {
+            "centerVM": 293.470686146557,
+            "widthM": 0.3750000000000114,
+            "fitRelativeContrast": 0.18917434410616196,
+            "medianCameraSupport": 2.0
+          }
+        ],
+        "validReservedComparisons": 3,
+        "reservedWinsBothMetrics": 3,
+        "meanPriorF1": 0.4870365984601588,
+        "meanCandidateF1": 0.579494614911466,
+        "qualifiedBandCandidate": true
+      }
+    ],
+    "limits": "Direct single-source overcast/dusk normalized luminance, source geometry only; shadows/scene lighting may confound dark classification. Entire appearance-reserve photos excluded. Fixed prior comparisons camera-level; actual renderer test required."
+  }
+}
