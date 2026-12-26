@@ -1,0 +1,14 @@
+{
+  "limits": "Planar distance to bounded visual foundation footprint of existing actual walking camera samples and straight segment interpolation only; not navigation/collider certification.",
+  "cameraOffsetsM": {
+    "nearA": 9.013297682412244,
+    "nearB": 13.615695756967494,
+    "translated": 9.817409284374383,
+    "main": 45.81740491674978
+  },
+  "sampledSegmentsClearanceM": {
+    "nearA to translated": 8.32546382666043,
+    "translated to nearB": 9.817409284374383,
+    "nearB to main": 13.615695756967494
+  }
+}

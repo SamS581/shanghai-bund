@@ -1,0 +1,20 @@
+{
+  "limits": "Fixed independent reserve2 polygon from previously observed verge edges. This region contains some occluding people and old geometry; color/silhouette metrics descriptive. No withheld source color texture used.",
+  "roiPixels": 1971,
+  "sourceShapeRGB": [
+    800,
+    650
+  ],
+  "old": {
+    "meanRGBError": 0.24830566084035507,
+    "sourceGreenCoverage": 0.8168442415017757,
+    "candidateGreenCoverage": 0.0,
+    "greenMaskIOU": 0.0
+  },
+  "candidate": {
+    "meanRGBError": 0.1440183311613162,
+    "sourceGreenCoverage": 0.8168442415017757,
+    "candidateGreenCoverage": 0.589041095890411,
+    "greenMaskIOU": 0.5258810572687225
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "description": "Optional narrow visual facing of raised lawn toward existing upper path only. NOT source triangulated and NOT full terrace support. Exact fitted grass geometry unchanged. 4m lower-bank support deliberately omitted. No claim of navigation or stone material identity.",
+  "spanM": 13.023529411764425,
+  "closedDisjointSections": 15,
+  "omission": "Old retaining/guard intersects near offset at station -5.16; skip the two neighboring intervals rather than overwrite geometry, as well as 0.12m endpoint margins. Existing path hit at adjacent exact inset is a modeled geometry reference, not measured real grade.",
+  "frontOffset": -6.037598099210874,
+  "thicknessM": 0.12,
+  "topY": -2.0378058912573684,
+  "bottomRangeY": [
+    -2.843313694000244,
+    -2.7503662395477293
+  ],
+  "spanStationAndFeetM": [
+    [
+      -11.240000000000398,
+      -10.37176470588277,
+      -2.7503662395477293,
+      -2.754457263946533
+    ],
+    [
+      -10.37176470588277,
+      -9.503529411765141,
+      -2.754457263946533,
+      -2.7588360595703123
+    ],
+    [
+      -9.503529411765141,
+      -8.635294117647513,
+      -2.7588360595703123,
+      -2.762203960418701
+    ],
+    [
+      -8.635294117647513,
+      -7.767058823529885,
+      -2.762203960418701,
+      -2.764899282455444
+    ],
+    [
+      -7.767058823529885,
+      -6.898823529412256,
+      -2.764899282455444,
+      -2.7675946044921873
+    ],
+    [
+      -6.898823529412256,
+      -6.030588235294628,
+      -2.7675946044921873,
+      -2.771788387298584
+    ],
+    [
+      -4.294117647059371,
+      -3.425882352941743,
+      -2.7892959403991697,
+      -2.796985177993774
+    ],
+    [
+      -3.425882352941743,
+      -2.5576470588241147,
+      -2.796985177993774,
+      -2.802830009460449
+    ],
+    [
+      -2.5576470588241147,
+      -1.6894117647064864,
+      -2.802830009460449,
+      -2.808611898422241
+    ],
+    [
+      -1.6894117647064864,
+      -0.821176470588858,
+      -2.808611898422241,
+      -2.8142898368835447
+    ],
+    [
+      -0.821176470588858,
+      0.04705882352877033,
+      -2.8142898368835447,
+      -2.8200619506835936
+    ],
+    [
+      0.04705882352877033,
+      0.9152941176463987,
+      -2.8200619506835936,
+      -2.825875549316406
+    ],
+    [
+      0.9152941176463987,
+      1.783529411764027,
+      -2.825875549316406,
+      -2.8316865253448484
+    ],
+    [
+      1.783529411764027,
+      2.6517647058816554,
+      -2.8316865253448484,
+      -2.837418584823608
+    ],
+    [
+      2.6517647058816554,
+      3.519999999999283,
+      -2.837418584823608,
+      -2.8433137226104734
+    ]
+  ],
+  "triangles": 180,
+  "visibleFaceMaterial": {
+    "name": "estimated gray masonry from nearby seating and planar face",
+    "rgb": [
+      0.22,
+      0.23,
+      0.22
+    ],
+    "roughness": 0.85
+  },
+  "adjacentMaterialColorSamples": {
+    "58": {
+      "sampleCount": 44,
+      "medianSRGB": [
+        62.0,
+        74.0,
+        62.0
+      ]
+    },
+    "65": {
+      "sampleCount": 138,
+      "medianSRGB": [
+        117.0,
+        130.0,
+        129.0
+      ]
+    },
+    "68": {
+      "sampleCount": 40,
+      "medianSRGB": [
+        133.5,
+        133.5,
+        136.0
+      ]
+    }
+  },
+  "lowerPlanterFeatureSeparate": {
+    "leftTop": {
+      "xyz": [
+        174.50200457671733,
+        -3.700039941073654,
+        502.8268154703352
+      ],
+      "localStationOffsetY": [
+        2.102080706673389,
+        1.9545183159971569,
+        -3.700039941073654
+      ],
+      "trainAndReservePixelResiduals": {
+        "65": 0.5895244213939344,
+        "68": 0.4524073643255874,
+        "69": 0.5669099309351417
+      }
+    },
+    "leftDarkBottom": {
+      "xyz": [
+        172.51497437494095,
+        -5.876732578560451,
+        500.2731394114484
+      ],
+      "localStationOffsetY": [
+        -1.1214655716364224,
+        2.234339380425614,
+        -5.876732578560451
+      ],
+      "trainAndReservePixelResiduals": {
+        "65": 0.09844238166111001,
+        "68": 0.075677240700297,
+        "69": 1.416629236416469
+      }
+    },
+    "leftStoneBottom": {
+      "xyz": [
+        175.01686358437775,
+        -6.221852638329045,
+        503.31759046922764
+      ],
+      "localStationOffsetY": [
+        2.793877225355193,
+        1.7891173666447093,
+        -6.221852638329045
+      ],
+      "trainAndReservePixelResiduals": {
+        "65": 0.5253475374686817,
+        "68": 0.39635021281024096,
+        "69": 1.2667770848180921
+      }
+    },
+    "rightTopVisibleAgainstStair": {
+      "xyz": [
+        177.50370885522247,
+        -3.595963639453706,
+        501.0903046513931
+      ],
+      "localStationOffsetY": [
+        2.276065190531269,
+        -1.5089232959367935,
+        -3.595963639453706
+      ],
+      "trainAndReservePixelResiduals": {
+        "65": 0.592231586986619,
+        "68": 0.44727082921379197,
+        "69": 2.235437320509904
+      }
+    },
+    "rightDarkBottomVisibleAgainstStair": {
+      "xyz": [
+        178.67106535624066,
+        -5.024659916598857,
+        503.0129874441528
+      ],
+      "localStationOffsetY": [
+        4.524437223734685,
+        -1.443704262270126,
+        -5.024659916598857
+      ],
+      "trainAndReservePixelResiduals": {
+        "65": 0.2702739024118656,
+        "68": 0.20075433925579483,
+        "69": 1.7302626672951806
+      }
+    }
+  },
+  "lowerPlanterInterpretation": "Train65/68 only, whole69 reserve. The obvious dark signage stone planter face is spatially separate from lawn; top Y approximately -3.65, bottom around -6.2, offsets +1.95 to -1.51, versus lawn -6.12 to -2.60. Some lower corner correspondences depth ambiguous; no candidate made for that face. It does NOT establish where actual 4m retaining wall is.",
+  "transverseSeatInterpretation": "Visible front edging of seated people toward nearer south beyond lawn; rough training fit station 11.48\u201312.14m; topY -2.58 bottomY -3.06; reserve68 errors 4\u20135.6px. The 0.48m seat fascia cannot be translated to this lawn edge without assumption.",
+  "longitudinalEvidence": "Continuous toe hidden by seated visitors in training55/58/62/65/68. No reliable independent line fit. The nearby gray stone is color reference ONLY; no photo texture or signage reused."
+}

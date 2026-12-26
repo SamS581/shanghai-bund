@@ -1,0 +1,312 @@
+{
+  "limits": "Top/plant row bounded from multi-view source, detailed leaves/grass physical artistic approximation. Hidden full foundation shape and sides are inferred from current lower terrain ray support and measured top. Thin visible near path fascia inferred only where existing upper path support rays valid. No walkway expansion, no independently measured lower retaining wall.",
+  "foundation": {
+    "frontOffset": -6.017598099210875,
+    "inferredBackOffset": 0.5453783790812512,
+    "stationSpan": [
+      -11.360000000000397,
+      3.639999999999283
+    ],
+    "triangles": 148,
+    "baseSampleCount": 38,
+    "baseYRange": [
+      -6.189515590667725,
+      -5.590000152587891
+    ],
+    "boundedSolidVolumeApproxM3": 365.5883045090115,
+    "allEdgesTwice": true,
+    "samples": [
+      {
+        "station": -11.360000000000397,
+        "offset": -6.017598099210875,
+        "baseY": -5.590000152587891,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -11.360000000000397,
+        "offset": 0.5453783790812512,
+        "baseY": -5.595605373382568,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -10.526666666667081,
+        "offset": -6.017598099210875,
+        "baseY": -5.590000152587891,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -10.526666666667081,
+        "offset": 0.5453783790812512,
+        "baseY": -5.600756645202637,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -9.693333333333767,
+        "offset": -6.017598099210875,
+        "baseY": -5.590000152587891,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -9.693333333333767,
+        "offset": 0.5453783790812512,
+        "baseY": -5.605908393859863,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -8.86000000000045,
+        "offset": -6.017598099210875,
+        "baseY": -5.590000152587891,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -8.86000000000045,
+        "offset": 0.5453783790812512,
+        "baseY": -5.6111650466918945,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -8.026666666667134,
+        "offset": -6.017598099210875,
+        "baseY": -5.590000152587891,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -8.026666666667134,
+        "offset": 0.5453783790812512,
+        "baseY": -5.616523742675781,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -7.193333333333819,
+        "offset": -6.017598099210875,
+        "baseY": -5.59521484375,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -7.193333333333819,
+        "offset": 0.5453783790812512,
+        "baseY": -5.632641792297363,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -6.360000000000504,
+        "offset": -6.017598099210875,
+        "baseY": -5.600492477416992,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -6.360000000000504,
+        "offset": 0.5453783790812512,
+        "baseY": -5.66712760925293,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -5.526666666667188,
+        "offset": -6.017598099210875,
+        "baseY": -5.605769634246826,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -5.526666666667188,
+        "offset": 0.5453783790812512,
+        "baseY": -5.7019758224487305,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -4.6933333333338725,
+        "offset": -6.017598099210875,
+        "baseY": -5.61104679107666,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -4.6933333333338725,
+        "offset": 0.5453783790812512,
+        "baseY": -5.736825942993164,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -3.860000000000557,
+        "offset": -6.017598099210875,
+        "baseY": -5.616323947906494,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -3.860000000000557,
+        "offset": 0.5453783790812512,
+        "baseY": -5.771450042724609,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -3.026666666667241,
+        "offset": -6.017598099210875,
+        "baseY": -5.629513740539551,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -3.026666666667241,
+        "offset": 0.5453783790812512,
+        "baseY": -5.806067943572998,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -2.193333333333925,
+        "offset": -6.017598099210875,
+        "baseY": -5.664132118225098,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -2.193333333333925,
+        "offset": 0.5453783790812512,
+        "baseY": -5.850583076477051,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -1.3600000000006105,
+        "offset": -6.017598099210875,
+        "baseY": -5.698751926422119,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -1.3600000000006105,
+        "offset": 0.5453783790812512,
+        "baseY": -5.900399208068848,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -0.5266666666672943,
+        "offset": -6.017598099210875,
+        "baseY": -5.733371734619141,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": -0.5266666666672943,
+        "offset": 0.5453783790812512,
+        "baseY": -5.950218200683594,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 0.3066666666660218,
+        "offset": -6.017598099210875,
+        "baseY": -5.767989158630371,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 0.3066666666660218,
+        "offset": 0.5453783790812512,
+        "baseY": -6.000036239624023,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 1.1399999999993362,
+        "offset": -6.017598099210875,
+        "baseY": -5.802609443664551,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 1.1399999999993362,
+        "offset": 0.5453783790812512,
+        "baseY": -6.0498528480529785,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 1.9733333333326524,
+        "offset": -6.017598099210875,
+        "baseY": -5.845605850219727,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 1.9733333333326524,
+        "offset": 0.5453783790812512,
+        "baseY": -6.099671363830566,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 2.8066666666659685,
+        "offset": -6.017598099210875,
+        "baseY": -5.895421981811523,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 2.8066666666659685,
+        "offset": 0.5453783790812512,
+        "baseY": -6.144763469696045,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 3.639999999999283,
+        "offset": -6.017598099210875,
+        "baseY": -5.9452409744262695,
+        "object": "1656 continuous graded mapped terrain"
+      },
+      {
+        "station": 3.639999999999283,
+        "offset": 0.5453783790812512,
+        "baseY": -6.189515590667725,
+        "object": "1656 continuous graded mapped terrain"
+      }
+    ]
+  },
+  "actualViews": [
+    {
+      "label": "independent2-baseline",
+      "seconds": 75.99895930290222,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "independent2-candidate",
+      "seconds": 47.94631552696228,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "eyeA-baseline",
+      "seconds": 112.74149775505066,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "eyeA-candidate",
+      "seconds": 81.52362728118896,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "eyeB-baseline",
+      "seconds": 62.19435453414917,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "eyeB-candidate",
+      "seconds": 86.5905396938324,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "lower-street-diagnostic-candidate",
+      "seconds": 66.46188998222351,
+      "resolution": [
+        800,
+        533
+      ]
+    }
+  ],
+  "postTopRayHitCounts": {
+    "1718 detailed source-fit grass surface": 104,
+    "1651 retaining edges and inferred non-notch guard": 4
+  },
+  "topRayDeviationMedianM": 0.004999971610151643
+}
