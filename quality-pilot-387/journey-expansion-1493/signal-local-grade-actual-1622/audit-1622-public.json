@@ -1,0 +1,608 @@
+{
+  "scopedCandidateCuts": {
+    "1606 lower-terrace supported patches": {
+      "grade": 64
+    },
+    "1608 inferred local lower stone cell.024": {
+      "grade": 1
+    },
+    "actual west land underlying existing promenade": {
+      "grade": 6,
+      "upperStair": 2
+    },
+    "extended physical Huangpu water": {
+      "grade": 8,
+      "upperStair": 3
+    }
+  },
+  "gradeTriangles": 5,
+  "upperStairTriangles": 62,
+  "benchTriangles": 204,
+  "actualGradeRayTests": [
+    {
+      "point": [
+        196.63844299316406,
+        -6.34999942779541,
+        548.6441040039062
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.349998474121094
+    },
+    {
+      "point": [
+        197.85403442382812,
+        -6.359793663024902,
+        547.826904296875
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.3597941398620605
+    },
+    {
+      "point": [
+        194.0821990966797,
+        -6.3155927658081055,
+        548.0109252929688
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.3155927658081055
+    },
+    {
+      "point": [
+        196.20272827148438,
+        -6.342000484466553,
+        548.1727294921875
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.341999530792236
+    },
+    {
+      "point": [
+        192.21377563476562,
+        -6.287710189819336,
+        547.08251953125
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.287710189819336
+    },
+    {
+      "point": [
+        195.98562622070312,
+        -6.331911087036133,
+        546.8984985351562
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.331911563873291
+    },
+    {
+      "point": [
+        191.033203125,
+        -6.266351699829102,
+        545.8587646484375
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.266351699829102
+    },
+    {
+      "point": [
+        193.05593872070312,
+        -6.2951340675354,
+        546.625
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.295134544372559
+    },
+    {
+      "point": [
+        190.42626953125,
+        -6.254805088043213,
+        545.1331787109375
+      ],
+      "firstHit": "1622 observed L bench candidate",
+      "Y": -5.865389347076416
+    },
+    {
+      "point": [
+        195.37867736816406,
+        -6.320364475250244,
+        546.1729125976562
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.320364475250244
+    },
+    {
+      "point": [
+        190.39297485351562,
+        -6.253069877624512,
+        544.9058227539062
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.253069877624512
+    },
+    {
+      "point": [
+        192.0249786376953,
+        -6.275547981262207,
+        545.397216796875
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.275547981262207
+    },
+    {
+      "point": [
+        190.57986450195312,
+        -6.253785133361816,
+        544.6455688476562
+      ],
+      "firstHit": "1622 observed L bench candidate",
+      "Y": -5.865388870239258
+    },
+    {
+      "point": [
+        195.5655517578125,
+        -6.321079730987549,
+        545.9126586914062
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.321079730987549
+    },
+    {
+      "point": [
+        190.98690795898438,
+        -6.256950855255127,
+        544.3524780273438
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.256950855255127
+    },
+    {
+      "point": [
+        192.33248901367188,
+        -6.276684761047363,
+        544.962158203125
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.276684761047363
+    },
+    {
+      "point": [
+        193.01412963867188,
+        -6.281639575958252,
+        544.412353515625
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.281639575958252
+    },
+    {
+      "point": [
+        197.59278869628906,
+        -6.345768451690674,
+        545.9725952148438
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.345768928527832
+    },
+    {
+      "point": [
+        196.6615447998047,
+        -6.32785177230835,
+        544.8251953125
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.32785177230835
+    },
+    {
+      "point": [
+        195.6876220703125,
+        -6.317501068115234,
+        545.0535888671875
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "Y": -6.317501068115234
+    }
+  ],
+  "actualStairRayTests": [
+    {
+      "point": [
+        188.75184631347656,
+        -2.9926130771636963,
+        512.9003295898438
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -2.9926130771636963
+    },
+    {
+      "point": [
+        189.55165100097656,
+        -2.9926130771636963,
+        512.4144287109375
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -2.9926130771636963
+    },
+    {
+      "point": [
+        188.8352813720703,
+        -2.9926130771636963,
+        513.0175170898438
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -2.9926130771636963
+    },
+    {
+      "point": [
+        189.600341796875,
+        -2.9926130771636963,
+        512.4828491210938
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -2.9926130771636963
+    },
+    {
+      "point": [
+        188.88397216796875,
+        -3.1493632793426514,
+        513.0859375
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.1493632793426514
+    },
+    {
+      "point": [
+        189.68377685546875,
+        -3.1493632793426514,
+        512.60009765625
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.1493632793426514
+    },
+    {
+      "point": [
+        188.9674072265625,
+        -3.1493632793426514,
+        513.203125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.1493632793426514
+    },
+    {
+      "point": [
+        189.73243713378906,
+        -3.1493632793426514,
+        512.66845703125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.1493632793426514
+    },
+    {
+      "point": [
+        189.01609802246094,
+        -3.3061130046844482,
+        513.2715454101562
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.30611252784729
+    },
+    {
+      "point": [
+        189.8158721923828,
+        -3.3061130046844482,
+        512.7857055664062
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.3061130046844482
+    },
+    {
+      "point": [
+        189.0995330810547,
+        -3.3061130046844482,
+        513.3888549804688
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.3061130046844482
+    },
+    {
+      "point": [
+        189.8645782470703,
+        -3.3061130046844482,
+        512.8540649414062
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.3061130046844482
+    },
+    {
+      "point": [
+        189.14820861816406,
+        -3.462862968444824,
+        513.4572143554688
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.462862968444824
+    },
+    {
+      "point": [
+        189.94801330566406,
+        -3.462862968444824,
+        512.9713134765625
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.462862968444824
+    },
+    {
+      "point": [
+        189.23167419433594,
+        -3.462862968444824,
+        513.5744018554688
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.462862968444824
+    },
+    {
+      "point": [
+        189.9967041015625,
+        -3.462862968444824,
+        513.0397338867188
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.462862968444824
+    },
+    {
+      "point": [
+        189.28033447265625,
+        -3.6196129322052,
+        513.642822265625
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.6196129322052
+    },
+    {
+      "point": [
+        190.08013916015625,
+        -3.6196129322052,
+        513.156982421875
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.6196129322052
+    },
+    {
+      "point": [
+        189.36378479003906,
+        -3.6196129322052,
+        513.7600708007812
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.6196129322052
+    },
+    {
+      "point": [
+        190.1288299560547,
+        -3.6196129322052,
+        513.2254028320312
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.6196129322052
+    },
+    {
+      "point": [
+        189.4124755859375,
+        -3.776362657546997,
+        513.8284301757812
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.776362657546997
+    },
+    {
+      "point": [
+        190.21226501464844,
+        -3.776362657546997,
+        513.3425903320312
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.776362180709839
+    },
+    {
+      "point": [
+        189.4958953857422,
+        -3.776362657546997,
+        513.9457397460938
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.776362657546997
+    },
+    {
+      "point": [
+        190.2609405517578,
+        -3.776362657546997,
+        513.4109497070312
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.776362657546997
+    },
+    {
+      "point": [
+        189.54457092285156,
+        -3.933112382888794,
+        514.0140991210938
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.933112382888794
+    },
+    {
+      "point": [
+        190.34437561035156,
+        -3.933112382888794,
+        513.5281982421875
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.933112382888794
+    },
+    {
+      "point": [
+        189.62803649902344,
+        -3.933112382888794,
+        514.1312866210938
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.933112382888794
+    },
+    {
+      "point": [
+        190.39306640625,
+        -3.933112382888794,
+        513.5966186523438
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -3.933112382888794
+    },
+    {
+      "point": [
+        189.6767120361328,
+        -4.089862823486328,
+        514.19970703125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.08986234664917
+    },
+    {
+      "point": [
+        190.47650146484375,
+        -4.089862823486328,
+        513.7138671875
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.08986234664917
+    },
+    {
+      "point": [
+        189.76014709472656,
+        -4.089862823486328,
+        514.3169555664062
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.089862823486328
+    },
+    {
+      "point": [
+        190.5251922607422,
+        -4.089862823486328,
+        513.7822875976562
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.089862823486328
+    },
+    {
+      "point": [
+        189.808837890625,
+        -4.246612548828125,
+        514.3853149414062
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.246612548828125
+    },
+    {
+      "point": [
+        190.60862731933594,
+        -4.246612548828125,
+        513.8994750976562
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.246612548828125
+    },
+    {
+      "point": [
+        189.8922576904297,
+        -4.246612548828125,
+        514.5026245117188
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.246612548828125
+    },
+    {
+      "point": [
+        190.6573028564453,
+        -4.246612548828125,
+        513.9678955078125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.246612548828125
+    },
+    {
+      "point": [
+        189.94093322753906,
+        -4.403362274169922,
+        514.5709838867188
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.40336275100708
+    },
+    {
+      "point": [
+        190.74073791503906,
+        -4.403362274169922,
+        514.0851440429688
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.403361797332764
+    },
+    {
+      "point": [
+        190.02439880371094,
+        -4.403362274169922,
+        514.688232421875
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.403362274169922
+    },
+    {
+      "point": [
+        190.7894287109375,
+        -4.403362274169922,
+        514.153564453125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -4.403362274169922
+    },
+    {
+      "point": [
+        188.7054901123047,
+        -2.8358631134033203,
+        512.835205078125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -2.8358631134033203
+    },
+    {
+      "point": [
+        189.4693603515625,
+        -2.8358631134033203,
+        512.298828125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "Y": -2.8358631134033203
+    }
+  ],
+  "limits": "Local source-anchored candidate surfaces only; grade training points approximate and whole reserve photo position bias persists. Bench placement provisional. No lower flight or street-to-ferry access claim; no navigation.",
+  "renders": [
+    {
+      "case": "plaza-bench-dusk",
+      "stationM": 244.94188376753507,
+      "cameraWorldM": [
+        205.69448595045728,
+        -1.2952875169774836,
+        538.9757328836102
+      ],
+      "actualRender": true,
+      "seconds": 92.30084204673767
+    },
+    {
+      "case": "upper-stair-dusk",
+      "stationM": 213.12625250501,
+      "cameraWorldM": [
+        197.31160325080364,
+        -1.2985444145770217,
+        509.96392692684134
+      ],
+      "actualRender": true,
+      "seconds": 109.32789731025696
+    }
+  ]
+}
