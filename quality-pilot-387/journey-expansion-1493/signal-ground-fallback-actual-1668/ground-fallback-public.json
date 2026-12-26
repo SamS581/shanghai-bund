@@ -1,0 +1,60 @@
+{
+  "cellSizeM": 0.25,
+  "cellCount": 86464,
+  "observedRobustColorCells": 62947,
+  "fallbackCells": 23517,
+  "nearbyWithin1_5m": 17572,
+  "longDistanceNeutralFallback": 5945,
+  "sourceMedianRGB": [
+    130.0,
+    130.0,
+    134.0
+  ],
+  "sourceMaterial": "Poly Haven granite_tile_04, CC0; interior tile crop, unrelated joints excluded",
+  "limits": "Color inferred from observed class median in unsupported cells. This is not recovered photo texture there; original atlas and mesh unchanged.",
+  "preservedUpperGeometryTriangles": 19516,
+  "sourceAlphaMultiply": 0.6,
+  "sharedDuskRadianceBlend": 0.62,
+  "views": [
+    {
+      "name": "same-eye",
+      "renderSeconds": 44.26825785636902
+    },
+    {
+      "name": "translated-eye",
+      "renderSeconds": 36.291738748550415
+    },
+    {
+      "name": "west-eye",
+      "renderSeconds": 60.767868995666504
+    }
+  ],
+  "diagnosticDarkPavementROI": [
+    {
+      "view": "same-eye",
+      "roiXYXY": [
+        10,
+        475,
+        300,
+        540
+      ],
+      "previewRGBmeanBelow65Before": 10729,
+      "previewRGBmeanBelow65After": 0,
+      "roiPixels": 18850,
+      "limits": "visual diagnostic from fixed screen ROI and RGB-only denoised previews, not a withheld-photo metric; includes any shadow/foreground within ROI"
+    },
+    {
+      "view": "translated-eye",
+      "roiXYXY": [
+        10,
+        475,
+        300,
+        540
+      ],
+      "previewRGBmeanBelow65Before": 809,
+      "previewRGBmeanBelow65After": 273,
+      "roiPixels": 18850,
+      "limits": "visual diagnostic from fixed screen ROI and RGB-only denoised previews, not a withheld-photo metric; includes any shadow/foreground within ROI"
+    }
+  ]
+}
