@@ -1,0 +1,310 @@
+{
+  "basisReport": "north-planting-border-public.json",
+  "sourceColorEvidence": {
+    "grass": {
+      "perCamera": {
+        "55": {
+          "accepted": 2938,
+          "medianRGB": [
+            72.0,
+            116.0,
+            12.0
+          ]
+        },
+        "58": {
+          "accepted": 3716,
+          "medianRGB": [
+            75.0,
+            126.0,
+            14.0
+          ]
+        },
+        "62": {
+          "accepted": 2765,
+          "medianRGB": [
+            71.0,
+            108.0,
+            10.0
+          ]
+        },
+        "65": {
+          "accepted": 1395,
+          "medianRGB": [
+            88.0,
+            130.0,
+            17.0
+          ]
+        },
+        "68": {
+          "accepted": 1708,
+          "medianRGB": [
+            92.0,
+            124.0,
+            17.0
+          ]
+        }
+      },
+      "twoCameraConsistentWorldSamples": 3612,
+      "threeCameraConsistentWorldSamples": 2514,
+      "medianRGB": [
+        78.0,
+        120.0,
+        14.0
+      ],
+      "p15RGB": [
+        63.5,
+        104.5,
+        9.5
+      ],
+      "p85RGB": [
+        86.0,
+        127.0,
+        18.5
+      ],
+      "limits": "Projected training-only green samples gated by hue, brightness, grid lines and two-view agreement; vegetation shape and light are approximate, person/clothing contamination reduced not ruled out. Colors are dusk exposure-derived not diffuse reflectance."
+    },
+    "hedge": {
+      "perCamera": {
+        "55": {
+          "accepted": 1003,
+          "medianRGB": [
+            17.0,
+            25.0,
+            11.0
+          ]
+        },
+        "58": {
+          "accepted": 415,
+          "medianRGB": [
+            19.0,
+            24.0,
+            10.0
+          ]
+        },
+        "62": {
+          "accepted": 287,
+          "medianRGB": [
+            13.0,
+            17.0,
+            7.0
+          ]
+        },
+        "65": {
+          "accepted": 1478,
+          "medianRGB": [
+            18.0,
+            26.0,
+            7.0
+          ]
+        },
+        "68": {
+          "accepted": 188,
+          "medianRGB": [
+            20.0,
+            24.0,
+            10.0
+          ]
+        }
+      },
+      "twoCameraConsistentWorldSamples": 1052,
+      "threeCameraConsistentWorldSamples": 311,
+      "medianRGB": [
+        18.0,
+        25.0,
+        9.5
+      ],
+      "p15RGB": [
+        15.0,
+        22.0,
+        7.0
+      ],
+      "p85RGB": [
+        22.5,
+        29.5,
+        13.0
+      ],
+      "limits": "Projected training-only green samples gated by hue, brightness, grid lines and two-view agreement; vegetation shape and light are approximate, person/clothing contamination reduced not ruled out. Colors are dusk exposure-derived not diffuse reflectance."
+    }
+  },
+  "materials": [
+    {
+      "name": "grass 0",
+      "rgb": [
+        0.05933317509764254,
+        0.14627481746776794,
+        0.00528
+      ],
+      "roughness": 0.86,
+      "metallic": 0
+    },
+    {
+      "name": "grass 1",
+      "rgb": [
+        0.07461596262279288,
+        0.18395166439128388,
+        0.00664
+      ],
+      "roughness": 0.86,
+      "metallic": 0
+    },
+    {
+      "name": "grass 2",
+      "rgb": [
+        0.08989875014794324,
+        0.22162851131479988,
+        0.008
+      ],
+      "roughness": 0.86,
+      "metallic": 0
+    },
+    {
+      "name": "grass 3",
+      "rgb": [
+        0.10428255017161416,
+        0.2570890731251678,
+        0.00928
+      ],
+      "roughness": 0.86,
+      "metallic": 0
+    },
+    {
+      "name": "grass 4",
+      "rgb": [
+        0.12406027520416166,
+        0.30584734561442384,
+        0.01104
+      ],
+      "roughness": 0.86,
+      "metallic": 0
+    },
+    {
+      "name": "evergreen foliage 0",
+      "rgb": [
+        0.010579408956976987,
+        0.017002409093095996,
+        0.005043252595155709
+      ],
+      "roughness": 0.78,
+      "metallic": 0
+    },
+    {
+      "name": "evergreen foliage 1",
+      "rgb": [
+        0.013304408233774089,
+        0.021381817495863143,
+        0.006342272202998846
+      ],
+      "roughness": 0.78,
+      "metallic": 0
+    },
+    {
+      "name": "evergreen foliage 2",
+      "rgb": [
+        0.016029407510571192,
+        0.025761225898630294,
+        0.0076412918108419835
+      ],
+      "roughness": 0.78,
+      "metallic": 0
+    },
+    {
+      "name": "evergreen foliage 3",
+      "rgb": [
+        0.01859411271226258,
+        0.02988302204241114,
+        0.0088638985005767
+      ],
+      "roughness": 0.78,
+      "metallic": 0
+    },
+    {
+      "name": "evergreen foliage 4",
+      "rgb": [
+        0.022120582364588245,
+        0.0355504917401098,
+        0.010544982698961937
+      ],
+      "roughness": 0.78,
+      "metallic": 0
+    },
+    {
+      "name": "twig and bark",
+      "rgb": [
+        0.04,
+        0.026,
+        0.012
+      ],
+      "roughness": 0.9,
+      "metallic": 0
+    }
+  ],
+  "meshAudits": {
+    "grass": {
+      "vertices": 34560,
+      "triangles": 17280,
+      "degenerateTriangles": 0,
+      "boundsXYZ": [
+        [
+          171.01126098632812,
+          -2.032805919647217,
+          487.13946533203125
+        ],
+        [
+          182.11349487304688,
+          -1.972812294960022,
+          501.6397705078125
+        ]
+      ],
+      "areaM2": 53.70637893676758
+    },
+    "hedge": {
+      "vertices": 69912,
+      "triangles": 65232,
+      "degenerateTriangles": 0,
+      "boundsXYZ": [
+        [
+          168.96791076660156,
+          -2.014758825302124,
+          489.68438720703125
+        ],
+        [
+          178.61988830566406,
+          -1.3920373916625977,
+          502.77056884765625
+        ]
+      ],
+      "areaM2": 85.50918579101562
+    }
+  },
+  "detailCounts": {
+    "grassBlades": 7800,
+    "individualHedgeLeaves": 8700,
+    "branchTubes": 414,
+    "crownSites": 6
+  },
+  "detailScalesM": {
+    "grassBladeHeight": [
+      0.025,
+      0.059
+    ],
+    "grassBladeWidth": [
+      0.004,
+      0.008
+    ],
+    "hedgeLeafLength": [
+      0.04,
+      0.07
+    ],
+    "hedgeLeafWidth": [
+      0.02,
+      0.038
+    ],
+    "twigsRadius": [
+      0.003,
+      0.018
+    ]
+  },
+  "materialNote": "RGB table is estimated linear PBR base color, not the source sRGB observation: grass median linear *1.18 with blue floor, hedge median linear *2.65 and minimum due to very low illumination; exact exposure/reflectance unavailable. Renderer must check under its own lighting.",
+  "curbEvidence": "A pale stone stair/planter end wall and dark planter face are visible at southern end in 65/68/69, but near lawn promenade edge is occluded by seated visitors; no continuous curb height or toe triangulation. No raised lawn edge, seating wall or stone curb added. Preserve previous fitted horizontal visual surface; verify ground support independently.",
+  "limits": "All added botanical surface detail and individual blade/leaf/twig geometry are estimates, not a botanical identification or photogrammetry of foliage. No source images or texture crops embedded; retain earlier proxy meshes unchanged, use these detailed alternatives only where independently validated envelope accepted."
+}

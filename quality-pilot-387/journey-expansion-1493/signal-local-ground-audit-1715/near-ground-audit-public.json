@@ -1,0 +1,317 @@
+{
+  "limits": "First-hit physical scene only, not proof of real corridor access. Positive support gap requires measured/source-supported infill; avoid floating lawn. Near-up catches potential original floor above desired level. No changes made.",
+  "lawnSamples": 108,
+  "lawnNearHitNames": {
+    "1656 upper path scoped to fitted landward edge": 17,
+    "1651 retaining edges and inferred non-notch guard": 2,
+    "1656 continuous graded mapped terrain": 89
+  },
+  "lawnAboveHitNames": {
+    "1656 upper path scoped to fitted landward edge": 14,
+    "1651 retaining edges and inferred non-notch guard": 5,
+    "1656 continuous graded mapped terrain": 89
+  },
+  "gapM_min_median_max": [
+    -0.04937527201756131,
+    3.5770646569909226,
+    4.029300355690873
+  ],
+  "shrubSites": [
+    {
+      "i": 0,
+      "q": [
+        170.40438853402637,
+        -2.0378058912573684,
+        490.99087088470657
+      ],
+      "near": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          170.40438842773438,
+          -5.597297668457031,
+          490.9908752441406
+        ],
+        "distance": 3.6594917728286247,
+        "face": 8266
+      },
+      "above": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          170.40438842773438,
+          -5.5972981452941895,
+          490.9908752441406
+        ],
+        "distance": 11.559492060183835,
+        "face": 8266
+      },
+      "targetMinusNearY": 3.559491777199663
+    },
+    {
+      "i": 1,
+      "q": [
+        171.76326050597396,
+        -2.0378058912573684,
+        493.0893148234038
+      ],
+      "near": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          171.7632598876953,
+          -5.613265037536621,
+          493.0893249511719
+        ],
+        "distance": 3.6754591311187133,
+        "face": 8265
+      },
+      "above": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          171.7632598876953,
+          -5.613264560699463,
+          493.0893249511719
+        ],
+        "distance": 11.575458585087596,
+        "face": 8265
+      },
+      "targetMinusNearY": 3.5754591462792527
+    },
+    {
+      "i": 2,
+      "q": [
+        173.12213247792158,
+        -2.0378058912573684,
+        495.18775876210105
+      ],
+      "near": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          173.12213134765625,
+          -5.678962707519531,
+          495.187744140625
+        ],
+        "distance": 3.7411567686058222,
+        "face": 8352
+      },
+      "above": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          173.12213134765625,
+          -5.678962230682373,
+          495.187744140625
+        ],
+        "distance": 11.641155870864612,
+        "face": 8352
+      },
+      "targetMinusNearY": 3.641156816262163
+    },
+    {
+      "i": 3,
+      "q": [
+        174.4810044498692,
+        -2.0378058912573684,
+        497.2862027007983
+      ],
+      "near": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          174.4810028076172,
+          -5.782819747924805,
+          497.28619384765625
+        ],
+        "distance": 3.8450139146411653,
+        "face": 8351
+      },
+      "above": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          174.4810028076172,
+          -5.782820224761963,
+          497.28619384765625
+        ],
+        "distance": 11.745014188001953,
+        "face": 8351
+      },
+      "targetMinusNearY": 3.7450138566674362
+    },
+    {
+      "i": 4,
+      "q": [
+        175.8398764218168,
+        -2.0378058912573684,
+        499.38464663949554
+      ],
+      "near": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          175.83987426757812,
+          -5.916763782501221,
+          499.3846435546875
+        ],
+        "distance": 3.9789578581076577,
+        "face": 8353
+      },
+      "above": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          175.83987426757812,
+          -5.916763782501221,
+          499.3846435546875
+        ],
+        "distance": 11.878957631013508,
+        "face": 8353
+      },
+      "targetMinusNearY": 3.8789578912438523
+    },
+    {
+      "i": 5,
+      "q": [
+        177.19874839376442,
+        -2.0378058912573684,
+        501.4830905781928
+      ],
+      "near": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          177.19874572753906,
+          -6.066217422485352,
+          501.48309326171875
+        ],
+        "distance": 4.128411240800624,
+        "face": 8421
+      },
+      "above": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          177.19874572753906,
+          -6.066215991973877,
+          501.48309326171875
+        ],
+        "distance": 12.028410023983973,
+        "face": 8421
+      },
+      "targetMinusNearY": 4.028411531227983
+    }
+  ],
+  "cameraDiagnostics": [
+    {
+      "name": "invalid-source163-pose",
+      "xyz": [
+        115.6936988439932,
+        -3.779778125020722,
+        539.8989369338203
+      ],
+      "forwardFirstHit": {
+        "name": "1651 Kaishi source-consistent physical facade",
+        "xyz": [
+          118.11192321777344,
+          -3.4529974460601807,
+          537.5487060546875
+        ],
+        "distance": 3.387941261923826,
+        "face": 62
+      }
+    },
+    {
+      "name": "mapped-footway",
+      "xyz": [
+        117.7193,
+        -3.9393917083740235,
+        532.7007
+      ],
+      "ground": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          117.71929931640625,
+          -5.589391708374023,
+          532.70068359375
+        ],
+        "distance": 10.58939166143539,
+        "face": 6360
+      },
+      "forwardFirstHit": {
+        "name": "1651 Signal Tower source-constrained",
+        "xyz": [
+          154.83734130859375,
+          0.8499798774719238,
+          503.9020690917969
+        ],
+        "distance": 47.22337632707466,
+        "face": 421
+      },
+      "target": [
+        156,
+        1,
+        503
+      ],
+      "eyeHeightM": 1.65
+    },
+    {
+      "name": "door-5m",
+      "xyz": [
+        164.4021,
+        -4.773261642456054,
+        513.9445
+      ],
+      "ground": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          164.402099609375,
+          -6.423261642456055,
+          513.9445190429688
+        ],
+        "distance": 11.423261607864838,
+        "face": 15739
+      },
+      "forwardFirstHit": {
+        "name": "1651 Signal Tower source-constrained",
+        "xyz": [
+          161.3650360107422,
+          -3.7726683616638184,
+          509.7977600097656
+        ],
+        "distance": 5.236463659539393,
+        "face": 24226
+      },
+      "target": [
+        161.448,
+        -3.8,
+        509.911
+      ],
+      "eyeHeightM": 1.65
+    },
+    {
+      "name": "door-6m",
+      "xyz": [
+        164.993,
+        -4.774368858337402,
+        514.7513
+      ],
+      "ground": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          164.9929962158203,
+          -6.424368858337402,
+          514.7512817382812
+        ],
+        "distance": 11.42436890309414,
+        "face": 19442
+      },
+      "forwardFirstHit": {
+        "name": "1651 Signal Tower source-constrained",
+        "xyz": [
+          161.36505126953125,
+          -3.777203321456909,
+          509.7977294921875
+        ],
+        "distance": 6.220450389285243,
+        "face": 24226
+      },
+      "target": [
+        161.448,
+        -3.8,
+        509.911
+      ],
+      "eyeHeightM": 1.65
+    }
+  ]
+}

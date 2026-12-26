@@ -1,0 +1,232 @@
+{
+  "description": "Conservative parallel lower grass border and row of rounded evergreen shrub silhouettes. Whole training source69 reserved from this fit, whole appearance reserve2 independently projected; no reuse of heldout colors in assets. No navigation or full border claim.",
+  "frame": "project local XYZ meters, Y up",
+  "training": [
+    55,
+    58,
+    62,
+    65,
+    68
+  ],
+  "reservedTrainingCapture": 69,
+  "appearanceReserveId": "2248926842645933",
+  "originXZ": [
+    175.0,
+    500.0
+  ],
+  "directionXZ": [
+    0.5435487887790444,
+    0.8393775754788984
+  ],
+  "normalXZ": [
+    -0.8393775754788984,
+    0.5435487887790444
+  ],
+  "grassY": -2.0378058912573684,
+  "hedgeGrassEdgeOffset": -2.604274395920838,
+  "promenadeGrassEdgeOffset": -6.117598099210874,
+  "lawnWidthM": 3.513323703290036,
+  "lawnCornersXYZ": [
+    [
+      173.96026041973977,
+      -2.0378058912573684,
+      487.13945770549634
+    ],
+    [
+      182.11349225142527,
+      -2.0378058912573684,
+      499.7301213376795
+    ],
+    [
+      179.16448711948513,
+      -2.0378058912573684,
+      501.63978418119154
+    ],
+    [
+      171.01125528779963,
+      -2.0378058912573684,
+      489.04912054900836
+    ]
+  ],
+  "stationRangeM": [
+    -11.360000000000397,
+    3.639999999999283
+  ],
+  "threePhotoPerEdgeSpanM": {
+    "hedge": {
+      "55": [
+        -20.56934165088033,
+        2.679148819468287
+      ],
+      "58": [
+        -23.9726603004151,
+        10.698526399823436
+      ],
+      "62": [
+        -17.224817469083256,
+        12.031736140954516
+      ],
+      "65": [
+        -21.97513536966633,
+        3.6454805228274414
+      ],
+      "68": [
+        -29.517349608559844,
+        -1.9992336289360584
+      ]
+    },
+    "lawn": {
+      "55": [
+        -11.368517760846995,
+        0.5337267318031876
+      ],
+      "58": [
+        -11.64835143074036,
+        9.490122853051625
+      ],
+      "62": [
+        -16.091120480950806,
+        7.0381974729396
+      ],
+      "65": [
+        -5.141793745566946,
+        11.65615562924885
+      ],
+      "68": [
+        -6.073136565908515,
+        3.0502563850210582
+      ]
+    }
+  },
+  "lawnAreaM2": 52.69985554934942,
+  "crownTopY": -1.4089542459307827,
+  "crownCenterOffset": -1.0394480084197935,
+  "crownHeightM": 0.6288516453265858,
+  "approximateHedgeSitesXYZ": [
+    [
+      170.40438853402637,
+      -2.0378058912573684,
+      490.99087088470657
+    ],
+    [
+      171.76326050597396,
+      -2.0378058912573684,
+      493.0893148234038
+    ],
+    [
+      173.12213247792158,
+      -2.0378058912573684,
+      495.18775876210105
+    ],
+    [
+      174.4810044498692,
+      -2.0378058912573684,
+      497.2862027007983
+    ],
+    [
+      175.8398764218168,
+      -2.0378058912573684,
+      499.38464663949554
+    ],
+    [
+      177.19874839376442,
+      -2.0378058912573684,
+      501.4830905781928
+    ]
+  ],
+  "edgeTrainingMedianPx": 5.114102730313258,
+  "crownTrainingMedianPx": 3.670278808829162,
+  "reserve2SignedLineResidualPx": {
+    "hedge": [
+      4.974599411873681,
+      4.797959498398454,
+      3.251746038163445,
+      2.539486724076385,
+      2.113352137433355
+    ],
+    "lawn": [
+      -1.281335421931657,
+      -1.7278601481270388,
+      -1.2542974612824977,
+      -1.9558740731125526,
+      -3.304215670135472
+    ],
+    "top": [
+      -3.7562156946926644,
+      -2.5544160604681703,
+      -4.316162175407343,
+      -1.4300443987360805,
+      -1.1551231482406525
+    ]
+  },
+  "reserve69SignedLineResidualPx": {
+    "hedge": [
+      -4.872524879499046,
+      4.073117220083804,
+      10.596242009143765
+    ],
+    "lawn": [
+      -3.259808650561931,
+      2.0888034061274547
+    ],
+    "top": [
+      -7.321409184096431,
+      0.14549643150216748
+    ]
+  },
+  "meshAudits": {
+    "lawn": {
+      "vertices": 8,
+      "triangles": 12,
+      "closedEdgeCount": 18,
+      "nonManifoldEdgeCount": 0,
+      "signedVolumeM3": 4.213704586029053
+    },
+    "hedge": {
+      "vertices": 1164,
+      "triangles": 2304,
+      "closedEdgeCount": 3456,
+      "nonManifoldEdgeCount": 0,
+      "signedVolumeM3": 14.68494701385498
+    }
+  },
+  "materials": [
+    {
+      "name": "short bright lawn",
+      "rgb": [
+        0.1,
+        0.27,
+        0.035
+      ],
+      "roughness": 0.9
+    },
+    {
+      "name": "dark evergreen leaf",
+      "rgb": [
+        0.022,
+        0.06,
+        0.021
+      ],
+      "roughness": 0.85
+    },
+    {
+      "name": "dark olive green foliage",
+      "rgb": [
+        0.035,
+        0.085,
+        0.025
+      ],
+      "roughness": 0.85
+    },
+    {
+      "name": "deep evergreen green",
+      "rgb": [
+        0.029,
+        0.07,
+        0.023
+      ],
+      "roughness": 0.85
+    }
+  ],
+  "uncertainties": "Only line envelopes are estimated from photos. Lawn elevation is an approximate horizontal fit, not surveyed terrain. Hidden planted border back edge, individual shrubs, leaf texture, endpoint connector and underlying curb remain inferred or omitted. No grass beyond both-edge three-camera span. Ground overlap and ray clearance must be checked by integrator; foliage shells are visual proxies only, prefer leaf detail or mesh from existing foliage system within measured envelope."
+}

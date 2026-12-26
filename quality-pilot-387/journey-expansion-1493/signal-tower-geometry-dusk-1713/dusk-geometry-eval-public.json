@@ -1,0 +1,89 @@
+{
+  "limits": "ROI is fixed 8px margin around manually observed heldout upper window panel center endpoint landmarks (not used in fitting). Cross-view color/lighting, foliage and architecture residuals remain; raw RGB error descriptive and not proof of appearance fidelity.",
+  "rows": [
+    {
+      "reserve": 0,
+      "cropXYXY": [
+        208,
+        442,
+        384,
+        589
+      ],
+      "upperWindowROI": [
+        50,
+        37,
+        126,
+        95
+      ],
+      "wholeCropMAEOld": 0.27422686246215655,
+      "wholeCropMAENew": 0.27240567944349453,
+      "upperROIMAEOld": 0.25845610476495495,
+      "upperROIMAENew": 0.26976442119497523
+    },
+    {
+      "reserve": 1,
+      "cropXYXY": [
+        260,
+        432,
+        447,
+        590
+      ],
+      "upperWindowROI": [
+        50,
+        37,
+        137,
+        106
+      ],
+      "wholeCropMAEOld": 0.27204719190884014,
+      "wholeCropMAENew": 0.24125835897627504,
+      "upperROIMAEOld": 0.30168706496424985,
+      "upperROIMAENew": 0.23041398690632894
+    },
+    {
+      "reserve": 2,
+      "cropXYXY": [
+        323,
+        397,
+        472,
+        530
+      ],
+      "upperWindowROI": [
+        50,
+        37,
+        99,
+        81
+      ],
+      "wholeCropMAEOld": 0.25371716254069193,
+      "wholeCropMAENew": 0.2435264764986127,
+      "upperROIMAEOld": 0.2809166090678696,
+      "upperROIMAENew": 0.23064922938872517
+    },
+    {
+      "reserve": 3,
+      "cropXYXY": [
+        351,
+        378,
+        485,
+        504
+      ],
+      "upperWindowROI": [
+        50,
+        37,
+        84,
+        74
+      ],
+      "wholeCropMAEOld": 0.2384344229676392,
+      "wholeCropMAENew": 0.23325227271671523,
+      "upperROIMAEOld": 0.2697278593472365,
+      "upperROIMAENew": 0.23011523634361003
+    }
+  ],
+  "summary": {
+    "meanWholeCropOld": 0.259606409969832,
+    "meanWholeCropNew": 0.24761069690877438,
+    "relativeWholeImprovementPct": 4.620730690914598,
+    "meanUpperROIOld": 0.27769690953607773,
+    "meanUpperROINew": 0.24023571845840985,
+    "relativeUpperROIImprovementPct": 13.48995606045843
+  }
+}

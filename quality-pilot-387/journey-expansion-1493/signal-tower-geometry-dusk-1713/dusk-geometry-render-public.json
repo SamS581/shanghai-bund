@@ -1,0 +1,85 @@
+{
+  "limits": "Same actual camera, only geometry replacement. Fixed crop encloses upper/lower annex, surrounding scene unchanged; no fit to withheld imagery. Existing dusk materials preserved with exact index override on unchanged triangles.",
+  "actualViews": [
+    {
+      "label": "reserve0-old",
+      "cropXYXY": [
+        208,
+        442,
+        384,
+        589
+      ],
+      "seconds": 17.67113184928894
+    },
+    {
+      "label": "reserve0-candidate",
+      "cropXYXY": [
+        208,
+        442,
+        384,
+        589
+      ],
+      "seconds": 19.165208339691162
+    },
+    {
+      "label": "reserve1-old",
+      "cropXYXY": [
+        260,
+        432,
+        447,
+        590
+      ],
+      "seconds": 29.328084230422974
+    },
+    {
+      "label": "reserve1-candidate",
+      "cropXYXY": [
+        260,
+        432,
+        447,
+        590
+      ],
+      "seconds": 22.290363550186157
+    },
+    {
+      "label": "reserve2-old",
+      "cropXYXY": [
+        323,
+        397,
+        472,
+        530
+      ],
+      "seconds": 10.793019771575928
+    },
+    {
+      "label": "reserve2-candidate",
+      "cropXYXY": [
+        323,
+        397,
+        472,
+        530
+      ],
+      "seconds": 23.380205154418945
+    },
+    {
+      "label": "reserve3-old",
+      "cropXYXY": [
+        351,
+        378,
+        485,
+        504
+      ],
+      "seconds": 9.0137038230896
+    },
+    {
+      "label": "reserve3-candidate",
+      "cropXYXY": [
+        351,
+        378,
+        485,
+        504
+      ],
+      "seconds": 12.558814287185669
+    }
+  ]
+}
