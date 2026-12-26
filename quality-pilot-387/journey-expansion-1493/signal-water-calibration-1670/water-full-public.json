@@ -1,0 +1,206 @@
+{
+  "variantParameters": {
+    "A": [
+      [
+        0.16,
+        0.12,
+        0.085,
+        1
+      ],
+      [
+        0.24,
+        0.175,
+        0.125,
+        1
+      ],
+      0.11,
+      0.22,
+      0.16,
+      0.035
+    ],
+    "B": [
+      [
+        0.24,
+        0.19,
+        0.14,
+        1
+      ],
+      [
+        0.38,
+        0.28,
+        0.21,
+        1
+      ],
+      0.24,
+      0.24,
+      0.23,
+      0.045
+    ],
+    "C": [
+      [
+        0.3,
+        0.23,
+        0.17,
+        1
+      ],
+      [
+        0.47,
+        0.36,
+        0.28,
+        1
+      ],
+      0.38,
+      0.2,
+      0.27,
+      0.054
+    ],
+    "D": [
+      [
+        0.21,
+        0.16,
+        0.12,
+        1
+      ],
+      [
+        0.6,
+        0.46,
+        0.36,
+        1
+      ],
+      0.53,
+      0.19,
+      0.24,
+      0.052
+    ],
+    "E": [
+      [
+        0.21,
+        0.16,
+        0.12,
+        1
+      ],
+      [
+        0.6,
+        0.46,
+        0.36,
+        1
+      ],
+      0.53,
+      0.18,
+      0.26,
+      0.052
+    ],
+    "F": [
+      [
+        0.21,
+        0.16,
+        0.12,
+        1
+      ],
+      [
+        0.6,
+        0.46,
+        0.36,
+        1
+      ],
+      0.53,
+      0.19,
+      0.3,
+      0.062
+    ]
+  },
+  "views": [
+    {
+      "variant": "F",
+      "camera": 65,
+      "seconds": 42.96534204483032
+    },
+    {
+      "variant": "F",
+      "camera": 62,
+      "seconds": 37.953683853149414
+    },
+    {
+      "variant": "F",
+      "camera": 70,
+      "seconds": 24.847615957260132
+    },
+    {
+      "variant": "F",
+      "camera": "walk-eye",
+      "seconds": 23.183393716812134
+    },
+    {
+      "variant": "F",
+      "camera": "walk-translated",
+      "seconds": 22.66117238998413
+    }
+  ],
+  "limits": "Source65/62 and70 are not previous whole-photo holdouts. Crop comparisons are diagnostic; all water geometry, sky and reflected foreground/city objects remain physically rendered. Constant emission is a bounded ambient-scatter approximation, not physically measured optical properties.",
+  "fixedWaterROIMetrics": [
+    {
+      "camera": 65,
+      "roi": [
+        20,
+        380,
+        350,
+        460
+      ],
+      "referenceMedianRGB": [
+        205.0,
+        187.0,
+        176.0
+      ],
+      "candidateMedianRGB": [
+        208.0,
+        187.0,
+        174.0
+      ],
+      "candidateMeanAbsoluteRGB": 0.03330258467023173,
+      "baselineMeanAbsoluteRGB": 0.21910180233709645,
+      "relativeReduction": 0.8480040587754069
+    },
+    {
+      "camera": 62,
+      "roi": [
+        20,
+        380,
+        350,
+        460
+      ],
+      "referenceMedianRGB": [
+        195.0,
+        182.0,
+        175.0
+      ],
+      "candidateMedianRGB": [
+        208.0,
+        187.0,
+        174.0
+      ],
+      "candidateMeanAbsoluteRGB": 0.04032892652010299,
+      "baselineMeanAbsoluteRGB": 0.19780887304416717,
+      "relativeReduction": 0.7961217517724887
+    },
+    {
+      "camera": 70,
+      "roi": [
+        20,
+        380,
+        350,
+        460
+      ],
+      "referenceMedianRGB": [
+        197.0,
+        182.0,
+        175.0
+      ],
+      "candidateMedianRGB": [
+        208.0,
+        187.0,
+        174.0
+      ],
+      "candidateMeanAbsoluteRGB": 0.042570409982174685
+    }
+  ]
+}
