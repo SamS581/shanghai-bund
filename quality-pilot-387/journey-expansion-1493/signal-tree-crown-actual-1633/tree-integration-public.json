@@ -1,0 +1,15 @@
+{
+  "crownTriangles": 40138,
+  "trunkTriangles": 368,
+  "pitTriangles": 188,
+  "pitFittedVsCandidateGradeOffsetM": 0.016485277788411246,
+  "cameraWorld": [
+    206.21428981567811,
+    1.0758535105904907,
+    539.7555569419028
+  ],
+  "crownValidation": "Six training silhouette/color views; actual geometry remains source-informed physical proxy, not precise surveyed leaves or selected scene. Source camera not ground-level navigation. No unrelated tree row or lower access claims.",
+  "actualRender": true,
+  "seconds": 119.8117196559906,
+  "visualAssessment": "Actual source-camera render shows individually modeled leaves, branches, tripod supports and tree pit at the bench, but canopy is sparse and plaza still has obvious discontinuities, generic terrain and missing road context. Candidate only, not selected."
+}
