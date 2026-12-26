@@ -1,0 +1,45 @@
+{
+  "qualifiedFaces": 22,
+  "objects": 6,
+  "supportedCells": 2018,
+  "inferredLitCells": 217,
+  "perObject": [
+    {
+      "objectId": 76,
+      "faces": 2,
+      "supportedCells": 362,
+      "litCells": 47
+    },
+    {
+      "objectId": 78,
+      "faces": 7,
+      "supportedCells": 458,
+      "litCells": 30
+    },
+    {
+      "objectId": 82,
+      "faces": 7,
+      "supportedCells": 310,
+      "litCells": 30
+    },
+    {
+      "objectId": 90,
+      "faces": 2,
+      "supportedCells": 335,
+      "litCells": 44
+    },
+    {
+      "objectId": 92,
+      "faces": 2,
+      "supportedCells": 36,
+      "litCells": 3
+    },
+    {
+      "objectId": 110,
+      "faces": 2,
+      "supportedCells": 517,
+      "litCells": 63
+    }
+  ],
+  "limits": "Whole-cell light-state prior from high-alpha dusk training atlas; inferred pitch where insufficient source periodicity, unsupported cells dark. No actual nighttime occupancy asserted."
+}
