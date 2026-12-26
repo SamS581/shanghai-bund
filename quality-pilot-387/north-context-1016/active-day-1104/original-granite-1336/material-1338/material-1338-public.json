@@ -1,0 +1,187 @@
+{
+  "materials": {
+    "light": {
+      "file": "light-relative-1338.png",
+      "patches": [
+        {
+          "patchIndex": 0,
+          "source": 0,
+          "pixelCrop": [
+            14,
+            25,
+            100,
+            100
+          ],
+          "relativeRMS": 0.18160024675508485,
+          "sRGBMedian": [
+            0.47058823704719543,
+            0.45490196347236633,
+            0.4431372582912445
+          ]
+        },
+        {
+          "patchIndex": 5,
+          "source": 2,
+          "pixelCrop": [
+            14,
+            25,
+            100,
+            100
+          ],
+          "relativeRMS": 0.1803085175299452,
+          "sRGBMedian": [
+            0.4627451002597809,
+            0.4470588266849518,
+            0.4313725531101227
+          ]
+        },
+        {
+          "patchIndex": 7,
+          "source": 3,
+          "pixelCrop": [
+            10,
+            15,
+            100,
+            100
+          ],
+          "relativeRMS": 0.15412179610301147,
+          "sRGBMedian": [
+            0.4901960790157318,
+            0.4745098054409027,
+            0.4627451002597809
+          ]
+        },
+        {
+          "patchIndex": 8,
+          "source": 4,
+          "pixelCrop": [
+            14,
+            12,
+            100,
+            100
+          ],
+          "relativeRMS": 0.13173403297607542,
+          "sRGBMedian": [
+            0.4470588266849518,
+            0.43529412150382996,
+            0.4313725531101227
+          ]
+        },
+        {
+          "patchIndex": 9,
+          "source": 5,
+          "pixelCrop": [
+            14,
+            12,
+            100,
+            100
+          ],
+          "relativeRMS": 0.1836127527993499,
+          "sRGBMedian": [
+            0.4627451002597809,
+            0.45098039507865906,
+            0.4470588266849518
+          ]
+        },
+        {
+          "patchIndex": 10,
+          "source": 5,
+          "pixelCrop": [
+            14,
+            27,
+            100,
+            100
+          ],
+          "relativeRMS": 0.16018845616551675,
+          "sRGBMedian": [
+            0.45098039507865906,
+            0.4470588266849518,
+            0.43921568989753723
+          ]
+        }
+      ],
+      "textureSize": [
+        544,
+        372
+      ],
+      "tileExtentM": [
+        1.445,
+        0.988125
+      ],
+      "relativeRMS": 0.16277402639389038,
+      "medianSourceRGB": [
+        0.4627451002597809,
+        0.4490196108818054,
+        0.44117647409439087
+      ]
+    },
+    "dark": {
+      "file": "dark-relative-1338.png",
+      "patches": [
+        {
+          "patchIndex": 2,
+          "source": 1,
+          "pixelCrop": [
+            14,
+            13,
+            100,
+            100
+          ],
+          "relativeRMS": 0.1135014651165349,
+          "sRGBMedian": [
+            0.3294117748737335,
+            0.3294117748737335,
+            0.32156863808631897
+          ]
+        },
+        {
+          "patchIndex": 3,
+          "source": 1,
+          "pixelCrop": [
+            12,
+            13,
+            100,
+            100
+          ],
+          "relativeRMS": 0.10127221100487027,
+          "sRGBMedian": [
+            0.37254902720451355,
+            0.37254902720451355,
+            0.364705890417099
+          ]
+        },
+        {
+          "patchIndex": 4,
+          "source": 2,
+          "pixelCrop": [
+            14,
+            13,
+            100,
+            100
+          ],
+          "relativeRMS": 0.113066913238579,
+          "sRGBMedian": [
+            0.3294117748737335,
+            0.3294117748737335,
+            0.32156863808631897
+          ]
+        }
+      ],
+      "textureSize": [
+        544,
+        200
+      ],
+      "tileExtentM": [
+        1.445,
+        0.53125
+      ],
+      "relativeRMS": 0.10765925794839859,
+      "medianSourceRGB": [
+        0.3294117748737335,
+        0.3294117748737335,
+        0.32156863808631897
+      ]
+    }
+  },
+  "limits": "Actual original high-resolution public daylight training textures, corrected metric scale, visibly joint-free interiors (grout omitted). Relative diffuse variation only; existing physical stripe geometry and BRDF preserved. No exact per-slab spatial reconstruction."
+}
