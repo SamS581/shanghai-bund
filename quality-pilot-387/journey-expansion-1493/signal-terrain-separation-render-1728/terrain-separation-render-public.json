@@ -1,0 +1,103 @@
+{
+  "limits": "Pure rendered surface separation to prevent coincident-face self-shadow. Road +8mm, footway +13mm across the mapped lower terrain overlays, uniform per layer; original RGB/roughness preserved. Underlying terrain, world physics, upper path and geographic XZ unchanged. This is millimetre-scale inferred layer separation, not a measured road height or new route.",
+  "objectsChanged": [
+    "1656 continuous graded mapped terrain"
+  ],
+  "layerOffsetsM": {
+    "1651 mapped carriageway micro-asphalt": {
+      "worldVerticalM": 0.008,
+      "vertices": 67524,
+      "sharedOtherMaterialVertices": 0
+    },
+    "1651 mapped footway stone backing": {
+      "worldVerticalM": 0.013,
+      "vertices": 42867,
+      "sharedOtherMaterialVertices": 0
+    }
+  },
+  "actualViews": [
+    {
+      "label": "lower-diagnostic-separated",
+      "seconds": 59.32657194137573,
+      "resolution": [
+        800,
+        533
+      ]
+    },
+    {
+      "label": "reserve2-separated",
+      "seconds": 45.09998369216919,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "upper-walk-separated",
+      "seconds": 60.47325682640076,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ],
+  "untouchedVertices": 38943,
+  "actualRayChecks": [
+    {
+      "label": "black-left",
+      "previousY": -5.590000152587891,
+      "newTopY": -5.582000255584717,
+      "deltaY": 0.007999897003173828,
+      "hitObject": "1656 continuous graded mapped terrain",
+      "material": "1651 mapped carriageway micro-asphalt"
+    },
+    {
+      "label": "black-middle",
+      "previousY": -5.590000152587891,
+      "newTopY": -5.582000255584717,
+      "deltaY": 0.007999897003173828,
+      "hitObject": "1656 continuous graded mapped terrain",
+      "material": "1651 mapped carriageway micro-asphalt"
+    },
+    {
+      "label": "black-right",
+      "previousY": -5.590000152587891,
+      "newTopY": -5.582000255584717,
+      "deltaY": 0.007999897003173828,
+      "hitObject": "1656 continuous graded mapped terrain",
+      "material": "1651 mapped carriageway micro-asphalt"
+    },
+    {
+      "label": "lit-paving-left",
+      "previousY": -5.590000152587891,
+      "newTopY": -5.590000152587891,
+      "deltaY": 0.0,
+      "hitObject": "1656 continuous graded mapped terrain",
+      "material": "1651 lower stone and city land, inferred grade"
+    },
+    {
+      "label": "lit-paving-middle",
+      "previousY": -5.590000629425049,
+      "newTopY": -5.590000152587891,
+      "deltaY": 4.76837158203125e-07,
+      "hitObject": "1656 continuous graded mapped terrain",
+      "material": "1651 lower stone and city land, inferred grade"
+    },
+    {
+      "label": "transition-left",
+      "previousY": -5.590000152587891,
+      "newTopY": -5.582000255584717,
+      "deltaY": 0.007999897003173828,
+      "hitObject": "1656 continuous graded mapped terrain",
+      "material": "1651 mapped carriageway micro-asphalt"
+    },
+    {
+      "label": "transition-middle",
+      "previousY": -5.590000152587891,
+      "newTopY": -5.582000255584717,
+      "deltaY": 0.007999897003173828,
+      "hitObject": "1656 continuous graded mapped terrain",
+      "material": "1651 mapped carriageway micro-asphalt"
+    }
+  ]
+}
