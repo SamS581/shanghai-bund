@@ -46,7 +46,9 @@ planCover=CV[3];planErr=ER[3];bestScore=S[ib,idx];delta=S[3]-bestScore
 # 40% in coarse samples, 2+ independent observations in each group;
 # at least half tile corners away from old upper corridor, no texture
 # extrapolation. Tile height still inferred outside measured hull.
-keep=(planCover>=.28)&(planErr<.065)&(delta<.020)&(allowed.sum(1)>=20)
+corner_offsets=np.array([[-pitch/2,-pitch/2],[pitch/2,-pitch/2],[pitch/2,pitch/2],[-pitch/2,pitch/2]])
+corner_safe=(kd.query((centers[:,None,:]+corner_offsets[None,:,:]).reshape(-1,2))[0].reshape(-1,4)>8.4).all(1)
+keep=(planCover>=.28)&(planErr<.065)&(delta<.020)&(allowed.sum(1)>=20)&corner_safe
 # retain only connected component touching measured hull or adjacent to it.
 grid=keep.reshape(GX.shape);from scipy.ndimage import label
 labels,nlab=label(grid,np.array([[0,1,0],[1,1,1],[0,1,0]]));inside=tri.find_simplex(centers)>=0;ids=set(labels.ravel()[inside & keep]);ids.discard(0);ifallback=np.isin(labels.ravel(),list(ids));keep=keep&ifallback

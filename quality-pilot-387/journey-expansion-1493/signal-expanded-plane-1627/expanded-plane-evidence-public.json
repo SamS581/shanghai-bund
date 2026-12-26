@@ -1,0 +1,738 @@
+{
+  "trainGroups": [
+    [
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72
+    ],
+    [
+      61,
+      63,
+      65,
+      67,
+      69,
+      71,
+      73
+    ]
+  ],
+  "disjointImageIndices": [
+    58,
+    74
+  ],
+  "coarseTilePitchM": 1.5,
+  "candidateCellsInScope": 256,
+  "connectedEligibleCells": 68,
+  "triangulatedCells": 68,
+  "inferredCandidateAreaM2": 153.0,
+  "supportedTextureAreaM2": 120.87500000000003,
+  "sourceFitMeasuredHullAreaM2": 45.50161726064285,
+  "sourcePlaneMedianGroupError": 0.023191940039396286,
+  "reserveAppearanceDiagnostics": [
+    {
+      "index": 58,
+      "supportedTexels": 5007,
+      "MAE": 0.12290327996015549
+    },
+    {
+      "index": 74,
+      "supportedTexels": 11892,
+      "MAE": 0.049697041511535645
+    }
+  ],
+  "offsetGridM": [
+    -0.45,
+    -0.3,
+    -0.15,
+    0.0,
+    0.15,
+    0.3,
+    0.45
+  ],
+  "tileScores": [
+    {
+      "cellXZ": [
+        188.5,
+        534.0
+      ],
+      "planCover": 1.0,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.04141557693481445,
+      "planScoreDelta": 0.004554290771484372
+    },
+    {
+      "cellXZ": [
+        190.0,
+        534.0
+      ],
+      "planCover": 1.0,
+      "photometricBestOffsetM": -0.15,
+      "planGroupMAE": 0.026201143264770507,
+      "planScoreDelta": 0.00487714504599571
+    },
+    {
+      "cellXZ": [
+        191.5,
+        534.0
+      ],
+      "planCover": 0.72,
+      "photometricBestOffsetM": 0.3,
+      "planGroupMAE": 0.02878892421722412,
+      "planScoreDelta": 0.004652790617942812
+    },
+    {
+      "cellXZ": [
+        188.5,
+        535.5
+      ],
+      "planCover": 0.72,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.01698118613825904,
+      "planScoreDelta": 0.01423299520479308
+    },
+    {
+      "cellXZ": [
+        190.0,
+        535.5
+      ],
+      "planCover": 0.96,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.02930416166782379,
+      "planScoreDelta": 0.013327604031562811
+    },
+    {
+      "cellXZ": [
+        191.5,
+        535.5
+      ],
+      "planCover": 0.92,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.022437188936316448,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        193.0,
+        535.5
+      ],
+      "planCover": 0.88,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.028078721328215164,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        194.5,
+        535.5
+      ],
+      "planCover": 0.8,
+      "photometricBestOffsetM": -0.15,
+      "planGroupMAE": 0.023935702443122864,
+      "planScoreDelta": 0.007854856336116784
+    },
+    {
+      "cellXZ": [
+        190.0,
+        537.0
+      ],
+      "planCover": 0.92,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.028949918954268745,
+      "planScoreDelta": 0.005680128122789584
+    },
+    {
+      "cellXZ": [
+        191.5,
+        537.0
+      ],
+      "planCover": 1.0,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.025087945461273194,
+      "planScoreDelta": 0.006804002523422243
+    },
+    {
+      "cellXZ": [
+        193.0,
+        537.0
+      ],
+      "planCover": 0.92,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.023045995961064877,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        194.5,
+        537.0
+      ],
+      "planCover": 0.8,
+      "photometricBestOffsetM": 0.3,
+      "planGroupMAE": 0.033866789937019345,
+      "planScoreDelta": 0.008158012981848276
+    },
+    {
+      "cellXZ": [
+        190.0,
+        538.5
+      ],
+      "planCover": 0.68,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.017699678154552683,
+      "planScoreDelta": 0.011168865706831378
+    },
+    {
+      "cellXZ": [
+        191.5,
+        538.5
+      ],
+      "planCover": 1.0,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.025854780673980712,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        193.0,
+        538.5
+      ],
+      "planCover": 0.96,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.017881325135628384,
+      "planScoreDelta": 0.0032320084671179465
+    },
+    {
+      "cellXZ": [
+        194.5,
+        538.5
+      ],
+      "planCover": 0.48,
+      "photometricBestOffsetM": 0.45,
+      "planGroupMAE": 0.021911804874738056,
+      "planScoreDelta": 0.016431705721219388
+    },
+    {
+      "cellXZ": [
+        190.0,
+        540.0
+      ],
+      "planCover": 0.6,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.027089309692382813,
+      "planScoreDelta": 0.016770934373454047
+    },
+    {
+      "cellXZ": [
+        191.5,
+        540.0
+      ],
+      "planCover": 0.88,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.027306356213309547,
+      "planScoreDelta": 0.0046839738585732205
+    },
+    {
+      "cellXZ": [
+        193.0,
+        540.0
+      ],
+      "planCover": 0.92,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.036229016988173775,
+      "planScoreDelta": 0.018254154229855185
+    },
+    {
+      "cellXZ": [
+        194.5,
+        540.0
+      ],
+      "planCover": 0.84,
+      "photometricBestOffsetM": 0.3,
+      "planGroupMAE": 0.02554041998726981,
+      "planScoreDelta": 0.00488825018746512
+    },
+    {
+      "cellXZ": [
+        191.5,
+        541.5
+      ],
+      "planCover": 0.68,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.027157308424220365,
+      "planScoreDelta": 0.015798226969716257
+    },
+    {
+      "cellXZ": [
+        193.0,
+        541.5
+      ],
+      "planCover": 0.96,
+      "photometricBestOffsetM": 0.3,
+      "planGroupMAE": 0.027098896602789562,
+      "planScoreDelta": 0.0025939875103425346
+    },
+    {
+      "cellXZ": [
+        194.5,
+        541.5
+      ],
+      "planCover": 1.0,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.028357071876525877,
+      "planScoreDelta": 0.005276241302490232
+    },
+    {
+      "cellXZ": [
+        193.0,
+        543.0
+      ],
+      "planCover": 0.76,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.024991449556852643,
+      "planScoreDelta": 0.014669647903490183
+    },
+    {
+      "cellXZ": [
+        194.5,
+        543.0
+      ],
+      "planCover": 0.88,
+      "photometricBestOffsetM": 0.15,
+      "planGroupMAE": 0.028386590155688198,
+      "planScoreDelta": 0.010229354245106695
+    },
+    {
+      "cellXZ": [
+        196.0,
+        543.0
+      ],
+      "planCover": 0.88,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.03703392635692249,
+      "planScoreDelta": 0.005155447639118543
+    },
+    {
+      "cellXZ": [
+        193.0,
+        544.5
+      ],
+      "planCover": 0.6,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.024158382415771486,
+      "planScoreDelta": 0.00276288049519062
+    },
+    {
+      "cellXZ": [
+        194.5,
+        544.5
+      ],
+      "planCover": 0.8,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.027794966101646425,
+      "planScoreDelta": 0.004141887893884082
+    },
+    {
+      "cellXZ": [
+        196.0,
+        544.5
+      ],
+      "planCover": 0.88,
+      "photometricBestOffsetM": 0.3,
+      "planGroupMAE": 0.033680902286009354,
+      "planScoreDelta": 0.0027378105327545907
+    },
+    {
+      "cellXZ": [
+        197.5,
+        544.5
+      ],
+      "planCover": 0.72,
+      "photometricBestOffsetM": 0.45,
+      "planGroupMAE": 0.02095005578464932,
+      "planScoreDelta": 0.0027618466244803477
+    },
+    {
+      "cellXZ": [
+        193.0,
+        546.0
+      ],
+      "planCover": 0.8,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.02589423656463623,
+      "planScoreDelta": 0.004857543518429708
+    },
+    {
+      "cellXZ": [
+        194.5,
+        546.0
+      ],
+      "planCover": 0.72,
+      "photometricBestOffsetM": 0.3,
+      "planGroupMAE": 0.015327711900075277,
+      "planScoreDelta": 0.0036427747961403738
+    },
+    {
+      "cellXZ": [
+        196.0,
+        546.0
+      ],
+      "planCover": 0.92,
+      "photometricBestOffsetM": 0.3,
+      "planGroupMAE": 0.022546288759812065,
+      "planScoreDelta": 0.00348181584209635
+    },
+    {
+      "cellXZ": [
+        197.5,
+        546.0
+      ],
+      "planCover": 0.96,
+      "photometricBestOffsetM": 0.15,
+      "planGroupMAE": 0.028597384691238403,
+      "planScoreDelta": 0.006501547992229462
+    },
+    {
+      "cellXZ": [
+        194.5,
+        547.5
+      ],
+      "planCover": 0.28,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.01836185795920236,
+      "planScoreDelta": 0.013556432484008459
+    },
+    {
+      "cellXZ": [
+        196.0,
+        547.5
+      ],
+      "planCover": 0.8,
+      "photometricBestOffsetM": -0.15,
+      "planGroupMAE": 0.024937762320041655,
+      "planScoreDelta": 0.011951264082250133
+    },
+    {
+      "cellXZ": [
+        197.5,
+        547.5
+      ],
+      "planCover": 0.72,
+      "photometricBestOffsetM": -0.15,
+      "planGroupMAE": 0.02924191951751709,
+      "planScoreDelta": 0.004229318068244239
+    },
+    {
+      "cellXZ": [
+        199.0,
+        547.5
+      ],
+      "planCover": 0.88,
+      "photometricBestOffsetM": -0.15,
+      "planGroupMAE": 0.025426433844999832,
+      "planScoreDelta": 0.007470809349617944
+    },
+    {
+      "cellXZ": [
+        196.0,
+        549.0
+      ],
+      "planCover": 0.6,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.017143158117930095,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        197.5,
+        549.0
+      ],
+      "planCover": 0.96,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.014851373930772146,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        199.0,
+        549.0
+      ],
+      "planCover": 1.0,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.026053340435028077,
+      "planScoreDelta": 0.006094474792480469
+    },
+    {
+      "cellXZ": [
+        200.5,
+        549.0
+      ],
+      "planCover": 0.88,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.028802635994824497,
+      "planScoreDelta": 0.009862369914127117
+    },
+    {
+      "cellXZ": [
+        194.5,
+        550.5
+      ],
+      "planCover": 0.4,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.025480973720550536,
+      "planScoreDelta": 0.019169413799398086
+    },
+    {
+      "cellXZ": [
+        196.0,
+        550.5
+      ],
+      "planCover": 0.92,
+      "photometricBestOffsetM": 0.15,
+      "planGroupMAE": 0.022786075654237167,
+      "planScoreDelta": 0.0004158227340034827
+    },
+    {
+      "cellXZ": [
+        197.5,
+        550.5
+      ],
+      "planCover": 0.92,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.024123894131701927,
+      "planScoreDelta": 0.011078982699435688
+    },
+    {
+      "cellXZ": [
+        199.0,
+        550.5
+      ],
+      "planCover": 0.96,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.01734090472261111,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        200.5,
+        550.5
+      ],
+      "planCover": 0.92,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.01840293148289556,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        193.0,
+        552.0
+      ],
+      "planCover": 0.48,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.02246977388858795,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        194.5,
+        552.0
+      ],
+      "planCover": 0.96,
+      "photometricBestOffsetM": 0.15,
+      "planGroupMAE": 0.018616508692502975,
+      "planScoreDelta": 0.0003226471872433412
+    },
+    {
+      "cellXZ": [
+        196.0,
+        552.0
+      ],
+      "planCover": 0.56,
+      "photometricBestOffsetM": 0.15,
+      "planGroupMAE": 0.02679135969706944,
+      "planScoreDelta": 0.002312067558651869
+    },
+    {
+      "cellXZ": [
+        199.0,
+        552.0
+      ],
+      "planCover": 0.72,
+      "photometricBestOffsetM": -0.15,
+      "planGroupMAE": 0.017032126585642498,
+      "planScoreDelta": 0.0030487494336234183
+    },
+    {
+      "cellXZ": [
+        200.5,
+        552.0
+      ],
+      "planCover": 0.56,
+      "photometricBestOffsetM": 0.45,
+      "planGroupMAE": 0.027430206537246704,
+      "planScoreDelta": 0.014874591128031411
+    },
+    {
+      "cellXZ": [
+        202.0,
+        552.0
+      ],
+      "planCover": 0.4,
+      "photometricBestOffsetM": 0.15,
+      "planGroupMAE": 0.02866237163543701,
+      "planScoreDelta": 0.001062746360085215
+    },
+    {
+      "cellXZ": [
+        194.5,
+        553.5
+      ],
+      "planCover": 0.8,
+      "photometricBestOffsetM": -0.15,
+      "planGroupMAE": 0.018419967591762544,
+      "planScoreDelta": 0.007410212380471438
+    },
+    {
+      "cellXZ": [
+        196.0,
+        553.5
+      ],
+      "planCover": 0.56,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.031667583755084446,
+      "planScoreDelta": 0.013981623228184581
+    },
+    {
+      "cellXZ": [
+        197.5,
+        553.5
+      ],
+      "planCover": 0.76,
+      "photometricBestOffsetM": 0.15,
+      "planGroupMAE": 0.04104421640697278,
+      "planScoreDelta": 0.006931686151655098
+    },
+    {
+      "cellXZ": [
+        200.5,
+        553.5
+      ],
+      "planCover": 0.28,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.03025861084461212,
+      "planScoreDelta": 0.012811213458908927
+    },
+    {
+      "cellXZ": [
+        193.0,
+        555.0
+      ],
+      "planCover": 0.72,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.010733026597234938,
+      "planScoreDelta": 0.0060837542110019245
+    },
+    {
+      "cellXZ": [
+        194.5,
+        555.0
+      ],
+      "planCover": 1.0,
+      "photometricBestOffsetM": -0.15,
+      "planGroupMAE": 0.023607211112976076,
+      "planScoreDelta": 0.002785694599151612
+    },
+    {
+      "cellXZ": [
+        196.0,
+        555.0
+      ],
+      "planCover": 1.0,
+      "photometricBestOffsetM": -0.3,
+      "planGroupMAE": 0.02927622079849243,
+      "planScoreDelta": 0.0028407287597656226
+    },
+    {
+      "cellXZ": [
+        197.5,
+        555.0
+      ],
+      "planCover": 0.96,
+      "photometricBestOffsetM": 0.45,
+      "planGroupMAE": 0.034302440782388054,
+      "planScoreDelta": 0.00943108677466711
+    },
+    {
+      "cellXZ": [
+        200.5,
+        555.0
+      ],
+      "planCover": 0.32,
+      "photometricBestOffsetM": 0.3,
+      "planGroupMAE": 0.020404111593961716,
+      "planScoreDelta": 0.012684170198982402
+    },
+    {
+      "cellXZ": [
+        202.0,
+        555.0
+      ],
+      "planCover": 0.4,
+      "photometricBestOffsetM": 0.15,
+      "planGroupMAE": 0.02920527458190918,
+      "planScoreDelta": 0.0056550154772671835
+    },
+    {
+      "cellXZ": [
+        193.0,
+        556.5
+      ],
+      "planCover": 0.84,
+      "photometricBestOffsetM": -0.15,
+      "planGroupMAE": 0.01839824233736311,
+      "planScoreDelta": 0.0073862321444920186
+    },
+    {
+      "cellXZ": [
+        194.5,
+        556.5
+      ],
+      "planCover": 0.92,
+      "photometricBestOffsetM": -0.45,
+      "planGroupMAE": 0.03793468164361041,
+      "planScoreDelta": 0.017302832068567683
+    },
+    {
+      "cellXZ": [
+        196.0,
+        556.5
+      ],
+      "planCover": 1.0,
+      "photometricBestOffsetM": 0.0,
+      "planGroupMAE": 0.02264638900756836,
+      "planScoreDelta": 0.0
+    },
+    {
+      "cellXZ": [
+        197.5,
+        556.5
+      ],
+      "planCover": 0.96,
+      "photometricBestOffsetM": 0.45,
+      "planGroupMAE": 0.030406542122364044,
+      "planScoreDelta": 0.008078811069329582
+    },
+    {
+      "cellXZ": [
+        199.0,
+        556.5
+      ],
+      "planCover": 0.56,
+      "photometricBestOffsetM": 0.45,
+      "planGroupMAE": 0.03146812106881823,
+      "planScoreDelta": 0.01931002661500658
+    }
+  ],
+  "limits": "Physical continuation hypothesis of the source-fit plane, outside measured hull not surveyed. Independent groups constrain scene appearance, repeating paving/occlusions and camera bias may create false support. Candidate contains only connected source-visible tiles, excludes old upper corridor; no navigation or actual visual improvement claim. Source texture only supported alpha; opaque fallback needed for unsupported texels. No raw/derivative image committed."
+}

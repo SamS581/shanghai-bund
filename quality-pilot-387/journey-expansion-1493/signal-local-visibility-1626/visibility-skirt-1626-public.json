@@ -1,0 +1,137 @@
+{
+  "observedFeatureRayCount": 27,
+  "maskTrainCameras": [
+    64,
+    65,
+    66,
+    68
+  ],
+  "maskReserveCameras": [
+    69,
+    70,
+    71
+  ],
+  "candidateObstructionsNearHull": [
+    {
+      "camera": 64,
+      "pointXZ": [
+        194.12965393066406,
+        543.2315673828125
+      ],
+      "distanceToHullEdgeM": 0.7810532986473686
+    },
+    {
+      "camera": 65,
+      "pointXZ": [
+        194.4958953857422,
+        543.7987060546875
+      ],
+      "distanceToHullEdgeM": 0.2587074729868003
+    },
+    {
+      "camera": 64,
+      "pointXZ": [
+        191.1954345703125,
+        543.6246337890625
+      ],
+      "distanceToHullEdgeM": 0.060447425314182866
+    },
+    {
+      "camera": 66,
+      "pointXZ": [
+        194.3706512451172,
+        543.5844116210938
+      ],
+      "distanceToHullEdgeM": 0.4575548992839345
+    },
+    {
+      "camera": 64,
+      "pointXZ": [
+        189.03460693359375,
+        546.434326171875
+      ],
+      "distanceToHullEdgeM": 0.4168599729056925
+    },
+    {
+      "camera": 65,
+      "pointXZ": [
+        189.11044311523438,
+        546.5526123046875
+      ],
+      "distanceToHullEdgeM": 0.44440976073641
+    },
+    {
+      "camera": 66,
+      "pointXZ": [
+        189.1920166015625,
+        546.670166015625
+      ],
+      "distanceToHullEdgeM": 0.46732202060889627
+    },
+    {
+      "camera": 68,
+      "pointXZ": [
+        189.31466674804688,
+        547.0059814453125
+      ],
+      "distanceToHullEdgeM": 0.6122137220354053
+    }
+  ],
+  "corroboratedObstructionSamples": 7,
+  "addedInferredPlanAreaM2": 6.417380095212138,
+  "selectedDiagnostic": true,
+  "cuts": {
+    "1606 lower-terrace supported patches": 56,
+    "1608 inferred local lower stone cell.024": 1,
+    "actual west land underlying existing promenade": 12,
+    "extended physical Huangpu water": 18
+  },
+  "before": {
+    "maskTraining": {
+      "rays": 18,
+      "legacyTerrainBlocks": 8,
+      "benchFirstHits": 6,
+      "otherObjects": {
+        "1622 observed L bench candidate": 6,
+        "actual west land underlying existing promenade": 3,
+        "extended physical Huangpu water": 5,
+        "no-hit": 4
+      }
+    },
+    "maskReserve": {
+      "rays": 9,
+      "legacyTerrainBlocks": 3,
+      "benchFirstHits": 2,
+      "otherObjects": {
+        "1582 extended photographic pavement": 3,
+        "1622 observed L bench candidate": 2,
+        "extended physical Huangpu water": 3,
+        "no-hit": 1
+      }
+    }
+  },
+  "after": {
+    "maskTraining": {
+      "rays": 18,
+      "legacyTerrainBlocks": 0,
+      "benchFirstHits": 12,
+      "otherObjects": {
+        "1622 observed L bench candidate": 12,
+        "no-hit": 6
+      }
+    },
+    "maskReserve": {
+      "rays": 9,
+      "legacyTerrainBlocks": 0,
+      "benchFirstHits": 4,
+      "otherObjects": {
+        "1582 extended photographic pavement": 3,
+        "1622 observed L bench candidate": 4,
+        "no-hit": 2
+      }
+    }
+  },
+  "limits": "Local source-visible training bench points constrain exclusion of legacy flat old terrain, not measured ground beyond original 45.5m2 hull. Mask-reserve views withheld from cut selection only, not independent geometry fit. Added skirt inferred plane, no access/continuous route claim. Any remaining legitimate railing or unmeasured obstruction preserved.",
+  "actualRender": true,
+  "seconds": 120.35439920425415
+}
