@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "sourceIndex": 3,
+      "heightM": 0.7261486210418411,
+      "widthM": 0.36657032613562923,
+      "bottomRelativeToShaftTopM": -0.33294624958267005,
+      "topRelativeToShaftTopM": 0.39320237145917103,
+      "horizontalCenterResidualPx": 1.8713356682255835,
+      "sourcePoseQualified": true
+    },
+    {
+      "sourceIndex": 4,
+      "heightM": 0.7145975795151016,
+      "widthM": 0.3755540811181467,
+      "bottomRelativeToShaftTopM": -0.33536375466138146,
+      "topRelativeToShaftTopM": 0.37923382485372015,
+      "horizontalCenterResidualPx": 2.9592480820290348,
+      "sourcePoseQualified": true
+    },
+    {
+      "sourceIndex": 5,
+      "heightM": 0.7284663765892889,
+      "widthM": 0.4191222987184466,
+      "bottomRelativeToShaftTopM": -0.35906930344621046,
+      "topRelativeToShaftTopM": 0.36939707314307846,
+      "horizontalCenterResidualPx": 7.684732911758147,
+      "sourcePoseQualified": true
+    }
+  ],
+  "candidateHeightM": 0.7261486210418411,
+  "candidateWidthM": 0.3755540811181467,
+  "medianBottomRelativeToShaftTopM": -0.33536375466138146,
+  "medianTopRelativeToShaftTopM": 0.37923382485372015,
+  "limits": "Height/width inferred from observed training silhouette at approximately recalibrated physical camera. Lamp center used in 1140 pose controls, so absolute dimensions not independently surveyed. Source camera/geometry already calibrated; independent heldout photo appearance and translated views required."
+}

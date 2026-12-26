@@ -1,0 +1,31 @@
+{
+  "rows": [
+    {
+      "case": "source-holdout",
+      "limits": "Outside-route source appearance only, geometry registered by source controls; other street scenery absent.",
+      "regions": {
+        "east": {
+          "pixels": 11024,
+          "priorMAE": 0.09072066843509674,
+          "candidateMAE": 0.12363968789577484,
+          "relativeImprovementPct": -36.28612975248191
+        },
+        "west": {
+          "pixels": 15416,
+          "priorMAE": 0.20828907191753387,
+          "candidateMAE": 0.12671369314193726,
+          "relativeImprovementPct": 39.16450249866881
+        }
+      }
+    },
+    {
+      "case": "walk-day",
+      "limits": "Unmatched walking-eye actual render."
+    },
+    {
+      "case": "walk-translated-day",
+      "limits": "Unmatched walking-eye actual render."
+    }
+  ],
+  "limits": "All images actual rendered comparison. Source color mask restricted to visible towers. No full street scene or final photoreal claim."
+}
