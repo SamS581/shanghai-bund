@@ -1,0 +1,114 @@
+{
+  "status": "source-informed visual model, not registered to a certified plan, not an actual elevator control model",
+  "axes": "local metres x screen-east / y up / z toward landing; Blender [x,-z,y]",
+  "clearWidthM": 1.9,
+  "clearDepthM": 2.16,
+  "clearHeightM": 2.48,
+  "doorClearWidthM": 1.1,
+  "doorClearHeightM": 2.2,
+  "frontPlaneZ": -0.1,
+  "rearPlaneZ": -2.2600000000000002,
+  "floorY": 0,
+  "sourceCapacityPlate": {
+    "kg": 1600,
+    "persons": 21
+  },
+  "dimensionsStatus": "Estimated from photographic proportions/capacity; exact dimensions unpublished, not certified.",
+  "groupFaces": {
+    "cabin-floor": 12,
+    "ceiling-shell": 12,
+    "outer-wall-backing": 36,
+    "interior-panel": 36,
+    "handrail": 84,
+    "cool-lower-strip": 12,
+    "front-wall": 36,
+    "jamb": 36,
+    "inner-jamb": 24,
+    "threshold": 12,
+    "threshold-grooves": 48,
+    "landing-door-L": 12,
+    "landing-door-R": 12,
+    "cabin-door-L": 12,
+    "cabin-door-R": 12,
+    "ceiling-display": 24,
+    "ceiling-display-face": 4,
+    "spotlight-rim": 1280,
+    "warm-spotlight": 1280,
+    "monitor-frame": 24,
+    "monitor-face": 4,
+    "capacity-label": 2,
+    "illustrative-bell-symbol": 128
+  },
+  "triangles": 3142,
+  "vertices": 2294,
+  "minTriangleAreaM2": 2.9999999999999992e-06,
+  "portalInterfaces": {
+    "B2": {
+      "file": "../shanghai-118f-fixture-materials-candidate/b2-local-module.npz",
+      "removeGroups": [
+        "bounded-cabin",
+        "cabin-ceiling-display"
+      ],
+      "retainSideDoors": true,
+      "centerDoorAlreadyOpen": true
+    },
+    "119F": {
+      "file": "../shanghai-118f-fixture-materials-candidate/119f-local-module.npz",
+      "removeCenterDoorFaces": "group=doors and abs(all vertex x)<.57",
+      "retainSideDoors": true,
+      "status": "Historical 119F supplier hall, local unregistered. Do not label as actual 118F."
+    }
+  },
+  "lightPositionsLocalM": [
+    [
+      -0.79,
+      2.43,
+      -1.9900000000000002
+    ],
+    [
+      -0.79,
+      2.43,
+      -1.5850000000000002
+    ],
+    [
+      -0.79,
+      2.43,
+      -1.1800000000000002
+    ],
+    [
+      -0.79,
+      2.43,
+      -0.7750000000000001
+    ],
+    [
+      -0.79,
+      2.43,
+      -0.37
+    ],
+    [
+      0.79,
+      2.43,
+      -1.9900000000000002
+    ],
+    [
+      0.79,
+      2.43,
+      -1.5850000000000002
+    ],
+    [
+      0.79,
+      2.43,
+      -1.1800000000000002
+    ],
+    [
+      0.79,
+      2.43,
+      -0.7750000000000001
+    ],
+    [
+      0.79,
+      2.43,
+      -0.37
+    ]
+  ]
+}

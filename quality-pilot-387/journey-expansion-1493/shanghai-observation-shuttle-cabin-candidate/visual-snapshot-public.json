@@ -1,0 +1,133 @@
+{
+  "snapshots": [
+    "b2-closed-combined.npz",
+    "b2-open-combined.npz",
+    "119f-closed-combined.npz",
+    "119f-open-combined.npz"
+  ],
+  "materialMapping": "Cabin IDs unchanged; combined hall IDs are prior hall IDs +100. Load previous material set from ../shanghai-118f-fixture-materials-candidate/materials-public.json and prefix IDs. Cabin PBR map paths from this directory; hall maps from prior. Coordinates local x east,y up,z south; Blender x,-z,y.",
+  "views": [
+    {
+      "name": "B2-hall-portal",
+      "camera": [
+        0,
+        1.65,
+        4.65
+      ],
+      "target": [
+        0,
+        1.36,
+        -0.82
+      ],
+      "hfovDeg": 79,
+      "snapshot": "b2-open-combined.npz",
+      "forwardWorld": [
+        0.0,
+        -0.0529421022341246,
+        -0.9985975835195233
+      ]
+    },
+    {
+      "name": "B2-threshold-close",
+      "camera": [
+        0.01,
+        1.65,
+        0.75
+      ],
+      "target": [
+        0,
+        1.32,
+        -1.8
+      ],
+      "hfovDeg": 80,
+      "snapshot": "b2-open-combined.npz",
+      "forwardWorld": [
+        -0.003889107957466917,
+        -0.1283405625964082,
+        -0.9917225291540638
+      ]
+    },
+    {
+      "name": "cabin-ceiling-monitor-upward",
+      "camera": [
+        -0.48,
+        1.57,
+        -1.95
+      ],
+      "target": [
+        0.62,
+        2.36,
+        -0.55
+      ],
+      "hfovDeg": 88,
+      "snapshot": "b2-closed-combined.npz",
+      "forwardWorld": [
+        0.5647266701807072,
+        0.40557642676614414,
+        0.7187430347754454
+      ]
+    },
+    {
+      "name": "cabin-closed-looking-front",
+      "camera": [
+        0,
+        1.65,
+        -1.76
+      ],
+      "target": [
+        0,
+        1.33,
+        -0.16
+      ],
+      "hfovDeg": 88,
+      "snapshot": "b2-closed-combined.npz",
+      "forwardWorld": [
+        0.0,
+        -0.1961161351381839,
+        0.9805806756909201
+      ]
+    },
+    {
+      "name": "cabin-closed-looking-rear",
+      "camera": [
+        0,
+        1.65,
+        -0.28
+      ],
+      "target": [
+        0,
+        1.4,
+        -2.2
+      ],
+      "hfovDeg": 85,
+      "snapshot": "b2-closed-combined.npz",
+      "forwardWorld": [
+        0.0,
+        -0.12911838362545597,
+        -0.9916291862435018
+      ]
+    },
+    {
+      "name": "119F-exit-example",
+      "camera": [
+        0,
+        1.65,
+        -1.35
+      ],
+      "target": [
+        0,
+        1.43,
+        2.1
+      ],
+      "hfovDeg": 76,
+      "snapshot": "119f-open-combined.npz",
+      "forwardWorld": [
+        0.0,
+        -0.06363885755822565,
+        0.9979729935267206
+      ]
+    }
+  ],
+  "illumination": "Use ray-traced reflections, actual blue emissive ceiling content and small warm ceiling spots. Source imagery indicates warm pinspots plus cool moving ceiling lights. Candidate 10 tiny downward fixtures 3000K, starting 4\u20137 W each in Blender; display screen 1.65 emission as candidate, not measured luminance. B2 hall cool bright lights and turquoise panels, upstairs example more subdued neutral.",
+  "critical": "B2 and historical 119F hall comparison only. Do not place at any global 118F doorway without registration. All scene geometry static other than visual door-group translations."
+}

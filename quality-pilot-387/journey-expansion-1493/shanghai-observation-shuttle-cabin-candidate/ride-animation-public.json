@@ -1,0 +1,51 @@
+{
+  "variants": {
+    "118F-unregistered-exit": {
+      "publishedDurationContextSec": 55,
+      "totalClipSec": 63.4,
+      "monitorFrameSet": "monitor-118f-visual",
+      "sampleRateHz": 30,
+      "clipKeyTimesSec": [
+        0.0,
+        5.4,
+        5.8,
+        7.4,
+        34.9,
+        62.4,
+        64.1,
+        69.3
+      ],
+      "contextLegend": {
+        "0": "B2 source-informed example",
+        "1": "119F historical observation-hall example"
+      },
+      "doorGeometryMotion": "left groups x -= 0.55*doorOpenFraction; right groups x += .55*doorOpenFraction. Door panels translate in visual local coordinates, no operational control system.",
+      "cabinStaysAtSameLocalOrigin": true,
+      "displayStatus": "Original abstract film and illustrative progress only; no actual machine readings, OEM control interface, accuracy or operating state."
+    },
+    "119F-historical-hall-example": {
+      "publishedDurationContextSec": 54,
+      "totalClipSec": 68.3,
+      "monitorFrameSet": "monitor-119f-visual",
+      "sampleRateHz": 30,
+      "clipKeyTimesSec": [
+        0.0,
+        5.4,
+        5.8,
+        7.4,
+        34.4,
+        61.4,
+        63.1,
+        68.3
+      ],
+      "contextLegend": {
+        "0": "B2 source-informed example",
+        "1": "119F historical observation-hall example"
+      },
+      "doorGeometryMotion": "left groups x -= 0.55*doorOpenFraction; right groups x += .55*doorOpenFraction. Door panels translate in visual local coordinates, no operational control system.",
+      "cabinStaysAtSameLocalOrigin": true,
+      "displayStatus": "Original abstract film and illustrative progress only; no actual machine readings, OEM control interface, accuracy or operating state."
+    }
+  },
+  "limits": "Animations are view-only. 118F public destination verified but no exact exit module; 119F visual exemplar uses labeled historical hall source not claimed typical current route. Published durations approximate. No machinery or live controls."
+}

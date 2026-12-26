@@ -1,0 +1,43 @@
+{
+  "combinedLocalHallChecks": {
+    "b2": {
+      "oldRemovedTriangles": 72,
+      "openApertureRayChecks": 121,
+      "openAllPass": true,
+      "closedDoorRayChecks": 121,
+      "closedAllPass": true,
+      "pathSupportSamples": 555,
+      "pathFloorAllWithin4mm": true
+    },
+    "119f": {
+      "oldRemovedTriangles": 24,
+      "openApertureRayChecks": 121,
+      "openAllPass": true,
+      "closedDoorRayChecks": 121,
+      "closedAllPass": true,
+      "pathSupportSamples": 555,
+      "pathFloorAllWithin4mm": true
+    }
+  },
+  "animationChecks": {
+    "118F-unregistered-exit-animation": {
+      "frames": 1903,
+      "doorZoneCapsuleChecks": 32,
+      "allDoorMotionClear": true,
+      "minSideClearanceMWhileCrossing": 0.2648262485461652,
+      "contextSwitchWhileDoorsClosed": true,
+      "contextSwitchCount": 0,
+      "finiteCameraAndForward": true
+    },
+    "119F-historical-hall-example-animation": {
+      "frames": 2050,
+      "doorZoneCapsuleChecks": 62,
+      "allDoorMotionClear": true,
+      "minSideClearanceMWhileCrossing": 0.2648262485461652,
+      "contextSwitchWhileDoorsClosed": true,
+      "contextSwitchCount": 1,
+      "finiteCameraAndForward": true
+    }
+  },
+  "limits": "Analytical visual geometry validation, not real elevator certification, operational logic or as-built access."
+}

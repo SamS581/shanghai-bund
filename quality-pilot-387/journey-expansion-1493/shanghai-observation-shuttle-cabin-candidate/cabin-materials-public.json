@@ -1,0 +1,176 @@
+{
+  "colorSpace": "Albedo and screens sRGB; roughness/normal noncolor, normals OpenGL +Y. All maps original and deterministic. No vendor image, photo or video pixels.",
+  "0": {
+    "name": "candidate charcoal stone floor, actual exact stone unknown",
+    "albedo": "cabin-floor-albedo.png",
+    "rough": "cabin-floor-rough.png",
+    "normal": "cabin-floor-normal.png",
+    "metallic": 0
+  },
+  "1": {
+    "name": "black polished ceiling backing",
+    "baseColorLinear": [
+      0.035,
+      0.035,
+      0.041
+    ],
+    "roughness": 0.17,
+    "metallic": 0.66
+  },
+  "2": {
+    "name": "graphite trim and shadow seams",
+    "baseColorLinear": [
+      0.025,
+      0.029,
+      0.033
+    ],
+    "roughness": 0.22,
+    "metallic": 0.65
+  },
+  "3": {
+    "name": "original nickel accent (supplier confirms family, relief approximated)",
+    "albedo": "carved-nickel-albedo.png",
+    "rough": "carved-nickel-rough.png",
+    "normal": "carved-nickel-normal.png",
+    "metallic": 0.88
+  },
+  "4": {
+    "name": "dark reflective upper panel/closed cabin doors; use actual reflection rays not baked reflections",
+    "baseColorLinear": [
+      0.043,
+      0.052,
+      0.066
+    ],
+    "roughness": 0.1,
+    "metallic": 0.72,
+    "coatWeight": 0.32,
+    "coatRoughness": 0.1
+  },
+  "5": {
+    "name": "satin dark band / handrail; exact rail form inferred",
+    "baseColorLinear": [
+      0.14,
+      0.16,
+      0.18
+    ],
+    "roughness": 0.26,
+    "metallic": 0.78
+  },
+  "6": {
+    "name": "satin steel jamb and landing doors",
+    "albedo": "brushed-trim-albedo.png",
+    "normal": "brushed-trim-normal.png",
+    "roughness": 0.25,
+    "metallic": 0.87
+  },
+  "7": {
+    "name": "black gloss display bezel",
+    "baseColorLinear": [
+      0.015,
+      0.019,
+      0.025
+    ],
+    "roughness": 0.15,
+    "metallic": 0.28
+  },
+  "8": {
+    "name": "original abstract moving ceiling visual (not actual installation content)",
+    "frames": [
+      "ceiling-visual-00.png",
+      "ceiling-visual-01.png",
+      "ceiling-visual-02.png",
+      "ceiling-visual-03.png",
+      "ceiling-visual-04.png",
+      "ceiling-visual-05.png",
+      "ceiling-visual-06.png",
+      "ceiling-visual-07.png",
+      "ceiling-visual-08.png",
+      "ceiling-visual-09.png",
+      "ceiling-visual-10.png",
+      "ceiling-visual-11.png",
+      "ceiling-visual-12.png",
+      "ceiling-visual-13.png",
+      "ceiling-visual-14.png",
+      "ceiling-visual-15.png"
+    ],
+    "emissionStrength": 1.65,
+    "roughness": 0.15
+  },
+  "9": {
+    "name": "small warm spotlight lens",
+    "baseColorLinear": [
+      0.95,
+      0.6,
+      0.27
+    ],
+    "emissionStrength": 4.0,
+    "roughness": 0.18
+  },
+  "10": {
+    "name": "original visual ride monitor (not actual machine UI)",
+    "frames": [
+      "monitor-118f-visual-00.png",
+      "monitor-118f-visual-01.png",
+      "monitor-118f-visual-02.png",
+      "monitor-118f-visual-03.png",
+      "monitor-118f-visual-04.png",
+      "monitor-118f-visual-05.png",
+      "monitor-118f-visual-06.png",
+      "monitor-118f-visual-07.png",
+      "monitor-118f-visual-08.png",
+      "monitor-118f-visual-09.png",
+      "monitor-118f-visual-10.png",
+      "monitor-118f-visual-11.png",
+      "monitor-118f-visual-12.png",
+      "monitor-118f-visual-13.png",
+      "monitor-118f-visual-14.png",
+      "monitor-118f-visual-15.png"
+    ],
+    "frames119f": [
+      "monitor-119f-visual-00.png",
+      "monitor-119f-visual-01.png",
+      "monitor-119f-visual-02.png",
+      "monitor-119f-visual-03.png",
+      "monitor-119f-visual-04.png",
+      "monitor-119f-visual-05.png",
+      "monitor-119f-visual-06.png",
+      "monitor-119f-visual-07.png",
+      "monitor-119f-visual-08.png",
+      "monitor-119f-visual-09.png",
+      "monitor-119f-visual-10.png",
+      "monitor-119f-visual-11.png",
+      "monitor-119f-visual-12.png",
+      "monitor-119f-visual-13.png",
+      "monitor-119f-visual-14.png",
+      "monitor-119f-visual-15.png"
+    ],
+    "emissionStrength": 1.1,
+    "roughness": 0.18
+  },
+  "11": {
+    "name": "factual capacity text, original typography",
+    "albedo": "capacity-factual.png",
+    "roughness": 0.34,
+    "emissionStrength": 0.12
+  },
+  "12": {
+    "name": "optional subtle amber circular fixture; not interactive controls",
+    "baseColorLinear": [
+      0.78,
+      0.46,
+      0.09
+    ],
+    "roughness": 0.3,
+    "emissionStrength": 0.2
+  },
+  "13": {
+    "name": "cool low luminous edge from B2 observation, exact implementation inferred",
+    "baseColorLinear": [
+      0.2,
+      0.62,
+      0.9
+    ],
+    "emissionStrength": 2.5,
+    "roughness": 0.3
+  }
+}
