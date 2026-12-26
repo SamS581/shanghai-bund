@@ -1,0 +1,584 @@
+{
+  "checkpoint": 711,
+  "relativeStoneVariation": {
+    "qualifiedTiles": 10,
+    "qualifiedSupportM2": 498.4750000000001,
+    "sourceStrongVariationM2": 410.93500000000006,
+    "limits": "Direct native source per-camera relative band-pass luminance, persistent cross-camera texture support, separate source geometry reserves. Approximate illumination separation; no direct color/albedo, no appearance-reserve render or final candidate selection.",
+    "tiles": [
+      {
+        "tile": "tile-00",
+        "boundsXZ": [
+          -0.8,
+          -201.75,
+          13.25,
+          -163.6
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 8,
+        "geometryReservedCameras": 4,
+        "persistentSupportM2": 2.3575000000000004,
+        "strongVariationM2": 2.0650000000000004,
+        "meanReservedImprovementPct": null,
+        "reservedWins": 0,
+        "validReservedComparisons": 0,
+        "qualifiedRelativeVariation": false
+      },
+      {
+        "tile": "tile-01",
+        "boundsXZ": [
+          0.25,
+          -163.60000000000002,
+          12.850000000000001,
+          -125.45000000000002
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 11,
+        "geometryReservedCameras": 5,
+        "persistentSupportM2": 22.795,
+        "strongVariationM2": 20.415000000000003,
+        "meanReservedImprovementPct": 44.263310900966395,
+        "reservedWins": 5,
+        "validReservedComparisons": 5,
+        "qualifiedRelativeVariation": true
+      },
+      {
+        "tile": "tile-02",
+        "boundsXZ": [
+          -4.75,
+          -125.47500000000001,
+          11.8,
+          -87.32500000000002
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 9,
+        "geometryReservedCameras": 4,
+        "persistentSupportM2": 0.1375,
+        "strongVariationM2": 0.1,
+        "meanReservedImprovementPct": null,
+        "reservedWins": 0,
+        "validReservedComparisons": 0,
+        "qualifiedRelativeVariation": false
+      },
+      {
+        "tile": "tile-03",
+        "qualifiedRelativeVariation": false,
+        "reason": "stripe geometry insufficient"
+      },
+      {
+        "tile": "tile-04",
+        "boundsXZ": [
+          -1.75,
+          -49.2,
+          13.8,
+          -11.100000000000001
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 10,
+        "geometryReservedCameras": 5,
+        "persistentSupportM2": 45.64500000000001,
+        "strongVariationM2": 41.575,
+        "meanReservedImprovementPct": 59.29038765871957,
+        "reservedWins": 4,
+        "validReservedComparisons": 4,
+        "qualifiedRelativeVariation": true
+      },
+      {
+        "tile": "tile-05",
+        "boundsXZ": [
+          2.85,
+          -11.075000000000001,
+          18.150000000000002,
+          27.074999999999996
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 10,
+        "geometryReservedCameras": 5,
+        "persistentSupportM2": 28.705000000000002,
+        "strongVariationM2": 24.332500000000003,
+        "meanReservedImprovementPct": 79.8358640976775,
+        "reservedWins": 5,
+        "validReservedComparisons": 5,
+        "qualifiedRelativeVariation": true
+      },
+      {
+        "tile": "tile-06",
+        "boundsXZ": [
+          7.5,
+          27.075000000000003,
+          21.75,
+          65.17500000000001
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 9,
+        "geometryReservedCameras": 5,
+        "persistentSupportM2": 82.98750000000001,
+        "strongVariationM2": 72.72250000000001,
+        "meanReservedImprovementPct": 59.32625706248375,
+        "reservedWins": 4,
+        "validReservedComparisons": 5,
+        "qualifiedRelativeVariation": true
+      },
+      {
+        "tile": "tile-07",
+        "boundsXZ": [
+          11.100000000000001,
+          65.2,
+          27.0,
+          103.35
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 11,
+        "geometryReservedCameras": 5,
+        "persistentSupportM2": 86.23000000000002,
+        "strongVariationM2": 74.78750000000001,
+        "meanReservedImprovementPct": 66.9567160226283,
+        "reservedWins": 5,
+        "validReservedComparisons": 5,
+        "qualifiedRelativeVariation": true
+      },
+      {
+        "tile": "tile-08",
+        "boundsXZ": [
+          16.35,
+          103.35000000000001,
+          35.5,
+          141.45000000000002
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 13,
+        "geometryReservedCameras": 6,
+        "persistentSupportM2": 58.112500000000004,
+        "strongVariationM2": 45.220000000000006,
+        "meanReservedImprovementPct": 52.25086604753233,
+        "reservedWins": 6,
+        "validReservedComparisons": 6,
+        "qualifiedRelativeVariation": true
+      },
+      {
+        "tile": "tile-09",
+        "boundsXZ": [
+          24.85,
+          141.475,
+          45.900000000000006,
+          179.625
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 12,
+        "geometryReservedCameras": 6,
+        "persistentSupportM2": 61.015,
+        "strongVariationM2": 48.9375,
+        "meanReservedImprovementPct": 46.8796254388352,
+        "reservedWins": 5,
+        "validReservedComparisons": 6,
+        "qualifiedRelativeVariation": true
+      },
+      {
+        "tile": "tile-10",
+        "boundsXZ": [
+          35.25,
+          179.625,
+          60.650000000000006,
+          217.725
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 11,
+        "geometryReservedCameras": 6,
+        "persistentSupportM2": 57.760000000000005,
+        "strongVariationM2": 42.455000000000005,
+        "meanReservedImprovementPct": 57.01186998429965,
+        "reservedWins": 5,
+        "validReservedComparisons": 5,
+        "qualifiedRelativeVariation": true
+      },
+      {
+        "tile": "tile-11",
+        "boundsXZ": [
+          50.0,
+          217.75,
+          73.1,
+          255.9
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 10,
+        "geometryReservedCameras": 5,
+        "persistentSupportM2": 36.782500000000006,
+        "strongVariationM2": 27.010000000000005,
+        "meanReservedImprovementPct": 51.99258678747423,
+        "reservedWins": 4,
+        "validReservedComparisons": 4,
+        "qualifiedRelativeVariation": true
+      },
+      {
+        "tile": "tile-12",
+        "boundsXZ": [
+          62.45,
+          255.9,
+          87.45,
+          294.05
+        ],
+        "texelM": 0.05,
+        "trainingCameras": 9,
+        "geometryReservedCameras": 4,
+        "persistentSupportM2": 18.442500000000003,
+        "strongVariationM2": 13.480000000000002,
+        "meanReservedImprovementPct": 58.101716687774875,
+        "reservedWins": 4,
+        "validReservedComparisons": 4,
+        "qualifiedRelativeVariation": true
+      }
+    ]
+  },
+  "anchoredPhase": {
+    "newQualifiedPhaseImprovements": 0,
+    "newlyQualifiedPreviouslyUncertainPhase": 0,
+    "snappedBands": 10,
+    "limits": "Train broad stripe edges as weak absolute short-axis phase controls; independent native source camera joint-line validation; source band boundary snaps bounded to 15 cm and only with qualified phase. Actual appearance comparison still required."
+  },
+  "actualLocalMatchedMaterial": {
+    "rows": [
+      {
+        "case": "held-00",
+        "actual": true,
+        "regions": {
+          "whole": {
+            "pixels": 441156,
+            "sourceRelativeHighpassRMS": 0.058024043601229,
+            "variants": {
+              "base": {
+                "MAE": 0.06305962800979614,
+                "relativeHighpassRMS": 0.01814353536133463,
+                "grainRMSAbsDeviation": 0.03988050823989437,
+                "regionRGBMean": [
+                  0.48025792837142944,
+                  0.4905638098716736,
+                  0.5028802156448364
+                ]
+              },
+              "rectangle": {
+                "MAE": 0.11126262694597244,
+                "relativeHighpassRMS": 0.033508659708412276,
+                "grainRMSAbsDeviation": 0.024515383892816725,
+                "regionRGBMean": [
+                  0.5587102174758911,
+                  0.5587174892425537,
+                  0.5587817430496216
+                ]
+              },
+              "rect-stripes": {
+                "MAE": 0.09302233904600143,
+                "relativeHighpassRMS": 0.03175484446527724,
+                "grainRMSAbsDeviation": 0.026269199135951764,
+                "regionRGBMean": [
+                  0.5396109223365784,
+                  0.5394452214241028,
+                  0.5397178530693054
+                ]
+              }
+            }
+          },
+          "light": {
+            "pixels": 27508,
+            "sourceRelativeHighpassRMS": 0.05834725135481916,
+            "variants": {
+              "base": {
+                "MAE": 0.03912631422281265,
+                "relativeHighpassRMS": 0.015877510450008833,
+                "grainRMSAbsDeviation": 0.04246974090481033,
+                "regionRGBMean": [
+                  0.47256094217300415,
+                  0.48361828923225403,
+                  0.4970000088214874
+                ]
+              },
+              "rectangle": {
+                "MAE": 0.07000640779733658,
+                "relativeHighpassRMS": 0.03435073333711961,
+                "grainRMSAbsDeviation": 0.02399651801769955,
+                "regionRGBMean": [
+                  0.5516446828842163,
+                  0.5516945719718933,
+                  0.5517197847366333
+                ]
+              },
+              "rect-stripes": {
+                "MAE": 0.0694890096783638,
+                "relativeHighpassRMS": 0.03403402601643368,
+                "grainRMSAbsDeviation": 0.02431322533838548,
+                "regionRGBMean": [
+                  0.554517388343811,
+                  0.5545969605445862,
+                  0.5546157360076904
+                ]
+              }
+            }
+          },
+          "dark": {
+            "pixels": 14949,
+            "sourceRelativeHighpassRMS": 0.035320984044458915,
+            "variants": {
+              "base": {
+                "MAE": 0.15799260139465332,
+                "relativeHighpassRMS": 0.020367079937448657,
+                "grainRMSAbsDeviation": 0.014953904107010259,
+                "regionRGBMean": [
+                  0.4728201925754547,
+                  0.4825383126735687,
+                  0.49029865860939026
+                ]
+              },
+              "rectangle": {
+                "MAE": 0.21545228362083435,
+                "relativeHighpassRMS": 0.03653271215355261,
+                "grainRMSAbsDeviation": 0.0012117281090936946,
+                "regionRGBMean": [
+                  0.539364755153656,
+                  0.5391232967376709,
+                  0.5396382808685303
+                ]
+              },
+              "rect-stripes": {
+                "MAE": 0.15180572867393494,
+                "relativeHighpassRMS": 0.029583671844570857,
+                "grainRMSAbsDeviation": 0.005737312199888059,
+                "regionRGBMean": [
+                  0.4759473204612732,
+                  0.4751150608062744,
+                  0.4761938750743866
+                ]
+              }
+            }
+          },
+          "local": {
+            "pixels": 440187,
+            "sourceRelativeHighpassRMS": 0.057920121445763306,
+            "variants": {
+              "base": {
+                "MAE": 0.06302393972873688,
+                "relativeHighpassRMS": 0.01814207932124116,
+                "grainRMSAbsDeviation": 0.03977804212452214,
+                "regionRGBMean": [
+                  0.48048508167266846,
+                  0.49079811573028564,
+                  0.5031329989433289
+                ]
+              },
+              "rectangle": {
+                "MAE": 0.11142144352197647,
+                "relativeHighpassRMS": 0.03352991860297238,
+                "grainRMSAbsDeviation": 0.024390202842790927,
+                "regionRGBMean": [
+                  0.5589746236801147,
+                  0.5589830875396729,
+                  0.5590440630912781
+                ]
+              },
+              "rect-stripes": {
+                "MAE": 0.09301789849996567,
+                "relativeHighpassRMS": 0.031759600697448785,
+                "grainRMSAbsDeviation": 0.02616052074831452,
+                "regionRGBMean": [
+                  0.5396325588226318,
+                  0.5394662022590637,
+                  0.5397396683692932
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": "held-03",
+        "actual": true,
+        "regions": {
+          "whole": {
+            "pixels": 441156,
+            "sourceRelativeHighpassRMS": 0.06672354472767968,
+            "variants": {
+              "base": {
+                "MAE": 0.05462914705276489,
+                "relativeHighpassRMS": 0.015092525786207896,
+                "grainRMSAbsDeviation": 0.051631018941471776,
+                "regionRGBMean": [
+                  0.4722408652305603,
+                  0.47224727272987366,
+                  0.4817480444908142
+                ]
+              },
+              "rectangle": {
+                "MAE": 0.1145823746919632,
+                "relativeHighpassRMS": 0.03161485780305137,
+                "grainRMSAbsDeviation": 0.035108686924628305,
+                "regionRGBMean": [
+                  0.5539982318878174,
+                  0.5536373257637024,
+                  0.5543020367622375
+                ]
+              },
+              "rect-stripes": {
+                "MAE": 0.1147608533501625,
+                "relativeHighpassRMS": 0.03159460544437982,
+                "grainRMSAbsDeviation": 0.035128939283299854,
+                "regionRGBMean": [
+                  0.5557240843772888,
+                  0.5553785562515259,
+                  0.5560152530670166
+                ]
+              }
+            }
+          },
+          "light": {
+            "pixels": 31598,
+            "sourceRelativeHighpassRMS": 0.05799841843839743,
+            "variants": {
+              "base": {
+                "MAE": 0.045024123042821884,
+                "relativeHighpassRMS": 0.014625436052502556,
+                "grainRMSAbsDeviation": 0.043372982385894876,
+                "regionRGBMean": [
+                  0.4972798526287079,
+                  0.49500754475593567,
+                  0.5054519176483154
+                ]
+              },
+              "rectangle": {
+                "MAE": 0.10624318569898605,
+                "relativeHighpassRMS": 0.033483685100165035,
+                "grainRMSAbsDeviation": 0.024514733338232397,
+                "regionRGBMean": [
+                  0.5751947164535522,
+                  0.5750256776809692,
+                  0.575446367263794
+                ]
+              },
+              "rect-stripes": {
+                "MAE": 0.10624215006828308,
+                "relativeHighpassRMS": 0.03348440386229508,
+                "grainRMSAbsDeviation": 0.024514014576102354,
+                "regionRGBMean": [
+                  0.5751935839653015,
+                  0.5750247240066528,
+                  0.5754451751708984
+                ]
+              }
+            }
+          },
+          "dark": {
+            "pixels": 16686,
+            "sourceRelativeHighpassRMS": 0.044317745459225774,
+            "variants": {
+              "base": {
+                "MAE": 0.14216913282871246,
+                "relativeHighpassRMS": 0.013086448821181781,
+                "grainRMSAbsDeviation": 0.03123129663804399,
+                "regionRGBMean": [
+                  0.49033036828041077,
+                  0.4877617359161377,
+                  0.49668464064598083
+                ]
+              },
+              "rectangle": {
+                "MAE": 0.2218572497367859,
+                "relativeHighpassRMS": 0.032912256316657916,
+                "grainRMSAbsDeviation": 0.011405489142567858,
+                "regionRGBMean": [
+                  0.5713533759117126,
+                  0.571002185344696,
+                  0.5713396668434143
+                ]
+              },
+              "rect-stripes": {
+                "MAE": 0.11749327182769775,
+                "relativeHighpassRMS": 0.021027330186859275,
+                "grainRMSAbsDeviation": 0.0232904152723665,
+                "regionRGBMean": [
+                  0.4674678444862366,
+                  0.46608084440231323,
+                  0.4672403633594513
+                ]
+              }
+            }
+          },
+          "local": {
+            "pixels": 441156,
+            "sourceRelativeHighpassRMS": 0.06672354472767968,
+            "variants": {
+              "base": {
+                "MAE": 0.05462914705276489,
+                "relativeHighpassRMS": 0.015092525786207896,
+                "grainRMSAbsDeviation": 0.051631018941471776,
+                "regionRGBMean": [
+                  0.4722408652305603,
+                  0.47224727272987366,
+                  0.4817480444908142
+                ]
+              },
+              "rectangle": {
+                "MAE": 0.1145823746919632,
+                "relativeHighpassRMS": 0.03161485780305137,
+                "grainRMSAbsDeviation": 0.035108686924628305,
+                "regionRGBMean": [
+                  0.5539982318878174,
+                  0.5536373257637024,
+                  0.5543020367622375
+                ]
+              },
+              "rect-stripes": {
+                "MAE": 0.1147608533501625,
+                "relativeHighpassRMS": 0.03159460544437982,
+                "grainRMSAbsDeviation": 0.035128939283299854,
+                "regionRGBMean": [
+                  0.5557240843772888,
+                  0.5553785562515259,
+                  0.5560152530670166
+                ]
+              }
+            }
+          }
+        }
+      }
+    ],
+    "limits": "Actual independent camera crops and translated walking renders. Fixed regions inherited from 1340; local geometric mask predeclared by measured support. Approximate fixed grid phase and material lighting."
+  },
+  "predeclaredWholeRouteActualHoldouts": {
+    "cases": [
+      {
+        "case": "reserve-00",
+        "stationM": -179.6912486585279,
+        "staticGroundPixels": 96187
+      },
+      {
+        "case": "reserve-01",
+        "stationM": -139.36926315784945,
+        "staticGroundPixels": 153802
+      },
+      {
+        "case": "reserve-02",
+        "stationM": -31.09613134466322,
+        "staticGroundPixels": 153898
+      },
+      {
+        "case": "reserve-03",
+        "stationM": 49.75304078479326,
+        "staticGroundPixels": 166742
+      },
+      {
+        "case": "reserve-04",
+        "stationM": 142.72852585640294,
+        "staticGroundPixels": 104861
+      },
+      {
+        "case": "reserve-05",
+        "stationM": 229.18002361203787,
+        "staticGroundPixels": 124432
+      },
+      {
+        "case": "reserve-06",
+        "stationM": 281.91936264910646,
+        "staticGroundPixels": 159822
+      }
+    ],
+    "limits": "Whole panorama appearance-reserve source geometry, source-defined semantic static ground mask and fixed rectilinear camera. No candidate-dependent selection."
+  },
+  "limits": "Actual local material crops, physical variant color regresses despite improved sharpness. Broad route source geometry/material not yet rendered; no final selected result."
+}
