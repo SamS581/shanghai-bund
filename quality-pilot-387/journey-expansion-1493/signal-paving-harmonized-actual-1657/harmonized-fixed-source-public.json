@@ -1,0 +1,59 @@
+{
+  "views": [
+    {
+      "cameraIndex": 65,
+      "rows": [
+        {
+          "material": -1,
+          "fixedSamples": 9579,
+          "beforeMeanRGBError": 0.09096065163612366,
+          "afterMeanRGBError": 0.07359744608402252
+        },
+        {
+          "material": 0,
+          "fixedSamples": 4544,
+          "beforeMeanRGBError": 0.04611417278647423,
+          "afterMeanRGBError": 0.05547090619802475
+        },
+        {
+          "material": 1,
+          "fixedSamples": 358,
+          "beforeMeanRGBError": 0.10357195883989334,
+          "afterMeanRGBError": 0.058499470353126526
+        },
+        {
+          "material": 2,
+          "fixedSamples": 4677,
+          "beforeMeanRGBError": 0.13356651365756989,
+          "afterMeanRGBError": 0.09236418455839157
+        }
+      ],
+      "fixedMaskGroundSamples": 9579
+    },
+    {
+      "cameraIndex": 62,
+      "rows": [
+        {
+          "material": -1,
+          "fixedSamples": 107,
+          "beforeMeanRGBError": 0.17941787838935852,
+          "afterMeanRGBError": 0.20007635653018951
+        },
+        {
+          "material": 0,
+          "fixedSamples": 19,
+          "beforeMeanRGBError": 0.12210182845592499,
+          "afterMeanRGBError": 0.1401272863149643
+        },
+        {
+          "material": 2,
+          "fixedSamples": 88,
+          "beforeMeanRGBError": 0.19179295003414154,
+          "afterMeanRGBError": 0.21301992237567902
+        }
+      ],
+      "fixedMaskGroundSamples": 107
+    }
+  ],
+  "limits": "Source training photographs, not whole-photo holdouts. Actual first-hit sample and static semantic ground labels fixed before comparing; source pose/geometry error remains."
+}

@@ -1,0 +1,68 @@
+{
+  "materialStats": [
+    {
+      "material": 0,
+      "sourceSupportedTexels": 67154,
+      "classTexels": 101392,
+      "medianObservedSRGB": [
+        0.3607843220233917,
+        0.38823530077934265,
+        0.4156862795352936
+      ],
+      "boundedColorLow": [
+        0.2957843244075775,
+        0.32323530316352844,
+        0.35068628191947937
+      ],
+      "boundedColorHigh": [
+        0.42578431963920593,
+        0.45323529839515686,
+        0.4806862771511078
+      ],
+      "inferredFullAppearanceOnly": true
+    },
+    {
+      "material": 1,
+      "sourceSupportedTexels": 0,
+      "classTexels": 98204,
+      "medianObservedSRGB": [
+        0.365,
+        0.39,
+        0.41
+      ],
+      "boundedColorLow": [
+        0.365,
+        0.39,
+        0.41
+      ],
+      "boundedColorHigh": [
+        0.365,
+        0.39,
+        0.41
+      ],
+      "inferredFullAppearanceOnly": true
+    },
+    {
+      "material": 2,
+      "sourceSupportedTexels": 25153,
+      "classTexels": 91327,
+      "medianObservedSRGB": [
+        0.5764706134796143,
+        0.5921568870544434,
+        0.6235294342041016
+      ],
+      "boundedColorLow": [
+        0.5114706158638,
+        0.5271568894386292,
+        0.552156925201416
+      ],
+      "boundedColorHigh": [
+        0.6414706110954285,
+        0.6571568846702576,
+        0.6949019432067871
+      ],
+      "inferredFullAppearanceOnly": true
+    }
+  ],
+  "limits": "Photographic broad color on source supported texels, robust bounded 4.5-texel smoothing and per-material median fill across gaps. Generated full appearance is not measured or independently validated; stone joints are existing original physical texture."
+}
