@@ -1,0 +1,534 @@
+{
+  "checkpoint": 712,
+  "routeCanopy": {
+    "fitDuskCameras": 108,
+    "geometryReservedCameras": 36,
+    "actualStereoVegetationPoints": 724157,
+    "qualifiedRouteTiles": 10,
+    "qualifiedVoxelCenters": 81210,
+    "pitchM": 0.5,
+    "medianStereoSupport": 8.0,
+    "rows": [
+      {
+        "tile": "tile-00",
+        "rawStereoPoints": 44247,
+        "multiCameraVoxels": 4215,
+        "candidateCorroboratedCells": 3904,
+        "qualified": true,
+        "reservedCameraCount": 6,
+        "priorReserved": {
+          "greenFraction": 0.961088250569294,
+          "skyFraction": 0.021653150093883584,
+          "eligibleRays": 25031
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9776818476149364,
+          "skyFraction": 0.005611914526224908,
+          "eligibleRays": 23165
+        },
+        "medianStereoSupport": 6.0
+      },
+      {
+        "tile": "tile-01",
+        "rawStereoPoints": 49427,
+        "multiCameraVoxels": 6029,
+        "candidateCorroboratedCells": 5768,
+        "qualified": true,
+        "reservedCameraCount": 9,
+        "priorReserved": {
+          "greenFraction": 0.9779483828814113,
+          "skyFraction": 0.008493956223456387,
+          "eligibleRays": 48976
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9872145144076842,
+          "skyFraction": 0.002049092849519744,
+          "eligibleRays": 46850
+        },
+        "medianStereoSupport": 7.0
+      },
+      {
+        "tile": "tile-02",
+        "rawStereoPoints": 6288,
+        "multiCameraVoxels": 1382,
+        "candidateCorroboratedCells": 1368,
+        "qualified": true,
+        "reservedCameraCount": 9,
+        "priorReserved": {
+          "greenFraction": 0.9166441136671177,
+          "skyFraction": 0.0012629679747406405,
+          "eligibleRays": 11085
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9194386220723594,
+          "skyFraction": 0.0,
+          "eligibleRays": 10973
+        },
+        "medianStereoSupport": 7.0
+      },
+      {
+        "tile": "tile-03",
+        "rawStereoPoints": 145698,
+        "multiCameraVoxels": 19687,
+        "candidateCorroboratedCells": 18350,
+        "qualified": true,
+        "reservedCameraCount": 10,
+        "priorReserved": {
+          "greenFraction": 0.9693912772377549,
+          "skyFraction": 0.009581231697676232,
+          "eligibleRays": 179622
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9801820975291888,
+          "skyFraction": 0.0014407585205024123,
+          "eligibleRays": 167273
+        },
+        "medianStereoSupport": 7.0
+      },
+      {
+        "tile": "tile-04",
+        "rawStereoPoints": 46460,
+        "multiCameraVoxels": 8514,
+        "candidateCorroboratedCells": 8461,
+        "qualified": true,
+        "reservedCameraCount": 10,
+        "priorReserved": {
+          "greenFraction": 0.9477948135529055,
+          "skyFraction": 0.0018045302542747178,
+          "eligibleRays": 79245
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9504107049906687,
+          "skyFraction": 0.0012568715324945726,
+          "eligibleRays": 78767
+        },
+        "medianStereoSupport": 7.0
+      },
+      {
+        "tile": "tile-05",
+        "rawStereoPoints": 67493,
+        "multiCameraVoxels": 10492,
+        "candidateCorroboratedCells": 10285,
+        "qualified": true,
+        "reservedCameraCount": 10,
+        "priorReserved": {
+          "greenFraction": 0.9588153486313926,
+          "skyFraction": 0.0030448616642434205,
+          "eligibleRays": 94914
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9627874489576618,
+          "skyFraction": 0.0010530840318074362,
+          "eligibleRays": 93060
+        },
+        "medianStereoSupport": 7.0
+      },
+      {
+        "tile": "tile-06",
+        "rawStereoPoints": 24385,
+        "multiCameraVoxels": 3533,
+        "candidateCorroboratedCells": 3508,
+        "qualified": true,
+        "reservedCameraCount": 10,
+        "priorReserved": {
+          "greenFraction": 0.9598877466979837,
+          "skyFraction": 0.0025928072476588478,
+          "eligibleRays": 32783
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9611223799864773,
+          "skyFraction": 0.0013215317474952364,
+          "eligibleRays": 32538
+        },
+        "medianStereoSupport": 6.0
+      },
+      {
+        "tile": "tile-07",
+        "rawStereoPoints": 167716,
+        "multiCameraVoxels": 12703,
+        "candidateCorroboratedCells": 11955,
+        "qualified": true,
+        "reservedCameraCount": 10,
+        "priorReserved": {
+          "greenFraction": 0.9796491050662353,
+          "skyFraction": 0.008325749148885968,
+          "eligibleRays": 118668
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9885972152443838,
+          "skyFraction": 0.00204550348094452,
+          "eligibleRays": 111464
+        },
+        "medianStereoSupport": 11.0
+      },
+      {
+        "tile": "tile-08",
+        "rawStereoPoints": 175574,
+        "multiCameraVoxels": 17615,
+        "candidateCorroboratedCells": 17091,
+        "qualified": true,
+        "reservedCameraCount": 11,
+        "priorReserved": {
+          "greenFraction": 0.9605108648243622,
+          "skyFraction": 0.00413791560888869,
+          "eligibleRays": 178834
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9649543346106197,
+          "skyFraction": 0.001503932697571235,
+          "eligibleRays": 173545
+        },
+        "medianStereoSupport": 9.0
+      },
+      {
+        "tile": "tile-09",
+        "rawStereoPoints": 8358,
+        "multiCameraVoxels": 1085,
+        "candidateCorroboratedCells": 1085,
+        "qualified": false,
+        "reservedCameraCount": 11,
+        "priorReserved": {
+          "greenFraction": 0.7663127325528633,
+          "skyFraction": 0.0,
+          "eligibleRays": 11019
+        },
+        "candidateReserved": {
+          "greenFraction": 0.7663127325528633,
+          "skyFraction": 0.0,
+          "eligibleRays": 11019
+        },
+        "medianStereoSupport": 5.0
+      },
+      {
+        "tile": "tile-10",
+        "rawStereoPoints": 3271,
+        "multiCameraVoxels": 621,
+        "candidateCorroboratedCells": 621,
+        "qualified": false,
+        "reservedCameraCount": 10,
+        "priorReserved": {
+          "greenFraction": 0.9017022696929239,
+          "skyFraction": 0.0,
+          "eligibleRays": 5992
+        },
+        "candidateReserved": {
+          "greenFraction": 0.9017022696929239,
+          "skyFraction": 0.0,
+          "eligibleRays": 5992
+        },
+        "medianStereoSupport": 5.0
+      },
+      {
+        "tile": "tile-11",
+        "rawStereoPoints": 2232,
+        "multiCameraVoxels": 453,
+        "candidateCorroboratedCells": 453,
+        "qualified": false,
+        "reservedCameraCount": 9,
+        "priorReserved": {
+          "greenFraction": 0.8506775760675019,
+          "skyFraction": 0.0,
+          "eligibleRays": 3911
+        },
+        "candidateReserved": {
+          "greenFraction": 0.8506775760675019,
+          "skyFraction": 0.0,
+          "eligibleRays": 3911
+        },
+        "medianStereoSupport": 5.0
+      },
+      {
+        "tile": "tile-12",
+        "rawStereoPoints": 3175,
+        "multiCameraVoxels": 522,
+        "candidateCorroboratedCells": 520,
+        "qualified": true,
+        "reservedCameraCount": 6,
+        "priorReserved": {
+          "greenFraction": 0.7965990843688685,
+          "skyFraction": 0.0,
+          "eligibleRays": 3058
+        },
+        "candidateReserved": {
+          "greenFraction": 0.7984241628365069,
+          "skyFraction": 0.0,
+          "eligibleRays": 3046
+        },
+        "medianStereoSupport": 4.0
+      }
+    ],
+    "limits": "Actual source stereo and reserved semantic ray checks; partial view-dependent occlusion, approximate ground/geometry; no exact botanical species or individual leaves, no rendered improvement yet."
+  },
+  "weightedReserveSemantic": {
+    "priorReserved": {
+      "greenFraction": 0.9638235933987381,
+      "skyFraction": 0.006394583898805516
+    },
+    "candidateReserved": {
+      "greenFraction": 0.9704110136482508,
+      "skyFraction": 0.0016147302279928876
+    }
+  },
+  "wholeAppearanceReserveGeometryDiagnostic": {
+    "rows": [
+      {
+        "case": "canopy-reserve-0",
+        "visibleMeasuredVoxelCenters": 18194,
+        "projectedSupportPixels": 268446,
+        "fixedSourceVegetationPixels": 285498,
+        "projectedInsideVegetationFraction": 0.8927158534677365,
+        "projectedSkyIntrusionFraction": 0.004753283714415562,
+        "sourceVegetationCoveredFraction": 0.8393964230922809
+      },
+      {
+        "case": "canopy-reserve-1",
+        "visibleMeasuredVoxelCenters": 18200,
+        "projectedSupportPixels": 122159,
+        "fixedSourceVegetationPixels": 183286,
+        "projectedInsideVegetationFraction": 0.9639076940708421,
+        "projectedSkyIntrusionFraction": 0.000278325788521517,
+        "sourceVegetationCoveredFraction": 0.6424385932367993
+      },
+      {
+        "case": "canopy-reserve-2",
+        "visibleMeasuredVoxelCenters": 8927,
+        "projectedSupportPixels": 128009,
+        "fixedSourceVegetationPixels": 162792,
+        "projectedInsideVegetationFraction": 0.8688998429797905,
+        "projectedSkyIntrusionFraction": 0.02074072916748041,
+        "sourceVegetationCoveredFraction": 0.6832461054597277
+      },
+      {
+        "case": "canopy-reserve-3",
+        "visibleMeasuredVoxelCenters": 17744,
+        "projectedSupportPixels": 70449,
+        "fixedSourceVegetationPixels": 90571,
+        "projectedInsideVegetationFraction": 0.9540092833113316,
+        "projectedSkyIntrusionFraction": 0.004670044997090094,
+        "sourceVegetationCoveredFraction": 0.7420587163661657
+      },
+      {
+        "case": "canopy-reserve-4",
+        "visibleMeasuredVoxelCenters": 379,
+        "projectedSupportPixels": 22258,
+        "fixedSourceVegetationPixels": 33957,
+        "projectedInsideVegetationFraction": 0.5095695929553419,
+        "projectedSkyIntrusionFraction": 0.0,
+        "sourceVegetationCoveredFraction": 0.33401066054127276
+      }
+    ],
+    "limits": "Geometry diagnostic only; 0.22m image radius projection of measured voxel centers. No scene visibility/occlusion test and no actual rendered foliage appearance. Source camera geometry fixed; no appearance reserve colors used for fit."
+  },
+  "widerPaving": {
+    "tiles": [
+      {
+        "tile": "tile-00",
+        "spatialReserveCameras": 0,
+        "qualifiedWiderGeometry": false,
+        "existingMeasuredWideSupportM2": 24.359999999999996,
+        "wideMaterialGatePrepared": false,
+        "extent": null
+      },
+      {
+        "tile": "tile-01",
+        "spatialReserveCameras": 1,
+        "qualifiedWiderGeometry": false,
+        "existingMeasuredWideSupportM2": 72.66,
+        "wideMaterialGatePrepared": false,
+        "extent": null
+      },
+      {
+        "tile": "tile-02",
+        "spatialReserveCameras": 1,
+        "qualifiedWiderGeometry": false,
+        "existingMeasuredWideSupportM2": 23.099999999999998,
+        "wideMaterialGatePrepared": false,
+        "extent": null
+      },
+      {
+        "tile": "tile-03",
+        "spatialReserveCameras": 0,
+        "qualifiedWiderGeometry": false,
+        "existingMeasuredWideSupportM2": 0.0,
+        "wideMaterialGatePrepared": false,
+        "extent": null
+      },
+      {
+        "tile": "tile-04",
+        "spatialReserveCameras": 2,
+        "qualifiedWiderGeometry": true,
+        "existingMeasuredWideSupportM2": 90.3,
+        "wideMaterialGatePrepared": true,
+        "extent": {
+          "boundsXZ": [
+            -3.0,
+            -49.2,
+            14.099999999999998,
+            -11.100000000000001
+          ],
+          "gridM": 0.15,
+          "medianExtendedWidthM": 9.828688104642648,
+          "candidateGateM2": 329.1525,
+          "file": "tile-04-extent-private.png"
+        }
+      },
+      {
+        "tile": "tile-05",
+        "spatialReserveCameras": 2,
+        "qualifiedWiderGeometry": true,
+        "existingMeasuredWideSupportM2": 176.39999999999998,
+        "wideMaterialGatePrepared": true,
+        "extent": {
+          "boundsXZ": [
+            -1.2,
+            -11.075000000000001,
+            16.95,
+            27.025
+          ],
+          "gridM": 0.15,
+          "medianExtendedWidthM": 13.5,
+          "candidateGateM2": 456.615,
+          "file": "tile-05-extent-private.png"
+        }
+      },
+      {
+        "tile": "tile-06",
+        "spatialReserveCameras": 2,
+        "qualifiedWiderGeometry": true,
+        "existingMeasuredWideSupportM2": 191.93999999999997,
+        "wideMaterialGatePrepared": true,
+        "extent": {
+          "boundsXZ": [
+            1.65,
+            27.075000000000003,
+            22.2,
+            65.17500000000001
+          ],
+          "gridM": 0.15,
+          "medianExtendedWidthM": 14.699999999999996,
+          "candidateGateM2": 507.1275,
+          "file": "tile-06-extent-private.png"
+        }
+      },
+      {
+        "tile": "tile-07",
+        "spatialReserveCameras": 2,
+        "qualifiedWiderGeometry": true,
+        "existingMeasuredWideSupportM2": 332.64,
+        "wideMaterialGatePrepared": true,
+        "extent": {
+          "boundsXZ": [
+            3.75,
+            65.2,
+            27.75,
+            103.30000000000001
+          ],
+          "gridM": 0.15,
+          "medianExtendedWidthM": 17.099999999999994,
+          "candidateGateM2": 617.76,
+          "file": "tile-07-extent-private.png"
+        }
+      },
+      {
+        "tile": "tile-08",
+        "spatialReserveCameras": 2,
+        "qualifiedWiderGeometry": true,
+        "existingMeasuredWideSupportM2": 316.67999999999995,
+        "wideMaterialGatePrepared": true,
+        "extent": {
+          "boundsXZ": [
+            5.3999999999999995,
+            103.35000000000001,
+            36.3,
+            141.45000000000002
+          ],
+          "gridM": 0.15,
+          "medianExtendedWidthM": 16.499999999999996,
+          "candidateGateM2": 602.55,
+          "file": "tile-08-extent-private.png"
+        }
+      },
+      {
+        "tile": "tile-09",
+        "spatialReserveCameras": 2,
+        "qualifiedWiderGeometry": true,
+        "existingMeasuredWideSupportM2": 231.83999999999997,
+        "wideMaterialGatePrepared": true,
+        "extent": {
+          "boundsXZ": [
+            20.25,
+            141.475,
+            46.2,
+            179.575
+          ],
+          "gridM": 0.15,
+          "medianExtendedWidthM": 14.699999999999996,
+          "candidateGateM2": 514.7775,
+          "file": "tile-09-extent-private.png"
+        }
+      },
+      {
+        "tile": "tile-10",
+        "spatialReserveCameras": 2,
+        "qualifiedWiderGeometry": true,
+        "existingMeasuredWideSupportM2": 165.05999999999997,
+        "wideMaterialGatePrepared": true,
+        "extent": {
+          "boundsXZ": [
+            29.099999999999998,
+            179.625,
+            58.5,
+            217.725
+          ],
+          "gridM": 0.15,
+          "medianExtendedWidthM": 14.1,
+          "candidateGateM2": 488.835,
+          "file": "tile-10-extent-private.png"
+        }
+      },
+      {
+        "tile": "tile-11",
+        "spatialReserveCameras": 2,
+        "qualifiedWiderGeometry": true,
+        "existingMeasuredWideSupportM2": 199.07999999999998,
+        "wideMaterialGatePrepared": true,
+        "extent": {
+          "boundsXZ": [
+            42.75,
+            217.75,
+            73.8,
+            255.85
+          ],
+          "gridM": 0.15,
+          "medianExtendedWidthM": 15.471564793630364,
+          "candidateGateM2": 556.8525,
+          "file": "tile-11-extent-private.png"
+        }
+      },
+      {
+        "tile": "tile-12",
+        "spatialReserveCameras": 2,
+        "qualifiedWiderGeometry": true,
+        "existingMeasuredWideSupportM2": 203.7,
+        "wideMaterialGatePrepared": true,
+        "extent": {
+          "boundsXZ": [
+            55.949999999999996,
+            255.9,
+            87.6,
+            294.0
+          ],
+          "gridM": 0.15,
+          "medianExtendedWidthM": 15.900000000000002,
+          "candidateGateM2": 540.0,
+          "file": "tile-12-extent-private.png"
+        }
+      }
+    ],
+    "qualifiedWiderTiles": 9,
+    "preparedWideMaterialTiles": 9,
+    "existingMeasuredSupportOutsideNavigationM2": 1907.6399999999999,
+    "limits": "Spatial source reserve outside center walk, central pitch geometry compared on outside source lines, same native camera sets. Existing stereo-confirmed wider ground support 1180, bounded visual material interpolation within mapped actual pavement. No nav or actual renderer claim."
+  },
+  "limits": "Source geometry evidence and candidate implementation only. Actual full scene and leaf appearance validation still pending. No wider navigation expansion."
+}
