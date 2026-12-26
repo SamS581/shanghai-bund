@@ -4,7 +4,7 @@ No actual route placement yet."""
 import bpy,json,math,numpy as np
 from pathlib import Path
 from mathutils import Vector
-p=Path.cwd()/'quality-pilot-387/route-native-canopy-1410/leaf-clusters-1452';o=p/'actual-isolated';o.mkdir(exist_ok=True);D=json.load(open(p/'leaf-clusters-1452-public.json'));bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.samples=32;s.cycles.use_denoising=True;s.render.resolution_x=512;s.render.resolution_y=512;s.render.resolution_percentage=100;s.view_settings.view_transform='Standard';s.render.film_transparent=False;s.render.image_settings.file_format='PNG'
+p=Path.cwd()/'quality-pilot-387/route-native-canopy-1410/leaf-clusters-1452';o=p/'actual-isolated';o.mkdir(exist_ok=True);D=json.load(open(p/'leaf-clusters-1452-public.json'));bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.samples=64;s.cycles.use_denoising=False;s.render.resolution_x=512;s.render.resolution_y=512;s.render.resolution_percentage=100;s.view_settings.view_transform='Standard';s.render.film_transparent=False;s.render.image_settings.file_format='PNG'
 world=bpy.data.worlds.new('1452 neutral physical daylight');world.use_nodes=True;world.node_tree.nodes.get('Background').inputs[0].default_value=(.59,.72,.82,1);world.node_tree.nodes.get('Background').inputs[1].default_value=.65;s.world=world
 def area(n,loc,power,color,size):
  l=bpy.data.lights.new(n,'AREA');l.energy=power;l.color=color;l.shape='DISK';l.size=size;o=bpy.data.objects.new(n,l);s.collection.objects.link(o);o.location=loc;o.rotation_euler=(Vector((0,0,0))-o.location).to_track_quat('-Z','Y').to_euler()

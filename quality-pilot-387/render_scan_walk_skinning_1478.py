@@ -28,7 +28,7 @@ s.frame_start=1;s.frame_end=36;s.render.fps=30
 checks=[]
 for i,f in enumerate(range(1,38,3)):
  s.frame_set(f);bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();ev=ob.evaluated_get(dg);m=ev.to_mesh();vv=np.empty(len(m.vertices)*3,'f4');m.vertices.foreach_get('co',vv);ev.to_mesh_clear();vv=vv.reshape(-1,3);err=float(np.max(abs(vv-frames[i%12])));assert err<1e-5,(f,err);checks.append({'frame':f,'actualEvaluatedMeshMaxErrorM':err})
-s.frame_set(1);s.render.engine='CYCLES';s.cycles.samples=24;s.cycles.use_denoising=True;s.render.resolution_x=640;s.render.resolution_y=768;s.render.resolution_percentage=100;s.view_settings.view_transform='Standard';s.view_settings.look='None';s.render.image_settings.file_format='PNG'
+s.frame_set(1);s.render.engine='CYCLES';s.cycles.samples=48;s.cycles.use_denoising=False;s.render.resolution_x=640;s.render.resolution_y=768;s.render.resolution_percentage=100;s.view_settings.view_transform='Standard';s.view_settings.look='None';s.render.image_settings.file_format='PNG'
 world=bpy.data.worlds.new('1474 physical studio overcast');world.use_nodes=True;world.node_tree.nodes.get('Background').inputs[0].default_value=(.62,.72,.82,1);world.node_tree.nodes.get('Background').inputs[1].default_value=.7;s.world=world
 def area(name,pos,color,power,size):
  l=bpy.data.lights.new(name,'AREA');l.color=color;l.energy=power;l.shape='DISK';l.size=size;ob0=bpy.data.objects.new(name,l);s.collection.objects.link(ob0);ob0.location=pos;ob0.rotation_euler=(Vector((0,0,1.05))-ob0.location).to_track_quat('-Z','Y').to_euler()

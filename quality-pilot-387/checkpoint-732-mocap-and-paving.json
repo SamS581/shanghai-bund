@@ -1,0 +1,203 @@
+{
+  "actualPavingGrain1450": {
+    "rows": [
+      {
+        "case": "reserve-00",
+        "actual": true,
+        "walkingEye": false,
+        "variants": [
+          "grain"
+        ],
+        "fixedStaticGroundPixels": 96187,
+        "actualSourceRelativeHighpassRMS": 0.05399838541565944,
+        "scores": {
+          "off": {
+            "staticMAE": 0.06986448913812637,
+            "sourceRelativeHighpassRMS": 0.02420757836391375,
+            "sourceGrainError": 0.02979080705174569,
+            "meanRGB": [
+              0.4685503840446472,
+              0.4470612406730652,
+              0.4562264084815979
+            ]
+          },
+          "grain": {
+            "staticMAE": 0.06982870399951935,
+            "sourceRelativeHighpassRMS": 0.02186188063761109,
+            "sourceGrainError": 0.03213650477804835,
+            "meanRGB": [
+              0.46840810775756836,
+              0.44693997502326965,
+              0.45608261227607727
+            ]
+          }
+        },
+        "bestCandidateRGBReductionPct": 0.051220783331396014
+      },
+      {
+        "case": "reserve-02",
+        "actual": true,
+        "walkingEye": false,
+        "variants": [
+          "grain"
+        ],
+        "fixedStaticGroundPixels": 153898,
+        "actualSourceRelativeHighpassRMS": 0.10436806218284207,
+        "scores": {
+          "off": {
+            "staticMAE": 0.06839951872825623,
+            "sourceRelativeHighpassRMS": 0.025733583250956038,
+            "sourceGrainError": 0.07863447893188603,
+            "meanRGB": [
+              0.4996393620967865,
+              0.4739028513431549,
+              0.4813670814037323
+            ]
+          },
+          "grain": {
+            "staticMAE": 0.0683809444308281,
+            "sourceRelativeHighpassRMS": 0.024137223288244757,
+            "sourceGrainError": 0.08023083889459731,
+            "meanRGB": [
+              0.49936726689338684,
+              0.4735961854457855,
+              0.4811092019081116
+            ]
+          }
+        },
+        "bestCandidateRGBReductionPct": 0.027155596667172155
+      },
+      {
+        "case": "reserve-04",
+        "actual": true,
+        "walkingEye": false,
+        "variants": [
+          "grain"
+        ],
+        "fixedStaticGroundPixels": 104861,
+        "actualSourceRelativeHighpassRMS": 0.12649489231068936,
+        "scores": {
+          "off": {
+            "staticMAE": 0.06324999779462814,
+            "sourceRelativeHighpassRMS": 0.022731046582820155,
+            "sourceGrainError": 0.1037638457278692,
+            "meanRGB": [
+              0.5426149964332581,
+              0.5153839588165283,
+              0.5272961854934692
+            ]
+          },
+          "grain": {
+            "staticMAE": 0.06318969279527664,
+            "sourceRelativeHighpassRMS": 0.0204787676009061,
+            "sourceGrainError": 0.10601612470978326,
+            "meanRGB": [
+              0.5423693656921387,
+              0.5151110887527466,
+              0.5270299315452576
+            ]
+          }
+        },
+        "bestCandidateRGBReductionPct": 0.09534387581690007
+      },
+      {
+        "case": "reserve-06",
+        "actual": true,
+        "walkingEye": false,
+        "variants": [
+          "grain"
+        ],
+        "fixedStaticGroundPixels": 159822,
+        "actualSourceRelativeHighpassRMS": 0.12950921716855215,
+        "scores": {
+          "off": {
+            "staticMAE": 0.05628059804439545,
+            "sourceRelativeHighpassRMS": 0.024279290005437177,
+            "sourceGrainError": 0.10522992716311498,
+            "meanRGB": [
+              0.5009962916374207,
+              0.47565168142318726,
+              0.4803016781806946
+            ]
+          },
+          "grain": {
+            "staticMAE": 0.05610494315624237,
+            "sourceRelativeHighpassRMS": 0.02236338094890379,
+            "sourceGrainError": 0.10714583621964836,
+            "meanRGB": [
+              0.500784695148468,
+              0.4753742516040802,
+              0.4800755977630615
+            ]
+          }
+        },
+        "bestCandidateRGBReductionPct": 0.31210558213066175
+      },
+      {
+        "case": "walk-central-dusk",
+        "actual": true,
+        "walkingEye": true,
+        "variants": [
+          "grain"
+        ],
+        "meanAbsChange": 0.0007310073124244809
+      }
+    ],
+    "limits": "Actual physical rendered fixed whole source appearance reserves and translated walking-eyes. Variant independent static mask, texture grain and pixel RGB scores; scene realism not established by either metric alone.",
+    "weightedRGBReductionPct": 0.12379948918078698,
+    "weightedHighpassErrorReductionPct": -2.3758555041625495,
+    "decision": "Reject grain texture replacement: imperceptible change, texture highpass error worsens, and static RGB improvement is <0.2%. Retain calibrated route material."
+  },
+  "actualMotionCapture1486": {
+    "sourceDataset": "CMU Graphics Lab Motion Capture Database (NSF EIA-0196217)",
+    "sourceOfficial": "https://mocap.cs.cmu.edu/",
+    "sourceTrial": "https://mocap.cs.cmu.edu/search.php?subjectnumber=91",
+    "conversion": "B. Hahne, 2010 MotionBuilder BVH conversion; mirror https://github.com/una-dinosauria/cmu-mocap",
+    "file": "data/091/91_02.bvh",
+    "sha256": "c1efc11d7112d411c46e56280272062c6ecf7278652e13c553254c1ec49a8e2b",
+    "sourceFramesIncludingTPose": 1749,
+    "sourceFPS": 120.00048000192001,
+    "sourceSkeletonJoints": 31,
+    "targetScanScaleMPerBVHUnit": 0.06091686466876614,
+    "candidateCount": 13,
+    "selectedCycle": {
+      "startFrame": 1199,
+      "endFrame": 1317,
+      "durationS": 0.9833294,
+      "rootDistanceM": 1.297518594472417,
+      "targetScaledMeanSpeedMPerS": 1.3195157131195476,
+      "straightnessMaxM": 0.018393161567360306,
+      "maxDirectionDeviationRad": 0.08276635134197133,
+      "poseClosureRMSEM": 0.011574549072387325,
+      "contactFractionEach": [
+        0.42016806722689076,
+        0.4369747899159664
+      ],
+      "startSide": 1,
+      "directionXZ": [
+        -0.016854598083797984,
+        0.9998579511727821
+      ]
+    },
+    "limits": "Real recorded mocap joint data, converted BVH. Root coordinates scaled to target scan leg length, not original actor metric dimensions. Contact inferred from ankle/toe kinematics, no exact force/foot contact measurement. No retargeted render yet. Actor and scan subject unrelated. License allows included product use; not resale of raw or merely converted motion."
+  },
+  "firstRetarget1487": {
+    "poseId": "HSR0112-Body-062",
+    "sourceMotion": "CMU 91_02 actual motion capture; BVH conversion B Hahne",
+    "sourceRootSpeedTargetScaledMPerS": 1.3225684194204494,
+    "blendAmplitude": 0.75,
+    "candidateRootSpeedMPerS": 0.9919263145653371,
+    "cycleSeconds": 0.9833294153213501,
+    "sourceLOD1Vertices": 49970,
+    "phaseCount": 13,
+    "loopClosureRMSEM": 0.0,
+    "maxComputedWorldStanceFootDriftM": 0.05688620306413561,
+    "qualifiedPrimitiveGaitGeometry": false,
+    "limits": "Mocap-derived articulated motion retargeted to unrelated licensed scan. Blend with rest, mesh edge relaxation and floor correction are inferred. Kinematic source contact estimate only. No natural gait quality or actual physical render claim.",
+    "worstP01Stretch": 0.809299549460411,
+    "worstP99Stretch": 1.5333579301834106,
+    "maxEdgeFractionStretchOver1p4": 0.015032732024052371,
+    "minVertexZ": -0.009528949856758118
+  },
+  "isolatedRuntimeFix": "Cloud Blender Cycles build lacks internal denoising. Isolated leaf render aborted before producing a frame; switch to raw 64 samples and subsequent physical scan previews to raw 48 samples, queue retry sequentially, not a completed render."
+}
