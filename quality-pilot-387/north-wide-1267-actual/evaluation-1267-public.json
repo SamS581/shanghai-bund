@@ -1,0 +1,117 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "freshWideHoldout": false,
+      "regions": {
+        "Lot91": {
+          "pixels": 18455,
+          "priorMAE": 0.15396057069301605,
+          "combinedMAE": 0.10110706090927124,
+          "relativeImprovementPct": 34.32925036964828
+        },
+        "Raffles": {
+          "pixels": 23735,
+          "priorMAE": 0.18002954125404358,
+          "combinedMAE": 0.15253499150276184,
+          "relativeImprovementPct": 15.272243410587594
+        },
+        "Intermediate": {
+          "pixels": 7760,
+          "priorMAE": 0.10937739163637161,
+          "combinedMAE": 0.18903155624866486,
+          "relativeImprovementPct": -72.82507236697131
+        },
+        "whole": {
+          "pixels": 480000,
+          "priorMAE": 0.06619470566511154,
+          "combinedMAE": 0.06407836824655533,
+          "relativeImprovementPct": 3.1971400088446122
+        },
+        "skylineUnion": {
+          "pixels": 49431,
+          "priorMAE": 0.15996436774730682,
+          "combinedMAE": 0.13959932327270508,
+          "relativeImprovementPct": 12.730988007761878
+        }
+      }
+    },
+    {
+      "case": "holdout--195",
+      "freshWideHoldout": true,
+      "regions": {
+        "Lot91": {
+          "pixels": 18981,
+          "priorMAE": 0.1525019407272339,
+          "combinedMAE": 0.10430974513292313,
+          "relativeImprovementPct": 31.601037576634962
+        },
+        "Raffles": {
+          "pixels": 24062,
+          "priorMAE": 0.10869734734296799,
+          "combinedMAE": 0.14176122844219208,
+          "relativeImprovementPct": -30.418296221065155
+        },
+        "Intermediate": {
+          "pixels": 7942,
+          "priorMAE": 0.13288959860801697,
+          "combinedMAE": 0.17747953534126282,
+          "relativeImprovementPct": -33.55412101497297
+        },
+        "whole": {
+          "pixels": 480000,
+          "priorMAE": 0.07224082946777344,
+          "combinedMAE": 0.07345989346504211,
+          "relativeImprovementPct": -1.6874999999999973
+        },
+        "skylineUnion": {
+          "pixels": 50343,
+          "priorMAE": 0.12893891334533691,
+          "combinedMAE": 0.133318230509758,
+          "relativeImprovementPct": -3.3964278516074975
+        }
+      }
+    },
+    {
+      "case": "holdout-194",
+      "freshWideHoldout": true,
+      "regions": {
+        "Lot91": {
+          "pixels": 14290,
+          "priorMAE": 0.17959585785865784,
+          "combinedMAE": 0.16160356998443604,
+          "relativeImprovementPct": 10.018208709680687
+        },
+        "Raffles": {
+          "pixels": 20951,
+          "priorMAE": 0.1521882265806198,
+          "combinedMAE": 0.1144096702337265,
+          "relativeImprovementPct": 24.823573541597575
+        },
+        "Intermediate": {
+          "pixels": 5974,
+          "priorMAE": 0.20395547151565552,
+          "combinedMAE": 0.13244318962097168,
+          "relativeImprovementPct": 35.0626935199405
+        },
+        "whole": {
+          "pixels": 480000,
+          "priorMAE": 0.0730394646525383,
+          "combinedMAE": 0.07110811769962311,
+          "relativeImprovementPct": 2.644251244314222
+        },
+        "skylineUnion": {
+          "pixels": 41215,
+          "priorMAE": 0.16919447481632233,
+          "combinedMAE": 0.13338658213615417,
+          "relativeImprovementPct": 21.163748236484214
+        }
+      }
+    },
+    {
+      "case": "walk-dusk",
+      "limits": "walking-height comparison, no matched source"
+    }
+  ],
+  "limits": "Fixed source-only geometric models and fresh wide source reserve crop selection. Previously evaluated whole-photo reserve explicitly identified. Actual rendered frames not a claim of complete skyline realism or final experience."
+}
