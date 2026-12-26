@@ -1,0 +1,97 @@
+{
+  "fitCameras": [
+    60,
+    65,
+    73
+  ],
+  "candidateReserveCameras": [
+    62,
+    70
+  ],
+  "modifiedPhysicalMaterials": 17,
+  "unchangedTriangles": 25494,
+  "projectedPhysicalObjects": [
+    "1665 physical coherent near-context facade bodies",
+    "1679 source constrained adjoining gable wing"
+  ],
+  "depthToleranceM": "0.08+0.008*axialM",
+  "limits": "Model geometry remains explicitly physical. Photo-radiance is depth/semantic gated and camera-weighted. Rendered architecture is not a precise structural survey; uncovered surfaces use older generic material. Candidate-reserve is specific to this texture fit, not full-photo prior holdout.",
+  "views": [
+    {
+      "view": "source65",
+      "seconds": 47.03733682632446,
+      "driverErrorM": 0.0
+    },
+    {
+      "view": "source62",
+      "seconds": 25.998584270477295,
+      "driverErrorM": 0.0
+    },
+    {
+      "view": "source70",
+      "seconds": 35.11469793319702,
+      "driverErrorM": 0.0
+    },
+    {
+      "view": "walk",
+      "seconds": 33.48115873336792,
+      "driverErrorM": 0.0
+    },
+    {
+      "view": "walk-translated",
+      "seconds": 40.104607343673706,
+      "driverErrorM": 0.0
+    }
+  ],
+  "actualFixedMetrics": [
+    {
+      "camera": 65,
+      "region": "semantic architecture",
+      "pixels": 150688,
+      "priorError": 0.2512650299731983,
+      "candidateError": 0.19150954853520655,
+      "relativeReduction": 0.2378185354498621
+    },
+    {
+      "camera": 65,
+      "region": "whole frame",
+      "pixels": 540000,
+      "priorError": 0.17806080852093925,
+      "candidateError": 0.16106427499394818,
+      "relativeReduction": 0.09545353448730598
+    },
+    {
+      "camera": 62,
+      "region": "semantic architecture",
+      "pixels": 159471,
+      "priorError": 0.28450876986546575,
+      "candidateError": 0.2724380604287959,
+      "relativeReduction": 0.04242649336390458
+    },
+    {
+      "camera": 62,
+      "region": "whole frame",
+      "pixels": 540000,
+      "priorError": 0.1884070588235294,
+      "candidateError": 0.18449976519002664,
+      "relativeReduction": 0.02073857347968322
+    },
+    {
+      "camera": 70,
+      "region": "semantic architecture",
+      "pixels": 139978,
+      "priorError": 0.23756254134052998,
+      "candidateError": 0.22416609444789506,
+      "relativeReduction": 0.05639124256307737
+    },
+    {
+      "camera": 70,
+      "region": "whole frame",
+      "pixels": 540000,
+      "priorError": 0.2176359162430404,
+      "candidateError": 0.2139248244977003,
+      "relativeReduction": 0.017051835052794395
+    }
+  ],
+  "maxDriverErrorM": 0.0
+}
