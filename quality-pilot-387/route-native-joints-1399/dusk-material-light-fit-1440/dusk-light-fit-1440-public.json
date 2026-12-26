@@ -1,0 +1,146 @@
+{
+  "fitSourceCameraCount": 85,
+  "geometryReserveSourceCameraCount": 28,
+  "materialSeparatedSamples": 119389,
+  "realLampCount": 42,
+  "models": [
+    {
+      "directionalFraction": 0.0,
+      "individualLampWeights": false,
+      "training": {
+        "ambientError": 0.1933773293214686,
+        "candidateError": 0.18385950610817564,
+        "cameraWins": 65,
+        "meanReductionPct": 4.921891954289337
+      },
+      "reserve": {
+        "ambientError": 0.20567455009690352,
+        "candidateError": 0.1847916551277706,
+        "cameraWins": 25,
+        "meanReductionPct": 10.153368493716874
+      },
+      "fitNonzeroWeights": 1
+    },
+    {
+      "directionalFraction": 0.0,
+      "individualLampWeights": true,
+      "training": {
+        "ambientError": 0.1933773293214686,
+        "candidateError": 0.16531507629285008,
+        "cameraWins": 75,
+        "meanReductionPct": 14.511656111440075
+      },
+      "reserve": {
+        "ambientError": 0.20567455009690352,
+        "candidateError": 0.1694835151871112,
+        "cameraWins": 27,
+        "meanReductionPct": 17.596263073258665
+      },
+      "fitNonzeroWeights": 34
+    },
+    {
+      "directionalFraction": 0.5,
+      "individualLampWeights": false,
+      "training": {
+        "ambientError": 0.1933773293214686,
+        "candidateError": 0.18400101183407472,
+        "cameraWins": 67,
+        "meanReductionPct": 4.848715989766705
+      },
+      "reserve": {
+        "ambientError": 0.20567455009690352,
+        "candidateError": 0.18493045319147808,
+        "cameraWins": 26,
+        "meanReductionPct": 10.085884177527982
+      },
+      "fitNonzeroWeights": 1
+    },
+    {
+      "directionalFraction": 0.5,
+      "individualLampWeights": true,
+      "training": {
+        "ambientError": 0.1933773293214686,
+        "candidateError": 0.16430865400873015,
+        "cameraWins": 74,
+        "meanReductionPct": 15.032100926585324
+      },
+      "reserve": {
+        "ambientError": 0.20567455009690352,
+        "candidateError": 0.168276692933329,
+        "cameraWins": 27,
+        "meanReductionPct": 18.1830261186688
+      },
+      "fitNonzeroWeights": 34
+    },
+    {
+      "directionalFraction": 1.0,
+      "individualLampWeights": false,
+      "training": {
+        "ambientError": 0.1933773293214686,
+        "candidateError": 0.1841308342639174,
+        "cameraWins": 68,
+        "meanReductionPct": 4.781581734526852
+      },
+      "reserve": {
+        "ambientError": 0.20567455009690352,
+        "candidateError": 0.18510548727158435,
+        "cameraWins": 25,
+        "meanReductionPct": 10.000781728039787
+      },
+      "fitNonzeroWeights": 1
+    },
+    {
+      "directionalFraction": 1.0,
+      "individualLampWeights": true,
+      "training": {
+        "ambientError": 0.1933773293214686,
+        "candidateError": 0.16424245265610124,
+        "cameraWins": 75,
+        "meanReductionPct": 15.066335214989868
+      },
+      "reserve": {
+        "ambientError": 0.20567455009690352,
+        "candidateError": 0.16829027077714073,
+        "cameraWins": 26,
+        "meanReductionPct": 18.176424502763812
+      },
+      "fitNonzeroWeights": 34
+    }
+  ],
+  "bestIndividual": {
+    "directionalFraction": 0.5,
+    "individualLampWeights": true,
+    "training": {
+      "ambientError": 0.1933773293214686,
+      "candidateError": 0.16430865400873015,
+      "cameraWins": 74,
+      "meanReductionPct": 15.032100926585324
+    },
+    "reserve": {
+      "ambientError": 0.20567455009690352,
+      "candidateError": 0.168276692933329,
+      "cameraWins": 27,
+      "meanReductionPct": 18.1830261186688
+    },
+    "fitNonzeroWeights": 34
+  },
+  "bestShared": {
+    "directionalFraction": 0.0,
+    "individualLampWeights": false,
+    "training": {
+      "ambientError": 0.1933773293214686,
+      "candidateError": 0.18385950610817564,
+      "cameraWins": 65,
+      "meanReductionPct": 4.921891954289337
+    },
+    "reserve": {
+      "ambientError": 0.20567455009690352,
+      "candidateError": 0.1847916551277706,
+      "cameraWins": 25,
+      "meanReductionPct": 10.153368493716874
+    },
+    "fitNonzeroWeights": 1
+  },
+  "qualifiedIndividualSourceFit": true,
+  "limits": "Approximate linear centered log-luminance per known actual material class within each source camera. Lamp basis uses real positions but not actual measured light output, visibility or dynamic cast shadows. No whole appearance heldout used, actual scene selection requires physical calibration and independent render."
+}

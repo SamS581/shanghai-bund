@@ -1,0 +1,79 @@
+{
+  "sourceCamerasAnalyzed": 144,
+  "usableCameraDistributions": 144,
+  "classes": [
+    "dark neutral",
+    "medium neutral",
+    "light neutral",
+    "warm red",
+    "warm tan/olive",
+    "muted green",
+    "cool blue/cyan",
+    "muted purple"
+  ],
+  "displayAnalogueSwatches": [
+    "#252833",
+    "#797b7b",
+    "#e2ded8",
+    "#b94847",
+    "#968057",
+    "#45674d",
+    "#416586",
+    "#725d83"
+  ],
+  "regions": {
+    "upper": {
+      "fitCameraCount": 108,
+      "geometryReserveCameraCount": 36,
+      "fitCameraBalancedFraction": [
+        0.38257648773142877,
+        0.3075953872485003,
+        0.143570296155792,
+        0.10262347907607211,
+        0.04070439049330378,
+        0.000917468371015283,
+        0.009871099172792629,
+        0.012141391751095361
+      ],
+      "geometryReserveCameraBalancedFraction": [
+        0.3846420393420621,
+        0.30720990984699803,
+        0.1480015614791539,
+        0.09874265052444076,
+        0.039727978495999704,
+        0.0012312168091169816,
+        0.013093458214570903,
+        0.007351185287657676
+      ],
+      "totalVariationDistance": 0.010032924413875266,
+      "fitTotalSamples": 108227
+    },
+    "lower": {
+      "fitCameraCount": 108,
+      "geometryReserveCameraCount": 36,
+      "fitCameraBalancedFraction": [
+        0.3954701917395614,
+        0.34532451466637154,
+        0.11916757139879998,
+        0.07435618444599845,
+        0.04479363184566911,
+        0.0034115090521867376,
+        0.007976572680149731,
+        0.009499824171262805
+      ],
+      "geometryReserveCameraBalancedFraction": [
+        0.4075031555194567,
+        0.3442866235436257,
+        0.11834881819412492,
+        0.07061218504454234,
+        0.03972885995226245,
+        0.0035433324304721767,
+        0.009994236548979029,
+        0.0059827887665367015
+      ],
+      "totalVariationDistance": 0.014182451027009914,
+      "fitTotalSamples": 120348
+    }
+  },
+  "limits": "Approximate anonymous semantic-mask interior body color aggregate, not clothing segmentation ground truth, actual material reflectance or demographic information. Source illumination, occlusion and body posture affect color. Only class fractions retained."
+}
