@@ -1,0 +1,13 @@
+{
+  "trainEdges": 5662,
+  "reservedEdgesExcluded": 1394,
+  "uniqueFeatureNodes": 5430,
+  "trackComponents": 1613,
+  "eligibleThreeViewTracks": 672,
+  "acceptedThreeViewTracks": 457,
+  "crossJoinTracks": 207,
+  "near20mTracks": 18,
+  "medianReprojectionDeg": 0.03392900351373953,
+  "medianBaselineM": 15.489027087768926,
+  "limits": "Three-view triangulated candidate landmarks; moving/static classification not independently verified, track geometry not dense reconstruction. Only training edges used. Whole photo holdouts still untouched."
+}
