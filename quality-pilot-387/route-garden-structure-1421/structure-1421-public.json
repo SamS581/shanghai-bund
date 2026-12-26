@@ -1,0 +1,641 @@
+{
+  "trainingFitCameras": 108,
+  "geometryReserveCameras": 36,
+  "staticElevatedStereoSamples": 68688,
+  "fitSamples": 51131,
+  "reserveSamples": 17557,
+  "intervalsAudited": 33,
+  "qualifiedIsolatedBins": 0,
+  "continuousSegments": 0,
+  "qualifiedContinuousLengthM": 0.0,
+  "rows": [
+    {
+      "rangeM": [
+        -200.0,
+        -196.0
+      ],
+      "stationM": -198.0,
+      "fitOffsetM": -0.5247753262519836,
+      "supportedHeightM": 0.7849999999999999,
+      "fitCameraCount": 4,
+      "fitCameraMADm": 0.04316733777523041,
+      "reserveCameraCount": 2,
+      "reservePoints": 79,
+      "priorBorderReservePoints": 33,
+      "reserveHeightBins": 7,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.20307645201683044,
+      "priorReferenceResidualM": 0.5407405197620392,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -124.0,
+        -120.0
+      ],
+      "stationM": -122.0,
+      "fitOffsetM": -1.0914533138275146,
+      "supportedHeightM": 0.68,
+      "fitCameraCount": 7,
+      "fitCameraMADm": 0.01124727725982666,
+      "reserveCameraCount": 2,
+      "reservePoints": 30,
+      "priorBorderReservePoints": 11,
+      "reserveHeightBins": 7,
+      "reserveLongitudinalBins": 2,
+      "reserveCameraResidualM": 0.2190539389848709,
+      "priorReferenceResidualM": 1.2686626315116882,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -112.0,
+        -108.0
+      ],
+      "stationM": -110.0,
+      "fitOffsetM": 0.9731056690216064,
+      "supportedHeightM": 0.48000000000000004,
+      "fitCameraCount": 4,
+      "fitCameraMADm": 0.005130648612976074,
+      "reserveCameraCount": 1,
+      "reservePoints": 36,
+      "priorBorderReservePoints": 0,
+      "reserveHeightBins": 4,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.1383368968963623,
+      "priorReferenceResidualM": 1.0795259475708008,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        76.0,
+        80.0
+      ],
+      "stationM": 78.0,
+      "fitOffsetM": -0.12272579967975616,
+      "supportedHeightM": 0.58,
+      "fitCameraCount": 4,
+      "fitCameraMADm": 0.005881182849407196,
+      "reserveCameraCount": 1,
+      "reservePoints": 90,
+      "priorBorderReservePoints": 86,
+      "reserveHeightBins": 5,
+      "reserveLongitudinalBins": 2,
+      "reserveCameraResidualM": 0.12360630184412003,
+      "priorReferenceResidualM": 0.16839870810508728,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        92.0,
+        96.0
+      ],
+      "stationM": 94.0,
+      "fitOffsetM": -2.049612522125244,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.046598196029663086,
+      "reserveCameraCount": 2,
+      "reservePoints": 39,
+      "priorBorderReservePoints": 12,
+      "reserveHeightBins": 9,
+      "reserveLongitudinalBins": 3,
+      "reserveCameraResidualM": 0.1978045105934143,
+      "priorReferenceResidualM": 2.1725857257843018,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        96.0,
+        100.0
+      ],
+      "stationM": 98.0,
+      "fitOffsetM": -2.0541913509368896,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 5,
+      "fitCameraMADm": 0.007903814315795898,
+      "reserveCameraCount": 2,
+      "reservePoints": 29,
+      "priorBorderReservePoints": 6,
+      "reserveHeightBins": 7,
+      "reserveLongitudinalBins": 2,
+      "reserveCameraResidualM": 0.21014189720153809,
+      "priorReferenceResidualM": 2.109966278076172,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        104.0,
+        108.0
+      ],
+      "stationM": 106.0,
+      "fitOffsetM": -1.0468471050262451,
+      "supportedHeightM": 0.68,
+      "fitCameraCount": 7,
+      "fitCameraMADm": 0.018590569496154785,
+      "reserveCameraCount": 3,
+      "reservePoints": 18,
+      "priorBorderReservePoints": 17,
+      "reserveHeightBins": 6,
+      "reserveLongitudinalBins": 3,
+      "reserveCameraResidualM": 0.23721343278884888,
+      "priorReferenceResidualM": 1.1041135787963867,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        108.0,
+        112.0
+      ],
+      "stationM": 110.0,
+      "fitOffsetM": -0.6271650195121765,
+      "supportedHeightM": 0.615,
+      "fitCameraCount": 8,
+      "fitCameraMADm": 0.03704416751861572,
+      "reserveCameraCount": 2,
+      "reservePoints": 21,
+      "priorBorderReservePoints": 17,
+      "reserveHeightBins": 6,
+      "reserveLongitudinalBins": 3,
+      "reserveCameraResidualM": 0.24120795726776123,
+      "priorReferenceResidualM": 0.6721340417861938,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        116.0,
+        120.0
+      ],
+      "stationM": 118.0,
+      "fitOffsetM": -2.7120673656463623,
+      "supportedHeightM": 0.755,
+      "fitCameraCount": 7,
+      "fitCameraMADm": 0.022095680236816406,
+      "reserveCameraCount": 2,
+      "reservePoints": 32,
+      "priorBorderReservePoints": 0,
+      "reserveHeightBins": 6,
+      "reserveLongitudinalBins": 3,
+      "reserveCameraResidualM": 0.24078655242919922,
+      "priorReferenceResidualM": 2.7628607749938965,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        152.0,
+        156.0
+      ],
+      "stationM": 154.0,
+      "fitOffsetM": 0.13228687644004822,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 7,
+      "fitCameraMADm": 0.003744080662727356,
+      "reserveCameraCount": 1,
+      "reservePoints": 54,
+      "priorBorderReservePoints": 57,
+      "reserveHeightBins": 6,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.16315527260303497,
+      "priorReferenceResidualM": 0.14589738845825195,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        156.0,
+        160.0
+      ],
+      "stationM": 158.0,
+      "fitOffsetM": -0.5982997417449951,
+      "supportedHeightM": 0.68,
+      "fitCameraCount": 4,
+      "fitCameraMADm": 0.0253007709980011,
+      "reserveCameraCount": 1,
+      "reservePoints": 10,
+      "priorBorderReservePoints": 4,
+      "reserveHeightBins": 3,
+      "reserveLongitudinalBins": 1,
+      "reserveCameraResidualM": 0.07143381237983704,
+      "priorReferenceResidualM": 0.5975462794303894,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        180.0,
+        184.0
+      ],
+      "stationM": 182.0,
+      "fitOffsetM": 2.9916977882385254,
+      "supportedHeightM": 0.58,
+      "fitCameraCount": 8,
+      "fitCameraMADm": 0.0207749605178833,
+      "reserveCameraCount": 2,
+      "reservePoints": 32,
+      "priorBorderReservePoints": 20,
+      "reserveHeightBins": 5,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.20375031232833862,
+      "priorReferenceResidualM": 2.787947416305542,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        184.0,
+        188.0
+      ],
+      "stationM": 186.0,
+      "fitOffsetM": 2.750412940979004,
+      "supportedHeightM": 0.39,
+      "fitCameraCount": 4,
+      "fitCameraMADm": 0.042257070541381836,
+      "reserveCameraCount": 1,
+      "reservePoints": 21,
+      "priorBorderReservePoints": 24,
+      "reserveHeightBins": 3,
+      "reserveLongitudinalBins": 3,
+      "reserveCameraResidualM": 0.2878236770629883,
+      "priorReferenceResidualM": 2.489778995513916,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        192.0,
+        196.0
+      ],
+      "stationM": 194.0,
+      "fitOffsetM": 1.3067715167999268,
+      "supportedHeightM": 0.73,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.02384239435195923,
+      "reserveCameraCount": 2,
+      "reservePoints": 40,
+      "priorBorderReservePoints": 11,
+      "reserveHeightBins": 4,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.1644945740699768,
+      "priorReferenceResidualM": 1.164920687675476,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        196.0,
+        200.0
+      ],
+      "stationM": 198.0,
+      "fitOffsetM": 0.11264168471097946,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.05322960019111633,
+      "reserveCameraCount": 2,
+      "reservePoints": 32,
+      "priorBorderReservePoints": 26,
+      "reserveHeightBins": 6,
+      "reserveLongitudinalBins": 3,
+      "reserveCameraResidualM": 0.2166757732629776,
+      "priorReferenceResidualM": 0.2561764717102051,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        200.0,
+        204.0
+      ],
+      "stationM": 202.0,
+      "fitOffsetM": 0.01745179109275341,
+      "supportedHeightM": 0.48499999999999993,
+      "fitCameraCount": 7,
+      "fitCameraMADm": 0.019035132601857185,
+      "reserveCameraCount": 3,
+      "reservePoints": 64,
+      "priorBorderReservePoints": 60,
+      "reserveHeightBins": 4,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.21278952062129974,
+      "priorReferenceResidualM": 0.22721342742443085,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        204.0,
+        208.0
+      ],
+      "stationM": 206.0,
+      "fitOffsetM": 0.37410682439804077,
+      "supportedHeightM": 0.78,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.026924043893814087,
+      "reserveCameraCount": 3,
+      "reservePoints": 32,
+      "priorBorderReservePoints": 33,
+      "reserveHeightBins": 4,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.22810733318328857,
+      "priorReferenceResidualM": 0.40519410371780396,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        208.0,
+        212.0
+      ],
+      "stationM": 210.0,
+      "fitOffsetM": -0.744739294052124,
+      "supportedHeightM": 0.5449999999999999,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.02860274910926819,
+      "reserveCameraCount": 2,
+      "reservePoints": 14,
+      "priorBorderReservePoints": 56,
+      "reserveHeightBins": 4,
+      "reserveLongitudinalBins": 3,
+      "reserveCameraResidualM": 0.31076639890670776,
+      "priorReferenceResidualM": 0.5305300951004028,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        212.0,
+        216.0
+      ],
+      "stationM": 214.0,
+      "fitOffsetM": 0.13221800327301025,
+      "supportedHeightM": 0.49,
+      "fitCameraCount": 4,
+      "fitCameraMADm": 0.03986600041389465,
+      "reserveCameraCount": 2,
+      "reservePoints": 28,
+      "priorBorderReservePoints": 12,
+      "reserveHeightBins": 4,
+      "reserveLongitudinalBins": 3,
+      "reserveCameraResidualM": 0.18801777064800262,
+      "priorReferenceResidualM": 0.24819016456604004,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        224.0,
+        228.0
+      ],
+      "stationM": 226.0,
+      "fitOffsetM": 1.0766438245773315,
+      "supportedHeightM": 0.6399999999999999,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.03420752286911011,
+      "reserveCameraCount": 3,
+      "reservePoints": 61,
+      "priorBorderReservePoints": 2,
+      "reserveHeightBins": 6,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.17366661131381989,
+      "priorReferenceResidualM": 1.078518271446228,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        232.0,
+        236.0
+      ],
+      "stationM": 234.0,
+      "fitOffsetM": -1.5556602478027344,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 4,
+      "fitCameraMADm": 0.025738060474395752,
+      "reserveCameraCount": 2,
+      "reservePoints": 15,
+      "priorBorderReservePoints": 0,
+      "reserveHeightBins": 6,
+      "reserveLongitudinalBins": 2,
+      "reserveCameraResidualM": 0.24741029739379883,
+      "priorReferenceResidualM": 1.3833719491958618,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        236.0,
+        240.0
+      ],
+      "stationM": 238.0,
+      "fitOffsetM": -0.297709584236145,
+      "supportedHeightM": 0.78,
+      "fitCameraCount": 7,
+      "fitCameraMADm": 0.02997317910194397,
+      "reserveCameraCount": 1,
+      "reservePoints": 65,
+      "priorBorderReservePoints": 39,
+      "reserveHeightBins": 8,
+      "reserveLongitudinalBins": 3,
+      "reserveCameraResidualM": 0.1995314061641693,
+      "priorReferenceResidualM": 0.395113468170166,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        240.0,
+        244.0
+      ],
+      "stationM": 242.0,
+      "fitOffsetM": -0.020438073202967644,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 5,
+      "fitCameraMADm": 0.024744706228375435,
+      "reserveCameraCount": 2,
+      "reservePoints": 99,
+      "priorBorderReservePoints": 97,
+      "reserveHeightBins": 8,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.2616017609834671,
+      "priorReferenceResidualM": 0.2790129706263542,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        244.0,
+        248.0
+      ],
+      "stationM": 246.0,
+      "fitOffsetM": 0.11539825797080994,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 5,
+      "fitCameraMADm": 0.009348973631858826,
+      "reserveCameraCount": 2,
+      "reservePoints": 243,
+      "priorBorderReservePoints": 189,
+      "reserveHeightBins": 9,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.160482719540596,
+      "priorReferenceResidualM": 0.15037882700562477,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        248.0,
+        252.0
+      ],
+      "stationM": 250.0,
+      "fitOffsetM": -0.24535822868347168,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 8,
+      "fitCameraMADm": 0.01759672909975052,
+      "reserveCameraCount": 2,
+      "reservePoints": 113,
+      "priorBorderReservePoints": 101,
+      "reserveHeightBins": 8,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.18651290237903595,
+      "priorReferenceResidualM": 0.2764933109283447,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        252.0,
+        256.0
+      ],
+      "stationM": 254.0,
+      "fitOffsetM": -0.45116543769836426,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.02296370267868042,
+      "reserveCameraCount": 1,
+      "reservePoints": 88,
+      "priorBorderReservePoints": 67,
+      "reserveHeightBins": 6,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.15825054049491882,
+      "priorReferenceResidualM": 0.3072948157787323,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        256.0,
+        260.0
+      ],
+      "stationM": 258.0,
+      "fitOffsetM": -0.2685772478580475,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 5,
+      "fitCameraMADm": 0.020399123430252075,
+      "reserveCameraCount": 2,
+      "reservePoints": 50,
+      "priorBorderReservePoints": 22,
+      "reserveHeightBins": 7,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.21349100023508072,
+      "priorReferenceResidualM": 0.38014934957027435,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        264.0,
+        268.0
+      ],
+      "stationM": 266.0,
+      "fitOffsetM": -0.7141715288162231,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.006107628345489502,
+      "reserveCameraCount": 2,
+      "reservePoints": 157,
+      "priorBorderReservePoints": 8,
+      "reserveHeightBins": 6,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.16053491830825806,
+      "priorReferenceResidualM": 0.7122111618518829,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        268.0,
+        272.0
+      ],
+      "stationM": 270.0,
+      "fitOffsetM": -0.5483335256576538,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 7,
+      "fitCameraMADm": 0.036069631576538086,
+      "reserveCameraCount": 2,
+      "reservePoints": 89,
+      "priorBorderReservePoints": 14,
+      "reserveHeightBins": 5,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.15612320601940155,
+      "priorReferenceResidualM": 0.5232175588607788,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        276.0,
+        280.0
+      ],
+      "stationM": 278.0,
+      "fitOffsetM": -0.6071872711181641,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 4,
+      "fitCameraMADm": 0.009855449199676514,
+      "reserveCameraCount": 1,
+      "reservePoints": 29,
+      "priorBorderReservePoints": 17,
+      "reserveHeightBins": 4,
+      "reserveLongitudinalBins": 2,
+      "reserveCameraResidualM": 0.19743505120277405,
+      "priorReferenceResidualM": 0.4109809994697571,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        280.0,
+        284.0
+      ],
+      "stationM": 282.0,
+      "fitOffsetM": -0.2604168653488159,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 5,
+      "fitCameraMADm": 0.02477194368839264,
+      "reserveCameraCount": 1,
+      "reservePoints": 162,
+      "priorBorderReservePoints": 56,
+      "reserveHeightBins": 7,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.1321902573108673,
+      "priorReferenceResidualM": 0.3331233859062195,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        284.0,
+        288.0
+      ],
+      "stationM": 286.0,
+      "fitOffsetM": -0.3704519271850586,
+      "supportedHeightM": 0.78,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.04369254410266876,
+      "reserveCameraCount": 2,
+      "reservePoints": 70,
+      "priorBorderReservePoints": 30,
+      "reserveHeightBins": 8,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.18580595403909683,
+      "priorReferenceResidualM": 0.36281445622444153,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        288.0,
+        292.0
+      ],
+      "stationM": 290.0,
+      "fitOffsetM": -0.231024831533432,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 6,
+      "fitCameraMADm": 0.019157283008098602,
+      "reserveCameraCount": 2,
+      "reservePoints": 73,
+      "priorBorderReservePoints": 57,
+      "reserveHeightBins": 7,
+      "reserveLongitudinalBins": 4,
+      "reserveCameraResidualM": 0.15204185247421265,
+      "priorReferenceResidualM": 0.28520792722702026,
+      "qualified": false
+    }
+  ],
+  "limits": "Relaxed static-semantic geometry candidate (ground-like returns constrained above ground; >=1 stereo support). Independent camera/vertical and longitudinal corroboration; could be another low object and not necessarily stone; no rear width, actual material or precise visual boundaries established. Existing central measured seat excluded. Continuous intervals only, whole appearance reserve never read. Verify active mesh and images before selection."
+}

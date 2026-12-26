@@ -1,0 +1,529 @@
+{
+  "nativeFitCameras": 108,
+  "nativeGeometryReserveCameras": 36,
+  "stationSpacingM": 0.4,
+  "testedStationCount": 1236,
+  "offsetGridCount": 143,
+  "protectedStationCount": 340,
+  "candidateStations": 165,
+  "reserveCandidateStations": 44,
+  "qualifiedStations": 0,
+  "qualifiedLengthM": 0.0,
+  "qualifiedIntervals": 0,
+  "qualifiedReserveStations": 0,
+  "qualifiedFitMeanGain": null,
+  "qualifiedReserveMeanBefore": null,
+  "qualifiedReserveMeanAfter": null,
+  "qualifiedMedianAbsXCorrectionM": null,
+  "qualifiedMedianAbsYCorrectionM": null,
+  "rows": [
+    {
+      "rangeM": [
+        -192.0,
+        -184.0
+      ],
+      "candidateStations": 9,
+      "reserveStations": 1,
+      "fitMeanGain": 0.39230382442474365,
+      "reserveMeanGain": -0.17235404253005981,
+      "reserveMedianGain": -0.17235404253005981,
+      "reserveFractionImproved": 0.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -184.0,
+        -176.0
+      ],
+      "candidateStations": 7,
+      "reserveStations": 4,
+      "fitMeanGain": 0.2333374172449112,
+      "reserveMeanGain": 0.1296251118183136,
+      "reserveMedianGain": 0.17173460125923157,
+      "reserveFractionImproved": 0.75,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -176.0,
+        -168.0
+      ],
+      "candidateStations": 1,
+      "reserveStations": 0,
+      "fitMeanGain": 0.5620306730270386,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -144.0,
+        -136.0
+      ],
+      "candidateStations": 2,
+      "reserveStations": 0,
+      "fitMeanGain": 0.32505011558532715,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -136.0,
+        -128.0
+      ],
+      "candidateStations": 3,
+      "reserveStations": 0,
+      "fitMeanGain": 0.48896560072898865,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -128.0,
+        -120.0
+      ],
+      "candidateStations": 5,
+      "reserveStations": 3,
+      "fitMeanGain": 0.4196282923221588,
+      "reserveMeanGain": 0.045337606221437454,
+      "reserveMedianGain": 0.044443368911743164,
+      "reserveFractionImproved": 0.6666666666666666,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -120.0,
+        -112.0
+      ],
+      "candidateStations": 7,
+      "reserveStations": 4,
+      "fitMeanGain": 0.5382426977157593,
+      "reserveMeanGain": 0.5896763205528259,
+      "reserveMedianGain": 0.6346762180328369,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -112.0,
+        -104.0
+      ],
+      "candidateStations": 7,
+      "reserveStations": 4,
+      "fitMeanGain": 0.4940188527107239,
+      "reserveMeanGain": -0.09137043356895447,
+      "reserveMedianGain": -0.05136895179748535,
+      "reserveFractionImproved": 0.5,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -104.0,
+        -96.0
+      ],
+      "candidateStations": 9,
+      "reserveStations": 0,
+      "fitMeanGain": 0.3858923017978668,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -96.0,
+        -88.0
+      ],
+      "candidateStations": 2,
+      "reserveStations": 1,
+      "fitMeanGain": 0.11953528225421906,
+      "reserveMeanGain": 0.30602437257766724,
+      "reserveMedianGain": 0.30602437257766724,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -64.0,
+        -56.0
+      ],
+      "candidateStations": 2,
+      "reserveStations": 0,
+      "fitMeanGain": 0.5499099493026733,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -56.0,
+        -48.0
+      ],
+      "candidateStations": 2,
+      "reserveStations": 0,
+      "fitMeanGain": 0.5314503312110901,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -48.0,
+        -40.0
+      ],
+      "candidateStations": 4,
+      "reserveStations": 1,
+      "fitMeanGain": 0.3436661660671234,
+      "reserveMeanGain": -0.6013115644454956,
+      "reserveMedianGain": -0.6013115644454956,
+      "reserveFractionImproved": 0.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -40.0,
+        -32.0
+      ],
+      "candidateStations": 9,
+      "reserveStations": 1,
+      "fitMeanGain": 0.48193031549453735,
+      "reserveMeanGain": 0.7085499167442322,
+      "reserveMedianGain": 0.7085499167442322,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -32.0,
+        -24.0
+      ],
+      "candidateStations": 5,
+      "reserveStations": 0,
+      "fitMeanGain": 0.4490085244178772,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        -24.0,
+        -16.0
+      ],
+      "candidateStations": 4,
+      "reserveStations": 0,
+      "fitMeanGain": 0.4287061095237732,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        0.0,
+        8.0
+      ],
+      "candidateStations": 5,
+      "reserveStations": 1,
+      "fitMeanGain": 0.4019804000854492,
+      "reserveMeanGain": 0.15012013912200928,
+      "reserveMedianGain": 0.15012013912200928,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        8.0,
+        16.0
+      ],
+      "candidateStations": 7,
+      "reserveStations": 1,
+      "fitMeanGain": 0.4521586000919342,
+      "reserveMeanGain": -0.7482752799987793,
+      "reserveMedianGain": -0.7482752799987793,
+      "reserveFractionImproved": 0.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        32.0,
+        40.0
+      ],
+      "candidateStations": 4,
+      "reserveStations": 0,
+      "fitMeanGain": 0.7059049606323242,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        40.0,
+        48.0
+      ],
+      "candidateStations": 3,
+      "reserveStations": 3,
+      "fitMeanGain": 0.21818876266479492,
+      "reserveMeanGain": 0.22166912257671356,
+      "reserveMedianGain": 0.04021841287612915,
+      "reserveFractionImproved": 0.6666666666666666,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        48.0,
+        56.0
+      ],
+      "candidateStations": 7,
+      "reserveStations": 3,
+      "fitMeanGain": 0.5318437218666077,
+      "reserveMeanGain": 0.6929035186767578,
+      "reserveMedianGain": 0.7383469343185425,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        56.0,
+        64.0
+      ],
+      "candidateStations": 4,
+      "reserveStations": 2,
+      "fitMeanGain": 0.6265981793403625,
+      "reserveMeanGain": 0.3959450125694275,
+      "reserveMedianGain": 0.3959450125694275,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        72.0,
+        80.0
+      ],
+      "candidateStations": 5,
+      "reserveStations": 0,
+      "fitMeanGain": 0.738747775554657,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        80.0,
+        88.0
+      ],
+      "candidateStations": 4,
+      "reserveStations": 0,
+      "fitMeanGain": 0.8638805150985718,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        88.0,
+        96.0
+      ],
+      "candidateStations": 2,
+      "reserveStations": 2,
+      "fitMeanGain": 0.5568567514419556,
+      "reserveMeanGain": 0.7037597894668579,
+      "reserveMedianGain": 0.7037597894668579,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        104.0,
+        112.0
+      ],
+      "candidateStations": 5,
+      "reserveStations": 1,
+      "fitMeanGain": 0.27514195442199707,
+      "reserveMeanGain": -0.24193531274795532,
+      "reserveMedianGain": -0.24193531274795532,
+      "reserveFractionImproved": 0.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        120.0,
+        128.0
+      ],
+      "candidateStations": 3,
+      "reserveStations": 0,
+      "fitMeanGain": 0.4865603744983673,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        128.0,
+        136.0
+      ],
+      "candidateStations": 2,
+      "reserveStations": 0,
+      "fitMeanGain": 0.3303236961364746,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        144.0,
+        152.0
+      ],
+      "candidateStations": 6,
+      "reserveStations": 4,
+      "fitMeanGain": 0.21698056161403656,
+      "reserveMeanGain": -0.008237697184085846,
+      "reserveMedianGain": -0.0717572569847107,
+      "reserveFractionImproved": 0.25,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        152.0,
+        160.0
+      ],
+      "candidateStations": 2,
+      "reserveStations": 2,
+      "fitMeanGain": 0.4224201440811157,
+      "reserveMeanGain": 0.3919265866279602,
+      "reserveMedianGain": 0.3919265866279602,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        160.0,
+        168.0
+      ],
+      "candidateStations": 1,
+      "reserveStations": 0,
+      "fitMeanGain": 0.5514500141143799,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        168.0,
+        176.0
+      ],
+      "candidateStations": 2,
+      "reserveStations": 0,
+      "fitMeanGain": 0.3439677059650421,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        176.0,
+        184.0
+      ],
+      "candidateStations": 1,
+      "reserveStations": 1,
+      "fitMeanGain": 0.7818900942802429,
+      "reserveMeanGain": 0.20729917287826538,
+      "reserveMedianGain": 0.20729917287826538,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        224.0,
+        232.0
+      ],
+      "candidateStations": 7,
+      "reserveStations": 3,
+      "fitMeanGain": 0.5475828051567078,
+      "reserveMeanGain": 0.034311432391405106,
+      "reserveMedianGain": 0.2524738907814026,
+      "reserveFractionImproved": 0.6666666666666666,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        232.0,
+        240.0
+      ],
+      "candidateStations": 5,
+      "reserveStations": 1,
+      "fitMeanGain": 0.4536059498786926,
+      "reserveMeanGain": 0.16723965108394623,
+      "reserveMedianGain": 0.16723965108394623,
+      "reserveFractionImproved": 1.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        240.0,
+        248.0
+      ],
+      "candidateStations": 1,
+      "reserveStations": 0,
+      "fitMeanGain": 0.2308506965637207,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        248.0,
+        256.0
+      ],
+      "candidateStations": 7,
+      "reserveStations": 1,
+      "fitMeanGain": 0.44707122445106506,
+      "reserveMeanGain": -0.48242026567459106,
+      "reserveMedianGain": -0.48242026567459106,
+      "reserveFractionImproved": 0.0,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        272.0,
+        280.0
+      ],
+      "candidateStations": 3,
+      "reserveStations": 0,
+      "fitMeanGain": 0.5380024313926697,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    },
+    {
+      "rangeM": [
+        280.0,
+        288.0
+      ],
+      "candidateStations": 1,
+      "reserveStations": 0,
+      "fitMeanGain": 0.561002254486084,
+      "reserveMeanGain": null,
+      "reserveMedianGain": null,
+      "reserveFractionImproved": null,
+      "qualified": false
+    }
+  ],
+  "limits": "Native line evidence only, compared to historical export, not exact active rail or triangulated mesh. No whole appearance holdout used. Must verify active baseline and physically constrained geometry, actual appearance reserve and translated walking views before selecting."
+}

@@ -1,0 +1,33 @@
+{
+  "trainingFitCameras": 108,
+  "geometryReserveCameras": 36,
+  "crossSupportedStaticMasonrySamples": 8421,
+  "fitSamples": 6842,
+  "reserveSamples": 1579,
+  "intervalsAudited": 1,
+  "qualifiedIsolatedBins": 0,
+  "continuousSegments": 0,
+  "qualifiedContinuousLengthM": 0.0,
+  "rows": [
+    {
+      "rangeM": [
+        92.0,
+        96.0
+      ],
+      "stationM": 94.0,
+      "fitOffsetM": -2.0562000274658203,
+      "supportedHeightM": 0.8,
+      "fitCameraCount": 4,
+      "fitCameraMADm": 0.019576668739318848,
+      "reserveCameraCount": 1,
+      "reservePoints": 25,
+      "priorBorderReservePoints": 3,
+      "reserveHeightBins": 8,
+      "reserveLongitudinalBins": 2,
+      "reserveCameraResidualM": 0.1919841766357422,
+      "priorReferenceResidualM": 2.195233106613159,
+      "qualified": false
+    }
+  ],
+  "limits": "Cross-supported semantic low masonry stereo; no rear width, actual material or precise visual boundaries established. Existing central measured seat excluded. Continuous intervals only, whole appearance reserve never read. Verify active mesh and images before selection."
+}

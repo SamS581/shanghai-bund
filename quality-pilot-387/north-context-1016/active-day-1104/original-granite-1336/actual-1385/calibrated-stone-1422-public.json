@@ -1,0 +1,102 @@
+{
+  "wholeAppearanceReserveCameras": 2,
+  "actualCalibratedWalkingRenders": 2,
+  "wholeGroundErrorReductionPct": [
+    16.86722268695089,
+    22.076457270669103
+  ],
+  "wholeGroundGrainErrorReductionPct": [
+    28.47878286802996,
+    28.31959983822977
+  ],
+  "localGroundErrorReductionPct": [
+    16.863622231180543,
+    22.076457270669103
+  ],
+  "qualifiedBothWholeRGBAndGrain": true,
+  "rows": [
+    {
+      "case": "held-00",
+      "regions": {
+        "whole": {
+          "pixels": 441156,
+          "priorMAE": 0.06305962800979614,
+          "calibratedMAE": 0.05242322012782097,
+          "RGBReductionPct": 16.86722268695089,
+          "priorGrainError": 0.03988050823989437,
+          "calibratedGrainError": 0.028523024891588054,
+          "grainReductionPct": 28.47878286802996
+        },
+        "light": {
+          "pixels": 27508,
+          "priorMAE": 0.03912631422281265,
+          "calibratedMAE": 0.06772638112306595,
+          "RGBReductionPct": -73.09675717826237,
+          "priorGrainError": 0.04246974090481033,
+          "calibratedGrainError": 0.02663355147261165,
+          "grainReductionPct": 37.28817057700721
+        },
+        "dark": {
+          "pixels": 14949,
+          "priorMAE": 0.15799260139465332,
+          "calibratedMAE": 0.030014989897608757,
+          "RGBReductionPct": 81.00228135200229,
+          "priorGrainError": 0.014953904107010259,
+          "calibratedGrainError": 0.009491115590229773,
+          "grainReductionPct": 36.5308515935954
+        },
+        "local": {
+          "pixels": 440187,
+          "priorMAE": 0.06302393972873688,
+          "calibratedMAE": 0.05239582061767578,
+          "RGBReductionPct": 16.863622231180543,
+          "priorGrainError": 0.03977804212452214,
+          "calibratedGrainError": 0.028412972348234145,
+          "grainReductionPct": 28.571214592992057
+        }
+      }
+    },
+    {
+      "case": "held-03",
+      "regions": {
+        "whole": {
+          "pixels": 441156,
+          "priorMAE": 0.05462914705276489,
+          "calibratedMAE": 0.04256896674633026,
+          "RGBReductionPct": 22.076457270669103,
+          "priorGrainError": 0.051631018941471776,
+          "calibratedGrainError": 0.037009320984846356,
+          "grainReductionPct": 28.31959983822977
+        },
+        "light": {
+          "pixels": 31598,
+          "priorMAE": 0.045024123042821884,
+          "calibratedMAE": 0.049769312143325806,
+          "RGBReductionPct": -10.539214935937412,
+          "priorGrainError": 0.043372982385894876,
+          "calibratedGrainError": 0.026590541834670918,
+          "grainReductionPct": 38.6933054358782
+        },
+        "dark": {
+          "pixels": 16686,
+          "priorMAE": 0.14216913282871246,
+          "calibratedMAE": 0.028201011940836906,
+          "RGBReductionPct": 80.16375891184909,
+          "priorGrainError": 0.03123129663804399,
+          "calibratedGrainError": 0.02571321490431631,
+          "grainReductionPct": 17.66843624099136
+        },
+        "local": {
+          "pixels": 441156,
+          "priorMAE": 0.05462914705276489,
+          "calibratedMAE": 0.04256896674633026,
+          "RGBReductionPct": 22.076457270669103,
+          "priorGrainError": 0.051631018941471776,
+          "calibratedGrainError": 0.037009320984846356,
+          "grainReductionPct": 28.31959983822977
+        }
+      }
+    }
+  ],
+  "limits": "Two frozen whole-photo daytime reserves (fixed native crop/masks) and two actual translated 1.65m walking-eye views. Physical stone profile, stripe and albedo candidate; not exact joints everywhere, remaining ground patch transitions and broader realism limitations."
+}
