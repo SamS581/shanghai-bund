@@ -1,0 +1,85 @@
+{
+  "sourceFitCameraGroups": 97,
+  "sourceGeometryReserveCameraGroups": 32,
+  "fitNearRadianceCorrelationM": [
+    0.18484073638916015,
+    0.2790126809477806
+  ],
+  "reserveNearRadianceCorrelationM": [
+    0.19119083270430565,
+    0.29901147779077286
+  ],
+  "independentRelativeScaleDifference": [
+    0.03435442013050695,
+    0.07167701760026887
+  ],
+  "metricAnisotropyRatioAlongCross": 1.5094761382055557,
+  "inferredFundamentalPeriodM": 0.9083867846533353,
+  "fields": [
+    {
+      "heightFile": "water-height-0-1467.png",
+      "sha256": "bac7f8aaaad3e384e1854617548f9e61d3c421ab9e840df66033546d35b9d3ee",
+      "periodM": 32.0,
+      "resolution": 1024,
+      "texelM": 0.03125,
+      "heightSpanM": 0.14116187393665314,
+      "inferredHeightStdM": 0.016499251127243042,
+      "inferredSlopeRMS": 0.12000000476837158,
+      "slopeP90": 0.18332061171531677,
+      "meanBoundaryDeltaM": 0.0019817370921373367,
+      "meanInteriorDeltaM": 0.002106239553540945,
+      "bands": [
+        {
+          "nominalPeriodPriorM": 0.36335471386133417,
+          "inferredRmsSlopeContribution": 0.042,
+          "logBandWidth": 0.38
+        },
+        {
+          "nominalPeriodPriorM": 0.9083867846533353,
+          "inferredRmsSlopeContribution": 0.096,
+          "logBandWidth": 0.46
+        },
+        {
+          "nominalPeriodPriorM": 2.2709669616333383,
+          "inferredRmsSlopeContribution": 0.055,
+          "logBandWidth": 0.52
+        }
+      ]
+    },
+    {
+      "heightFile": "water-height-1-1467.png",
+      "sha256": "fb82268e21ded0f7676ea05f2ba4a2cade29f608dcc803c44b779480160042c5",
+      "periodM": 43.7,
+      "resolution": 1024,
+      "texelM": 0.04267578125,
+      "heightSpanM": 0.15276041626930237,
+      "inferredHeightStdM": 0.01653771661221981,
+      "inferredSlopeRMS": 0.12000000476837158,
+      "slopeP90": 0.18366433680057526,
+      "meanBoundaryDeltaM": 0.0031299786642193794,
+      "meanInteriorDeltaM": 0.0029257871210575104,
+      "bands": [
+        {
+          "nominalPeriodPriorM": 0.36335471386133417,
+          "inferredRmsSlopeContribution": 0.042,
+          "logBandWidth": 0.38
+        },
+        {
+          "nominalPeriodPriorM": 0.9083867846533353,
+          "inferredRmsSlopeContribution": 0.096,
+          "logBandWidth": 0.46
+        },
+        {
+          "nominalPeriodPriorM": 2.2709669616333383,
+          "inferredRmsSlopeContribution": 0.055,
+          "logBandWidth": 0.52
+        }
+      ]
+    }
+  ],
+  "blendWeights": [
+    0.8,
+    0.6
+  ],
+  "limits": "Actual computed continuous random-phase height/normal texture, not source photo, measured water heights or wavelength. Source native metric radiance-scale prior and inferred RMS slope only. Need actual independently withheld water appearance comparison, day/night translated views and future animation design."
+}

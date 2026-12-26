@@ -1,0 +1,69 @@
+{
+  "waterPlaneYAssumedM": -5.55,
+  "nativeSourceCamerasTested": 144,
+  "sourceRayRailCrestClearanceM": 0.23,
+  "uniqueQualifiedCameras": 134,
+  "groupStats": {
+    "fit": {
+      "near": {
+        "cameraGroups": 97,
+        "validSamples": 1160191,
+        "medianCorrelationM": {
+          "cross": 0.18484073638916015,
+          "along": 0.2790126809477806,
+          "diagPlus": 0.23300703904578898,
+          "diagMinus": 0.233742057535255
+        },
+        "medianRelativeRadianceRMS": 0.052362535148859024,
+        "medianStructureAnisotropy": 1.2986221301841143,
+        "dominantAxisDegModulo180": 97.09108654572516,
+        "orientationCoherence": 0.6432289358524591
+      },
+      "far": {
+        "cameraGroups": 95,
+        "validSamples": 578745,
+        "medianCorrelationM": {
+          "cross": 0.27422769784927364,
+          "along": 0.31470725566148755,
+          "diagPlus": 0.3278363032761607,
+          "diagMinus": 0.3297829136372873
+        },
+        "medianRelativeRadianceRMS": 0.05113353952765465,
+        "medianStructureAnisotropy": 1.2119966809578648,
+        "dominantAxisDegModulo180": 97.49147205538073,
+        "orientationCoherence": 0.4088420980723785
+      }
+    },
+    "reserve": {
+      "near": {
+        "cameraGroups": 32,
+        "validSamples": 399729,
+        "medianCorrelationM": {
+          "cross": 0.19119083270430565,
+          "along": 0.29901147779077286,
+          "diagPlus": 0.24487859022936115,
+          "diagMinus": 0.23935906434185072
+        },
+        "medianRelativeRadianceRMS": 0.051624834537506104,
+        "medianStructureAnisotropy": 1.322340158130237,
+        "dominantAxisDegModulo180": 92.65671040868953,
+        "orientationCoherence": 0.847571358485599
+      },
+      "far": {
+        "cameraGroups": 32,
+        "validSamples": 201526,
+        "medianCorrelationM": {
+          "cross": 0.277238547205925,
+          "along": 0.3237753114849329,
+          "diagPlus": 0.3331298699516113,
+          "diagMinus": 0.3258911874422823
+        },
+        "medianRelativeRadianceRMS": 0.04764738120138645,
+        "medianStructureAnisotropy": 1.2339245239254932,
+        "dominantAxisDegModulo180": 95.1330920584077,
+        "orientationCoherence": 0.666820514684731
+      }
+    }
+  },
+  "limits": "World-metric approximate radiance texture from moving water on assumed plane, native Jacobian and source-ray curved rail crest visibility checked. Correlation/anisotropy depends on specular lighting and water motion, not exact height spectrum, period, current, or persistent texture. Independent TRAIN-role source camera reserve, whole appearance holds excluded."
+}
