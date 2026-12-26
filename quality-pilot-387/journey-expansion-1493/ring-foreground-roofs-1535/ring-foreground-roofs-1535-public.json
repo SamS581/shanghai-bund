@@ -1,0 +1,47 @@
+{
+  "roofs": [
+    {
+      "id": "1211163027",
+      "oldRoofY": 26.6,
+      "candidateRoofY": -0.0006675001838985734,
+      "method": "fixed aerial pose, projected roof corner y fit",
+      "fitMedianVerticalPx": 2.6254294244934044,
+      "reserveVerticalPx": 1.0822104387175386,
+      "oldReserveVerticalPx": 171.75510862159592,
+      "color": "green roof retail"
+    },
+    {
+      "id": "1211163026",
+      "oldRoofY": 30.6,
+      "candidateRoofY": 1.0,
+      "method": "photo-confirmed low clipped green roof, candidate only",
+      "color": "green roof retail"
+    },
+    {
+      "id": "166125926",
+      "oldRoofY": 30.6,
+      "candidateRoofY": 2.0,
+      "method": "photo-visible low white canopy volume, candidate only",
+      "color": "light roof pavilion"
+    }
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:\u660e\u73e0\u73af.jpg",
+  "actualAudit": {
+    "samples": 1080,
+    "actualSceneRaycast": true,
+    "firstVisibleObjectCounts": {
+      "ring_or_ring_connector": 832,
+      "solid east context 1211163027": 192,
+      "solid east context 1211163026": 12,
+      "solid east context 166125926": 44
+    },
+    "candidateAerialCameraWorldM": [
+      874.2232341982018,
+      95.3020433957275,
+      -231.56733073825637
+    ],
+    "hiddenLegacyPearlShell": true,
+    "limits": "Shape-fitted approximate camera, target ring points not proof real line-of-sight. Wrong generic building heights are candidates for correction, no deletion performed."
+  },
+  "limits": "Approximate source pose not surveyed; one reserved roof corner, two weakly constrained heights. Candidate correction retains mapped footprints and is limited to new context, no deletion or overclaim actual roof dimensions. Need render and low-level source checks."
+}

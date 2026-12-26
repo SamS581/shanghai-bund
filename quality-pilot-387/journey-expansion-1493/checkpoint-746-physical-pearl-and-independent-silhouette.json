@@ -1,0 +1,362 @@
+{
+  "checkpoint": 746,
+  "dimensionConstrainedTower": {
+    "axisXZ": [
+      870.7398954988998,
+      -250.84762117693327
+    ],
+    "baseYAssumed": -3.43,
+    "towerHeightM": 468,
+    "verticalShaftDiameterM": 9,
+    "inclinSupportDiameterM": 7,
+    "lowerSphereDiameterM": 50,
+    "lowerSphereCenterHeightM": 93,
+    "upperSphereDiameterM": 45,
+    "upperSphereCenterHeightM": 272.5,
+    "topSphereDiameterM": 14,
+    "topSphereCenterHeightM": 342,
+    "galleryFloorY": 255.57,
+    "inclinedSupportFit": [
+      {
+        "sourceParts": 10,
+        "footXZ": [
+          892.0540006849028,
+          -303.4381721131508
+        ],
+        "topXZ": [
+          871.7129800605235,
+          -253.46353614297476
+        ],
+        "angleDeg": 59.87901341868554,
+        "mappedFitRMSM": 0.16829557243376284
+      },
+      {
+        "sourceParts": 10,
+        "footXZ": [
+          908.8335497095541,
+          -208.45580278373612
+        ],
+        "topXZ": [
+          872.6991531127983,
+          -248.5331147434287
+        ],
+        "angleDeg": 59.87617662652021,
+        "mappedFitRMSM": 0.1706852463285339
+      },
+      {
+        "sourceParts": 10,
+        "footXZ": [
+          814.3396502490119,
+          -242.61491655521345
+        ],
+        "topXZ": [
+          867.7281240161673,
+          -250.46699372693834
+        ],
+        "angleDeg": 59.87575513354377,
+        "mappedFitRMSM": 0.1710725861691166
+      }
+    ],
+    "sourceMapShiftXZ": [
+      2.103119201530262,
+      -6.6095556953665096
+    ],
+    "vertices": 200568,
+    "faces": 248656,
+    "materialsCount": 18,
+    "publishedEngineeringSources": [
+      "https://www.cnssce.org/50/201308/1220.html",
+      "https://tzb.jcu.edu.cn/info/1008/1013.htm",
+      "https://photo.china.com.cn/news/2013-11/01/content_30471168_3.htm",
+      "https://smgpictures.opg.cn/cn/newsCenter/newsInfo/1579741574330097664.html"
+    ],
+    "limits": "Independent metric structural approximation, not survey/engineering design. Glazing band tessellation, small service spheres, rails, lighting and podium detail inferred. Nominal deck base datum provisional; preserve older scene until actual near/far checks. No artistic source photo embedded."
+  },
+  "wholeReservedPhotosShapeCheck": {
+    "whollyReservedAppearanceViews": 8,
+    "shapeSourceResolution": [
+      1920,
+      960
+    ],
+    "knownPhysicalHeightAndDiameterUsed": true,
+    "commonSourceBiasFixedFromPriorTraining": -4.681023469474522,
+    "ablationOldAxis": {
+      "all24LandmarkMedianPx": 17.73332566108467,
+      "all24LandmarkMeanPx": 17.888861611636937,
+      "sphereMeanBoxIoU": 0.5284388232591795
+    },
+    "newConstrainedAxis": {
+      "all24LandmarkMedianPx": 2.3013064921339677,
+      "all24LandmarkMeanPx": 2.976640234933851,
+      "sphereMeanBoxIoU": 0.7756341979109199
+    },
+    "views": [
+      {
+        "reserveIndex": 0,
+        "oldAxis": {
+          "tipPx": 23.261543517271782,
+          "sphereCenterPx": [
+            23.632219042969243,
+            22.29230248351582
+          ],
+          "sphereBoxIoU": [
+            0.48742837387220317,
+            0.5286786587274686
+          ]
+        },
+        "newAxis": {
+          "tipPx": 1.9792403652598018,
+          "sphereCenterPx": [
+            3.8542725402850424,
+            3.0139820545327005
+          ],
+          "sphereBoxIoU": [
+            0.8032330566427576,
+            0.8142964301672664
+          ]
+        }
+      },
+      {
+        "reserveIndex": 1,
+        "oldAxis": {
+          "tipPx": 22.803008106202043,
+          "sphereCenterPx": [
+            21.469970152128436,
+            21.930193132030542
+          ],
+          "sphereBoxIoU": [
+            0.5747399097432703,
+            0.5599813444769495
+          ]
+        },
+        "newAxis": {
+          "tipPx": 2.3161577069486468,
+          "sphereCenterPx": [
+            4.878876734576096,
+            5.854561173563286
+          ],
+          "sphereBoxIoU": [
+            0.7869290687230784,
+            0.7892680555495302
+          ]
+        }
+      },
+      {
+        "reserveIndex": 2,
+        "oldAxis": {
+          "tipPx": 17.79311669129275,
+          "sphereCenterPx": [
+            18.720591499670824,
+            16.70110123235859
+          ],
+          "sphereBoxIoU": [
+            0.615802841207353,
+            0.635666269575667
+          ]
+        },
+        "newAxis": {
+          "tipPx": 2.644031643842767,
+          "sphereCenterPx": [
+            4.178747477495429,
+            6.952283569363299
+          ],
+          "sphereBoxIoU": [
+            0.7585267341104872,
+            0.7968955969567296
+          ]
+        }
+      },
+      {
+        "reserveIndex": 3,
+        "oldAxis": {
+          "tipPx": 16.799778915760545,
+          "sphereCenterPx": [
+            17.67353463087659,
+            18.69525001550024
+          ],
+          "sphereBoxIoU": [
+            0.515940435555088,
+            0.5038673397768534
+          ]
+        },
+        "newAxis": {
+          "tipPx": 0.9138486442986694,
+          "sphereCenterPx": [
+            7.418638648383893,
+            2.0939067394901945
+          ],
+          "sphereBoxIoU": [
+            0.6491564509119222,
+            0.7484066965906101
+          ]
+        }
+      },
+      {
+        "reserveIndex": 4,
+        "oldAxis": {
+          "tipPx": 12.381097623600924,
+          "sphereCenterPx": [
+            13.18592526385738,
+            14.773951158223728
+          ],
+          "sphereBoxIoU": [
+            0.5802009355534398,
+            0.5228824764790729
+          ]
+        },
+        "newAxis": {
+          "tipPx": 1.7919801767060686,
+          "sphereCenterPx": [
+            4.4720705960893135,
+            0.6514759765222247
+          ],
+          "sphereBoxIoU": [
+            0.7688090915124136,
+            0.8034115389973558
+          ]
+        }
+      },
+      {
+        "reserveIndex": 5,
+        "oldAxis": {
+          "tipPx": 15.774123716006523,
+          "sphereCenterPx": [
+            14.979117402415705,
+            14.894567751270815
+          ],
+          "sphereBoxIoU": [
+            0.45919398481825463,
+            0.4842855933645442
+          ]
+        },
+        "newAxis": {
+          "tipPx": 1.9452302864099538,
+          "sphereCenterPx": [
+            2.7945351480785994,
+            1.1821152960025243
+          ],
+          "sphereBoxIoU": [
+            0.7632602872857772,
+            0.7727936997841974
+          ]
+        }
+      },
+      {
+        "reserveIndex": 6,
+        "oldAxis": {
+          "tipPx": 14.914571455396706,
+          "sphereCenterPx": [
+            14.900918661080082,
+            15.782537426475038
+          ],
+          "sphereBoxIoU": [
+            0.49311908657462356,
+            0.4872536219403349
+          ]
+        },
+        "newAxis": {
+          "tipPx": 2.286455277319288,
+          "sphereCenterPx": [
+            1.7761106405584128,
+            1.4858891083173027
+          ],
+          "sphereBoxIoU": [
+            0.7880106518692546,
+            0.7422100071344241
+          ]
+        }
+      },
+      {
+        "reserveIndex": 7,
+        "oldAxis": {
+          "tipPx": 18.518889719735625,
+          "sphereCenterPx": [
+            18.857010160532294,
+            18.59735892111424
+          ],
+          "sphereBoxIoU": [
+            0.47947207162310607,
+            0.5265082288586417
+          ]
+        },
+        "newAxis": {
+          "tipPx": 1.4758304054764924,
+          "sphereCenterPx": [
+            3.7439686184753653,
+            1.735156810417053
+          ],
+          "sphereBoxIoU": [
+            0.7983103241336805,
+            0.8266294762052331
+          ]
+        }
+      }
+    ],
+    "limits": "Manual approximate bbox/antenna picks on held-out inputs, no model tuning. Bbox IoU checks geometry not photorealistic color or exact silhouette. Old axis with same physical dimensions, not full old mesh comparison."
+  },
+  "candidateLowPodiumRoofs": {
+    "roofs": [
+      {
+        "id": "1211163027",
+        "oldRoofY": 26.6,
+        "candidateRoofY": -0.0006675001838985734,
+        "method": "fixed aerial pose, projected roof corner y fit",
+        "fitMedianVerticalPx": 2.6254294244934044,
+        "reserveVerticalPx": 1.0822104387175386,
+        "oldReserveVerticalPx": 171.75510862159592,
+        "color": "green roof retail"
+      },
+      {
+        "id": "1211163026",
+        "oldRoofY": 30.6,
+        "candidateRoofY": 1.0,
+        "method": "photo-confirmed low clipped green roof, candidate only",
+        "color": "green roof retail"
+      },
+      {
+        "id": "166125926",
+        "oldRoofY": 30.6,
+        "candidateRoofY": 2.0,
+        "method": "photo-visible low white canopy volume, candidate only",
+        "color": "light roof pavilion"
+      }
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:\u660e\u73e0\u73af.jpg",
+    "actualAudit": {
+      "samples": 1080,
+      "actualSceneRaycast": true,
+      "firstVisibleObjectCounts": {
+        "ring_or_ring_connector": 832,
+        "solid east context 1211163027": 192,
+        "solid east context 1211163026": 12,
+        "solid east context 166125926": 44
+      },
+      "candidateAerialCameraWorldM": [
+        874.2232341982018,
+        95.3020433957275,
+        -231.56733073825637
+      ],
+      "hiddenLegacyPearlShell": true,
+      "limits": "Shape-fitted approximate camera, target ring points not proof real line-of-sight. Wrong generic building heights are candidates for correction, no deletion performed."
+    },
+    "limits": "Approximate source pose not surveyed; one reserved roof corner, two weakly constrained heights. Candidate correction retains mapped footprints and is limited to new context, no deletion or overclaim actual roof dimensions. Need render and low-level source checks."
+  },
+  "occlusionAudit": {
+    "samples": 1080,
+    "actualSceneRaycast": true,
+    "firstVisibleObjectCounts": {
+      "ring_or_ring_connector": 832,
+      "solid east context 1211163027": 192,
+      "solid east context 1211163026": 12,
+      "solid east context 166125926": 44
+    },
+    "candidateAerialCameraWorldM": [
+      874.2232341982018,
+      95.3020433957275,
+      -231.56733073825637
+    ],
+    "hiddenLegacyPearlShell": true,
+    "limits": "Shape-fitted approximate camera, target ring points not proof real line-of-sight. Wrong generic building heights are candidates for correction, no deletion performed."
+  },
+  "next": "Actual shared scene physical tower/day/night/glass and ring foreground render. Source dimensions not a survey. Do not claim actual integrated selection until physical comparisons."
+}

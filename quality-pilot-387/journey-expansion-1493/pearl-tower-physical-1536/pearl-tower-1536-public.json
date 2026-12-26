@@ -1,0 +1,72 @@
+{
+  "axisXZ": [
+    870.7398954988998,
+    -250.84762117693327
+  ],
+  "baseYAssumed": -3.43,
+  "towerHeightM": 468,
+  "verticalShaftDiameterM": 9,
+  "inclinSupportDiameterM": 7,
+  "lowerSphereDiameterM": 50,
+  "lowerSphereCenterHeightM": 93,
+  "upperSphereDiameterM": 45,
+  "upperSphereCenterHeightM": 272.5,
+  "topSphereDiameterM": 14,
+  "topSphereCenterHeightM": 342,
+  "galleryFloorY": 255.57,
+  "inclinedSupportFit": [
+    {
+      "sourceParts": 10,
+      "footXZ": [
+        892.0540006849028,
+        -303.4381721131508
+      ],
+      "topXZ": [
+        871.7129800605235,
+        -253.46353614297476
+      ],
+      "angleDeg": 59.87901341868554,
+      "mappedFitRMSM": 0.16829557243376284
+    },
+    {
+      "sourceParts": 10,
+      "footXZ": [
+        908.8335497095541,
+        -208.45580278373612
+      ],
+      "topXZ": [
+        872.6991531127983,
+        -248.5331147434287
+      ],
+      "angleDeg": 59.87617662652021,
+      "mappedFitRMSM": 0.1706852463285339
+    },
+    {
+      "sourceParts": 10,
+      "footXZ": [
+        814.3396502490119,
+        -242.61491655521345
+      ],
+      "topXZ": [
+        867.7281240161673,
+        -250.46699372693834
+      ],
+      "angleDeg": 59.87575513354377,
+      "mappedFitRMSM": 0.1710725861691166
+    }
+  ],
+  "sourceMapShiftXZ": [
+    2.103119201530262,
+    -6.6095556953665096
+  ],
+  "vertices": 200568,
+  "faces": 248656,
+  "materialsCount": 18,
+  "publishedEngineeringSources": [
+    "https://www.cnssce.org/50/201308/1220.html",
+    "https://tzb.jcu.edu.cn/info/1008/1013.htm",
+    "https://photo.china.com.cn/news/2013-11/01/content_30471168_3.htm",
+    "https://smgpictures.opg.cn/cn/newsCenter/newsInfo/1579741574330097664.html"
+  ],
+  "limits": "Independent metric structural approximation, not survey/engineering design. Glazing band tessellation, small service spheres, rails, lighting and podium detail inferred. Nominal deck base datum provisional; preserve older scene until actual near/far checks. No artistic source photo embedded."
+}
