@@ -1,0 +1,155 @@
+{
+  "fitCameras": [
+    60,
+    65,
+    73
+  ],
+  "candidateReserveCameras": [
+    62,
+    70
+  ],
+  "projectedMaterialsChanged": 6,
+  "sigmaM": 6,
+  "farFadeM": [
+    25,
+    50
+  ],
+  "limits": "Camera weighted source radiance is depth gated on same explicit mapped surfaces; irregular shape errors remain. Source62 and70 withheld only from these candidate fits, not previous pipeline. No screen-space photograph or new route.",
+  "views": [
+    {
+      "view": "source62",
+      "seconds": 61.87363839149475,
+      "cameraBlender": [
+        205.17312622070312,
+        -526.7780151367188,
+        1.077955961227417
+      ],
+      "evaluatedDriverPosition": [
+        205.17312622070312,
+        -526.7780151367188,
+        1.077955961227417
+      ],
+      "driverErrorM": 0.0
+    },
+    {
+      "view": "source70",
+      "seconds": 70.71334433555603,
+      "cameraBlender": [
+        219.44276428222656,
+        -554.0220947265625,
+        2.3492703437805176
+      ],
+      "evaluatedDriverPosition": [
+        219.44276428222656,
+        -554.0220947265625,
+        2.3492703437805176
+      ],
+      "driverErrorM": 0.0
+    },
+    {
+      "view": "source65",
+      "seconds": 44.83681058883667,
+      "cameraBlender": [
+        206.21429443359375,
+        -539.7555541992188,
+        1.0758534669876099
+      ],
+      "evaluatedDriverPosition": [
+        206.21429443359375,
+        -539.7555541992188,
+        1.0758534669876099
+      ],
+      "driverErrorM": 0.0
+    },
+    {
+      "view": "walk-eye",
+      "seconds": 44.195425033569336,
+      "cameraBlender": [
+        205.72671508789062,
+        -539.0240478515625,
+        -1.2598178386688232
+      ],
+      "evaluatedDriverPosition": [
+        205.72671508789062,
+        -539.0240478515625,
+        -1.2598178386688232
+      ],
+      "driverErrorM": 0.0
+    },
+    {
+      "view": "walk-translated",
+      "seconds": 53.0098934173584,
+      "cameraBlender": [
+        205.27671813964844,
+        -535.0240478515625,
+        -1.2598178386688232
+      ],
+      "evaluatedDriverPosition": [
+        205.27671813964844,
+        -535.0240478515625,
+        -1.2598178386688232
+      ],
+      "driverErrorM": 0.0
+    },
+    {
+      "view": "walk-between-anchors",
+      "seconds": 48.25026869773865,
+      "cameraBlender": [
+        212.72671508789062,
+        -551.0240478515625,
+        -1.2598178386688232
+      ],
+      "evaluatedDriverPosition": [
+        212.72671508789062,
+        -551.0240478515625,
+        -1.2598178386688232
+      ],
+      "driverErrorM": 0.0
+    }
+  ],
+  "fixedRegionMetrics": [
+    {
+      "camera": 62,
+      "roi": "fixed-skyline",
+      "priorSingleAnchorError": 0.12497493831969875,
+      "candidateError": 0.07470609259156201,
+      "relativeReduction": 0.4022314105852476
+    },
+    {
+      "camera": 62,
+      "roi": "whole-upper-frame",
+      "priorSingleAnchorError": 0.05428725753317968,
+      "candidateError": 0.04061088482628693,
+      "relativeReduction": 0.25192601962871175
+    },
+    {
+      "camera": 70,
+      "roi": "fixed-skyline",
+      "priorSingleAnchorError": 0.1268673827146753,
+      "candidateError": 0.10550115322067016,
+      "relativeReduction": 0.16841389044856214
+    },
+    {
+      "camera": 70,
+      "roi": "whole-upper-frame",
+      "priorSingleAnchorError": 0.05973618346963047,
+      "candidateError": 0.05380980707903129,
+      "relativeReduction": 0.09920915676864617
+    },
+    {
+      "camera": 65,
+      "roi": "fixed-skyline",
+      "priorSingleAnchorError": 0.048178579157932486,
+      "candidateError": 0.04844087451021615,
+      "relativeReduction": -0.005444231790726839
+    },
+    {
+      "camera": 65,
+      "roi": "whole-upper-frame",
+      "priorSingleAnchorError": 0.03674812920337217,
+      "candidateError": 0.03679765926767915,
+      "relativeReduction": -0.001347825464335095
+    }
+  ],
+  "maxCameraDriverErrorM": 0.0
+}
