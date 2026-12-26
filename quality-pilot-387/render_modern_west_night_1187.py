@@ -15,7 +15,7 @@ for im in bpy.data.images:
    if not target.exists() and im.packed_file:
     target.write_bytes(im.packed_file.data);print('Recovered packed texture',name,target.stat().st_size,flush=True)
 
-Q=json.load(open(p/'modern-west-night-1187/registration-1187-private.json'));keys=sys.argv[sys.argv.index('--')+1:] or ['west-00','west-01'];variant=os.getenv('BUND_ALT_VARIANT','base');D=d/variant;D.mkdir(exist_ok=True)
+Q=json.load(open(p/'modern-west-night-1187/registration-1187-private.json'));qwide=p/'modern-west-night-1187/registration-wide-1188-private.json';Q+=([json.load(open(qwide))] if qwide.exists() else []);keys=sys.argv[sys.argv.index('--')+1:] or ['west-00','west-01'];variant=os.getenv('BUND_ALT_VARIANT','base');D=d/variant;D.mkdir(exist_ok=True)
 s.render.use_persistent_data=False;s.cycles.use_denoising=False;s.cycles.samples=16;s.cycles.adaptive_threshold=.05;s.render.resolution_percentage=100
 exec(compile((p/'actual_render_passes_417.py').read_text(),'actual_passes','exec'));outs=add_passes()
 for key in keys:

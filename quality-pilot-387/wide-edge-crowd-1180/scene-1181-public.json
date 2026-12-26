@@ -1,0 +1,20 @@
+{
+  "priorVisibleAnonymous": 465,
+  "standingAdded": 300,
+  "seatedAdded": 33,
+  "candidateTotal": 798,
+  "standingDistinctTemplates": 16,
+  "seatedTemplatesAvailable": 8,
+  "tests": 376,
+  "rejections": {
+    "person": 68,
+    "boundary": 2,
+    "fixture": 6
+  },
+  "maxStandingGroundPlaneResidualM": 0.007909544895585263,
+  "minimumNewStaticGroundViewCount": 3,
+  "modes": [
+    "dusk"
+  ],
+  "limits": "Synthetic licensed anonymous visual crowd, not captured identities, exact source counts, tracked motion, or certified navigation. Ground-supported placement outside conservative corridor, exact actual mesh foot/seat support, fixture and existing-body spacing checks. Dusk candidate unless explicit other mode, actual independent masks and translated walking view tests required."
+}

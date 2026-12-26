@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "view": "north-reserve",
+      "sourceWideCoverage": 0.2560659745964651,
+      "sourceEdgeCoverage": 0.1581873961395884,
+      "roiPixels": 48261,
+      "baseWideCoverage": 0.1122438407824123,
+      "baseEdgeCoverage": 0.13089607567429376,
+      "baseWideAbsoluteCoverageError": 0.1438221338140528,
+      "baseEdgeAbsoluteCoverageError": 0.027291320465294644,
+      "wideWideCoverage": 0.11512401317834275,
+      "wideEdgeCoverage": 0.1350185350888406,
+      "wideWideAbsoluteCoverageError": 0.14094196141812232,
+      "wideEdgeAbsoluteCoverageError": 0.023168861050747808
+    },
+    {
+      "view": "south-reserve",
+      "sourceWideCoverage": 0.29991607922121516,
+      "sourceEdgeCoverage": 0.30114238334331384,
+      "roiPixels": 59580,
+      "baseWideCoverage": 0.0904330312185297,
+      "baseEdgeCoverage": 0.04574139757704178,
+      "baseWideAbsoluteCoverageError": 0.20948304800268547,
+      "baseEdgeAbsoluteCoverageError": 0.25540098576627207,
+      "wideWideCoverage": 0.16419939577039275,
+      "wideEdgeCoverage": 0.14666728085125985,
+      "wideWideAbsoluteCoverageError": 0.1357166834508224,
+      "wideEdgeAbsoluteCoverageError": 0.15447510249205398
+    }
+  ],
+  "limits": "Whole-photo source aggregate person-class coverage versus actual authored crowd index pass, not exact people locations/count/dynamic motion. Edge and total projected source volume may overlap."
+}

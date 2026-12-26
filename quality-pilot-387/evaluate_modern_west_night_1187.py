@@ -6,7 +6,7 @@ import json,numpy as np
 from PIL import Image,ImageDraw
 from scipy.ndimage import binary_erosion
 import cv2
-p=Path('quality-pilot-387/modern-west-night-1187');d=p/'actual';Q=json.load(open(p/'registration-1187-private.json'))
+p=Path('quality-pilot-387/modern-west-night-1187');d=p/'actual';Q=json.load(open(p/'registration-1187-private.json'));qwide=p/'registration-wide-1188-private.json';Q+=([json.load(open(qwide))] if qwide.exists() else [])
 poly=[
  {'HSBC-dome':[(464,295),(478,264),(503,248),(503,236),(517,229),(517,180),(531,180),(531,229),(550,236),(548,248),(572,269),(590,295),(590,313),(463,313)],
  'HSBC-main':[(310,419),(824,438),(827,545),(314,544)],
@@ -17,7 +17,8 @@ poly=[
  'HSBC-main':[(150,541),(333,530),(438,535),(436,585),(314,639),(146,635)],
  'Customs-clock':[(887,190),(952,179),(965,194),(964,239),(956,245),(886,249)],
  'Customs-shaft':[(881,269),(967,259),(979,282),(976,315),(881,319)],
- 'Customs-front':[(746,444),(1096,426),(1100,510),(747,529)]}]
+ 'Customs-front':[(746,444),(1096,426),(1100,510),(747,529)]},
+ {'HSBC-dome':[(150,248),(153,230),(168,220),(168,200),(177,200),(177,221),(187,228),(195,246),(193,261),(150,261)],'HSBC-main':[(76,298),(276,299),(284,347),(75,348)],'Customs-clock':[(293,194),(326,194),(326,221),(293,221)],'Customs-shaft':[(288,228),(332,228),(332,250),(288,250)],'Customs-front':[(293,284),(367,285),(369,340),(293,340)],'Peace-roof':[(715,252),(734,218),(755,252)],'BankChina-front':[(773,241),(832,241),(833,331),(774,331)]}]
 rows=[];panels=[]
 for i,q in enumerate(Q):
  k=f'west-{i:02d}'
@@ -32,7 +33,8 @@ for i,q in enumerate(Q):
   mask=Image.new('L',(w,h));dr=ImageDraw.Draw(mask);dr.polygon(points,fill=255)
   if name=='Customs-clock':
    if i==0:dr.ellipse((885,200,908,239),fill=0);dr.ellipse((926,198,952,239),fill=0)
-   else:dr.ellipse((894,188,944,241),fill=0)
+   elif i==1:dr.ellipse((894,188,944,241),fill=0)
+   else:dr.ellipse((295,200,309,215),fill=0);dr.ellipse((313,200,326,215),fill=0)
   M=binary_erosion(cv2.remap(np.asarray(mask),mx,my,cv2.INTER_NEAREST)>0,iterations=1)
   regions[name]={'pixels':int(M.sum()),'baseMAE':float(eb[M].mean()),'projectedMAE':float(ev[M].mean()),'relativeImprovementPct':float(100*(1-ev[M].mean()/max(eb[M].mean(),1e-6)))};Image.fromarray(M.astype('u1')*255).save(d/(k+'-'+name+'-mask.png'))
  rows.append({'case':k,'registrationHeldoutMedianPx1200':q['reservedMedianPx'],'regions':regions})
