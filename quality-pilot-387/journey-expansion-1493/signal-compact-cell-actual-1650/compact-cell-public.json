@@ -1,0 +1,65 @@
+{
+  "components": {
+    "paving": 2119,
+    "measuredLocalGrade": 5,
+    "stair": 62,
+    "trees": 89960,
+    "seating": 900
+  },
+  "floorRays": [
+    {
+      "tree": "B",
+      "hit": "1637 continuous paving bands candidate",
+      "heightDeltaM": 0.017492357314621287
+    },
+    {
+      "tree": "C",
+      "hit": "1637 continuous paving bands candidate",
+      "heightDeltaM": -0.00022799189365851902
+    },
+    {
+      "tree": "D",
+      "hit": "1637 continuous paving bands candidate",
+      "heightDeltaM": -0.00022781397957416516
+    },
+    {
+      "tree": "E",
+      "hit": "1637 continuous paving bands candidate",
+      "heightDeltaM": -0.00022785848946504927
+    },
+    {
+      "tree": "F",
+      "hit": "1637 continuous paving bands candidate",
+      "heightDeltaM": -0.00022813065136695343
+    }
+  ],
+  "views": [
+    {
+      "camera": [
+        195,
+        -4.68,
+        531
+      ],
+      "target": [
+        177,
+        -4.5,
+        532
+      ],
+      "seconds": 7.242726564407349
+    },
+    {
+      "camera": [
+        195,
+        -4.68,
+        542
+      ],
+      "target": [
+        177,
+        -4.5,
+        543
+      ],
+      "seconds": 8.220089673995972
+    }
+  ],
+  "limits": "isolated component, no full surrounding city or route, source root/grade discrepancies remain; diagnostic light not calibrated day/night"
+}
