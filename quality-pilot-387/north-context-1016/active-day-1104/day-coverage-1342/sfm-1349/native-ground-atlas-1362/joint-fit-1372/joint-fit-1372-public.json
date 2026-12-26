@@ -1,0 +1,83 @@
+{
+  "houghSegments": 17,
+  "houghDirectionDegModulo90": 32.181790663206485,
+  "fittedDirectionDegModulo90": 38.29334047793527,
+  "orientationRadians": 0.6683448729271894,
+  "boundsXZ": [
+    14.32,
+    107.0,
+    32.64,
+    122.6
+  ],
+  "rows": [
+    {
+      "axis": "u",
+      "pitchM": 1.0249999999999984,
+      "phase": 0.7272464942307977,
+      "training": {
+        "linePixels": 2081,
+        "flankPixels": 6142,
+        "darkLineContrast": -6.760691429535473e-05
+      },
+      "reserved": {
+        "linePixels": 1304,
+        "flankPixels": 3650,
+        "darkLineContrast": 0.00037844792514912535
+      },
+      "qualifiedSpatialCandidate": false
+    },
+    {
+      "axis": "v",
+      "pitchM": 0.55,
+      "phase": 0.051396019946926934,
+      "training": {
+        "linePixels": 3966,
+        "flankPixels": 11683,
+        "darkLineContrast": 0.00042426409355354153
+      },
+      "reserved": {
+        "linePixels": 2165,
+        "flankPixels": 6300,
+        "darkLineContrast": 0.00017653700214189386
+      },
+      "qualifiedSpatialCandidate": false
+    }
+  ],
+  "priorTile08Comparison": [
+    {
+      "axis": "u",
+      "priorFit": {
+        "axis": "u",
+        "pitchM": 0.7875000000000003,
+        "phase": 0.625,
+        "trainingDarkLineContrast": 0.001423613101120911,
+        "reservedSpatialDarkLineContrast": -0.00032798193030693183,
+        "reservedLinePixels": 1487,
+        "accepted": false
+      },
+      "newReservedContrast": {
+        "linePixels": 1286,
+        "flankPixels": 4381,
+        "darkLineContrast": -0.0005072521932111605
+      }
+    },
+    {
+      "axis": "v",
+      "priorFit": {
+        "axis": "v",
+        "pitchM": 1.2125000000000008,
+        "phase": 0.7916666666666666,
+        "trainingDarkLineContrast": 0.0020685578737036883,
+        "reservedSpatialDarkLineContrast": -0.001142763033448291,
+        "reservedLinePixels": 987,
+        "accepted": false
+      },
+      "newReservedContrast": {
+        "linePixels": 835,
+        "flankPixels": 2561,
+        "darkLineContrast": 0.0004735383396296043
+      }
+    }
+  ],
+  "limits": "Dark narrow line Fourier fit from qualified cross-station train-only native actual source atlas; absolute geo alignment approximate, spatial reserves not separate camera. No selection or appearance reserve color used."
+}

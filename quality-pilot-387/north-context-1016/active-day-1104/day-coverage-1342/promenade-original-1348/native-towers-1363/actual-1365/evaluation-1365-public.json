@@ -1,0 +1,26 @@
+{
+  "rows": [
+    {
+      "case": "held-02",
+      "actual": true,
+      "finance": {
+        "pixels": 2465,
+        "baseMAE": 0.23551474511623383,
+        "candidateMAE": 0.2351016402244568,
+        "relativeImprovementPct": 0.17540510746923976
+      },
+      "bund": {
+        "pixels": 7468,
+        "baseMAE": 0.14355577528476715,
+        "candidateMAE": 0.1307961493730545,
+        "relativeImprovementPct": 8.888270699246881
+      }
+    },
+    {
+      "case": "walk-south",
+      "actual": true,
+      "meanRGBChange": 0.00036231958074495196
+    }
+  ],
+  "limits": "Actual comparison, one geometrically registered whole photo appearance reserve and one novel walking view. Static tower masks only; other surroundings still estimated."
+}
