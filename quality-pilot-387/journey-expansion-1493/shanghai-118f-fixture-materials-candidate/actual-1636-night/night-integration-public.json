@@ -1,0 +1,58 @@
+{
+  "camera": {
+    "cameraWorldM": [
+      1426.0849061164188,
+      544.22,
+      443.3890853407051
+    ],
+    "forwardWorld": [
+      -0.8854224029336942,
+      -0.2241476929214269,
+      -0.40716701750157097
+    ],
+    "horizontalFovDeg": 76,
+    "panel": 16
+  },
+  "actualPearlTriangles": 353888,
+  "oldExactPearlObjectsHidden": [
+    "measured pearlLandmark",
+    "Pearl support pier",
+    "Pearl support pier.001",
+    "Pearl support pier.002"
+  ],
+  "abstractFacadeMaterialsWithGridSparseIllumination": [
+    "1512 context facade 0",
+    "1512 context facade 1",
+    "1512 context facade 2",
+    "1512 context facade 3",
+    "1512 context facade 4",
+    "1512 context facade 5",
+    "1512 context facade 6",
+    "1512 context facade 7",
+    "1512 context facade 8",
+    "1512 context facade 9"
+  ],
+  "historicalMeasuredFarBrightFractionsAbove025": [
+    0.14482886478764184,
+    0.07184927935847962
+  ],
+  "estimatedLocalInteriorLightPanels": [
+    11,
+    13,
+    15,
+    17,
+    19,
+    21
+  ],
+  "sourceNightAirlightCandidateLinear": [
+    0.009,
+    0.012,
+    0.022
+  ],
+  "approximateNightExtinctionPerM": 0.000105,
+  "limits": "Historic source brightness statistics inform approximate inferred lighting only; no exact real current windows, night weather, reflections, traffic or per-building lighting programs. No source texture or photo pixels used. Candidate view, not certified route.",
+  "actualRender": true,
+  "seconds": 76.960031747818,
+  "rgbOnlyOIDNPreview": true,
+  "visualAssessment": "Rejected for quality: actual night candidate has illuminated generic buildings but distant city appears unnaturally pale, landmark/road lighting missing and Pearl structure not visible from this test orientation. Historical source different camera/exposure; no visual realism or selection claim. The exact metric Pearl geometry was added, but actual appearance must be re-tested from corrected viewing direction."
+}
