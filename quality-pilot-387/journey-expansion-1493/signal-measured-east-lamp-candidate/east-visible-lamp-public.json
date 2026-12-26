@@ -1,0 +1,396 @@
+{
+  "status": "unselected observed lamp physical axis approximation; reserve alignment limited by existing near-field camera error",
+  "coordinateConvention": "Project world XYZ: X east, Y up, Z south",
+  "perspective": {
+    "W": 900,
+    "H": 600,
+    "focalPx": 600.0,
+    "forward": [
+      0.8962901458739801,
+      0.08549829622248169,
+      -0.4351482686995916
+    ],
+    "right": [
+      0.4367474997215922,
+      -0.0,
+      0.8995841380810011
+    ],
+    "up": [
+      -0.07691291111469531,
+      0.9963383167092654,
+      0.03734116710562493
+    ]
+  },
+  "sourceIds": {
+    "training": [
+      63,
+      65,
+      66
+    ],
+    "sameFeatureReserve": [
+      64
+    ],
+    "excludedDifferentOrOffFrame": [
+      62,
+      67,
+      68,
+      69,
+      70
+    ]
+  },
+  "sourceOrientation": "prepare_signal_river_references_1689.py using corrected camera C/R from 1559 and river-landmarks target delta1666; no photo copied into mesh",
+  "trainingObservationsPixels": {
+    "63": [
+      [
+        668.5,
+        341
+      ],
+      [
+        668.5,
+        373
+      ],
+      [
+        671,
+        491
+      ]
+    ],
+    "65": [
+      [
+        406,
+        343
+      ],
+      [
+        405.5,
+        372
+      ],
+      [
+        405,
+        483.5
+      ]
+    ],
+    "66": [
+      [
+        262.5,
+        348
+      ],
+      [
+        263,
+        377
+      ],
+      [
+        263,
+        491
+      ]
+    ]
+  },
+  "reserveObservationsPixels": {
+    "64": [
+      [
+        532,
+        341
+      ],
+      [
+        532,
+        369
+      ],
+      [
+        532,
+        477
+      ]
+    ]
+  },
+  "pointsWorldXYZ": {
+    "capTop": [
+      219.5882568423507,
+      1.2490623512093684,
+      531.7588844100277
+    ],
+    "shadeLowerRim": [
+      219.5882568423507,
+      0.5090395438437755,
+      531.7588844100277
+    ],
+    "shaftFootOnPier": [
+      219.5882568423507,
+      -2.2577029113728813,
+      531.7588844100277
+    ]
+  },
+  "reprojectionPixelErrorBySource": {
+    "63": [
+      2.738416437100392,
+      2.9052564844746813,
+      4.593253914767787
+    ],
+    "65": [
+      9.009682078940918,
+      8.71077426297534,
+      8.962274142197316
+    ],
+    "66": [
+      8.4314036043327,
+      6.923666832052735,
+      4.380485922788873
+    ],
+    "64": [
+      18.04009632118386,
+      17.801233298814864,
+      16.706374016616802
+    ]
+  },
+  "trainingMedianErrorPx": 6.923666832052735,
+  "reserveMedianErrorPx": 17.801233298814864,
+  "trainingBaselineMaxM": 9.758769310736543,
+  "silhouetteWidthMeasurementsPx": {
+    "63": [
+      20.0,
+      11.0,
+      3.1
+    ],
+    "65": [
+      18.5,
+      10.0,
+      3.0
+    ],
+    "66": [
+      19.0,
+      10.0,
+      3.0
+    ]
+  },
+  "physicalSilhouetteDimensionsM": {
+    "totalCapToFootHeight": 3.50676526258225,
+    "headHeight": 0.7400228073655929,
+    "maxVisibleShadeDiameter": 0.4763708924147528,
+    "lowerRimDiameter": 0.2574977796836502,
+    "shaftDiameter": 0.07466282488995789
+  },
+  "previous1588axes": {
+    "lamp1_shade_top": [
+      242.37628783850323,
+      1.9478349456136592,
+      570.8326763791351
+    ],
+    "lamp2_shade_top": [
+      248.96148317154328,
+      1.8469344838858544,
+      578.7272156622149
+    ]
+  },
+  "previousAxesProjectionPixels": {
+    "lamp1_shade_top": {
+      "62": [
+        2802.492016179119,
+        314.22357187457277
+      ],
+      "65": [
+        1833.7762868444393,
+        323.2961873315205
+      ],
+      "70": [
+        1591.675197117173,
+        369.29374959222855
+      ]
+    },
+    "lamp2_shade_top": {
+      "62": [
+        2814.600896859964,
+        323.2699851803434
+      ],
+      "65": [
+        1954.390576250465,
+        329.3106036742139
+      ],
+      "70": [
+        1794.6171854325526,
+        370.2998842318905
+      ]
+    }
+  },
+  "previousAxesPlanDistanceM": {
+    "lamp1_shade_top": 45.23334583608308,
+    "lamp2_shade_top": 55.39684617016713
+  },
+  "noDuplicateEvidence": "Existing source65 CP833 actual east-facing screenshot has no lamp at this silhouette. Prior 1588 mapped axes far outside east image. Visibility of other legacy lamps elsewhere not assessed.",
+  "materials": [
+    {
+      "name": "dark charcoal painted metal shaft",
+      "rgb": [
+        0.112,
+        0.118,
+        0.11
+      ],
+      "roughness": 0.52,
+      "metallic": 0.47
+    },
+    {
+      "name": "dark aged base sleeve",
+      "rgb": [
+        0.065,
+        0.071,
+        0.063
+      ],
+      "roughness": 0.6,
+      "metallic": 0.38
+    },
+    {
+      "name": "gray olive shallow reflector cap",
+      "rgb": [
+        0.31,
+        0.307,
+        0.26
+      ],
+      "roughness": 0.49,
+      "metallic": 0.33
+    },
+    {
+      "name": "warm pale yellow translucent glowing shade",
+      "rgb": [
+        0.98,
+        0.87,
+        0.34
+      ],
+      "roughness": 0.48,
+      "metallic": 0.0,
+      "emissionRgb": [
+        1.0,
+        0.85,
+        0.28
+      ],
+      "emissionStrengthDusk": 2.1,
+      "emissionStrengthDay": 0.0
+    },
+    {
+      "name": "lower dark metal shade collar",
+      "rgb": [
+        0.095,
+        0.101,
+        0.084
+      ],
+      "roughness": 0.44,
+      "metallic": 0.53
+    },
+    {
+      "name": "inferred local gray stone pier",
+      "rgb": [
+        0.4,
+        0.405,
+        0.38
+      ],
+      "roughness": 0.85,
+      "metallic": 0.0
+    },
+    {
+      "name": "inferred stone coping",
+      "rgb": [
+        0.5,
+        0.49,
+        0.45
+      ],
+      "roughness": 0.83,
+      "metallic": 0.0
+    }
+  ],
+  "lampMesh": {
+    "vertices": 1000,
+    "triangles": 1980,
+    "closedComponents": 5,
+    "minTriangleDoubleAreaM2": 8.717179298400879e-07,
+    "parts": [
+      {
+        "name": "visible lower base sleeve, nominal flange",
+        "triangles": 316,
+        "volumeM3": 0.005354704669351898,
+        "material": 1
+      },
+      {
+        "name": "observed slender tapered pole",
+        "triangles": 316,
+        "volumeM3": 0.011044775286477099,
+        "material": 0
+      },
+      {
+        "name": "dark tapered connector below luminous shade",
+        "triangles": 396,
+        "volumeM3": 0.0058024952128135745,
+        "material": 4
+      },
+      {
+        "name": "observed tapered luminous bowl",
+        "triangles": 476,
+        "volumeM3": 0.06797678432727984,
+        "material": 3
+      },
+      {
+        "name": "shallow domed cap and narrow rim",
+        "triangles": 476,
+        "volumeM3": 0.023298396774406833,
+        "material": 2
+      }
+    ],
+    "boundsXYZ": [
+      [
+        219.33935546875,
+        -2.2577028274536133,
+        531.510009765625
+      ],
+      [
+        219.837158203125,
+        1.2490622997283936,
+        532.0078125
+      ]
+    ]
+  },
+  "optionalPierMesh": {
+    "vertices": 16,
+    "triangles": 24,
+    "closedComponents": 2,
+    "minTriangleDoubleAreaM2": 0.06029856577515602,
+    "parts": [
+      {
+        "name": "unseen stone pier body hypothesis",
+        "triangles": 12,
+        "volumeM3": 0.24527999999998543,
+        "material": 5
+      },
+      {
+        "name": "visible lighter stone cap nominal",
+        "triangles": 12,
+        "volumeM3": 0.04281300000000334,
+        "material": 6
+      }
+    ],
+    "boundsXYZ": [
+      [
+        219.23326110839844,
+        -3.0777029991149902,
+        531.4238891601562
+      ],
+      [
+        219.94325256347656,
+        -2.2577028274536133,
+        532.0938720703125
+      ]
+    ]
+  },
+  "rejectedSecondLamp": {
+    "training": [
+      63,
+      64
+    ],
+    "reserve": [
+      62
+    ],
+    "reservePixelErrors": [
+      56.020714929346674,
+      56.33051853160349,
+      57.78667070435468
+    ],
+    "reason": "Short baseline and existing calibration drift; do not promote second reconstructed lamp."
+  },
+  "caveats": [
+    "Source64 reserve residual is substantial; no precise survey claim. Use candidate only for real rendered comparisons, not a definitive geometric placement.",
+    "Pole appears round with base sleeve, head tapered glass and shallow cap. Exact unseen rear, hardware profile and absolute color/emission uncertain. Shaft foot triangulated on visible local stone cap. Optional pier height/footprint inferred and should be omitted if existing local support matches.",
+    "No physical ground or rail changed, no texture copying, no actual renderer test."
+  ]
+}

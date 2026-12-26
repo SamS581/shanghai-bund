@@ -1,0 +1,240 @@
+{
+  "status": "REJECTED constrained bank placement; no accepted transform, original lamp NPZ unchanged",
+  "sourceSameFeatureTrain": [
+    63,
+    65,
+    66
+  ],
+  "sourceSameFeatureReserve": [
+    64
+  ],
+  "originalImageOnly": {
+    "trainingMedianPx": 6.923666832052735,
+    "reserveMedianPx": 17.801233298814864,
+    "axis": {
+      "capTop": [
+        219.5882568423507,
+        1.2490623512093684,
+        531.7588844100277
+      ],
+      "shadeLowerRim": [
+        219.5882568423507,
+        0.5090395438437755,
+        531.7588844100277
+      ],
+      "shaftFootOnPier": [
+        219.5882568423507,
+        -2.2577029113728813,
+        531.7588844100277
+      ]
+    }
+  },
+  "criteria": "\u226420px reasonable median training, no rejected camera artificially hidden by robust loss; grounded scope only. Pier height constrained .25\u20131.6m above candidate map-constrained curb.",
+  "cases": [
+    {
+      "scope": "edge-to-half-meter-inland equal-weight",
+      "loss": "linear",
+      "stationM": -0.26671299135720966,
+      "inlandM": 3.874070787199425e-19,
+      "axisWorldXYZ": [
+        [
+          217.76740881979373,
+          1.241693509988672,
+          532.6507648955567
+        ],
+        [
+          217.76740881979373,
+          0.602253981304354,
+          532.6507648955567
+        ],
+        [
+          217.76740881979373,
+          -1.788296555166793,
+          532.6507648955567
+        ]
+      ],
+      "totalLampHeightM": 3.0299900651554648,
+      "pierNominalHeightAboveCurbM": 0.9134765078193412,
+      "trainingMedianPx": 21.64098705770315,
+      "trainingWorstPx": 41.18679685886654,
+      "reserveMedianPx": 8.019658665012878,
+      "perCameraPointResidualsPx": {
+        "63": [
+          38.09613855308096,
+          39.22614351871481,
+          41.18679685886654
+        ],
+        "65": [
+          16.486883540205156,
+          16.223791752207852,
+          16.75782527839012
+        ],
+        "66": [
+          20.43677006015503,
+          21.64098705770315,
+          24.97517157833704
+        ],
+        "64": [
+          8.346447236725332,
+          8.019658665012878,
+          6.716032665830105
+        ]
+      },
+      "axisOutsideExistingSelectedDeckSpanM": 0.6332870086427904
+    },
+    {
+      "scope": "edge-to-half-meter-inland robust sensitivity",
+      "loss": "soft_l1",
+      "stationM": 0.0962842649049394,
+      "inlandM": 3.3971878103399074e-15,
+      "axisWorldXYZ": [
+        [
+          217.968579742615,
+          1.2429089286506725,
+          532.9529192730943
+        ],
+        [
+          217.968579742615,
+          0.593752421226492,
+          532.9529192730943
+        ],
+        [
+          217.968579742615,
+          -1.8260640126833865,
+          532.9529192730943
+        ]
+      ],
+      "totalLampHeightM": 3.068972941334059,
+      "pierNominalHeightAboveCurbM": 0.8757090503027478,
+      "trainingMedianPx": 4.957680204917215,
+      "trainingWorstPx": 58.09674707041907,
+      "reserveMedianPx": 7.73722766031823,
+      "perCameraPointResidualsPx": {
+        "63": [
+          54.53878447246037,
+          55.76729750563187,
+          58.09674707041907
+        ],
+        "65": [
+          0.611755694483384,
+          0.5671849790486677,
+          0.6144708287362698
+        ],
+        "66": [
+          4.957265887701439,
+          4.957680204917215,
+          7.35330699357576
+        ],
+        "64": [
+          7.353464016879615,
+          7.73722766031823,
+          8.879440387709991
+        ]
+      },
+      "axisOutsideExistingSelectedDeckSpanM": 0.9962842649049394
+    },
+    {
+      "scope": "minimum fifteen-cm inland equal-weight",
+      "loss": "linear",
+      "stationM": -0.2866728931965679,
+      "inlandM": 0.15000000000000002,
+      "axisWorldXYZ": [
+        [
+          217.63148903623633,
+          1.2413638091806691,
+          532.717279631662
+        ],
+        [
+          217.63148903623633,
+          0.609433317480025,
+          532.717279631662
+        ],
+        [
+          217.63148903623633,
+          -1.7530319949397035,
+          532.717279631662
+        ]
+      ],
+      "totalLampHeightM": 2.994395804120373,
+      "pierNominalHeightAboveCurbM": 0.9487410680464308,
+      "trainingMedianPx": 24.053069998866295,
+      "trainingWorstPx": 44.464528437985,
+      "reserveMedianPx": 7.177937027000049,
+      "perCameraPointResidualsPx": {
+        "63": [
+          41.30416855764055,
+          42.45210104409993,
+          44.464528437985
+        ],
+        "65": [
+          17.14254571049898,
+          16.88334235364185,
+          17.44071396641014
+        ],
+        "66": [
+          22.82162701751067,
+          24.053069998866295,
+          27.431046215063564
+        ],
+        "64": [
+          7.515112210414191,
+          7.177937027000049,
+          5.877621914515537
+        ]
+      },
+      "axisOutsideExistingSelectedDeckSpanM": 0.613327106803432
+    },
+    {
+      "scope": "within selected 7.77m deck span",
+      "loss": "linear",
+      "stationM": -0.9000000000000001,
+      "inlandM": 0.15000000000000002,
+      "axisWorldXYZ": [
+        [
+          217.29158679747718,
+          1.242800376295258,
+          532.2067538164221
+        ],
+        [
+          217.29158679747718,
+          0.6149622035749998,
+          532.2067538164221
+        ],
+        [
+          217.29158679747718,
+          -1.7321383298235729,
+          532.2067538164221
+        ]
+      ],
+      "totalLampHeightM": 2.974938706118831,
+      "pierNominalHeightAboveCurbM": 0.9696347331625614,
+      "trainingMedianPx": 45.08020696445576,
+      "trainingWorstPx": 57.97430955740448,
+      "reserveMedianPx": 33.39169907635426,
+      "perCameraPointResidualsPx": {
+        "63": [
+          12.906453719682144,
+          13.902147724436015,
+          15.558776618442865
+        ],
+        "65": [
+          45.08020696445576,
+          44.93950680690994,
+          45.86648870261128
+        ],
+        "66": [
+          52.64832581403553,
+          54.09753392377698,
+          57.97430955740448
+        ],
+        "64": [
+          33.59532644469586,
+          33.39169907635426,
+          32.6281657590887
+        ]
+      },
+      "axisOutsideExistingSelectedDeckSpanM": 0.0
+    }
+  ],
+  "reason": "Equal-weight edge optimum marginally exceeds 20px with source63 ~38\u201341px errors. Robust fit reduces median only by rejecting source63 (54\u201358px). Physically inside-bank and existing deck cases are worse. All good-looking unconstrained plan candidates lie beyond selected rail/deck endpoint, so a new lamp is not supported by selected short deck. No transform promoted."
+}

@@ -1,0 +1,308 @@
+{
+  "status": "bank-constrained source-projection candidate; not actual survey, safety or navigation approval",
+  "sourceShoreline": "OpenStreetMap way160033684 \u00a9 OSM contributors ODbL1.0",
+  "mapSegmentIndex": 68,
+  "mapNodeIds": [
+    "476070434",
+    "59608685"
+  ],
+  "mapSegmentXZ": [
+    [
+      183.65775183923853,
+      481.41879743008127
+    ],
+    [
+      219.56085487948894,
+      535.3444821098275
+    ]
+  ],
+  "inlandSetbackM": 0.15,
+  "railAnchorXZ": [
+    217.79036145049653,
+    532.9559025636715
+  ],
+  "tangentXZ": [
+    0.5541940589103944,
+    0.8323874969438347
+  ],
+  "inwardNormalXZ": [
+    -0.8323874969438347,
+    0.5541940589103944
+  ],
+  "supportedRailPathXZ": [
+    [
+      212.9854989597434,
+      525.7391029651685
+    ],
+    [
+      217.29158679747718,
+      532.2067538164221
+    ]
+  ],
+  "lengthM": 7.77,
+  "topCenterY": -1.8736881261691998,
+  "lowestMetalCenterY": -2.548297175404402,
+  "curbFootY": -2.7017730629861343,
+  "totalNominalHeightM": 0.8280849368169345,
+  "railOnlyHeightM": 0.6746090492352022,
+  "extentProjectionEvidenceStationsM": {
+    "63": [
+      -8.675360452900739,
+      -6.52769489468448
+    ],
+    "65": [
+      -7.730433060674299,
+      -1.3063513113748768
+    ],
+    "66": [
+      -2.744797093490157,
+      -0.8981245776745748
+    ],
+    "64": [
+      -7.9717992492882725,
+      -1.4529035354694704
+    ]
+  },
+  "nominalPanelPostCount": 10,
+  "nominalPostSpacingM": 0.8573333333333335,
+  "thinInfillCount": 6,
+  "sourceIds": {
+    "training": [
+      63,
+      65,
+      66
+    ],
+    "developmentReserve": [
+      64
+    ]
+  },
+  "sourceReprojectionSignedDistancePx": {
+    "63": {
+      "top": [
+        -7.508412894768251,
+        -6.79189305432284,
+        -7.074731256970904,
+        -7.357569459618968,
+        -6.641049619173557,
+        -6.923887821821619,
+        -6.2073679813762075
+      ],
+      "lowestMetal": [
+        -10.311615052759455,
+        -10.425401326848014,
+        -9.540167629538168,
+        -9.653953903626727,
+        -9.767740177715286,
+        -9.881526451803843,
+        -8.996292754493998
+      ],
+      "curbFoot": [
+        -10.514563487743198,
+        -10.575209374935952,
+        -10.63585526212871,
+        -10.696501149321467,
+        -9.758248041238458,
+        -9.818893928431216,
+        -9.879539815623971
+      ]
+    },
+    "65": {
+      "top": [
+        -0.4851943656782249,
+        -0.8773269516576844,
+        -0.26992082178693333,
+        -0.8139049402340823,
+        -0.20649881036333131,
+        0.3401667065203446,
+        0.4643293309310235,
+        1.5657045600079604,
+        2.1731106898787114,
+        2.7805168197494625,
+        3.3879229496202137
+      ],
+      "lowestMetal": [
+        -1.013718378338121,
+        -0.26430022963542893,
+        -0.5141797998813924,
+        0.04788381164562672,
+        -0.20199575860033853,
+        -0.5268171437165712,
+        0.8596064313834092,
+        1.9209880593319562,
+        2.670406208034648,
+        2.420526637788684,
+        3.169944786491376
+      ],
+      "curbFoot": [
+        -0.4122349482389654,
+        -0.6192875850762819,
+        0.1728750681151417,
+        -0.2322182320200325,
+        -0.4392708688573508,
+        -0.7255397710138096,
+        0.739961137390324,
+        2.0901978863174677,
+        1.8831452494801493,
+        2.6753079026715727,
+        3.4674705558629966
+      ]
+    },
+    "66": {
+      "top": [
+        5.7864568344283205,
+        6.400627043182324,
+        6.0152688694545215,
+        6.629439078208525,
+        7.243609286962529,
+        7.704236943528031
+      ],
+      "lowestMetal": [
+        5.681949525017058,
+        5.439891604901312,
+        6.197116690457389,
+        5.955058770341642,
+        6.712283855897719,
+        7.280202670064777
+      ],
+      "curbFoot": [
+        5.386335216559088,
+        6.186725155976574,
+        5.987916196344327,
+        5.78910723671208,
+        6.589497176129565,
+        7.189789630692679
+      ]
+    },
+    "64": {
+      "top": [
+        -0.9070500460126787,
+        -1.4542895021386453,
+        -0.5496778680654079,
+        -0.9461487185124998,
+        -0.04153708443926245,
+        -0.4380079348863553,
+        1.7844224777969162,
+        1.3879516273498234,
+        1.8402574443864421,
+        2.4433318671019335
+      ],
+      "lowestMetal": [
+        -1.3554401166823655,
+        -1.7959707187345142,
+        -1.6777260078277387,
+        -0.8144475463090604,
+        -0.0694137956971592,
+        1.1485987985418473,
+        1.8936325491537485,
+        2.4524078621126746,
+        3.1974416127245755
+      ],
+      "curbFoot": [
+        -1.4148116722511526,
+        -0.8240322011345012,
+        -0.6416973570371399,
+        1.3275675466850319,
+        1.116049410037957,
+        1.6338706497803275,
+        1.4223525131332535,
+        2.013131984249905,
+        2.8008379457387735
+      ]
+    }
+  },
+  "trainingMedianAbsLineErrorPx": 5.734203179722689,
+  "trainingP90AbsLineErrorPx": 9.873475226904695,
+  "reserveMedianAbsLineErrorPx": 1.4013816498004878,
+  "reserveMaxAbsLineErrorPx": 3.1974416127245755,
+  "uncertainty": {
+    "lampAnchorPlanDistanceFromMappedShoreM": 2.009925994149613,
+    "lampAxisAdjusted": false,
+    "freeImageOnlyFitProjection": "Shared plane optimizer 2.61m waterward of lamp gives median train ~1.04px but violates mapped shoreline alignment and disagrees with physical lamp pier adjacency. It is not selected.",
+    "earlier0p5mLampConstraint": "Top \u22122.636, lowest rail \u22123.469, curb foot \u22123.671, median training1.53px /64 reserve1.38px, still waterward 2.5\u20133.5m of map. Absolute plan/Y ambiguity real, not survey.",
+    "noGuardSafetyClaim": "Nominal height <1m due map-constrained projection. Actual height/lean/curb profile and exact camera near-field calibration unknown; keep non-navigable local visibility candidate."
+  },
+  "materials": [
+    {
+      "name": "dark charcoal rectangular steel cap and post",
+      "rgb": [
+        0.045,
+        0.05,
+        0.052
+      ],
+      "roughness": 0.39,
+      "metallic": 0.68
+    },
+    {
+      "name": "thin dark horizontal metal infill",
+      "rgb": [
+        0.115,
+        0.119,
+        0.12
+      ],
+      "roughness": 0.42,
+      "metallic": 0.68
+    },
+    {
+      "name": "stone curb body",
+      "rgb": [
+        0.4,
+        0.4,
+        0.375
+      ],
+      "roughness": 0.88,
+      "metallic": 0.0
+    },
+    {
+      "name": "slightly lighter curb cap",
+      "rgb": [
+        0.49,
+        0.48,
+        0.45
+      ],
+      "roughness": 0.83,
+      "metallic": 0.0
+    }
+  ],
+  "railMesh": {
+    "vertices": 144,
+    "triangles": 216,
+    "closedComponents": 18,
+    "boundsXYZ": [
+      [
+        212.95220947265625,
+        -2.5682971477508545,
+        525.7169189453125
+      ],
+      [
+        217.3248748779297,
+        -1.8456881046295166,
+        532.2289428710938
+      ]
+    ],
+    "minTriangleDoubleAreaM2": 0.0003355231019668281
+  },
+  "optionalCurbMesh": {
+    "vertices": 16,
+    "triangles": 24,
+    "closedComponents": 2,
+    "boundsXYZ": [
+      [
+        212.83566284179688,
+        -2.701773166656494,
+        525.6614990234375
+      ],
+      [
+        217.4081268310547,
+        -2.543297290802002,
+        532.3065185546875
+      ]
+    ],
+    "minTriangleDoubleAreaM2": 0.013440852053463459
+  },
+  "details": "Six thin horizontal rods inferred from exact grayscale minima in source65 x300 and consistent other views. Thickness and posts estimated. Mesh stops inside visible training line union; neither endpoint claimed pier/door/transition. Source images not copied into geometry. No full route or ferry expansion.",
+  "limits": [
+    "OSM bank is approximate plan source; rail setback0.15m a hypothesis. Source optical pose near-field errors substantial; no ground elevation survey.",
+    "Both physical meshes closed; support geometry must be checked in actual render/scene. Curb y may not coincide with proposed deck; do not alter walk route or infer safety.",
+    "No renderer test or shared scene changes. Source64 is same feature development reserve, not whole-photo holdout."
+  ]
+}

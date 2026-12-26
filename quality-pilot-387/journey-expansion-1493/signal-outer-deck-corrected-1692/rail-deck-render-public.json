@@ -1,0 +1,96 @@
+{
+  "materialNames": [
+    "1651 inferred retaining wall pale granite",
+    "1651 inferred matte iron rail",
+    "1651 inferred six cable rails"
+  ],
+  "oldRailObject": "1651 retaining edges and inferred non-notch guard",
+  "oldRailOriginalFaces": 13222,
+  "pathXZ": [
+    [
+      212.9854989597434,
+      525.7391029651685
+    ],
+    [
+      217.29158679747718,
+      532.2067538164221
+    ]
+  ],
+  "lengthM": 7.769999999999968,
+  "scopedOldRailFacesRemoved": 720,
+  "removedByMaterial": {
+    "1651 inferred matte iron rail": 240,
+    "1651 inferred six cable rails": 480
+  },
+  "oldRailNewFaces": 12911,
+  "railBaseDownRays": [
+    {
+      "t": 0.05,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    },
+    {
+      "t": 0.15,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    },
+    {
+      "t": 0.25,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    },
+    {
+      "t": 0.35,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    },
+    {
+      "t": 0.44999999999999996,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    },
+    {
+      "t": 0.5499999999999999,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    },
+    {
+      "t": 0.65,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    },
+    {
+      "t": 0.75,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    },
+    {
+      "t": 0.85,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    },
+    {
+      "t": 0.95,
+      "hit": "1690 inferred shallow stone curb 7.77m",
+      "Y": -2.701773166656494
+    }
+  ],
+  "deckTriangles": 800,
+  "railTriangles": 216,
+  "curbTriangles": 24,
+  "limits": "Short source-aligned rail/curb, mapped bank deck extension and inferred grade. Actual lamp remains unselected outside support. No navigation expansion; safety/grade not surveyed. Old rail cut only bounded local above-deck portion.",
+  "actualPreviewViews": [
+    {
+      "view": "source65",
+      "seconds": 23.11786699295044
+    },
+    {
+      "view": "source64",
+      "seconds": 12.872079849243164
+    },
+    {
+      "view": "walk",
+      "seconds": 8.692335844039917
+    }
+  ]
+}
