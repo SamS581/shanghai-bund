@@ -1,0 +1,633 @@
+{
+  "trainViews": 89,
+  "newInferredViews": 81,
+  "modelSource": "https://huggingface.co/Xenova/segformer-b0-finetuned-cityscapes-1024-1024",
+  "upstreamLicense": "https://github.com/NVlabs/SegFormer/blob/master/LICENSE",
+  "modelSHA256": "86b77475730108e13ee34de744faf0690f2b1b79e79849b268798b18a6583a50",
+  "rows": [
+    {
+      "cameraIndex": 0,
+      "oldTrain": true,
+      "dynamicCandidatePct": 4.524421691894531,
+      "retainedPct": 37.98828125,
+      "lowConfidencePct": 28.848838806152344
+    },
+    {
+      "cameraIndex": 1,
+      "oldTrain": true,
+      "dynamicCandidatePct": 3.7984848022460938,
+      "retainedPct": 39.39056396484375,
+      "lowConfidencePct": 28.513717651367188
+    },
+    {
+      "cameraIndex": 2,
+      "oldTrain": true,
+      "dynamicCandidatePct": 3.2155990600585938,
+      "retainedPct": 39.31083679199219,
+      "lowConfidencePct": 29.40502166748047
+    },
+    {
+      "cameraIndex": 3,
+      "oldTrain": true,
+      "dynamicCandidatePct": 3.0645370483398438,
+      "retainedPct": 39.155006408691406,
+      "lowConfidencePct": 29.746437072753906
+    },
+    {
+      "cameraIndex": 4,
+      "oldTrain": true,
+      "dynamicCandidatePct": 3.6075592041015625,
+      "retainedPct": 38.593101501464844,
+      "lowConfidencePct": 29.372215270996094
+    },
+    {
+      "cameraIndex": 5,
+      "oldTrain": true,
+      "dynamicCandidatePct": 5.032920837402344,
+      "retainedPct": 38.82579803466797,
+      "lowConfidencePct": 28.07636260986328
+    },
+    {
+      "cameraIndex": 6,
+      "oldTrain": true,
+      "dynamicCandidatePct": 3.5221099853515625,
+      "retainedPct": 37.94384002685547,
+      "lowConfidencePct": 29.631805419921875
+    },
+    {
+      "cameraIndex": 7,
+      "oldTrain": true,
+      "dynamicCandidatePct": 4.498291015625,
+      "retainedPct": 37.58735656738281,
+      "lowConfidencePct": 28.99322509765625
+    },
+    {
+      "cameraIndex": 8,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.800437927246094,
+      "retainedPct": 36.934661865234375,
+      "lowConfidencePct": 28.548431396484375
+    },
+    {
+      "cameraIndex": 9,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.35736083984375,
+      "retainedPct": 36.52801513671875,
+      "lowConfidencePct": 29.193496704101562
+    },
+    {
+      "cameraIndex": 10,
+      "oldTrain": false,
+      "dynamicCandidatePct": 6.126976013183594,
+      "retainedPct": 34.15069580078125,
+      "lowConfidencePct": 29.925155639648438
+    },
+    {
+      "cameraIndex": 11,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.116081237792969,
+      "retainedPct": 35.553932189941406,
+      "lowConfidencePct": 29.701995849609375
+    },
+    {
+      "cameraIndex": 12,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.632591247558594,
+      "retainedPct": 35.06603240966797,
+      "lowConfidencePct": 29.88872528076172
+    },
+    {
+      "cameraIndex": 13,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.167366027832031,
+      "retainedPct": 37.456321716308594,
+      "lowConfidencePct": 28.76739501953125
+    },
+    {
+      "cameraIndex": 14,
+      "oldTrain": false,
+      "dynamicCandidatePct": 6.229209899902344,
+      "retainedPct": 34.3231201171875,
+      "lowConfidencePct": 29.56371307373047
+    },
+    {
+      "cameraIndex": 15,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.484580993652344,
+      "retainedPct": 34.78965759277344,
+      "lowConfidencePct": 29.334068298339844
+    },
+    {
+      "cameraIndex": 16,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.468345642089844,
+      "retainedPct": 34.59033966064453,
+      "lowConfidencePct": 30.825233459472656
+    },
+    {
+      "cameraIndex": 17,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.5469512939453125,
+      "retainedPct": 33.53404998779297,
+      "lowConfidencePct": 30.51300048828125
+    },
+    {
+      "cameraIndex": 18,
+      "oldTrain": false,
+      "dynamicCandidatePct": 6.0028076171875,
+      "retainedPct": 33.280372619628906,
+      "lowConfidencePct": 30.43956756591797
+    },
+    {
+      "cameraIndex": 19,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.575347900390625,
+      "retainedPct": 36.977195739746094,
+      "lowConfidencePct": 29.015350341796875
+    },
+    {
+      "cameraIndex": 20,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.775642395019531,
+      "retainedPct": 34.600830078125,
+      "lowConfidencePct": 29.462051391601562
+    },
+    {
+      "cameraIndex": 21,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.188179016113281,
+      "retainedPct": 35.953712463378906,
+      "lowConfidencePct": 28.66058349609375
+    },
+    {
+      "cameraIndex": 22,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.936004638671875,
+      "retainedPct": 34.227752685546875,
+      "lowConfidencePct": 30.884552001953125
+    },
+    {
+      "cameraIndex": 23,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.6817779541015625,
+      "retainedPct": 35.25371551513672,
+      "lowConfidencePct": 30.153465270996094
+    },
+    {
+      "cameraIndex": 24,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.014991760253906,
+      "retainedPct": 35.894012451171875,
+      "lowConfidencePct": 28.728294372558594
+    },
+    {
+      "cameraIndex": 25,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.205322265625,
+      "retainedPct": 34.78260040283203,
+      "lowConfidencePct": 30.56793212890625
+    },
+    {
+      "cameraIndex": 26,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.329681396484375,
+      "retainedPct": 36.275291442871094,
+      "lowConfidencePct": 29.08191680908203
+    },
+    {
+      "cameraIndex": 27,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.7832260131835938,
+      "retainedPct": 37.3809814453125,
+      "lowConfidencePct": 28.996849060058594
+    },
+    {
+      "cameraIndex": 28,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.8949966430664062,
+      "retainedPct": 37.14790344238281,
+      "lowConfidencePct": 28.958511352539062
+    },
+    {
+      "cameraIndex": 29,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.6031723022460938,
+      "retainedPct": 37.108802795410156,
+      "lowConfidencePct": 29.340362548828125
+    },
+    {
+      "cameraIndex": 30,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.40576171875,
+      "retainedPct": 38.2537841796875,
+      "lowConfidencePct": 28.307533264160156
+    },
+    {
+      "cameraIndex": 31,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.3613204956054688,
+      "retainedPct": 38.521766662597656,
+      "lowConfidencePct": 28.693199157714844
+    },
+    {
+      "cameraIndex": 32,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.119682312011719,
+      "retainedPct": 36.17095947265625,
+      "lowConfidencePct": 29.299545288085938
+    },
+    {
+      "cameraIndex": 33,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.8820266723632812,
+      "retainedPct": 32.843017578125,
+      "lowConfidencePct": 32.19146728515625
+    },
+    {
+      "cameraIndex": 34,
+      "oldTrain": false,
+      "dynamicCandidatePct": 2.9554367065429688,
+      "retainedPct": 35.854530334472656,
+      "lowConfidencePct": 31.226539611816406
+    },
+    {
+      "cameraIndex": 35,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.60107421875,
+      "retainedPct": 36.56139373779297,
+      "lowConfidencePct": 30.24616241455078
+    },
+    {
+      "cameraIndex": 36,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.6355972290039062,
+      "retainedPct": 35.317230224609375,
+      "lowConfidencePct": 30.472564697265625
+    },
+    {
+      "cameraIndex": 37,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.8801193237304688,
+      "retainedPct": 34.34867858886719,
+      "lowConfidencePct": 31.07776641845703
+    },
+    {
+      "cameraIndex": 38,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.5492401123046875,
+      "retainedPct": 32.652854919433594,
+      "lowConfidencePct": 30.39226531982422
+    },
+    {
+      "cameraIndex": 39,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.492591857910156,
+      "retainedPct": 34.30976867675781,
+      "lowConfidencePct": 29.3243408203125
+    },
+    {
+      "cameraIndex": 40,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.705070495605469,
+      "retainedPct": 33.76445770263672,
+      "lowConfidencePct": 29.524993896484375
+    },
+    {
+      "cameraIndex": 41,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.796623229980469,
+      "retainedPct": 32.66143798828125,
+      "lowConfidencePct": 30.21678924560547
+    },
+    {
+      "cameraIndex": 42,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.471015930175781,
+      "retainedPct": 32.852935791015625,
+      "lowConfidencePct": 31.747055053710938
+    },
+    {
+      "cameraIndex": 43,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.4023284912109375,
+      "retainedPct": 34.19342041015625,
+      "lowConfidencePct": 31.594467163085938
+    },
+    {
+      "cameraIndex": 44,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.482078552246094,
+      "retainedPct": 35.62126159667969,
+      "lowConfidencePct": 29.08039093017578
+    },
+    {
+      "cameraIndex": 45,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.73175048828125,
+      "retainedPct": 34.978485107421875,
+      "lowConfidencePct": 29.736328125
+    },
+    {
+      "cameraIndex": 46,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.991554260253906,
+      "retainedPct": 33.938026428222656,
+      "lowConfidencePct": 30.185508728027344
+    },
+    {
+      "cameraIndex": 47,
+      "oldTrain": false,
+      "dynamicCandidatePct": 6.461524963378906,
+      "retainedPct": 33.55731964111328,
+      "lowConfidencePct": 29.125404357910156
+    },
+    {
+      "cameraIndex": 48,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.4294586181640625,
+      "retainedPct": 32.299232482910156,
+      "lowConfidencePct": 31.267166137695312
+    },
+    {
+      "cameraIndex": 49,
+      "oldTrain": false,
+      "dynamicCandidatePct": 7.998085021972656,
+      "retainedPct": 31.165504455566406,
+      "lowConfidencePct": 30.443954467773438
+    },
+    {
+      "cameraIndex": 50,
+      "oldTrain": false,
+      "dynamicCandidatePct": 7.2185516357421875,
+      "retainedPct": 30.319595336914062,
+      "lowConfidencePct": 31.314849853515625
+    },
+    {
+      "cameraIndex": 51,
+      "oldTrain": false,
+      "dynamicCandidatePct": 6.117820739746094,
+      "retainedPct": 32.08179473876953,
+      "lowConfidencePct": 31.499671936035156
+    },
+    {
+      "cameraIndex": 52,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.6417236328125,
+      "retainedPct": 34.40074920654297,
+      "lowConfidencePct": 30.67188262939453
+    },
+    {
+      "cameraIndex": 53,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.904747009277344,
+      "retainedPct": 32.71446228027344,
+      "lowConfidencePct": 31.79798126220703
+    },
+    {
+      "cameraIndex": 54,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.634666442871094,
+      "retainedPct": 34.19628143310547,
+      "lowConfidencePct": 31.403350830078125
+    },
+    {
+      "cameraIndex": 55,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.125617980957031,
+      "retainedPct": 33.30726623535156,
+      "lowConfidencePct": 31.20136260986328
+    },
+    {
+      "cameraIndex": 56,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.6378860473632812,
+      "retainedPct": 35.69221496582031,
+      "lowConfidencePct": 30.32550811767578
+    },
+    {
+      "cameraIndex": 57,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.9571762084960938,
+      "retainedPct": 36.244773864746094,
+      "lowConfidencePct": 29.38995361328125
+    },
+    {
+      "cameraIndex": 58,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.714752197265625,
+      "retainedPct": 35.56499481201172,
+      "lowConfidencePct": 30.94921112060547
+    },
+    {
+      "cameraIndex": 59,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.1778335571289062,
+      "retainedPct": 36.480140686035156,
+      "lowConfidencePct": 30.599403381347656
+    },
+    {
+      "cameraIndex": 60,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.7034988403320312,
+      "retainedPct": 36.44447326660156,
+      "lowConfidencePct": 30.614852905273438
+    },
+    {
+      "cameraIndex": 61,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.5898208618164062,
+      "retainedPct": 36.87858581542969,
+      "lowConfidencePct": 30.747604370117188
+    },
+    {
+      "cameraIndex": 62,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.1270980834960938,
+      "retainedPct": 38.62285614013672,
+      "lowConfidencePct": 30.49335479736328
+    },
+    {
+      "cameraIndex": 63,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.1349639892578125,
+      "retainedPct": 34.65080261230469,
+      "lowConfidencePct": 30.4656982421875
+    },
+    {
+      "cameraIndex": 64,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.6893844604492188,
+      "retainedPct": 37.73765563964844,
+      "lowConfidencePct": 29.484939575195312
+    },
+    {
+      "cameraIndex": 65,
+      "oldTrain": false,
+      "dynamicCandidatePct": 2.8707504272460938,
+      "retainedPct": 36.85626983642578,
+      "lowConfidencePct": 31.06365203857422
+    },
+    {
+      "cameraIndex": 66,
+      "oldTrain": false,
+      "dynamicCandidatePct": 2.3723602294921875,
+      "retainedPct": 37.33673095703125,
+      "lowConfidencePct": 30.476760864257812
+    },
+    {
+      "cameraIndex": 67,
+      "oldTrain": false,
+      "dynamicCandidatePct": 5.345344543457031,
+      "retainedPct": 34.73834991455078,
+      "lowConfidencePct": 30.6060791015625
+    },
+    {
+      "cameraIndex": 68,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.537391662597656,
+      "retainedPct": 34.212684631347656,
+      "lowConfidencePct": 31.316566467285156
+    },
+    {
+      "cameraIndex": 69,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.0620574951171875,
+      "retainedPct": 35.54267883300781,
+      "lowConfidencePct": 31.892013549804688
+    },
+    {
+      "cameraIndex": 70,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.5169601440429688,
+      "retainedPct": 37.29438781738281,
+      "lowConfidencePct": 30.72185516357422
+    },
+    {
+      "cameraIndex": 71,
+      "oldTrain": false,
+      "dynamicCandidatePct": 2.3328781127929688,
+      "retainedPct": 38.1805419921875,
+      "lowConfidencePct": 31.118202209472656
+    },
+    {
+      "cameraIndex": 72,
+      "oldTrain": false,
+      "dynamicCandidatePct": 2.3609161376953125,
+      "retainedPct": 39.94483947753906,
+      "lowConfidencePct": 30.530357360839844
+    },
+    {
+      "cameraIndex": 73,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.1927108764648438,
+      "retainedPct": 40.467262268066406,
+      "lowConfidencePct": 29.615402221679688
+    },
+    {
+      "cameraIndex": 74,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.1280517578125,
+      "retainedPct": 39.729881286621094,
+      "lowConfidencePct": 30.239486694335938
+    },
+    {
+      "cameraIndex": 75,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.462432861328125,
+      "retainedPct": 37.833595275878906,
+      "lowConfidencePct": 30.018997192382812
+    },
+    {
+      "cameraIndex": 76,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.195404052734375,
+      "retainedPct": 39.41173553466797,
+      "lowConfidencePct": 29.410552978515625
+    },
+    {
+      "cameraIndex": 77,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.1536102294921875,
+      "retainedPct": 41.20140075683594,
+      "lowConfidencePct": 28.65581512451172
+    },
+    {
+      "cameraIndex": 78,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.0559539794921875,
+      "retainedPct": 42.266273498535156,
+      "lowConfidencePct": 28.19957733154297
+    },
+    {
+      "cameraIndex": 79,
+      "oldTrain": false,
+      "dynamicCandidatePct": 2.5470733642578125,
+      "retainedPct": 41.18232727050781,
+      "lowConfidencePct": 29.688262939453125
+    },
+    {
+      "cameraIndex": 80,
+      "oldTrain": false,
+      "dynamicCandidatePct": 2.7700424194335938,
+      "retainedPct": 41.09020233154297,
+      "lowConfidencePct": 28.995323181152344
+    },
+    {
+      "cameraIndex": 81,
+      "oldTrain": false,
+      "dynamicCandidatePct": 1.7786026000976562,
+      "retainedPct": 43.135643005371094,
+      "lowConfidencePct": 28.62701416015625
+    },
+    {
+      "cameraIndex": 82,
+      "oldTrain": false,
+      "dynamicCandidatePct": 2.9073715209960938,
+      "retainedPct": 41.39442443847656,
+      "lowConfidencePct": 28.70330810546875
+    },
+    {
+      "cameraIndex": 83,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.192924499511719,
+      "retainedPct": 41.42723083496094,
+      "lowConfidencePct": 27.886390686035156
+    },
+    {
+      "cameraIndex": 84,
+      "oldTrain": false,
+      "dynamicCandidatePct": 4.039955139160156,
+      "retainedPct": 41.442298889160156,
+      "lowConfidencePct": 28.06110382080078
+    },
+    {
+      "cameraIndex": 85,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.9073944091796875,
+      "retainedPct": 41.82453155517578,
+      "lowConfidencePct": 28.130531311035156
+    },
+    {
+      "cameraIndex": 86,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.3557891845703125,
+      "retainedPct": 42.768096923828125,
+      "lowConfidencePct": 28.038406372070312
+    },
+    {
+      "cameraIndex": 87,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.781890869140625,
+      "retainedPct": 41.455650329589844,
+      "lowConfidencePct": 28.638076782226562
+    },
+    {
+      "cameraIndex": 88,
+      "oldTrain": false,
+      "dynamicCandidatePct": 3.6840438842773438,
+      "retainedPct": 40.82164764404297,
+      "lowConfidencePct": 28.893089294433594
+    }
+  ],
+  "limits": "Local research masks only; model weights not redistributed. Novel night-domain labels imperfect. Excludes dynamic candidates, sky and low confidence; still require geometric/whole photo checks."
+}
