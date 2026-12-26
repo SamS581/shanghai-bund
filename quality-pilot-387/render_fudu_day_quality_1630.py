@@ -33,6 +33,14 @@ report={'skyAsset':'mud_road_puresky','skyHDRMedianLinear':median,'nearbyImageTa
 (O/'lighting-materials-public.json').write_text(json.dumps(report,indent=2));print(report,flush=True)
 # Same camera pair as actual named landmark render.
 C1=np.array([712.985858,.58,324.563540]);fw1=np.array([-.997822703,-.054917001,-.036523644]);cases={'upper-public-bypass-day':(C0,fw0),'cafe-close-day':(C1,fw1)};keys=sys.argv[sys.argv.index('--')+1:]if '--'in sys.argv else list(cases)
+# Temporary union of expanded direct-view frusta to bound CPU memory.
+# Retain all selected cameras' direct geometry; indirect lighting may differ.
+exec(compile((p/'preview_prune_common_geometry_1641.py').read_text(),'preview_prune','exec'))
+rows_cam=[]
+for key in keys:
+ c,fw=cases[key];rows_cam.append((world(c),world(fw).to_track_quat('-Z','Y'),math.atan(18./23.),math.atan((18.*s.render.resolution_y/s.render.resolution_x)/23.)))
+prune=prune_for_camera_set(s,rows_cam,margin_deg=23.,near_keep_m=14.)
+report['boundedPreviewPruning']={k:v for k,v in prune.items() if k not in ('hiddenNames','outsideAllNames')};(O/'frustum-prune-private.json').write_text(json.dumps(prune));(O/'lighting-materials-public.json').write_text(json.dumps(report,indent=2))
 s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.samples=16;s.cycles.use_denoising=False;s.cycles.adaptive_threshold=.075;rows=[]
 for key in keys:
  c,fw=cases[key];cam.location=world(c);cam.rotation_euler=world(fw).to_track_quat('-Z','Y').to_euler();cam.data.sensor_width=36;cam.data.sensor_fit='HORIZONTAL';cam.data.lens=23.;cam.data.shift_x=cam.data.shift_y=0.;s.render.filepath=str(O/(key+'.png'));t=time.time();bpy.ops.render.render(write_still=True);rows.append({'case':key,'cameraWorldM':c.tolist(),'actualRender':True,'seconds':time.time()-t});report['renders']=rows;(O/'lighting-materials-public.json').write_text(json.dumps(report,indent=2));print(rows[-1],flush=True)

@@ -1,0 +1,60 @@
+{
+  "treeTriangles": 89960,
+  "benchTriangles": 900,
+  "nearPitActualFloorRays": [
+    {
+      "tree": "B",
+      "renderFloorReferenceY": -6.256455484450852,
+      "actualNeighborFirstHit": "1637 continuous paving bands candidate",
+      "heightErrorM": 0.017492357314621287,
+      "sourceRootHeightDeviationM": -0.0024158183036213643
+    },
+    {
+      "tree": "C",
+      "renderFloorReferenceY": -6.330786164447894,
+      "actualNeighborFirstHit": "1637 continuous paving bands candidate",
+      "heightErrorM": -0.00022799189365851902,
+      "sourceRootHeightDeviationM": -0.17740594047921743
+    },
+    {
+      "tree": "D",
+      "renderFloorReferenceY": -6.317447299698404,
+      "actualNeighborFirstHit": "1637 continuous paving bands candidate",
+      "heightErrorM": -0.00022781397957416516,
+      "sourceRootHeightDeviationM": 0.34444465580952954
+    },
+    {
+      "tree": "E",
+      "renderFloorReferenceY": -6.305137227112342,
+      "actualNeighborFirstHit": "1637 continuous paving bands candidate",
+      "heightErrorM": -0.00022785848946504927,
+      "sourceRootHeightDeviationM": 0.38494473383593153
+    },
+    {
+      "tree": "F",
+      "renderFloorReferenceY": -6.292949474023926,
+      "actualNeighborFirstHit": "1637 continuous paving bands candidate",
+      "heightErrorM": -0.00022813065136695343,
+      "sourceRootHeightDeviationM": 0.44068529367789466
+    }
+  ],
+  "sourceAtlasReplacedMaterials": 0,
+  "textureReuseEvidence": {
+    "previousNewObservedTexelsUnchanged": 103033,
+    "additionalPriorQualifiedTexelsReused": 1728,
+    "additionalPriorQualifiedAreaM2": 2.113153884560053,
+    "oldAndNewOverlapTexels": 6212,
+    "oldAndNewOverlapMeanRGBAbs": 0.012589380031901147,
+    "reuseByPhysicalMaterial": {
+      "0": 1.5151606845890655,
+      "1": 0.0,
+      "2": 0.5979931999709871
+    },
+    "maximumPermittedPlaneDisagreementM": 0.055,
+    "actualOldUVFitResidual": 7.105427357601002e-15,
+    "reusedHeightMedianDisagreementM": 0.0320517186390572,
+    "limits": "Existing previously qualified source support only, nearest resampling onto reconstructed new candidate floor. Source groups overlap across earlier fits; not new independent support or surveyed geometry. Old/new observed contradictions not overwritten. Physical fallback only where both unavailable."
+  },
+  "limits": "Prior and new source geometry not moved; selected modeled grade differs from source root for D/E/F. No surveyed positions/grade, access or final selection. Actual physical canopy/benches authored.",
+  "actualRenderStatus": "First actual integrated candidate completed floor/contact ray audit then cloud OOM at 1024 texture cap during BVH. Source-map replacement accidentally matched zero materials on that attempt; corrected exact new paving object material lookup and assert three replacements in queued 512-cap retry. No visual success or selected geometry claim."
+}
