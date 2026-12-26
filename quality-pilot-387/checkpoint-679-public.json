@@ -1,0 +1,554 @@
+{
+  "checkpoint": 679,
+  "geometryDiagnostic": {
+    "candidate": "1218 frozen street-derived roof; no holdout fit",
+    "rows": [
+      {
+        "case": "train--189",
+        "role": "train",
+        "trainSkyFitMAE": 0.0053631967062323345,
+        "threshold": 0.022671693657246694,
+        "targetSemanticSkyBefore": 2431,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 4869,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 2671,
+        "semanticBuildingLostNativeSkyConflict": 2051,
+        "conservativeNonSkyBuildingLost": 553
+      },
+      {
+        "case": "train--142",
+        "role": "train",
+        "trainSkyFitMAE": 0.004084399085004075,
+        "threshold": 0.016152144459198218,
+        "targetSemanticSkyBefore": 3920,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 4882,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 1481,
+        "semanticBuildingLostNativeSkyConflict": 1010,
+        "conservativeNonSkyBuildingLost": 421
+      },
+      {
+        "case": "train--91",
+        "role": "train",
+        "trainSkyFitMAE": 0.004130442917495868,
+        "threshold": 0.01749633438072579,
+        "targetSemanticSkyBefore": 2601,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 3976,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 2632,
+        "semanticBuildingLostNativeSkyConflict": 1426,
+        "conservativeNonSkyBuildingLost": 1001
+      },
+      {
+        "case": "train--21",
+        "role": "train",
+        "trainSkyFitMAE": 0.004997311819110452,
+        "threshold": 0.02052989670221985,
+        "targetSemanticSkyBefore": 2580,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 4442,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 2059,
+        "semanticBuildingLostNativeSkyConflict": 1529,
+        "conservativeNonSkyBuildingLost": 400
+      },
+      {
+        "case": "train-59",
+        "role": "train",
+        "trainSkyFitMAE": 0.004715745134614203,
+        "threshold": 0.019188587118697607,
+        "targetSemanticSkyBefore": 582,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 2848,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 3095,
+        "semanticBuildingLostNativeSkyConflict": 2101,
+        "conservativeNonSkyBuildingLost": 808
+      },
+      {
+        "case": "train-150",
+        "role": "train",
+        "trainSkyFitMAE": 0.0034537344603418466,
+        "threshold": 0.013912519294119524,
+        "targetSemanticSkyBefore": 0,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 1379,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 2386,
+        "semanticBuildingLostNativeSkyConflict": 1379,
+        "conservativeNonSkyBuildingLost": 981
+      },
+      {
+        "case": "train-250",
+        "role": "train",
+        "trainSkyFitMAE": 0.004621241367873606,
+        "threshold": 0.018571753203862933,
+        "targetSemanticSkyBefore": 1033,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 929,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 48,
+        "semanticBuildingLostNativeSkyConflict": 0,
+        "conservativeNonSkyBuildingLost": 48
+      },
+      {
+        "case": "holdout--160",
+        "role": "holdout",
+        "trainSkyFitMAE": 0.004123310180949576,
+        "threshold": 0.01645206867870804,
+        "targetSemanticSkyBefore": 860,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 4726,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 4782,
+        "semanticBuildingLostNativeSkyConflict": 3714,
+        "conservativeNonSkyBuildingLost": 983
+      },
+      {
+        "case": "holdout--83",
+        "role": "holdout",
+        "trainSkyFitMAE": 0.004232813703116419,
+        "threshold": 0.017842962753717523,
+        "targetSemanticSkyBefore": 2967,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 4086,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 2351,
+        "semanticBuildingLostNativeSkyConflict": 1173,
+        "conservativeNonSkyBuildingLost": 1047
+      },
+      {
+        "case": "holdout-121",
+        "role": "holdout",
+        "trainSkyFitMAE": 0.003529925083544379,
+        "threshold": 0.01413464162308385,
+        "targetSemanticSkyBefore": 0,
+        "targetSemanticSkyAfter": 0,
+        "targetNativeSkyBefore": 1662,
+        "targetNativeSkyAfter": 0,
+        "semanticBuildingLost": 2905,
+        "semanticBuildingLostNativeSkyConflict": 1662,
+        "conservativeNonSkyBuildingLost": 1142
+      }
+    ],
+    "limits": "Native sky appearance is a conservative diagnostic, not ground truth: surfaces similar to sky may be classified incorrectly. Manual source checks needed. Existing semantic conflict is explicitly disclosed."
+  },
+  "aggregateWholePhotoNativeSky": {
+    "targetSemanticSkyBefore": 3827,
+    "targetNativeSkyBefore": 10474,
+    "targetNativeSkyAfter": 0,
+    "semanticBuildingLost": 10038,
+    "semanticBuildingLostNativeSkyConflict": 6549,
+    "conservativeNonSkyBuildingLost": 3172
+  },
+  "raisedDome": {
+    "rayCheck": {
+      "testedFixtureGroups": 20,
+      "selectedFixtures": 20,
+      "rows": [
+        {
+          "kind": "dome cap wash",
+          "selected": true,
+          "targetDistanceM": 7.3946363438605776,
+          "lightEnergyW": 1552.6603372008713,
+          "firstHit": "landmark 178407325 part 623 curved measured dome cap",
+          "hitToTargetM": 0.0001856311807341986,
+          "tested": 9
+        },
+        {
+          "kind": "dome cap wash",
+          "selected": true,
+          "targetDistanceM": 7.3946331196502175,
+          "lightEnergyW": 1552.6589832188174,
+          "firstHit": "landmark 178407325 part 623 curved measured dome cap",
+          "hitToTargetM": 0.0001779874137464631,
+          "tested": 9
+        },
+        {
+          "kind": "dome cap wash",
+          "selected": true,
+          "targetDistanceM": 7.3946327327448795,
+          "lightEnergyW": 1552.6588207409707,
+          "firstHit": "landmark 178407325 part 623 curved measured dome cap",
+          "hitToTargetM": 0.0001856311807341986,
+          "tested": 9
+        },
+        {
+          "kind": "dome cap wash",
+          "selected": true,
+          "targetDistanceM": 7.394630411312429,
+          "lightEnergyW": 1552.6578458738916,
+          "firstHit": "landmark 178407325 part 623 curved measured dome cap",
+          "hitToTargetM": 0.0001779874137464631,
+          "tested": 9
+        },
+        {
+          "kind": "dome cap wash",
+          "selected": true,
+          "targetDistanceM": 7.3946363438605776,
+          "lightEnergyW": 1552.6603372008713,
+          "firstHit": "landmark 178407325 part 623 curved measured dome cap",
+          "hitToTargetM": 0.0001856311807341986,
+          "tested": 9
+        },
+        {
+          "kind": "dome cap wash",
+          "selected": true,
+          "targetDistanceM": 7.394630411312429,
+          "lightEnergyW": 1552.6578458738916,
+          "firstHit": "landmark 178407325 part 623 curved measured dome cap",
+          "hitToTargetM": 0.00018070555545542924,
+          "tested": 9
+        },
+        {
+          "kind": "dome cap wash",
+          "selected": true,
+          "targetDistanceM": 7.394647693069861,
+          "lightEnergyW": 1552.6651032177017,
+          "firstHit": "landmark 178407325 part 623 curved measured dome cap",
+          "hitToTargetM": 0.0001856311807341986,
+          "tested": 9
+        },
+        {
+          "kind": "dome cap wash",
+          "selected": true,
+          "targetDistanceM": 7.3946331196502175,
+          "lightEnergyW": 1552.6589832188174,
+          "firstHit": "landmark 178407325 part 623 curved measured dome cap",
+          "hitToTargetM": 0.00018070555545542924,
+          "tested": 9
+        },
+        {
+          "kind": "drum facade wash",
+          "selected": true,
+          "targetDistanceM": 5.03587455153884,
+          "lightEnergyW": 594.8649598492516,
+          "firstHit": "landmark 178407325 part 3",
+          "hitToTargetM": 1.3042548427338327,
+          "tested": 9
+        },
+        {
+          "kind": "drum facade wash",
+          "selected": true,
+          "targetDistanceM": 5.035871842664554,
+          "lightEnergyW": 594.8643198754226,
+          "firstHit": "landmark 178407325 part 3",
+          "hitToTargetM": 0.7347103489273864,
+          "tested": 9
+        },
+        {
+          "kind": "drum facade wash",
+          "selected": true,
+          "targetDistanceM": 5.035869154316908,
+          "lightEnergyW": 594.8636847513695,
+          "firstHit": "landmark 178407325 part 3",
+          "hitToTargetM": 0.0018854833444518278,
+          "tested": 9
+        },
+        {
+          "kind": "drum facade wash",
+          "selected": true,
+          "targetDistanceM": 5.035871842664554,
+          "lightEnergyW": 594.8643198754226,
+          "firstHit": "landmark 178407325 part 6",
+          "hitToTargetM": 0.3704787464572501,
+          "tested": 9
+        },
+        {
+          "kind": "drum facade wash",
+          "selected": true,
+          "targetDistanceM": 5.03587455153884,
+          "lightEnergyW": 594.8649598492516,
+          "firstHit": "landmark 178407325 part 6",
+          "hitToTargetM": 0.14752245560844385,
+          "tested": 9
+        },
+        {
+          "kind": "drum facade wash",
+          "selected": true,
+          "targetDistanceM": 5.035871844677197,
+          "lightEnergyW": 594.8643203509107,
+          "firstHit": "landmark 178407325 part 6",
+          "hitToTargetM": 0.45537701961788074,
+          "tested": 9
+        },
+        {
+          "kind": "drum facade wash",
+          "selected": true,
+          "targetDistanceM": 5.035863851777445,
+          "lightEnergyW": 594.8624320236254,
+          "firstHit": "landmark 178407325 part 6",
+          "hitToTargetM": 1.0850620265601174,
+          "tested": 9
+        },
+        {
+          "kind": "drum facade wash",
+          "selected": true,
+          "targetDistanceM": 5.035868055138959,
+          "lightEnergyW": 594.8634250698912,
+          "firstHit": "landmark 178407325 part 3",
+          "hitToTargetM": 1.3763660038173886,
+          "tested": 9
+        },
+        {
+          "kind": "lantern relief",
+          "selected": true,
+          "targetDistanceM": 4.912062949990732,
+          "lightEnergyW": 250.0,
+          "firstHit": "landmark 178407325 part 623 lantern column 0",
+          "hitToTargetM": 0.0,
+          "tested": 6
+        },
+        {
+          "kind": "lantern relief",
+          "selected": true,
+          "targetDistanceM": 4.912062949990732,
+          "lightEnergyW": 250.0,
+          "firstHit": "landmark 178407325 part 623 lantern column 2",
+          "hitToTargetM": 0.0,
+          "tested": 6
+        },
+        {
+          "kind": "lantern relief",
+          "selected": true,
+          "targetDistanceM": 4.912062949990732,
+          "lightEnergyW": 250.0,
+          "firstHit": "landmark 178407325 part 623 lantern column 4",
+          "hitToTargetM": 0.0,
+          "tested": 6
+        },
+        {
+          "kind": "lantern relief",
+          "selected": true,
+          "targetDistanceM": 4.912062949990732,
+          "lightEnergyW": 250.0,
+          "firstHit": "landmark 178407325 part 623 lantern column 6",
+          "hitToTargetM": 0.0,
+          "tested": 6
+        }
+      ],
+      "limits": "Visibility from inferred physically placed area light to actual selected landmark surface before rendering; ray test only and no photometric calibration. Source warm color, same measured geometry/material. Independent actual render needed."
+    },
+    "actualComparison": {
+      "rows": [
+        {
+          "case": "west-00",
+          "regions": {
+            "Customs-shaft": {
+              "baseMAE": 0.21627125144004822,
+              "priorPhysicalMAE": 0.20296840369701385,
+              "raisedMAE": 0.20164890587329865,
+              "improvementVsPriorPhysicalPct": 0.6501001139492257,
+              "physicalNearClippedFraction": 0.0
+            },
+            "HSBC-main": {
+              "baseMAE": 0.340554803609848,
+              "priorPhysicalMAE": 0.23068462312221527,
+              "raisedMAE": 0.23083946108818054,
+              "improvementVsPriorPhysicalPct": -0.06712106072332968,
+              "physicalNearClippedFraction": 0.3185460065783925
+            },
+            "Customs-front": {
+              "baseMAE": 0.21599355340003967,
+              "priorPhysicalMAE": 0.14931444823741913,
+              "raisedMAE": 0.1494464874267578,
+              "improvementVsPriorPhysicalPct": -0.08843028313558765,
+              "physicalNearClippedFraction": 0.0010281454825857858
+            },
+            "HSBC-dome": {
+              "baseMAE": 0.29702869057655334,
+              "priorPhysicalMAE": 0.29069194197654724,
+              "raisedMAE": 0.3402806222438812,
+              "improvementVsPriorPhysicalPct": -17.058842405523155,
+              "physicalNearClippedFraction": 0.5073623559539052
+            },
+            "Customs-clock": {
+              "baseMAE": 0.21160335838794708,
+              "priorPhysicalMAE": 0.21414440870285034,
+              "raisedMAE": 0.21403074264526367,
+              "improvementVsPriorPhysicalPct": 0.0530791619894222,
+              "physicalNearClippedFraction": 0.009817671809256662
+            }
+          }
+        },
+        {
+          "case": "west-01",
+          "regions": {
+            "HSBC-main": {
+              "baseMAE": 0.37201419472694397,
+              "priorPhysicalMAE": 0.24968615174293518,
+              "raisedMAE": 0.2500591576099396,
+              "improvementVsPriorPhysicalPct": -0.14938988982793333,
+              "physicalNearClippedFraction": 0.09269082082172075
+            },
+            "Customs-front": {
+              "baseMAE": 0.2627301812171936,
+              "priorPhysicalMAE": 0.1831626147031784,
+              "raisedMAE": 0.18317869305610657,
+              "improvementVsPriorPhysicalPct": -0.008778184868241112,
+              "physicalNearClippedFraction": 0.0
+            },
+            "Customs-clock": {
+              "baseMAE": 0.18609625101089478,
+              "priorPhysicalMAE": 0.1643829345703125,
+              "raisedMAE": 0.16438153386116028,
+              "improvementVsPriorPhysicalPct": 0.0008521013181050918,
+              "physicalNearClippedFraction": 0.014973262032085561
+            },
+            "Customs-shaft": {
+              "baseMAE": 0.20517192780971527,
+              "priorPhysicalMAE": 0.18021143972873688,
+              "raisedMAE": 0.18022483587265015,
+              "improvementVsPriorPhysicalPct": -0.007433570218084995,
+              "physicalNearClippedFraction": 0.0
+            },
+            "HSBC-dome": {
+              "baseMAE": 0.3803679347038269,
+              "priorPhysicalMAE": 0.3760184049606323,
+              "raisedMAE": 0.3175109326839447,
+              "improvementVsPriorPhysicalPct": 15.559736306740923,
+              "physicalNearClippedFraction": 0.41262482168330955
+            }
+          }
+        }
+      ],
+      "limits": "Independent modern photo appearance, approximated physical color and power from training sources; no absolute photometry or actual fixture placement."
+    },
+    "decision": "20/20 direct surface paths; dome becomes visibly illuminated, but clipping and view-dependent error mixed. Main fa\u00e7ade substantially unchanged; test wider softer fixtures. No promotion."
+  },
+  "nativeStreetTexture": {
+    "source": "Mapillary 2026 full-resolution 4032x3024 training originals, CC BY-SA 4.0; measured street roof fit and 2D roof landmark correction.",
+    "faces": [
+      {
+        "face": "front",
+        "worldWidthM": 35.588725849536694,
+        "worldHeightM": 85.11926419967651,
+        "textureSize": [
+          214,
+          511
+        ],
+        "twoViewSupportedTexels": 52972,
+        "fullSurfaceCoverage": 0.4844084349909468,
+        "variableExposureGain": [
+          [
+            1.0481206178665161,
+            1.0649168491363525,
+            1.0534473657608032
+          ],
+          [
+            1.0062801837921143,
+            1.0334504842758179,
+            1.0357840061187744
+          ],
+          [
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "sourceImageIds": [
+          "2217639875833610",
+          "1111185578455436",
+          "1125712576721417"
+        ],
+        "geometryEndpoints": [
+          [
+            502.12911233970596,
+            81.7192641996765,
+            -1380.3225978304495
+          ],
+          [
+            518.3273928577956,
+            81.7192641996765,
+            -1348.6339071687835
+          ]
+        ]
+      },
+      {
+        "face": "right",
+        "worldWidthM": 61.086555660441256,
+        "worldHeightM": 85.11926419967651,
+        "textureSize": [
+          245,
+          341
+        ],
+        "twoViewSupportedTexels": 39463,
+        "fullSurfaceCoverage": 0.4723562152133581,
+        "variableExposureGain": [
+          [
+            1.0230578184127808,
+            1.0377235412597656,
+            1.0340774059295654
+          ],
+          [
+            1.015242338180542,
+            1.0235737562179565,
+            1.0247700214385986
+          ],
+          [
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "sourceImageIds": [
+          "2217639875833610",
+          "1111185578455436",
+          "1125712576721417"
+        ],
+        "geometryEndpoints": [
+          [
+            518.3273928577956,
+            81.7192641996765,
+            -1348.6339071687835
+          ],
+          [
+            572.8058323300996,
+            81.7192641996765,
+            -1376.2684311400535
+          ]
+        ]
+      }
+    ],
+    "limits": "Observed daytime appearance, not intrinsic measured albedo; partial upper facades only, no lower tree occlusions, no unseen faces, no independent source texture or actual test yet. No scene selection."
+  },
+  "nativeTrainingOriginals": [
+    {
+      "id": "2217639875833610",
+      "image": "2217639875833610-native.jpg",
+      "bytes": 1144278,
+      "sha256": "fd35dc665a44e00daeb0465dfee5b169e208d5030276cb4db63e3eed553e1207",
+      "size": [
+        4032,
+        3024
+      ],
+      "source": "Mapillary CC BY-SA 4.0, provider-listed deleted_user; training only"
+    },
+    {
+      "id": "1111185578455436",
+      "image": "1111185578455436-native.jpg",
+      "bytes": 1211396,
+      "sha256": "1472390cbd4e11d3742bc7142e28326ebc5c9fd0757c73dfe67db687c9c55848",
+      "size": [
+        4032,
+        3024
+      ],
+      "source": "Mapillary CC BY-SA 4.0, provider-listed deleted_user; training only"
+    },
+    {
+      "id": "1125712576721417",
+      "image": "1125712576721417-native.jpg",
+      "bytes": 1304555,
+      "sha256": "7b8aab281103181031b10c66cad5a5fb5a9281fe9e9725a091409f3168484fc7",
+      "size": [
+        4032,
+        3024
+      ],
+      "source": "Mapillary CC BY-SA 4.0, provider-listed deleted_user; training only"
+    }
+  ],
+  "decision": "Native sky is misclassified by low-res semantic labels (visual confirmation), though remaining non-sky regions need actual renderer check. Street-only texture prepared, not applied. Lower crowd missing manifest regenerated; no completed new crowd result."
+}
