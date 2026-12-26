@@ -1,0 +1,152 @@
+{
+  "limits": "Independent measured pier/lantern axis, approximate authored materials and visually estimated lighting output. Actual photo light ratios inform visual light range, not photometric calibration. All original scene context retained. No navigation/route edits.",
+  "cameras": [
+    {
+      "label": "nearA",
+      "xyz": [
+        185.0955077781277,
+        -1.1026607513427735,
+        487.75279592740293
+      ],
+      "target": [
+        192.17378970197714,
+        -0.9526607513427734,
+        491.15836856743084
+      ],
+      "eyeHeightM": 1.65,
+      "groundObject": "1656 upper path scoped to fitted landward edge"
+    },
+    {
+      "label": "nearB",
+      "xyz": [
+        195.25209336135097,
+        -1.2313343048095704,
+        503.30284184459885
+      ],
+      "target": [
+        195.0333954564954,
+        -1.0813343048095703,
+        495.5884286312422
+      ],
+      "eyeHeightM": 1.65,
+      "groundObject": "1656 upper path scoped to fitted landward edge"
+    },
+    {
+      "label": "translated",
+      "xyz": [
+        191.9118825400613,
+        -1.2022586822509767,
+        500.3409182011976
+      ],
+      "target": [
+        199.9143479620236,
+        -1.0522586822509765,
+        503.14992997943875
+      ],
+      "eyeHeightM": 1.65,
+      "groundObject": "1656 upper path scoped to fitted landward edge"
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "A",
+      "footXYZ": [
+        189.73331344921303,
+        -1.7067981897408488,
+        487.37761789333257
+      ],
+      "originalGroundY": -2.765629768371582,
+      "originalGroundObject": "1656 upper path scoped to fitted landward edge",
+      "capY": -1.7337498551180985,
+      "baseY": -2.84460292810809,
+      "originalGroundMinusBaseM": 0.07897315973650798,
+      "plateOverlapM": 0.009048334622750308,
+      "physicalShadeRadiusM": 0.19821311274440873,
+      "inferredLightPositionXYZ": [
+        189.73331344921303,
+        1.3107143017105614,
+        487.37761789333257
+      ]
+    },
+    {
+      "name": "B",
+      "footXYZ": [
+        197.31117329240857,
+        -1.7727789057568306,
+        499.1171292604006
+      ],
+      "originalGroundY": -2.8652820587158203,
+      "originalGroundObject": "1656 upper path scoped to fitted landward edge",
+      "capY": -1.7880022966493991,
+      "baseY": -2.9247415715842973,
+      "originalGroundMinusBaseM": 0.05945951286847695,
+      "plateOverlapM": 0.020776609107431475,
+      "physicalShadeRadiusM": 0.20209785000155384,
+      "inferredLightPositionXYZ": [
+        197.31117329240857,
+        1.1970987444879915,
+        499.1171292604006
+      ]
+    }
+  ],
+  "actualViews": [
+    {
+      "label": "nearA-baseline",
+      "seconds": 44.2768280506134,
+      "resolution": [
+        800,
+        533
+      ]
+    },
+    {
+      "label": "nearB-baseline",
+      "seconds": 29.399524688720703,
+      "resolution": [
+        800,
+        533
+      ]
+    },
+    {
+      "label": "nearA-geometry",
+      "seconds": 28.93713092803955,
+      "resolution": [
+        800,
+        533
+      ]
+    },
+    {
+      "label": "nearA-140W-inferred",
+      "seconds": 35.02595615386963,
+      "resolution": [
+        800,
+        533
+      ]
+    },
+    {
+      "label": "nearA-320W-inferred",
+      "seconds": 31.438157081604004,
+      "resolution": [
+        800,
+        533
+      ]
+    },
+    {
+      "label": "nearB-320W-inferred",
+      "seconds": 20.998795986175537,
+      "resolution": [
+        800,
+        533
+      ]
+    },
+    {
+      "label": "translated-320W-inferred",
+      "seconds": 31.37382984161377,
+      "resolution": [
+        800,
+        533
+      ]
+    }
+  ],
+  "meshCount": 6,
+  "lightCount": 2
+}
