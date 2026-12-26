@@ -1,0 +1,142 @@
+{
+  "evidence": "Six actual 2026 training crop edge observations, estimated 1\u20132px picking uncertainty; full Signal55/58 contextual overlays also show vertically/laterally too-low lower drum base and crown lower silhouette. Visible rim is a perspective curve, not true center; conditional height based on fixed prior depth is not triangulation.",
+  "observations": [
+    {
+      "source": 63,
+      "actualRimWidthPx": 43,
+      "actualShaftWidthPx": 50,
+      "projectedDrumBaseWidthPx": 44.769634183068206,
+      "projectedShaftTopWidthPx": 42.959703506999176,
+      "observedRimMidpoint": [
+        529.5,
+        24.5
+      ],
+      "drumBaseProjectedBounds": [
+        [
+          500.1445341565575,
+          33.87210786679947
+        ],
+        [
+          544.9141683396257,
+          49.430269519691734
+        ]
+      ],
+      "conditionalEquivalentHeightM": 183.9
+    },
+    {
+      "source": 64,
+      "actualRimWidthPx": 43,
+      "actualShaftWidthPx": 49,
+      "projectedDrumBaseWidthPx": 44.87486859225123,
+      "projectedShaftTopWidthPx": 43.169344539875624,
+      "observedRimMidpoint": [
+        538.5,
+        24.5
+      ],
+      "drumBaseProjectedBounds": [
+        [
+          504.94946537796295,
+          33.561049246142034
+        ],
+        [
+          549.8243339702142,
+          49.161072010119
+        ]
+      ],
+      "conditionalEquivalentHeightM": 183.7
+    },
+    {
+      "source": 66,
+      "actualRimWidthPx": 43,
+      "actualShaftWidthPx": 49,
+      "projectedDrumBaseWidthPx": 44.71142839300654,
+      "projectedShaftTopWidthPx": 43.15938573718745,
+      "observedRimMidpoint": [
+        540.5,
+        24.5
+      ],
+      "drumBaseProjectedBounds": [
+        [
+          511.74006313601154,
+          34.75324528624651
+        ],
+        [
+          556.4514915290181,
+          50.19249128390902
+        ]
+      ],
+      "conditionalEquivalentHeightM": 184.6
+    },
+    {
+      "source": 67,
+      "actualRimWidthPx": 44,
+      "actualShaftWidthPx": 51,
+      "projectedDrumBaseWidthPx": 44.59743250195811,
+      "projectedShaftTopWidthPx": 43.190877635833544,
+      "observedRimMidpoint": [
+        549.0,
+        26.5
+      ],
+      "drumBaseProjectedBounds": [
+        [
+          519.1357945503568,
+          36.385823871879495
+        ],
+        [
+          563.7332270523149,
+          51.64222781649198
+        ]
+      ],
+      "conditionalEquivalentHeightM": 184.3
+    },
+    {
+      "source": 68,
+      "actualRimWidthPx": 46,
+      "actualShaftWidthPx": 53,
+      "projectedDrumBaseWidthPx": 44.508937895084046,
+      "projectedShaftTopWidthPx": 43.15189876305408,
+      "observedRimMidpoint": [
+        552.0,
+        25.5
+      ],
+      "drumBaseProjectedBounds": [
+        [
+          521.7418133639055,
+          37.34276121584361
+        ],
+        [
+          566.2507512589896,
+          52.491639096354106
+        ]
+      ],
+      "conditionalEquivalentHeightM": 185.9
+    },
+    {
+      "source": 69,
+      "actualRimWidthPx": 45,
+      "actualShaftWidthPx": 52,
+      "projectedDrumBaseWidthPx": 44.35094683957709,
+      "projectedShaftTopWidthPx": 43.052867965573114,
+      "observedRimMidpoint": [
+        555.5,
+        26.5
+      ],
+      "drumBaseProjectedBounds": [
+        [
+          524.8173908086417,
+          38.75631875613567
+        ],
+        [
+          569.1683376482188,
+          53.7415507570376
+        ]
+      ],
+      "conditionalEquivalentHeightM": 186.2
+    }
+  ],
+  "shaftToRimWidthRatioMedian": 1.1538647342995167,
+  "existingShaftToRimWidthRatioMedian": 0.9668743212225215,
+  "conditionalHeightMedian": 184.45,
+  "proposal": "Test narrow pale stone ring/shaft transition only, retaining crown and body registration; preserve collar modeled seam z170.304 for conservative trial. Widen shaft top locally about 12\u201317% in horizontal XY around corrected body center, taper into existing upper shaft over final 3\u20135m, extend pale support to underside existing lower rim. Existing shaft appears too narrow relative to actual visible rim. Ring height/profile approximate and inferred, not survey. Avoid raising whole crown or claiming actual z from edge; larger vertical correction needs full crown geometry/depth source validation.",
+  "no_scene_edit": true
+}

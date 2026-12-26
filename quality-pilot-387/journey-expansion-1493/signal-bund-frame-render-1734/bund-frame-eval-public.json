@@ -1,0 +1,72 @@
+{
+  "limits": "Independent whole photo poses reserved, fixed full crop (same previous render camera). Central-body mask is post-hoc visual diagnostic, not independent metric selection. Raw RGB, no photometric calibration.",
+  "selection": "Not selected: larger aperture groups and dark overhang remain significantly inaccurate despite better whole-crop error. Body region mixed vs existing. Earlier selected scene unchanged.",
+  "rows": [
+    {
+      "reserve": 2,
+      "pixels": 3893,
+      "variants": {
+        "old-native": {
+          "cropMAE": 0.16216177209948834,
+          "descriptiveBodyMAE": 0.1582599235430108,
+          "medianBodyRGB": [
+            0.4,
+            0.4196078431372549,
+            0.43137254901960786
+          ]
+        },
+        "1723-new-physical": {
+          "cropMAE": 0.1454876526779641,
+          "descriptiveBodyMAE": 0.15980115138786055,
+          "medianBodyRGB": [
+            0.38823529411764707,
+            0.41568627450980394,
+            0.42745098039215684
+          ]
+        },
+        "1734-pane-collar": {
+          "cropMAE": 0.14391671842190873,
+          "descriptiveBodyMAE": 0.15107894343626652,
+          "medianBodyRGB": [
+            0.45098039215686275,
+            0.4549019607843137,
+            0.4745098039215686
+          ]
+        }
+      }
+    },
+    {
+      "reserve": 3,
+      "pixels": 1742,
+      "variants": {
+        "old-native": {
+          "cropMAE": 0.16643367320261437,
+          "descriptiveBodyMAE": 0.1409130816505707,
+          "medianBodyRGB": [
+            0.5137254901960784,
+            0.5137254901960784,
+            0.49215686274509807
+          ]
+        },
+        "1723-new-physical": {
+          "cropMAE": 0.1316406100217865,
+          "descriptiveBodyMAE": 0.15242865611610124,
+          "medianBodyRGB": [
+            0.4117647058823529,
+            0.4392156862745098,
+            0.44313725490196076
+          ]
+        },
+        "1734-pane-collar": {
+          "cropMAE": 0.12777969498910674,
+          "descriptiveBodyMAE": 0.14560005402850004,
+          "medianBodyRGB": [
+            0.47843137254901963,
+            0.47843137254901963,
+            0.4823529411764706
+          ]
+        }
+      }
+    }
+  ]
+}

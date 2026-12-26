@@ -1,0 +1,36 @@
+{
+  "mesh": "bounded-light-stone-collar.obj",
+  "material": "bounded-light-stone-collar.mtl",
+  "BlenderWorldMeters": true,
+  "centerXY": [
+    -297.4402770996094,
+    -566.859130859375
+  ],
+  "existingShaftTopZ": 170.30393981933594,
+  "heightProfileScale": [
+    [
+      167.65393981933593,
+      1.002
+    ],
+    [
+      169.58393981933594,
+      1.16
+    ],
+    [
+      170.24393981933594,
+      1.16
+    ],
+    [
+      170.33893981933593,
+      1.145
+    ]
+  ],
+  "vertices": 16,
+  "quadsOrNgons": 14,
+  "boundaryEdges": 0,
+  "nominalShaftWidthRatio": 1.16,
+  "originalShaftToRimApparentWidthRatioMedian": 0.9668743212225215,
+  "nominalNewRatio": 1.1215742126181247,
+  "actualObservedWidthRatioMedian": 1.1538647342995167,
+  "status": "bounded appearance/geometry trial, no metric height claim. Source shows broader pale upper shaft relative to drum base; model ring projects too low and shifted laterally, but exact real crown/depth pose unverified. This collar only supports existing junction, it does not correct vertical location. Retain all actual 873 body/crown geometry; closed cap intersects existing shaft/drum by design. Reject if actual translated reserve views do not improve."
+}
