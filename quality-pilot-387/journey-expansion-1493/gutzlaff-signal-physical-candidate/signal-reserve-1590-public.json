@@ -1,0 +1,33 @@
+{
+  "wholeAppearanceReservePhotos": 4,
+  "features": 28,
+  "resolution": [
+    800,
+    650
+  ],
+  "oldMedianPx": 79.85650674442049,
+  "newMedianPx": 4.053463767538146,
+  "rows": [
+    {
+      "featureCount": 7,
+      "oldMedianPx": 107.50673974040143,
+      "newMedianPx": 14.860011024095288
+    },
+    {
+      "featureCount": 7,
+      "oldMedianPx": 99.76837043823909,
+      "newMedianPx": 6.001332952873718
+    },
+    {
+      "featureCount": 7,
+      "oldMedianPx": 65.17234586996841,
+      "newMedianPx": 2.1191172300453256
+    },
+    {
+      "featureCount": 7,
+      "oldMedianPx": 48.15285435886367,
+      "newMedianPx": 2.168886257582733
+    }
+  ],
+  "limits": "No holdout-derived parameter changes. Manual picks approximate; original candidate reserve poses were not independently refined and baseline is the old map rectangle centroid with same measured feature heights; geometry-only image projection, not actual rendered appearance."
+}

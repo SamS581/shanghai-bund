@@ -1,0 +1,36 @@
+[
+  {
+    "case": "signal-from-walk-dusk",
+    "actualRender": true,
+    "cameraWorldM": [
+      190.23940464615168,
+      -1.2238109419167746,
+      498.9700347045706
+    ],
+    "seconds": 77.11437582969666,
+    "hiddenLegacySignalObjects": [
+      "solid building 440730276"
+    ],
+    "towerTriangles": 55973,
+    "measuredLampCount": 2,
+    "measuredRailIntervalM": 1.408,
+    "limits": "Candidate actual physical landmark and local fixtures anchored by selected training source rays; inferred pier profile and illumination, incomplete surrounding city and foliage, no full rail extrapolation or ferry access claim."
+  },
+  {
+    "case": "ferry-fixtures-dusk",
+    "actualRender": true,
+    "cameraWorldM": [
+      237.5844107477099,
+      -0.5302784079042167,
+      576.247265274353
+    ],
+    "seconds": 98.08189988136292,
+    "hiddenLegacySignalObjects": [
+      "solid building 440730276"
+    ],
+    "towerTriangles": 55973,
+    "measuredLampCount": 2,
+    "measuredRailIntervalM": 1.408,
+    "limits": "Candidate actual physical landmark and local fixtures anchored by selected training source rays; inferred pier profile and illumination, incomplete surrounding city and foliage, no full rail extrapolation or ferry access claim."
+  }
+]
