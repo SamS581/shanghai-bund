@@ -1,0 +1,276 @@
+{
+  "building": {
+    "type": "building",
+    "release": "2026-12-16.0",
+    "bboxWGS84": [
+      121.42,
+      31.18,
+      121.57,
+      31.3
+    ],
+    "rows": 107095,
+    "columns": [
+      "id",
+      "names",
+      "sources",
+      "height",
+      "min_height",
+      "num_floors",
+      "is_underground",
+      "class",
+      "subtype",
+      "facade_color",
+      "roof_color",
+      "roof_shape",
+      "geometry",
+      "bbox",
+      "has_parts"
+    ],
+    "files": [
+      {
+        "path": "release/2026-12-16.0/theme=buildings/type=building/part-00483-adf1c775-86f0-5ccb-8516-ea26b56b2a33-c000.zstd.parquet",
+        "sourceRows": 4894697,
+        "sourceRowGroups": 128,
+        "intersectingRowGroups": 7
+      }
+    ],
+    "bytes": 12304028,
+    "sha256": "4c6a58a31afa9e28ac686e2aea400d7daaa3e3b5f024330d894b9200aacc282c",
+    "license": "ODbL 1.0 / \u00a9 Overture Maps Foundation and contributors",
+    "limits": "Original mapped feature geometry clipped by bounding-box predicate, not new survey or exact building height. Preserve source attributes and verify landmark models separately."
+  },
+  "water": {
+    "type": "water",
+    "release": "2026-12-16.0",
+    "bboxWGS84": [
+      121.42,
+      31.18,
+      121.57,
+      31.3
+    ],
+    "rows": 438,
+    "columns": [
+      "id",
+      "names",
+      "sources",
+      "class",
+      "subtype",
+      "geometry",
+      "bbox"
+    ],
+    "files": [
+      {
+        "path": "release/2026-12-16.0/theme=base/type=water/part-00027-bc78d343-6e9d-56b2-af11-3dc62bbc527c-c000.zstd.parquet",
+        "sourceRows": 2112810,
+        "sourceRowGroups": 128,
+        "intersectingRowGroups": 2
+      }
+    ],
+    "bytes": 471222,
+    "sha256": "4727159079163eebabd69b34da02a99f8e9f3c49e351cd1e7ba6830db06e20b4",
+    "license": "ODbL 1.0 / \u00a9 Overture Maps Foundation and contributors",
+    "limits": "Original mapped feature geometry clipped by bounding-box predicate, not new survey or exact building height. Preserve source attributes and verify landmark models separately."
+  },
+  "land_use": {
+    "type": "land_use",
+    "release": "2026-12-16.0",
+    "bboxWGS84": [
+      121.47,
+      31.225,
+      121.52,
+      31.25
+    ],
+    "rows": 605,
+    "columns": [
+      "id",
+      "names",
+      "sources",
+      "class",
+      "subtype",
+      "geometry",
+      "bbox"
+    ],
+    "files": [
+      {
+        "path": "release/2026-12-16.0/theme=base/type=land_use/part-00005-961ad0e8-4c8c-5292-bac2-87dfefc57cf1-c000.zstd.parquet",
+        "sourceRows": 1795942,
+        "sourceRowGroups": 128,
+        "intersectingRowGroups": 0
+      },
+      {
+        "path": "release/2026-12-16.0/theme=base/type=land_use/part-00008-fd642070-0722-525e-bb36-325793e4954f-c000.zstd.parquet",
+        "sourceRows": 1787007,
+        "sourceRowGroups": 128,
+        "intersectingRowGroups": 1
+      },
+      {
+        "path": "release/2026-12-16.0/theme=base/type=land_use/part-00027-351f2976-7a40-537f-a33e-27b58676aba2-c000.zstd.parquet",
+        "sourceRows": 1788889,
+        "sourceRowGroups": 128,
+        "intersectingRowGroups": 2
+      }
+    ],
+    "bytes": 211160,
+    "sha256": "1ec0b3e054680211c08d03d95ae40b1d3a8de830628a438d746078a219aae47b",
+    "license": "ODbL 1.0 / \u00a9 Overture Maps Foundation and contributors",
+    "limits": "Original mapped feature geometry clipped by bounding-box predicate, not new survey or exact building height. Preserve source attributes and verify landmark models separately."
+  },
+  "segment": {
+    "type": "segment",
+    "release": "2026-12-16.0",
+    "bboxWGS84": [
+      121.47,
+      31.225,
+      121.52,
+      31.25
+    ],
+    "rows": 3635,
+    "columns": [
+      "id",
+      "names",
+      "sources",
+      "class",
+      "subtype",
+      "geometry",
+      "bbox"
+    ],
+    "files": [
+      {
+        "path": "release/2026-12-16.0/theme=transportation/type=segment/part-00120-c3025ce8-eac8-5c0d-a70a-a5c9cb4c4a89-c000.zstd.parquet",
+        "sourceRows": 2849936,
+        "sourceRowGroups": 128,
+        "intersectingRowGroups": 0
+      },
+      {
+        "path": "release/2026-12-16.0/theme=transportation/type=segment/part-00121-2af6da15-1f44-5cee-8f32-9eaac53ce6c9-c000.zstd.parquet",
+        "sourceRows": 2871923,
+        "sourceRowGroups": 128,
+        "intersectingRowGroups": 5
+      }
+    ],
+    "bytes": 656544,
+    "sha256": "8aeab7fb3acfc5f59bd6cbe6ad9c5a2e8acee80d5cd82fba8f5e650cb1911789",
+    "license": "ODbL 1.0 / \u00a9 Overture Maps Foundation and contributors",
+    "limits": "Original mapped feature geometry clipped by bounding-box predicate, not new survey or exact building height. Preserve source attributes and verify landmark models separately."
+  },
+  "height": {
+    "buildingFootprintsInput": 107095,
+    "includedValidAboveGroundFootprints": 107093,
+    "heightMethodCounts": {
+      "area_fallback": 2869,
+      "cnbh_2020_est": 101378,
+      "excluded": 2,
+      "overture_height": 299,
+      "overture_levels_est": 2547
+    },
+    "mappedHeightOrLevelsCount": 2846,
+    "rasterEstimateCount": 101378,
+    "fallbackCount": 2869,
+    "candidateHeightQuantilesM": [
+      2.0,
+      14.146624565124512,
+      20.051433563232422,
+      30.97882652282715,
+      38.42176055908203,
+      632.0
+    ],
+    "rasterCropSize": [
+      1350,
+      1447
+    ],
+    "rasterCropSHA256": "ffb8b5021a5e6ad163eb25eb1efee6d4df457f60aa1fa9fa28e2b2dc11659441",
+    "heightTableSHA256": "cd618e52774bf56ad89c684370d8cae7911dab814382e3273d855785e308a822",
+    "heightTableBytes": 15323978,
+    "rasterSource": "Wu CNBH-10m 2020 CC BY4.0 https://doi.org/10.5281/zenodo.7064268",
+    "footprintSource": "Overture Maps 2026-12-16.0 ODbL 1.0",
+    "limits": "Reported map heights and model-derived 2020 raster heights are NOT surveys; levels and missing values estimated. Landmark geometry and current changes override generic context. No actual render yet."
+  },
+  "sentinel": {
+    "sourceItemId": "S2A_51RUQ_20261130_1_L2A",
+    "sourceDateUTC": "2026-11-30T02:49:08.792000Z",
+    "reportedTileCloudPct": 0.031008,
+    "actualBadClassFraction": 0.001033646991730824,
+    "boundsWGS84": [
+      121.42,
+      31.18,
+      121.57,
+      31.3
+    ],
+    "imageSize": [
+      1428,
+      1336
+    ],
+    "sourcePixelResolutionM": 10,
+    "sha256": "105f3484ac74cc074254c0791d4ceff975928cdea035be5381d1e7807e761bc1",
+    "attribution": "Contains modified Copernicus Sentinel data 2026. Sentinel-2 L2A COG via Element 84 Earth Search; source item ID above.",
+    "license": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+    "limits": "Actual recent satellite visual product with 10m sampling. Broad distant context only, not calibrated surface reflectance or close-range ground texture; separate water and buildings before physical use."
+  },
+  "ground": {
+    "actualLandSourcePixelFraction": 0.7050232518156964,
+    "buildingRoofMaskedFraction": 0.22558349687180262,
+    "waterMaskedFraction": 0.06846915412871736,
+    "badClassFraction": 0.001033646991730824,
+    "maxLandFillDistancePx": 16.64331697709324,
+    "imageSize": [
+      1428,
+      1336
+    ],
+    "sha256": "afea0b45b8d34cc023b88ffd334dadb3b256f99e6b0c57ed51335c06459470b3",
+    "attribution": "Contains modified Copernicus Sentinel data 2026. Sentinel-2 L2A COG via Element 84 Earth Search; source item ID above.",
+    "limits": "10m Sentinel visual ground-color context; masked buildings/water; unsupported pixels inferred nearest-land fill, not calibrated absolute reflectance. Do not use as close-range paving or real-time illumination."
+  },
+  "mesh": {
+    "sourceFootprints": 107093,
+    "preservedExistingContextObjects": 1717,
+    "skipOverlappingOrProtectedFootprints": 1564,
+    "newBuildings": 105529,
+    "newNearDetailedFootprints": 433,
+    "newFarSimplifiedFootprints": 105096,
+    "newHeightMethodCounts": {
+      "cnbh_2020_est": 100208,
+      "area_fallback": 2811,
+      "overture_levels_est": 2237,
+      "overture_height": 273
+    },
+    "newBuildingVertices": 1269768,
+    "newBuildingTriangles": 1057232,
+    "landAreaM2": 177669588.22369844,
+    "waterAreaM2": 13062753.107012233,
+    "terrainTriangles": 85668,
+    "parkMappedPolygons": 222,
+    "inferredWidthRoadBufferedPolygons": 3620,
+    "groundDatumY": -3.43,
+    "waterDatumY": -5.56,
+    "roofColorsFromSentinelIfAvailable": true,
+    "sources": [
+      "Overture Maps 2026-12-16.0 ODbL1.0",
+      "CNBH-10m 2020 CC BY4.0; Wu DOI10.5281/zenodo.7064268",
+      "If available, Sentinel-2 2026 visual RGB approximate distant roof material context"
+    ],
+    "limits": "Actual geographic footprint/water context geometry, tagged/raster/inferred building heights, far simplified oriented rectangles. Ground elevation and road widths inferred, not surveyed terrain or verified walking graph. No exact fa\u00e7ade or photoreal claim; actual elevated render required."
+  },
+  "additionalSourceAcquisition": {
+    "verified": 97,
+    "planned": 97,
+    "train": 78,
+    "reserve": 19,
+    "bytes": 280489197,
+    "failed": 0,
+    "sequences": [
+      "IQpKGHf2E0LPNCTrkDoi48",
+      "r2KyS04ZVvRltxAJsOonIe",
+      "y8tgVQZH7P5xe9XYdcmiGR"
+    ],
+    "limits": "Original provider bytes and pose metadata, predeclared whole-photo reserves only. Image suitability, cross-sequence and world-frame registration remain unvalidated. No new walkable scene."
+  },
+  "limits": "Verified geographic data acquisition and actual constructed mesh only. City height estimates and procedural facade/roof material context are not a precise reconstruction. Actual elevated physical comparison running; no lifelike claim.",
+  "elevated-buildings-1510-mesh.npz": {
+    "sha256": "8e7cbbe149ea6f6d0d551e52884e172d42f7ef8bae92139dae0bc88785727d81",
+    "bytes": 8323955
+  },
+  "elevated-terrain-1510-mesh.npz": {
+    "sha256": "360dcbf8d9f60ea5d4d09dbcba5d0352bf155e854acbebafb798e7c911a9f11a",
+    "bytes": 1626960
+  }
+}
