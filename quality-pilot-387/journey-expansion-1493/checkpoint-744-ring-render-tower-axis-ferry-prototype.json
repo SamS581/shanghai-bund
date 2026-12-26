@@ -1,0 +1,170 @@
+{
+  "checkpoint": 744,
+  "ringInitialPhysical": [
+    {
+      "case": "aerial-day",
+      "cameraWorldM": [
+        874.2232341982018,
+        95.3020433957275,
+        -231.56733073825637
+      ],
+      "actualRender": true,
+      "seconds": 132.9363989830017,
+      "ringGroundRayHits": {
+        "1525 actual mapped ring and candidate connectors": 216
+      },
+      "limits": "Physical candidate bridge and broad city; geometry/materials partially estimated, no survey of exact connectors, flower plants approximated. Aerial camera fitted approximately, not independent pose."
+    },
+    {
+      "case": "eye-height-west-day",
+      "cameraWorldM": [
+        887.223656366784,
+        6.120000000000001,
+        -50.30408719009392
+      ],
+      "actualRender": true,
+      "seconds": 69.63016080856323,
+      "ringGroundRayHits": {
+        "1525 actual mapped ring and candidate connectors": 216
+      },
+      "limits": "Physical candidate bridge and broad city; geometry/materials partially estimated, no survey of exact connectors, flower plants approximated. Aerial camera fitted approximately, not independent pose."
+    }
+  ],
+  "correctedAerialPhysical": [
+    {
+      "case": "aerial-day",
+      "cameraWorldM": [
+        874.2232341982018,
+        95.3020433957275,
+        -231.56733073825637
+      ],
+      "actualRender": true,
+      "seconds": 80.0500500202179,
+      "ringGroundRayHits": {
+        "1525 actual mapped ring and candidate connectors": 216
+      },
+      "limits": "Physical candidate bridge and broad city; geometry/materials partially estimated, no survey of exact connectors, flower plants approximated. Aerial camera fitted approximately, not independent pose; old opaque tower shell temporarily removed only for lower-deck aperture test."
+    }
+  ],
+  "ringVisualReview": "Actual open-aperture aerial shows geometrically plausible ring but inaccurate generic surrounding buildings occlude front. Initial aerial view was blocked by old opaque sphere. Eye-height route clear in 216 sampled deck rays, architecture visibly inaccurate, no photoreal claims.",
+  "towerAxis": {
+    "trainingViews": 6,
+    "geometryReservedViews": 2,
+    "photoRole": "all TRAIN role; two whole train-role views reserved for geometric evaluation, not appearance holdouts",
+    "sourceResolution": [
+      1920,
+      960
+    ],
+    "freeLandmarkXYZ": [
+      [
+        870.2604231705199,
+        487.41465845325484,
+        -252.29494112398044
+      ],
+      [
+        871.8687729815276,
+        277.9609187809584,
+        -247.28926403234695
+      ],
+      [
+        871.5937800387296,
+        95.06719397164822,
+        -247.58686044103638
+      ]
+    ],
+    "sharedAxisLandmarkXYZ": [
+      [
+        870.6538464812571,
+        484.6731940185693,
+        -251.14141260748605
+      ],
+      [
+        870.6538464812571,
+        283.90874525999914,
+        -251.14141260748605
+      ],
+      [
+        870.6538464812571,
+        96.91174730636882,
+        -251.14141260748605
+      ]
+    ],
+    "oldSharedAxisXZ": [
+      883.4889083593732,
+      -251.6992518569958
+    ],
+    "mapFootprintCenterXZ": [
+      869.056476808485,
+      -244.62012087734334
+    ],
+    "axisShiftFromOldM": 12.84717860245443,
+    "axisShiftFromMapM": 6.714077427399832,
+    "oldAxisRefitHeightReserve": {
+      "medianPx": 16.852622673347597,
+      "maxPx": 17.227568516999494,
+      "count": 6
+    },
+    "mapAxisRefitHeightReserve": {
+      "medianPx": 9.629276239599376,
+      "maxPx": 13.844127508836106,
+      "count": 6
+    },
+    "newAxisReserve": {
+      "medianPx": 5.332417643725613,
+      "maxPx": 7.1068161844837,
+      "count": 6
+    },
+    "newAxisTrain": {
+      "medianPx": 2.412356925881105,
+      "maxPx": 6.366190336662198,
+      "count": 18
+    },
+    "limits": "Manual approximate visible landmarks, bright bloom and spherical centers may bias height. Provider rotations and 4.2m deck prior not surveyed. Joint candidate axis separate from existing Bund model; no promotion without geometry/render comparison."
+  },
+  "ferry": {
+    "identity": "Shanghai Ferry No.11/No.12 documented weekday daytime Dongjin variant; No.11 dimensions used",
+    "lengthM": 27,
+    "beamM": 10.6,
+    "depthM": 2.4,
+    "draftM": 1.6,
+    "publishedMaxPassengers": 250,
+    "publishedServiceSpeedKnots": 7.6,
+    "mappedDongjinLengthM": 1083.4635835794795,
+    "idealMappedCruiseSeconds": 277.1166498965975,
+    "operationalLimits": "2025 official Dongjin trial; contemporary 2026 report weekday 12:00\u201318:30 approximately 15-minute service. No guarantee of exact vessel or today schedule. Night Dongfu variant unconfirmed; do not substitute Ferry11 after dark as factual.",
+    "sources": [
+      "https://www.gzw.sh.gov.cn/shgzw_zxzx_gqdt/20250421/36fe74d810904cfdbb6a7eacd4405954.html",
+      "https://www.shobserver.cn/wx/detail.do?id=1129495",
+      "https://www.vstboatseat.com/news/china-s-first-new-energy-ferry-vessel-shangh-84982962.html",
+      "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240719/336bacb7ca134ae7993b6729faad87aa.html"
+    ],
+    "vertices": 13564,
+    "faces": 11860,
+    "limits": "Virtual independent geometry, no ship engineering dimensions beyond published envelope. Exterior colors/layout observed; window/frame shape, stairs, cabin seating, gates/berth operations inferred. No unlicensed photo textures or copied exhibits. Needs actual render and route/berth validation."
+  },
+  "ferryActual": [
+    {
+      "case": "exterior-day",
+      "actualRender": true,
+      "seconds": 34.461111307144165,
+      "cameraXYZ": [
+        -12,
+        -31,
+        13
+      ],
+      "limits": "Isolated geometry verification, cabin and boarding layout approximate, no exact dock or ferry operation simulated."
+    },
+    {
+      "case": "upper-saloon-day",
+      "actualRender": true,
+      "seconds": 33.67109131813049,
+      "cameraXYZ": [
+        -5,
+        0,
+        4.98
+      ],
+      "limits": "Isolated geometry verification, cabin and boarding layout approximate, no exact dock or ferry operation simulated."
+    }
+  ],
+  "ferryVisualReview": "White and red physical hull, glazing, wraparound walkway and interior approximate; exterior framing/curves need refinement, no historic displays copied. Only documented daytime variant, not authentic complete crossing."
+}

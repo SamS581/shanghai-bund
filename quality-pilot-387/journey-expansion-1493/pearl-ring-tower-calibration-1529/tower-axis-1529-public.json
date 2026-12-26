@@ -1,0 +1,74 @@
+{
+  "trainingViews": 6,
+  "geometryReservedViews": 2,
+  "photoRole": "all TRAIN role; two whole train-role views reserved for geometric evaluation, not appearance holdouts",
+  "sourceResolution": [
+    1920,
+    960
+  ],
+  "freeLandmarkXYZ": [
+    [
+      870.2604231705199,
+      487.41465845325484,
+      -252.29494112398044
+    ],
+    [
+      871.8687729815276,
+      277.9609187809584,
+      -247.28926403234695
+    ],
+    [
+      871.5937800387296,
+      95.06719397164822,
+      -247.58686044103638
+    ]
+  ],
+  "sharedAxisLandmarkXYZ": [
+    [
+      870.6538464812571,
+      484.6731940185693,
+      -251.14141260748605
+    ],
+    [
+      870.6538464812571,
+      283.90874525999914,
+      -251.14141260748605
+    ],
+    [
+      870.6538464812571,
+      96.91174730636882,
+      -251.14141260748605
+    ]
+  ],
+  "oldSharedAxisXZ": [
+    883.4889083593732,
+    -251.6992518569958
+  ],
+  "mapFootprintCenterXZ": [
+    869.056476808485,
+    -244.62012087734334
+  ],
+  "axisShiftFromOldM": 12.84717860245443,
+  "axisShiftFromMapM": 6.714077427399832,
+  "oldAxisRefitHeightReserve": {
+    "medianPx": 16.852622673347597,
+    "maxPx": 17.227568516999494,
+    "count": 6
+  },
+  "mapAxisRefitHeightReserve": {
+    "medianPx": 9.629276239599376,
+    "maxPx": 13.844127508836106,
+    "count": 6
+  },
+  "newAxisReserve": {
+    "medianPx": 5.332417643725613,
+    "maxPx": 7.1068161844837,
+    "count": 6
+  },
+  "newAxisTrain": {
+    "medianPx": 2.412356925881105,
+    "maxPx": 6.366190336662198,
+    "count": 18
+  },
+  "limits": "Manual approximate visible landmarks, bright bloom and spherical centers may bias height. Provider rotations and 4.2m deck prior not surveyed. Joint candidate axis separate from existing Bund model; no promotion without geometry/render comparison."
+}
