@@ -65,7 +65,7 @@ for C0 in paths:
  if okay and ob==interior and mesh.polygons[idx].material_index==4:paneHits+=1
  elif okay:block[ob.name]=block.get(ob.name,0)+1
 aud={'stations':len(paths),'floorFirstHits':floorHits,'outwardGlassFirstHits':paneHits,'opaqueOrOtherFirstHits':block,'hiddenOldTowerMeshes':hidden0,'limits':'Actual candidate ring rays, geometry approximation, no survey of actual 118F access.'};(O/'ray-audit-1555-public.json').write_text(json.dumps(aud,indent=2));print(aud,flush=True)
-s.cycles.samples=16;s.cycles.use_denoising=True;s.cycles.adaptive_threshold=.05;s.render.resolution_x=900;s.render.resolution_y=600;s.render.resolution_percentage=100;s.render.use_persistent_data=False
+s.cycles.samples=16;s.cycles.use_denoising=False;s.cycles.adaptive_threshold=.05;s.render.resolution_x=900;s.render.resolution_y=600;s.render.resolution_percentage=100;s.render.use_persistent_data=False
 rows=[];w=s.world.node_tree.nodes.get('Background');cases=['north-window-day','west-translated-day','north-window-night']
 keys=sys.argv[sys.argv.index('--')+1:] if '--'in sys.argv else cases
 for key in cases:
