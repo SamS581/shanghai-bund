@@ -1,0 +1,43 @@
+{
+  "limits": "Scaled fixed descriptive nonmatched walking-image sampling boxes from CP854. Raw high-sample output used. No photo exposure calibration or fixture wattage inferred from photos.",
+  "rows": {
+    "nearA": {
+      "lit": {
+        "mean": 0.03274990800664954,
+        "median": 0.033329104981310344
+      },
+      "shadow": {
+        "mean": 0.004042172339714022,
+        "median": 0.0033465357638991604
+      },
+      "sky": {
+        "mean": 0.006178186136838546,
+        "median": 0.00619138181215157
+      },
+      "shade": {
+        "mean": 0.9701262437604178,
+        "median": 1.0
+      },
+      "relativeMeanLitShadow": 8.10205633364127
+    },
+    "nearB": {
+      "lit": {
+        "mean": 0.04423403918857123,
+        "median": 0.0368941310650569
+      },
+      "shadow": {
+        "mean": 0.005229792987650739,
+        "median": 0.005742112462456215
+      },
+      "sky": {
+        "mean": 0.006171315979727855,
+        "median": 0.00619138181215157
+      },
+      "shade": {
+        "mean": 0.9551689149020873,
+        "median": 1.0
+      },
+      "relativeMeanLitShadow": 8.45808606440491
+    }
+  }
+}

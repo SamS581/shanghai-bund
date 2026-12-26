@@ -1,0 +1,32 @@
+{
+  "limits": "230 Blender watt value is estimated for visual output; not measured fixture power. Higher samples reduce Monte Carlo noise; RGB-only OIDN optional downstream preview separate from raw. Same exact observed lamp/pier envelope and original surroundings.",
+  "actualViews": [
+    {
+      "label": "nearA-230W-quality",
+      "resolution": [
+        900,
+        600
+      ],
+      "samples": 56,
+      "seconds": 103.8563072681427
+    },
+    {
+      "label": "nearB-230W-quality",
+      "resolution": [
+        900,
+        600
+      ],
+      "samples": 56,
+      "seconds": 58.850022077560425
+    },
+    {
+      "label": "translated-230W-quality",
+      "resolution": [
+        900,
+        600
+      ],
+      "samples": 56,
+      "seconds": 89.36535859107971
+    }
+  ]
+}
