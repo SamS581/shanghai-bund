@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "case": "central-north-night",
+      "pixelsInPriorNorthOnlyEnvelopes": 11458,
+      "meanLuminancePrior": 0.05823905813222339,
+      "meanLuminanceCandidate": 0.12200785956265492,
+      "pixelsBrighteningByGTPoint08": 1474,
+      "objects": [
+        {
+          "objectId": 76,
+          "projectedPriorPixels": 3450,
+          "lumaPrior": 0.07305785306958536,
+          "lumaCandidate": 0.1491638742182657
+        },
+        {
+          "objectId": 78,
+          "projectedPriorPixels": 1522,
+          "lumaPrior": 0.05326848331350911,
+          "lumaCandidate": 0.0837696112577419
+        },
+        {
+          "objectId": 82,
+          "projectedPriorPixels": 1934,
+          "lumaPrior": 0.05601753279205908,
+          "lumaCandidate": 0.13568442316114646
+        },
+        {
+          "objectId": 90,
+          "projectedPriorPixels": 1372,
+          "lumaPrior": 0.045209407281863796,
+          "lumaCandidate": 0.13578722756474587
+        },
+        {
+          "objectId": 92,
+          "projectedPriorPixels": 1795,
+          "lumaPrior": 0.055739448895372114,
+          "lumaCandidate": 0.07545974991721331
+        },
+        {
+          "objectId": 110,
+          "projectedPriorPixels": 1385,
+          "lumaPrior": 0.04603709560146777,
+          "lumaCandidate": 0.12396342149293404
+        }
+      ]
+    }
+  ],
+  "limits": "Photometry within prior model-only object envelopes, not full integrated occlusion or real-world alignment. No matched nighttime photographs at exact virtual poses. Visual compare realistic whole windows, crown and foreground; not an accuracy metric."
+}

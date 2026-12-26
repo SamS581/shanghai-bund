@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "case": "magnolia-eye-night",
+      "pixelsInPriorNorthOnlyEnvelopes": 19990,
+      "meanLuminancePrior": 0.056809555427040456,
+      "meanLuminanceCandidate": 0.11307111728752484,
+      "pixelsBrighteningByGTPoint08": 2033,
+      "objects": [
+        {
+          "objectId": 76,
+          "projectedPriorPixels": 5524,
+          "lumaPrior": 0.06934531224389034,
+          "lumaCandidate": 0.13574737381524002
+        },
+        {
+          "objectId": 78,
+          "projectedPriorPixels": 1820,
+          "lumaPrior": 0.05053001578641921,
+          "lumaCandidate": 0.07849627171508691
+        },
+        {
+          "objectId": 82,
+          "projectedPriorPixels": 4945,
+          "lumaPrior": 0.0518360773759382,
+          "lumaCandidate": 0.1189445412426547
+        },
+        {
+          "objectId": 90,
+          "projectedPriorPixels": 2999,
+          "lumaPrior": 0.04977050339564974,
+          "lumaCandidate": 0.12126403258454689
+        },
+        {
+          "objectId": 92,
+          "projectedPriorPixels": 3441,
+          "lumaPrior": 0.05304249385001444,
+          "lumaCandidate": 0.07119146907227152
+        },
+        {
+          "objectId": 110,
+          "projectedPriorPixels": 1261,
+          "lumaPrior": 0.057481773017080094,
+          "lumaCandidate": 0.13539927982324163
+        }
+      ]
+    }
+  ],
+  "limits": "Photometry within prior model-only object envelopes, not full integrated occlusion or real-world alignment. No matched nighttime photographs at exact virtual poses. Visual compare realistic whole windows, crown and foreground; not an accuracy metric."
+}
