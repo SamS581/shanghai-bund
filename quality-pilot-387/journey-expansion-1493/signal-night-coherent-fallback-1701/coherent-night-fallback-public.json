@@ -1,0 +1,59 @@
+{
+  "modifiedFallbackMaterials": [
+    {
+      "material": "1695 actual night 1672 projected 407 east dusk context glass cu",
+      "fallbackNodes": 3
+    },
+    {
+      "material": "1695 actual night 1672 projected 407 east dusk context masonry ",
+      "fallbackNodes": 3
+    },
+    {
+      "material": "1695 actual night 1672 projected 407 east dusk measured eastFac",
+      "fallbackNodes": 3
+    },
+    {
+      "material": "1695 actual night 1672 projected 407 east dusk measured upperLa",
+      "fallbackNodes": 3
+    }
+  ],
+  "slotCount": 1108,
+  "limits": "Dusk-derived base color at 0.15 relative strength and existing sparse window source at 0.18; inferred dim coherent radiance only where actual night sources have no support. Exact night source-radiance shader untouched. Separate selection after held-out checks.",
+  "actualViews": [
+    {
+      "view": "owner-night-01-baseline-preview",
+      "candidate": false,
+      "seconds": 39.60087609291077
+    },
+    {
+      "view": "owner-night-01-coherent-preview",
+      "candidate": true,
+      "seconds": 11.565823793411255
+    },
+    {
+      "view": "owner-night-03-baseline-preview",
+      "candidate": false,
+      "seconds": 11.634732484817505
+    },
+    {
+      "view": "owner-night-03-coherent-preview",
+      "candidate": true,
+      "seconds": 12.574523448944092
+    },
+    {
+      "view": "walk-baseline-preview",
+      "candidate": false,
+      "seconds": 22.209995985031128
+    },
+    {
+      "view": "walk-coherent-preview",
+      "candidate": true,
+      "seconds": 22.34312152862549
+    },
+    {
+      "view": "walk-translated-coherent-preview",
+      "candidate": true,
+      "seconds": 23.192111253738403
+    }
+  ]
+}
