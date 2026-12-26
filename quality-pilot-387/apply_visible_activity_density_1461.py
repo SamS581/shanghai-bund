@@ -63,14 +63,14 @@ def choose(x,z,h):
  # More photos at river edge, walking in broad promenade; retain pose
  # diversity and actual source garments. No source individual matching.
  return valid[int(rng.integers(len(valid)))]
-co=bpy.data.collections.new('1461 optional visible anonymous density');scene.collection.children.link(co);new=[];rows=[];reject={};bins=np.arange(Z[0],Z[-1]+24,24);weights=np.maximum(P,.003)**1.45;center=np.interp(Z,E[:,0],E[:,1]);M=G&(abs(X-center[:,None])>1.94)&(X> L[:,None]+.75)&(X<U[:,None]-.75)
+co=bpy.data.collections.new('1461 optional visible anonymous density');scene.collection.children.link(co);new=[];planned=[];rows=[];reject={};bins=np.arange(Z[0],Z[-1]+24,24);weights=np.maximum(P,.003)**1.45;center=np.interp(Z,E[:,0],E[:,1]);M=G&(abs(X-center[:,None])>1.94)&(X> L[:,None]+.75)&(X<U[:,None]-.75)
 maxNew=min(420,int(os.getenv('BUND_VISIBLE_DENSITY_MAX','330')));bands=[np.argwhere(M&(Z[:,None]>=a)&(Z[:,None]<b))for a,b in zip(bins[:-1],bins[1:])];bw=np.array([float(weights[c[:,0],c[:,1]].sum())for c in bands]);alloc=bw/max(bw.sum(),1e-9)*maxNew;target=np.floor(alloc).astype(int);target[np.argsort(-(alloc-target))[:maxNew-target.sum()]]+=1
 for bi in np.argsort(-bw):
  accepted=0;c=bands[bi]
  if len(c)==0 or target[bi]==0:continue
  order=np.argsort(-np.log(np.maximum(rng.random(len(c)),1e-9))/weights[c[:,0],c[:,1]])
  for ix in order:
-  if accepted>=target[bi] or len(new)>=maxNew:break
+  if accepted>=target[bi] or len(planned)>=maxNew:break
   i,j=c[ix];x=float(X[i,j]+rng.uniform(-.12,.12));z=float(Z[i]+rng.uniform(-.18,.18));g=ground(x,z)
   ch=choose(x,z,g)
   if ch is None:reject['clearancePoseOrFixture']=reject.get('clearancePoseOrFixture',0)+1;continue
@@ -80,7 +80,11 @@ for bi in np.argsort(-bw):
   # Actual active geometry visibility, not source people-level masks.
   nv=sum(visible(cam[c0],t)for c0 in ci[:3])
   if nv<1:reject['actualSceneOcclusion']=reject.get('actualSceneOcclusion',0)+1;continue
-  id=q['poseId'];ob=bpy.data.objects.new(f'1461 anonymous visible density {len(new):03d}',None);ob.instance_type='COLLECTION';ob.instance_collection=bpy.data.collections[q['collection']];co.objects.link(ob);ob.location=(x,-z,h);scale=float(rng.uniform(.92,1.045));ob.scale=(scale,)*3;v=np.asarray(A[id]['feetDirectionLocalXY']);a=math.atan2(v[1],v[0]);east=float(np.interp(z,Z,U))-x;heading=float(rng.normal(0,.23))if east<2.2 and q['activity']=='photographing' else float(rng.choice([math.pi/2,-math.pi/2])+rng.uniform(-.3,.3))if q['activity']=='walking' else float(rng.uniform(-math.pi,math.pi));ob.rotation_euler.z=heading-a;ob.hide_render=True;new.append(ob);occ.append((x,z,h,subject(id),id,r));rows.append({'stationM':z,'poseId':id,'activity':q['activity'],'approxSceneVisibleTrainCameras':int(nv),'aggregateSourceCoverage':float(P[i,j]),'independentGroundViews':int(D['groundViews'][i,j]),'footResidualM':abs(g-h),'distanceFromRouteCenterM':abs(x-float(np.interp(z,E[:,0],E[:,1])))});accepted+=1
+  id=q['poseId'];scale=float(rng.uniform(.92,1.045));v=np.asarray(A[id]['feetDirectionLocalXY']);a=math.atan2(v[1],v[0]);east=float(np.interp(z,Z,U))-x;heading=float(rng.normal(0,.23))if east<2.2 and q['activity']=='photographing' else float(rng.choice([math.pi/2,-math.pi/2])+rng.uniform(-.3,.3))if q['activity']=='walking' else float(rng.uniform(-math.pi,math.pi));planned.append((q['collection'],x,z,h,scale,heading-a));occ.append((x,z,h,subject(id),id,r));rows.append({'stationM':z,'poseId':id,'activity':q['activity'],'approxSceneVisibleTrainCameras':int(nv),'aggregateSourceCoverage':float(P[i,j]),'independentGroundViews':int(D['groundViews'][i,j]),'footResidualM':abs(g-h),'distanceFromRouteCenterM':abs(x-float(np.interp(z,E[:,0],E[:,1])))});accepted+=1
+# Link all objects only after geometry ray checks, avoiding expensive
+# dependency graph invalidation on each planned synthetic visitor.
+for name,x,z,h,scale,yaw in planned:
+ ob=bpy.data.objects.new(f'1461 anonymous visible density {len(new):03d}',None);ob.instance_type='COLLECTION';ob.instance_collection=bpy.data.collections[name];co.objects.link(ob);ob.location=(x,-z,h);ob.scale=(scale,)*3;ob.rotation_euler.z=yaw;ob.hide_render=True;new.append(ob)
 def mode(m):
  prev(m)
  on=os.getenv('BUND_VISIBLE_DENSITY','0')=='1'
