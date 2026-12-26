@@ -1,0 +1,44 @@
+{
+  "trainingImages": 20,
+  "calibratedCameraGroups": 2,
+  "heldoutImagesUsed": 0,
+  "models": [
+    {
+      "model": 0,
+      "registeredImages": 17,
+      "points3D": 447,
+      "meanReprojectionErrorPx": 0.7369333875811709,
+      "imageNames": [
+        "wp/new-00.jpg",
+        "wp/new-01.jpg",
+        "wp/new-03.jpg",
+        "wp/new-04.jpg",
+        "wp/new-05.jpg",
+        "wp/new-06.jpg",
+        "wp/new-08.jpg",
+        "wp/new-09.jpg",
+        "wp/new-10.jpg",
+        "wp/new-11.jpg",
+        "wp/new-13.jpg",
+        "wp/old-00.jpg",
+        "wp/old-01.jpg",
+        "wp/old-02.jpg",
+        "wp/old-03.jpg",
+        "wp/old-04.jpg",
+        "wp/old-05.jpg"
+      ]
+    },
+    {
+      "model": 1,
+      "registeredImages": 3,
+      "points3D": 265,
+      "meanReprojectionErrorPx": 0.6832789361020019,
+      "imageNames": [
+        "south/new-00.jpg",
+        "south/new-01.jpg",
+        "south/new-03.jpg"
+      ]
+    }
+  ],
+  "limits": "Relative sparse geometry only, no metric alignment, moving-object or scene integration claims. Camera intrinsics fixed to provider-calibrated radial values, masked static strips, CPU COLMAP."
+}

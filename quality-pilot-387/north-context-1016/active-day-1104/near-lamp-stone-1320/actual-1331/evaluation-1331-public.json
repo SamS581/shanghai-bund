@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "case": "held-00",
+      "regions": {
+        "head": {
+          "pixels": 6916,
+          "MAE": {
+            "base": 0.07500103861093521,
+            "lowered": 0.06594030559062958,
+            "refined": 0.06252282112836838
+          }
+        },
+        "pier": {
+          "pixels": 5452,
+          "MAE": {
+            "base": 0.16053688526153564,
+            "lowered": 0.13648048043251038,
+            "refined": 0.08751648664474487
+          }
+        }
+      }
+    },
+    {
+      "case": "held-03",
+      "regions": {
+        "head": {
+          "pixels": 8692,
+          "MAE": {
+            "base": 0.09461468458175659,
+            "lowered": 0.07362626492977142,
+            "refined": 0.07244479656219482
+          }
+        },
+        "pier": {
+          "pixels": 9010,
+          "MAE": {
+            "base": 0.15931275486946106,
+            "lowered": 0.13495753705501556,
+            "refined": 0.08678200840950012
+          }
+        }
+      }
+    }
+  ],
+  "limits": "Actual native camera crops. Initial lowered is a reference comparator, not automatically selected. Refined current head style must be documented separately. Source panel proportions measured from training only."
+}

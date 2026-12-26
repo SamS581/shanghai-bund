@@ -1,0 +1,34 @@
+{
+  "selection": "interim actual-validated lowered source-profile lamp and neutral stone in day mode",
+  "modeChecks": [
+    {
+      "mode": "day",
+      "poleMeshesChanged": 42,
+      "visibleStateChanged": 84,
+      "stoneMaterialIndexChangedObjects": 120
+    },
+    {
+      "mode": "dusk",
+      "poleMeshesChanged": 0,
+      "visibleStateChanged": 0,
+      "stoneMaterialIndexChangedObjects": 0
+    },
+    {
+      "mode": "night",
+      "poleMeshesChanged": 0,
+      "visibleStateChanged": 0,
+      "stoneMaterialIndexChangedObjects": 0
+    }
+  ],
+  "sourceImprovementPct": [
+    {
+      "head": 12.080810063588332,
+      "pier": 14.984970456997615
+    },
+    {
+      "head": 22.183046685368446,
+      "pier": 15.287676014642937
+    }
+  ],
+  "limits": "Actual source and walking-eye checks completed; approximate physical mesh not exact. This state audit does not rerender night/dusk; newer refined frame/panel/cap candidates are separate."
+}

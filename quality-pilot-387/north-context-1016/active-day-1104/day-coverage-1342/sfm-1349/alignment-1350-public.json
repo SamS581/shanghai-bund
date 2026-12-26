@@ -1,0 +1,70 @@
+{
+  "models": [
+    {
+      "model": "0",
+      "registeredImages": 17,
+      "oldAnchors": 6,
+      "priorMetricAnchorSpanM": 10.52577084338509,
+      "fitScale": 0.03329251895893831,
+      "leaveOneOut": [
+        {
+          "oldIndex": 2,
+          "centerResidualM": 5.58930009227237,
+          "orientationResidualDeg": 2.527462779452099,
+          "reservedLampErrorPx512": 31.77790351113854,
+          "oldReservedLampErrorPx512": 1.6008615863162827
+        },
+        {
+          "oldIndex": 1,
+          "centerResidualM": 5.8587990177349285,
+          "orientationResidualDeg": 0.8127900613612794,
+          "reservedLampErrorPx512": 33.42984306875866,
+          "oldReservedLampErrorPx512": 2.521104707242153
+        },
+        {
+          "oldIndex": 0,
+          "centerResidualM": 9.91205687666437,
+          "orientationResidualDeg": 7.8883909342816025,
+          "reservedLampErrorPx512": 48.873092294107956,
+          "oldReservedLampErrorPx512": 1.5824503930653855
+        },
+        {
+          "oldIndex": 3,
+          "centerResidualM": 5.78462033539758,
+          "orientationResidualDeg": 2.52836773240078,
+          "reservedLampErrorPx512": 39.656204478216374,
+          "oldReservedLampErrorPx512": 4.337996354556107
+        },
+        {
+          "oldIndex": 4,
+          "centerResidualM": 5.968677003180385,
+          "orientationResidualDeg": 2.201954763773945,
+          "reservedLampErrorPx512": 44.542468289260405,
+          "oldReservedLampErrorPx512": 6.547479616151075
+        },
+        {
+          "oldIndex": 5,
+          "centerResidualM": 6.131749087731629,
+          "orientationResidualDeg": 1.621162697280177,
+          "reservedLampErrorPx512": 38.515012458950956,
+          "oldReservedLampErrorPx512": 0.7854107519863227
+        }
+      ],
+      "medianLeaveOneOutCenterM": 5.9137380104576565,
+      "medianLeaveOneOutOrientationDeg": 2.364708771613022,
+      "medianReservedLampErrorPx512": 39.085608468583665,
+      "qualifiedMetricAlignment": false,
+      "track3PointsAtMax2px": 351,
+      "greenCanopyCandidates": 4,
+      "limits": "Sparse matched point colors and local-coordinate candidates only. Old metric anchors themselves approximate geometric fits. Unqualified models must not enter scene."
+    },
+    {
+      "model": "1",
+      "registeredImages": 3,
+      "oldAnchors": 0,
+      "qualifiedMetricAlignment": false,
+      "reason": "Insufficient prior metric anchors"
+    }
+  ],
+  "limits": "Train-only metric alignment and leave-one-old-camera-out evaluation. Not exact surveyed geometry or appearance reserve evaluation. Separate southern orientation must use independent landmark controls."
+}

@@ -1,0 +1,22 @@
+{
+  "selectedReserveSkyImprovementPct": [
+    29.01110900810926,
+    3.7593166206569495
+  ],
+  "cameraOnlyLinkVerified": true,
+  "modeChecks": [
+    {
+      "mode": "day",
+      "newCameraSkyMix": 1.0
+    },
+    {
+      "mode": "dusk",
+      "newCameraSkyMix": 0.0
+    },
+    {
+      "mode": "night",
+      "newCameraSkyMix": 0.0
+    }
+  ],
+  "limits": "Runtime switch check; camera-only world cloud appearance. Physical global illumination and water reflection stay previous sky; no exact simultaneous cloud or night change claim."
+}

@@ -1,0 +1,36 @@
+{
+  "metricCrossStationTracks": 153,
+  "trainFeatureObservations": 903,
+  "reservedFeatureObservations": 132,
+  "before": {
+    "trainMedianPxHalfNative": 3.290373175649767,
+    "reservedTrackMedianPxHalfNative": 4.695332742072328,
+    "oldReservedLampMedianPx512": 2.0161187916856154,
+    "oldReservedLampErrorsPx512": [
+      1.5815311923985982,
+      2.42173074312589,
+      1.6105068402453409,
+      4.477469298254238,
+      6.785216607367706,
+      1.0042785470048543
+    ],
+    "negativeDepthObservations": 0
+  },
+  "after": {
+    "trainMedianPxHalfNative": 0.5930296001702076,
+    "reservedTrackMedianPxHalfNative": 0.8870151683992282,
+    "oldReservedLampMedianPx512": 2.3078997919403905,
+    "oldReservedLampErrorsPx512": [
+      1.645418415787321,
+      2.97038116809346,
+      1.2363274660572798,
+      3.9278603415914084,
+      5.7325452108299615,
+      1.1392431052315755
+    ],
+    "negativeDepthObservations": 0
+  },
+  "qualifiedMetricCandidate": true,
+  "maximumCameraCorrectionM": 2.0075052533896236,
+  "limits": "Prior-constrained metric candidate; old lamp controls approximate. Reserved track observations are within training cameras, not appearance holdouts. Separate southern model not aligned. No new actual render or dense geometry claim."
+}
