@@ -1,0 +1,640 @@
+{
+  "status": "source-constrained type and height; original provisional mesh; not rendered/integrated or surveyed",
+  "compactGeometryVariant": true,
+  "compactChoiceReason": "Smaller 2.14m radius inferred solely to fit provisional exterior middle-height envelope, NOT measured cabin size; terminal overlap remains.",
+  "axisXZ": [
+    870.7398954988998,
+    -250.84762117693327
+  ],
+  "baseGradeY": -3.43,
+  "coordinateFrame": "project 1546: x east/y up/z south",
+  "levels": {
+    "groundY": -3.43,
+    "transfer90Y": 86.57,
+    "main263Y": 259.57,
+    "glass259Y": 255.57
+  },
+  "sourceKnown": [
+    {
+      "url": "https://www.otis.com/en-KW/our-company/global-projects/project-showcase/oriental-pearl-tower",
+      "type": "elevator manufacturer",
+      "facts": [
+        "circular glass visitor car reaches 90m Space City",
+        "nominal speed 2.5m/s",
+        "multiple double-deck elevators exist separately"
+      ]
+    },
+    {
+      "url": "https://www.wittur.com/en/news/news/oriental-pearl-tower-travelling-in-a-modernized-icon.aspx",
+      "type": "door manufacturer 2016",
+      "facts": [
+        "ground\u219290m hall",
+        "full-glass round panoramic lift",
+        "curved LUNA doors retrofitted",
+        "two car and two 90m landing door sets replaced; arrangement not stated"
+      ]
+    },
+    {
+      "url": "https://2chudousoukai.jp/mimura/sono04.pdf#page=13",
+      "type": "historical visitor diagram, reference only",
+      "facts": [
+        "three-rail circular transparent elevator centrally between three structural columns; no metric car size"
+      ]
+    },
+    {
+      "url": "https://travel.sina.com.cn/china/2008-08-05/175212432.shtml",
+      "type": "historical secondary visitor report",
+      "facts": [
+        "separate 7m/s path reported from +4.2m ticket hall directly to 263m, historical not current",
+        "central suspended panoramic elevator different from high-speed cars"
+      ]
+    },
+    {
+      "url": "https://www.meet-in-shanghai.net/cn/pudong-new-area/shanghai-oriental-pearl-radio-and-television-tower-248684/",
+      "type": "city visitor authority",
+      "facts": [
+        "public 90m outdoor platform, 263m main and 259m glass annulus"
+      ]
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_31047451",
+      "type": "quoted tower operator June 2025",
+      "facts": [
+        "259m floor uses three tempered glass layers"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:At_the_Oriental_Pearl_Tower_(3569039014).jpg",
+      "type": "licensed image",
+      "credit": "Nancy Pelosi, CC BY 2.0, photo dated May 24 2009, 2784\u00d71848, Flickr review",
+      "facts": [
+        "archive appearance of 259 glass beside speckled stone inner walkway, gray paneled soffit and metal jambs; not reused here"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:In_the_Pearl_TV_tower,_Shanghai_(1647223).jpg",
+      "type": "licensed image",
+      "credit": "Robbie Sproule, CC BY 2.0, photo dated February 14 2004, 1024\u00d7768, Flickr review",
+      "facts": [
+        "historical enclosed deck cross braces, continuous dark rail, direction labels; not used for 90m hall"
+      ]
+    }
+  ],
+  "groups": {
+    "0": "moving round glass cabin without doors",
+    "1": "moving car negative-angle curved closed leaf (open rotation -alpha)",
+    "2": "moving car positive-angle curved closed leaf (open rotation +alpha)",
+    "3": "three schematic freestanding guide rails, fixed, non-survey geometry",
+    "4": "ground candidate landing and neutral corridor",
+    "5": "ground negative-angle landing leaf",
+    "6": "ground positive-angle landing leaf",
+    "7": "90m candidate transfer hall and closed optional onward elevator",
+    "8": "90m negative-angle landing leaf",
+    "9": "90m positive-angle landing leaf"
+  },
+  "materials": [
+    {
+      "name": "slightly tinted panoramic glass",
+      "rgb": [
+        0.88,
+        0.95,
+        0.94
+      ],
+      "roughness": 0.05,
+      "metallic": 0.0,
+      "transmission": 1.0,
+      "ior": 1.48
+    },
+    {
+      "name": "satin stainless frame",
+      "rgb": [
+        0.48,
+        0.52,
+        0.53
+      ],
+      "roughness": 0.25,
+      "metallic": 0.74
+    },
+    {
+      "name": "estimated charcoal terrazzo cabin flooring",
+      "rgb": [
+        0.17,
+        0.18,
+        0.18
+      ],
+      "roughness": 0.45,
+      "metallic": 0.0
+    },
+    {
+      "name": "estimated warm gray transfer hall stone",
+      "rgb": [
+        0.4,
+        0.39,
+        0.37
+      ],
+      "roughness": 0.45,
+      "metallic": 0.0
+    },
+    {
+      "name": "satin ceiling aluminum",
+      "rgb": [
+        0.62,
+        0.64,
+        0.64
+      ],
+      "roughness": 0.33,
+      "metallic": 0.38
+    },
+    {
+      "name": "neutral translucent linear diffuser",
+      "rgb": [
+        0.92,
+        0.93,
+        0.88
+      ],
+      "roughness": 0.25,
+      "metallic": 0.0,
+      "emission": [
+        2.4,
+        2.5,
+        2.2
+      ]
+    },
+    {
+      "name": "black rubber seals and divider joints",
+      "rgb": [
+        0.035,
+        0.04,
+        0.04
+      ],
+      "roughness": 0.64,
+      "metallic": 0.0
+    },
+    {
+      "name": "hypothetical neutral pale hall wall",
+      "rgb": [
+        0.68,
+        0.68,
+        0.62
+      ],
+      "roughness": 0.6,
+      "metallic": 0.0
+    },
+    {
+      "name": "estimated metal elevator doors",
+      "rgb": [
+        0.39,
+        0.43,
+        0.44
+      ],
+      "roughness": 0.3,
+      "metallic": 0.72
+    },
+    {
+      "name": "hypothetical fascia sign blank",
+      "rgb": [
+        0.06,
+        0.065,
+        0.07
+      ],
+      "roughness": 0.43,
+      "metallic": 0.0
+    }
+  ],
+  "counts": {
+    "vertices": 7836,
+    "triangles": 9348,
+    "minimumDoubleAreaM2": 0.00013352371752262115,
+    "groupTriangles": {
+      "0": 6532,
+      "1": 144,
+      "2": 144,
+      "3": 864,
+      "4": 508,
+      "5": 144,
+      "6": 144,
+      "7": 580,
+      "8": 144,
+      "9": 144
+    }
+  },
+  "dimensionsEstimated": {
+    "carRadiusM": 2.14,
+    "carInteriorHeightM": 2.76,
+    "doorOpeningChordM": 1.82,
+    "doorHeightM": 2.21,
+    "shaftRailsRadiusM": 2.2600000000000002,
+    "doorBearingDegFromEast": 0,
+    "landingThresholdGapM": 0.06000000000000005,
+    "hallOuterWidthM": 6.5,
+    "hallCeilingM": 3.15,
+    "source": "All dimensions except nominal stop heights and quoted speed are inferred for this test."
+  },
+  "carMotion": {
+    "manufacturerRatedSpeedMps": 2.5,
+    "nominalTravelHeightM": 90,
+    "constantSpeedLowerBoundSeconds": 36.0,
+    "testMotionDurationS": 38.0,
+    "inventedRampSeconds": 2.0,
+    "keyframeCount": 153,
+    "openLeafAngleRad": 0.4392200172253092,
+    "boardingGate": "only aligned and stationary; doors open, passage checked in future actual integrated scene"
+  },
+  "analyticFloor": {
+    "sampleCount": 603,
+    "supportedByCandidate": 600,
+    "thresholdGapSamples": 3,
+    "warning": "Analytic 2D support test on inferred geometry only; no obstacle or safe access certification."
+  },
+  "originalConcreteCrossSection": {
+    "samplesYRelativeToGrade": [
+      [
+        0.0,
+        4.5875738572691285
+      ],
+      [
+        1.0,
+        4.5411117486791355
+      ],
+      [
+        2.0,
+        4.488683813339047
+      ],
+      [
+        3.0,
+        4.437570582892668
+      ],
+      [
+        4.0,
+        4.387818002157763
+      ],
+      [
+        5.0,
+        4.339472871426626
+      ],
+      [
+        6.0,
+        4.2925827450985174
+      ],
+      [
+        7.0,
+        4.247195814307448
+      ],
+      [
+        8.0,
+        4.203360772822825
+      ],
+      [
+        9.0,
+        4.161126665678871
+      ],
+      [
+        10.0,
+        4.120542720203802
+      ],
+      [
+        11.0,
+        4.0763269016155474
+      ],
+      [
+        12.0,
+        4.03148187003561
+      ],
+      [
+        13.0,
+        3.988347680204556
+      ],
+      [
+        14.0,
+        3.9288713776922015
+      ],
+      [
+        15.0,
+        3.870243719240184
+      ],
+      [
+        16.0,
+        3.8131897571384656
+      ],
+      [
+        17.0,
+        3.757781171826307
+      ],
+      [
+        18.0,
+        3.704091802382553
+      ],
+      [
+        19.0,
+        3.645828355659385
+      ],
+      [
+        20.0,
+        3.587693567697642
+      ],
+      [
+        21.0,
+        3.5313430391350717
+      ],
+      [
+        22.0,
+        3.4768635250719977
+      ],
+      [
+        23.0,
+        3.4243443272375664
+      ],
+      [
+        24.0,
+        3.37387699221117
+      ],
+      [
+        25.0,
+        3.3255549361331
+      ],
+      [
+        26.0,
+        3.2794729905102757
+      ],
+      [
+        27.0,
+        3.228033658670282
+      ],
+      [
+        28.0,
+        3.1771942673484954
+      ],
+      [
+        29.0,
+        3.1287065660845
+      ],
+      [
+        30.0,
+        3.082681526540253
+      ],
+      [
+        31.0,
+        3.039231031808697
+      ],
+      [
+        32.0,
+        2.998467006416737
+      ],
+      [
+        33.0,
+        2.9605004248698905
+      ],
+      [
+        34.0,
+        2.916294286433959
+      ],
+      [
+        35.0,
+        2.8734020659693784
+      ],
+      [
+        36.0,
+        2.833467915357226
+      ],
+      [
+        37.0,
+        2.796618556223259
+      ],
+      [
+        38.0,
+        2.7629774153397544
+      ],
+      [
+        39.0,
+        2.732662982029586
+      ],
+      [
+        40.0,
+        2.698298574200431
+      ],
+      [
+        41.0,
+        2.663022917348481
+      ],
+      [
+        42.0,
+        2.631270509818089
+      ],
+      [
+        43.0,
+        2.6031702802693677
+      ],
+      [
+        44.0,
+        2.578841618836091
+      ],
+      [
+        45.0,
+        2.558392123332289
+      ],
+      [
+        46.0,
+        2.529695288049899
+      ],
+      [
+        47.0,
+        2.5044367822677547
+      ],
+      [
+        48.0,
+        2.4832790203554445
+      ],
+      [
+        49.0,
+        2.466327541115974
+      ],
+      [
+        50.0,
+        2.453669524969675
+      ],
+      [
+        51.0,
+        2.436238162659405
+      ],
+      [
+        52.0,
+        2.4189842773671097
+      ],
+      [
+        53.0,
+        2.4062350802265673
+      ],
+      [
+        54.0,
+        2.3980624192646385
+      ],
+      [
+        55.0,
+        2.39451315516917
+      ],
+      [
+        56.0,
+        2.386120234658141
+      ],
+      [
+        57.0,
+        2.3783126521104063
+      ],
+      [
+        58.0,
+        2.3753040500669345
+      ],
+      [
+        59.0,
+        2.3771126501434994
+      ],
+      [
+        60.0,
+        2.38372748753136
+      ],
+      [
+        61.0,
+        2.3828901789660715
+      ],
+      [
+        62.0,
+        2.385669577809226
+      ],
+      [
+        63.0,
+        2.393370745955544
+      ],
+      [
+        64.0,
+        2.4059464217532094
+      ],
+      [
+        65.0,
+        2.4203971574892726
+      ],
+      [
+        66.0,
+        2.4294716297236016
+      ],
+      [
+        67.0,
+        2.4434712052112095
+      ],
+      [
+        68.0,
+        2.4623118797536994
+      ],
+      [
+        69.0,
+        2.4858835827670998
+      ],
+      [
+        70.0,
+        2.506862946483364
+      ],
+      [
+        71.0,
+        2.5273914254101
+      ],
+      [
+        72.0,
+        2.5526302342305702
+      ],
+      [
+        73.0,
+        2.5824412711359317
+      ],
+      [
+        74.0,
+        2.616668270092763
+      ],
+      [
+        75.0,
+        2.6448804548432197
+      ],
+      [
+        76.0,
+        2.6764842032062863
+      ],
+      [
+        77.0,
+        2.7124278720918924
+      ],
+      [
+        78.0,
+        2.7525414500560808
+      ],
+      [
+        79.0,
+        2.7953008150875487
+      ],
+      [
+        80.0,
+        2.833085056269284
+      ],
+      [
+        81.0,
+        2.874926422178505
+      ],
+      [
+        82.0,
+        2.920650550387663
+      ],
+      [
+        83.0,
+        2.9700781218135517
+      ],
+      [
+        84.0,
+        3.0215599228897103
+      ],
+      [
+        85.0,
+        3.0689780801959556
+      ],
+      [
+        86.0,
+        2.80737015890352
+      ],
+      [
+        87.0,
+        2.2276257667322223
+      ],
+      [
+        88.0,
+        1.647881402169228
+      ],
+      [
+        89.0,
+        1.0681370652151985
+      ],
+      [
+        90.0,
+        0.48839275587078224
+      ],
+      [
+        91.0,
+        0.0913515258632469
+      ],
+      [
+        92.0,
+        0.07583486096477117
+      ]
+    ],
+    "centerProximityConflictHeightsM": [
+      88.0,
+      89.0,
+      90.0,
+      91.0,
+      92.0
+    ],
+    "testRadiusM": 2.22,
+    "warning": "Plane intersects exterior retained concrete faces within candidate car radius at listed heights. Requires actual visual and localized aperture validation; no removed faces."
+  },
+  "limits": [
+    "90m hall floor arrangement, doorway azimuth, landing size, current ticket flow and exact circulation unknown. Neutral hallway not a reconstruction of current exhibit.",
+    "No proof of whether standard 2026 visitors take this lift up, down, or both; direct high-speed 263m route exists in historic sources. Treat 90m branch as optional, not all visits force a transfer.",
+    "Actual shaft architecture and clearance not verified; candidate conflicts not fixed. Do not place visitors until actual ray tests, physical collision and public access are established.",
+    "No licensed photo pixels, branding artwork, elevator engineering internals, or dated scene claim."
+  ]
+}

@@ -1,0 +1,1052 @@
+{
+  "status": "physical source-informed candidate, NOT accepted walkable access or photoreal reconstruction",
+  "sources": {
+    "map": "© OpenStreetMap contributors, ODbL1.0, existing Dec 2026 corridor export",
+    "architectDesignReferenceOnly": "https://www.archdaily.com/989259/dongchang-elevated-passage-atelier-z-plus",
+    "architectChineseReferenceOnly": "https://www.archiposition.com/items/20220919022057",
+    "structureConsultantReferenceOnly": "https://and-structure.com/ch/project-79",
+    "engineeringDimensions": "https://journals.viserdata.com/index.php/ec/article/viewFile/219/209#page=3",
+    "officialFerryAddress": "https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html",
+    "sourcePhotoCandidate": "https://commons.wikimedia.org/wiki/File:Shanghai,_30_June_2024_(170).jpg",
+    "historicalPierOnly": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dongchang_Road_Pier_Building.jpg",
+        "license": "CC BY-SA 3.0",
+        "creator": "WQL",
+        "date": "2018-12-01",
+        "role": "prior to final bridge completion"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:陆家嘴东昌路渡口.jpg",
+        "license": "CC BY-SA 4.0",
+        "creator": "钉钉",
+        "date": "2022-06-26",
+        "role": "prior to documented 2026 landing replacement"
+      }
+    ]
+  },
+  "factualConstraints": {
+    "publishedOverallLengthM": 515,
+    "mappedChainLengthM": 515.202694427125,
+    "engineeringSpanBranchesM": {
+      "main": 241.5,
+      "north_c": 99.4,
+      "north_d": 48,
+      "south_a": 71,
+      "south_b": 44
+    },
+    "publishedWidthsM": [
+      2.7,
+      14.6
+    ],
+    "publishedTypicalClearWidthM": [
+      6,
+      7
+    ],
+    "engineeringAreaM2": 3570,
+    "publishedLowestBeamDatumM": 4.1,
+    "publishedMaximumDeckDatumM": 10.2,
+    "engineeringDatumTransformKnown": false,
+    "structure": "steel-box continuous girder with Y-shaped composite steel piers; rectangular aluminum fins silver-gray front, pale-green sides",
+    "designFeaturesNotYetModeled": "actual light well, detailed Fudu deck planting/platform, split lanes and C-loop geometry; support positions not surveyed"
+  },
+  "frame": {
+    "originWGS84": {
+      "lat": 31.239699856274573,
+      "lon": 121.48613468143118,
+      "metersPerDegLon": 95183.2,
+      "metersPerDegLat": 111324.7
+    },
+    "groundDatumYInferred": -3.43,
+    "heightProfileRelativeToNominalGroundM": [
+      [
+        0,
+        0
+      ],
+      [
+        16,
+        0.15
+      ],
+      [
+        42,
+        1.03
+      ],
+      [
+        108,
+        4.05
+      ],
+      [
+        146,
+        4.8
+      ],
+      [
+        180,
+        4.9
+      ],
+      [
+        250,
+        4.55
+      ],
+      [
+        300,
+        4.75
+      ],
+      [
+        380,
+        5.05
+      ],
+      [
+        427,
+        4.72
+      ],
+      [
+        455,
+        3.67
+      ],
+      [
+        515.202694427125,
+        0.0
+      ]
+    ],
+    "widthProfileAssumed": [
+      [
+        0,
+        3.0
+      ],
+      [
+        145,
+        3.0
+      ],
+      [
+        165,
+        4.0
+      ],
+      [
+        195,
+        6.0
+      ],
+      [
+        250,
+        6.3
+      ],
+      [
+        300,
+        6.5
+      ],
+      [
+        320,
+        6.5
+      ],
+      [
+        347,
+        8.5
+      ],
+      [
+        362,
+        10.5
+      ],
+      [
+        386,
+        8.0
+      ],
+      [
+        410,
+        6.4
+      ],
+      [
+        450,
+        5.8
+      ],
+      [
+        485,
+        4.0
+      ],
+      [
+        515.202694427125,
+        3.0
+      ]
+    ],
+    "mainDeckThicknessAssumedM": 0.68
+  },
+  "main": {
+    "wayChain": [
+      {
+        "way": "1168223631",
+        "lengthM": 43.45019746292477,
+        "fromNode": "4867879862",
+        "toNode": "8920588267",
+        "tags": {
+          "highway": "cycleway",
+          "name": "东岸绿道",
+          "name:zh": "东岸绿道",
+          "name:zh-Hans": "东岸绿道",
+          "name:zh-Hant": "東岸綠道",
+          "surface": "asphalt"
+        }
+      },
+      {
+        "way": "964420075",
+        "lengthM": 82.88481215022527,
+        "fromNode": "8920588267",
+        "toNode": "8920588261",
+        "tags": {
+          "bridge": "yes",
+          "highway": "cycleway",
+          "name": "东岸绿道",
+          "name:zh": "东岸绿道",
+          "name:zh-Hans": "东岸绿道",
+          "name:zh-Hant": "東岸綠道",
+          "surface": "asphalt"
+        }
+      },
+      {
+        "way": "964420076",
+        "lengthM": 45.494103443158004,
+        "fromNode": "8920588261",
+        "toNode": "4867879858",
+        "tags": {
+          "bridge": "yes",
+          "highway": "cycleway",
+          "layer": "1",
+          "name": "东岸绿道",
+          "name:zh": "东岸绿道",
+          "name:zh-Hans": "东岸绿道",
+          "name:zh-Hant": "東岸綠道",
+          "surface": "paved"
+        }
+      },
+      {
+        "way": "1167918418",
+        "lengthM": 343.37358137081736,
+        "fromNode": "4867879858",
+        "toNode": "8920609862",
+        "tags": {
+          "bridge": "yes",
+          "highway": "cycleway",
+          "layer": "1",
+          "name": "东岸绿道",
+          "name:zh": "东岸绿道",
+          "name:zh-Hans": "东岸绿道",
+          "name:zh-Hant": "東岸綠道",
+          "surface": "paved"
+        }
+      }
+    ],
+    "physicalMesh": {
+      "verts": 88664,
+      "triangles": 143264,
+      "closedPositiveComponents": 8516,
+      "minTriangleDoubleAreaM2": 0.00039105204632505774,
+      "materialTriangles": {
+        "physical muted oxide-red cycle wearing surface": 2490,
+        "warm gray paving": 816,
+        "silver-gray steel box fascia": 3368,
+        "pale green fin face": 56632,
+        "silver-gray rectangular tube edge": 77564,
+        "dark gray underside steel": 1374,
+        "inferred light concrete pier footing": 204,
+        "dark muted deck drainage/coping": 816
+      },
+      "boundsXYZ": [
+        [
+          1060.7001953125,
+          -4.110000133514404,
+          644.5626831054688
+        ],
+        [
+          1324.8759765625,
+          2.7884342670440674,
+          949.7357177734375
+        ]
+      ]
+    },
+    "resampledCenterlineSampleCount": 688,
+    "curveDeviationMaxM": 0.07159971754901394,
+    "curveDeviationP95M": 0.030792836320953556,
+    "widthMinMaxM": [
+      3.0,
+      10.477422760750034
+    ],
+    "heightMinMaxY": [
+      -3.43,
+      1.6184898013378457
+    ],
+    "maxLongitudinalGrade": 0.060960726673829124,
+    "nonAdjacentPlanOverlapPointPairs": 267,
+    "minimumModeledOverlapSurfaceDeltaM": 3.428697781686725,
+    "minimumModeledCrossOverGuardToGirderClearanceM": 1.5986977816867247,
+    "physicalModelGuardRailApproxM": 1.13,
+    "guardFinsAndCapComponents": 8447,
+    "inferredSupportStationsM": [
+      59.2445602034103,
+      98.99091071962228,
+      119.23905154863593,
+      179.23354289386154,
+      198.73175258105988,
+      218.97989341007352,
+      239.22803423908718,
+      258.7262439262855,
+      278.9743847552991,
+      299.2225255843128,
+      338.96887610052477,
+      378.71522661673674,
+      398.9633674457504,
+      419.211508274764,
+      438.7097179619624,
+      458.957858790976,
+      479.20599961998965
+    ],
+    "skippedSupportCandidates": [
+      [
+        19.0,
+        "too low"
+      ],
+      [
+        39.0,
+        "too low"
+      ],
+      [
+        79.0,
+        "near mapped pedestrian access"
+      ],
+      [
+        139.0,
+        "loop lower deck"
+      ],
+      [
+        159.0,
+        "loop lower deck"
+      ],
+      [
+        319.0,
+        "near mapped pedestrian access"
+      ],
+      [
+        359.0,
+        "near mapped pedestrian access"
+      ],
+      [
+        499.0,
+        "too low"
+      ]
+    ],
+    "publicPedestrianAccessCertified": false,
+    "candidateCameraRouteEvidence": [
+      {
+        "stationM": 0.0,
+        "deckXYZ": [
+          1071.9644841599593,
+          -3.43,
+          645.4557428800213
+        ],
+        "eyeXYZ": [
+          1071.9644841599593,
+          -1.7800000000000002,
+          645.4557428800213
+        ],
+        "widthM": 3.0
+      },
+      {
+        "stationM": 16.498485119937047,
+        "deckXYZ": [
+          1077.697852969124,
+          -3.2631281959405922,
+          660.5669801196085
+        ],
+        "eyeXYZ": [
+          1077.697852969124,
+          -1.6131281959405923,
+          660.5669801196085
+        ],
+        "widthM": 3.0
+      },
+      {
+        "stationM": 32.996970239874095,
+        "deckXYZ": [
+          1087.0694469124653,
+          -2.7047179303427233,
+          673.2259304367245
+        ],
+        "eyeXYZ": [
+          1087.0694469124653,
+          -1.0547179303427234,
+          673.2259304367245
+        ],
+        "widthM": 3.0
+      },
+      {
+        "stationM": 49.49545535981114,
+        "deckXYZ": [
+          1097.2692869680395,
+          -2.057026133535915,
+          685.8850764810628
+        ],
+        "eyeXYZ": [
+          1097.2692869680395,
+          -0.4070261335359149,
+          685.8850764810628
+        ],
+        "widthM": 3.0
+      },
+      {
+        "stationM": 65.99394047974819,
+        "deckXYZ": [
+          1090.3651928203703,
+          -1.3020954507751585,
+          698.988740218138
+        ],
+        "eyeXYZ": [
+          1090.3651928203703,
+          0.3479045492248414,
+          698.988740218138
+        ],
+        "widthM": 3.0
+      },
+      {
+        "stationM": 82.49242559968523,
+        "deckXYZ": [
+          1075.5417845866307,
+          -0.5471647680144032,
+          705.467855615103
+        ],
+        "eyeXYZ": [
+          1075.5417845866307,
+          1.1028352319855967,
+          705.467855615103
+        ],
+        "widthM": 3.0
+      },
+      {
+        "stationM": 98.99091071962228,
+        "deckXYZ": [
+          1062.920204734448,
+          0.2077659147463522,
+          696.3541290343662
+        ],
+        "eyeXYZ": [
+          1062.920204734448,
+          1.857765914746352,
+          696.3541290343662
+        ],
+        "widthM": 3.0
+      },
+      {
+        "stationM": 115.48939583955932,
+        "deckXYZ": [
+          1066.529255520442,
+          0.7678170231491968,
+          681.1638770553922
+        ],
+        "eyeXYZ": [
+          1066.529255520442,
+          2.4178170231491967,
+          681.1638770553922
+        ],
+        "widthM": 3.0
+      },
+      {
+        "stationM": 131.98788095949638,
+        "deckXYZ": [
+          1078.6846217325296,
+          1.093445018937428,
+          670.3396587769575
+        ],
+        "eyeXYZ": [
+          1078.6846217325296,
+          2.743445018937428,
+          670.3396587769575
+        ],
+        "widthM": 3.0
+      },
+      {
+        "stationM": 148.48636607943342,
+        "deckXYZ": [
+          1092.586076574555,
+          1.3773128414100984,
+          677.3741744375543
+        ],
+        "eyeXYZ": [
+          1092.586076574555,
+          3.0273128414100983,
+          677.3741744375543
+        ],
+        "widthM": 3.1743183039716714
+      },
+      {
+        "stationM": 164.98485119937047,
+        "deckXYZ": [
+          1104.6315217915958,
+          1.4258377976452068,
+          688.6483600301394
+        ],
+        "eyeXYZ": [
+          1104.6315217915958,
+          3.0758377976452067,
+          688.6483600301394
+        ],
+        "widthM": 3.9992425599685233
+      },
+      {
+        "stationM": 181.4833363193075,
+        "deckXYZ": [
+          1116.5535270576097,
+          1.4625833184034627,
+          700.0520049582875
+        ],
+        "eyeXYZ": [
+          1116.5535270576097,
+          3.1125833184034626,
+          700.0520049582875
+        ],
+        "widthM": 5.098889087953834
+      },
+      {
+        "stationM": 197.98182143924456,
+        "deckXYZ": [
+          1128.4352296291559,
+          1.3800908928037772,
+          711.498161170494
+        ],
+        "eyeXYZ": [
+          1128.4352296291559,
+          3.030090892803777,
+          711.498161170494
+        ],
+        "widthM": 6.016264480577697
+      },
+      {
+        "stationM": 214.4803065591816,
+        "deckXYZ": [
+          1140.4252098752852,
+          1.2975984672040917,
+          722.8312230979334
+        ],
+        "eyeXYZ": [
+          1140.4252098752852,
+          2.9475984672040916,
+          722.8312230979334
+        ],
+        "widthM": 6.106256217595536
+      },
+      {
+        "stationM": 230.97879167911864,
+        "deckXYZ": [
+          1152.2460959837554,
+          1.2151060416044062,
+          734.3406048576367
+        ],
+        "eyeXYZ": [
+          1152.2460959837554,
+          2.865106041604406,
+          734.3406048576367
+        ],
+        "widthM": 6.196247954613375
+      },
+      {
+        "stationM": 247.4772767990557,
+        "deckXYZ": [
+          1164.1118832275233,
+          1.1326136160047215,
+          745.8036922975746
+        ],
+        "eyeXYZ": [
+          1164.1118832275233,
+          2.7826136160047215,
+          745.8036922975746
+        ],
+        "widthM": 6.286239691631213
+      },
+      {
+        "stationM": 263.97576191899276,
+        "deckXYZ": [
+          1176.010815135671,
+          1.175903047675971,
+          757.2323971205383
+        ],
+        "eyeXYZ": [
+          1176.010815135671,
+          2.825903047675971,
+          757.2323971205383
+        ],
+        "widthM": 6.355903047675971
+      },
+      {
+        "stationM": 280.4742470389298,
+        "deckXYZ": [
+          1187.9700477784093,
+          1.2418969881557191,
+          768.5976213068083
+        ],
+        "eyeXYZ": [
+          1187.9700477784093,
+          2.891896988155719,
+          768.5976213068083
+        ],
+        "widthM": 6.421896988155719
+      },
+      {
+        "stationM": 296.97273215886685,
+        "deckXYZ": [
+          1197.0875508488143,
+          1.3078909286354672,
+          782.104435868477
+        ],
+        "eyeXYZ": [
+          1197.0875508488143,
+          2.957890928635467,
+          782.104435868477
+        ],
+        "widthM": 6.487890928635467
+      },
+      {
+        "stationM": 313.47121727880386,
+        "deckXYZ": [
+          1204.7165671364032,
+          1.3705170647955147,
+          796.7071946340374
+        ],
+        "eyeXYZ": [
+          1204.7165671364032,
+          3.0205170647955146,
+          796.7071946340374
+        ],
+        "widthM": 6.5
+      },
+      {
+        "stationM": 329.96970239874094,
+        "deckXYZ": [
+          1215.2354808276727,
+          1.432386383995278,
+          809.3700286658834
+        ],
+        "eyeXYZ": [
+          1215.2354808276727,
+          3.082386383995278,
+          809.3700286658834
+        ],
+        "widthM": 7.23849647398081
+      },
+      {
+        "stationM": 346.46818751867795,
+        "deckXYZ": [
+          1228.1895370714449,
+          1.494255703195042,
+          819.5392507950246
+        ],
+        "eyeXYZ": [
+          1228.1895370714449,
+          3.144255703195042,
+          819.5392507950246
+        ],
+        "widthM": 8.460606482865034
+      },
+      {
+        "stationM": 362.966672638615,
+        "deckXYZ": [
+          1243.2261365130478,
+          1.5561250223948062,
+          826.1491357613452
+        ],
+        "eyeXYZ": [
+          1243.2261365130478,
+          3.206125022394806,
+          826.1491357613452
+        ],
+        "widthM": 10.399304933477602
+      },
+      {
+        "stationM": 379.46515775855204,
+        "deckXYZ": [
+          1251.6082367927122,
+          1.6179943415945695,
+          839.2736027321838
+        ],
+        "eyeXYZ": [
+          1251.6082367927122,
+          3.2679943415945694,
+          839.2736027321838
+        ],
+        "widthM": 8.680712733484162
+      },
+      {
+        "stationM": 395.9636428784891,
+        "deckXYZ": [
+          1251.6926965910861,
+          1.5079148478744382,
+          855.7684519185307
+        ],
+        "eyeXYZ": [
+          1251.6926965910861,
+          3.157914847874438,
+          855.7684519185307
+        ],
+        "widthM": 7.335757141434059
+      },
+      {
+        "stationM": 412.4621279984261,
+        "deckXYZ": [
+          1257.9573010018244,
+          1.392074420436582,
+          870.5210324262307
+        ],
+        "eyeXYZ": [
+          1257.9573010018244,
+          3.042074420436582,
+          870.5210324262307
+        ],
+        "widthM": 6.363068080023608
+      },
+      {
+        "stationM": 428.9606131183632,
+        "deckXYZ": [
+          1269.5627587959725,
+          1.2164770080613798,
+          882.2463159937626
+        ],
+        "eyeXYZ": [
+          1269.5627587959725,
+          2.8664770080613797,
+          882.2463159937626
+        ],
+        "widthM": 6.115590803224552
+      },
+      {
+        "stationM": 445.45909823830027,
+        "deckXYZ": [
+          1281.2335104191081,
+          0.5977838160637394,
+          893.9055136197534
+        ],
+        "eyeXYZ": [
+          1281.2335104191081,
+          2.2477838160637393,
+          893.9055136197534
+        ],
+        "widthM": 5.868113526425496
+      },
+      {
+        "stationM": 461.9575833582373,
+        "deckXYZ": [
+          1292.9083281210249,
+          -0.1841393374118825,
+          905.5623322359183
+        ],
+        "eyeXYZ": [
+          1292.9083281210249,
+          1.4658606625881174,
+          905.5623322359183
+        ],
+        "widthM": 5.185038570147796
+      },
+      {
+        "stationM": 478.45606847817436,
+        "deckXYZ": [
+          1303.5742030110205,
+          -1.1898989793405965,
+          918.0854844040168
+        ],
+        "eyeXYZ": [
+          1303.5742030110205,
+          0.4601010206594034,
+          918.0854844040168
+        ],
+        "widthM": 4.33654504969389
+      },
+      {
+        "stationM": 494.9545535981114,
+        "deckXYZ": [
+          1312.5231046458791,
+          -2.195658621269307,
+          931.9459062479306
+        ],
+        "eyeXYZ": [
+          1312.5231046458791,
+          -0.5456586212693071,
+          931.9459062479306
+        ],
+        "widthM": 3.6704084259061607
+      },
+      {
+        "stationM": 511.45303871804845,
+        "deckXYZ": [
+          1321.5481072933117,
+          -3.2014182631980206,
+          945.7566635929588
+        ],
+        "eyeXYZ": [
+          1321.5481072933117,
+          -1.5514182631980207,
+          945.7566635929588
+        ],
+        "widthM": 3.1241497085011405
+      }
+    ],
+    "source2024PhotoDistanceToCycleModelM": 1.745249733146167,
+    "sourcePhotoNearestModeledStationM": 216.8899233735996,
+    "sourcePhotoDeckYAtNearest": 1.2855503831320017,
+    "sourcePhotoPositionErrorReportedM": 22.1087
+  },
+  "stairs": {
+    "way": "1168223632",
+    "publishedOSMTags": {
+      "bridge": "yes",
+      "foot": "yes",
+      "handrail": "yes",
+      "highway": "steps",
+      "incline": "down"
+    },
+    "startNode": "8496653320",
+    "endNode": "8920609736",
+    "actualPlanLengthM": 22.941725699051258,
+    "mappedStartAndEndXZ": [
+      [
+        1206.03953967907,
+        798.7498547797945
+      ],
+      [
+        1226.5324826398125,
+        807.143737159801
+      ]
+    ],
+    "mainStationM": 315.9045866423542,
+    "railGapCandidate": [
+      317.12783938296286,
+      320.8293100686478,
+      -1
+    ],
+    "inferredDeckEdgeStationM": 318.97857472580534,
+    "candidateDeckEdgeDistanceAlongMappedStairM": 4.588345139810252,
+    "assumedRiseM": 4.8211696552217695,
+    "assumedRisers": 29,
+    "riserM": 0.16624722949040585,
+    "treadDepthM": 0.34,
+    "approxRestLandingLengthsM": [
+      1.25,
+      2.6329479733647116,
+      2.6329479733647116,
+      2.327484612511583
+    ],
+    "mesh": {
+      "verts": 2224,
+      "triangles": 3924,
+      "closedPositiveComponents": 131,
+      "minTriangleDoubleAreaM2": 0.0002143755555152893,
+      "materialTriangles": {
+        "inferred brushed steel stair rail": 3528,
+        "inferred stair stone/concrete tread": 396
+      },
+      "boundsXYZ": [
+        [
+          1210.0970458984375,
+          -3.690000057220459,
+          797.7969970703125
+        ],
+        [
+          1227.4229736328125,
+          2.4835054874420166,
+          807.98486328125
+        ]
+      ]
+    },
+    "connectedMapFootwayToFerry": [
+      "914661626",
+      "964420102",
+      "964420101"
+    ],
+    "notVerified": "No actual stair dimensions, bottom landing level, station gate connection, opening, or route authorization established."
+  },
+  "branch": {
+    "wayChain": [
+      {
+        "way": "964420084",
+        "lengthM": 47.99772830408543,
+        "fromNode": "8920588299",
+        "toNode": "8920609720",
+        "tags": {
+          "bridge": "yes",
+          "highway": "footway",
+          "layer": "1"
+        }
+      },
+      {
+        "way": "964420085",
+        "lengthM": 28.3372463319025,
+        "fromNode": "8920609720",
+        "toNode": "8920609731",
+        "tags": {
+          "highway": "footway"
+        }
+      },
+      {
+        "way": "964420086",
+        "lengthM": 30.275212377731947,
+        "fromNode": "8920609731",
+        "toNode": "8920609728",
+        "tags": {
+          "bridge": "yes",
+          "highway": "footway",
+          "layer": "1"
+        }
+      },
+      {
+        "way": "964420082",
+        "lengthM": 35.56448641594158,
+        "fromNode": "8920609728",
+        "toNode": "4867879903",
+        "tags": {
+          "highway": "footway"
+        }
+      }
+    ],
+    "mesh": {
+      "verts": 25744,
+      "triangles": 41900,
+      "closedPositiveComponents": 2397,
+      "minTriangleDoubleAreaM2": 0.0003913644468411803,
+      "materialTriangles": {
+        "warm gray paving": 1314,
+        "silver-gray steel box fascia": 884,
+        "pale green fin face": 15664,
+        "silver-gray rectangular tube edge": 23600,
+        "dark gray underside steel": 438
+      },
+      "boundsXYZ": [
+        [
+          1055.3052978515625,
+          -1.7100000381469727,
+          696.3802490234375
+        ],
+        [
+          1141.183837890625,
+          2.4693117141723633,
+          750.21484375
+        ]
+      ]
+    },
+    "status": "UNSELECTED, height and overlap ambiguity; do not integrate unless resolved",
+    "overlapNearMainPointPairs": 70,
+    "modeledEndHeightMatchesMain": 0.0
+  },
+  "materials": [
+    {
+      "name": "physical muted oxide-red cycle wearing surface",
+      "rgb": [
+        0.26,
+        0.095,
+        0.069
+      ],
+      "roughness": 0.87
+    },
+    {
+      "name": "warm gray paving",
+      "rgb": [
+        0.49,
+        0.48,
+        0.44
+      ],
+      "roughness": 0.89
+    },
+    {
+      "name": "silver-gray steel box fascia",
+      "rgb": [
+        0.52,
+        0.54,
+        0.54
+      ],
+      "roughness": 0.42,
+      "metallic": 0.55
+    },
+    {
+      "name": "pale green fin face",
+      "rgb": [
+        0.59,
+        0.68,
+        0.42
+      ],
+      "roughness": 0.48,
+      "metallic": 0.23
+    },
+    {
+      "name": "silver-gray rectangular tube edge",
+      "rgb": [
+        0.68,
+        0.68,
+        0.63
+      ],
+      "roughness": 0.41,
+      "metallic": 0.5
+    },
+    {
+      "name": "dark gray underside steel",
+      "rgb": [
+        0.28,
+        0.29,
+        0.28
+      ],
+      "roughness": 0.47,
+      "metallic": 0.4
+    },
+    {
+      "name": "inferred light concrete pier footing",
+      "rgb": [
+        0.51,
+        0.51,
+        0.48
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "dark muted deck drainage/coping",
+      "rgb": [
+        0.27,
+        0.29,
+        0.27
+      ],
+      "roughness": 0.72
+    },
+    {
+      "name": "dark warm wood seat",
+      "rgb": [
+        0.25,
+        0.102,
+        0.055
+      ],
+      "roughness": 0.62
+    },
+    {
+      "name": "planter greenery",
+      "rgb": [
+        0.1,
+        0.19,
+        0.052
+      ],
+      "roughness": 0.96
+    },
+    {
+      "name": "inferred brushed steel stair rail",
+      "rgb": [
+        0.44,
+        0.44,
+        0.42
+      ],
+      "roughness": 0.33,
+      "metallic": 0.65
+    },
+    {
+      "name": "inferred stair stone/concrete tread",
+      "rgb": [
+        0.49,
+        0.46,
+        0.42
+      ],
+      "roughness": 0.83
+    }
+  ],
+  "limits": [
+    "No source textures included; photo and architects’ drawings only factual/reference sources.",
+    "Actual walking, stair, pavement levels and bridge geometry uncalibrated.",
+    "One mapped elevated route centerline is tagged cycleway. Walk lane physical width and exact division uncertain.",
+    "No proof of safe or accessible real navigation, exact entrance, public ferry queue, tender/pontoon or actual door positions.",
+    "Current bridge topology and shape arise from OSM plus documented dimensions, not survey/reconstruction."
+  ]
+}
