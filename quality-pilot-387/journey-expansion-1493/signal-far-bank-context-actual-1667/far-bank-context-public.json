@@ -1,0 +1,71 @@
+{
+  "source": "previously calibrated/estimated mapped far bank geometry from the same coordinate frame, actual bank lines and registered landmarks; many context buildings have inferred height/profile. Not photorealistic, no panorama card or new walking zone.",
+  "sourceVolumes": 1094,
+  "sourceVolumeFaces": 9730,
+  "sourcePhysicalLandmarkObjects": [
+    "SWFC physical lower shell",
+    "Shanghai Tower physical lower shell",
+    "Pearl support pier.002",
+    "Pearl support pier.001",
+    "Pearl support pier",
+    "measured upperLandmarks",
+    "measured pearlLandmark",
+    "measured eastFacadeLandmarks",
+    "Jin Mao physical stepped lower tier.009",
+    "Jin Mao physical stepped lower tier.008",
+    "Jin Mao physical stepped lower tier.007",
+    "Jin Mao physical stepped lower tier.006",
+    "Jin Mao physical stepped lower tier.005",
+    "Jin Mao physical stepped lower tier.004",
+    "Jin Mao physical stepped lower tier.003",
+    "Jin Mao physical stepped lower tier.002",
+    "Jin Mao physical stepped lower tier.001",
+    "Jin Mao physical stepped lower tier"
+  ],
+  "shorelineObjects": [
+    "mapped far east land actual bank",
+    "actual far east retaining shoreline",
+    "actual far east bank walk strip"
+  ],
+  "removedCompactOverlaps": 399,
+  "cameraTests": [
+    {
+      "cameraXYZ": [
+        205.72672014251984,
+        -1.25981787620854,
+        539.0240749300947
+      ],
+      "renderSeconds": 60.45009160041809,
+      "firstHitSampleCount": {
+        "1656 upper path scoped to fitted landward edge": 86,
+        "1656 continuous graded mapped terrain": 100,
+        "far bank": 31,
+        "far-city volume": 133,
+        "sky": 228,
+        "1651 mapped city proxy context": 3,
+        "landmark": 20,
+        "1651 retaining edges and inferred non-notch guard": 25,
+        "HSRD scanned visitor HSR0027-Body-006": 14
+      }
+    },
+    {
+      "cameraXYZ": [
+        205.27672014251985,
+        -1.25981787620854,
+        535.0240749300947
+      ],
+      "renderSeconds": 48.92633628845215,
+      "firstHitSampleCount": {
+        "1656 upper path scoped to fitted landward edge": 64,
+        "776 HSRD visitor HSR0042-Body-007": 5,
+        "far bank": 32,
+        "far-city volume": 139,
+        "sky": 223,
+        "1656 continuous graded mapped terrain": 131,
+        "1651 retaining edges and inferred non-notch guard": 24,
+        "1651 mapped city proxy context": 1,
+        "landmark": 21
+      }
+    }
+  ]
+}
