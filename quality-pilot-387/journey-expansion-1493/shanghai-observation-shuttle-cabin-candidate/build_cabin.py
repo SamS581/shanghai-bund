@@ -97,10 +97,10 @@ for side in [-1,1]:
  box([x,yc,z],[.026,.43,.58],2,'monitor-frame')
  xp=x-side*.015
  pp=[[xp,yc-.192,z+.266],[xp,yc-.192,z-.266],[xp,yc+.192,z-.266],[xp,yc+.192,z+.266]]
- quad(pp,10,'monitor-face',flip=side==1)
+ quad(pp,10,'monitor-face',uv=[[1,0],[0,0],[0,1],[1,1]] if side==1 else None,flip=side==1)
  # capacity plate on right, blank left for visual parity? only one evidenced actual capacity sign.
  if side==1:
-  yy=1.45;quad([[xp,yy-.069,z+.15],[xp,yy-.069,z-.15],[xp,yy+.069,z-.15],[xp,yy+.069,z+.15]],11,'capacity-label',flip=True)
+  yy=1.45;quad([[xp,yy-.069,z+.15],[xp,yy-.069,z-.15],[xp,yy+.069,z-.15],[xp,yy+.069,z+.15]],11,'capacity-label',uv=[[1,0],[0,0],[0,1],[1,1]],flip=True)
   disk([xp-.012,1.23,z],.027,.009,12,'illustrative-bell-symbol',axis=0)
 # save
 vv=np.array(V);ff=np.array(F);mm=np.array(M);gg=np.array(G);uv=np.array(UV)

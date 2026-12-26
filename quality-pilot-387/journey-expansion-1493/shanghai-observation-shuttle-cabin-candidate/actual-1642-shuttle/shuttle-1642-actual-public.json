@@ -1,0 +1,45 @@
+{
+  "renders": [
+    {
+      "case": "B2-threshold-close",
+      "snapshot": "b2-open-combined.npz",
+      "historical119F": false,
+      "cameraLocalM": [
+        0.01,
+        1.65,
+        0.75
+      ],
+      "actualCameraFloorRay": {
+        "hit": true,
+        "object": "1642 local hall+cabin",
+        "floorY": 0.0,
+        "cameraFloorDistanceM": 1.6499999537612446
+      },
+      "geometryTriangles": 5358,
+      "seconds": 39.62520694732666,
+      "actualRender": true
+    },
+    {
+      "case": "cabin-ceiling-monitor-upward",
+      "snapshot": "b2-closed-combined.npz",
+      "historical119F": false,
+      "cameraLocalM": [
+        -0.48,
+        1.57,
+        -1.95
+      ],
+      "actualCameraFloorRay": {
+        "hit": true,
+        "object": "1642 local hall+cabin",
+        "floorY": 1.1920928955078125e-07,
+        "cameraFloorDistanceM": 1.5699999294159503
+      },
+      "geometryTriangles": 5358,
+      "seconds": 61.36402249336243,
+      "actualRender": true
+    }
+  ],
+  "limits": "Standalone local vendor-reference-informed visual typology. Exact car proportions/light output/current UI and registered 118F exit unknown. Original abstract screens only; no actual control system or actual vendor artwork.",
+  "visualAssessment": "Actual 2 local passenger-eye render views. Original recreated blue ceiling content and polished wall reflections; repaired mirrored right-wall monitor and capacity-label UVs, geometry and door/floor audits unchanged. No exact current artwork/UI or surveyed elevator transition.",
+  "rgbOnlyOIDNPreview": true
+}
