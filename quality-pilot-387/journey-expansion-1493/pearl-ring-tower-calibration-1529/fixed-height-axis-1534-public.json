@@ -1,0 +1,42 @@
+{
+  "publishedTowerHeightM": 468,
+  "assumedBaseGradeY": -3.43,
+  "sourceHeightReference": "https://www.orientalpearltower.com/",
+  "fixedTopY": 464.57,
+  "candidateAxisXZ": [
+    870.7398954988998,
+    -250.84762117693327
+  ],
+  "candidateUpperSphereCenterY": 274.827559842696,
+  "candidateLowerSphereCenterY": 92.96217516654343,
+  "commonImageVerticalBiasPx": -4.681023469474522,
+  "commonElevationBiasDeg": 0.877691900526473,
+  "train": {
+    "medianPx": 2.280019803730327,
+    "maxPx": 6.122607646909168,
+    "n": 18
+  },
+  "reserve": {
+    "medianPx": 5.296953217591923,
+    "maxPx": 7.155857451972648,
+    "n": 6
+  },
+  "physicalLandmarksXYZ": [
+    [
+      870.7398954988998,
+      464.57,
+      -250.84762117693327
+    ],
+    [
+      870.7398954988998,
+      274.827559842696,
+      -250.84762117693327
+    ],
+    [
+      870.7398954988998,
+      92.96217516654343,
+      -250.84762117693327
+    ]
+  ],
+  "limits": "Published overall height, assumed shared grade, manual center picks, common vertical image bias not actual geodetic survey. Does not replace camera attitudes automatically; independent fit only."
+}
