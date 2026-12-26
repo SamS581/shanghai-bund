@@ -1,0 +1,36 @@
+{
+  "fixedOldTrainPoses": 8,
+  "newTrainCameraCandidates": 81,
+  "matchedPairs": 243,
+  "crossJoinPairs": 6,
+  "acceptedMatchObservations": 36338,
+  "trainBefore": {
+    "medianDeg": 0.11499396623165621,
+    "p90Deg": 0.4515586271277397,
+    "samples": 29101
+  },
+  "trainAfter": {
+    "medianDeg": 0.03658324411950637,
+    "p90Deg": 0.1465496762616622,
+    "samples": 29101
+  },
+  "featureReserveBefore": {
+    "medianDeg": 0.11644351182172488,
+    "p90Deg": 0.46085114563731655,
+    "samples": 7237
+  },
+  "featureReserveAfter": {
+    "medianDeg": 0.03781050922402517,
+    "p90Deg": 0.15266656966157763,
+    "samples": 7237
+  },
+  "featureReserveMedianReductionPct": 67.52888277544129,
+  "fitMaxRotationDeg": 1.6721466082501457,
+  "fitVerticalOffsetRangeM": [
+    -0.6499999999999999,
+    -0.1949971300337746,
+    0.6499999999999999
+  ],
+  "solverSuccess": false,
+  "limits": "Actual train-only matched features, reserve match observations not held-out photographs. Pairwise epipolar fit with regularization, not unique static tracks or true altitude. Dense geometry and independent whole-photo render still needed."
+}

@@ -1,0 +1,365 @@
+{
+  "status": "isolated physical geometry candidate; not a verified layout or playable connection",
+  "coordinateFrame": "mesh1546 world x east/y up/z south",
+  "axisXZ": [
+    870.7398954988998,
+    -250.84762117693327
+  ],
+  "baseGradeY": -3.43,
+  "levels": {
+    "publicLobbyNominalY": -3.43,
+    "mainDeck263Y": 259.57,
+    "glassDeck259Y": 255.57
+  },
+  "exactModelInputs": [
+    "axisXZ and assumed baseY from pearl-tower-1546-public.json",
+    "published nominal observation elevations 263 and 259m"
+  ],
+  "groups": {
+    "0": "2013 lobby subsection only; estimated 4.65m cladding radius/7.5m height, mapped shaft position based on 1546 OSM fit; historical visual appearance only",
+    "1": "263m candidate annular viewing room; radius 12\u201320m, height 3.30m estimated; diagonal tubes, green glass edges, raised ledge and dark rail based on north-facing 2019 photo",
+    "2": "schematic 4m descent; exact stair/lift and azimuth unknown, no functional access claim",
+    "3": "schematic closed high-speed elevator cabin; movable separate geometry; cabin type/layout not surveyed, not claimed transparent"
+  },
+  "materialNames": [
+    {
+      "name": "polished gray stone",
+      "rgb": [
+        0.32,
+        0.34,
+        0.35
+      ],
+      "roughness": 0.3,
+      "metallic": 0
+    },
+    {
+      "name": "off-white curved soffit",
+      "rgb": [
+        0.68,
+        0.7,
+        0.67
+      ],
+      "roughness": 0.62,
+      "metallic": 0
+    },
+    {
+      "name": "stainless steel trim",
+      "rgb": [
+        0.5,
+        0.54,
+        0.55
+      ],
+      "roughness": 0.25,
+      "metallic": 0.8
+    },
+    {
+      "name": "charcoal handrail",
+      "rgb": [
+        0.07,
+        0.08,
+        0.08
+      ],
+      "roughness": 0.35,
+      "metallic": 0.55
+    },
+    {
+      "name": "clear slight green glass",
+      "rgb": [
+        0.9,
+        0.96,
+        0.94
+      ],
+      "roughness": 0.06,
+      "transmission": 1,
+      "ior": 1.46,
+      "metallic": 0
+    },
+    {
+      "name": "turquoise frosted column cladding (2013 appearance)",
+      "rgb": [
+        0.16,
+        0.54,
+        0.47
+      ],
+      "roughness": 0.4,
+      "emission": [
+        0.05,
+        0.23,
+        0.13
+      ],
+      "metallic": 0
+    },
+    {
+      "name": "pale ochre wall",
+      "rgb": [
+        0.52,
+        0.45,
+        0.32
+      ],
+      "roughness": 0.72,
+      "metallic": 0
+    },
+    {
+      "name": "muted recessed light trim",
+      "rgb": [
+        0.12,
+        0.13,
+        0.12
+      ],
+      "roughness": 0.42,
+      "metallic": 0.5
+    },
+    {
+      "name": "light diffuser",
+      "rgb": [
+        0.92,
+        0.9,
+        0.83
+      ],
+      "roughness": 0.35,
+      "emission": [
+        2.5,
+        2.4,
+        2.1
+      ],
+      "metallic": 0
+    },
+    {
+      "name": "stone joint",
+      "rgb": [
+        0.2,
+        0.21,
+        0.22
+      ],
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "soft gray geodesic interior frame",
+      "rgb": [
+        0.43,
+        0.45,
+        0.44
+      ],
+      "roughness": 0.44,
+      "metallic": 0.65
+    },
+    {
+      "name": "neutral approximate elevator wall",
+      "rgb": [
+        0.41,
+        0.42,
+        0.43
+      ],
+      "roughness": 0.48,
+      "metallic": 0.4
+    },
+    {
+      "name": "brushed steel door",
+      "rgb": [
+        0.48,
+        0.5,
+        0.5
+      ],
+      "roughness": 0.32,
+      "metallic": 0.78
+    },
+    {
+      "name": "dark rubber door sill",
+      "rgb": [
+        0.035,
+        0.04,
+        0.04
+      ],
+      "roughness": 0.8,
+      "metallic": 0
+    }
+  ],
+  "counts": {
+    "vertices": 18668,
+    "triangles": 27886,
+    "minimumTriangleDoubleAreaM2": 3.290582390036434e-05,
+    "perGroupTriangles": {
+      "0": 15924,
+      "1": 10010,
+      "2": 1708,
+      "3": 244
+    }
+  },
+  "stair": {
+    "riserCount": 22,
+    "riserM": 0.18181818181818182,
+    "treadM": 0.3,
+    "nominalWidthM": 2.1,
+    "floorWaypointsXYZ": [
+      [
+        858.7398954988998,
+        259.57,
+        -250.84762117693327
+      ],
+      [
+        858.5898954988999,
+        259.3881818181818,
+        -250.84762117693327
+      ],
+      [
+        858.2898954988998,
+        259.2063636363636,
+        -250.84762117693327
+      ],
+      [
+        857.9898954988998,
+        259.02454545454543,
+        -250.84762117693327
+      ],
+      [
+        857.6898954988999,
+        258.84272727272725,
+        -250.84762117693327
+      ],
+      [
+        857.3898954988998,
+        258.66090909090906,
+        -250.84762117693327
+      ],
+      [
+        857.0898954988999,
+        258.4790909090909,
+        -250.84762117693327
+      ],
+      [
+        856.7898954988998,
+        258.29727272727274,
+        -250.84762117693327
+      ],
+      [
+        856.4898954988998,
+        258.11545454545455,
+        -250.84762117693327
+      ],
+      [
+        856.1898954988999,
+        257.93363636363637,
+        -250.84762117693327
+      ],
+      [
+        855.8898954988998,
+        257.7518181818182,
+        -250.84762117693327
+      ],
+      [
+        855.5898954988999,
+        257.57,
+        -250.84762117693327
+      ],
+      [
+        855.2898954988998,
+        257.3881818181818,
+        -250.84762117693327
+      ],
+      [
+        854.9898954988998,
+        257.2063636363636,
+        -250.84762117693327
+      ],
+      [
+        854.6898954988999,
+        257.02454545454543,
+        -250.84762117693327
+      ],
+      [
+        854.3898954988998,
+        256.84272727272725,
+        -250.84762117693327
+      ],
+      [
+        854.0898954988999,
+        256.66090909090906,
+        -250.84762117693327
+      ],
+      [
+        853.7898954988998,
+        256.4790909090909,
+        -250.84762117693327
+      ],
+      [
+        853.4898954988998,
+        256.29727272727274,
+        -250.84762117693327
+      ],
+      [
+        853.1898954988999,
+        256.11545454545455,
+        -250.84762117693327
+      ],
+      [
+        852.8898954988998,
+        255.93363636363637,
+        -250.84762117693327
+      ],
+      [
+        852.5898954988999,
+        255.75181818181818,
+        -250.84762117693327
+      ],
+      [
+        852.2898954988998,
+        255.57,
+        -250.84762117693327
+      ],
+      [
+        852.1398954988998,
+        255.57,
+        -250.84762117693327
+      ],
+      [
+        849.0898954988999,
+        255.57,
+        -250.84762117693327
+      ]
+    ],
+    "galleryJoinRadiusM": 21.65,
+    "elevationContinuityM": 0.0
+  },
+  "elevator": {
+    "estimatedPlatformHeightM": 2.5,
+    "doorClearWidthM": 1.76,
+    "closedState": true,
+    "worldFloorCenter": [
+      881.1398954988998,
+      259.57,
+      -250.84762117693327
+    ],
+    "speedPublicHighSpeedMps": 7,
+    "idealTravelSeconds263mIgnoringAcceleration": 37.57142857142857,
+    "source": "https://english.shanghai.gov.cn/en-Editor%27sPick-StudyinShanghai/20250902/fd45b0ef25eb4ab5aae444338cc83225.html"
+  },
+  "evidence": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Lobby_of_Oriental_Pearl_Tower,_Shanghai.jpg",
+      "credit": "Daniel Case, CC BY-SA3.0",
+      "observed": "curved turquoise cylindrical cladding, multi-tier atrium, glass rail, dark rail top, curved soffit and recessed lights; 2013 not current"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Oriental_pearl_tower,_Shanghai._Sightseeing_Floor.jpg",
+      "credit": "Giuss DL, CC BY-SA4.0",
+      "observed": "2019 north compass glazing label, sloping steel tubes, clear vertical windows with narrow green joins, gray floor, raised perimeter ledge and dark rail"
+    },
+    {
+      "url": "https://www.meet-in-shanghai.net/en/pudong-new-area/the-oriental-pearl-tv-tower-341119/",
+      "observed": "public 263m deck, 259m transparent gallery, optional other levels; not an as-built plan"
+    },
+    {
+      "url": "https://www.wittur.com/en/news/news/oriental-pearl-tower-travelling-in-a-modernized-icon.aspx",
+      "observed": "separate round panoramic glass elevator exists; no image bytes embedded; do not infer high-speed car is glass"
+    }
+  ],
+  "blockers": [
+    "1546 shell and solid concrete shafts can occlude the proposed interior and door; no outdoor geometry altered. Need localized shell and slab openings validated against actual plans before integration.",
+    "263m interior photo has no metric camera calibration; window counts, core, height and path are approximated.",
+    "Current lobby fittings and security/entrance are unknown; isolated subsection cannot be joined to outside or museum.",
+    "263 to 259 public floor connection specifically not verified; stair is an engineering layout surrogate only and must not activate in released visitor route until evidence.",
+    "No elevator shaft, door animation, interior signage, security routing or glass floor mesh included. Do not claim walkability from sample path checks alone.",
+    "No source photo pixels embedded; no real render or human-scale collision simulation tested."
+  ]
+}

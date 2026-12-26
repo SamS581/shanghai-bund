@@ -1,0 +1,21 @@
+{
+  "networkLengthM": 337.6520841489137,
+  "anchorCount": 8,
+  "newTrainingCameraCount": 81,
+  "maxAnchorGapM": 7.727948272427398,
+  "medianAnchorGapM": 3.255519090549832,
+  "hingeCandidateXZ": [
+    245.23176391987312,
+    572.4156072099665
+  ],
+  "closestCapturePolylinePointXZ": [
+    239.06282442574127,
+    577.8701124015208
+  ],
+  "unresolvedHingeConnectorM": 8.23452739183934,
+  "closestCaptureStationM": 297.1958300112901,
+  "nearVerticalBoundCameras": 5,
+  "nearRotationComponentBoundCameras": 2,
+  "poseSolverReachedLimit": true,
+  "limits": "Path from actual candidate camera network, not a verified walk surface. Hinge from provisional physical berth model; 8.23m gap needs actual route image/geometry confirmation. Altitude and local rotation remain uncertain."
+}
