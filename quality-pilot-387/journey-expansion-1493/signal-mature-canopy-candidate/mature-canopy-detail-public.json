@@ -1,0 +1,290 @@
+{
+  "description": "Detailed broadleaf procedural foliage constrained to accepted CP858 sparse occupancy. No trunk, named species, root placement, or new canopy expansion.",
+  "baseGeometryReport": "mature-canopy-supported-hull-public.json",
+  "sourceColorEvidence": {
+    "perCamera": {
+      "55": {
+        "count": 2521,
+        "medianSRGB": [
+          26.0,
+          31.0,
+          8.0
+        ]
+      },
+      "58": {
+        "count": 2903,
+        "medianSRGB": [
+          25.0,
+          31.0,
+          7.0
+        ]
+      },
+      "62": {
+        "count": 2262,
+        "medianSRGB": [
+          15.0,
+          19.0,
+          4.0
+        ]
+      },
+      "65": {
+        "count": 2348,
+        "medianSRGB": [
+          21.0,
+          27.0,
+          5.0
+        ]
+      },
+      "68": {
+        "count": 2603,
+        "medianSRGB": [
+          20.0,
+          24.0,
+          6.0
+        ]
+      }
+    },
+    "twoCameraConsistentVoxels": 3181,
+    "threeCameraConsistentVoxels": 2913,
+    "medianSRGB": [
+      21.0,
+      26.0,
+      6.0
+    ],
+    "p10SRGB": [
+      12.0,
+      18.0,
+      1.5
+    ],
+    "p90SRGB": [
+      47.0,
+      47.5,
+      16.0
+    ]
+  },
+  "materials": [
+    {
+      "name": "mature broadleaf 0",
+      "rgb": [
+        0.012958327370694831,
+        0.019172151542987594,
+        0.003846293935530869
+      ],
+      "roughness": 0.76,
+      "metallic": 0
+    },
+    {
+      "name": "mature broadleaf 1",
+      "rgb": [
+        0.017277769827593107,
+        0.025452683945000776,
+        0.004312511382261883
+      ],
+      "roughness": 0.795,
+      "metallic": 0
+    },
+    {
+      "name": "mature broadleaf 2",
+      "rgb": [
+        0.021357243259108146,
+        0.030410998999221707,
+        0.005128391914041159
+      ],
+      "roughness": 0.8300000000000001,
+      "metallic": 0
+    },
+    {
+      "name": "mature broadleaf 3",
+      "rgb": [
+        0.02399690253832376,
+        0.0330554336948062,
+        0.00582771808413768
+      ],
+      "roughness": 0.76,
+      "metallic": 0
+    },
+    {
+      "name": "mature broadleaf 4",
+      "rgb": [
+        0.027356468893689086,
+        0.04131929211850775,
+        0.006060826807503188
+      ],
+      "roughness": 0.795,
+      "metallic": 0
+    },
+    {
+      "name": "mature broadleaf 5",
+      "rgb": [
+        0.03479550868056945,
+        0.0452859441618845,
+        0.006527044254234202
+      ],
+      "roughness": 0.8300000000000001,
+      "metallic": 0
+    },
+    {
+      "name": "mature broadleaf 6",
+      "rgb": [
+        0.036475291858252115,
+        0.042310955129351936,
+        0.004429065743944637
+      ],
+      "roughness": 0.76,
+      "metallic": 0
+    }
+  ],
+  "materialLimits": "Estimated linear base color = dusk median linear\u00d73.2 with floor, varied hue and tone. This is exposure-derived, not measured material reflectance. No source image pixels or heldout appearance embedded.",
+  "components": [
+    {
+      "voxelCount": 3139,
+      "boundsXYZ": [
+        [
+          106.4,
+          1.4,
+          429.79999999999995
+        ],
+        [
+          126.70000000000009,
+          12.6,
+          445.8999999999997
+        ]
+      ],
+      "bottomY": 1.4,
+      "horizontalBottomMedianXZ": [
+        123.20000000000007,
+        439.5999999999998
+      ],
+      "limits": "Lowest recovered leaf points are not roots or trunk."
+    },
+    {
+      "voxelCount": 207,
+      "boundsXYZ": [
+        [
+          116.20000000000005,
+          3.5,
+          450.0999999999996
+        ],
+        [
+          121.10000000000007,
+          7.0,
+          454.99999999999955
+        ]
+      ],
+      "bottomY": 3.5,
+      "horizontalBottomMedianXZ": [
+        119.00000000000006,
+        452.1999999999996
+      ],
+      "limits": "Lowest recovered leaf points are not roots or trunk."
+    }
+  ],
+  "terrainAndRoots": "Actual CP1720 rays show Y -3.40..-4.01 near group anchor. Lowest foliage voxels are Y~1.4: trunk gap \u22655m. Individual trunk paths, actual group root locations and bark species are obscured by other vegetation/people. No trunk generated. Lowest voxel horizontal span is only a potential later evidence search location, not trunk position.",
+  "triangulatedPeakCheck": {
+    "nearTop": {
+      "xyz": [
+        105.4272615584008,
+        14.140221556989209,
+        432.0417064663614
+      ],
+      "nearestVoxelCenterM": 5.769734628984869,
+      "nearestCenter": [
+        107.80000000000001,
+        11.899999999999999,
+        436.79999999999984
+      ],
+      "insideOccupiedCube": false,
+      "added": false
+    },
+    "leftShoulder": {
+      "xyz": [
+        104.36280148132475,
+        9.346163667758972,
+        445.6239593673722
+      ],
+      "nearestVoxelCenterM": 5.766795508704921,
+      "nearestCenter": [
+        107.80000000000001,
+        9.1,
+        440.9999999999998
+      ],
+      "insideOccupiedCube": false,
+      "added": false
+    },
+    "saddle": {
+      "xyz": [
+        111.79203795459786,
+        9.458784650532763,
+        410.0511808214593
+      ],
+      "nearestVoxelCenterM": 21.025865112032037,
+      "nearestCenter": [
+        119.00000000000006,
+        9.799999999999999,
+        429.79999999999995
+      ],
+      "insideOccupiedCube": false,
+      "added": false
+    },
+    "farTop": {
+      "xyz": [
+        99.02927934132595,
+        11.357387041295745,
+        377.9137512457179
+      ],
+      "nearestVoxelCenterM": 55.61868344193726,
+      "nearestCenter": [
+        119.00000000000006,
+        9.799999999999999,
+        429.79999999999995
+      ],
+      "insideOccupiedCube": false,
+      "added": false
+    }
+  },
+  "detailAudit": {
+    "leaves": 142000,
+    "vertices": 710000,
+    "triangles": 568000,
+    "degenerateTriangles": 0,
+    "leafAreaM2": 258.0146789550781,
+    "allVerticesInsideOwnSupportedVoxel": true,
+    "boundsXYZ": [
+      [
+        106.07434844970703,
+        1.0838186740875244,
+        429.4978332519531
+      ],
+      [
+        127.02415466308594,
+        12.920000076293945,
+        455.3116149902344
+      ]
+    ],
+    "leafLengthM": [
+      0.045000088869816206,
+      0.11499987799075888
+    ],
+    "leafWidthM": [
+      0.016680061449838322,
+      0.07562916259706269
+    ],
+    "materialCounts": {
+      "0": 73756,
+      "1": 103132,
+      "2": 113396,
+      "3": 112700,
+      "4": 79580,
+      "5": 57040,
+      "6": 28396
+    }
+  },
+  "optionalCores": {
+    "count": 3099,
+    "vertices": 99168,
+    "triangles": 185940,
+    "degenerateTriangles": 0,
+    "geometryLimits": "Irregular small dark volume occlusion cores confined to voxels corroborated by \u22654 masks, separate optional comparison. Not whole-crown solids. They may appear blocky without leaves; select only if actual render improves."
+  },
+  "leafDetailLimits": "Independent material scales and orientation plausible broadleaf estimates. Geometry strictly within accepted voxel union, no gaps filled or additional surface reconstruction. Leaves are open folded planes, render double-sided."
+}

@@ -1,0 +1,75 @@
+{
+  "limits": "Independent source dark crown masks are fixed from earlier observed silhouettes. Raw RGB texture comparison descriptive, not calibrated exposure; actual renderer visibility differs from projected geometric hull.",
+  "views": {
+    "reserve2": {
+      "sourceMaskPixels": 6659,
+      "commonROI": [
+        510,
+        375,
+        790,
+        480
+      ],
+      "modes": {
+        "baseline": {
+          "wholeCropMAE": 0.29615126050420165,
+          "crownMaskMAE": 0.5139987456162823,
+          "darkGreenWithinSourceMaskFraction": 0.08394653851929719,
+          "darkMaskIoU": 0.07609583446773754
+        },
+        "old isolated cores": {
+          "wholeCropMAE": 0.23954288382019476,
+          "crownMaskMAE": 0.2830594399245407,
+          "darkGreenWithinSourceMaskFraction": 0.44451118786604593,
+          "darkMaskIoU": 0.3845154585606651
+        },
+        "smooth dense": {
+          "wholeCropMAE": 0.23397514561380103,
+          "crownMaskMAE": 0.26005887162393615,
+          "darkGreenWithinSourceMaskFraction": 0.5056314761976273,
+          "darkMaskIoU": 0.43294329432943296
+        },
+        "smooth main": {
+          "wholeCropMAE": 0.23684273709483794,
+          "crownMaskMAE": 0.27097632866031235,
+          "darkGreenWithinSourceMaskFraction": 0.47634779996996546,
+          "darkMaskIoU": 0.4132360604481501
+        }
+      }
+    },
+    "reserve69": {
+      "sourceMaskPixels": 2119,
+      "commonROI": [
+        430,
+        300,
+        575,
+        395
+      ],
+      "modes": {
+        "baseline": {
+          "wholeCropMAE": 0.26716059926693003,
+          "crownMaskMAE": 0.42185147143645885,
+          "darkGreenWithinSourceMaskFraction": 0.08872109485606418,
+          "darkMaskIoU": 0.06782106782106782
+        },
+        "old isolated cores": {
+          "wholeCropMAE": 0.23335378337662954,
+          "crownMaskMAE": 0.23200547798165988,
+          "darkGreenWithinSourceMaskFraction": 0.5233600755073148,
+          "darkMaskIoU": 0.3812306634582331
+        },
+        "smooth dense": {
+          "wholeCropMAE": 0.2308001375988992,
+          "crownMaskMAE": 0.2167534939097552,
+          "darkGreenWithinSourceMaskFraction": 0.5573383671543181,
+          "darkMaskIoU": 0.4040369483407458
+        },
+        "smooth main": {
+          "wholeCropMAE": 0.23101991625446308,
+          "crownMaskMAE": 0.21745551453238207,
+          "darkGreenWithinSourceMaskFraction": 0.5573383671543181,
+          "darkMaskIoU": 0.406121045392022
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "limits": "Actual supported foliage leaves plus continuous irregular inner core restricted to accepted union and >=4-view voxels; removes grid gaps without expanding support. Actual root location unknown: single main stem and small soil pad inferred solely for visual coherence at main lowest median outside OSM mapped paved polygon, 21.9m from road centerline; existing lower road shader is likely overextended, no claim of actual bed footprint. Minor component has no trunk. No route changes.",
+  "meshCounts": {
+    "1729 main measured canopy physical leaves": {
+      "verts": 647110,
+      "triangles": 517688
+    },
+    "1729 minor measured canopy physical leaves": {
+      "verts": 62890,
+      "triangles": 50312
+    },
+    "1732 main source-supported continuous inner foliage": {
+      "verts": 58916,
+      "triangles": 117808
+    },
+    "1732 minor source-supported continuous inner foliage": {
+      "verts": 5350,
+      "triangles": 10696
+    }
+  },
+  "estimatedSupport": {
+    "rootXZ": [
+      123.20000000000007,
+      439.5999999999998
+    ],
+    "groundY": -4.16566276550293,
+    "groundObject": "1656 continuous graded mapped terrain",
+    "groundMaterial": "1651 mapped carriageway micro-asphalt",
+    "anchorsInAcceptedVoxels": [
+      [
+        126.70000000000009,
+        4.199999999999999,
+        438.8999999999998
+      ],
+      [
+        121.80000000000007,
+        4.199999999999999,
+        443.09999999999974
+      ],
+      [
+        119.70000000000006,
+        4.199999999999999,
+        438.1999999999998
+      ],
+      [
+        121.80000000000007,
+        4.199999999999999,
+        436.09999999999985
+      ]
+    ],
+    "note": "Estimated support and 1.05m radius soil patch only, not a measured trunk or planting bed. Map excludes road centerline (21.9m) and paved polygon at this main location, current rendered road overlay is unverified. Minor component has no support."
+  },
+  "actualViews": [
+    {
+      "label": "reserve2",
+      "mode": "dense",
+      "cropXYXY": [
+        510,
+        375,
+        790,
+        480
+      ],
+      "seconds": 18.64402151107788,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "reserve2",
+      "mode": "dense-main",
+      "cropXYXY": [
+        510,
+        375,
+        790,
+        480
+      ],
+      "seconds": 19.555190563201904,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "reserve69",
+      "mode": "dense",
+      "cropXYXY": [
+        390,
+        295,
+        575,
+        395
+      ],
+      "seconds": 13.800999641418457,
+      "resolution": [
+        750,
+        550
+      ]
+    },
+    {
+      "label": "reserve69",
+      "mode": "dense-main",
+      "cropXYXY": [
+        390,
+        295,
+        575,
+        395
+      ],
+      "seconds": 21.520235776901245,
+      "resolution": [
+        750,
+        550
+      ]
+    },
+    {
+      "label": "upper-walk",
+      "mode": "dense-main",
+      "cropXYXY": null,
+      "seconds": 55.11594772338867,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ]
+}

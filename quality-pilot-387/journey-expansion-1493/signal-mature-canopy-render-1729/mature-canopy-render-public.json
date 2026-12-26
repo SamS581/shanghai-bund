@@ -1,0 +1,139 @@
+{
+  "limits": "142k individual folded physical leaves only inside independently supported voxels; optional tiny occlusion cores also inside accepted voxels, no added unsupported canopy. The optional main stem and forks are estimated structural backing at mapped terrain support, no measured roots/trunk position. Minor component has no trunk and must be rejected if visually floating. No route changes.",
+  "meshCounts": {
+    "1729 main measured canopy physical leaves": {
+      "verts": 647110,
+      "triangles": 517688
+    },
+    "1729 minor measured canopy physical leaves": {
+      "verts": 62890,
+      "triangles": 50312
+    },
+    "1729 main supported small leaf cores": {
+      "verts": 93248,
+      "triangles": 174840
+    },
+    "1729 minor supported small leaf cores": {
+      "verts": 5920,
+      "triangles": 11100
+    }
+  },
+  "estimatedSupport": null,
+  "actualViews": [
+    {
+      "label": "reserve2",
+      "mode": "none",
+      "cropXYXY": [
+        510,
+        375,
+        790,
+        480
+      ],
+      "seconds": 13.73533010482788,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "reserve2",
+      "mode": "leaf",
+      "cropXYXY": [
+        510,
+        375,
+        790,
+        480
+      ],
+      "seconds": 13.596565246582031,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "reserve2",
+      "mode": "dense",
+      "cropXYXY": [
+        510,
+        375,
+        790,
+        480
+      ],
+      "seconds": 12.126082181930542,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "reserve2",
+      "mode": "dense-main",
+      "cropXYXY": [
+        510,
+        375,
+        790,
+        480
+      ],
+      "seconds": 11.95760202407837,
+      "resolution": [
+        800,
+        650
+      ]
+    },
+    {
+      "label": "reserve69",
+      "mode": "none",
+      "cropXYXY": [
+        430,
+        300,
+        750,
+        445
+      ],
+      "seconds": 16.272746562957764,
+      "resolution": [
+        750,
+        550
+      ]
+    },
+    {
+      "label": "reserve69",
+      "mode": "dense",
+      "cropXYXY": [
+        430,
+        300,
+        750,
+        445
+      ],
+      "seconds": 12.95095705986023,
+      "resolution": [
+        750,
+        550
+      ]
+    },
+    {
+      "label": "reserve69",
+      "mode": "dense-main",
+      "cropXYXY": [
+        430,
+        300,
+        750,
+        445
+      ],
+      "seconds": 18.549100160598755,
+      "resolution": [
+        750,
+        550
+      ]
+    },
+    {
+      "label": "upper-walk",
+      "mode": "dense",
+      "cropXYXY": null,
+      "seconds": 42.98051929473877,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ]
+}

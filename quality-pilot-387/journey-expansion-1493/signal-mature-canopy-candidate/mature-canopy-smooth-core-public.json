@@ -1,0 +1,139 @@
+{
+  "description": "Continuous irregular opacity core generated from CP858 accepted voxel union using 0.14m field/VTK flying edges, Gaussian smooth and correlated noise; no full crown or trunk extension.",
+  "gridSpacingM": 0.13999999999999999,
+  "fieldGridDims": [
+    170,
+    105,
+    205
+  ],
+  "gaussianSigmaM": 0.32,
+  "surfaceClearanceM": 0.22,
+  "fourViewClearanceM": 0.13,
+  "rejectedTrianglesOutsideAccepted": 0,
+  "degenerateTriangles": 2,
+  "components": {
+    "1": {
+      "voxels": 3139,
+      "vertices": 58916,
+      "triangles": 117808,
+      "allVerticesInAccepted": true,
+      "verticesIn4ViewFraction": 1.0,
+      "boundsXYZ": [
+        [
+          106.2144775390625,
+          1.815000057220459,
+          429.6000061035156
+        ],
+        [
+          126.9000015258789,
+          12.800000190734863,
+          446.1000061035156
+        ]
+      ],
+      "coreMeshApproxVolumeM3": 836.4948120117188,
+      "acceptedVoxelVolumeM3": 1076.6769999999997
+    },
+    "2": {
+      "voxels": 207,
+      "vertices": 5350,
+      "triangles": 10696,
+      "allVerticesInAccepted": true,
+      "verticesIn4ViewFraction": 1.0,
+      "boundsXYZ": [
+        [
+          116.0,
+          3.3431499004364014,
+          449.8999938964844
+        ],
+        [
+          121.30000305175781,
+          7.199999809265137,
+          455.1578369140625
+        ]
+      ],
+      "coreMeshApproxVolumeM3": 47.41845703125,
+      "acceptedVoxelVolumeM3": 71.00099999999998
+    }
+  },
+  "fieldPositiveSamples": 327776,
+  "estimatedFieldVolumeM3": 899.4173439999997,
+  "originalAcceptedVoxelVolumeM3": 1147.6779999999997,
+  "materialTable": "same material indices 0..6 from mature-canopy-detail-public.json; retain independent outer leaf geometry",
+  "limitations": "This is inferred continuous foliage opacity only inside observed occupancy, not a measured botanical surface. It does not bridge disconnected groups or close gaps beyond support. No roots/stems. Surface vertex, centroid, edge-quarter and interior samples verified; shape margin ensures no unsupported expansion.",
+  "independentProjectedSilhouette": {
+    "69": {
+      "pixels": 1494,
+      "overlap": 1358,
+      "precision": 0.9089692101740294,
+      "recall": 0.5384615384615384,
+      "IoU": 0.510910458991723
+    },
+    "reserve2": {
+      "pixels": 3156,
+      "overlap": 2965,
+      "precision": 0.9394803548795945,
+      "recall": 0.44526205135906294,
+      "IoU": 0.43284671532846714
+    }
+  },
+  "lowerExtensionTest": {
+    "candidateVoxelCount": 432,
+    "boundsXYZ": [
+      [
+        106.4,
+        1.4,
+        429.79999999999995
+      ],
+      [
+        126.7,
+        10.5,
+        451.49999999999994
+      ]
+    ],
+    "votes": {
+      "3": 40,
+      "4": 40,
+      "5": 352
+    },
+    "depthDistanceMedianM": 2.8822531192739307,
+    "validation": {
+      "69": {
+        "baseline": {
+          "pixels": 1728,
+          "overlap": 1473,
+          "precision": 0.8524305555555556,
+          "recall": 0.58406026962728,
+          "IoU": 0.5304285199855959
+        },
+        "withExtra": {
+          "pixels": 1768,
+          "overlap": 1509,
+          "precision": 0.8535067873303167,
+          "recall": 0.598334655035686,
+          "IoU": 0.5426105717367853
+        },
+        "newPixels": 40,
+        "newPrecision": 0.9
+      },
+      "reserve2": {
+        "baseline": {
+          "pixels": 3694,
+          "overlap": 3249,
+          "precision": 0.8795343800757985,
+          "recall": 0.4879110977624268,
+          "IoU": 0.45734797297297297
+        },
+        "withExtra": {
+          "pixels": 3812,
+          "overlap": 3363,
+          "precision": 0.8822140608604407,
+          "recall": 0.5050307854032137,
+          "IoU": 0.47312886888013506
+        },
+        "newPixels": 118,
+        "newPrecision": 0.9661016949152542
+      }
+    },
+    "limits": "Only two directly downward steps (\u22641.4m), within 3.3m patch support and \u22653 training masks. No terrain connection or trunk. If coverage gain weak or false positive large, reject."
+  }
+}
