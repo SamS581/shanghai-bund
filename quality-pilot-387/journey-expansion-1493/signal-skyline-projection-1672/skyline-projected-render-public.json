@@ -1,0 +1,80 @@
+{
+  "projectedMappedObjects": 1112,
+  "duplicatedPhysicalMaterials": 6,
+  "modelDepthToleranceM": "2.4+0.0028*axialDistanceM",
+  "fitCamera": 65,
+  "sourceWeightMax": 0.96,
+  "limits": "Fixed calibrated source radiance projects only onto explicitly mapped physical surfaces with model-depth gate and conservative photo alpha, not reconstructed source geometry. Occlusions and map silhouette errors remain, unsupported surfaces retain prior material. Source62/70 are candidate-reserve, not independent whole-photo prior sphere holdouts.",
+  "views": [
+    {
+      "view": "source65",
+      "seconds": 45.84299969673157
+    },
+    {
+      "view": "source62",
+      "seconds": 22.405133962631226
+    },
+    {
+      "view": "source70",
+      "seconds": 24.80543828010559
+    },
+    {
+      "view": "walk-eye",
+      "seconds": 28.925854444503784
+    },
+    {
+      "view": "walk-translated",
+      "seconds": 52.613386154174805
+    }
+  ],
+  "diagnosticFixedMaskMetrics": [
+    {
+      "sourceCamera": 65,
+      "region": "source65-fixed-skyline-mask",
+      "pixels": 79275,
+      "baselineMeanAbsoluteRGB": 0.1979458779832757,
+      "candidateMeanAbsoluteRGB": 0.048178579157932486,
+      "relativeReduction": 0.7566073128231392
+    },
+    {
+      "sourceCamera": 65,
+      "region": "entire-upper-skyline-frame",
+      "pixels": 310500,
+      "baselineMeanAbsoluteRGB": 0.07583330281119426,
+      "candidateMeanAbsoluteRGB": 0.03674812920337217,
+      "relativeReduction": 0.5154090901873849
+    },
+    {
+      "sourceCamera": 62,
+      "region": "source65-fixed-skyline-mask",
+      "pixels": 79275,
+      "baselineMeanAbsoluteRGB": 0.1919439198784738,
+      "candidateMeanAbsoluteRGB": 0.12497493831969875,
+      "relativeReduction": 0.348898686664185
+    },
+    {
+      "sourceCamera": 62,
+      "region": "entire-upper-skyline-frame",
+      "pixels": 310500,
+      "baselineMeanAbsoluteRGB": 0.07283137675896983,
+      "candidateMeanAbsoluteRGB": 0.05428725753317968,
+      "relativeReduction": 0.2546171725842912
+    },
+    {
+      "sourceCamera": 70,
+      "region": "source65-fixed-skyline-mask",
+      "pixels": 79275,
+      "baselineMeanAbsoluteRGB": 0.1974125809264103,
+      "candidateMeanAbsoluteRGB": 0.1268673827146753,
+      "relativeReduction": 0.3573490497955256
+    },
+    {
+      "sourceCamera": 70,
+      "region": "entire-upper-skyline-frame",
+      "pixels": 310500,
+      "baselineMeanAbsoluteRGB": 0.08054663677602013,
+      "candidateMeanAbsoluteRGB": 0.05973618346963047,
+      "relativeReduction": 0.25836526687338013
+    }
+  ]
+}
