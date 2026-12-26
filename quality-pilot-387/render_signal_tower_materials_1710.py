@@ -37,7 +37,7 @@ def matmap(i,name,repeat,bumpdist):
 for i,k,r,bt in [(0,'pale-masonry',(.68,.22),.00085),(1,'red-ceramic-brick',(.68,.22),.0012),(2,'pale-moulded-stone',(.68,.24),.0006),(10,'red-ceramic-brick',(.68,.22),.0012)]:matmap(i,k,r,bt)
 # Shaft uses measured pale color only, not invented weathered relief.
 b=next(n for n in newm[7].node_tree.nodes if n.type=='BSDF_PRINCIPLED');b.inputs['Base Color'].default_value=(.746,.730,.666,1)
-s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=False;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_denoising=True;s.cycles.samples=14;s.cycles.adaptive_threshold=.12;s.render.use_persistent_data=False
+s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=False;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_denoising=False;s.cycles.samples=14;s.cycles.adaptive_threshold=.12;s.render.use_persistent_data=False
 cam.data.sensor_width=36;cam.data.sensor_fit='HORIZONTAL';cam.data.clip_end=5000;s.render.resolution_percentage=100;s.render.use_border=False;s.render.use_crop_to_border=False
 def w(v):return Vector((float(v[0]),-float(v[2]),float(v[1])))
 def look(C,T,W,H,lens):
