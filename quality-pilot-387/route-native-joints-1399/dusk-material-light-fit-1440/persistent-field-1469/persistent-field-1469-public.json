@@ -1,0 +1,89 @@
+{
+  "metricCellPitchM": 0.4,
+  "cellsWith3FitCameras": 3969,
+  "stableFitAndIndependentReserveCells": 2118,
+  "qualifiedTileMaterialGroups": 8,
+  "byMaterial": {
+    "0": {
+      "qualifiedTiles": 3,
+      "medianFitNearFarContrast": 0.1318691186606884,
+      "medianIndependentReserveNearFarContrast": 0.24725854024291039,
+      "tileFractionNearBrighterFit": 1.0,
+      "tileFractionNearBrighterReserve": 1.0
+    },
+    "1": {
+      "qualifiedTiles": 5,
+      "medianFitNearFarContrast": 0.5449843592941761,
+      "medianIndependentReserveNearFarContrast": 0.8162927702069283,
+      "tileFractionNearBrighterFit": 1.0,
+      "tileFractionNearBrighterReserve": 1.0
+    }
+  },
+  "rows": [
+    {
+      "tile": "tile-04",
+      "class": 1,
+      "nearQualifiedCells": 9,
+      "farQualifiedCells": 28,
+      "persistentFitNearFarContrast": 1.1630443334579468,
+      "independentReserveNearFarContrast": 1.2010784298181534
+    },
+    {
+      "tile": "tile-06",
+      "class": 0,
+      "nearQualifiedCells": 17,
+      "farQualifiedCells": 59,
+      "persistentFitNearFarContrast": 0.33635180816054344,
+      "independentReserveNearFarContrast": 0.30820247530937195
+    },
+    {
+      "tile": "tile-06",
+      "class": 1,
+      "nearQualifiedCells": 18,
+      "farQualifiedCells": 41,
+      "persistentFitNearFarContrast": 0.7533474564552307,
+      "independentReserveNearFarContrast": 0.9352991878986359
+    },
+    {
+      "tile": "tile-07",
+      "class": 1,
+      "nearQualifiedCells": 15,
+      "farQualifiedCells": 56,
+      "persistentFitNearFarContrast": 0.5449843592941761,
+      "independentReserveNearFarContrast": 0.8162927702069283
+    },
+    {
+      "tile": "tile-09",
+      "class": 0,
+      "nearQualifiedCells": 32,
+      "farQualifiedCells": 23,
+      "persistentFitNearFarContrast": 0.1318691186606884,
+      "independentReserveNearFarContrast": 0.24725854024291039
+    },
+    {
+      "tile": "tile-09",
+      "class": 1,
+      "nearQualifiedCells": 33,
+      "farQualifiedCells": 20,
+      "persistentFitNearFarContrast": 0.15525437984615564,
+      "independentReserveNearFarContrast": 0.22964046709239483
+    },
+    {
+      "tile": "tile-10",
+      "class": 0,
+      "nearQualifiedCells": 24,
+      "farQualifiedCells": 119,
+      "persistentFitNearFarContrast": 0.03641875833272934,
+      "independentReserveNearFarContrast": 0.06406177394092083
+    },
+    {
+      "tile": "tile-10",
+      "class": 1,
+      "nearQualifiedCells": 37,
+      "farQualifiedCells": 46,
+      "persistentFitNearFarContrast": 0.13332222774624825,
+      "independentReserveNearFarContrast": 0.06226022355258465
+    }
+  ],
+  "limits": "Camera-centered relative radiance at repeated world cells, source fit MAD stability, separate source geometry camera reserve. Not exact lighting decomposition, static reflectance or measured lamp watts; moving shadows may still contribute. No whole-photo appearance holdout fit."
+}

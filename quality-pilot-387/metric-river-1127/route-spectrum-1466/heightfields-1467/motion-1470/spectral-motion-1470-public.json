@@ -1,0 +1,79 @@
+{
+  "loopPeriodS": 16.0,
+  "previewPhasesS": [
+    0.0,
+    0.35,
+    0.7
+  ],
+  "fields": [
+    {
+      "fieldIndex": 0,
+      "periodM": 32.0,
+      "sharedHeightSpanM": 0.14275629073381424,
+      "originalStaticHeightSpanM": 0.14116187393665314,
+      "numericLoopClosureRMSErrorM": 8.329771361559324e-08,
+      "phase0DifferenceRMSErrorM": 2.7458138873726057e-08,
+      "phaseRows": [
+        {
+          "timeS": 0.0,
+          "file": "water-height-0-t0-1470.png",
+          "sha256": "e68e6b5efa4214460234e0d941b912ea9f26e7bd5c0137c2c5a9490cda55a3ba",
+          "heightStdM": 0.016499249264597893,
+          "slopeRMS": 0.11999999731779099,
+          "correlationWithT0": 1.0
+        },
+        {
+          "timeS": 0.35,
+          "file": "water-height-0-t1-1470.png",
+          "sha256": "46e1f4be239c3eddb256cddcaa5f94eb5786f5d1af5fcf13acb87d88f1eb1d69",
+          "heightStdM": 0.016499249264597893,
+          "slopeRMS": 0.11999999731779099,
+          "correlationWithT0": -0.6536769145909708
+        },
+        {
+          "timeS": 0.7,
+          "file": "water-height-0-t2-1470.png",
+          "sha256": "e0293220735484179d6648397037cbd7fb372079d15dd27fbed20f88f17ddb12",
+          "heightStdM": 0.016499249264597893,
+          "slopeRMS": 0.11999999731779099,
+          "correlationWithT0": 0.07648237042873793
+        }
+      ]
+    },
+    {
+      "fieldIndex": 1,
+      "periodM": 43.7,
+      "sharedHeightSpanM": 0.1668422371149063,
+      "originalStaticHeightSpanM": 0.15276041626930237,
+      "numericLoopClosureRMSErrorM": 8.31213213814408e-08,
+      "phase0DifferenceRMSErrorM": 1.0192466248781784e-07,
+      "phaseRows": [
+        {
+          "timeS": 0.0,
+          "file": "water-height-1-t0-1470.png",
+          "sha256": "211fb425c7c6bd212203d8e515da0db24fc3913d3ba58d55ca9a755fac5f5774",
+          "heightStdM": 0.01653771474957466,
+          "slopeRMS": 0.11999998986721039,
+          "correlationWithT0": 1.0
+        },
+        {
+          "timeS": 0.35,
+          "file": "water-height-1-t1-1470.png",
+          "sha256": "f6a9cf7c76fcf2a83b532491725844bb41f447f7f25bd8518715d189355e2b85",
+          "heightStdM": 0.01653771474957466,
+          "slopeRMS": 0.11999998986721039,
+          "correlationWithT0": -0.6613342585748637
+        },
+        {
+          "timeS": 0.7,
+          "file": "water-height-1-t2-1470.png",
+          "sha256": "5970ff2bfbf4117e2f5488bdeffe6950acb7ffffdd39b3d6933548f84ab8781e",
+          "heightStdM": 0.01653771474957466,
+          "slopeRMS": 0.11999998986721039,
+          "correlationWithT0": 0.0916643574037317
+        }
+      ]
+    }
+  ],
+  "limits": "Inferred deep-water gravity/capillary dispersion on computed random-phase heightfields, quantized loop. Exact continuous mathematical phase model, three preview texture frames only. No observed velocity, wave trajectory or actual video comparison; real-time animation future."
+}
