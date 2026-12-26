@@ -1,0 +1,63 @@
+{
+  "nativeSourceCameraCount": 113,
+  "qualifyingCameraGroups": 139,
+  "horizontalNearRangeM": [
+    2,
+    4
+  ],
+  "horizontalFarRangeM": [
+    6,
+    9
+  ],
+  "roleStats": {
+    "fit": {
+      "0": {
+        "cameraGroups": 47,
+        "nearSamples": 3772,
+        "farSamples": 11354,
+        "medianNearFarContrastLogLuma": 0.15134046971797943,
+        "fractionNearBrighter": 0.9148936170212766,
+        "p10p90": [
+          0.021294578537344934,
+          0.4345632433891296
+        ]
+      },
+      "1": {
+        "cameraGroups": 57,
+        "nearSamples": 6345,
+        "farSamples": 11315,
+        "medianNearFarContrastLogLuma": 0.47842031717300415,
+        "fractionNearBrighter": 0.8596491228070176,
+        "p10p90": [
+          -0.061063762754201875,
+          1.0115139484405518
+        ]
+      }
+    },
+    "reserve": {
+      "0": {
+        "cameraGroups": 17,
+        "nearSamples": 1441,
+        "farSamples": 3977,
+        "medianNearFarContrastLogLuma": 0.1556462198495865,
+        "fractionNearBrighter": 0.9411764705882353,
+        "p10p90": [
+          0.018043028935790063,
+          0.40912544131278994
+        ]
+      },
+      "1": {
+        "cameraGroups": 18,
+        "nearSamples": 2160,
+        "farSamples": 3009,
+        "medianNearFarContrastLogLuma": 0.4737056493759155,
+        "fractionNearBrighter": 0.8888888888888888,
+        "p10p90": [
+          0.013491752184927475,
+          0.9711777448654176
+        ]
+      }
+    }
+  },
+  "limits": "Actual source within-camera same-material brightness difference, nearest measured lamp horizontal distance. Shadows and other lights may contribute; approximate effective radial target, not actual lamp watts or causal illumination. Whole-photo appearance reserves excluded."
+}
