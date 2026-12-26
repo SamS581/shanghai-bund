@@ -1,0 +1,275 @@
+{
+  "sources": {
+    "ferry_west_entry": {
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%87%91%E9%99%B5%E4%B8%9C%E8%B7%AF%E6%B8%A1%E5%8F%A3.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creatorCredit": "\u9489\u9489",
+      "date": "26 June 2022\u00a0(according to Exif data)",
+      "sha256": "ac96c86605cc5976ca652a2ff60e11c958c88c0c35fdfbc582b655ce1749821e",
+      "role": "2022 shore entry; pre-2026 pontoon replacement"
+    },
+    "ferry_east_entry": {
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%99%86%E5%AE%B6%E5%98%B4%E4%B8%9C%E6%98%8C%E8%B7%AF%E6%B8%A1%E5%8F%A3.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creatorCredit": "\u9489\u9489",
+      "date": "26 June 2022\u00a0(according to Exif data)",
+      "sha256": "0e87139e411aec25825d2a8c8c673fa511298397127d100e7c52bea5ccbe871b",
+      "role": "2022 shore entry; pre-2026 pontoon replacement"
+    }
+  },
+  "currentSources": [
+    "https://wsb.sh.gov.cn/ywdt/gzjx/20261030/4474e7f71aea4539b2ad77d866c7bde8.html",
+    "https://xw.shnu.edu.cn/1b/02/c23061a858882/page.htm",
+    "https://m.thepaper.cn/newsDetail_forward_33333157"
+  ],
+  "currentFacts": [
+    "TICKETS+ international service terminals implemented at both Dongjin piers October 1, 2026; supports foreign card payments and multilingual interface. Current exact housing and placement not established.",
+    "2026 official Huangpu reporting confirms card/code/coin turnstiles. Current precise bank count, width and physical layout unverified."
+  ],
+  "originWGS84": {
+    "lat": 31.239699856274573,
+    "lon": 121.48613468143118,
+    "metersPerDegLon": 95183.2,
+    "metersPerDegLat": 111324.7
+  },
+  "syntheticFloorY": 2.0,
+  "west": {
+    "obj": "jinling-terminal.obj",
+    "vertices": 43640,
+    "faces": 32730,
+    "signs": [
+      {
+        "text": "\u9ec4\u6d66\u6c5f\u6e38\u89c8",
+        "centerLocal": [
+          -6.8,
+          3.16,
+          0.6399999999999999
+        ],
+        "candidateHeightM": 0.27
+      },
+      {
+        "text": "RIVER CRUISE",
+        "centerLocal": [
+          -6.8,
+          2.93,
+          0.6399999999999999
+        ],
+        "candidateHeightM": 0.15
+      },
+      {
+        "text": "\u91d1\u9675\u4e1c\u8def\u6e21\u53e3",
+        "centerLocal": [
+          0.0,
+          3.1762,
+          0.595
+        ],
+        "candidateHeightM": 0.43
+      },
+      {
+        "text": "JINLING RD. (E) PIER",
+        "centerLocal": [
+          0.0,
+          2.9977,
+          0.595
+        ],
+        "candidateHeightM": 0.2
+      },
+      {
+        "text": "\u8f6e\u6e21\u670d\u52a1",
+        "centerLocal": [
+          5.85,
+          3.08,
+          0.688
+        ],
+        "candidateHeightM": 0.28
+      },
+      {
+        "text": "TICKETS+",
+        "centerLocal": [
+          3.7,
+          1.68,
+          1.35
+        ],
+        "candidateHeightM": 0.09898026315789472
+      }
+    ],
+    "originXZ": [
+      234.72353864016273,
+      582.0117963497852
+    ],
+    "rightDirectionXZ": [
+      0.6684802532260133,
+      0.7437298911882492
+    ],
+    "depthDirectionXZ": [
+      0.7437298911882492,
+      -0.6684802532260133
+    ],
+    "test": {
+      "pathSampleCount": 1050,
+      "minimumSampleToColliderM": 0.06374147294970955,
+      "testedLateralOffsetsM": [
+        -0.675,
+        0,
+        0.675
+      ],
+      "heightBandM": [
+        0.05,
+        1.95
+      ]
+    },
+    "mappedRouteNodes": [
+      "8440881680",
+      "10050169347",
+      "10289543491"
+    ],
+    "buildingFootprint": "unmapped under-promenade facade approximation",
+    "candidateExtentM": [
+      -10.8,
+      10.2,
+      0.7,
+      13.680144190051305
+    ],
+    "hingeLocalXZ": [
+      -0.11243160884238688,
+      14.230144190051305
+    ]
+  },
+  "east": {
+    "obj": "dongchang-terminal.obj",
+    "vertices": 61760,
+    "faces": 46330,
+    "signs": [
+      {
+        "text": "\u4e1c\u660c\u8def\u6e21\u53e3 \u00b7 \u590d\u5174\u4e1c\u8def\u65b9\u5411",
+        "centerLocal": [
+          -26.15,
+          3.2872,
+          -0.10500000000000001
+        ],
+        "candidateHeightM": 0.43
+      },
+      {
+        "text": "DONG CHANG ROAD PIER",
+        "centerLocal": [
+          -26.15,
+          3.0912,
+          -0.10500000000000001
+        ],
+        "candidateHeightM": 0.2
+      },
+      {
+        "text": "\u4e1c\u660c\u8def\u6e21\u53e3 \u00b7 \u91d1\u9675\u4e1c\u8def\u65b9\u5411",
+        "centerLocal": [
+          1.15,
+          3.2872,
+          -0.10500000000000001
+        ],
+        "candidateHeightM": 0.43
+      },
+      {
+        "text": "DONG CHANG ROAD PIER",
+        "centerLocal": [
+          1.15,
+          3.0912,
+          -0.10500000000000001
+        ],
+        "candidateHeightM": 0.2
+      },
+      {
+        "text": "TICKETS+",
+        "centerLocal": [
+          7.4,
+          1.68,
+          1.15
+        ],
+        "candidateHeightM": 0.09898026315789472
+      }
+    ],
+    "originXZ": [
+      1222.2302019995832,
+      836.7783723000476
+    ],
+    "rightDirectionXZ": [
+      -0.7198589914048765,
+      -0.6941203299814478
+    ],
+    "depthDirectionXZ": [
+      -0.6941203299814478,
+      0.7198589914048765
+    ],
+    "test": {
+      "pathSampleCount": 675,
+      "minimumSampleToColliderM": 0.05052195027897025,
+      "testedLateralOffsetsM": [
+        -0.675,
+        0,
+        0.675
+      ],
+      "heightBandM": [
+        0.05,
+        1.95
+      ],
+      "mappedFootprintAreaM2": 527.7503486046335,
+      "extentRectAreaM2": 527.9462566915789
+    },
+    "mappedRouteNodes": [
+      "8836021737",
+      "8496648808",
+      "8836021740",
+      "8836021741"
+    ],
+    "buildingFootprint": "https://www.openstreetmap.org/way/10639412",
+    "footprintXZ": [
+      [
+        1213.5019025597073,
+        828.3622249797809
+      ],
+      [
+        1222.2302019995832,
+        836.7783723000476
+      ],
+      [
+        1239.001481839442,
+        852.9538512100246
+      ],
+      [
+        1245.0551333598485,
+        858.787265489772
+      ],
+      [
+        1236.6980483995765,
+        867.459459619867
+      ],
+      [
+        1232.24347463892,
+        863.1623261998793
+      ],
+      [
+        1211.6743851199928,
+        843.3242646598156
+      ],
+      [
+        1205.1448175994353,
+        837.0344191098758
+      ]
+    ],
+    "candidateExtentM": [
+      -31.711175771922427,
+      12.124963786584823,
+      0,
+      12.04363025596584
+    ],
+    "hingeLocalXZ": [
+      3.4533591915813533,
+      21.485550345751978
+    ]
+  },
+  "limits": [
+    "2022 photographs only constrain entrance appearance; all 2026 replacement-pontoon geometry separate. West unmapped under-promenade facade approximation; east exact mapped plan, not surveyed elevation.",
+    "No copyrighted logo/textures or photographs embedded. Authored bilingual place/route labels; archived pandemic notices and tenant branding omitted. Glyph geometry uses Noto Sans CJK, SIL Open Font License.",
+    "No photorealistic renders, structural/operating certification, modern interior dimensions or verified night gate operation. Clearance checks sample proxy colliders, not physics engine."
+  ]
+}

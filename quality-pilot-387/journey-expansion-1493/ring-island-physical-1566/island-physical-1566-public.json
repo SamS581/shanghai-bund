@@ -1,0 +1,112 @@
+{
+  "mapIslandCenterXZ": [
+    951.0091386066225,
+    -63.31787808531044
+  ],
+  "mapIslandRadiusM": 24.957930808926132,
+  "measuredCenterVoxels": 402,
+  "centerRadiusProfileM": [
+    0.0,
+    0.5,
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5,
+    6.8,
+    7.5
+  ],
+  "centerHeightProfileM": [
+    9.354225822176252,
+    8.854225822176252,
+    8.131799584011878,
+    6.839687528723762,
+    6.275353844165802,
+    4.94168587231636,
+    4.162144617655921,
+    1.0,
+    0.05
+  ],
+  "goldAngleCandidates": 5,
+  "candidateArcFits": [
+    {
+      "angleDeg": 57.49999999999999,
+      "points": 23,
+      "medianResidualM": 0.38953784201839126,
+      "radialCenterM": 13.484318160004312,
+      "arcHalfSpanM": 3.608370999254758,
+      "peakHeightM": 2.509281556731401,
+      "candidateGeometry": true
+    },
+    {
+      "angleDeg": 112.5,
+      "points": 106,
+      "medianResidualM": 0.7429811884166837,
+      "radialCenterM": 13.852360261545074,
+      "arcHalfSpanM": 5.971548913438371,
+      "peakHeightM": 2.969183995864243,
+      "candidateGeometry": true
+    },
+    {
+      "angleDeg": 177.5,
+      "points": 212,
+      "medianResidualM": 0.6173027436598119,
+      "radialCenterM": 13.808009221852481,
+      "arcHalfSpanM": 4.651500809979074,
+      "peakHeightM": 2.394849954754555,
+      "candidateGeometry": true
+    },
+    {
+      "angleDeg": 252.50000000000003,
+      "points": 370,
+      "medianResidualM": 0.5373469013959324,
+      "radialCenterM": 13.317951915553063,
+      "arcHalfSpanM": 5.794848413882461,
+      "peakHeightM": 2.3507439757198005,
+      "candidateGeometry": true
+    },
+    {
+      "angleDeg": 322.5,
+      "points": 109,
+      "medianResidualM": 0.5856540979833198,
+      "radialCenterM": 13.05361350664004,
+      "arcHalfSpanM": 5.921135425419863,
+      "peakHeightM": 2.401320136165437,
+      "candidateGeometry": true
+    }
+  ],
+  "selectedArcCount": 5,
+  "greenTopSupportVoxels": 45,
+  "redLowVegetationSupportVoxels": 1912,
+  "redRibbonPetals": [
+    {
+      "angleDeg": 67.5,
+      "redPointSupport": 99,
+      "rCenterM": 12.948793019486507,
+      "halfWidthM": 2.2332819788501994,
+      "halfLengthM": 3.376107464505877,
+      "peakApproxM": 2.848611068725586
+    },
+    {
+      "angleDeg": 232.5,
+      "redPointSupport": 420,
+      "rCenterM": 13.966354505169967,
+      "halfWidthM": 3.0929395967729607,
+      "halfLengthM": 4.2,
+      "peakApproxM": 2.7342868127141684
+    },
+    {
+      "angleDeg": 292.50000000000006,
+      "redPointSupport": 402,
+      "rCenterM": 13.74040148403899,
+      "halfWidthM": 2.948769544544215,
+      "halfLengthM": 4.2,
+      "peakApproxM": 2.8474033120099236
+    }
+  ],
+  "redRibbonCount": 3,
+  "vertices": 68718,
+  "triangles": 102174,
+  "zeroAreaTrianglesRemoved": 17060,
+  "limits": "Independently authored physical approximation anchored to measured candidate geometry, not precise horticulture or sculpture survey. Curve residual is training-point agreement not actual heldout image. No source pixels embedded. Daytime colors inferred from archival visual evidence; 2026 night emissive qualities approximate."
+}

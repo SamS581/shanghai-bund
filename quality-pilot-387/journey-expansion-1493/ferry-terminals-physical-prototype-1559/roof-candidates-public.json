@@ -1,0 +1,113 @@
+{
+  "trainingOnly": true,
+  "captureDate": "November 2026",
+  "sourceCalibration": "west-full-feature-refine-1559",
+  "resolution": [
+    800,
+    540
+  ],
+  "focalPixels": 400.0,
+  "tracks": {
+    "white_far_eave_appearance_candidate": {
+      "worldXYZ": [
+        257.12309293813666,
+        -5.758709908945341,
+        557.4452644018706
+      ],
+      "observationCount": 6,
+      "pixelErrors": [
+        4.458830778853453,
+        2.218749093573581,
+        3.459657197682231,
+        4.56526449257077,
+        5.46383260158365,
+        10.0708961406271
+      ],
+      "medianPixelError": 4.512047635712111,
+      "leaveOneViewOutPixelErrors": [
+        5.732460224526057,
+        2.8281598835477033,
+        4.325010368562163,
+        5.704575639984878,
+        7.873245638343905,
+        12.17118916049511
+      ],
+      "leaveOneViewOutMedianPixelError": 5.718517932255468
+    },
+    "white_near_left_short_baseline_candidate": {
+      "worldXYZ": [
+        243.01767345626251,
+        -3.749737008942651,
+        564.4568339192448
+      ],
+      "observationCount": 3,
+      "pixelErrors": [
+        4.3277467815809825,
+        4.8777362407497735,
+        1.4895913604124598
+      ],
+      "medianPixelError": 4.3277467815809825,
+      "leaveOneViewOutPixelErrors": [
+        7.011877004551245,
+        7.402366673677024,
+        4.352966783808002
+      ],
+      "leaveOneViewOutMedianPixelError": 7.011877004551245
+    },
+    "white_other_corner_rejected": {
+      "worldXYZ": [
+        247.24776104848695,
+        -4.362726402030052,
+        567.2152988268241
+      ],
+      "observationCount": 6,
+      "pixelErrors": [
+        21.252762838593238,
+        22.854127811360858,
+        5.403782854053862,
+        15.71749986860977,
+        4.937177497657436,
+        20.605468952173435
+      ],
+      "medianPixelError": 18.1614844103916,
+      "leaveOneViewOutPixelErrors": [
+        42.804924826111744,
+        33.13681459702439,
+        6.51981632395475,
+        21.08746960681274,
+        7.201282662781558,
+        32.00931616648334
+      ],
+      "leaveOneViewOutMedianPixelError": 26.54839288664804
+    },
+    "blue_left_eave_uncertain_rejected": {
+      "worldXYZ": [
+        268.8959268691009,
+        -7.09156571461201,
+        568.9556239145659
+      ],
+      "observationCount": 7,
+      "pixelErrors": [
+        12.748106813824977,
+        11.705405204866857,
+        13.098228936329166,
+        9.27122780054391,
+        6.062613510115608,
+        6.152856968535529,
+        9.34935962754741
+      ],
+      "medianPixelError": 9.34935962754741,
+      "leaveOneViewOutPixelErrors": [
+        17.549251314750578,
+        15.053502627320094,
+        17.20228845990758,
+        10.84995389315085,
+        7.2250332304320395,
+        7.235208017849153,
+        13.215717458679075
+      ],
+      "leaveOneViewOutMedianPixelError": 13.215717458679075
+    }
+  },
+  "interpretation": "Manual visual appearance correspondences only. The white canopy appears associated with adjacent cruise vessel; ownership/function unverified. The blue shelter correspondence is rejected. All positions are unselected candidate roof points, not measured ferry entry, hinge or deck. Existing approximate hinge projects to promenade rail, not entry. Source-derived images and raw observations remain private."
+}
