@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "regions": {
+        "targetWithContext": {
+          "pixels": 26000,
+          "baseMAE": 0.11445248872041702,
+          "candidateMAE": 0.1202283501625061,
+          "relativeImprovementPct": -5.046514502797983
+        },
+        "upperCore": {
+          "pixels": 15500,
+          "baseMAE": 0.10646215826272964,
+          "candidateMAE": 0.06557554006576538,
+          "relativeImprovementPct": 38.40483685861729
+        },
+        "wholeFrame": {
+          "pixels": 480000,
+          "baseMAE": 0.06222950667142868,
+          "candidateMAE": 0.06296268105506897,
+          "relativeImprovementPct": -1.178178042630873
+        }
+      }
+    },
+    {
+      "case": "holdout--83",
+      "regions": {
+        "targetWithContext": {
+          "pixels": 27300,
+          "baseMAE": 0.12760119140148163,
+          "candidateMAE": 0.11490067094564438,
+          "relativeImprovementPct": 9.95329300325779
+        },
+        "upperCore": {
+          "pixels": 16275,
+          "baseMAE": 0.11454594135284424,
+          "candidateMAE": 0.05303679779171944,
+          "relativeImprovementPct": 53.6982304520539
+        },
+        "wholeFrame": {
+          "pixels": 480000,
+          "baseMAE": 0.060205478221178055,
+          "candidateMAE": 0.059885747730731964,
+          "relativeImprovementPct": 0.531065444362866
+        }
+      }
+    },
+    {
+      "case": "holdout-121",
+      "regions": {
+        "targetWithContext": {
+          "pixels": 26000,
+          "baseMAE": 0.14657527208328247,
+          "candidateMAE": 0.12619175016880035,
+          "relativeImprovementPct": 13.906521628628067
+        },
+        "upperCore": {
+          "pixels": 15500,
+          "baseMAE": 0.12789280712604523,
+          "candidateMAE": 0.07964293658733368,
+          "relativeImprovementPct": 37.72680545760381
+        },
+        "wholeFrame": {
+          "pixels": 480000,
+          "baseMAE": 0.07672678679227829,
+          "candidateMAE": 0.07591928541660309,
+          "relativeImprovementPct": 1.0524373682705424
+        }
+      }
+    }
+  ],
+  "limits": "Fixed whole-photo reserve rectangle and upper core, actual same cameras, construction-stage candidate. Existing incomplete reference appearance and nearby low mass remain; no lifelike claim."
+}

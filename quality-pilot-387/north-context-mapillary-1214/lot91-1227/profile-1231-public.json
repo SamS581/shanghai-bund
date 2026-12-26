@@ -1,0 +1,66 @@
+{
+  "source": "OSM construction way 442978942 (ODbL 1.0); Hongkou District official Lot 91 project https://www.shhk.gov.cn/English/006002/006002001/20251229/196cb8dd-6cb2-49ec-a1e2-f11de299d414.html; 2026 Mapillary street photos and calibrated promenade source photos CC BY-SA 4.0.",
+  "centerXZ": [
+    1167.3452229263976,
+    -1708.7573633771844
+  ],
+  "constructionSiteClearanceM": 2.9347258994253522,
+  "siteContained": true,
+  "upperJacketY": 253.41403280824804,
+  "wideBandTopY": 152.23210736704291,
+  "wideBandBottomY": 108.45161157546927,
+  "profileRadiiM": [
+    30.481025316022567,
+    38.091562821413575,
+    40.04321093150598
+  ],
+  "estimatedCoreTopY": 292.85378950543065,
+  "fitMedianPx": 2.774010567742664,
+  "checkMedianPx": null,
+  "checkMaxPx": null,
+  "views": [
+    {
+      "case": "train--189",
+      "role": "fit",
+      "medianAbsPx": 0.4676024955045932,
+      "maxAbsPx": 4.0289321118912085
+    },
+    {
+      "case": "train--145",
+      "role": "fit",
+      "medianAbsPx": 3.289981231126262,
+      "maxAbsPx": 5.770963040697438
+    },
+    {
+      "case": "train--91",
+      "role": "fit",
+      "medianAbsPx": 1.4830565805561378,
+      "maxAbsPx": 3.179500171120594
+    },
+    {
+      "case": "train--21",
+      "role": "fit",
+      "medianAbsPx": 0.9441196346333527,
+      "maxAbsPx": 4.706206767203184
+    },
+    {
+      "case": "train-59",
+      "role": "fit",
+      "medianAbsPx": 2.9116820805775205,
+      "maxAbsPx": 7.810921444127132
+    },
+    {
+      "case": "train-150",
+      "role": "fit",
+      "medianAbsPx": 11.152527822486945,
+      "maxAbsPx": 17.737295097502965
+    },
+    {
+      "case": "train-250",
+      "role": "fit",
+      "medianAbsPx": 19.023338697501856,
+      "maxAbsPx": 21.57895188414483
+    }
+  ],
+  "limits": "Approximate circular/rounded envelope of observed construction stage; manual scanline estimates, no final 480 m tower, cranes omitted. All seven training views used; fit constrained to actual mapped construction landuse with radius clearance after 1228 exposed baseline-related offset; whole-photo reserves are frozen and untouched for validation."
+}

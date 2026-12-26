@@ -1,0 +1,44 @@
+{
+  "profile": "site-contained 1231 fixed construction stage",
+  "textureSize": [
+    1024,
+    1024
+  ],
+  "rows": [
+    {
+      "mode": "dusk",
+      "sourceCount": 7,
+      "twoViewSupportedTexels": 246889,
+      "fullAtlasCoverage": 0.23545169830322266,
+      "visibleUpperCoverage": 0.3820959414619651
+    },
+    {
+      "mode": "day",
+      "sourceCount": 3,
+      "twoViewSupportedTexels": 144429,
+      "fullAtlasCoverage": 0.13773822784423828,
+      "visibleUpperCoverage": 0.22352447751584786
+    }
+  ],
+  "profileY": [
+    -3.4,
+    106.45161157546927,
+    108.45161157546927,
+    152.23210736704291,
+    154.23210736704291,
+    253.41403280824804,
+    255.41403280824804,
+    292.85378950543065
+  ],
+  "profileRadii": [
+    36.03888983835539,
+    36.03888983835539,
+    40.04321093150598,
+    38.091562821413575,
+    36.56790030855703,
+    30.481025316022567,
+    28.042543290740763,
+    26.518492024939633
+  ],
+  "limits": "Rectified source radiance, source-facing and corroboration. Effective native resolution less than atlas; partial upper body and covered sides only, base/hidden sides modeled, night inferred. No whole-photo holdout colors."
+}

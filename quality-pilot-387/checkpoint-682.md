@@ -1,0 +1,3 @@
+# CP682: actual northern construction-stage context
+
+Site-contained Lot91 upper construction envelope, source-supported fixed UV atlas, modeled unknown base and construction edges. Three whole-photo reserves were withheld from all fits. Actual same-camera rendered upper-core RGB MAE reductions 38.4%, 53.7%, 37.7%; contextual region −5.0%, +10.0%, +13.9% improvement. Whole-frame mixed (−1.18%, +0.53%, +1.05%). Keep experimental; base and nearby towers are still incomplete, and walking-height view is unmatched. No claim of photorealism. Private source files, textures, comparison images and local paths remain outside Git.
