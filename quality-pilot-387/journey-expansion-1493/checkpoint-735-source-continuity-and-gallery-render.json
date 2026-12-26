@@ -1,0 +1,271 @@
+{
+  "restoredOriginals": {
+    "verifiedOriginals": 170,
+    "verifiedBytes": 407464284,
+    "sequences": [
+      {
+        "sequence": "IQpKGHf2E0LPNCTrkDoi48",
+        "cameraCount": 60,
+        "train": 48,
+        "reserves": 12,
+        "capturePathLengthM": 173.29504419913206,
+        "medianCameraSpacingM": 2.9097181040349156,
+        "maxCameraSpacingM": 3.9827919596486785,
+        "localBoundsXZ": [
+          [
+            88.77494430766828,
+            312.85332794454854
+          ],
+          [
+            168.98805328346864,
+            464.3128800362114
+          ]
+        ],
+        "providerAltitudeAvailable": 0
+      },
+      {
+        "sequence": "r2KyS04ZVvRltxAJsOonIe",
+        "cameraCount": 55,
+        "train": 44,
+        "reserves": 11,
+        "capturePathLengthM": 280.05333864889695,
+        "medianCameraSpacingM": 2.7751598829524333,
+        "maxCameraSpacingM": 57.396837680674345,
+        "localBoundsXZ": [
+          [
+            895.7374381067431,
+            -105.86004260211716
+          ],
+          [
+            991.8738712043196,
+            4.162651242383833
+          ]
+        ],
+        "providerAltitudeAvailable": 0
+      },
+      {
+        "sequence": "y8tgVQZH7P5xe9XYdcmiGR",
+        "cameraCount": 55,
+        "train": 44,
+        "reserves": 11,
+        "capturePathLengthM": 182.28710315539558,
+        "medianCameraSpacingM": 3.3368037753660458,
+        "maxCameraSpacingM": 6.367718459919419,
+        "localBoundsXZ": [
+          [
+            168.58982866657226,
+            467.9801173747629
+          ],
+          [
+            263.3915448703644,
+            611.2959490500426
+          ]
+        ],
+        "providerAltitudeAvailable": 0
+      }
+    ],
+    "oldCaptureNearestNewWestM": 19.955201447186056,
+    "existingSouthEndpointNearestNewWestM": 19.984052245401642,
+    "jinlingFerryMappedStopNearestNewWestM": 35.722886471835594,
+    "pearlRingMappedViewpointNearestPhotoM": 13.566735900576068,
+    "mappedWestCandidatePathCoverage": {
+      "samples": 389,
+      "within5M": 0.6426735218508998,
+      "within10M": 0.8586118251928021,
+      "within20M": 0.910025706940874,
+      "medianNearestCameraM": 4.0435867982940605,
+      "maxNearestCameraM": 35.61073993695252
+    },
+    "limits": "Actual original file checksums and provider computed geographic poses, no independent calibration, capture altitude, scale or walk geometry assertion. Nearest camera distance is not visual coverage."
+  },
+  "additionalSequenceMetadata": {
+    "sequences": [
+      {
+        "sequence": "IQpKGHf2E0LPNCTrkDoi48",
+        "newMetadataCount": 14,
+        "panoCount": 14,
+        "localBoundsXZ": [
+          73.99972851151331,
+          270.14531451040716,
+          87.14199370252135,
+          309.93926821700114
+        ],
+        "providerAltitudeAvailable": 0
+      },
+      {
+        "sequence": "r2KyS04ZVvRltxAJsOonIe",
+        "newMetadataCount": 91,
+        "panoCount": 91,
+        "localBoundsXZ": [
+          889.1493709916975,
+          -108.79453709130979,
+          1043.5051975535598,
+          8.20045243780416
+        ],
+        "providerAltitudeAvailable": 0
+      },
+      {
+        "sequence": "y8tgVQZH7P5xe9XYdcmiGR",
+        "newMetadataCount": 1,
+        "panoCount": 1,
+        "localBoundsXZ": [
+          198.62277531159614,
+          515.2472384111813,
+          198.62277531159614,
+          515.2472384111813
+        ],
+        "providerAltitudeAvailable": 0
+      }
+    ],
+    "limits": "Provider metadata only; no source bytes or pose registration. New frames require frozen reserves before acquisition."
+  },
+  "registeredProviderCameraPrior": {
+    "sharedFitCount": 6,
+    "calibrationReserveCount": 2,
+    "oldAppearanceHoldoutExcluded": true,
+    "axisAffineCoefficients": [
+      [
+        1.000906372809791,
+        0.44406879710445385
+      ],
+      [
+        0.9959453316994736,
+        0.01638348836104964
+      ]
+    ],
+    "providerRotationBasis": [
+      [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ],
+    "rightRotationCorrection": [
+      [
+        0.9999999982310597,
+        5.683047920709841e-05,
+        1.7555019024238674e-05
+      ],
+      [
+        -5.682975014066529e-05,
+        0.9999999975228999,
+        -4.152807728438898e-05
+      ],
+      [
+        -1.7557379041285743e-05,
+        4.15270795635834e-05,
+        0.9999999989836208
+      ]
+    ],
+    "fitMedianHorizontalErrorM": 3.22004684440948e-06,
+    "reserveMedianHorizontalErrorM": 2.311275936789493e-06,
+    "reserveMaxHorizontalErrorM": 3.124607537204936e-06,
+    "fitMedianAngularErrorDeg": 0.2907052962100426,
+    "reserveMedianAngularErrorDeg": 0.2940003169164065,
+    "reserveMaxAngularErrorDeg": 0.4221560122516806,
+    "oldTrainCaptureHeightPriorM": 4.063448343474084,
+    "reservedChecks": [
+      {
+        "id": "2152348192153605",
+        "role": "fit",
+        "horizontalPositionErrorM": 2.218483489933788e-06,
+        "rotationAngularErrorDeg": 0.4627242774053461,
+        "cameraHeightAboveExistingGroundM": 4.101940378797632
+      },
+      {
+        "id": "1173939752127758",
+        "role": "geometry-calibration-reserve",
+        "horizontalPositionErrorM": 3.124607537204936e-06,
+        "rotationAngularErrorDeg": 0.4221560122516806,
+        "cameraHeightAboveExistingGroundM": 4.089324279788164
+      },
+      {
+        "id": "1507092711309987",
+        "role": "fit",
+        "horizontalPositionErrorM": 2.3628477210738954e-06,
+        "rotationAngularErrorDeg": 0.31260824727669534,
+        "cameraHeightAboveExistingGroundM": 4.072111828674528
+      },
+      {
+        "id": "1089986510761214",
+        "role": "fit",
+        "horizontalPositionErrorM": 1.2911451478896057e-06,
+        "rotationAngularErrorDeg": 0.029009950032634596,
+        "cameraHeightAboveExistingGroundM": 4.0668297590507105
+      },
+      {
+        "id": "1747066830369897",
+        "role": "fit",
+        "horizontalPositionErrorM": 4.077245967745065e-06,
+        "rotationAngularErrorDeg": 0.2889790626012192,
+        "cameraHeightAboveExistingGroundM": 4.0600669278974575
+      },
+      {
+        "id": "1167988822895120",
+        "role": "fit",
+        "horizontalPositionErrorM": 5.711373030343023e-06,
+        "rotationAngularErrorDeg": 0.22287596255280545,
+        "cameraHeightAboveExistingGroundM": 4.014208443294489
+      },
+      {
+        "id": "1466762694952558",
+        "role": "geometry-calibration-reserve",
+        "horizontalPositionErrorM": 1.4979443363740495e-06,
+        "rotationAngularErrorDeg": 0.1658446215811324,
+        "cameraHeightAboveExistingGroundM": 3.997262798943952
+      },
+      {
+        "id": "2711812675937169",
+        "role": "fit",
+        "horizontalPositionErrorM": 6.171953263214999e-06,
+        "rotationAngularErrorDeg": 0.29243152981886594,
+        "cameraHeightAboveExistingGroundM": 4.024293258793247
+      }
+    ],
+    "newCameraMetadataCount": 267,
+    "westCameraCount": 121,
+    "pearlCameraCount": 146,
+    "oldToNewWestMinHorizontalM": 3.5427335101838047,
+    "limits": "Horizontal/rotation transformation from shared old camera metadata only, not independent novel-view geometry. Altitude absent; west extrapolated ground plane/capture height only, Pearl altitude unresolved. Actual depth, stairs, connection and camera calibration must be validated from static image features."
+  },
+  "actualGalleryPrototypeRenders": [
+    {
+      "case": "glass-down-west-day",
+      "actual": true,
+      "cameraWorldM": [
+        860.690666895589,
+        263.20768446246257,
+        -251.6992518569958
+      ],
+      "centerRayFirstHit": "1499 gallery",
+      "seconds": 155.86293601989746,
+      "hiddenCameraLocalObjects": 767,
+      "limits": "Actual mesh and existing shared-city render with illustrative overcast. Existing terrain and tower details are incomplete; exact access and current gallery materials not verified."
+    },
+    {
+      "case": "gallery-west-day",
+      "actual": true,
+      "cameraWorldM": [
+        860.690666895589,
+        263.20768446246257,
+        -251.6992518569958
+      ],
+      "centerRayFirstHit": "1499 gallery",
+      "seconds": 111.73074436187744,
+      "hiddenCameraLocalObjects": 767,
+      "limits": "Actual mesh and existing shared-city render with illustrative overcast. Existing terrain and tower details are incomplete; exact access and current gallery materials not verified."
+    }
+  ],
+  "visualDecision": "Two actual physical views confirm transparent ring geometry and shared-world camera position. Severe incomplete elevated context, noisy raw glass transmission, sparse ground and distorted distant city are not lifelike. Do not select as deliverable. Reconstruct actual east-bank terrain and structures below the tower and broader city volume before judging realism.",
+  "newSourceAcquisition": "97 additional omitted originals in progress; existing 9 overlapping old positions include 1 old whole-photo holdout excluded from calibration and acquisition."
+}
