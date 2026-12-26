@@ -1,0 +1,79 @@
+{
+  "unionObjects": 5,
+  "unionCorrection": {
+    "scheme": "lateral translation + vertical height scale",
+    "params": [
+      10.87425547239471,
+      1.0000099999999998,
+      1.1228239166697653
+    ],
+    "lateralTranslationM": 10.87425547239471,
+    "worldTranslationXYZlocal": [
+      -2.132616955751298,
+      0.0,
+      -10.663084778756492
+    ],
+    "horizontalWidthScale": 1.0000099999999998,
+    "verticalHeightScaleFromBase": 1.1228239166697653,
+    "trainingMedianBeforeAfterPx": [
+      25.06209133270763,
+      4.139009218505057
+    ],
+    "trainingMeanBeforeAfterPx": [
+      28.32514876224103,
+      4.982992496268819
+    ],
+    "reserveMedianBeforeAfterPx": [
+      25.07398323284304,
+      4.551638552551098
+    ],
+    "reserveMeanBeforeAfterPx": [
+      27.215363912041628,
+      5.166355263741281
+    ],
+    "perReserve": {
+      "62": [
+        25.695084863160464,
+        4.744770919986471
+      ],
+      "70": [
+        28.735642960922792,
+        5.587939607496089
+      ]
+    }
+  },
+  "gaodengIdentity": "Gaodeng Financial Building (\u9ad8\u767b\u91d1\u878d\u5927\u53a6), OSM way 378107238 (16 listed building levels; no height tag in the local OSM XML); Overture 52m source supplied by parent; not Waldorf Astoria.",
+  "gaodengCandidateFootprintXZ": [
+    [
+      -34.23129482112247,
+      473.9062019538659
+    ],
+    [
+      -12.919776341635075,
+      467.3491771239678
+    ],
+    [
+      -3.0397601811501875,
+      499.4774855436928
+    ],
+    [
+      -5.828627941954254,
+      503.4629098039928
+    ],
+    [
+      -18.602213381085175,
+      507.45946653402734
+    ],
+    [
+      -24.494053461629743,
+      505.54468169379925
+    ]
+  ],
+  "gaodengInferredHeightM": 67.989225621032,
+  "gaodengKnownMapLevelCount": 16,
+  "gaodengPolygons": 4172,
+  "hiddenExactGaodengProxy": [],
+  "preservedWaldorf": true,
+  "preservedBundCenter": true,
+  "limits": "Upper envelope photometrically fit from registered imagery, no surveyed heights. Width fixed Union trial; Gaodeng actual identity separated from Waldorf. Facade grid and unseen sides inferred. Native source textures only after physical depth gate recalculation."
+}

@@ -1,0 +1,59 @@
+{
+  "limits": "Actual lower resolution preview compared against downsampled full-quality prior; different sample count. Screening only, not a selection quality metric. Source62/70 did not contribute to current projected textures.",
+  "rows": [
+    {
+      "cam": 65,
+      "candidateReserve": false,
+      "size": [
+        504,
+        336
+      ],
+      "landmarkMAE": [
+        0.1732942909002304,
+        0.07988369464874268
+      ],
+      "landmarkChangePct": 53.90286994813142,
+      "wholeMAE": [
+        0.10841139405965805,
+        0.09613483399152756
+      ],
+      "wholeChangePct": 11.324049630221326
+    },
+    {
+      "cam": 70,
+      "candidateReserve": true,
+      "size": [
+        504,
+        336
+      ],
+      "landmarkMAE": [
+        0.14925837516784668,
+        0.07923395186662674
+      ],
+      "landmarkChangePct": 46.91490391910995,
+      "wholeMAE": [
+        0.14970962703227997,
+        0.1393631398677826
+      ],
+      "wholeChangePct": 6.911036631108897
+    },
+    {
+      "cam": 62,
+      "candidateReserve": true,
+      "size": [
+        504,
+        336
+      ],
+      "landmarkMAE": [
+        0.15587010979652405,
+        0.09189874678850174
+      ],
+      "landmarkChangePct": 41.04145630713406,
+      "wholeMAE": [
+        0.12810224294662476,
+        0.11802355200052261
+      ],
+      "wholeChangePct": 7.867692800899312
+    }
+  ]
+}

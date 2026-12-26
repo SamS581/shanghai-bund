@@ -1,0 +1,110 @@
+{
+  "name": "Gaodeng Financial Building source-aligned physical envelope, not Waldorf",
+  "format": "V local XYZ; Blender X,-Z,Y; triangle F, per-face M, UV tri corners",
+  "triangleCount": 4172,
+  "materials": [
+    {
+      "name": "Gaodeng muted reddish-brown masonry, estimated physical",
+      "rgb": [
+        0.3,
+        0.24,
+        0.205
+      ],
+      "roughness": 0.78
+    },
+    {
+      "name": "Gaodeng lighter horizontal masonry bands estimated",
+      "rgb": [
+        0.4,
+        0.34,
+        0.3
+      ],
+      "roughness": 0.81
+    },
+    {
+      "name": "Gaodeng dark window glazing estimated",
+      "rgb": [
+        0.13,
+        0.14,
+        0.146
+      ],
+      "roughness": 0.38
+    },
+    {
+      "name": "Gaodeng dark window frame recess estimated",
+      "rgb": [
+        0.09,
+        0.075,
+        0.064
+      ],
+      "roughness": 0.67
+    },
+    {
+      "name": "Gaodeng shaded roof flat concrete estimated",
+      "rgb": [
+        0.185,
+        0.168,
+        0.146
+      ],
+      "roughness": 0.89
+    }
+  ],
+  "baseYInferred": -3.4,
+  "eaveTopYFit": 64.589225621032,
+  "footprintXZ": [
+    [
+      -34.23129482112247,
+      473.9062019538659
+    ],
+    [
+      -12.919776341635075,
+      467.3491771239678
+    ],
+    [
+      -3.0397601811501875,
+      499.4774855436928
+    ],
+    [
+      -5.828627941954254,
+      503.4629098039928
+    ],
+    [
+      -18.602213381085175,
+      507.45946653402734
+    ],
+    [
+      -24.494053461629743,
+      505.54468169379925
+    ]
+  ],
+  "sourceAlignment": {
+    "cornerIndices": [
+      5,
+      2,
+      1
+    ],
+    "freeDepth": false,
+    "lateralShiftM": 6.821254895938204,
+    "depthShiftM": -9.999999926867901e-06,
+    "eaveTopLocalY": 64.589225621032,
+    "translationXZ": [
+      -1.3377483411771323,
+      -6.688792696080441
+    ],
+    "trainMedianPx": 2.5907627381401035,
+    "trainMeanPx": 2.5408805259088147,
+    "reserveMedianPx": 2.951253730376732,
+    "reserveMeanPx": 3.02028466466168,
+    "reserveByCameraMeanPx": {
+      "62": 3.4944636280364634,
+      "70": 2.546105701286896
+    },
+    "untranslatedSameHeightReserveMeanPx": 20.799394609580187,
+    "fitParams": [
+      6.821254895938204,
+      -9.999999926867901e-06,
+      64.589225621032
+    ]
+  },
+  "limits": "Approximate same-scale physical fa\u00e7ade rhythm, 16 mapped levels. Actual source shows dark warm brown stone facade with vertically banded top floor and regular lower glazed rows; exact windows/materials inferred. Mapped footprint preserved with camera-plane lateral alignment; source visible roof eave, not survey-certified base or absolute height. No raw photo texture asset. Prefer source-correlated texture on this coherent newly identified physical envelope after validating occlusion."
+}

@@ -1,0 +1,323 @@
+{
+  "identity": "Gaodeng Financial Building (\u9ad8\u767b\u91d1\u878d\u5927\u53a6), OSM way 378107238 (16 listed building levels; no height tag in the local OSM XML); Overture 52m source supplied by parent; not Waldorf Astoria.",
+  "mappedFootprintXZ": [
+    [
+      -32.893546479945336,
+      480.59499464994633
+    ],
+    [
+      -11.582028000457944,
+      474.03796982004826
+    ],
+    [
+      -1.7020118399730564,
+      506.16627823977325
+    ],
+    [
+      -4.490879600777123,
+      510.1517025000732
+    ],
+    [
+      -17.264465039908043,
+      514.1482592301078
+    ],
+    [
+      -23.15630512045261,
+      512.2334743898797
+    ]
+  ],
+  "candidateFootprintXZ": [
+    [
+      -34.23129482112247,
+      473.9062019538659
+    ],
+    [
+      -12.919776341635075,
+      467.3491771239678
+    ],
+    [
+      -3.0397601811501875,
+      499.4774855436928
+    ],
+    [
+      -5.828627941954254,
+      503.4629098039928
+    ],
+    [
+      -18.602213381085175,
+      507.45946653402734
+    ],
+    [
+      -24.494053461629743,
+      505.54468169379925
+    ]
+  ],
+  "buildingEaveTopYLocal": 64.589225621032,
+  "mappedBuildingHeightMNotEqualAbsoluteLocalY": 52.0,
+  "baseYInferred": -3.4,
+  "heightAboveInferredBaseM": 67.989225621032,
+  "selection": {
+    "cornerIndices": [
+      5,
+      2,
+      1
+    ],
+    "freeDepth": false,
+    "lateralShiftM": 6.821254895938204,
+    "depthShiftM": -9.999999926867901e-06,
+    "eaveTopLocalY": 64.589225621032,
+    "translationXZ": [
+      -1.3377483411771323,
+      -6.688792696080441
+    ],
+    "trainMedianPx": 2.5907627381401035,
+    "trainMeanPx": 2.5408805259088147,
+    "reserveMedianPx": 2.951253730376732,
+    "reserveMeanPx": 3.02028466466168,
+    "reserveByCameraMeanPx": {
+      "62": 3.4944636280364634,
+      "70": 2.546105701286896
+    },
+    "untranslatedSameHeightReserveMeanPx": 20.799394609580187,
+    "fitParams": [
+      6.821254895938204,
+      -9.999999926867901e-06,
+      64.589225621032
+    ]
+  },
+  "trainingFittedAlternatives": [
+    {
+      "cornerIndices": [
+        4,
+        2,
+        1
+      ],
+      "freeDepth": false,
+      "lateralShiftM": 7.077894125476909,
+      "depthShiftM": -9.996194614678364e-06,
+      "eaveTopLocalY": 64.35420276781366,
+      "translationXZ": [
+        -1.3880794387305215,
+        -6.940448164443978
+      ],
+      "trainMedianPx": 3.3724215224687386,
+      "trainMeanPx": 3.3273061057984346,
+      "reserveMedianPx": 4.002751017869851,
+      "reserveMeanPx": 3.7232215275334486,
+      "reserveByCameraMeanPx": {
+        "62": 4.3359365861059,
+        "70": 3.1105064689609954
+      },
+      "untranslatedSameHeightReserveMeanPx": 22.184202188267317,
+      "fitParams": [
+        7.077894125476909,
+        -9.996194614678364e-06,
+        64.35420276781366
+      ]
+    },
+    {
+      "cornerIndices": [
+        4,
+        2,
+        1
+      ],
+      "freeDepth": true,
+      "lateralShiftM": 7.061528267338654,
+      "depthShiftM": -0.0364142455362708,
+      "eaveTopLocalY": 64.34291413938764,
+      "translationXZ": [
+        -1.3491725264667593,
+        -6.931539580896015
+      ],
+      "trainMedianPx": 3.3751382901717264,
+      "trainMeanPx": 3.326981208912463,
+      "reserveMedianPx": 3.9939949592470794,
+      "reserveMeanPx": 3.7221023350857316,
+      "reserveByCameraMeanPx": {
+        "62": 4.339918989977968,
+        "70": 3.104285680193497
+      },
+      "untranslatedSameHeightReserveMeanPx": 22.182548083998725,
+      "fitParams": [
+        7.061528267338654,
+        -0.0364142455362708,
+        64.34291413938764
+      ]
+    },
+    {
+      "cornerIndices": [
+        4,
+        3,
+        1
+      ],
+      "freeDepth": false,
+      "lateralShiftM": 7.623366601783188,
+      "depthShiftM": 9.999999999999423e-06,
+      "eaveTopLocalY": 64.51376998279521,
+      "translationXZ": [
+        -1.4950750004899902,
+        -7.475324012254816
+      ],
+      "trainMedianPx": 5.799064298308045,
+      "trainMeanPx": 7.934733672889311,
+      "reserveMedianPx": 6.11372809887318,
+      "reserveMeanPx": 8.11656683868024,
+      "reserveByCameraMeanPx": {
+        "62": 9.202723876471062,
+        "70": 7.030409800889416
+      },
+      "untranslatedSameHeightReserveMeanPx": 26.923435830987387,
+      "fitParams": [
+        7.623366601783188,
+        9.999999999999423e-06,
+        64.51376998279521
+      ]
+    },
+    {
+      "cornerIndices": [
+        4,
+        3,
+        1
+      ],
+      "freeDepth": true,
+      "lateralShiftM": 8.972943162053875,
+      "depthShiftM": 2.645777278389164,
+      "eaveTopLocalY": 65.33290710983005,
+      "translationXZ": [
+        -4.354137005127136,
+        -8.279815054508902
+      ],
+      "trainMedianPx": 6.194890386193405,
+      "trainMeanPx": 7.73390578149782,
+      "reserveMedianPx": 6.635441172145814,
+      "reserveMeanPx": 8.052949372160091,
+      "reserveByCameraMeanPx": {
+        "62": 8.988204528058015,
+        "70": 7.117694216262169
+      },
+      "untranslatedSameHeightReserveMeanPx": 27.140197883961424,
+      "fitParams": [
+        8.972943162053875,
+        2.645777278389164,
+        65.33290710983005
+      ]
+    },
+    {
+      "cornerIndices": [
+        5,
+        2,
+        1
+      ],
+      "freeDepth": false,
+      "lateralShiftM": 6.821254895938204,
+      "depthShiftM": -9.999999926867901e-06,
+      "eaveTopLocalY": 64.589225621032,
+      "translationXZ": [
+        -1.3377483411771323,
+        -6.688792696080441
+      ],
+      "trainMedianPx": 2.5907627381401035,
+      "trainMeanPx": 2.5408805259088147,
+      "reserveMedianPx": 2.951253730376732,
+      "reserveMeanPx": 3.02028466466168,
+      "reserveByCameraMeanPx": {
+        "62": 3.4944636280364634,
+        "70": 2.546105701286896
+      },
+      "untranslatedSameHeightReserveMeanPx": 20.799394609580187,
+      "fitParams": [
+        6.821254895938204,
+        -9.999999926867901e-06,
+        64.589225621032
+      ]
+    },
+    {
+      "cornerIndices": [
+        5,
+        2,
+        1
+      ],
+      "freeDepth": true,
+      "lateralShiftM": 6.16560209288421,
+      "depthShiftM": -1.4248941565467546,
+      "eaveTopLocalY": 64.15491424991271,
+      "translationXZ": [
+        0.18804962155831362,
+        -6.3253150012446895
+      ],
+      "trainMedianPx": 2.589245863678328,
+      "trainMeanPx": 2.4965308077011543,
+      "reserveMedianPx": 2.6869154102995485,
+      "reserveMeanPx": 2.9112550165673095,
+      "reserveByCameraMeanPx": {
+        "62": 3.5051524961146114,
+        "70": 2.3173575370200075
+      },
+      "untranslatedSameHeightReserveMeanPx": 20.81175614769278,
+      "fitParams": [
+        6.16560209288421,
+        -1.4248941565467546,
+        64.15491424991271
+      ]
+    },
+    {
+      "cornerIndices": [
+        5,
+        3,
+        1
+      ],
+      "freeDepth": false,
+      "lateralShiftM": 7.26558710679889,
+      "depthShiftM": 9.998398684460357e-06,
+      "eaveTopLocalY": 64.78152428274285,
+      "translationXZ": [
+        -1.4249086671317528,
+        -7.124492353628796
+      ],
+      "trainMedianPx": 4.67659736637306,
+      "trainMeanPx": 7.542351342514778,
+      "reserveMedianPx": 4.387649782431277,
+      "reserveMeanPx": 7.716004394430985,
+      "reserveByCameraMeanPx": {
+        "62": 8.69056621333937,
+        "70": 6.741442575522598
+      },
+      "untranslatedSameHeightReserveMeanPx": 25.50444773120563,
+      "fitParams": [
+        7.26558710679889,
+        9.998398684460357e-06,
+        64.78152428274285
+      ]
+    },
+    {
+      "cornerIndices": [
+        5,
+        3,
+        1
+      ],
+      "freeDepth": true,
+      "lateralShiftM": 7.540802214175263,
+      "depthShiftM": 0.5281345096694943,
+      "eaveTopLocalY": 64.94078301809577,
+      "translationXZ": [
+        -1.9967514804329198,
+        -7.290789231558108
+      ],
+      "trainMedianPx": 4.700936909864714,
+      "trainMeanPx": 7.5397087729794725,
+      "reserveMedianPx": 4.574520116137391,
+      "reserveMeanPx": 7.7326347292644035,
+      "reserveByCameraMeanPx": {
+        "62": 8.6961899739576,
+        "70": 6.769079484571207
+      },
+      "untranslatedSameHeightReserveMeanPx": 25.516545108273892,
+      "fitParams": [
+        7.540802214175263,
+        0.5281345096694943,
+        64.94078301809577
+      ]
+    }
+  ],
+  "limits": "Mapped 6-node base outline used as approximate roof outline; actual source-linked roof eave likely has small cornice overhang and geometry asymmetry. Relative height from inferred ground is not survey-certified; discrepancy with mapped estimated ~52\u201356m warrants source-height audit. Exact raw triangulation depth uncertain by 19\u201332m, so bound translation, preserve footprint orientation/depth and require actual visual validation before selecting."
+}

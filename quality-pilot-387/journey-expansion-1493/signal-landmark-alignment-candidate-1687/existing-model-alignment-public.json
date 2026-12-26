@@ -1,0 +1,356 @@
+{
+  "Waldorf": {
+    "pivotXYZlocal": [
+      -70.81097412109375,
+      35.75944519042969,
+      458.98614501953125
+    ],
+    "baseY": -3.4000000953674316,
+    "lateralAxisXYZlocal": [
+      -0.19611613513818404,
+      0.0,
+      -0.9805806756909202
+    ],
+    "actualModelFeatureVerticesXYZlocal": {
+      "Waldorf_left_eave": [
+        -77.44686889648438,
+        74.91889190673828,
+        480.232421875
+      ],
+      "Waldorf_near_eave": [
+        -54.36954116821289,
+        74.91889190673828,
+        474.15826416015625
+      ],
+      "Waldorf_right_eave": [
+        -63.995365142822266,
+        74.91889190673828,
+        438.0181884765625
+      ]
+    },
+    "alternatives": [
+      {
+        "scheme": "lateral translation + vertical height scale",
+        "params": [
+          -15.30605060292257,
+          1.0000099999999998,
+          1.0442793372003751
+        ],
+        "lateralTranslationM": -15.30605060292257,
+        "worldTranslationXYZlocal": [
+          3.001763488474646,
+          -0.0,
+          15.00881744237323
+        ],
+        "horizontalWidthScale": 1.0000099999999998,
+        "verticalHeightScaleFromBase": 1.0442793372003751,
+        "trainingMedianBeforeAfterPx": [
+          38.79323988494937,
+          5.8380171826680805
+        ],
+        "trainingMeanBeforeAfterPx": [
+          38.46895140577178,
+          6.292157135411064
+        ],
+        "reserveMedianBeforeAfterPx": [
+          38.990347405675614,
+          5.727398576282885
+        ],
+        "reserveMeanBeforeAfterPx": [
+          38.79790185447536,
+          8.318349712677438
+        ],
+        "perReserve": {
+          "62": [
+            46.70171915126671,
+            9.070676327329824
+          ],
+          "70": [
+            30.89408455768402,
+            7.566023098025052
+          ]
+        }
+      },
+      {
+        "scheme": "lateral translation + vertical height scale + bounded horizontal width scale",
+        "params": [
+          -14.869139122110463,
+          1.100772759725828,
+          1.0442234548607565
+        ],
+        "lateralTranslationM": -14.869139122110463,
+        "worldTranslationXYZlocal": [
+          2.9160780974602747,
+          -0.0,
+          14.580390487301374
+        ],
+        "horizontalWidthScale": 1.100772759725828,
+        "verticalHeightScaleFromBase": 1.0442234548607565,
+        "trainingMedianBeforeAfterPx": [
+          38.79323988494937,
+          5.02767405050424
+        ],
+        "trainingMeanBeforeAfterPx": [
+          38.46895140577178,
+          4.989184038342806
+        ],
+        "reserveMedianBeforeAfterPx": [
+          38.990347405675614,
+          8.141346154026502
+        ],
+        "reserveMeanBeforeAfterPx": [
+          38.79790185447536,
+          8.07087094013038
+        ],
+        "perReserve": {
+          "62": [
+            46.70171915126671,
+            9.166894170350142
+          ],
+          "70": [
+            30.89408455768402,
+            6.974847709910619
+          ]
+        }
+      }
+    ],
+    "recommendation": "REJECT IDENTITY MISMATCH: observed eave actually belongs to Gaodeng Financial Building OSM 378107238; do not shift Waldorf. Separate Gaodeng footprint fit supersedes this early hypothesis.",
+    "suggestedAlternativeIndex": null
+  },
+  "Union": {
+    "pivotXYZlocal": [
+      -68.47688293457031,
+      51.425777435302734,
+      519.4103393554688
+    ],
+    "baseY": 6.699999809265137,
+    "lateralAxisXYZlocal": [
+      -0.19611613513818404,
+      0.0,
+      -0.9805806756909202
+    ],
+    "actualModelFeatureVerticesXYZlocal": {
+      "Union_left_top": [
+        -77.13167572021484,
+        96.15155792236328,
+        538.9170532226562
+      ],
+      "Union_left_shaft": [
+        -77.13167572021484,
+        96.15155792236328,
+        538.9170532226562
+      ],
+      "Union_near_shaft": [
+        -49.128971099853516,
+        96.15155792236328,
+        528.2657470703125
+      ],
+      "Union_right_shaft": [
+        -59.88690948486328,
+        96.15155792236328,
+        499.9826354980469
+      ]
+    },
+    "alternatives": [
+      {
+        "scheme": "lateral translation + vertical height scale",
+        "params": [
+          10.87425547239471,
+          1.0000099999999998,
+          1.1228239166697653
+        ],
+        "lateralTranslationM": 10.87425547239471,
+        "worldTranslationXYZlocal": [
+          -2.132616955751298,
+          0.0,
+          -10.663084778756492
+        ],
+        "horizontalWidthScale": 1.0000099999999998,
+        "verticalHeightScaleFromBase": 1.1228239166697653,
+        "trainingMedianBeforeAfterPx": [
+          25.06209133270763,
+          4.139009218505057
+        ],
+        "trainingMeanBeforeAfterPx": [
+          28.32514876224103,
+          4.982992496268819
+        ],
+        "reserveMedianBeforeAfterPx": [
+          25.07398323284304,
+          4.551638552551098
+        ],
+        "reserveMeanBeforeAfterPx": [
+          27.215363912041628,
+          5.166355263741281
+        ],
+        "perReserve": {
+          "62": [
+            25.695084863160464,
+            4.744770919986471
+          ],
+          "70": [
+            28.735642960922792,
+            5.587939607496089
+          ]
+        }
+      },
+      {
+        "scheme": "lateral translation + vertical height scale + bounded horizontal width scale",
+        "params": [
+          12.172352480511437,
+          1.1199999999999999,
+          1.1231430655711727
+        ],
+        "lateralTranslationM": 12.172352480511437,
+        "worldTranslationXYZlocal": [
+          -2.387194724017591,
+          0.0,
+          -11.935973620087953
+        ],
+        "horizontalWidthScale": 1.1199999999999999,
+        "verticalHeightScaleFromBase": 1.1231430655711727,
+        "trainingMedianBeforeAfterPx": [
+          25.06209133270763,
+          2.61648092729647
+        ],
+        "trainingMeanBeforeAfterPx": [
+          28.32514876224103,
+          2.8712453756562124
+        ],
+        "reserveMedianBeforeAfterPx": [
+          25.07398323284304,
+          3.2685187351346485
+        ],
+        "reserveMeanBeforeAfterPx": [
+          27.215363912041628,
+          3.3152301261254142
+        ],
+        "perReserve": {
+          "62": [
+            25.695084863160464,
+            2.870913886079948
+          ],
+          "70": [
+            28.735642960922792,
+            3.7595463661708806
+          ]
+        }
+      }
+    ],
+    "recommendation": "Trial width-fixed lateral translation and vertical height scale (alternative 0). Fit alternative 1 width scale reaches bound; avoid first-trial horizontal distortion. Requires actual rendered comparison.",
+    "suggestedAlternativeIndex": 0
+  },
+  "Bund": {
+    "pivotXYZlocal": [
+      -296.12939453125,
+      83.45197296142578,
+      573.420166015625
+    ],
+    "baseY": -3.4000000953674316,
+    "lateralAxisXYZlocal": [
+      -0.19611613513818404,
+      0.0,
+      -0.9805806756909202
+    ],
+    "actualModelFeatureVerticesXYZlocal": {
+      "Bund_center_left_shoulder": [
+        -305.41876220703125,
+        151.5,
+        613.6568603515625
+      ],
+      "Bund_center_right_shoulder": [
+        -286.8400573730469,
+        151.5,
+        533.1835327148438
+      ]
+    },
+    "alternatives": [
+      {
+        "scheme": "lateral translation + vertical height scale",
+        "params": [
+          -0.635873859779393,
+          0.9999900000000002,
+          1.0199999999999996
+        ],
+        "lateralTranslationM": -0.635873859779393,
+        "worldTranslationXYZlocal": [
+          0.12470512381533413,
+          -0.0,
+          0.6235256190766707
+        ],
+        "horizontalWidthScale": 0.9999900000000002,
+        "verticalHeightScaleFromBase": 1.0199999999999996,
+        "trainingMedianBeforeAfterPx": [
+          24.298311931074338,
+          21.534106381160683
+        ],
+        "trainingMeanBeforeAfterPx": [
+          24.64841025740172,
+          21.92616968555852
+        ],
+        "reserveMedianBeforeAfterPx": [
+          24.400278648581974,
+          21.763195636673625
+        ],
+        "reserveMeanBeforeAfterPx": [
+          24.002158184855944,
+          21.408195662852616
+        ],
+        "perReserve": {
+          "62": [
+            24.400278648581974,
+            21.763195636673625
+          ],
+          "70": [
+            23.60403772112991,
+            21.05319568903161
+          ]
+        }
+      },
+      {
+        "scheme": "lateral translation + vertical height scale + bounded horizontal width scale",
+        "params": [
+          3.4370583765740097,
+          0.8800000000000001,
+          1.0199999999999998
+        ],
+        "lateralTranslationM": 3.4370583765740097,
+        "worldTranslationXYZlocal": [
+          -0.674062605058016,
+          0.0,
+          -3.3703130252900797
+        ],
+        "horizontalWidthScale": 0.8800000000000001,
+        "verticalHeightScaleFromBase": 1.0199999999999998,
+        "trainingMedianBeforeAfterPx": [
+          24.298311931074338,
+          17.59352383473756
+        ],
+        "trainingMeanBeforeAfterPx": [
+          24.64841025740172,
+          17.870688870943027
+        ],
+        "reserveMedianBeforeAfterPx": [
+          24.400278648581974,
+          17.74306280032021
+        ],
+        "reserveMeanBeforeAfterPx": [
+          24.002158184855944,
+          17.244094900919148
+        ],
+        "perReserve": {
+          "62": [
+            24.400278648581974,
+            17.74306280032021
+          ],
+          "70": [
+            23.60403772112991,
+            16.745127001518085
+          ]
+        }
+      }
+    ],
+    "recommendation": "reject global correction: shaft shoulders not representative of full crown/footprint; old center adequate and prescribed bounds cannot match true asymmetric profile",
+    "suggestedAlternativeIndex": null
+  }
+}
