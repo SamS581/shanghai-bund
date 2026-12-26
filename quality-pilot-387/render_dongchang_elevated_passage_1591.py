@@ -5,7 +5,7 @@ Do not instantiate unselected branching mesh or previous Greenway proxy."""
 import bpy,bmesh,json,numpy as np,math,time,sys
 from pathlib import Path
 from mathutils import Vector
-p=Path.cwd()/'quality-pilot-387';src=(p/'render_elevated_city_gallery_1512.py').read_text();exec(compile(src.split('# Reuse exact prior camera')[0],'shared_city_1512','exec'));J=p/'journey-expansion-1493';D=J/'dongchang-elevated-passage-candidate';O=D/'actual-1591';O.mkdir(exist_ok=True);a=json.load(open(D/'dongchang-passage-public.json'));bpy.data.objects['1499 gallery'].hide_render=True
+p=Path.cwd()/'quality-pilot-387';src=(p/'render_elevated_city_gallery_1512.py').read_text();exec(compile(src.split('# Reuse exact prior camera')[0],'shared_city_1512','exec'));J=p/'journey-expansion-1493';D=J/'dongchang-elevated-passage-candidate'/'engineering-profile-variant';O=D/'actual-1591';O.mkdir(exist_ok=True);a=json.load(open(D/'dongchang-passage-public.json'));bpy.data.objects['1499 gallery'].hide_render=True
 mats=[]
 for i,q in enumerate(a['materials']):
  m=basic('1591 passage '+q['name'],tuple(q['rgb']),q['roughness'],q.get('metallic',0));N=m.node_tree.nodes;L=m.node_tree.links;B=N.get('Principled BSDF')
@@ -26,7 +26,7 @@ bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();counts=
 for st in np.linspace(5,ST[-1]-5,9):
  c=world(path(st)+[0,1.65,0]);hit,pt,nn,j,obj,_=s.ray_cast(dg,c,Vector((0,0,-1)),distance=2.2);name=obj.name if hit else 'no-hit';counts[name]=counts.get(name,0)+1
 (O/'scene-ray-audit-public.json').write_text(json.dumps({'candidateSamples':9,'firstHitCounts':counts,'limits':'Actual scene rays, model path only; real grade/access unverified.'},indent=2))
-cases={'north-spiral-day':95.,'photo-area-day':217.,'terminal-approach-day':350.}
-keys=sys.argv[sys.argv.index('--')+1:]if '--'in sys.argv else list(cases)
+cases={'north-spiral-day':95.,'photo-area-day':217.,'terminal-approach-day':350.,'northbound-from-stairs-day':304.,'northbound-bridge-mid-day':255.}
+keys=sys.argv[sys.argv.index('--')+1:]if '--'in sys.argv else ['northbound-from-stairs-day','northbound-bridge-mid-day','photo-area-day']
 for key in keys:
- st=cases[key];C0=path(st)+[0,1.65,0];fw=path(min(st+13,ST[-1]))-path(st);fw[1]-=.12;fw/=np.linalg.norm(fw);cam=s.camera;cam.location=world(C0);cam.rotation_euler=world(fw).to_track_quat('-Z','Y').to_euler();cam.data.sensor_width=36;cam.data.sensor_fit='HORIZONTAL';cam.data.lens=24.;cam.data.shift_x=cam.data.shift_y=0.;cam.data.clip_end=10000;s.render.filepath=str(O/(key+'.png'));bpy.context.view_layer.update();t=time.time();bpy.ops.render.render(write_still=True);row={'case':key,'stationM':st,'actualRender':True,'cameraWorldM':C0.tolist(),'seconds':time.time()-t,'limits':'Actual physical mapped candidate with inferred heights and supports, generic context, unverified route junctions and no ferry entrance certification.'};rows.append(row);(O/'report-1591-public.json').write_text(json.dumps(rows,indent=2));print(row,flush=True)
+ st=cases[key];C0=path(st)+[0,1.65,0];fw=path(max(0,st-13) if key.startswith('northbound') else min(st+13,ST[-1]))-path(st);fw[1]-=.12;fw/=np.linalg.norm(fw);cam=s.camera;cam.location=world(C0);cam.rotation_euler=world(fw).to_track_quat('-Z','Y').to_euler();cam.data.sensor_width=36;cam.data.sensor_fit='HORIZONTAL';cam.data.lens=24.;cam.data.shift_x=cam.data.shift_y=0.;cam.data.clip_end=10000;s.render.filepath=str(O/(key+'.png'));bpy.context.view_layer.update();t=time.time();bpy.ops.render.render(write_still=True);row={'case':key,'stationM':st,'actualRender':True,'cameraWorldM':C0.tolist(),'seconds':time.time()-t,'limits':'Actual physical mapped candidate with inferred heights and supports, generic context, unverified route junctions and no ferry entrance certification.'};rows.append(row);(O/'report-1591-public.json').write_text(json.dumps(rows,indent=2));print(row,flush=True)

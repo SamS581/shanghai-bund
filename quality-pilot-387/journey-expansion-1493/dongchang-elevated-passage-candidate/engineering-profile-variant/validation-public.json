@@ -1,0 +1,27 @@
+{
+  "main": {
+    "triangles": 143492,
+    "closedUndirectedEdges": 215238,
+    "nondegenerateTriangles": 143492
+  },
+  "stairs": {
+    "triangles": 3684,
+    "closedUndirectedEdges": 5526,
+    "nondegenerateTriangles": 3684
+  },
+  "unselectedNorthBranch": {
+    "triangles": 41900,
+    "closedUndirectedEdges": 62850,
+    "nondegenerateTriangles": 41900
+  },
+  "mainLocalSurfaceRaySamples": 2058,
+  "mainSurfaceHits": 2058,
+  "mainSurfaceHitMaxElevationErrorM": 3.400801595276892e-06,
+  "mainSurfaceHitMedianErrorM": 1.3635618323348808e-07,
+  "misses": [],
+  "stairTreadCenterlineRaySamples": 111,
+  "stairTreadCenterlineHits": 111,
+  "stairHitMaxElevationErrorM": 1.1530435894968605e-07,
+  "stairTreadBlockCount": 37,
+  "limits": "Rays from prescribed local surface to exported geometry only; no actual scene, surrounding structures, route authorization, stairs accessibility or real-world measured validation."
+}

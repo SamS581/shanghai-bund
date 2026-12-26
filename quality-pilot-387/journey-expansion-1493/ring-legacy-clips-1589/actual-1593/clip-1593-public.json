@@ -1,0 +1,83 @@
+{
+  "candidateClipMarginM": 8,
+  "targetObjects": {
+    "measured eastFacadeLandmarks": {
+      "removedFaces": 1444,
+      "priorFaces": 3612
+    },
+    "measured upperLandmarks": {
+      "removedFaces": 0,
+      "priorFaces": 139570
+    }
+  },
+  "sameRayChecks": [
+    {
+      "gridPixel": [
+        6,
+        0
+      ],
+      "old": "measured eastFacadeLandmarks",
+      "new": "1562 IFC tower 1 face 2",
+      "hitWorldM": [
+        1104.8582763671875,
+        178.18447875976562,
+        37.33537673950195
+      ]
+    },
+    {
+      "gridPixel": [
+        7,
+        0
+      ],
+      "old": "measured eastFacadeLandmarks",
+      "new": "1562 IFC tower 1 face 1",
+      "hitWorldM": [
+        1087.10400390625,
+        181.8760223388672,
+        56.84161376953125
+      ]
+    },
+    {
+      "gridPixel": [
+        7,
+        1
+      ],
+      "old": "measured eastFacadeLandmarks",
+      "new": "1562 IFC tower 1 face 1",
+      "hitWorldM": [
+        1086.8604736328125,
+        152.94561767578125,
+        57.30386734008789
+      ]
+    },
+    {
+      "gridPixel": [
+        5,
+        2
+      ],
+      "old": "measured upperLandmarks",
+      "new": "measured upperLandmarks",
+      "hitWorldM": [
+        1520.26025390625,
+        342.04058837890625,
+        256.88623046875
+      ]
+    },
+    {
+      "gridPixel": [
+        7,
+        2
+      ],
+      "old": "measured eastFacadeLandmarks",
+      "new": "1562 IFC tower 1 face 1",
+      "hitWorldM": [
+        1086.622314453125,
+        124.67475128173828,
+        57.755496978759766
+      ]
+    }
+  ],
+  "limits": "Candidate only, exact mapped IFC footprints plus 8m margin; geometry first hit not photorealistic validation. Do not select without actual render.",
+  "actualRender": true,
+  "seconds": 83.12594938278198
+}

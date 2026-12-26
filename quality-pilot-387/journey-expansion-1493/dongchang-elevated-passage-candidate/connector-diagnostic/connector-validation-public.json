@@ -1,0 +1,645 @@
+{
+  "status": "route diagnostic plus unselected 48m ramp geometry; no continuous physical route promoted",
+  "strictRoute": {
+    "from": "dongchang_ferry_stop",
+    "to": "pearl_ring_viewpoint",
+    "status": "mapped candidate only, survey required",
+    "strict": true,
+    "mappedLengthM": 1714.3290272610384,
+    "startUnmappedGapM": 0.0,
+    "endUnmappedGapM": 1.085214676641495,
+    "uncorroboratedRoadLinkM": 0,
+    "mappedStepLengthM": 54.900196160920196,
+    "mappedBridgeLengthM": 241.7968683023185,
+    "edgeCount": 142,
+    "architectSourcePublicUseLengthM": 101.77963664240553,
+    "explicitMappedPedestrianLengthM": 1612.549390618633
+  },
+  "exactBridgeTraversal": {
+    "way": "1167918418",
+    "direction": "northbound from stair junction to roof branch junction",
+    "from": {
+      "node": "8496653320",
+      "rawStationM": 315.9048805298956,
+      "XZ": [
+        1206.03953967907,
+        798.7498547797945
+      ],
+      "candidateInterpolatedY": 1.9845151398152479
+    },
+    "to": {
+      "node": "4867879903",
+      "rawStationM": 214.12524388749014,
+      "XZ": [
+        1140.1727652789937,
+        722.5814950399649
+      ],
+      "candidateInterpolatedY": 1.6299999999999994
+    },
+    "lengthM": 101.77963664240545
+  },
+  "routeLegs": [
+    {
+      "wayId": "964420101",
+      "fromNode": "530695728",
+      "toNode": "8836021737",
+      "lengthM": 46.81730039244584,
+      "fromXZ": [
+        1186.9933813590033,
+        867.1254855199192
+      ],
+      "toXZ": [
+        1222.2302019995832,
+        836.7783723000476
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "964420102",
+      "fromNode": "8836021737",
+      "toNode": "8496648814",
+      "lengthM": 22.732991692173748,
+      "fromXZ": [
+        1222.2302019995832,
+        836.7783723000476
+      ],
+      "toXZ": [
+        1244.6363272790122,
+        832.9376701498569
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": "yes",
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "914661626",
+      "fromNode": "8496648814",
+      "toNode": "8920609736",
+      "lengthM": 33.598049849132494,
+      "fromXZ": [
+        1244.6363272790122,
+        832.9376701498569
+      ],
+      "toXZ": [
+        1226.5324826398125,
+        807.143737159801
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "1168223632",
+      "fromNode": "8920609736",
+      "toNode": "8496653320",
+      "lengthM": 22.941725699051258,
+      "fromXZ": [
+        1226.5324826398125,
+        807.143737159801
+      ],
+      "toXZ": [
+        1206.03953967907,
+        798.7498547797945
+      ],
+      "layer": "0",
+      "highway": "steps",
+      "bridge": "yes",
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "1167918418",
+      "fromNode": "8496653320",
+      "toNode": "4867879903",
+      "lengthM": 101.77963664240553,
+      "fromXZ": [
+        1206.03953967907,
+        798.7498547797945
+      ],
+      "toXZ": [
+        1140.1727652789937,
+        722.5814950399649
+      ],
+      "layer": "1",
+      "highway": "cycleway",
+      "bridge": "yes",
+      "tunnel": null,
+      "mapExplicitFootEvidence": false,
+      "architectPublicUseEvidence": true
+    },
+    {
+      "wayId": "964420082",
+      "fromNode": "4867879903",
+      "toNode": "8920609728",
+      "lengthM": 35.56448641594157,
+      "fromXZ": [
+        1140.1727652789937,
+        722.5814950399649
+      ],
+      "toXZ": [
+        1114.9111440000108,
+        747.5404927797557
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "964420086",
+      "fromNode": "8920609728",
+      "toNode": "8920609731",
+      "lengthM": 30.27521237773195,
+      "fromXZ": [
+        1114.9111440000108,
+        747.5404927797557
+      ],
+      "toXZ": [
+        1097.663948160001,
+        731.687855499992
+      ],
+      "layer": "1",
+      "highway": "footway",
+      "bridge": "yes",
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "964420085",
+      "fromNode": "8920609731",
+      "toNode": "8920609720",
+      "lengthM": 28.3372463319025,
+      "fromXZ": [
+        1097.663948160001,
+        731.687855499992
+      ],
+      "toXZ": [
+        1098.5301152799782,
+        704.2797143600567
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "964420084",
+      "fromNode": "8920609720",
+      "toNode": "8920588299",
+      "lengthM": 47.99772830408542,
+      "fromXZ": [
+        1098.5301152799782,
+        704.2797143600567
+      ],
+      "toXZ": [
+        1056.2307011993748,
+        697.477775190065
+      ],
+      "layer": "1",
+      "highway": "footway",
+      "bridge": "yes",
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "964420092",
+      "fromNode": "8920588299",
+      "toNode": "8920609802",
+      "lengthM": 99.56205247564714,
+      "fromXZ": [
+        1056.2307011993748,
+        697.477775190065
+      ],
+      "toXZ": [
+        986.5565987994426,
+        632.7313296700323
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "964420083",
+      "fromNode": "8920609802",
+      "toNode": "8920609778",
+      "lengthM": 320.1926220161289,
+      "fromXZ": [
+        986.5565987994426,
+        632.7313296700323
+      ],
+      "toXZ": [
+        797.3228788789202,
+        449.02330973000255
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "40779310",
+      "fromNode": "8920609778",
+      "toNode": "1721498164",
+      "lengthM": 191.56648472801342,
+      "fromXZ": [
+        797.3228788789202,
+        449.02330973000255
+      ],
+      "toXZ": [
+        667.1598528802126,
+        321.3895411799104
+      ],
+      "layer": "-1",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "160074081",
+      "fromNode": "1721498164",
+      "toNode": "1721498025",
+      "lengthM": 23.566154009077593,
+      "fromXZ": [
+        667.1598528802126,
+        321.3895411799104
+      ],
+      "toXZ": [
+        650.6074943995307,
+        334.75963764993026
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "160074075",
+      "fromNode": "1721498025",
+      "toNode": "1581175394",
+      "lengthM": 169.1968208074585,
+      "fromXZ": [
+        650.6074943995307,
+        334.75963764993026
+      ],
+      "toXZ": [
+        590.2613455990423,
+        218.53665084990055
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "40779319",
+      "fromNode": "1581175394",
+      "toNode": "1581175309",
+      "lengthM": 38.16815313776317,
+      "fromXZ": [
+        590.2613455990423,
+        218.53665084990055
+      ],
+      "toXZ": [
+        560.0216429593721,
+        199.18841799002396
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "144572946",
+      "fromNode": "1581175309",
+      "toNode": "1581175407",
+      "lengthM": 49.34830929056056,
+      "fromXZ": [
+        560.0216429593721,
+        199.18841799002396
+      ],
+      "toXZ": [
+        557.6135079989594,
+        160.4362899200158
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "144572942",
+      "fromNode": "1581175407",
+      "toNode": "1721498186",
+      "lengthM": 11.601034530917582,
+      "fromXZ": [
+        557.6135079989594,
+        160.4362899200158
+      ],
+      "toXZ": [
+        561.6492756801322,
+        149.5598667298699
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "761958533",
+      "fromNode": "1721498186",
+      "toNode": "10142190672",
+      "lengthM": 97.31283860736701,
+      "fromXZ": [
+        561.6492756801322,
+        149.5598667298699
+      ],
+      "toXZ": [
+        649.6271074395711,
+        110.10639304997135
+      ],
+      "layer": "0",
+      "highway": "residential",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "1108464066",
+      "fromNode": "10142190672",
+      "toNode": "84487663",
+      "lengthM": 24.86155740669548,
+      "fromXZ": [
+        649.6271074395711,
+        110.10639304997135
+      ],
+      "toXZ": [
+        671.7096098392761,
+        98.68447882977885
+      ],
+      "layer": "0",
+      "highway": "residential",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "10211595",
+      "fromNode": "84487663",
+      "toNode": "3283676143",
+      "lengthM": 10.758493498488388,
+      "fromXZ": [
+        671.7096098392761,
+        98.68447882977885
+      ],
+      "toXZ": [
+        681.0280451192853,
+        93.30749581982816
+      ],
+      "layer": "0",
+      "highway": "tertiary",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "165367173",
+      "fromNode": "3283676143",
+      "toNode": "1769172096",
+      "lengthM": 12.830787680768855,
+      "fromXZ": [
+        681.0280451192853,
+        93.30749581982816
+      ],
+      "toXZ": [
+        687.3386912793135,
+        104.473363229797
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "165367178",
+      "fromNode": "1769172096",
+      "toNode": "1769171939",
+      "lengthM": 216.30930987687634,
+      "fromXZ": [
+        687.3386912793135,
+        104.473363229797
+      ],
+      "toXZ": [
+        878.6378866389495,
+        3.5129927997550503
+      ],
+      "layer": "0",
+      "highway": "footway",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "40779182",
+      "fromNode": "1769171939",
+      "toNode": "9120912932",
+      "lengthM": 8.248995749491908,
+      "fromXZ": [
+        878.6378866389495,
+        3.5129927997550503
+      ],
+      "toXZ": [
+        884.7010564801435,
+        -1.8083278599406654
+      ],
+      "layer": "0",
+      "highway": "pedestrian",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "166125934",
+      "fromNode": "9120912932",
+      "toNode": "1785693354",
+      "lengthM": 31.95847046186894,
+      "fromXZ": [
+        884.7010564801435,
+        -1.8083278599406654
+      ],
+      "toXZ": [
+        906.650302399644,
+        -6.784541949953985
+      ],
+      "layer": "1",
+      "highway": "steps",
+      "bridge": null,
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    },
+    {
+      "wayId": "48876367",
+      "fromNode": "1785693354",
+      "toNode": "1785693361",
+      "lengthM": 38.80256527904434,
+      "fromXZ": [
+        906.650302399644,
+        -6.784541949953985
+      ],
+      "toXZ": [
+        941.7062749601396,
+        8.177497730080754
+      ],
+      "layer": "3",
+      "highway": "footway",
+      "bridge": "yes",
+      "tunnel": null,
+      "mapExplicitFootEvidence": true,
+      "architectPublicUseEvidence": false
+    }
+  ],
+  "firstMainConnection": {
+    "stairOSM": "1168223632",
+    "stairsMappedPlanM": 22.941725699051258,
+    "topMappedNode": {
+      "node": "8496653320",
+      "rawStationM": 315.9048805298956,
+      "XZ": [
+        1206.03953967907,
+        798.7498547797945
+      ],
+      "candidateInterpolatedY": 1.9845151398152479
+    },
+    "tomodelEdgeStationM": 320.0150155318328,
+    "lowerMappedNode": "8920609736",
+    "lowerThresholdLevelVerified": false,
+    "candidateRiseOnlyM": 5.444108111829196
+  },
+  "northMainConnection": {
+    "joinWay": "964420082",
+    "mappedEndpoint": {
+      "node": "4867879903",
+      "rawStationM": 214.12524388749014,
+      "XZ": [
+        1140.1727652789937,
+        722.5814950399649
+      ],
+      "candidateInterpolatedY": 1.6299999999999994
+    },
+    "publishedNorthRoofDatumM": 9.6,
+    "candidateRoofY": 1.6299999999999994,
+    "candidateMatchAtMainM": 4.440892098500626e-16,
+    "priorRoofPathWayIds": [
+      "964420082",
+      "964420086",
+      "964420085"
+    ],
+    "unmodeledLengthM": 94.17694512557603,
+    "guardIssue": {
+      "pointXZ": [
+        1137.2548682353768,
+        725.5965738177891
+      ],
+      "candidateMainEdgeStationM": 214.10487534207297,
+      "candidateSideNormalSign": 1,
+      "distanceAlong964420082M": 31.368676220802406,
+      "unbrokenMainGuardAtThisConnection": true,
+      "meshPromotion": "Need actual grade-matched platform, confirmed physical guard break and connection; leave no claimed passage."
+    }
+  },
+  "northApproachRampDiagnostic": {
+    "osmWay": "964420084",
+    "lengthM": 47.99772830408543,
+    "publishedNorthWalkingApproachM": 48,
+    "differenceM": -0.002271695914572547,
+    "startNode": "8920588299",
+    "endNode": "8920609720",
+    "sourceRelativeHeightIncreaseM": 4.2299999999999995,
+    "interpolationSlopeAssumed": 0.08812917088911382,
+    "adoptedNorthCycleDatumTransform": -7.970000000000001,
+    "candidateStartY": -2.6,
+    "candidateEndY": 1.6299999999999994,
+    "publishedTotalNarrowWidthM": 2.7,
+    "mesh": {
+      "verts": 8982,
+      "triangles": 14672,
+      "closedPositiveComponents": 823,
+      "minTriangleDoubleAreaM2": 0.0003916298446711153,
+      "materialTriangles": {
+        "warm gray paving": 480,
+        "silver-gray steel box fascia": 328,
+        "pale green fin face": 5296,
+        "silver-gray rectangular tube edge": 8408,
+        "dark gray underside steel": 160
+      },
+      "boundsXYZ": [
+        [
+          1055.33740234375,
+          -3.0799999237060547,
+          696.4185791015625
+        ],
+        [
+          1099.3228759765625,
+          2.799790143966675,
+          710.2527465820312
+        ]
+      ]
+    },
+    "preliminaryEngineeringCorrespondenceNotSurvey": true,
+    "candidateMainNearOverlapPairsBelow2_5mDelta": 276,
+    "candidateMinCenterlineDistanceM": 3.0171441696317047,
+    "allClosestRampPointsSideNegativeNormal": true,
+    "hypothetical3mCycleOnlyMainEnvelopeOverlapPairsBelow2_5m": 0,
+    "limitations": "Published start/end datums and near-exact 48m length strongly support correspondence; actual station height profile and bridge shape unknown. Existing main candidate is wide symmetric and overlaps this physically separate ramp; no integration authorized or selected. Do not render ramp with present main. Actual walking branch and cycling/run lane offset needs plan/elevation registration."
+  },
+  "unknowns": [
+    "Actual lower ferry exit threshold/pontoon and underground passage geometry and elevation",
+    "Height/width and opening of roof plateau connectors 964420082/086/085",
+    "Proof of public lane access and physical widths for 1167918418 despite architect-documented public bridge",
+    "Ground profile and lower connection of north walking approach, incl way964420092",
+    "Height and accessible route of later footways, marked sidewalk segments, steps and ring ingress"
+  ],
+  "limits": "No new measured grade, no actual ray/visual proof of surrounding scene, no invented height for unresolved roof path ways; local ramp diagnostic is source-endpoint-constrained but unselected."
+}
