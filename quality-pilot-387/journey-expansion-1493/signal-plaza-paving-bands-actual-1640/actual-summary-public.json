@@ -1,0 +1,31 @@
+{
+  "actualRender": true,
+  "seconds": 105.04784798622131,
+  "camera": [
+    206.21428981567811,
+    1.0758535105904907,
+    539.7555569419028
+  ],
+  "expandedFOVHalfAnglesDeg": [
+    55.42755441384926,
+    45.95408607592341
+  ],
+  "hiddenMeshFreedCount": 57,
+  "omittedOutsideExpandedFrustumCount": 4806,
+  "newPavingTriangles": 2119,
+  "newPavingAreaM2": 355.13457021000966,
+  "newSourceTextureAreaM2": 110.71679007315596,
+  "newFloorFirstHits": {
+    "1637 continuous paving bands candidate": 104,
+    "1633 source-shell young tree crown": 1
+  },
+  "priorGroundFirstHits": {
+    "1622 bounded local sloped lower plaza": 18,
+    "1622 observed L bench candidate": 2
+  },
+  "priorStairFirstHits": {
+    "1622 eleven observed upper stair nosings": 42
+  },
+  "visualAssessment": "Actual bounded 512 texture-cap candidate now shows continuous middle seating strip and bench/tree relation; foreground loses much of previous texture detail, adjacent street remains unmodeled, and broad background generic. Reject as realism-selected. Preserve qualified old texture support where it overlaps and new atlas has no corroboration. RGB-only OIDN preview separate from raw. Frustum-culling affects indirect illumination, not independent photometric comparison.",
+  "limits": "Only ephemeral candidate visualization. Direct-view bbox test with 23 degree margin; indirect reflections/occlusion/color can change, no same-scene photometric comparison or route certification."
+}
