@@ -1,0 +1,108 @@
+{
+  "description": "Sparse multiview crown volume. No generic crown, full hull, trunk, or walkable claim. 0.70m occupancy only where \u22653 training silhouettes and \u22642.6m from depth patches independently corroborated by different reference sweeps. Reserves not used in masks/depth selection.",
+  "training": [
+    55,
+    58,
+    62,
+    65,
+    68
+  ],
+  "reserve69": 69,
+  "reserve2": "2248926842645933",
+  "rawPatchCount": 75,
+  "crossReferencePatchCount": 57,
+  "patchReferenceCounts": {
+    "55": 16,
+    "58": 31,
+    "62": 4,
+    "65": 6,
+    "68": 0
+  },
+  "voxelCount": 3346,
+  "voxelSpacingM": 0.7,
+  "volumeM3": 1147.6779999999997,
+  "voxelBoundsXYZ": [
+    [
+      106.4,
+      1.4,
+      429.79999999999995
+    ],
+    [
+      126.70000000000009,
+      12.6,
+      454.99999999999955
+    ]
+  ],
+  "voteCounts": {
+    "3": 247,
+    "4": 528,
+    "5": 2571
+  },
+  "distanceSupportM": [
+    0.09508442339266936,
+    1.8091983420855826,
+    2.447878392607426,
+    2.5999494288244445
+  ],
+  "meshVertices": 2809,
+  "meshTriangles": 5700,
+  "silhouetteValidation": {
+    "55": {
+      "observedMaskPixels": 7116,
+      "projectedPixels": 6898,
+      "overlapPixels": 5986,
+      "precision": 0.8677877645694404,
+      "recall": 0.8412029229904441,
+      "IoU": 0.7456402590931739
+    },
+    "58": {
+      "observedMaskPixels": 7635,
+      "projectedPixels": 4466,
+      "overlapPixels": 4045,
+      "precision": 0.9057321988356472,
+      "recall": 0.5297969875573019,
+      "IoU": 0.5021102284011917
+    },
+    "62": {
+      "observedMaskPixels": 4615,
+      "projectedPixels": 2900,
+      "overlapPixels": 2422,
+      "precision": 0.8351724137931035,
+      "recall": 0.5248104008667389,
+      "IoU": 0.47555468289809544
+    },
+    "65": {
+      "observedMaskPixels": 3123,
+      "projectedPixels": 2233,
+      "overlapPixels": 1916,
+      "precision": 0.8580385132109271,
+      "recall": 0.6135126480947807,
+      "IoU": 0.5569767441860465
+    },
+    "68": {
+      "observedMaskPixels": 2477,
+      "projectedPixels": 1801,
+      "overlapPixels": 1538,
+      "precision": 0.8539700166574126,
+      "recall": 0.6209123940250303,
+      "IoU": 0.5613138686131387
+    },
+    "69": {
+      "observedMaskPixels": 2522,
+      "projectedPixels": 1728,
+      "overlapPixels": 1473,
+      "precision": 0.8524305555555556,
+      "recall": 0.58406026962728,
+      "IoU": 0.5304285199855959
+    },
+    "reserve2": {
+      "observedMaskPixels": 6659,
+      "projectedPixels": 3694,
+      "overlapPixels": 3249,
+      "precision": 0.8795343800757985,
+      "recall": 0.4879110977624268,
+      "IoU": 0.45734797297297297
+    }
+  },
+  "limits": "Patch depth is approximate epipolar resized NCC, not dense pixel-exact stereo. Distinct-reference filtering reduces unstable aliases. 3-camera support plus depth bound excludes much of unresolved canopy; keep gaps. Mask outlines hand traced conservatively with dark-green gate. Reserve mask comparison measures only observed dark group; occluded lower leaves not represented. Voxel envelope is diagnostic; do not render as blocky leaf proxy. Terrain/trunks separate and not modeled."
+}

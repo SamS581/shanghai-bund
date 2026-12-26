@@ -1,0 +1,322 @@
+{
+  "limits": "Actual first-hit rays and existing scene bounding/nearest vertex diagnostics, not surveyed tree or trunk locations. Candidate large group depth unidentified. No scene changes.",
+  "candidateAnchors": {
+    "peak": [
+      105.43,
+      14.14,
+      432.04
+    ],
+    "leftShoulder": [
+      104.36,
+      9.35,
+      445.62
+    ],
+    "saddle": [
+      111.79,
+      9.46,
+      410.05
+    ]
+  },
+  "nearExistingFoliage": [],
+  "supportRays": [
+    {
+      "anchor": "peak",
+      "horizontalOffsetM": -3,
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          102.43000030517578,
+          -3.579557418823242,
+          432.0400085449219
+        ]
+      },
+      "lowRay": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          102.43000030517578,
+          -3.5795552730560303,
+          432.0400085449219
+        ]
+      }
+    },
+    {
+      "anchor": "peak",
+      "horizontalOffsetM": 0,
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          105.43000030517578,
+          -3.6247711181640625,
+          432.0400085449219
+        ]
+      },
+      "lowRay": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          105.43000030517578,
+          -3.624772548675537,
+          432.0400085449219
+        ]
+      }
+    },
+    {
+      "anchor": "peak",
+      "horizontalOffsetM": 3,
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          108.43000030517578,
+          -3.6735153198242188,
+          432.0400085449219
+        ]
+      },
+      "lowRay": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          108.43000030517578,
+          -3.6735148429870605,
+          432.0400085449219
+        ]
+      }
+    },
+    {
+      "anchor": "leftShoulder",
+      "horizontalOffsetM": -3,
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          101.36000061035156,
+          -3.8687610626220703,
+          445.6199951171875
+        ]
+      },
+      "lowRay": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          101.36000061035156,
+          -3.868762731552124,
+          445.6199951171875
+        ]
+      }
+    },
+    {
+      "anchor": "leftShoulder",
+      "horizontalOffsetM": 0,
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          104.36000061035156,
+          -3.9378662109375,
+          445.6199951171875
+        ]
+      },
+      "lowRay": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          104.36000061035156,
+          -3.9378652572631836,
+          445.6199951171875
+        ]
+      }
+    },
+    {
+      "anchor": "leftShoulder",
+      "horizontalOffsetM": 3,
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          107.36000061035156,
+          -4.009122848510742,
+          445.6199951171875
+        ]
+      },
+      "lowRay": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          107.36000061035156,
+          -4.009122848510742,
+          445.6199951171875
+        ]
+      }
+    },
+    {
+      "anchor": "saddle",
+      "horizontalOffsetM": -3,
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          108.79000091552734,
+          -3.4001617431640625,
+          410.04998779296875
+        ]
+      },
+      "lowRay": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          108.79000091552734,
+          -3.400163412094116,
+          410.04998779296875
+        ]
+      }
+    },
+    {
+      "anchor": "saddle",
+      "horizontalOffsetM": 0,
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          111.79000091552734,
+          -3.4008655548095703,
+          410.04998779296875
+        ]
+      },
+      "lowRay": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          111.79000091552734,
+          -3.400865077972412,
+          410.04998779296875
+        ]
+      }
+    },
+    {
+      "anchor": "saddle",
+      "horizontalOffsetM": 3,
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          114.79000091552734,
+          -3.405454635620117,
+          410.04998779296875
+        ]
+      },
+      "lowRay": {
+        "object": "1656 continuous graded mapped terrain",
+        "xyz": [
+          114.79000091552734,
+          -3.405454635620117,
+          410.04998779296875
+        ]
+      }
+    }
+  ],
+  "lowerStreetDarkRegionRayAudit": {
+    "pose": {
+      "name": "mapped-footway",
+      "xyz": [
+        117.7193,
+        -3.9393917083740235,
+        532.7007
+      ],
+      "ground": {
+        "name": "1656 continuous graded mapped terrain",
+        "xyz": [
+          117.71929931640625,
+          -5.589391708374023,
+          532.70068359375
+        ],
+        "distance": 10.58939166143539,
+        "face": 6360
+      },
+      "forwardFirstHit": {
+        "name": "1651 Signal Tower source-constrained",
+        "xyz": [
+          154.83734130859375,
+          0.8499798774719238,
+          503.9020690917969
+        ],
+        "distance": 47.22337632707466,
+        "face": 421
+      },
+      "target": [
+        156,
+        1,
+        503
+      ],
+      "eyeHeightM": 1.65
+    },
+    "target": [
+      170.0,
+      -1.8,
+      497.0
+    ],
+    "histogram": [
+      {
+        "object": "1656 continuous graded mapped terrain",
+        "material": "1651 lower stone and city land, inferred grade",
+        "count": 172
+      },
+      {
+        "object": "1656 continuous graded mapped terrain",
+        "material": "1651 mapped carriageway micro-asphalt",
+        "count": 138
+      },
+      {
+        "object": "1651 Signal Tower source-constrained",
+        "material": "1651 Signal Tower cream painted concrete and pale broad brick j",
+        "count": 9
+      },
+      {
+        "object": "730 simulated city-bus 1 body",
+        "material": "730 city-bus paint_body",
+        "count": 8
+      },
+      {
+        "object": "730 simulated city-bus 1 glass_side_L",
+        "material": "730 city-bus glass",
+        "count": 8
+      },
+      {
+        "object": "1651 Signal Tower source-constrained",
+        "material": "1651 Signal Tower red-brown ceramic brick band",
+        "count": 7
+      },
+      {
+        "object": "730 simulated city-bus 1 body",
+        "material": "730 city-bus trim_matte_body",
+        "count": 7
+      },
+      {
+        "object": "1651 retaining edges and inferred non-notch guard",
+        "material": "1651 inferred retaining wall pale granite",
+        "count": 6
+      },
+      {
+        "object": "none",
+        "material": "none",
+        "count": 3
+      },
+      {
+        "object": "1651 Signal Tower source-constrained",
+        "material": "1651 Signal Tower dark brown timber frame",
+        "count": 1
+      },
+      {
+        "object": "1651 Signal Tower source-constrained",
+        "material": "1651 Signal Tower dark reflective glazing",
+        "count": 1
+      },
+      {
+        "object": "730 simulated city-bus 1 body",
+        "material": "730 city-bus trim_gloss_body",
+        "count": 1
+      },
+      {
+        "object": "730 simulated city-bus 1 wheel_FL_mesh",
+        "material": "730 city-bus tire",
+        "count": 1
+      },
+      {
+        "object": "730 simulated city-bus 1 wheel_FL_mesh",
+        "material": "730 city-bus rim_paint",
+        "count": 1
+      },
+      {
+        "object": "1637 continuous paving bands candidate",
+        "material": "1637 dark granite seating band",
+        "count": 1
+      }
+    ],
+    "sampleCount": 364
+  }
+}

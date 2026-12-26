@@ -1,0 +1,265 @@
+{
+  "description": "Dominant visible dark mature-tree canopy lobe behind Signal Tower; group envelope, not measured individual tree. No geometry generated without terrain and trunk support. Multiple crop silhouettes and independent appearance reserve2, no holdout fitting.",
+  "frame": "project local XYZ meters Y up",
+  "training": [
+    55,
+    58,
+    62,
+    65,
+    68
+  ],
+  "reserve69": 69,
+  "reserve2Id": "2248926842645933",
+  "axisAlongXZ": [
+    0.5435487887790444,
+    0.8393775754788984
+  ],
+  "axisCrossXZ": [
+    -0.8393775754788984,
+    0.5435487887790444
+  ],
+  "nearLobeEnvelopeXYZAndRadii": [
+    101.82154125517314,
+    7.918325509930761,
+    423.01781235061503,
+    24.99999999999535,
+    7.0426105275110205,
+    14.384465745688146
+  ],
+  "envelopeVariants": [
+    {
+      "maxLongitudinalRadiusPriorM": 15,
+      "parametersXYZAndRadii": [
+        105.76680822578477,
+        7.727106609563758,
+        427.91084388008926,
+        14.999999999999998,
+        6.838468322245951,
+        14.470114864578333
+      ],
+      "trainMedianPx": 1.4917023651707382,
+      "reserve69ResidualPx": [
+        0.5053704958735352,
+        -1.9875474525824757,
+        2.1640483158181496,
+        -4.319321494902056
+      ],
+      "reserve2BoundsXYXY": [
+        540.4853263611133,
+        392.24893152284153,
+        656.0402101491197,
+        443.10776956610306
+      ],
+      "reserve2ResidualPx": [
+        5.485326361113266,
+        -2.7510684771584692,
+        -11.95978985088027,
+        -1.8922304338969411
+      ]
+    },
+    {
+      "maxLongitudinalRadiusPriorM": 20,
+      "parametersXYZAndRadii": [
+        103.83900208778229,
+        7.82384436413613,
+        425.56030691766387,
+        19.999999999999996,
+        6.941415513267835,
+        14.456813882339128
+      ],
+      "trainMedianPx": 1.4625950241974692,
+      "reserve69ResidualPx": [
+        0.6645473066638488,
+        -2.075901560649811,
+        1.78347822104422,
+        -4.364655201160986
+      ],
+      "reserve2BoundsXYXY": [
+        540.5303687192707,
+        392.2536187231848,
+        656.9870232303599,
+        443.06200752603553
+      ],
+      "reserve2ResidualPx": [
+        5.530368719270655,
+        -2.746381276815214,
+        -11.01297676964009,
+        -1.9379924739644707
+      ]
+    },
+    {
+      "maxLongitudinalRadiusPriorM": 25,
+      "parametersXYZAndRadii": [
+        101.82154316389034,
+        7.918325332595968,
+        423.0178142858725,
+        24.99999999999898,
+        7.0426103510783475,
+        14.384465162285604
+      ],
+      "trainMedianPx": 1.5407512290893237,
+      "reserve69ResidualPx": [
+        0.945288099741731,
+        -2.169489190790955,
+        1.3758531855739307,
+        -4.4108788044682115
+      ],
+      "reserve2BoundsXYXY": [
+        540.4963567002783,
+        392.2201976465573,
+        658.0811543216743,
+        443.01630164235166
+      ],
+      "reserve2ResidualPx": [
+        5.496356700278284,
+        -2.779802353442676,
+        -9.918845678325738,
+        -1.9836983576483362
+      ]
+    },
+    {
+      "maxLongitudinalRadiusPriorM": 30,
+      "parametersXYZAndRadii": [
+        99.32560696927159,
+        8.038611880249723,
+        419.93660385213843,
+        29.999999217231583,
+        7.170917911055762,
+        14.328205804031025
+      ],
+      "trainMedianPx": 1.5880461333331368,
+      "reserve69ResidualPx": [
+        1.1379465621398595,
+        -2.285124050632703,
+        0.9235316313863109,
+        -4.465673636873589
+      ],
+      "reserve2BoundsXYXY": [
+        540.4246998602631,
+        392.21373173116996,
+        659.2463906079719,
+        442.9619238133758
+      ],
+      "reserve2ResidualPx": [
+        5.424699860263104,
+        -2.7862682688300424,
+        -8.753609392028125,
+        -2.0380761866242096
+      ]
+    },
+    {
+      "maxLongitudinalRadiusPriorM": 35,
+      "parametersXYZAndRadii": [
+        96.44779414956027,
+        8.179914022945905,
+        416.43072851506736,
+        34.99999999999999,
+        7.319910817770965,
+        14.271083776793118
+      ],
+      "trainMedianPx": 1.5433360495007946,
+      "reserve69ResidualPx": [
+        1.2624566680525504,
+        -2.4268174107027107,
+        0.3759432168044441,
+        -4.529208034995918
+      ],
+      "reserve2BoundsXYXY": [
+        540.3685029108757,
+        392.1653261693924,
+        660.3831249791193,
+        442.89765835502396
+      ],
+      "reserve2ResidualPx": [
+        5.368502910875691,
+        -2.834673830607585,
+        -7.616875020880684,
+        -2.102341644976036
+      ]
+    }
+  ],
+  "reserve2ApproxBoundsXYXY": [
+    535,
+    395,
+    668,
+    445
+  ],
+  "featureTriangulations": {
+    "nearTop": {
+      "xyz": [
+        105.4272615584008,
+        14.140221556989209,
+        432.0417064663614
+      ],
+      "trainingResidualPx": {
+        "55": 0.7299639120744207,
+        "58": 0.8524465106299826,
+        "62": 1.7879318426355018,
+        "65": 0.7621646729366794,
+        "68": 1.920952365889349
+      },
+      "reserve69ResidualPx": 3.522498100244917,
+      "reserve2ProjectedXY": [
+        579.5460016371771,
+        394.1046030909939
+      ]
+    },
+    "leftShoulder": {
+      "xyz": [
+        104.36280148132475,
+        9.346163667758972,
+        445.6239593673722
+      ],
+      "trainingResidualPx": {
+        "55": 12.129344729088357,
+        "58": 2.166279387424996,
+        "62": 3.0283215126395047,
+        "65": 0.3925251372856447,
+        "68": 6.757060252532486
+      },
+      "reserve69ResidualPx": 6.376396702436387,
+      "reserve2ProjectedXY": [
+        537.3933023175292,
+        410.7383881260497
+      ]
+    },
+    "saddle": {
+      "xyz": [
+        111.79203795459786,
+        9.458784650532763,
+        410.0511808214593
+      ],
+      "trainingResidualPx": {
+        "58": 5.658502334006843,
+        "62": 5.4039862979532485,
+        "65": 5.549032466005103,
+        "68": 5.713178896074827
+      },
+      "reserve69ResidualPx": 5.504471208200904,
+      "reserve2ProjectedXY": [
+        662.7094386044216,
+        411.1912456110463
+      ]
+    },
+    "farTop": {
+      "xyz": [
+        99.02927934132595,
+        11.357387041295745,
+        377.9137512457179
+      ],
+      "trainingResidualPx": {
+        "58": 4.854635828958699,
+        "62": 5.038768722575933,
+        "65": 4.049188719385528,
+        "68": 6.334448196838951
+      },
+      "reserve69ResidualPx": 2.809480779869165,
+      "reserve2ProjectedXY": [
+        702.1187678403181,
+        409.7743431183861
+      ]
+    }
+  },
+  "groundSupport": "Trunks and root locations hidden by lower orange trees/hedge, traffic and people. Existing selected mature-tree geometry unavailable in restored directory; integrator must inspect scene for duplication and terrain. Crown envelope Y0.88..14.96 does not establish ground plane; no tree proxies or stems placed. Width/length are contiguous canopy row visual bounds, not tree diameters. Ground check only at candidate representative points if needed.",
+  "uncertainties": "Dominant lobe edge merges adjacent trees; lower edge may be occluded. 25m radius fit is at imposed bound, so 15\u201335m sensitivity variants included. Near peak is much more reliable than individual tree extent. Far top and saddle unstable, not exact correspondences."
+}

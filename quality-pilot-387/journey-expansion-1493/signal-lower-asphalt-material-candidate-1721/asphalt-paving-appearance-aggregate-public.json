@@ -1,0 +1,141 @@
+{
+  "source": "2026 west-facing corrected original panorama crops source67,68,69; 900\u00d7600 at f=600; date/time photographed dusk; training only, no reserves",
+  "method": "Two bare polygons per material per camera, manually selected to avoid vehicles, trees, people and lane paint. Retain RGB channel span / maximum <0.33 and within 8th\u201392nd patch brightness percentile. Median camera quantiles equal weight per view. sRGB transfer decoded per channel. Photographic exposure, sky reflection and local illumination not calibrated; not intrinsic albedo. Close adjacent cameras do not independently establish material or view invariance.",
+  "materials": {
+    "asphalt": {
+      "retainedPixelCount": 1730,
+      "perViewMedianSRGB": [
+        [
+          79.0,
+          69.0,
+          58.0
+        ],
+        [
+          73.0,
+          62.0,
+          53.0
+        ],
+        [
+          74.0,
+          63.0,
+          54.0
+        ]
+      ],
+      "medianViewSRGBQuantiles": [
+        [
+          45.0,
+          37.0,
+          32.0
+        ],
+        [
+          74.0,
+          63.0,
+          54.0
+        ],
+        [
+          94.0,
+          80.0,
+          67.0
+        ]
+      ],
+      "medianViewLinearQuantiles": [
+        [
+          0.026241221894849898,
+          0.018500220128379697,
+          0.014443843596092545
+        ],
+        [
+          0.06847816984440017,
+          0.04970656598412723,
+          0.03688945040110004
+        ],
+        [
+          0.1119324278369056,
+          0.08021982031446832,
+          0.05612849004960009
+        ]
+      ]
+    },
+    "paving": {
+      "retainedPixelCount": 17235,
+      "perViewMedianSRGB": [
+        [
+          170.0,
+          160.0,
+          155.0
+        ],
+        [
+          163.0,
+          156.0,
+          155.0
+        ],
+        [
+          163.0,
+          158.0,
+          159.0
+        ]
+      ],
+      "medianViewSRGBQuantiles": [
+        [
+          154.0,
+          148.0,
+          148.0
+        ],
+        [
+          163.0,
+          158.0,
+          155.0
+        ],
+        [
+          172.0,
+          164.0,
+          161.0
+        ]
+      ],
+      "medianViewLinearQuantiles": [
+        [
+          0.32314320911295075,
+          0.2961382707983211,
+          0.2961382707983211
+        ],
+        [
+          0.3662525955988395,
+          0.3419144249086609,
+          0.3277780980565422
+        ],
+        [
+          0.41254261348390375,
+          0.3712376804741491,
+          0.3564001441459435
+        ]
+      ]
+    }
+  },
+  "candidateMaterialValues": {
+    "asphaltLinearDiffuse": [
+      0.1,
+      0.095,
+      0.085
+    ],
+    "asphaltFallbackIfDim": [
+      0.12,
+      0.11,
+      0.1
+    ],
+    "asphaltRoughness": [
+      0.76,
+      0.92
+    ],
+    "pavingLinearDiffuse": [
+      0.4,
+      0.39,
+      0.38
+    ],
+    "pavingRoughness": [
+      0.65,
+      0.84
+    ],
+    "notes": "Trial appearance targets only. Preserve existing geometrical seams/normal detail; no night exposure or true base color inferred from dusk; do not apply these across all other plazas or roads. Keep actual day/night illumination separate. Use broad modest linear variation, not black noise. Asphalt p10 is likely mixture of casting shadows/texture; not albedo. Check whole-photo reserves and translated views before selection."
+  },
+  "asphaltToPavingPhotoLuminanceRatio": 0.15249026621265466
+}
