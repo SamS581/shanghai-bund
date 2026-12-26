@@ -1,0 +1,46 @@
+{
+  "A": {
+    "mesh": "near-lantern-A-stone-pier-candidate.npz",
+    "triangles": 12,
+    "boundsXYZ": [
+      [
+        189.0939178466797,
+        -2.8446028232574463,
+        486.58544921875
+      ],
+      [
+        190.30567932128906,
+        -1.7337498664855957,
+        488.0961608886719
+      ]
+    ],
+    "topY": -1.7337498551180985,
+    "bottomY": -2.84460292810809,
+    "heightM": 1.1108530729899915,
+    "widthM": 1.4616940335685413,
+    "depthM": 0.513046090826077,
+    "scope": "bounded stone pier only; no new railing or ground"
+  },
+  "B": {
+    "mesh": "near-lantern-B-stone-pier-candidate.npz",
+    "triangles": 60,
+    "boundsXYZ": [
+      [
+        196.6491241455078,
+        -2.924741506576538,
+        498.255859375
+      ],
+      [
+        197.9525909423828,
+        -1.7880022525787354,
+        499.873291015625
+      ]
+    ],
+    "topY": -1.7880022966493991,
+    "bottomY": -2.9247415715842973,
+    "heightM": 1.1367392749348983,
+    "widthM": 1.596113085505581,
+    "depthM": 0.5142101430816622,
+    "scope": "bounded stone pier only; no new railing or ground"
+  }
+}
