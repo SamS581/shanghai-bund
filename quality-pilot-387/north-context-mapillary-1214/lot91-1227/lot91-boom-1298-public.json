@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "pivot": "leftPivot",
+      "pivotWorldM": [
+        1176.6857992122063,
+        319.39624890421277,
+        -1745.7335998665083
+      ],
+      "representativeBoomTipWorldM": [
+        1195.0922860583917,
+        343.84195746613676,
+        -1775.2899875173302
+      ],
+      "modeledBoomLengthM": 42.54375954330999,
+      "sourceEarlyMedianErrorPx": 1.8388820508113124,
+      "mastSiteClearanceM": 9.314820458117214,
+      "limits": "Approximate visual accessory reconstructed from early low-resolution source contour; length prior and representative orientation inferred, not exact machinery design."
+    },
+    {
+      "pivot": "rightPivot",
+      "pivotWorldM": [
+        1205.0075852129057,
+        326.1054659303817,
+        -1714.6139698426039
+      ],
+      "representativeBoomTipWorldM": [
+        1147.3974273199956,
+        358.77146262749545,
+        -1670.4990035631258
+      ],
+      "modeledBoomLengthM": 79.57466859812466,
+      "sourceEarlyMedianErrorPx": 3.367583606419758,
+      "mastSiteClearanceM": 25.301882643573574,
+      "limits": "Approximate visual accessory reconstructed from early low-resolution source contour; length prior and representative orientation inferred, not exact machinery design."
+    }
+  ],
+  "limits": "Both mast pivots located within mapped construction parcel. Boom directions varied in actual source sequence; representative static geometry only, no current construction claim. Adjacent-day close source confirms luffing lattice boom style."
+}

@@ -7,9 +7,14 @@ import bpy,json,os,numpy as np,math
 from pathlib import Path
 from mathutils import Vector
 p=Path.cwd()/'quality-pilot-387';d=p/'hsbc-pedestal-1283';r=json.load(open(p/'hsbc-front-646/portico-fit-647-private.json'));C=np.array(r['centerXZ']);ang=np.deg2rad(r['eastNormalAngleDeg']);E=Vector((np.cos(ang),-np.sin(ang),0));N=Vector((np.sin(ang),np.cos(ang),0));O=Vector((C[0],-C[1],0));old=bpy.data.objects.get('landmark 178407325 part 5');assert old and old.type=='MESH';a=[old.matrix_world@q.co for q in old.data.vertices];ns=np.array([(q-O).dot(N) for q in a]);es=np.array([(q-O).dot(E) for q in a]);ys=np.array([q.z for q in a]);lo,hi=float(ns.min()),float(ns.max());y0,y1=float(ys.min()),float(ys.max());ed=float(np.median(es));W=hi-lo;H=y1-y0
-assert W>5 and 20<y0<40 and 2<H<12 and np.ptp(es)<.25,(W,H,np.ptp(es),y0,y1)
+# Correct small difference between old facade normal and portico reference by
+# fitting the actual front surface in east/north coordinates. Preserve its
+# sloped depth and only bound the residual of that planar fit.
+slope,ed0=np.linalg.lstsq(np.column_stack([ns,np.ones_like(ns)]),es,rcond=None)[0]
+eResidual=es-(slope*ns+ed0)
+assert W>5 and 20<y0<40 and 2<H<12 and np.ptp(eResidual)<.08,(W,H,float(np.ptp(eResidual)),y0,y1)
 objects=[]
-def world(u,v,depth=0.):return O+E*(ed+depth)+N*(hi-u*W)+Vector((0,0,y0+v*H))
+def world(u,v,depth=0.):return O+E*(ed0+slope*(hi-u*W)+depth)+N*(hi-u*W)+Vector((0,0,y0+v*H))
 def material(name,col,rough=.75,em=.0):
  ma=bpy.data.materials.new('1285 '+name);ma.use_nodes=True;b=ma.node_tree.nodes.get('Principled BSDF');b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Emission Color'].default_value=(col[0],col[1]*.76,col[2]*.50,1);b.inputs['Emission Strength'].default_value=em;return ma
 stone=material('modeled warm limestone',(.47,.43,.36),.78,.14);glass=material('modeled recessed iron lattice glass',(.045,.038,.025),.30,.08);iron=material('modeled warm black iron',(.055,.046,.034),.5,.003)
@@ -61,4 +66,4 @@ def mode(m):
  if on:old.hide_render=True
  for o in objects:o.hide_render=not on
 bpy.app.driver_namespace['apply_selected_923']=mode
-(d/'scene-1285-public.json').write_text(json.dumps({'oldObject':old.name,'mappedWidthHeightM':[W,H],'frontPolygonWorldM':[[float(w.x),float(w.z),float(-w.y)] for w in [world(u,v,0) for u,v in [(0,0),(1,0),(1,1),(0,1)]]],'sourceProportionWindow':[u0,u1,v0,v1],'recessDepthM':.55,'modeledColumns':2,'objects':len(objects),'limits':'True 3D opening and source-observed two-column proportions. Recess depth/radii and smaller details inferred. Exact texture on masonry only; night experimental, no source photo warped onto columns.'},indent=2));print('1285 physical recess',len(objects),flush=True)
+(d/'scene-1285-public.json').write_text(json.dumps({'oldObject':old.name,'mappedWidthHeightM':[W,H],'planeResidualM':float(np.ptp(eResidual)),'frontPolygonWorldM':[[float(w.x),float(w.z),float(-w.y)] for w in [world(u,v,0) for u,v in [(0,0),(1,0),(1,1),(0,1)]]],'sourceProportionWindow':[u0,u1,v0,v1],'recessDepthM':.55,'modeledColumns':2,'objects':len(objects),'limits':'True 3D opening and source-observed two-column proportions. Recess depth/radii and smaller details inferred. Exact texture on masonry only; night experimental, no source photo warped onto columns.'},indent=2));print('1285 physical recess',len(objects),flush=True)

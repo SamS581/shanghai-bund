@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "regions": {
+        "whole": {
+          "pixels": 480000,
+          "priorMAE": 0.06296268105506897,
+          "candidateMAE": 0.0629626214504242,
+          "relativeImprovementPct": 9.466662438395446e-05
+        }
+      }
+    },
+    {
+      "case": "holdout--83",
+      "regions": {
+        "whole": {
+          "pixels": 480000,
+          "priorMAE": 0.059885747730731964,
+          "candidateMAE": 0.05988562852144241,
+          "relativeImprovementPct": 0.00019906120248824877
+        }
+      }
+    },
+    {
+      "case": "holdout-121",
+      "regions": {
+        "whole": {
+          "pixels": 480000,
+          "priorMAE": 0.07591928541660309,
+          "candidateMAE": 0.07591894268989563,
+          "relativeImprovementPct": 0.0004514356340079573
+        }
+      }
+    }
+  ],
+  "limits": "Frozen source-fit native sky trim and fixed geometric target, actual renderer. Fixed diagnostic mask reprojected by exact shared camera center and pinhole rotations into the wider actual frame. Native sky diagnostic is color-consistency rather than exact semantic truth. No walking-height source matching or photoreal claim."
+}

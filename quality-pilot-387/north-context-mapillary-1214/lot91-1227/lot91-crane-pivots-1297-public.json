@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "pivot": "leftPivot",
+      "worldXYZ": [
+        1176.6857992122063,
+        319.39624890421277,
+        -1745.7335998665083
+      ],
+      "fitMedianPx": 1.3952841931124889,
+      "sourceCheckErrorsPx": [
+        5.186842454142434,
+        3.9767973930219127
+      ],
+      "distanceFromCoreCenterM": 38.13775596787801
+    },
+    {
+      "pivot": "rightPivot",
+      "worldXYZ": [
+        1205.0075852129057,
+        326.1054659303817,
+        -1714.6139698426039
+      ],
+      "fitMedianPx": 1.046638157287341,
+      "sourceCheckErrorsPx": [
+        9.173326471880793,
+        4.477866026846653
+      ],
+      "distanceFromCoreCenterM": 38.11500193219178
+    }
+  ],
+  "limits": "Stationary crane pivot clusters approximate 2\u20135 px wide. Boom orientation varies in the actual time sequence, so a representative source-inspired configuration must be explicitly modeled, not presented as exact. Existing site/core prior and known camera control; material not fitted."
+}

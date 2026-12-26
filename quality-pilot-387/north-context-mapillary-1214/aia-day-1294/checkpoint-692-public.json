@@ -1,0 +1,13 @@
+{
+  "checkpoint": 692,
+  "scope": "As-built northern architecture and daytime appearance candidates",
+  "evidence": {
+    "AIA": "Five new 4032 x 3024 source frames; three accepted training camera refinements and one wholly withheld appearance source. Registration uses architectural silhouette controls and separate edge rows, not RGB optimization.",
+    "AIA_reserved_edge_errors_px": "0.35 to 0.81 at 1024 x 400 audit scale, down from 5.18 to 17.01; same-camera reserved rows, not independent full view geometry.",
+    "source_texture": "197734 upper-facade texels from three training cameras, requiring two agreeing sampled colors, self/other tower occlusion rejection, manual visible glass masks and upper height gating. Colors from whole-photo appearance reserve excluded. Near and unseen side materials inferred.",
+    "cranes": "Two independently triangulated Lot91 fixed mast pivots, visual-only modeled booms and lattice based on contemporary source images. Representative boom directions, dimensions and anchorage approximation, not engineering or current exact reconstruction.",
+    "surface_trim": "Three actual wider captures were rendered but do not overlap the intended northern surface diagnostic; whole-frame pixel difference negligible. No selection. Repeat target-specific cameras, not a success metric.",
+    "render_queue": "Real day appearance comparisons prepared; existing day full-scene renderer was killed for memory while crowd textures loaded, so both comparison variants now hide optional visitors and use adaptive 12-sample rendering for static architecture. Physical pedestal front plane refined from actual existing geometry, pending actual test."
+  },
+  "quality_gate": "Day material and crane field remain provisional until actual independent and translated render checks. Neither source registration nor supported atlas coverage constitutes lifelike achievement."
+}

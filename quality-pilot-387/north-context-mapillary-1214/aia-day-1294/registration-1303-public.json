@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "id": "2945957902423397",
+      "role": "train-candidate",
+      "adjustment": [
+        -5.8908828247269325,
+        -1.0667450880547111,
+        -0.7604175576354737,
+        2.3152561165434054,
+        1.2999999999999052,
+        -5.953335984079502,
+        -0.09459130060647496
+      ],
+      "fitMedianPx": 0.9606871606638094,
+      "checkRawMedianPx": 5.175287002805817,
+      "checkRegisteredMedianPx": 0.8026080203370327,
+      "checkErrorsPx": [
+        0.8801470955627337,
+        0.7250689451113317,
+        1.0607485497905031,
+        0.10622921487919257
+      ],
+      "roofResidualAuditPx": 0.6204174206779243,
+      "accepted": true
+    },
+    {
+      "id": "1917787306060604",
+      "role": "train-candidate",
+      "adjustment": [
+        -3.306925563826194,
+        -0.839628726476427,
+        -0.7663251627550286,
+        0.8997929875682092,
+        1.2999999999999998,
+        -4.208408760547952,
+        -0.016859193146017547
+      ],
+      "fitMedianPx": 0.4800111928672095,
+      "checkRawMedianPx": 10.163683686312737,
+      "checkRegisteredMedianPx": 0.34874058440055933,
+      "checkErrorsPx": [
+        0.5402262387177075,
+        0.7949338966761843,
+        0.0916007676834738,
+        0.15725493008341118
+      ],
+      "roofResidualAuditPx": 0.49991394598079353,
+      "accepted": true
+    },
+    {
+      "id": "1021388286913627",
+      "role": "holdout",
+      "adjustment": [
+        -0.14115112927208803,
+        -0.8436087693973557,
+        -0.1506442820193414,
+        -1.7045218782385683,
+        0.2202815216196883,
+        -2.112832735288109,
+        0.0044543303165099
+      ],
+      "fitMedianPx": 0.72121344204308,
+      "checkRawMedianPx": 14.040493996878297,
+      "checkRegisteredMedianPx": 0.34053837660044906,
+      "checkErrorsPx": [
+        0.0741041876806321,
+        0.10732892709143016,
+        1.1875507670965249,
+        0.573747826109468
+      ],
+      "roofResidualAuditPx": 0.0208184803064011,
+      "accepted": true
+    },
+    {
+      "id": "4223610651105301",
+      "role": "train-candidate",
+      "adjustment": [
+        -0.3316292345171521,
+        -0.8463411582505234,
+        -0.074642965727627,
+        -0.47930415979545093,
+        -0.0006671597239898074,
+        -4.999847777772458,
+        -0.0025025826420724904
+      ],
+      "fitMedianPx": 0.4767840062980895,
+      "checkRawMedianPx": 17.005149819466908,
+      "checkRegisteredMedianPx": 0.7378968263387407,
+      "checkErrorsPx": [
+        0.6485888150421886,
+        0.8272048376352927,
+        1.6520391348054773,
+        0.49127484489844164
+      ],
+      "roofResidualAuditPx": null,
+      "accepted": true
+    }
+  ],
+  "limits": "Fixed mapped physical tower; diagnostic 1024x400 crop, vertical coordinates scaled from original, bounded road camera height; reserved silhouette rows. Whole-photo appearance reserve not used for any sampling. Source glare and geometry incompleteness remain."
+}

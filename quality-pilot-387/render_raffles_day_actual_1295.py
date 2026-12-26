@@ -7,7 +7,7 @@ from pathlib import Path
 from mathutils import Matrix,Vector
 p=Path.cwd()/'quality-pilot-387';d=p/'raffles-day-1295-actual';d.mkdir(exist_ok=True);src=(p/'render_route_radiance_527.py').read_text();exec(compile(src.split('\nargs=sys.argv')[0],'route_quality_shared','exec'));exec(compile((p/'smooth_route_sky_nodes_766.py').read_text(),'sky766','exec'));exec(compile((p/'apply_east_day_transfer_804.py').read_text(),'day804','exec'));ds=install_day_proxy_804()
 Q=json.load(open(p/'north-context-mapillary-1214/aia-raffles-day-1287/day-actual-ref-1295/view-private.json'));E=np.array(json.load(open(p/'physical-walk-envelope-500.json'))['samples']);keys=sys.argv[sys.argv.index('--')+1:]
-s.render.use_persistent_data=False;s.cycles.use_denoising=False;s.cycles.samples=16;s.cycles.adaptive_threshold=.045;s.render.resolution_percentage=100
+s.render.use_persistent_data=False;s.cycles.use_denoising=False;s.cycles.samples=12;s.cycles.adaptive_threshold=.055;s.render.resolution_percentage=100
 exec(compile((p/'actual_render_passes_417.py').read_text(),'actual_passes','exec'));outs=add_passes()
 for key in keys:
  if key=='source-holdout':
@@ -17,6 +17,8 @@ for key in keys:
  for v in variants:
   os.environ['BUND_RAFFLES_NATIVE_DAY']='1' if v=='nativeDay' else '0';os.environ['BUND_RAFFLES_VISIBLE']='1';os.environ['BUND_LOT91_VISIBLE']='1';os.environ['BUND_INTERMEDIATE_VISIBLE']='1'
   s.render.resolution_x=W;s.render.resolution_y=H;s.render.resolution_percentage=100;mode_setup('day');apply_optional_mode('day',enable_near=True,enable_day_ground=True);toggle_day_proxy_804(ds,True);set_route_sky_766(float(C[2]),'day',True);bpy.app.driver_namespace['apply_selected_923']('day')
+  for ob in bpy.data.objects:
+   if ob.name.startswith(('crowd CC0','scanned visitor','HSRD visitor','HSRD LOD1 visitor','visitor ','Crowd ')):ob.hide_render=True
   cam=s.camera;cam.location=M@Vector(C);cam.rotation_euler=(M@R.transposed()@Matrix(((1,0,0),(0,-1,0),(0,0,-1)))).to_euler();cam.data.sensor_fit='HORIZONTAL';cam.data.sensor_width=36;cam.data.lens=36*f/W;cam.data.shift_x=cam.data.shift_y=0.;cam.data.clip_end=5000
   file=d/(key+'-'+v+'.png');s.render.filepath=str(file);pass_path(outs,d/(key+'-'+v));bpy.context.view_layer.update();t=time.time();bpy.ops.render.render(write_still=True);assert file.stat().st_size>10000
   (d/(key+'-'+v+'-report.json')).write_text(json.dumps({'case':key,'variant':v,'actual':True,'matchedSourceAppearanceReserve':matched,'cameraWorldM':C.tolist(),'resolution':[W,H],'seconds':time.time()-t,'limits':'Fixed structure and physical materials. Outside-route camera source surroundings incomplete; only source-visible facade target regions score. Walking views unmatched.'},indent=2));print('1295',key,v,flush=True)
