@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "case": "source-holdout",
+      "limits": "Outside-route source appearance only, geometry registered by source controls; other street scenery absent.",
+      "regions": {
+        "AIA": {
+          "pixels": 9893,
+          "priorMAE": 0.15836061537265778,
+          "candidateMAE": 0.09082755446434021,
+          "relativeImprovementPct": 42.64511144352227
+        }
+      }
+    },
+    {
+      "case": "walk-day",
+      "limits": "Unmatched walking-eye actual render."
+    },
+    {
+      "case": "walk-translated-day",
+      "limits": "Unmatched walking-eye actual render."
+    }
+  ],
+  "limits": "All images actual rendered comparison. Source color mask restricted to visible towers. No full street scene or final photoreal claim."
+}

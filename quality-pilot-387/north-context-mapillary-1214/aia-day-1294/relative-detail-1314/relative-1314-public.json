@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "face": 8,
+      "file": "face-8-day-relative.png",
+      "sourceSupportedTexels": 4625,
+      "featheredTexels": 860,
+      "maxAbsLinearModulation": 0.030588269962331438,
+      "rowPeriodCandidate": null
+    },
+    {
+      "face": 9,
+      "file": "face-9-day-relative.png",
+      "sourceSupportedTexels": 16738,
+      "featheredTexels": 13618,
+      "maxAbsLinearModulation": 0.11500000953674316,
+      "rowPeriodCandidate": {
+        "repeatCount": 48.25,
+        "periodM": 3.7729006629369417,
+        "peakToMedian": 1.9174966058849454
+      }
+    },
+    {
+      "face": 10,
+      "file": "face-10-day-relative.png",
+      "sourceSupportedTexels": 12032,
+      "featheredTexels": 10242,
+      "maxAbsLinearModulation": 0.11500000953674316,
+      "rowPeriodCandidate": {
+        "repeatCount": 43.25,
+        "periodM": 4.209074149981674,
+        "peakToMedian": 1.2653850968914855
+      }
+    },
+    {
+      "face": 11,
+      "file": "face-11-day-relative.png",
+      "sourceSupportedTexels": 99130,
+      "featheredTexels": 96063,
+      "maxAbsLinearModulation": 0.11500000953674316,
+      "rowPeriodCandidate": {
+        "repeatCount": 43.0,
+        "periodM": 4.233545511318778,
+        "peakToMedian": 2.6925948210004855
+      }
+    }
+  ],
+  "trainingSourcePaletteSRGB": {
+    "dark": [
+      0.4992659139140713,
+      0.5103097963628724,
+      0.5263156443338046
+    ],
+    "mid": [
+      0.5707301942425462,
+      0.6353065411014698,
+      0.7168572856588742
+    ],
+    "lit": [
+      0.6129622901634324,
+      0.6782880714527288,
+      0.7587488397143609
+    ]
+  },
+  "selectedBandRepeatCount": null,
+  "inferredFallbackBandCount": 44,
+  "limits": "High-pass relative linear color variation only; alpha feathered to neutral (no emitting source patch). Source directional lighting unmeasured, physical base palette inferred. Periodogram candidate only if two faces agree; fallback approximate."
+}

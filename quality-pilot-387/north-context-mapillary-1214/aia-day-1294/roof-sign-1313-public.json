@@ -1,0 +1,34 @@
+{
+  "face": 11,
+  "faceLengthM": 47.65554341850467,
+  "signWidthM": 18.204011344179573,
+  "signHeightM": 6.840240669529237,
+  "elevationLowM": 169.81611396393302,
+  "elevationHighM": 176.65635463346226,
+  "signAlongFaceM": [
+    24.489371517020455,
+    42.69338286120003
+  ],
+  "rows": [
+    {
+      "sourceId": "2945957902423397",
+      "role": "train sign annotation",
+      "cornerMedianPx": 2.443391298918726,
+      "cornerMaxPx": 3.1672712230231697
+    },
+    {
+      "sourceId": "1917787306060604",
+      "role": "train sign annotation",
+      "cornerMedianPx": 1.5903292583061117,
+      "cornerMaxPx": 2.1676366377160763
+    },
+    {
+      "sourceId": "1021388286913627",
+      "role": "appearance-reserve geometry check only",
+      "cornerMedianPx": 3.7824177279515325,
+      "cornerMaxPx": 6.687989275170693
+    }
+  ],
+  "acceptedGeometryCandidate": true,
+  "limits": "Two training photo manual sign quad estimates; one appearance reserve check, not full survey. Approximate physical letter shapes. Sign only on observed facade, no guessed opposite side."
+}
