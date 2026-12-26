@@ -1,0 +1,256 @@
+{
+  "candidateViews": [
+    {
+      "name": "both-crowns-near-panel",
+      "cameraWorldXYZ": [
+        1445.1575342882968,
+        544.22,
+        434.18710684675074
+      ],
+      "rays": [
+        {
+          "target": "jinTip",
+          "firstHit": {
+            "material": 3,
+            "distanceM": 0.9143484745550855
+          },
+          "firstHitIgnoringTransmission": {
+            "material": 3,
+            "distanceM": 0.9143484745550855
+          },
+          "clearOfOpaqueCandidate": false
+        },
+        {
+          "target": "jinHighestTerrace",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 1.5320794548431438
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "swfcCrest",
+          "firstHit": {
+            "material": 2,
+            "distanceM": 1.1062376183624778
+          },
+          "firstHitIgnoringTransmission": {
+            "material": 2,
+            "distanceM": 1.1062376183624778
+          },
+          "clearOfOpaqueCandidate": false
+        },
+        {
+          "target": "swfc97Bridge",
+          "firstHit": {
+            "material": 2,
+            "distanceM": 1.2280509921902452
+          },
+          "firstHitIgnoringTransmission": {
+            "material": 2,
+            "distanceM": 1.2280509921902452
+          },
+          "clearOfOpaqueCandidate": false
+        }
+      ]
+    },
+    {
+      "name": "both-crowns-wide-interior",
+      "cameraWorldXYZ": [
+        1443.905270506074,
+        544.22,
+        436.4084432507501
+      ],
+      "rays": [
+        {
+          "target": "jinTip",
+          "firstHit": {
+            "material": 0,
+            "distanceM": 2.693684477176997
+          },
+          "firstHitIgnoringTransmission": {
+            "material": 0,
+            "distanceM": 2.693684477176997
+          },
+          "clearOfOpaqueCandidate": false
+        },
+        {
+          "target": "jinHighestTerrace",
+          "firstHit": {
+            "material": 0,
+            "distanceM": 2.2404675115596056
+          },
+          "firstHitIgnoringTransmission": {
+            "material": 0,
+            "distanceM": 2.2404675115596056
+          },
+          "clearOfOpaqueCandidate": false
+        },
+        {
+          "target": "swfcCrest",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 4.169672177009377
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "swfc97Bridge",
+          "firstHit": {
+            "material": 0,
+            "distanceM": 3.291828264474763
+          },
+          "firstHitIgnoringTransmission": {
+            "material": 0,
+            "distanceM": 3.291828264474763
+          },
+          "clearOfOpaqueCandidate": false
+        }
+      ]
+    },
+    {
+      "name": "jin-near-panel",
+      "cameraWorldXYZ": [
+        1437.4087176276398,
+        544.22,
+        431.8005275505954
+      ],
+      "rays": [
+        {
+          "target": "jinTip",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 1.1747727942677948
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "jinHighestTerrace",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 1.378496425349018
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "swfcCrest",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 1.8567018375162407
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "swfc97Bridge",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 2.05037630422973
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        }
+      ]
+    },
+    {
+      "name": "swfc-near-panel",
+      "cameraWorldXYZ": [
+        1466.7903783376346,
+        544.22,
+        457.0739125072069
+      ],
+      "rays": [
+        {
+          "target": "jinTip",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 2.214728162692405
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "jinHighestTerrace",
+          "firstHit": {
+            "material": 5,
+            "distanceM": 2.08780445057105
+          },
+          "firstHitIgnoringTransmission": {
+            "material": 5,
+            "distanceM": 2.08780445057105
+          },
+          "clearOfOpaqueCandidate": false
+        },
+        {
+          "target": "swfcCrest",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 0.9638121401134502
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "swfc97Bridge",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 1.076044395107509
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        }
+      ]
+    },
+    {
+      "name": "both-crowns-panel32-validated",
+      "cameraWorldXYZ": [
+        1437.4087176276398,
+        544.22,
+        431.8005275505954
+      ],
+      "rays": [
+        {
+          "target": "jinTip",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 1.1747727942677948
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "jinHighestTerrace",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 1.378496425349018
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "swfcCrest",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 1.8567018375162407
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        },
+        {
+          "target": "swfc97Bridge",
+          "firstHit": {
+            "material": 4,
+            "distanceM": 2.05037630422973
+          },
+          "firstHitIgnoringTransmission": null,
+          "clearOfOpaqueCandidate": true
+        }
+      ]
+    }
+  ],
+  "limits": "Isolated 118F physical mesh only; actual view occlusion by old host/city geometry or optical transmission not tested."
+}

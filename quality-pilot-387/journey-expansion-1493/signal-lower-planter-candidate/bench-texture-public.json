@@ -1,0 +1,51 @@
+{
+  "faces": [
+    {
+      "name": "long",
+      "originXYZ": [
+        191.22304445927548,
+        -5.865389509556713,
+        544.9279568783442
+      ],
+      "dXYZ": [
+        -2.926749129055021,
+        0.0,
+        1.9482007672445592
+      ],
+      "eXYZ": [
+        -0.23194646000510485,
+        0.0,
+        -0.34844925185378695
+      ],
+      "atlas": "bench-long-dusk-private.png",
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "totalAreaM2": 1.4717018157245492,
+      "appearanceValidation": []
+    },
+    {
+      "name": "short",
+      "originXYZ": [
+        190.99109799927038,
+        -5.865389509556713,
+        544.5795076264903
+      ],
+      "dXYZ": [
+        -0.43079464805173306,
+        0.0,
+        -0.6471755284083152
+      ],
+      "eXYZ": [
+        -0.5393481675320889,
+        0.0,
+        0.3590189891462368
+      ],
+      "atlas": "bench-short-dusk-private.png",
+      "supportedTexels": 141,
+      "supportedAreaM2": 0.02093868266781861,
+      "totalAreaM2": 0.5037163943917782,
+      "appearanceValidation": []
+    }
+  ],
+  "limits": "Photo-derived dusk appearance only; all training crops masked and compared. Far end of the long bench excluded explicitly because human occupies it. No claim of actual day/night albedo; unobserved alpha uses opaque authored timber fallback. Geometry fit did not use appearance validation indices 63,67,72."
+}

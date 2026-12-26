@@ -1,0 +1,532 @@
+{
+  "status": "unselected source-datum lower waterfront candidate; disconnected physical platforms only, no claim of continuous walk",
+  "originWGS84": {
+    "lat": 31.239699856274573,
+    "lon": 121.48613468143118,
+    "metersPerDegLon": 95183.2,
+    "metersPerDegLat": 111324.7
+  },
+  "materials": [
+    {
+      "name": "dark gray stone paving joints",
+      "rgb": [
+        0.22,
+        0.225,
+        0.22
+      ],
+      "roughness": 0.95
+    },
+    {
+      "name": "warm gray natural paver A",
+      "rgb": [
+        0.47,
+        0.47,
+        0.44
+      ],
+      "roughness": 0.83
+    },
+    {
+      "name": "warm gray natural paver B",
+      "rgb": [
+        0.43,
+        0.445,
+        0.42
+      ],
+      "roughness": 0.86
+    },
+    {
+      "name": "pale gray natural paver C",
+      "rgb": [
+        0.51,
+        0.5,
+        0.46
+      ],
+      "roughness": 0.86
+    },
+    {
+      "name": "mid dark basalt-granite paver D",
+      "rgb": [
+        0.39,
+        0.4,
+        0.39
+      ],
+      "roughness": 0.86
+    },
+    {
+      "name": "stone fascia dry gray",
+      "rgb": [
+        0.37,
+        0.385,
+        0.375
+      ],
+      "roughness": 0.84
+    },
+    {
+      "name": "damp stone waterline gray brown",
+      "rgb": [
+        0.22,
+        0.25,
+        0.235
+      ],
+      "roughness": 0.85
+    },
+    {
+      "name": "pale gray stone coping",
+      "rgb": [
+        0.51,
+        0.5,
+        0.46
+      ],
+      "roughness": 0.75
+    },
+    {
+      "name": "cast-iron dark historical/modern uncertain rail",
+      "rgb": [
+        0.12,
+        0.145,
+        0.14
+      ],
+      "roughness": 0.38,
+      "metallic": 0.58
+    },
+    {
+      "name": "weathered asphalt pedestrian plaza",
+      "rgb": [
+        0.255,
+        0.26,
+        0.255
+      ],
+      "roughness": 0.94
+    },
+    {
+      "name": "weathered gray asphalt cycleway",
+      "rgb": [
+        0.22,
+        0.23,
+        0.225
+      ],
+      "roughness": 0.91
+    },
+    {
+      "name": "grass park slope inferred",
+      "rgb": [
+        0.15,
+        0.24,
+        0.082
+      ],
+      "roughness": 0.93
+    },
+    {
+      "name": "earth retaining fill",
+      "rgb": [
+        0.25,
+        0.21,
+        0.15
+      ],
+      "roughness": 0.95
+    }
+  ],
+  "meshes": {
+    "deck": {
+      "verts": 3140,
+      "triangles": 6264,
+      "closedPositiveComponents": 4,
+      "minTriangleDoubleAreaM2": 0.03430095314979553,
+      "materialTriangles": {
+        "dark gray stone paving joints": 1562,
+        "stone fascia dry gray": 4702
+      },
+      "boundsXYZ": [
+        [
+          821.48291015625,
+          -3.9600000381469727,
+          477.8634338378906
+        ],
+        [
+          1043.9107666015625,
+          -3.815000057220459,
+          693.368896484375
+        ]
+      ]
+    },
+    "paving": {
+      "verts": 76836,
+      "triangles": 128060,
+      "closedPositiveComponents": 6403,
+      "minTriangleDoubleAreaM2": 0.002253103768453002,
+      "materialTriangles": {
+        "warm gray natural paver A": 60700,
+        "warm gray natural paver B": 34180,
+        "pale gray natural paver C": 24480,
+        "mid dark basalt-granite paver D": 8700
+      },
+      "boundsXYZ": [
+        [
+          821.4871215820312,
+          -3.815000057220459,
+          477.86761474609375
+        ],
+        [
+          1043.906494140625,
+          -3.7699999809265137,
+          693.3646240234375
+        ]
+      ]
+    },
+    "seawall": {
+      "verts": 6444,
+      "triangles": 12840,
+      "closedPositiveComponents": 12,
+      "minTriangleDoubleAreaM2": 0.0064217280596494675,
+      "materialTriangles": {
+        "stone fascia dry gray": 7494,
+        "damp stone waterline gray brown": 4280,
+        "pale gray stone coping": 1066
+      },
+      "boundsXYZ": [
+        [
+          821.4266967773438,
+          -6.309999942779541,
+          481.0701599121094
+        ],
+        [
+          1040.6348876953125,
+          -3.734999895095825,
+          693.4258422851562
+        ]
+      ]
+    },
+    "optionalRailing": {
+      "verts": 35952,
+      "triangles": 60324,
+      "closedPositiveComponents": 2895,
+      "minTriangleDoubleAreaM2": 0.00010717667464632541,
+      "materialTriangles": {
+        "cast-iron dark historical/modern uncertain rail": 60324
+      },
+      "boundsXYZ": [
+        [
+          821.5552368164062,
+          -3.740000009536743,
+          481.1932678222656
+        ],
+        [
+          1040.5191650390625,
+          -2.6348109245300293,
+          693.301025390625
+        ]
+      ]
+    }
+  },
+  "asphaltPlaza": {
+    "osmWay": "964420093",
+    "surface": "asphalt",
+    "mappedPolygonXZ": [
+      [
+        871.7942145594554,
+        509.79546345986523
+      ],
+      [
+        868.5389491192878,
+        512.5563160200929
+      ],
+      [
+        868.6626872800575,
+        517.4434703498565
+      ],
+      [
+        990.1925970400015,
+        631.0391942300331
+      ],
+      [
+        987.4418025596424,
+        633.9892987800995
+      ],
+      [
+        999.4824773590005,
+        646.1570884899116
+      ],
+      [
+        1002.6330412799736,
+        642.7839500800434
+      ],
+      [
+        1009.3529752000505,
+        649.0515306901185
+      ],
+      [
+        1024.2015543990826,
+        633.1543635298344
+      ],
+      [
+        1003.8894595197772,
+        614.1957671197652
+      ],
+      [
+        993.4478624801691,
+        610.3773299098345
+      ],
+      [
+        989.212210080042,
+        614.8080529698012
+      ],
+      [
+        988.4888177597041,
+        615.5761934000767
+      ],
+      [
+        995.6275577592648,
+        622.3892650398029
+      ],
+      [
+        992.8101350401561,
+        625.3393695898692
+      ],
+      [
+        940.221417039019,
+        575.1319298900693
+      ]
+    ],
+    "mappedAreaM2": 1919.6629480186675,
+    "candidateDatumY": -3.8150000000000004,
+    "mesh": {
+      "verts": 32,
+      "triangles": 60,
+      "closedPositiveComponents": 1,
+      "minTriangleDoubleAreaM2": 0.12134059518575668,
+      "materialTriangles": {
+        "weathered asphalt pedestrian plaza": 60
+      },
+      "boundsXYZ": [
+        [
+          868.5389404296875,
+          -3.930000066757202,
+          509.79547119140625
+        ],
+        [
+          1024.2015380859375,
+          -3.815000057220459,
+          649.051513671875
+        ]
+      ]
+    },
+    "gradeConfidence": "unverified; lower platform adjacency only; no selection"
+  },
+  "parallelCycleway": {
+    "osmWay": "495006336",
+    "surface": "asphalt",
+    "mappedLengthM": 309.87711083550374,
+    "renderedCandidateLengthM": 307.80000000000007,
+    "widthMAssumed": 3.0,
+    "candidateDatumY": -1.0850000000000002,
+    "mesh": {
+      "verts": 2056,
+      "triangles": 4108,
+      "closedPositiveComponents": 1,
+      "minTriangleDoubleAreaM2": 0.06885523349046707,
+      "materialTriangles": {
+        "weathered gray asphalt cycleway": 1026,
+        "earth retaining fill": 3082
+      },
+      "boundsXYZ": [
+        [
+          846.1802368164062,
+          -1.2100000381469727,
+          432.8871154785156
+        ],
+        [
+          1072.2861328125,
+          -1.0850000381469727,
+          645.841064453125
+        ]
+      ]
+    },
+    "gradeConfidence": "unverified absolute cycleway grade. Nearby documented top flood wall 6.9m and historian sloped greenbelt support high-side hypothesis only."
+  },
+  "exactMappedWalkLengthM": 419.75467449177603,
+  "mappedWays": [
+    "964420092",
+    "964420083"
+  ],
+  "sourceSupportedHorizontalPlanM": 265.0,
+  "disconnectedIntervals": [
+    {
+      "segment": 1,
+      "mappedStationRangeM": [
+        18.0,
+        94.0
+      ],
+      "supportedLengthM": 76.0,
+      "actualBankRangeSourceStationM": [
+        4102.75414065922,
+        4178.716859067229
+      ],
+      "centerBankDistanceRangeM": [
+        2.8826206389712845,
+        3.4461127599948562
+      ],
+      "candidatePlatformWidthRangeM": [
+        4.452620638971255,
+        5.016112759994748
+      ],
+      "paverCount": 1476,
+      "clearanceToRiverMinM": 2.8826206389712845,
+      "assumedSceneTopY": -3.7700000000000005,
+      "waterDatumY": -5.56,
+      "waterToCandidateTopM": 1.7899999999999991,
+      "routeCenterlinePointCount": 225,
+      "clipPolygonPointCount": 450
+    },
+    {
+      "segment": 2,
+      "mappedStationRangeM": [
+        103.0,
+        162.0
+      ],
+      "supportedLengthM": 59.0,
+      "actualBankRangeSourceStationM": [
+        4035.47771536388,
+        4094.3731159562685
+      ],
+      "centerBankDistanceRangeM": [
+        5.36601452349306,
+        5.515930583968874
+      ],
+      "candidatePlatformWidthRangeM": [
+        6.936014523493037,
+        7.0859305839688504
+      ],
+      "paverCount": 1632,
+      "clearanceToRiverMinM": 5.36601452349306,
+      "assumedSceneTopY": -3.7700000000000005,
+      "waterDatumY": -5.56,
+      "waterToCandidateTopM": 1.7899999999999991,
+      "routeCenterlinePointCount": 175,
+      "clipPolygonPointCount": 350
+    },
+    {
+      "segment": 3,
+      "mappedStationRangeM": [
+        179.0,
+        264.0
+      ],
+      "supportedLengthM": 85.0,
+      "actualBankRangeSourceStationM": [
+        3727.005234842335,
+        3812.003576880791
+      ],
+      "centerBankDistanceRangeM": [
+        4.9870178552657505,
+        5.517913997372721
+      ],
+      "candidatePlatformWidthRangeM": [
+        6.557017855265755,
+        7.087913997372726
+      ],
+      "paverCount": 2346,
+      "clearanceToRiverMinM": 4.9870178552657505,
+      "assumedSceneTopY": -3.7700000000000005,
+      "waterDatumY": -5.56,
+      "waterToCandidateTopM": 1.7899999999999991,
+      "routeCenterlinePointCount": 251,
+      "clipPolygonPointCount": 502
+    },
+    {
+      "segment": 4,
+      "mappedStationRangeM": [
+        331.0,
+        376.0
+      ],
+      "supportedLengthM": 45.0,
+      "actualBankRangeSourceStationM": [
+        3667.5133687621947,
+        3712.547547612094
+      ],
+      "centerBankDistanceRangeM": [
+        3.2854785075998976,
+        4.033932778233224
+      ],
+      "candidatePlatformWidthRangeM": [
+        4.8554785075999245,
+        5.603932778233228
+      ],
+      "paverCount": 949,
+      "clearanceToRiverMinM": 3.2854785075998976,
+      "assumedSceneTopY": -3.7700000000000005,
+      "waterDatumY": -5.56,
+      "waterToCandidateTopM": 1.7899999999999991,
+      "routeCenterlinePointCount": 134,
+      "clipPolygonPointCount": 268
+    }
+  ],
+  "unmodeledTransitionM": 154.75467449177603,
+  "sourceDatums": {
+    "fuduLowestPlatformReportedM": 4.2,
+    "publishedNorthStairStartM": 5.37,
+    "publishedNorthStairRoofM": 9.6,
+    "nearbyFloodWallM": 6.9,
+    "adoptedDatumTransform": -7.970000000000001,
+    "candidateLowestPlatformY": -3.7700000000000005,
+    "candidateUpperY": -1.0700000000000003,
+    "waterY": -5.56,
+    "limitations": "The Fudu 4.2m report applies to lowest point somewhere in Fudu World section, not all sampled shoreline; candidate uniform level is intentionally not surveyed. Both transitions to stair and lower layer path unknown; no physical route join."
+  },
+  "sources": [
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_24477026",
+      "claim": "quoting municipal flood control and expert: lowest Fudu World waterfront point ~4.2m, high tide can cover it; no exact station in article"
+    },
+    {
+      "url": "https://www.shobserver.cn/wxShare/html/234012.htm",
+      "claim": "first-person developer account: southern demonstration 1km from Dongchang to Lujiazui, avg50\u201380m wide, cast-iron rail and natural paving stones; historic original construction, not exact current design"
+    },
+    {
+      "url": "https://k.sina.cn/article_5044281310_12ca99fde020018oa4.html",
+      "claim": "first-person planner: using sloping greenbelt to conceal 7m flood wall"
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_24521968?commTag=true",
+      "claim": "design professor describes Dongchang greenbelt hard waterside plaza, raised landscaped floodwall, path levels; not exact station survey"
+    },
+    {
+      "url": "https://www.shobserver.cn/sgh/detail?id=1646298",
+      "claim": "2025 water science source states 6.9m main floodwall behind Pudong Art Museum farther north; does not establish local cycleway grade"
+    },
+    {
+      "url": "https://swj.sh.gov.cn/cmsres/c0/c0fa0b0be6894b16806170ab4ce2870a/657ed5ea956143eb07c43219159dc0f8.pdf#page=108",
+      "claim": "2025 Shanghai flood-wall design standard min 1.1m public waterside rail, not proof as built"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/964420092",
+      "license": "ODbL1.0, \u00a9 OpenStreetMap contributors",
+      "claim": "mapped paved-stone footway exact plan"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/964420083",
+      "license": "ODbL1.0, \u00a9 OpenStreetMap contributors",
+      "claim": "mapped paved-stone footway exact plan"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/964420093",
+      "license": "ODbL1.0, \u00a9 OpenStreetMap contributors",
+      "claim": "mapped pedestrian asphalt area exact polygon"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/495006336",
+      "license": "ODbL1.0, \u00a9 OpenStreetMap contributors",
+      "claim": "mapped asphalt cycleway exact plan"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/71118583",
+      "license": "ODbL1.0, \u00a9 OpenStreetMap contributors",
+      "claim": "mapped Huangpu river boundary exact source plan"
+    }
+  ],
+  "limitations": [
+    "No photogrammetric ground reconstruction. Stone dimensions, color variations, nominal level, wall profile, rail design all physical estimates; not current as-built scan.",
+    "Source lowest Fudu level is localized and cannot certify full route datum; candidate deliberately disconnected at bank inlets, stair/roof exit and lower-layer transition.",
+    "Existing generic terrain is higher than candidate deck (scene Y -3.43 vs -3.77); clip precise substrate masks first before actual render. Avoid deleting private context or changing global land.",
+    "No new private source publication, no actual renderer validation, no shared scene edits."
+  ],
+  "fullGeometry": "Full exact polygons and centerlines retained in owner archive; build.py reconstructs them."
+}

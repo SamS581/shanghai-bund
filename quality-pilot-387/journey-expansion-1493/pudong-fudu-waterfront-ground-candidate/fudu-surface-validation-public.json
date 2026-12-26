@@ -1,0 +1,58 @@
+{
+  "actualTriangleSurfaceAudit": {
+    "sampleCount": 2343,
+    "firstSurfaceHitCount": 2343,
+    "within5cmCount": 2343,
+    "within1cmCount": 2265,
+    "maxAbsHeightErrorM": 0.04500005722045852,
+    "medianAbsHeightErrorM": 1.9073486789977778e-08,
+    "candidateOnly": true
+  },
+  "exportGeometry": [
+    {
+      "mesh": "mapped-asphalt-plaza-level-hypothesis.npz",
+      "vertices": 32,
+      "triangles": 60,
+      "minDoubleAreaM2": 0.12134059518575668,
+      "finite": true
+    },
+    {
+      "mesh": "lower-platform-stone-pavers.npz",
+      "vertices": 76836,
+      "triangles": 128060,
+      "minDoubleAreaM2": 0.002253103768453002,
+      "finite": true
+    },
+    {
+      "mesh": "lower-platform-historical-style-rail-unselected.npz",
+      "vertices": 35952,
+      "triangles": 60324,
+      "minDoubleAreaM2": 0.00010717667464632541,
+      "finite": true
+    },
+    {
+      "mesh": "lower-platform-substrate.npz",
+      "vertices": 3140,
+      "triangles": 6264,
+      "minDoubleAreaM2": 0.03430095314979553,
+      "finite": true
+    },
+    {
+      "mesh": "mapped-cycleway-upper-level-hypothesis.npz",
+      "vertices": 2056,
+      "triangles": 4108,
+      "minDoubleAreaM2": 0.06885523349046707,
+      "finite": true
+    },
+    {
+      "mesh": "lower-platform-mapped-seawall.npz",
+      "vertices": 6444,
+      "triangles": 12840,
+      "minDoubleAreaM2": 0.0064217280596494675,
+      "finite": true
+    }
+  ],
+  "status": "Actual candidate mesh support only. Grade, material details, connector/access real-world conditions unverified. No continuous travel claim.",
+  "sourceIntervalLengthM": 265.0,
+  "unmodeledTransitionM": 154.75467449177603
+}

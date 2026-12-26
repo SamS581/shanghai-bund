@@ -1,0 +1,56 @@
+{
+  "name": "Optional source-informed young trunk and three visible support stakes",
+  "pitCenterXYZ": [
+    190.91815894251783,
+    -6.292774264255591,
+    547.7862969910078
+  ],
+  "pitRadiusM": 0.4180976855453575,
+  "pitFitMedianEdgePx": 1.1623661698230876,
+  "trunkRootDirectFitXYZ": [
+    190.91314595511494,
+    -6.204110413868968,
+    547.8264291060607
+  ],
+  "trunkTieSourceFitXYZ": [
+    191.08342432206416,
+    -4.083811583995214,
+    547.9391036466676
+  ],
+  "tieMedianPx": 3.960813082372229,
+  "rootMedianPx": 5.06558412339424,
+  "limits": "Trunk base direct fit relatively uncertain; used independently fitted pit center. Source confirms tripod supports; stake foot positions, trunk radii inferred. No foliage or pit disk included. The support stake and trunk lower ends are extended to existing candidate ground; placement not certified. Enable only where an actual foliage layer occupies this measured tree, or it will appear cut off.",
+  "format": "V=(X,Y,Z) local, Blender=(X,-Z,Y); triangles F, per-triangle M; UV corners; alpha means supported color blend, not transparent physical material.",
+  "triangleCount": 368,
+  "vertexCount": 1104,
+  "minTriangleAreaM2": 0.00014192788512445986,
+  "materials": [
+    {
+      "name": "young tree bark inferred rough warm gray",
+      "rgb": [
+        0.2,
+        0.17,
+        0.12
+      ],
+      "roughness": 0.91
+    },
+    {
+      "name": "thin support timber weathered",
+      "rgb": [
+        0.24,
+        0.23,
+        0.2
+      ],
+      "roughness": 0.89
+    },
+    {
+      "name": "support tie dark band",
+      "rgb": [
+        0.05,
+        0.045,
+        0.038
+      ],
+      "roughness": 0.77
+    }
+  ]
+}

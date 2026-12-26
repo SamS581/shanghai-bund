@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "old-aligned": {
+      "jin": {
+        "seamSampleCount": 64,
+        "candidateToOldSeamMaxM": 4.460229889003292e-05,
+        "oldSeamCornerToCandidateMaxM": 0.0,
+        "topHeightWorldY": 428.9716491699219,
+        "topHeightTargetErrorM": 8.300781360048859e-07
+      },
+      "swfc": {
+        "seamSampleCount": 64,
+        "candidateToOldSeamMaxM": 5.016523368682156e-05,
+        "oldSeamCornerToCandidateMaxM": 0.0,
+        "topHeightWorldY": 498.8414001464844,
+        "topHeightTargetErrorM": 1.4648435353592504e-07,
+        "clearApertureBothDirectionRays": 90,
+        "clearApertureTestCount": 90,
+        "pylonFirstHitRays": 20,
+        "pylonTestCount": 20,
+        "lower97BridgeRoofHitRays": 39,
+        "lower97BridgeRoofTestCount": 39,
+        "crestDownwardFirstHits": 21,
+        "crestTestCount": 21
+      },
+      "bearingGeometry": {
+        "jin": {
+          "azimuthDegTrueFromDeckCenter": 22.59547415006651,
+          "distanceM": 207.705271721798,
+          "tipElevationDeg": -29.024353394245733
+        },
+        "swfc": {
+          "azimuthDegTrueFromDeckCenter": 59.83056115046592,
+          "distanceM": 238.71758894974914,
+          "tipElevationDeg": -10.763123139252446
+        }
+      },
+      "relativeAzimuthGapDeg": 37.2350870003994
+    },
+    "geographic": {
+      "jin": {
+        "seamSampleCount": 64,
+        "candidateToOldSeamMaxM": 4.659099589570844e-05,
+        "oldSeamCornerToCandidateMaxM": 2.9229607448121183e-05,
+        "topHeightWorldY": 417.07000732421875,
+        "topHeightTargetErrorM": 7.32421875682121e-06
+      },
+      "swfc": {
+        "seamSampleCount": 64,
+        "candidateToOldSeamMaxM": 6.131392960297914e-05,
+        "oldSeamCornerToCandidateMaxM": 5.981087304440183e-05,
+        "topHeightWorldY": 488.57000732421875,
+        "topHeightTargetErrorM": 7.32421875682121e-06,
+        "clearApertureBothDirectionRays": 90,
+        "clearApertureTestCount": 90,
+        "pylonFirstHitRays": 20,
+        "pylonTestCount": 20,
+        "lower97BridgeRoofHitRays": 39,
+        "lower97BridgeRoofTestCount": 39,
+        "crestDownwardFirstHits": 21,
+        "crestTestCount": 21
+      },
+      "bearingGeometry": {
+        "jin": {
+          "azimuthDegTrueFromDeckCenter": 3.632585470725587,
+          "distanceM": 189.2694620937883,
+          "tipElevationDeg": -33.89295033750326
+        },
+        "swfc": {
+          "azimuthDegTrueFromDeckCenter": 55.96618794343305,
+          "distanceM": 203.29614644285382,
+          "tipElevationDeg": -15.309037408520012
+        }
+      },
+      "relativeAzimuthGapDeg": 52.33360247270747
+    }
+  },
+  "limits": "Geometry-only tests on isolated candidate. Does not establish photographic realism, as-built dimensions, real scene visibility or exact camera pose."
+}

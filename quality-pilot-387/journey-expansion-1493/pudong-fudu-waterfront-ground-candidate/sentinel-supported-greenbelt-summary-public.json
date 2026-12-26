@@ -1,0 +1,61 @@
+{
+  "status": "unselected broad landscape cover candidate; surface grade uncertain, vegetation presence only",
+  "sources": [
+    {
+      "sentinelItem": "S2A_51RUQ_20261130_1_L2A",
+      "sourceDateUTC": "2026-11-30T02:49:08.792000Z",
+      "resolutionM": 10,
+      "attribution": "Contains modified Copernicus Sentinel data 2026. Sentinel-2 L2A COG via Element 84 Earth Search; source item ID above.",
+      "license": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "classification": "strict SCL class 4 vegetation, original land support mask 255; all cell corners plus center must qualify"
+    },
+    {
+      "url": "https://k.sina.cn/article_5044281310_12ca99fde020018oa4.html",
+      "claim": "planner describes riverfront sloping greenbelt concealing ~7m floodwall"
+    },
+    {
+      "url": "https://www.shobserver.cn/wxShare/html/234012.htm",
+      "claim": "developer describes average 50\u201380m wide designed riverside green landscape"
+    }
+  ],
+  "totalCandidateCellCount": 2082,
+  "potentialStripAreaM2": 12589.942165169108,
+  "selectedCellCount": 703,
+  "selectedSourcePixelCount": 74,
+  "selectedSourceSupportedCoverAreaM2": 4173.678391105641,
+  "rejectionCounts": {
+    "water": 0,
+    "parcelStructureOrPlaza": 729,
+    "sourceUnsupportedOrNonVeg": 650,
+    "badCellGeometry": 0
+  },
+  "mesh": {
+    "verts": 5624,
+    "triangles": 8436,
+    "closedPositiveComponents": 703,
+    "minTriangleDoubleAreaM2": 0.00886909756809473,
+    "materialTriangles": {
+      "grass park slope inferred": 1406,
+      "earth retaining fill": 7030
+    },
+    "boundsXYZ": [
+      [
+        853.9284057617188,
+        -3.87042498588562,
+        447.2457580566406
+      ],
+      [
+        1071.0732421875,
+        -1.0700000524520874,
+        669.3705444335938
+      ]
+    ]
+  },
+  "limitations": [
+    "Individual grass versus trees cannot be inferred from source, output only broad vegetation material. 2.5m mesh cells merely tile 10m classified source footprint; not source detail.",
+    "Actual terrain height profile unknown; smooth 4.2m to 6.9m design-datum hypothetical slope, not surveying. No path joining or vegetation barriers claimed.",
+    "Leaves all unsupported cells and exact mapped asphalt plaza/private parcels/known building polygons absent. Renderer should not fill holes by guessing. No image pixels embedded.",
+    "No Blender or integrated renders; separate optional candidate."
+  ],
+  "fullDetails": "Cell records in verified archive; build_landscape_support.py regenerates them."
+}

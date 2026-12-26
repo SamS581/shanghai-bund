@@ -1,0 +1,54 @@
+{
+  "faces": [
+    {
+      "name": "long",
+      "originXYZ": [
+        191.22304445927548,
+        -5.865389509556713,
+        544.9279568783442
+      ],
+      "dXYZ": [
+        -2.926749129055021,
+        0.0,
+        1.9482007672445592
+      ],
+      "eXYZ": [
+        -0.23194646000510485,
+        0.0,
+        -0.34844925185378695
+      ],
+      "atlas": "bench-long-manual-dusk-private.png",
+      "supportedTexels": 5662,
+      "supportedAreaM2": 0.46448024975654395,
+      "totalAreaM2": 1.4717018157245492
+    },
+    {
+      "name": "short",
+      "originXYZ": [
+        190.99109799927038,
+        -5.865389509556713,
+        544.5795076264903
+      ],
+      "dXYZ": [
+        -0.43079464805173306,
+        0.0,
+        -0.6471755284083152
+      ],
+      "eXYZ": [
+        -0.5393481675320889,
+        0.0,
+        0.3590189891462368
+      ],
+      "atlas": "bench-short-manual-dusk-private.png",
+      "supportedTexels": 1774,
+      "supportedAreaM2": 0.14634668910105053,
+      "totalAreaM2": 0.5037163943917782
+    }
+  ],
+  "woodObservedMedianSRGB": [
+    0.41686275601387024,
+    0.35421569645404816,
+    0.3397058993577957
+  ],
+  "sourceGate": "Manually outlined visible unoccupied wood polygons, six training frames. Multi-view RGB/support span threshold. No reserved colors used. This corrects semantic mask over-rejection of narrow bench wood; source gate may remain incomplete. No actual day/night albedo."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Optional thin circular soil disk at measured local pit grade",
+  "pitCenterXYZ": [
+    190.91815894251783,
+    -6.292774264255591,
+    547.7862969910078
+  ],
+  "radiusM": 0.4180976855453575,
+  "limits": "Disk must be projected/snapped onto actual chosen local ground. Source pit Y=-6.293 is 0.286m above earlier flat patch; do not create floating disk. Soil material inferred. No path geometry.",
+  "format": "V=(X,Y,Z) local, Blender=(X,-Z,Y); triangles F, per-triangle M; UV corners; alpha means supported color blend, not transparent physical material.",
+  "triangleCount": 188,
+  "vertexCount": 564,
+  "minTriangleAreaM2": 0.00019480520859360695,
+  "materials": [
+    {
+      "name": "dark soil/ground tree pit estimated material",
+      "rgb": [
+        0.069,
+        0.055,
+        0.038
+      ],
+      "roughness": 0.92
+    }
+  ]
+}

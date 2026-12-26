@@ -1,0 +1,387 @@
+{
+  "status": "new source-mapped pedestrian-permitted alternate plan, unselected physical upper segment only",
+  "oldSubroute": {
+    "totalLengthM": 384.32945954454954,
+    "segments": [
+      {
+        "wayId": "40779310",
+        "fromNode": "8920609778",
+        "toNode": "1721498164",
+        "tags": {
+          "bicycle": "no",
+          "highway": "footway",
+          "layer": "-1"
+        },
+        "lengthM": 191.56648472801345,
+        "sampleCount": 1917,
+        "buildingInside": [
+          {
+            "osmWay": "160074076",
+            "insideSampleCount": 191,
+            "stationStartM": 35.49379022883339,
+            "stationEndM": 54.49046668933576
+          },
+          {
+            "osmWay": "160074088",
+            "insideSampleCount": 96,
+            "stationStartM": 54.59044919702262,
+            "stationEndM": 64.0887874272738
+          }
+        ],
+        "minBuildingBoundaryDistanceM": 0.019123735141374977,
+        "waterInsideSamples": 0
+      },
+      {
+        "wayId": "160074081",
+        "fromNode": "1721498164",
+        "toNode": "1721498025",
+        "tags": {
+          "highway": "footway"
+        },
+        "lengthM": 23.566154009077596,
+        "sampleCount": 237,
+        "buildingInside": [],
+        "minBuildingBoundaryDistanceM": 2.3451225567091134,
+        "waterInsideSamples": 0
+      },
+      {
+        "wayId": "160074075",
+        "fromNode": "1721498025",
+        "toNode": "1581175394",
+        "tags": {
+          "highway": "footway"
+        },
+        "lengthM": 169.1968208074585,
+        "sampleCount": 1693,
+        "buildingInside": [],
+        "minBuildingBoundaryDistanceM": 1.8636913483973847,
+        "waterInsideSamples": 0
+      }
+    ],
+    "allSampleCount": 3847,
+    "totalBuildingOverlapSamples": 287,
+    "polylineXZ": [
+      [
+        797.3228788789202,
+        449.02330973000255
+      ],
+      [
+        775.4973711201894,
+        428.61749222002754
+      ],
+      [
+        772.0993308790297,
+        425.4336057999978
+      ],
+      [
+        771.480640079239,
+        424.77679006983675
+      ],
+      [
+        733.1122921592612,
+        383.51985624982456
+      ],
+      [
+        716.4266771997272,
+        381.4714817700128
+      ],
+      [
+        707.1843884792554,
+        378.2987278201132
+      ],
+      [
+        690.8414330396678,
+        362.78006463990175
+      ],
+      [
+        690.8414330396678,
+        357.78158561002374
+      ],
+      [
+        690.8414330396678,
+        351.3358854798446
+      ],
+      [
+        689.5850147998642,
+        344.2333696198999
+      ],
+      [
+        667.1598528802126,
+        321.3895411799104
+      ],
+      [
+        664.8183461599023,
+        326.7887891301213
+      ],
+      [
+        660.7349868802023,
+        328.58111680010484
+      ],
+      [
+        656.3946329595279,
+        329.09321041976114
+      ],
+      [
+        652.5587500000147,
+        330.3623119999583
+      ],
+      [
+        652.0828339998636,
+        331.4310291197913
+      ],
+      [
+        650.6074943995307,
+        334.75963764993026
+      ],
+      [
+        614.5520982402057,
+        301.61827445983624
+      ],
+      [
+        559.1459575199599,
+        243.1505420200089
+      ],
+      [
+        562.7629191189437,
+        240.2783647600623
+      ],
+      [
+        585.5212222391068,
+        222.25489582984682
+      ],
+      [
+        590.2613455990423,
+        218.53665084990055
+      ]
+    ]
+  },
+  "newSubroute": {
+    "totalLengthM": 355.4119309927127,
+    "segments": [
+      {
+        "wayId": "40779310",
+        "fromNode": "8920609778",
+        "toNode": "893859979",
+        "tags": {
+          "bicycle": "no",
+          "highway": "footway",
+          "layer": "-1"
+        },
+        "lengthM": 34.535513131321906,
+        "sampleCount": 347,
+        "buildingInside": [],
+        "minBuildingBoundaryDistanceM": 0.8998574027540437,
+        "waterInsideSamples": 0
+      },
+      {
+        "wayId": "160074083",
+        "fromNode": "893859979",
+        "toNode": "893859981",
+        "tags": {
+          "bicycle": "no",
+          "highway": "footway"
+        },
+        "lengthM": 29.3845340030725,
+        "sampleCount": 295,
+        "buildingInside": [],
+        "minBuildingBoundaryDistanceM": 0.8998574027540437,
+        "waterInsideSamples": 0
+      },
+      {
+        "wayId": "160074091",
+        "fromNode": "893859981",
+        "toNode": "1581175394",
+        "tags": {
+          "foot": "yes",
+          "highway": "cycleway",
+          "name": "\u4e1c\u5cb8\u7eff\u9053",
+          "name:zh": "\u4e1c\u5cb8\u7eff\u9053",
+          "name:zh-Hans": "\u4e1c\u5cb8\u7eff\u9053",
+          "name:zh-Hant": "\u6771\u5cb8\u7da0\u9053",
+          "segregated": "yes"
+        },
+        "lengthM": 291.4918838583183,
+        "sampleCount": 2916,
+        "buildingInside": [],
+        "minBuildingBoundaryDistanceM": 4.302305210083719,
+        "waterInsideSamples": 0
+      }
+    ],
+    "allSampleCount": 3558,
+    "totalBuildingOverlapSamples": 0,
+    "polylineXZ": [
+      [
+        797.3228788789202,
+        449.02330973000255
+      ],
+      [
+        775.4973711201894,
+        428.61749222002754
+      ],
+      [
+        772.0993308790297,
+        425.4336057999978
+      ],
+      [
+        792.3923891194653,
+        404.1817205700232
+      ],
+      [
+        739.5847497591515,
+        352.27101296009397
+      ],
+      [
+        730.27583279993,
+        342.5078367699059
+      ],
+      [
+        684.559341839297,
+        295.0612496299382
+      ],
+      [
+        677.7442247194602,
+        288.0589259999778
+      ],
+      [
+        659.8688197602249,
+        269.42317122012173
+      ],
+      [
+        632.1990635194768,
+        236.61578212997549
+      ],
+      [
+        607.0040704792436,
+        206.74736511976548
+      ],
+      [
+        591.5272821596335,
+        217.6460532497761
+      ],
+      [
+        590.2613455990423,
+        218.53665084990055
+      ]
+    ]
+  },
+  "subrouteSavingsM": 28.917528551836824,
+  "oldFullRouteM": 1714.3290272610384,
+  "alternateFullRouteM": 1685.4114987092016,
+  "upperCandidate": {
+    "wayId": "160074091",
+    "foot": "yes",
+    "segregated": "yes",
+    "mappedLengthM": 291.4918838583183,
+    "mesh": {
+      "verts": 3894,
+      "triangles": 7784,
+      "closedPositiveComponents": 1,
+      "minTriangleDoubleAreaM2": 0.015996158123016357,
+      "materialTriangles": {
+        "candidate weathered asphalt cycling lane": 1296,
+        "candidate stone pedestrian side": 1296,
+        "candidate pale lane separator": 1296,
+        "dark structural base side": 3896
+      },
+      "boundsXYZ": [
+        [
+          588.9379272460938,
+          -1.2300000190734863,
+          204.7078399658203
+        ],
+        [
+          794.0047607421875,
+          -1.0700000524520874,
+          405.8219299316406
+        ]
+      ]
+    },
+    "nominalWidthM": 4.6,
+    "nominalCyclingWidthM": 2.8,
+    "nominalPedestrianWidthM": 1.7,
+    "nominalDividerM": 0.1,
+    "assumedSceneY": -1.0700000000000003,
+    "gradeStatus": "not surveyed; nearby floodwall design height hypothesis",
+    "minModeledEnvelopeBoundaryDistanceM": 2.0088818464174616,
+    "meshSurfaceRaySamples": 3245,
+    "meshSurfaceRayHits": 3245,
+    "maximumNumericalHeightErrorM": 5.2452087118126656e-08,
+    "laneSidesStatus": "nominal, not mapped"
+  },
+  "materials": [
+    {
+      "name": "candidate weathered asphalt cycling lane",
+      "rgb": [
+        0.25,
+        0.26,
+        0.255
+      ],
+      "roughness": 0.94
+    },
+    {
+      "name": "candidate stone pedestrian side",
+      "rgb": [
+        0.51,
+        0.5,
+        0.47
+      ],
+      "roughness": 0.86
+    },
+    {
+      "name": "candidate pale lane separator",
+      "rgb": [
+        0.64,
+        0.64,
+        0.6
+      ],
+      "roughness": 0.82
+    },
+    {
+      "name": "dark structural base side",
+      "rgb": [
+        0.31,
+        0.3,
+        0.29
+      ],
+      "roughness": 0.92
+    }
+  ],
+  "unresolvedConnector": {
+    "wayId": "160074083",
+    "lengthM": 29.3845340030725,
+    "fromNode": "893859979",
+    "toNode": "893859981",
+    "startLayer": "-1 via prior way",
+    "endLayer": "0 candidate upper route",
+    "gradeStatus": "unknown; no invented steps or ramp, no physical geometry"
+  },
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/40779310",
+      "license": "ODbL1.0; \u00a9 OpenStreetMap contributors",
+      "claim": "mapped lower footway partial leg to exact shared node"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/160074083",
+      "license": "ODbL1.0; \u00a9 OpenStreetMap contributors",
+      "claim": "exact mapped footway connector between lower and upper nodes, vertical geometry unspecified"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/160074091",
+      "license": "ODbL1.0; \u00a9 OpenStreetMap contributors",
+      "claim": "named East Bank Greenway explicitly foot=yes segregated=yes"
+    },
+    {
+      "url": "https://www.pudong.gov.cn/zwgk/cxjsgl-ljzjdzdgz/2023/201/312786.html",
+      "claim": "2023 district plan defines publicly accessible Lujiazui waterfront public space from shoreline to first municipal road; Fudu property maintenance for Dongchang\u2013West Lujiazui section. Does not certify specific grade or actual corridor condition."
+    }
+  ],
+  "limitations": [
+    "No physical grade or clearance survey. Lower-to-upper connector remains unbuilt; 291m upper surface is a nominal level hypothesis and not a confirmed real traversable scene.",
+    "Building overlap audit is horizontal OSM source polygons, not actual 3D clearance. No claim old lower route is inaccessible; it could pass under restaurant, but not verified.",
+    "Surface width/material/side arrangement unknown; candidate widths and materials are explicit geometry estimates. No shared scene changes."
+  ],
+  "fullRouteEdgeCount": 132,
+  "fullRoutePolylinePointCount": 133,
+  "fullDetails": "Exact route graph and full polyline retained in owner archive, rebuilt by build.py and build_rounded.py."
+}

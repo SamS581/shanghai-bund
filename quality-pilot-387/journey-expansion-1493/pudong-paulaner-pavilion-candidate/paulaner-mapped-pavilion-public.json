@@ -1,0 +1,331 @@
+{
+  "status": "unselected actual-named pavilion source-informed geometry; exterior candidate only",
+  "osmBuildingWay": "160074088",
+  "osmVenueNode": "784179440",
+  "venueNodeXZ": [
+    761.4388124788923,
+    393.7505961799395
+  ],
+  "venueNodeInsideExactMappedFootprint": true,
+  "exactFootprintXZ": [
+    [
+      761.0771163200759,
+      380.5029568797687
+    ],
+    [
+      747.7419499991165,
+      394.95290293975165
+    ],
+    [
+      754.3762190402214,
+      401.064628969983
+    ],
+    [
+      750.1405666400943,
+      405.66233907992364
+    ],
+    [
+      757.1841234398953,
+      412.1525690898322
+    ],
+    [
+      762.4953459997415,
+      406.3525522200794
+    ],
+    [
+      766.7119617596462,
+      410.2043868400048
+    ],
+    [
+      771.8613728796305,
+      404.5602245500959
+    ],
+    [
+      776.1350985602024,
+      400.07383913987417
+    ],
+    [
+      778.9620396000988,
+      397.0124098900889
+    ]
+  ],
+  "mappedFootprintAreaM2": 527.8492115446716,
+  "pitchAreaSumM2": 527.8492115447007,
+  "overtureBuildingID": "54448026-5332-493a-9193-e89648add334",
+  "existingCNBHHeightM": 23.464679718017578,
+  "candidateEaveHeightM": 3.65,
+  "candidateRoofPeakHeightM": 6.0,
+  "candidateBaseY": -3.43,
+  "relativeGableShape": "two pitch roofs ochre single-storey; estimated dimensions from human-scale gallery photo, not surveyed",
+  "materials": [
+    {
+      "name": "ochre orange stucco main exterior",
+      "rgb": [
+        0.56,
+        0.295,
+        0.1
+      ],
+      "roughness": 0.8
+    },
+    {
+      "name": "deep reddish brown tile roof",
+      "rgb": [
+        0.1,
+        0.048,
+        0.042
+      ],
+      "roughness": 0.81
+    },
+    {
+      "name": "warm off-white gable fascia",
+      "rgb": [
+        0.76,
+        0.7,
+        0.57
+      ],
+      "roughness": 0.67
+    },
+    {
+      "name": "dark black-brown aluminum mullion",
+      "rgb": [
+        0.071,
+        0.067,
+        0.06
+      ],
+      "roughness": 0.37,
+      "metallic": 0.24
+    },
+    {
+      "name": "reflective dusk blue-gray glass",
+      "rgb": [
+        0.12,
+        0.15,
+        0.17
+      ],
+      "roughness": 0.17,
+      "metallic": 0.39
+    },
+    {
+      "name": "slightly warm gray glass",
+      "rgb": [
+        0.19,
+        0.2,
+        0.18
+      ],
+      "roughness": 0.22,
+      "metallic": 0.3
+    },
+    {
+      "name": "warm dark wooden lower frame",
+      "rgb": [
+        0.2,
+        0.092,
+        0.043
+      ],
+      "roughness": 0.65
+    },
+    {
+      "name": "stone plinth",
+      "rgb": [
+        0.39,
+        0.37,
+        0.32
+      ],
+      "roughness": 0.87
+    },
+    {
+      "name": "bronze dark circular vent",
+      "rgb": [
+        0.15,
+        0.12,
+        0.082
+      ],
+      "roughness": 0.45,
+      "metallic": 0.26
+    },
+    {
+      "name": "warm fixture pale shade",
+      "rgb": [
+        0.72,
+        0.65,
+        0.46
+      ],
+      "roughness": 0.42
+    },
+    {
+      "name": "dark reddish tile variation",
+      "rgb": [
+        0.135,
+        0.066,
+        0.051
+      ],
+      "roughness": 0.76
+    }
+  ],
+  "mesh": {
+    "verts": 3124,
+    "triangles": 4836,
+    "closedPositiveComponents": 353,
+    "minTriangleDoubleAreaM2": 0.00013899311306886375,
+    "materialTriangles": {
+      "ochre orange stucco main exterior": 94,
+      "deep reddish brown tile roof": 14,
+      "warm off-white gable fascia": 312,
+      "dark black-brown aluminum mullion": 2472,
+      "reflective dusk blue-gray glass": 180,
+      "slightly warm gray glass": 48,
+      "warm dark wooden lower frame": 228,
+      "stone plinth": 36,
+      "bronze dark circular vent": 72,
+      "warm fixture pale shade": 324,
+      "dark reddish tile variation": 1056
+    },
+    "boundsXYZ": [
+      [
+        747.633544921875,
+        -3.430000066757202,
+        380.4477844238281
+      ],
+      [
+        779.0194091796875,
+        2.6508357524871826,
+        412.27685546875
+      ]
+    ]
+  },
+  "nearRouteWay": "40779310",
+  "routeSampleCount": 2394,
+  "routeCenterlineInsideCandidateCount": 96,
+  "routeCenterlineInsideCandidateStationSpanM": 9.499380806516626,
+  "routeInsideMappedFootprintStationsM": [
+    66.59565912779031,
+    66.69565260996417,
+    66.79564609213803,
+    66.89563957431189,
+    66.99563305648574,
+    67.0956265386596,
+    67.19562002083346,
+    67.29561350300733,
+    67.39560698518119,
+    67.49560046735505,
+    67.5955939495289,
+    67.69558743170276,
+    67.79558091387662,
+    67.89557439605048,
+    67.99556787822434,
+    68.0955613603982,
+    68.19555484257207,
+    68.29554832474592,
+    68.39554180691978,
+    68.49553528909364,
+    68.5955287712675,
+    68.69552225344135,
+    68.79551573561521,
+    68.89550921778907,
+    68.99550269996293,
+    69.0954961821368,
+    69.19548966431066,
+    69.29548314648451,
+    69.39547662865837,
+    69.49547011083223,
+    69.59546359300609,
+    69.69545707517995,
+    69.7954505573538,
+    69.89544403952767,
+    69.99543752170153,
+    70.09543100387539,
+    70.19542448604925,
+    70.2954179682231,
+    70.39541145039696,
+    70.49540493257082,
+    70.59539841474468,
+    70.69539189691854,
+    70.79538537909241,
+    70.89537886126627,
+    70.99537234344012,
+    71.09536582561398,
+    71.19535930778784,
+    71.2953527899617,
+    71.39534627213555,
+    71.49533975430941,
+    71.59533323648327,
+    71.69532671865714,
+    71.795320200831,
+    71.89531368300486,
+    71.99530716517872,
+    72.09530064735257,
+    72.19529412952643,
+    72.29528761170029,
+    72.39528109387415,
+    72.495274576048,
+    72.59526805822188,
+    72.69526154039573,
+    72.79525502256959,
+    72.89524850474345,
+    72.9952419869173,
+    73.09523546909116,
+    73.19522895126502,
+    73.29522243343888,
+    73.39521591561274,
+    73.49520939778661,
+    73.59520287996047,
+    73.69519636213433,
+    73.79518984430818,
+    73.89518332648204,
+    73.9951768086559,
+    74.09517029082976,
+    74.19516377300361,
+    74.29515725517747,
+    74.39515073735134,
+    74.4951442195252,
+    74.59513770169906,
+    74.69513118387292,
+    74.79512466604677,
+    74.89511814822063,
+    74.99511163039449,
+    75.09510511256835,
+    75.1950985947422,
+    75.29509207691608,
+    75.39508555908994,
+    75.49507904126379,
+    75.59507252343765,
+    75.69506600561151,
+    75.79505948778537,
+    75.89505296995922,
+    75.99504645213308,
+    76.09503993430694
+  ],
+  "minSampledFootprintClearanceM": 0.0039923141197233,
+  "mapVertexDistanceLowerBoundM": 1.8718280088637727,
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/784179440",
+      "license": "ODbL1.0, \u00a9 OpenStreetMap contributors",
+      "claim": "Paulaner M\u00fcnchner Biergarten POI is inside way160074088"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/160074088",
+      "license": "ODbL1.0, \u00a9 OpenStreetMap contributors",
+      "claim": "actual mapped pavilion exact footprint"
+    },
+    {
+      "url": "https://www.bln-restaurants.com/paulaner/binjiang/",
+      "claim": "operator currently lists Paulaner Binjiang venue, large glass facade and terrace with 160+ seats"
+    },
+    {
+      "url": "https://www.bln-restaurants.com/paulaner/binjiang/gallery/",
+      "specificReference": "gallery_paulaner-binjiang_01.jpg; gallery_paulaner-binjiang_09.jpg; gallery_paulaner-binjiang_12.jpg",
+      "claim": "operator visual factual reference single-storey ochre exterior, twin dark tiled roof slopes, white trim, circular high vents, tall rectangular dark-framed windows and wall lamps; no protected photo pixels or signage image acquired or embedded"
+    },
+    {
+      "url": "https://www.smartshanghai.com/venue/236/Paulaner_Braeuhaus_%28Binjiang%29_shanghai",
+      "claim": "2026 Feb dated venue listing at 2967 Binjiang Ave near Huayuan Shiqiao Road corroborates same location"
+    }
+  ],
+  "limitations": [
+    "Pavilion shape/color cues from public operator gallery, not survey or a reusable licensed texture. Actual eave/ridge heights, facade bay divisions, ridge axis and wall lights approximate.",
+    "No logo or exact signage reproduction, no terrace boundary/seat placement invented, no public access or interior modeled.",
+    "Other connected mapped building way160074076 not proven part of Paulaner; leave original until independently identified.",
+    "Actual lower way40779310 has layer=-1 and unknown level; there is a mapped lower-level plan overlap with pavilion; actual floor or passage beneath structure and grade not verified. No Blender visual validation."
+  ]
+}

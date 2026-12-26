@@ -1,0 +1,60 @@
+{
+  "photoShapeEvidence": [
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Shanghai_World_Financial_Center_(Top).jpg",
+      "sourceLicense": "CC BY-SA 3.0",
+      "basis": "900\u00d71200 preview manual crest/opening endpoints; approximate perspective, no calibrated scale",
+      "outerCrestEndpoints": [
+        [
+          218,
+          185
+        ],
+        [
+          735,
+          118
+        ]
+      ],
+      "upperOpeningEndpoints": [
+        [
+          264,
+          235
+        ],
+        [
+          670,
+          182
+        ]
+      ],
+      "lowerOpeningEndpoints": [
+        [
+          301,
+          436
+        ],
+        [
+          619,
+          411
+        ]
+      ],
+      "upperOpeningOverOuterCrest": 0.7853950384607638,
+      "lowerOpeningOverOuterCrest": 0.6118682605666224,
+      "candidateUpperOpeningOverOuterCrest": 0.8183306055646481,
+      "candidateLowerOpeningOverOuterCrest": 0.6546644844517184
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Skyline_from_Shanghai_World_Financial_Center.jpg",
+      "sourceLicense": "CC BY-SA 4.0",
+      "basis": "900\u00d71200 preview manual approximate width and height ratios; perspective not rectified; support for staged crown morphology",
+      "mainRoofWidthPixels": 319,
+      "topSteppedTierWidthPixels": 171,
+      "upperFinWidthPixels": 74,
+      "needleVisibleHeightPixels": 180,
+      "tipToMainRoofHeightPixels": 510,
+      "sourceTopSteppedTierRatio": 0.5360501567398119,
+      "candidateTopSteppedTierRatio": 0.594059405940594,
+      "sourceUpperFinWidthRatio": 0.23197492163009403,
+      "candidateUpperFinWidthRatio": 0.24092409240924093,
+      "sourceNeedleHeightRatio": 0.35294117647058826,
+      "candidateNeedleHeightRatio": 0.36754507628294025
+    }
+  ],
+  "notes": "Approximate descriptive measurements in historical source views, no metric photogrammetry and no source pixels copied; used to inform relative morphology of candidate."
+}

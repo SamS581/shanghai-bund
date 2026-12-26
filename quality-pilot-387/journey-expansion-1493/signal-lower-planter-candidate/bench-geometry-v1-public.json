@@ -1,0 +1,131 @@
+{
+  "name": "Measured L-shaped lower-plaza bench near Signal Tower (independent candidate)",
+  "fitParameters": [
+    191.22304445927548,
+    -5.865389509556713,
+    544.9279568783442,
+    2.5542918092351266,
+    3.515870687883247,
+    1.1960328086555003,
+    0.4185881525155288,
+    0.6479128648111627
+  ],
+  "trainMedianPx": 2.9709087452973106,
+  "wholeReserveGeometryDiagnostic": {
+    "wholePhotoAppearanceReserves": [
+      {
+        "viewIndex": 82,
+        "visibleMeasuredCorners": 1,
+        "rawMedianPx": 33.836868479239754,
+        "observedCommonImageShiftXY": [
+          10.094578130464129,
+          32.29602391702923
+        ],
+        "translationRemovedShapeMedianPx": null
+      },
+      {
+        "viewIndex": 87,
+        "visibleMeasuredCorners": 3,
+        "rawMedianPx": 9.93514014630394,
+        "observedCommonImageShiftXY": [
+          3.8461565981749573,
+          -8.750889485475682
+        ],
+        "translationRemovedShapeMedianPx": 3.08118202296373
+      },
+      {
+        "viewIndex": 92,
+        "visibleMeasuredCorners": 2,
+        "rawMedianPx": 18.20136419768862,
+        "observedCommonImageShiftXY": [
+          5.753801059133764,
+          -17.254768639269116
+        ],
+        "translationRemovedShapeMedianPx": 1.3493085923550918
+      }
+    ],
+    "rawMedianAcrossAllPixels": 13.613147644679277,
+    "focalPixels": 850,
+    "sourceCropResolution": [
+      1080,
+      720
+    ],
+    "limits": "Reserved registered poses unrefined; heldout absolute image projection residual includes camera pose mismatch. Translation-removed diagnostic quantifies shape agreement only, not independent placement. Reserve82 far corner exposed, one point; reserve97 occluded by rail and not scored. Bench has not been shifted using reserve evidence."
+  },
+  "photoSupportedAreaM2": 0.6108269388575944,
+  "localGradeFromTreePitCandidate": -6.292774264255591,
+  "seatHeightRelativeToLocalGradeM": 0.4273847546988785,
+  "baseSupportBottomYInferred": -6.412774264255591,
+  "limits": "Top shape source-constrained right-angle, width and length fitted; dark pedestal positions, thickness and plank spacing inferred. No path/navigation changes. Actual imagery color not albedo. No render claim; camera reserve raw absolute position error significant, likely partly pose mismatch. Adjacent flat render patch Y=-6.579 is 0.286m below measured pit, verify foot contact in actual render.",
+  "format": "V=(X,Y,Z) local, Blender=(X,-Z,Y); triangles F, per-triangle M; UV corners; alpha means supported color blend, not transparent physical material.",
+  "triangleCount": 204,
+  "vertexCount": 612,
+  "minTriangleAreaM2": 0.0022051665000617504,
+  "materials": [
+    {
+      "name": "weathered timber; neutral candidate fallback",
+      "rgb": [
+        0.42,
+        0.28,
+        0.2
+      ],
+      "roughness": 0.8,
+      "observedDuskMedianSRGB": [
+        0.41686275601387024,
+        0.35421569645404816,
+        0.3397058993577957
+      ]
+    },
+    {
+      "name": "weathered dark wood edge",
+      "rgb": [
+        0.26,
+        0.16,
+        0.1
+      ],
+      "roughness": 0.83
+    },
+    {
+      "name": "inferred matte dark bench support",
+      "rgb": [
+        0.035,
+        0.033,
+        0.03
+      ],
+      "roughness": 0.86
+    },
+    {
+      "name": "inferred shadowed narrow plank seam",
+      "rgb": [
+        0.1,
+        0.065,
+        0.045
+      ],
+      "roughness": 0.86
+    },
+    {
+      "name": "wood long source-gated dusk",
+      "rgb": [
+        0.42,
+        0.28,
+        0.2
+      ],
+      "roughness": 0.8,
+      "observedAtlas": "bench-long-manual-dusk-private.png",
+      "fallbackMaterialIndex": 0,
+      "atlasAlphaMeaning": "source-supported appearance alpha, opaque fallback otherwise"
+    },
+    {
+      "name": "wood short source-gated dusk",
+      "rgb": [
+        0.42,
+        0.28,
+        0.2
+      ],
+      "roughness": 0.8,
+      "observedAtlas": "bench-short-manual-dusk-private.png",
+      "fallbackMaterialIndex": 0,
+      "atlasAlphaMeaning": "source-supported appearance alpha, opaque fallback otherwise"
+    }
+  ]
+}

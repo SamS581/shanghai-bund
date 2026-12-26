@@ -1,0 +1,41 @@
+{
+  "wholePhotoAppearanceReserves": [
+    {
+      "viewIndex": 82,
+      "visibleMeasuredCorners": 1,
+      "rawMedianPx": 33.836868479239754,
+      "observedCommonImageShiftXY": [
+        10.094578130464129,
+        32.29602391702923
+      ],
+      "translationRemovedShapeMedianPx": null
+    },
+    {
+      "viewIndex": 87,
+      "visibleMeasuredCorners": 3,
+      "rawMedianPx": 9.93514014630394,
+      "observedCommonImageShiftXY": [
+        3.8461565981749573,
+        -8.750889485475682
+      ],
+      "translationRemovedShapeMedianPx": 3.08118202296373
+    },
+    {
+      "viewIndex": 92,
+      "visibleMeasuredCorners": 2,
+      "rawMedianPx": 18.20136419768862,
+      "observedCommonImageShiftXY": [
+        5.753801059133764,
+        -17.254768639269116
+      ],
+      "translationRemovedShapeMedianPx": 1.3493085923550918
+    }
+  ],
+  "rawMedianAcrossAllPixels": 13.613147644679277,
+  "focalPixels": 850,
+  "sourceCropResolution": [
+    1080,
+    720
+  ],
+  "limits": "Reserved registered poses unrefined; heldout absolute image projection residual includes camera pose mismatch. Translation-removed diagnostic quantifies shape agreement only, not independent placement. Reserve82 far corner exposed, one point; reserve97 occluded by rail and not scored. Bench has not been shifted using reserve evidence."
+}

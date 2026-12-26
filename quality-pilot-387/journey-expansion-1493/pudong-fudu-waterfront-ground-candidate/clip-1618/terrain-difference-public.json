@@ -1,0 +1,14 @@
+{
+  "originalFaces": 85668,
+  "bboxCandidates": 70,
+  "facesCut": 26,
+  "newClippedTriangles": 3218,
+  "outputFaces": 88860,
+  "originalIntersectionFaceAreaM2": 58085.55279751971,
+  "retainedFromCutFaceAreaM2": 54374.27230800685,
+  "removedTerrainAreaM2": 3711.2804895128575,
+  "unionPlatformAreaM2": 1590.636940503301,
+  "failureCount": 0,
+  "materialIDsPreserved": true,
+  "scope": "Only actual difference inside four candidate polygons on overlapping old land, road or green layers above candidate floor; values cumulative across layers, water excluded; terrain material and affine face elevations unchanged outside cut. No real-world survey, access or continuity assertion."
+}

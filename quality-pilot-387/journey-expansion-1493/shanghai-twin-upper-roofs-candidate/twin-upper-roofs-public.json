@@ -1,0 +1,368 @@
+{
+  "variants": {
+    "old-aligned": {
+      "jin": {
+        "centerXZ": [
+          1520.48675,
+          269.69257
+        ],
+        "seamWorldY": 296.0,
+        "topWorldY": 428.97165,
+        "seamRing": [
+          [
+            1500.2076416015625,
+            261.2926940917969
+          ],
+          [
+            1512.0869140625,
+            249.41343688964844
+          ],
+          [
+            1528.88671875,
+            249.41343688964844
+          ],
+          [
+            1540.765869140625,
+            261.2926940917969
+          ],
+          [
+            1540.765869140625,
+            278.0924987792969
+          ],
+          [
+            1528.88671875,
+            289.97174072265625
+          ],
+          [
+            1512.0869140625,
+            289.97174072265625
+          ],
+          [
+            1500.2076416015625,
+            278.0924987792969
+          ]
+        ],
+        "occupied348_4WorldY": 349.78394069959523,
+        "crown369_6WorldY": 373.06798282398614,
+        "needleBase394WorldY": 399.86659734451143,
+        "tierNominalAGL": [
+          [
+            299.43,
+            313.0,
+            20.28,
+            18.75
+          ],
+          [
+            313.0,
+            326.0,
+            17.95,
+            17.5
+          ],
+          [
+            326.0,
+            338.0,
+            16.9,
+            16.45
+          ],
+          [
+            338.0,
+            348.4,
+            15.85,
+            15.15
+          ],
+          [
+            348.4,
+            356.0,
+            14.15,
+            13.55
+          ],
+          [
+            356.0,
+            362.8,
+            11.95,
+            11.4
+          ],
+          [
+            362.8,
+            369.6,
+            9.5,
+            9.0
+          ]
+        ],
+        "actualMinMaxWorldXYZ": [
+          [
+            1500.1229248046875,
+            295.99591064453125,
+            249.32867431640625
+          ],
+          [
+            1540.8505859375,
+            428.9716491699219,
+            290.0564880371094
+          ]
+        ]
+      },
+      "swfc": {
+        "centerXZ": [
+          1647.06335,
+          341.48486
+        ],
+        "seamWorldY": 260.0,
+        "topWorldY": 498.8414,
+        "seamRing": [
+          [
+            1611.9310302734375,
+            333.6285705566406
+          ],
+          [
+            1654.9195556640625,
+            306.3525390625
+          ],
+          [
+            1682.1956787109375,
+            349.34112548828125
+          ],
+          [
+            1639.20703125,
+            376.6171569824219
+          ]
+        ],
+        "axisAngleXZDeg": -59.2,
+        "apertureBaseAGL": 436,
+        "apertureTopAGL": 472,
+        "apertureBaseWidthM": 40.0,
+        "apertureTopWidthM": 50.0,
+        "apertureBaseWorldY": 440.32489127182043,
+        "apertureTopWorldY": 477.94264688279304,
+        "lowerBridgeFloorWorldY": 443.4597042394015,
+        "lowerBridgeRoofMaxWorldY": 449.1546144638404,
+        "upperWalk100WorldY": 480.0325221945137,
+        "actualMinMaxWorldXYZ": [
+          [
+            1611.8525390625,
+            260.0,
+            306.2697448730469
+          ],
+          [
+            1682.274169921875,
+            498.8414001464844,
+            376.699951171875
+          ]
+        ]
+      },
+      "counts": {
+        "vertices": 47214,
+        "triangles": 81256,
+        "nondegenerate": 81256,
+        "edgeCount": 121884,
+        "indexedEdgeIncidenceTwo": true,
+        "byTower": {
+          "0": 27584,
+          "1": 53672
+        }
+      }
+    },
+    "geographic": {
+      "jin": {
+        "centerXZ": [
+          1452.67348836,
+          272.56531088
+        ],
+        "seamWorldY": 296.0,
+        "topWorldY": 417.07,
+        "seamRing": [
+          [
+            1432.3943799615624,
+            264.1654349717969
+          ],
+          [
+            1444.2736524225,
+            252.28617776964848
+          ],
+          [
+            1461.07345711,
+            252.28617776964848
+          ],
+          [
+            1472.952607500625,
+            264.1654349717969
+          ],
+          [
+            1472.952607500625,
+            280.9652396592969
+          ],
+          [
+            1461.07345711,
+            292.8444816026563
+          ],
+          [
+            1444.2736524225,
+            292.8444816026563
+          ],
+          [
+            1432.3943799615624,
+            280.9652396592969
+          ]
+        ],
+        "occupied348_4WorldY": 344.96999999999997,
+        "crown369_6WorldY": 366.17,
+        "needleBase394WorldY": 390.57,
+        "tierNominalAGL": [
+          [
+            299.43,
+            313.0,
+            20.28,
+            18.75
+          ],
+          [
+            313.0,
+            326.0,
+            17.95,
+            17.5
+          ],
+          [
+            326.0,
+            338.0,
+            16.9,
+            16.45
+          ],
+          [
+            338.0,
+            348.4,
+            15.85,
+            15.15
+          ],
+          [
+            348.4,
+            356.0,
+            14.15,
+            13.55
+          ],
+          [
+            356.0,
+            362.8,
+            11.95,
+            11.4
+          ],
+          [
+            362.8,
+            369.6,
+            9.5,
+            9.0
+          ]
+        ],
+        "actualMinMaxWorldXYZ": [
+          [
+            1432.3096923828125,
+            295.99432373046875,
+            252.2014617919922
+          ],
+          [
+            1473.037353515625,
+            417.07000732421875,
+            292.92919921875
+          ]
+        ]
+      },
+      "swfc": {
+        "centerXZ": [
+          1609.15476,
+          347.6733
+        ],
+        "seamWorldY": 260.0,
+        "topWorldY": 488.57,
+        "seamRing": [
+          [
+            1581.5549887616005,
+            324.55936911892167
+          ],
+          [
+            1632.2686170163424,
+            320.0734892086264
+          ],
+          [
+            1636.7545502210355,
+            370.78721372811094
+          ],
+          [
+            1586.0408135316234,
+            375.2730375751963
+          ]
+        ],
+        "axisAngleXZDeg": -50.06,
+        "apertureBaseAGL": 436,
+        "apertureTopAGL": 472,
+        "apertureBaseWidthM": 40.0,
+        "apertureTopWidthM": 50.0,
+        "apertureBaseWorldY": 432.57,
+        "apertureTopWorldY": 468.57,
+        "lowerBridgeFloorWorldY": 435.57,
+        "lowerBridgeRoofMaxWorldY": 441.02,
+        "upperWalk100WorldY": 470.57,
+        "actualMinMaxWorldXYZ": [
+          [
+            1581.554931640625,
+            260.0,
+            320.0021667480469
+          ],
+          [
+            1636.7545166015625,
+            488.57000732421875,
+            375.3443298339844
+          ]
+        ]
+      },
+      "counts": {
+        "vertices": 47214,
+        "triangles": 81256,
+        "nondegenerate": 81256,
+        "edgeCount": 121884,
+        "indexedEdgeIncidenceTwo": true,
+        "byTower": {
+          "0": 27584,
+          "1": 53672
+        }
+      }
+    }
+  },
+  "materialSlots": {
+    "0": "blue-grey dark curtainwall physically reflective but not alpha-hole",
+    "1": "silver satin aluminum horizontal floor and vertical mullion bands",
+    "2": "dark roof service channels and recesses",
+    "3": "light beige-grey roof terrace/eave cladding",
+    "4": "dark blue-green bridge glazing sealed appearance; physically clear with neutral absorption if desired",
+    "5": "light metallic structural frame and parapets",
+    "6": "grey rooftop machinery, non-surveyed bounded fixtures",
+    "7": "pale cream/silver Jin Mao crown fin cladding",
+    "8": "dark bronze-grey Jin Mao glass between pale ribs"
+  },
+  "existingUpperSelection": {
+    "totalFaces": 139570,
+    "jinFaces": 11144,
+    "swfcFaces": 57548,
+    "unrelatedKeep": 70878,
+    "exactInputMesh": "host-context-1612/measured-upperLandmarks.npz",
+    "indexWarning": "Face order tied to exported triangulation. If Blender polygon order differs, use world-coordinate scope instead of raw indices; see integration."
+  },
+  "oldGeographicDiscrepancy": {
+    "jinXZDeltaM": 67.87408264145253,
+    "swfcXZDeltaM": 38.410389029814574,
+    "jinOldTipMinusPublishedWorldM": 11.901650000000018,
+    "swfcOldTipMinusPublishedWorldM": 10.271400000000028,
+    "swfcLowerRigidRotationDeg": 27.34,
+    "oldAndNewSeamHeightsPreserved": true
+  },
+  "nominalGroundWorldY": -3.43,
+  "geometrySources": {
+    "Jin Mao SOM": "https://www.som.com/projects/jin-mao-tower/",
+    "Jin Mao CTBUH": "https://www.skyscrapercenter.com/building/id/189",
+    "Jin Mao engineering paper": "https://www.sciencedirect.com/science/article/abs/pii/S0141029606001143",
+    "SWFC KPF": "https://www.kpf.com/project/shanghai-world-financial-center",
+    "SWFC operator post-completion": "https://www.swfc-shanghai.com/pdf/swfc_project_brochure_ja.pdf",
+    "SWFC completion press release": "https://swfc-shanghai.com/up_pdf/1321340644_23490.pdf",
+    "SWFC earlier preconstruction 472m superseded": "https://swfc-shanghai.com/up_pdf/1318565420_99363.pdf",
+    "SWFC conceptual six-sided taper": "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/swfc.php",
+    "mapSources": "OSM Jin Mao way 376016312 spire part axis, Overture 2026-12-16.0 named SWFC footprint record 119c8e0e-bd88-4f46-bf99-8559cc7b23ac; map axis estimated, not survey. ODbL attribution required."
+  },
+  "limits": "Both variants are independent geometry candidates. Published nominal heights and observation floors; estimated all local cross-sections, aperture widths/depth, roof parapets, maintenance fixtures, ledges, fin shapes, rhythms and fa\u00e7ade colors. No source pixels, not certified dimensions. Old-aligned variant explicitly retains incorrect historical old fit dimensions; geographic variant compares rigidly moved lower old meshes and nominal top heights only in elevated scene. Not ground-view replacement. No full-scene render."
+}
