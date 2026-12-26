@@ -1,7 +1,7 @@
-"""Actual native camera tile renders at the public reserve lamp and pier;
-render border crop preserves optical projection, no image reprojection.
-Compare old physical, source-profile anchored, source-profile lowered.
-Two walking eye-height actual frames included for visual evaluation."""
+"""Actual native camera crop of the public reserve ground. Compare old physical
+material, original native granite grain and bounded original contrast.
+Novel walking-eye test at positive-z local daylight training interval,
+inside the actual navigation envelope; no source image reprojection."""
 import bpy,json,time,math,sys,os,numpy as np
 from pathlib import Path
 from mathutils import Matrix,Vector,Quaternion
@@ -13,7 +13,7 @@ for key in keys:
  if key in refs:
   q=dict(V[refs[key]['sourceIndex']]);assert q['role']=='holdout' and q['provenance']=='public';fix=json.load(open(p/'day-pose-1138/poses-1138-private.json'))[str(refs[key]['sourceIndex'])];q.update({'cameraWorldM':fix['cameraWorldM'],'quatWXYZ':fix['quatWXYZ']});W,H=q['size'];K=np.asarray(q['K'],'f8');fx=K[0,0];fy=K[1,1];cx=K[0,2];cy=K[1,2];R=Quaternion(q['quatWXYZ']).to_matrix();C=Vector(q['cameraWorldM']);matched=True;x0,y0,x1,y1=refs[key]['cropNativePx'];s.render.use_border=True;s.render.use_crop_to_border=True;s.render.border_min_x=x0/W;s.render.border_max_x=x1/W;s.render.border_min_y=1-y1/H;s.render.border_max_y=1-y0/H;variants=['base','grain','contrast']
  else:
-  assert key in ('walk-north','walk-side');z,lat=(-179.,1.1) if key=='walk-north' else (-164.,-1.4);x=float(np.interp(z,E[:,0],E[:,1]))+lat;C=Vector((x,gy(x,z)+1.65,z));assert np.interp(z,E[:,0],E[:,2])<=lat<=np.interp(z,E[:,0],E[:,3]);fw=np.array([575.,125.,-1200.])-np.asarray(C);fw/=np.linalg.norm(fw);rr=np.cross(fw,[0,1,0]);rr/=np.linalg.norm(rr);dd=np.cross(fw,rr);R=Matrix(np.stack([rr,dd,fw]));W,H=1024,640;fx=W/(2*math.tan(math.radians(82)/2));fy=fx;cx=W/2;cy=H/2;matched=False;s.render.use_border=False;variants=['base','contrast'] if key=='walk-north' else ['contrast']
+  assert key in ('walk-north','walk-side');z,lat=(112.,-1.4) if key=='walk-north' else (101.,1.3);x=float(np.interp(z,E[:,0],E[:,1]))+lat;C=Vector((x,gy(x,z)+1.65,z));assert np.interp(z,E[:,0],E[:,2])<=lat<=np.interp(z,E[:,0],E[:,3]);fw=np.array([575.,125.,-1200.])-np.asarray(C);fw/=np.linalg.norm(fw);rr=np.cross(fw,[0,1,0]);rr/=np.linalg.norm(rr);dd=np.cross(fw,rr);R=Matrix(np.stack([rr,dd,fw]));W,H=1024,640;fx=W/(2*math.tan(math.radians(82)/2));fy=fx;cx=W/2;cy=H/2;matched=False;s.render.use_border=False;variants=['base','contrast'] if key=='walk-north' else ['contrast']
  for v in variants:
   os.environ['BUND_DAY_NORTH_CLEAN']='1';os.environ['BUND_DAY_GRANITE']='off' if v=='base' else v
   s.render.resolution_x=W;s.render.resolution_y=H;s.render.pixel_aspect_x=1.;s.render.pixel_aspect_y=fx/fy;mode_setup('day');apply_optional_mode('day',enable_near=True,enable_day_ground=True);toggle_day_proxy_804(ds,True);set_route_sky_766(float(C.z),'day',True);bpy.app.driver_namespace['apply_selected_923']('day')

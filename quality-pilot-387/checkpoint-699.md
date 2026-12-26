@@ -1,0 +1,11 @@
+# Checkpoint 699 — verified daylight sky and expanded daytime coverage search
+
+All four native-world-cloud actual physical renders completed at the two separate public appearance reserves and two translated eye-height walking cameras. Fixed sky region error falls **29.0% and 3.8%** against the previous physical scene. This is world-aligned camera-visible cloud detail; lighting and water reflection retain the earlier physical sky. The day-only selection has a camera-link and mode-switch guard, prepared for the next actual run. It is not a claim of exact simultaneous cloud or complete day realism.
+
+The alternate 1319 northern physical fallback improves static-region error by only 0.46% and 0.60%; novel walking images change less than 0.001 RGB MAE. No significant independent visual improvement, so retain the previous validated north state rather than promote another minor fallback.
+
+The six original daytime sources give 2.17 million native green-texture pixels after conservative interior masking. Sparse SIFT two-view triangulation yields zero points qualifying the strict metric depth/reprojection/ground-position checks, so the foliage geometry is not reconstructed by this attempt. An equal-camera-weight observed chromatic palette is available for a bounded physical color test, not albedo or geometry ground truth. A material inventory and fixed independent foliage-region measurement are prepared. Local walking tests now use the same geographic daytime source interval (positive z), within the actual existing walking envelope.
+
+A new read-only public capture metadata audit found candidate 2025 daytime sequences and a 2026 perspective sequence spanning the west Bund study region. The 2026 sequence is indexed at about 09:02 local; 89 metadata records across the queried region. Source image previews, actual visual coverage and lighting, camera baselines, licensing and holdout separation must be confirmed before any scene use. This is potentially more substantial than further manual texture polish, but no new imagery has yet qualified for reconstruction.
+
+All new code and aggregate reports are public metadata only. Original images and render comparisons are private project artifacts outside Git.

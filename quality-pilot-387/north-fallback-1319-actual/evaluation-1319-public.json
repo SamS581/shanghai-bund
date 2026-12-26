@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "case": "held-00",
+      "actual": true,
+      "walkingEye": false,
+      "pixels": 8350,
+      "priorMAE": 0.15001292526721954,
+      "cleanMAE": 0.1493190973997116,
+      "relativeImprovementPct": 0.4625120577257058
+    },
+    {
+      "case": "held-03",
+      "actual": true,
+      "walkingEye": false,
+      "pixels": 9196,
+      "priorMAE": 0.2001240849494934,
+      "cleanMAE": 0.19892975687980652,
+      "relativeImprovementPct": 0.5967937692198833
+    },
+    {
+      "case": "walk-day",
+      "actual": true,
+      "walkingEye": true,
+      "meanRGBChange": 0.0009797698585316539
+    },
+    {
+      "case": "walk-translated-day",
+      "actual": true,
+      "walkingEye": true,
+      "meanRGBChange": 0.0008793032029643655
+    }
+  ],
+  "limits": "Current full physical scene static day-only correction, both variant render paths equivalent except geometry and source camera/visibility hook. Two appearance reserves with geometry control only, two novel walk positions. No out-of-view photo colors used."
+}

@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "case": "held-00",
+      "actual": true,
+      "walkingEye": false,
+      "skyPixels": 117702,
+      "priorSkyMAE": 0.023471256718039513,
+      "candidateSkyMAE": 0.016661984845995903,
+      "relativeImprovementPct": 29.01110900810926
+    },
+    {
+      "case": "held-03",
+      "actual": true,
+      "walkingEye": false,
+      "skyPixels": 101729,
+      "priorSkyMAE": 0.02617071010172367,
+      "candidateSkyMAE": 0.025186870247125626,
+      "relativeImprovementPct": 3.7593166206569495
+    },
+    {
+      "case": "walk-day",
+      "actual": true,
+      "walkingEye": true,
+      "meanAbsChange": 0.0033593089319765568
+    },
+    {
+      "case": "walk-translated-day",
+      "actual": true,
+      "walkingEye": true,
+      "meanAbsChange": 0.0033686936367303133
+    }
+  ],
+  "limits": "Actual camera-only world angular cloud texture comparison. Lighting/gloss reflect prior map. Public source pose has geometric controls, not color fit; no exact cloud-time reconstruction claimed."
+}
