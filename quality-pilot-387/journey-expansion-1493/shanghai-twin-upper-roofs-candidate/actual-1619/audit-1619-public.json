@@ -1,0 +1,164 @@
+{
+  "oldUpperRemovedByIdentity": {
+    "jin": 11144,
+    "swfc": 57548
+  },
+  "oldLowerAndExactOverlapHidden": [
+    "SWFC physical lower shell",
+    "Jin Mao physical stepped lower tier",
+    "Jin Mao physical stepped lower tier.001",
+    "Jin Mao physical stepped lower tier.002",
+    "Jin Mao physical stepped lower tier.003",
+    "Jin Mao physical stepped lower tier.004",
+    "Jin Mao physical stepped lower tier.005",
+    "Jin Mao physical stepped lower tier.006",
+    "Jin Mao physical stepped lower tier.007",
+    "Jin Mao physical stepped lower tier.008",
+    "Jin Mao physical stepped lower tier.009"
+  ],
+  "broadOverlapsRemovedByExactRing": {
+    "188377486": 0,
+    "119c8e0e-bd88-4f46-bf99-8559cc7b23ac": 0
+  },
+  "newMeshes": [
+    {
+      "name": "1619 real mapped twin crown candidate",
+      "triangles": 81256
+    },
+    {
+      "name": "1619 retained lower twin structure geographic",
+      "triangles": 292
+    }
+  ],
+  "targetRayAudit": {
+    "jin-tip": [
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.1748060637075175,
+        "positionWorld": [
+          1437.4964599609375,
+          543.4889526367188,
+          430.88507080078125
+        ]
+      },
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.2157221620460479,
+        "positionWorld": [
+          1437.49951171875,
+          543.4635009765625,
+          430.8531799316406
+        ]
+      },
+      {
+        "name": "1619 real mapped twin crown candidate",
+        "mat": 5,
+        "distanceM": 204.34278590547632,
+        "positionWorld": [
+          1452.6734619140625,
+          417.07000732421875,
+          272.5653381347656
+        ]
+      }
+    ],
+    "jin-crown": [
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.3760744849206046,
+        "positionWorld": [
+          1437.4964599609375,
+          543.1963500976562,
+          430.88507080078125
+        ]
+      },
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.4240002102985656,
+        "positionWorld": [
+          1437.49951171875,
+          543.1607055664062,
+          430.8531799316406
+        ]
+      },
+      {
+        "name": "1619 real mapped twin crown candidate",
+        "mat": 7,
+        "distanceM": 232.0624902028134,
+        "positionWorld": [
+          1452.2083740234375,
+          371.594482421875,
+          277.41656494140625
+        ]
+      }
+    ],
+    "swfc-crest": [
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.8567779580113781,
+        "positionWorld": [
+          1439.009765625,
+          543.701171875,
+          431.01629638671875
+        ]
+      },
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 1.9183698339687891,
+        "positionWorld": [
+          1439.0628662109375,
+          543.6839599609375,
+          430.9902648925781
+        ]
+      },
+      {
+        "name": "1619 real mapped twin crown candidate",
+        "mat": 0,
+        "distanceM": 206.15086395874624,
+        "positionWorld": [
+          1615.169189453125,
+          486.62115478515625,
+          344.72723388671875
+        ]
+      }
+    ],
+    "swfc-97roof": [
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 2.0258296244325926,
+        "positionWorld": [
+          1439.009765625,
+          543.2579345703125,
+          431.01629638671875
+        ]
+      },
+      {
+        "name": "1609 actual 118F single-skin candidate",
+        "mat": 4,
+        "distanceM": 2.0930619176708727,
+        "positionWorld": [
+          1439.0628662109375,
+          543.2259521484375,
+          430.9902648925781
+        ]
+      },
+      {
+        "name": "1619 real mapped twin crown candidate",
+        "mat": 4,
+        "distanceM": 217.3114079998448,
+        "positionWorld": [
+          1609.154541015625,
+          441.0199890136719,
+          347.67340087890625
+        ]
+      }
+    ]
+  },
+  "limits": "Map corrected elevated candidate only. Individual local tower dimensions from design/photo informed estimates, not survey or selected ground facade alignment."
+}
