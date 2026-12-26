@@ -1,0 +1,60 @@
+{
+  "limits": "Actual lower resolution preview compared against downsampled full-quality prior; different sample count. Screening only, not a selection quality metric. Source62/70 did not contribute to current projected textures.",
+  "rows": [
+    {
+      "cam": 65,
+      "candidateReserve": false,
+      "size": [
+        504,
+        336
+      ],
+      "landmarkMAE": [
+        0.1732942909002304,
+        0.14058026671409607
+      ],
+      "landmarkChangePct": 18.87772760209889,
+      "wholeMAE": [
+        0.10841139405965805,
+        0.10482602566480637
+      ],
+      "wholeChangePct": 3.3071877969567303
+    },
+    {
+      "cam": 70,
+      "candidateReserve": true,
+      "size": [
+        504,
+        336
+      ],
+      "landmarkMAE": [
+        0.14925837516784668,
+        0.13001792132854462
+      ],
+      "landmarkChangePct": 12.890702995838891,
+      "wholeMAE": [
+        0.14970962703227997,
+        0.1472107321023941
+      ],
+      "wholeChangePct": 1.669161148432398
+    },
+    {
+      "cam": 62,
+      "candidateReserve": true,
+      "size": [
+        504,
+        336
+      ],
+      "landmarkMAE": [
+        0.15587010979652405,
+        0.13790924847126007
+      ],
+      "landmarkChangePct": 11.522967006766367,
+      "wholeMAE": [
+        0.12810224294662476,
+        0.1256096214056015
+      ],
+      "wholeChangePct": 1.9458063213318078
+    }
+  ],
+  "decision": "Screening improvement only, not selected. Third mask was initially projected onto Waldorf placeholder; actual roof triangulation is much nearer and matches mapped Gaodeng Financial Building (OSM way 378107238), pending independently constrained building envelope. Preserve actual Waldorf at its mapped position; never treat this test as a verified Waldorf texture. Bund Center and Union texture support may be reused after physical alignment review."
+}

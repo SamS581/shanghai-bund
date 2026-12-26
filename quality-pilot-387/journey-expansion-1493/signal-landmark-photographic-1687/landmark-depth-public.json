@@ -1,0 +1,42 @@
+{
+  "normalizationM": 1024,
+  "views": [
+    {
+      "camera": 63,
+      "modelDepthPixels": 881460,
+      "semanticMaskOverlap": [
+        20003,
+        44260,
+        25557
+      ]
+    },
+    {
+      "camera": 65,
+      "modelDepthPixels": 912842,
+      "semanticMaskOverlap": [
+        17808,
+        44024,
+        25213
+      ]
+    },
+    {
+      "camera": 67,
+      "modelDepthPixels": 950225,
+      "semanticMaskOverlap": [
+        15579,
+        41416,
+        27048
+      ]
+    },
+    {
+      "camera": 69,
+      "modelDepthPixels": 971658,
+      "semanticMaskOverlap": [
+        16238,
+        35815,
+        25972
+      ]
+    }
+  ],
+  "limits": "Axial nearest modeled depth is not independent measured scene depth. Gate prevents using mismatched modeled layers and samples outside conservative per-building mask."
+}

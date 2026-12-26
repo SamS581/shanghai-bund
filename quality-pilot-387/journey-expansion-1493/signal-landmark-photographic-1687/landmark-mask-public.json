@@ -1,0 +1,52 @@
+{
+  "trainIndices": [
+    63,
+    65,
+    67,
+    69
+  ],
+  "reserveIndices": [
+    62,
+    70
+  ],
+  "targetLandmarks": [
+    "Bund Center",
+    "Union tower",
+    "Waldorf Astoria tower"
+  ],
+  "rows": [
+    {
+      "camera": 63,
+      "perLandmarkMaskPixels": [
+        21249,
+        49068,
+        40865
+      ]
+    },
+    {
+      "camera": 65,
+      "perLandmarkMaskPixels": [
+        19737,
+        49748,
+        40591
+      ]
+    },
+    {
+      "camera": 67,
+      "perLandmarkMaskPixels": [
+        17568,
+        46845,
+        40976
+      ]
+    },
+    {
+      "camera": 69,
+      "perLandmarkMaskPixels": [
+        18284,
+        42110,
+        40278
+      ]
+    }
+  ],
+  "limits": "Interior photo polygons manually marked on relevant upper surfaces. Combined with existing semantic architecture alpha, excludes nearer historic facades and objects. No raw photo or private mask published."
+}
