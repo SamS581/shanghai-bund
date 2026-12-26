@@ -1,0 +1,245 @@
+{
+  "checkpoint": 741,
+  "physicalDownwardRender": [
+    {
+      "case": "glass-down-west-day",
+      "actual": true,
+      "cameraWorldM": [
+        860.690666895589,
+        263.20768446246257,
+        -251.6992518569958
+      ],
+      "removedLegacyGround": "mapped far east land actual bank",
+      "shaftFootprints": 3,
+      "supportedServiceDeckPolygons": 6,
+      "osmAxisTranslationXZ": [
+        14.852132062003648,
+        -7.461186375429037
+      ],
+      "seconds": 218.57934474945068,
+      "limits": "Elevated-only test; map-part heights and gallery geometry estimated, not verified current exact match. Old scene not modified. Raw Cycles samples, compare structure rather than noise."
+    }
+  ],
+  "visualReview": "Same camera actual raw 768x576 render. New terrain shows actual mapped paths and green areas; physical concrete shaft removes warped purple street projection, but shafts have hard polygon edges, podium and roofs remain too schematic. No selection into former scene.",
+  "ringAerialFit": {
+    "image": "https://commons.wikimedia.org/wiki/File:\u660e\u73e0\u73af.jpg",
+    "author": "Lt2818",
+    "license": "CC BY-SA 4.0",
+    "sourceTime": "2023-09-17 14:14:34",
+    "cameraSourceFocalMm": 35,
+    "previewWidthPx": 1000,
+    "mappedCenterXYZ": [
+      945.97365637,
+      4.47,
+      -50.30408719
+    ],
+    "publishedOuterRadiusM": 63.6,
+    "publishedInnerRadiusM": 53.9,
+    "cameraCandidateXYZ": [
+      874.2232341982018,
+      95.3020433957275,
+      -231.56733073825637
+    ],
+    "cameraForwardCandidate": [
+      0.33532117106931325,
+      -0.41765674245073375,
+      0.8444658416526661
+    ],
+    "cameraHeightAboveDeckM": 90.8320433957275,
+    "parameters": [
+      -14.038187668583998,
+      95.3020433957275,
+      -0.0010761718479969289,
+      0.0051580970427533845,
+      0.005768224569471715,
+      1.0799932417519251,
+      12.993719712556015
+    ],
+    "trainingPicks": 40,
+    "reservedPicks": 14,
+    "trainMedianPx": 1.658563189247796,
+    "reserveMedianPx": 2.183444317571829,
+    "reserveP90Px": 5.677254305073384,
+    "success": true,
+    "limits": "Manually approximated visible edges, silhouette fit only; not unique world pose, no absolute yaw/altitude claim. Ring radius and map geography fixed; camera constrained to near Pearl axis bearing. Use only as structural check; current 2026 details differ."
+  },
+  "newTrainStaticMasks": {
+    "trainViews": 24,
+    "newInferredViews": 16,
+    "modelSource": "https://huggingface.co/Xenova/segformer-b0-finetuned-cityscapes-1024-1024",
+    "upstreamLicense": "https://github.com/NVlabs/SegFormer/blob/master/LICENSE",
+    "modelSHA256": "86b77475730108e13ee34de744faf0690f2b1b79e79849b268798b18a6583a50",
+    "rows": [
+      {
+        "cameraIndex": 0,
+        "oldTrain": true,
+        "dynamicCandidatePct": 5.536651611328125,
+        "retainedPct": 67.84553527832031,
+        "lowConfidencePct": 0.58746337890625
+      },
+      {
+        "cameraIndex": 1,
+        "oldTrain": true,
+        "dynamicCandidatePct": 5.0952911376953125,
+        "retainedPct": 68.76773834228516,
+        "lowConfidencePct": 0.58746337890625
+      },
+      {
+        "cameraIndex": 2,
+        "oldTrain": true,
+        "dynamicCandidatePct": 4.0760040283203125,
+        "retainedPct": 69.82059478759766,
+        "lowConfidencePct": 0.58746337890625
+      },
+      {
+        "cameraIndex": 3,
+        "oldTrain": true,
+        "dynamicCandidatePct": 5.3745269775390625,
+        "retainedPct": 67.28286743164062,
+        "lowConfidencePct": 0.58746337890625
+      },
+      {
+        "cameraIndex": 4,
+        "oldTrain": true,
+        "dynamicCandidatePct": 8.872413635253906,
+        "retainedPct": 62.97283172607422,
+        "lowConfidencePct": 0.58746337890625
+      },
+      {
+        "cameraIndex": 5,
+        "oldTrain": true,
+        "dynamicCandidatePct": 9.486579895019531,
+        "retainedPct": 61.31172180175781,
+        "lowConfidencePct": 0.58746337890625
+      },
+      {
+        "cameraIndex": 6,
+        "oldTrain": true,
+        "dynamicCandidatePct": 7.159233093261719,
+        "retainedPct": 64.70375061035156,
+        "lowConfidencePct": 0.58746337890625
+      },
+      {
+        "cameraIndex": 7,
+        "oldTrain": true,
+        "dynamicCandidatePct": 7.726097106933594,
+        "retainedPct": 64.26353454589844,
+        "lowConfidencePct": 0.58746337890625
+      },
+      {
+        "cameraIndex": 8,
+        "oldTrain": false,
+        "dynamicCandidatePct": 3.8116455078125,
+        "retainedPct": 35.188865661621094,
+        "lowConfidencePct": 30.749130249023438
+      },
+      {
+        "cameraIndex": 9,
+        "oldTrain": false,
+        "dynamicCandidatePct": 3.6565780639648438,
+        "retainedPct": 33.943939208984375,
+        "lowConfidencePct": 32.06768035888672
+      },
+      {
+        "cameraIndex": 10,
+        "oldTrain": false,
+        "dynamicCandidatePct": 3.8787841796875,
+        "retainedPct": 34.18159484863281,
+        "lowConfidencePct": 31.553268432617188
+      },
+      {
+        "cameraIndex": 11,
+        "oldTrain": false,
+        "dynamicCandidatePct": 5.601310729980469,
+        "retainedPct": 31.886672973632812,
+        "lowConfidencePct": 31.679153442382812
+      },
+      {
+        "cameraIndex": 12,
+        "oldTrain": false,
+        "dynamicCandidatePct": 3.0727386474609375,
+        "retainedPct": 36.822509765625,
+        "lowConfidencePct": 30.268287658691406
+      },
+      {
+        "cameraIndex": 13,
+        "oldTrain": false,
+        "dynamicCandidatePct": 6.183815002441406,
+        "retainedPct": 34.935569763183594,
+        "lowConfidencePct": 29.357528686523438
+      },
+      {
+        "cameraIndex": 14,
+        "oldTrain": false,
+        "dynamicCandidatePct": 5.001068115234375,
+        "retainedPct": 36.80286407470703,
+        "lowConfidencePct": 29.059791564941406
+      },
+      {
+        "cameraIndex": 15,
+        "oldTrain": false,
+        "dynamicCandidatePct": 5.587005615234375,
+        "retainedPct": 36.399078369140625,
+        "lowConfidencePct": 29.083824157714844
+      },
+      {
+        "cameraIndex": 16,
+        "oldTrain": false,
+        "dynamicCandidatePct": 4.524421691894531,
+        "retainedPct": 37.98828125,
+        "lowConfidencePct": 28.848838806152344
+      },
+      {
+        "cameraIndex": 17,
+        "oldTrain": false,
+        "dynamicCandidatePct": 3.7984848022460938,
+        "retainedPct": 39.39056396484375,
+        "lowConfidencePct": 28.513717651367188
+      },
+      {
+        "cameraIndex": 18,
+        "oldTrain": false,
+        "dynamicCandidatePct": 3.2155990600585938,
+        "retainedPct": 39.31083679199219,
+        "lowConfidencePct": 29.40502166748047
+      },
+      {
+        "cameraIndex": 19,
+        "oldTrain": false,
+        "dynamicCandidatePct": 3.0645370483398438,
+        "retainedPct": 39.155006408691406,
+        "lowConfidencePct": 29.746437072753906
+      },
+      {
+        "cameraIndex": 20,
+        "oldTrain": false,
+        "dynamicCandidatePct": 3.6075592041015625,
+        "retainedPct": 38.593101501464844,
+        "lowConfidencePct": 29.372215270996094
+      },
+      {
+        "cameraIndex": 21,
+        "oldTrain": false,
+        "dynamicCandidatePct": 5.032920837402344,
+        "retainedPct": 38.82579803466797,
+        "lowConfidencePct": 28.07636260986328
+      },
+      {
+        "cameraIndex": 22,
+        "oldTrain": false,
+        "dynamicCandidatePct": 3.5221099853515625,
+        "retainedPct": 37.94384002685547,
+        "lowConfidencePct": 29.631805419921875
+      },
+      {
+        "cameraIndex": 23,
+        "oldTrain": false,
+        "dynamicCandidatePct": 4.498291015625,
+        "retainedPct": 37.58735656738281,
+        "lowConfidencePct": 28.99322509765625
+      }
+    ],
+    "limits": "Local research masks only; model weights not redistributed. Novel night-domain labels imperfect. Excludes dynamic candidates, sky and low confidence; still require geometric/whole photo checks."
+  },
+  "next": "Physical ring and calibrated 2026 training camera heights; qualify static stereo before use."
+}

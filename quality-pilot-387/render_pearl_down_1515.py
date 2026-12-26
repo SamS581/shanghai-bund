@@ -63,13 +63,12 @@ bpy.ops.mesh.primitive_uv_sphere_add(segments=96,ring_count=48,radius=1,location
 for q in ob.data.polygons:q.use_smooth=True
 # Same downward camera as CP737, plus later shifted pane.
 s.cycles.samples=18;s.cycles.adaptive_threshold=.045
-s.cycles.use_denoising=True
-s.cycles.denoiser='OPENIMAGEDENOISE'
-s.cycles.denoising_input_passes='RGB_ALBEDO_NORMAL'
+s.cycles.use_denoising=False
 cases=[('glass-down-west-day',math.pi,-1.,-2.65)]
 results=[]
 for key,theta,radial,dy in cases:
  C=np.array([axis[0]+r*math.cos(theta),floor+1.65,axis[1]+r*math.sin(theta)]);fw=np.array([radial*math.cos(theta),dy,radial*math.sin(theta)]);fw/=np.linalg.norm(fw);cam=s.camera;cam.location=world(C);cam.rotation_euler=world(fw).to_track_quat('-Z','Y').to_euler();cam.data.sensor_fit='HORIZONTAL';cam.data.sensor_width=36;cam.data.lens=36/(2*math.tan(math.radians(78)/2));cam.data.clip_end=20000;bpy.context.view_layer.update()
  f=out/(key+'.png');s.render.filepath=str(f);t=time.time();bpy.ops.render.render(write_still=True);assert f.stat().st_size>5000
- q={'case':key,'actual':True,'cameraWorldM':C.tolist(),'removedLegacyGround':'mapped far east land actual bank','shaftFootprints':3,'supportedServiceDeckPolygons':6,'osmAxisTranslationXZ':offset.tolist(),'seconds':time.time()-t,'limits':'Elevated-only test; map-part heights and gallery geometry estimated, not verified current exact match. Old scene not modified. Denoising enabled; compare structure rather than noise.'};results.append(q)
+ q={'case':key,'actual':True,'cameraWorldM':C.tolist(),'removedLegacyGround':'mapped far east land actual bank','shaftFootprints':3,'supportedServiceDeckPolygons':6,'osmAxisTranslationXZ':offset.tolist(),'seconds':time.time()-t,'limits':'Elevated-only test; map-part heights and gallery geometry estimated, not verified current exact match. Old scene not modified. Raw Cycles samples, compare structure rather than noise.'};results.append(q)
 (out/'report-1515-public.json').write_text(json.dumps(results,indent=2))
+
