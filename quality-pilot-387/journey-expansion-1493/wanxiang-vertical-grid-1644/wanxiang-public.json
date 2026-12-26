@@ -1,0 +1,383 @@
+{
+  "status": "source-identified Wanxiang Plaza physical landmark candidate; no actual render",
+  "identity": {
+    "name": "Wanxiang Plaza Office Building / Wanxiang Tower / \u4e07\u5411\u5927\u53a6",
+    "wholeMapWay": "165166856",
+    "podiumMapWay": "520990203",
+    "towerMapWay": "520990204",
+    "OSMAttribution": "OpenStreetMap contributors ODbL1.0",
+    "architectSource": "https://www.gmp.de/en/projects/524/wanxiang-plaza-office-building",
+    "architectFacts": "Approximately 80m, square plan enclosing circular core, white natural stone, two-storey windows, 2007\u20132010",
+    "contractorSource": "https://qingtai-group.com/index.php?c=show&id=49",
+    "contractorFacts": "19 above-ground floors, floors 1\u20133 podium, tower floors 4\u201319. OSM part levels=35 conflicts; use primary source."
+  },
+  "centerXZ": [
+    696.8570112792913,
+    3.974990305012436
+  ],
+  "mappedTowerCornersXZ": [
+    [
+      671.6429815991738,
+      -3.4781983600752002
+    ],
+    [
+      706.4609961589175,
+      -20.499744990051745
+    ],
+    [
+      722.071040960085,
+      11.428178970100072
+    ],
+    [
+      687.2530263989887,
+      28.44972560007662
+    ]
+  ],
+  "mappedPodiumXZ": [
+    [
+      677.4110835189488,
+      8.322219839794466
+    ],
+    [
+      659.0216892791174,
+      17.317255600102563
+    ],
+    [
+      678.9149780789392,
+      57.99530098007341
+    ],
+    [
+      721.1763188790976,
+      37.33343665987477
+    ],
+    [
+      711.1249729593159,
+      16.78289703979057
+    ],
+    [
+      687.2530263989887,
+      28.44972560007662
+    ]
+  ],
+  "mappedWholeXZ": [
+    [
+      659.0216892791174,
+      17.317255600102563
+    ],
+    [
+      677.4110835189488,
+      8.322219839794466
+    ],
+    [
+      671.6429815991738,
+      -3.4781983600752002
+    ],
+    [
+      706.4609961589175,
+      -20.499744990051745
+    ],
+    [
+      722.071040960085,
+      11.428178970100072
+    ],
+    [
+      711.1249729593159,
+      16.78289703979057
+    ],
+    [
+      721.1763188790976,
+      37.33343665987477
+    ],
+    [
+      678.9149780789392,
+      57.99530098007341
+    ]
+  ],
+  "towerSideLengthsM": [
+    38.755995504682744,
+    35.53963740810666,
+    38.75599550589795,
+    35.53963740751254
+  ],
+  "baseY": -3.43,
+  "nominalArchitectHeightM": 80.0,
+  "effectivePhotoConstrainedHeightM": 83.99999332190734,
+  "roofHeightFitNote": "2 selected roof corners with fixed archived camera and actual OSM footprint; bounded 76\u201384m around published approximate 80m. Candidate fit may absorb camera/model uncertainty, NOT measured architectural height.",
+  "podiumHeightAssumedM": 13.0,
+  "upperCapHeightAssumedM": 4.8,
+  "windowBaysPerSide": 10,
+  "twoStoreyWindowRows": 8,
+  "windowColorCounts": [
+    247,
+    59,
+    14
+  ],
+  "roofCoreRadiusMEstimated": 8.9,
+  "towerRoofFit": [
+    {
+      "corner": 0,
+      "role": "withheld",
+      "worldXZ": [
+        671.6429815991738,
+        -3.4781983600752002
+      ],
+      "observedXY": [
+        212.0,
+        685.0
+      ],
+      "predNominal80XY": [
+        223.19991840456726,
+        691.6398357065625
+      ],
+      "predFittedXY": [
+        222.42947296314924,
+        683.9767152503238
+      ],
+      "nominal80errorPx": 13.020199325628882,
+      "fitErrorPx": 10.47955237440898
+    },
+    {
+      "corner": 1,
+      "role": "fit-height",
+      "worldXZ": [
+        706.4609961589175,
+        -20.499744990051745
+      ],
+      "observedXY": [
+        301.0,
+        695.0
+      ],
+      "predNominal80XY": [
+        298.0377271015562,
+        705.5734216808883
+      ],
+      "predFittedXY": [
+        297.3852586951067,
+        697.8449201867928
+      ],
+      "nominal80errorPx": 10.98054218910581,
+      "fitErrorPx": 4.599991909832344
+    },
+    {
+      "corner": 2,
+      "role": "fit-height",
+      "worldXZ": [
+        722.071040960085,
+        11.428178970100072
+      ],
+      "observedXY": [
+        258.0,
+        735.0
+      ],
+      "predNominal80XY": [
+        257.3276860237717,
+        742.9816127976665
+      ],
+      "predFittedXY": [
+        256.5817330316599,
+        735.0569202009196
+      ],
+      "nominal80errorPx": 8.009878209717352,
+      "fitErrorPx": 1.4194087158945334
+    },
+    {
+      "corner": 3,
+      "role": "withheld",
+      "worldXZ": [
+        687.2530263989887,
+        28.44972560007662
+      ],
+      "observedXY": [
+        179.0,
+        721.0
+      ],
+      "predNominal80XY": [
+        180.47159034814365,
+        728.1393234088555
+      ],
+      "predFittedXY": [
+        179.6013238893438,
+        720.2829538621476
+      ],
+      "nominal80errorPx": 7.289411285486745,
+      "fitErrorPx": 0.9358127930866575
+    }
+  ],
+  "withheldNominalMedianPx": 10.154805305557813,
+  "withheldFitMedianPx": 5.707682583747819,
+  "mesh": {
+    "vertices": 8674,
+    "triangles": 11822,
+    "nondegenerate": 11822,
+    "materialTriangles": {
+      "0": 224,
+      "1": 1668,
+      "2": 514,
+      "3": 118,
+      "4": 28,
+      "5": 738,
+      "6": 4320,
+      "7": 3840,
+      "8": 372
+    }
+  },
+  "materials": [
+    {
+      "name": "white limestone main stone",
+      "baseColorLinear": [
+        0.63,
+        0.62,
+        0.57
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "nightEmissionColorLinear": [
+        0.72,
+        0.79,
+        0.93
+      ],
+      "nightEmissionStrength": 0.34
+    },
+    {
+      "name": "cream white illuminated stone framing",
+      "baseColorLinear": [
+        0.73,
+        0.72,
+        0.67
+      ],
+      "roughness": 0.6,
+      "metallic": 0,
+      "nightEmissionColorLinear": [
+        0.76,
+        0.84,
+        1.0
+      ],
+      "nightEmissionStrength": 0.75
+    },
+    {
+      "name": "dark green-gray recessed glazing unlit",
+      "baseColorLinear": [
+        0.065,
+        0.13,
+        0.14
+      ],
+      "roughness": 0.26,
+      "metallic": 0.35,
+      "nightEmissionColorLinear": [
+        0.09,
+        0.15,
+        0.18
+      ],
+      "nightEmissionStrength": 0.022
+    },
+    {
+      "name": "occasionally occupied cool window",
+      "baseColorLinear": [
+        0.11,
+        0.17,
+        0.18
+      ],
+      "roughness": 0.28,
+      "metallic": 0.26,
+      "nightEmissionColorLinear": [
+        0.52,
+        0.8,
+        0.88
+      ],
+      "nightEmissionStrength": 0.29
+    },
+    {
+      "name": "occasionally occupied warm window",
+      "baseColorLinear": [
+        0.18,
+        0.18,
+        0.12
+      ],
+      "roughness": 0.31,
+      "metallic": 0.2,
+      "nightEmissionColorLinear": [
+        1.0,
+        0.6,
+        0.25
+      ],
+      "nightEmissionStrength": 0.44
+    },
+    {
+      "name": "dark roof membrane and mechanical core",
+      "baseColorLinear": [
+        0.032,
+        0.034,
+        0.038
+      ],
+      "roughness": 0.86,
+      "metallic": 0,
+      "nightEmissionColorLinear": [
+        0.035,
+        0.042,
+        0.065
+      ],
+      "nightEmissionStrength": 0.0
+    },
+    {
+      "name": "white exterior architectural point fixture",
+      "baseColorLinear": [
+        0.9,
+        0.9,
+        0.85
+      ],
+      "roughness": 0.4,
+      "metallic": 0.2,
+      "nightEmissionColorLinear": [
+        0.82,
+        0.94,
+        1.0
+      ],
+      "nightEmissionStrength": 7.0
+    },
+    {
+      "name": "dark mullion and sub-floor divider",
+      "baseColorLinear": [
+        0.06,
+        0.07,
+        0.07
+      ],
+      "roughness": 0.36,
+      "metallic": 0.65,
+      "nightEmissionColorLinear": [
+        0.08,
+        0.09,
+        0.1
+      ],
+      "nightEmissionStrength": 0.005
+    },
+    {
+      "name": "warm podium light",
+      "baseColorLinear": [
+        0.85,
+        0.73,
+        0.5
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "nightEmissionColorLinear": [
+        1.0,
+        0.64,
+        0.24
+      ],
+      "nightEmissionStrength": 2.1
+    }
+  ],
+  "imageSource": {
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_the_Shanghai_Tower_observatory_deck.jpg",
+    "author": "Chatterjee.kaushik",
+    "license": "CC BY-SA 4.0",
+    "date": "2019-09-24",
+    "sourceUse": "Only manual roof corner/observed architectural grid and aggregate illumination interpretation. No source pixels embedded."
+  },
+  "renderIntegration": "Replace only generic Wanxiang whole building/parts 165166856, 520990203, 520990204; preserve unrelated adjacent geometry. Coordinates x east y up z south. Use material IDs and night emission suggestions; actual luminance not yet calibrated by render.",
+  "limits": [
+    "Historically observed 2019 facade lighting and 19-storey architect/contractor facts, not exact current individual luminaire conditions. White grid emission surrogate and window occupancy are inferred.",
+    "Mapped plan and source-constrained roof height, no complete multi-view building measurement. Exact podium height, bay count other faces, cap, roof core details inferred.",
+    "Opaque glazing approximation; no building interiors or walking access. No source image textures, no actual Blender render."
+  ]
+}
