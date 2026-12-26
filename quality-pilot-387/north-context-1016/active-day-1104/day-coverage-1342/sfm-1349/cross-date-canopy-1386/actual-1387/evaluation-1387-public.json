@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "case": "held-00",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.00015230274584610015,
+      "tree-region": {
+        "pixels": 29121,
+        "baseMAE": 0.13047832250595093,
+        "candidateMAE": 0.13065126538276672,
+        "relativeImprovementPct": -0.1325452944935801
+      },
+      "green-interior": {
+        "pixels": 23575,
+        "baseMAE": 0.08641418814659119,
+        "candidateMAE": 0.0866086483001709,
+        "relativeImprovementPct": -0.22503266853566295
+      }
+    },
+    {
+      "case": "held-03",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 8.861992682795972e-06
+    },
+    {
+      "case": "walk-day",
+      "actual": true,
+      "walkingEye": true,
+      "meanAbsChange": 0.0006393411895260215
+    },
+    {
+      "case": "walk-translated-day",
+      "actual": true,
+      "walkingEye": true,
+      "meanAbsChange": 0.0019415185088291764
+    }
+  ],
+  "limits": "Actual scene comparison. Prior held00 and walking baselines reused from exact 1345 base configuration. Held03 fixed conservative source-only green mask. No individual foliage reconstruction claim."
+}

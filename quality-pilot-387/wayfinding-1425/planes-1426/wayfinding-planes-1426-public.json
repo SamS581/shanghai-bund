@@ -1,0 +1,169 @@
+{
+  "rows": [
+    {
+      "candidateAxis": 3,
+      "fitCameras": 3,
+      "geometryReserveCameras": 1,
+      "topWidthM": 0.6793663602719745,
+      "observedVisibleHeightM": 2.1878937351654706,
+      "estimatedFullHeightM": 2.4878937351654704,
+      "priorPromenadeGroundDifferenceM": 2.697658074970012,
+      "horizontalEnvelopeClearanceM": 2.322614383567554,
+      "fitMedianPx": 2.497309973433109,
+      "fitMaxPx": 11.1359876594889,
+      "reserveMedianPx": 6.823963707754379,
+      "reserveMaxPx": 7.487011282300691,
+      "qualifiedTopPlane": false,
+      "cameraResiduals": [
+        {
+          "case": "v1",
+          "role": "fit",
+          "pixelResiduals": [
+            2.672119842866837,
+            2.3214789123972945
+          ]
+        },
+        {
+          "case": "v2",
+          "role": "fit",
+          "pixelResiduals": [
+            1.8523346741016338,
+            11.1359876594889
+          ]
+        },
+        {
+          "case": "v3",
+          "role": "fit",
+          "pixelResiduals": [
+            2.322500103999381,
+            4.77254835068074
+          ]
+        },
+        {
+          "case": "v5",
+          "role": "geometry-reserve",
+          "pixelResiduals": [
+            6.160916133208066,
+            7.487011282300691
+          ]
+        }
+      ]
+    },
+    {
+      "candidateAxis": 5,
+      "fitCameras": 3,
+      "geometryReserveCameras": 1,
+      "topWidthM": 0.6972971440728336,
+      "observedVisibleHeightM": 2.0678822465139275,
+      "estimatedFullHeightM": 2.3678822465139273,
+      "priorPromenadeGroundDifferenceM": 2.604700599267704,
+      "horizontalEnvelopeClearanceM": 2.9983988822972067,
+      "fitMedianPx": 2.8258467886853964,
+      "fitMaxPx": 8.08089838020018,
+      "reserveMedianPx": 28.547182789183225,
+      "reserveMaxPx": 28.74198527813507,
+      "qualifiedTopPlane": false,
+      "cameraResiduals": [
+        {
+          "case": "v1",
+          "role": "fit",
+          "pixelResiduals": [
+            2.8629025219956064,
+            8.08089838020018
+          ]
+        },
+        {
+          "case": "v2",
+          "role": "fit",
+          "pixelResiduals": [
+            6.39698855704904,
+            2.788791055375186
+          ]
+        },
+        {
+          "case": "v3",
+          "role": "fit",
+          "pixelResiduals": [
+            2.57722684320507,
+            1.6937096266730054
+          ]
+        },
+        {
+          "case": "v5",
+          "role": "geometry-reserve",
+          "pixelResiduals": [
+            28.74198527813507,
+            28.35238030023138
+          ]
+        }
+      ]
+    },
+    {
+      "candidateAxis": 33,
+      "fitCameras": 4,
+      "geometryReserveCameras": 2,
+      "topWidthM": 0.6771275400664583,
+      "observedVisibleHeightM": 2.1953792136713486,
+      "estimatedFullHeightM": 2.2753792136713487,
+      "priorPromenadeGroundDifferenceM": 2.271750209227031,
+      "horizontalEnvelopeClearanceM": 8.031975190853464,
+      "fitMedianPx": 3.758143360576196,
+      "fitMaxPx": 8.164750169063867,
+      "reserveMedianPx": 7.229651566308814,
+      "reserveMaxPx": 11.54043678300902,
+      "qualifiedTopPlane": true,
+      "cameraResiduals": [
+        {
+          "case": "v1",
+          "role": "fit",
+          "pixelResiduals": [
+            8.164750169063867,
+            2.036648950607289
+          ]
+        },
+        {
+          "case": "v2",
+          "role": "fit",
+          "pixelResiduals": [
+            2.3824219091133334,
+            5.124500442460673
+          ]
+        },
+        {
+          "case": "v3",
+          "role": "fit",
+          "pixelResiduals": [
+            3.638606544824099,
+            3.6709227370557715
+          ]
+        },
+        {
+          "case": "v4",
+          "role": "fit",
+          "pixelResiduals": [
+            3.84536398409662,
+            4.939515579194143
+          ]
+        },
+        {
+          "case": "v5",
+          "role": "geometry-reserve",
+          "pixelResiduals": [
+            7.956427332189914,
+            5.577630048554498
+          ]
+        },
+        {
+          "case": "v6",
+          "role": "geometry-reserve",
+          "pixelResiduals": [
+            11.54043678300902,
+            6.502875800427714
+          ]
+        }
+      ]
+    }
+  ],
+  "qualifiedPanels": 1,
+  "limits": "Actual top endpoints triangulated from multiple distinct original training viewpoints; horizontal top and vertical rectangular plane fit. Lower graphic height measured from visible source plane intersections; complete lower base/depth inferred and must be checked. Reserve test independent of fit; no new scene geometry."
+}

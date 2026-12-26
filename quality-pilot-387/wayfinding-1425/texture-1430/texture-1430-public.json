@@ -1,0 +1,26 @@
+{
+  "candidateAxis": 3,
+  "sourceTrainingViews": 3,
+  "textureResolution": [
+    144,
+    528
+  ],
+  "upperRegionRows": 307,
+  "upperCorroboratedPixels": 27453,
+  "upperCorroboratedFraction": 0.6209961997828447,
+  "lowerDirectLogoPixels": 7014,
+  "nativeGoldGraphicPixels": 23105,
+  "geometryReserveAppearanceRows": [
+    {
+      "case": "v5",
+      "maskedPixels": 35588,
+      "actualGoldPixels": 20038,
+      "candidateGoldPixels": 14668,
+      "exactIoU": 0.35702834799608996,
+      "tolerance5pxPrecision": 0.8853286064903191,
+      "tolerance5pxRecall": 0.8198422996307017
+    }
+  ],
+  "qualifiedReserveTexture": true,
+  "limits": "Actual source graphic, upper multiview agreement, lower actual visible illuminated logo only. Human-occluded lower body is estimated plain dark physical paint. No unreadable characters invented; no actual scene geometry/render yet."
+}

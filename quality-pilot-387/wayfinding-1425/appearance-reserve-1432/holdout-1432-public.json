@@ -1,0 +1,53 @@
+{
+  "fixedCases": [
+    {
+      "case": "directory-03-reserve-1",
+      "candidateAxis": 3,
+      "sourceRole": "holdout",
+      "resolution": [
+        768,
+        576
+      ],
+      "fixedPanelPixels": 15044,
+      "fixedContextPixels": 23052,
+      "sourceStationM": -82.5237932673948
+    },
+    {
+      "case": "directory-03-reserve-2",
+      "candidateAxis": 3,
+      "sourceRole": "holdout",
+      "resolution": [
+        768,
+        576
+      ],
+      "fixedPanelPixels": 1760,
+      "fixedContextPixels": 6258,
+      "sourceStationM": -98.2202327553146
+    },
+    {
+      "case": "directory-33-reserve-1",
+      "candidateAxis": 33,
+      "sourceRole": "holdout",
+      "resolution": [
+        768,
+        576
+      ],
+      "fixedPanelPixels": 4962,
+      "fixedContextPixels": 9616,
+      "sourceStationM": 121.38968304146255
+    },
+    {
+      "case": "directory-33-reserve-2",
+      "candidateAxis": 33,
+      "sourceRole": "holdout",
+      "resolution": [
+        768,
+        576
+      ],
+      "fixedPanelPixels": 690,
+      "fixedContextPixels": 2931,
+      "sourceStationM": 142.72852585640294
+    }
+  ],
+  "limits": "Whole source panorama excluded from all fixture geometry and texture fitting. Fixed projected panel envelope and semantic exclusion of moving objects. This is source-only preparation, not render."
+}

@@ -1,0 +1,38 @@
+{
+  "candidateAxis": 33,
+  "sourceTrainingViews": 4,
+  "textureResolution": [
+    144,
+    480
+  ],
+  "upperRegionRows": 289,
+  "directTrainingTexturePixels": 69120,
+  "corroboratedUpperPixels": 33668,
+  "upperCorroboratedFraction": 0.8090157631680123,
+  "singleViewLowerRegionPixels": 27504,
+  "nativeGoldGraphicPixels": 23166,
+  "geometryReserveAppearanceRows": [
+    {
+      "case": "v5",
+      "maskedPixels": 33356,
+      "actualGoldPixels": 17788,
+      "candidateGoldPixels": 13627,
+      "exactIoU": 0.7265732344050564,
+      "tolerance5pxPrecision": 0.9999266162765099,
+      "tolerance5pxRecall": 0.9617719811108613,
+      "qualified": true
+    },
+    {
+      "case": "v6",
+      "maskedPixels": 33356,
+      "actualGoldPixels": 11919,
+      "candidateGoldPixels": 13627,
+      "exactIoU": 0.5354931778565847,
+      "tolerance5pxPrecision": 0.8521317971673883,
+      "tolerance5pxRecall": 0.9275945968621528,
+      "qualified": true
+    }
+  ],
+  "qualifiedReserveTexture": true,
+  "limits": "Actual direct source panel pixels, manually rectified, upper source agreement and lower single clear source; original low pixel resolution, unreadable text not invented. Geometry reserve source crop is projected using physical plane, no reserve texture fitting. PBR material/scene render still required."
+}
