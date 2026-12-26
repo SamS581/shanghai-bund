@@ -1,0 +1,29 @@
+{
+  "way": "439877626",
+  "faces": [
+    {
+      "edge": 0,
+      "atlas": "kaishi-edge-0-dusk-gated-private.png",
+      "keptTexels": 0,
+      "preGateTexels": 4058,
+      "keptAreaM2": 0.0
+    },
+    {
+      "edge": 1,
+      "atlas": "kaishi-edge-1-dusk-gated-private.png",
+      "keptTexels": 23212,
+      "preGateTexels": 27760,
+      "keptAreaM2": 187.3189649749763
+    },
+    {
+      "edge": 2,
+      "atlas": "kaishi-edge-2-dusk-gated-private.png",
+      "keptTexels": 0,
+      "preGateTexels": 818,
+      "keptAreaM2": 0.0
+    }
+  ],
+  "keptTexels": 23212,
+  "keptAreaM2": 187.3189649749763,
+  "limits": "Additional conservative source-only visual exclusion of overlap, traffic and unrelated foreground. Existing reserve statistics apply to pre-gate version. Retain no texture on visually contaminated side surfaces."
+}

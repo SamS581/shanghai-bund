@@ -1,0 +1,26 @@
+{
+  "gridStepM": 0.4,
+  "heightHypotheses": 25,
+  "trainingReferenceGroups": [
+    8,
+    8
+  ],
+  "eligibleGridCells": 38946,
+  "acceptedCrossGroupCells": 38,
+  "semanticCells": {
+    "0": 38,
+    "1": 0,
+    "9": 0
+  },
+  "meshVertices": 23,
+  "meshTriangles": 19,
+  "planarMeshAreaM2": 1.5200000000000002,
+  "surfaceYQuantiles": [
+    -6.199999809265137,
+    -5.759999179840087,
+    -3.7999963760375977,
+    -3.7999963760375977,
+    -3.5999960899353027
+  ],
+  "limits": "Two disjoint training-camera groups, not appearance reserve; noisy, partial geometry, 0.4m grid. Source semantic class9 terrain not necessarily grass. Small triangulated patches only; no inferred surface in missing areas, no route or survey certification."
+}

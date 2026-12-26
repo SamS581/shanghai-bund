@@ -1,0 +1,28 @@
+{
+  "kaishi": {
+    "reservedWholePhotosMeasured": 5,
+    "manualLandmarkCount": 10,
+    "medianPixelError": 3.1500132498986693,
+    "minPixelError": 0.9541000859098009,
+    "maxPixelError": 4.874053845204944,
+    "focalPixels": 800,
+    "imageSize": [
+      1080,
+      720
+    ],
+    "limits": "Whole photos did not train these landmarks or textures. Registered but unrefined provider camera poses, so residual combines geometry and pose. Approximate hand marking on resized source; crown tip only, not actual render/texture metric; two Bright views motion blurred, Kaishi sixth occluded excluded."
+  },
+  "bright": {
+    "reservedWholePhotosMeasured": 6,
+    "manualLandmarkCount": 12,
+    "medianPixelError": 5.672496659136729,
+    "minPixelError": 2.538941267443893,
+    "maxPixelError": 13.446694182715218,
+    "focalPixels": 500,
+    "imageSize": [
+      1080,
+      720
+    ],
+    "limits": "Whole photos did not train these landmarks or textures. Registered but unrefined provider camera poses, so residual combines geometry and pose. Approximate hand marking on resized source; crown tip only, not actual render/texture metric; two Bright views motion blurred, Kaishi sixth occluded excluded."
+  }
+}

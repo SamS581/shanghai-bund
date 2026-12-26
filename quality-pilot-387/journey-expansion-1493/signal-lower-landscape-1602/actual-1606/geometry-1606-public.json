@@ -1,0 +1,25 @@
+{
+  "lowerPatchTrianglesOutside8p4M": 9703,
+  "lowerPatchCameraRayHits": {
+    "actual west land underlying existing promenade": 36
+  },
+  "leafReferenceVoxelCount": 413,
+  "leafTriangles": 57632,
+  "binWidthMFromPicks": 1.203488417255279,
+  "binHeightMFromPicks": 1.0700506322128804,
+  "binDepthMInferred": 0.57,
+  "oldExactProxiesHidden": [
+    "solid building 439877626"
+  ],
+  "context": [
+    {
+      "way": "439877626",
+      "triangles": 3650
+    },
+    {
+      "way": "1156865543",
+      "triangles": 41822
+    }
+  ],
+  "limits": "Source-supported local texture on flat candidate elevation; physical leaves authored within measured cells, no trunks inferred; bin depth/profile inferred; old generic surfaces may occlude patches. No walkability or real-world survey."
+}

@@ -1,0 +1,22 @@
+{
+  "way": "1156865543",
+  "faces": [
+    {
+      "edge": 0,
+      "atlas": "bright-edge-0-dusk-gated-private.png",
+      "keptTexels": 26267,
+      "preGateTexels": 40155,
+      "keptAreaM2": 849.3415133808677
+    },
+    {
+      "edge": 1,
+      "atlas": "bright-edge-1-dusk-gated-private.png",
+      "keptTexels": 4187,
+      "preGateTexels": 8502,
+      "keptAreaM2": 135.2427172397229
+    }
+  ],
+  "keptTexels": 30454,
+  "keptAreaM2": 984.5842306205906,
+  "limits": "Additional conservative source-only visual exclusion of overlap, traffic and unrelated foreground. Existing reserve statistics apply to pre-gate version. Retain no texture on visually contaminated side surfaces."
+}

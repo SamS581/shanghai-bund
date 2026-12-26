@@ -1,0 +1,173 @@
+{
+  "way": "439877626",
+  "name": "Kaishi Building (\u51ef\u77f3\u5927\u53a6), candidate",
+  "mapFootprintXZ": [
+    [
+      93.7381828001031,
+      543.2819332200371
+    ],
+    [
+      115.62080047950124,
+      535.2554223499732
+    ],
+    [
+      130.82155751926732,
+      549.2489371397638
+    ],
+    [
+      117.14373167971412,
+      561.7618334200495
+    ],
+    [
+      100.62944647947701,
+      563.7100156698768
+    ]
+  ],
+  "wallCorniceTopY": 16.0,
+  "domeCenterXZMeasured": [
+    116.76056986967758,
+    538.8308221102349
+  ],
+  "domeEaveYMeasuredApprox": 19.26,
+  "domeCapApexYMeasured": 22.406798025957205,
+  "domeRadiusMInferred": 3.15,
+  "roofGeometryInferred": true,
+  "references": [
+    {
+      "url": "https://www.rilang.com.cn/news/95.html",
+      "evidence": "Kaishi Building Yan\u2019an East Road No.1 historical building and 2020 window renovation. Reference only, no vendor images reused."
+    },
+    {
+      "url": "https://www.quanhuaoffice.com/newhouse/2836.html",
+      "evidence": "Broker describes 5 floors. Contradicts generic OSM 10-storey proxy; 2026 images show about 5 floors and corner cupola."
+    }
+  ],
+  "limits": "Direct reconstruction of visible 2026 corner dome and source-gated frontal planar texture; dome shell radius/profile, roof, lower walls, window elevations and unseen rear are estimated. Source dusk appearance not physical surface albedo and no day/night appearance validation.",
+  "vertexCount": 10950,
+  "triangleCount": 3650,
+  "minTriangleAreaM2": 0.0001070578582584858,
+  "materials": [
+    {
+      "name": "Kaishi inferred warm pale stone",
+      "rgb": [
+        0.53,
+        0.43,
+        0.35
+      ],
+      "roughness": 0.83
+    },
+    {
+      "name": "Kaishi inferred carved trim",
+      "rgb": [
+        0.62,
+        0.52,
+        0.43
+      ],
+      "roughness": 0.78
+    },
+    {
+      "name": "Kaishi stone recessed trim",
+      "rgb": [
+        0.32,
+        0.27,
+        0.24
+      ],
+      "roughness": 0.85
+    },
+    {
+      "name": "Kaishi inferred roof",
+      "rgb": [
+        0.27,
+        0.25,
+        0.22
+      ],
+      "roughness": 0.78
+    },
+    {
+      "name": "Kaishi observed gold-dome appearance; metal nature inferred",
+      "rgb": [
+        0.57,
+        0.4,
+        0.16
+      ],
+      "roughness": 0.48
+    },
+    {
+      "name": "unobserved window fallback",
+      "rgb": [
+        0.038,
+        0.049,
+        0.056
+      ],
+      "roughness": 0.34
+    },
+    {
+      "name": "inferred dark sash",
+      "rgb": [
+        0.19,
+        0.16,
+        0.12
+      ],
+      "roughness": 0.64
+    },
+    {
+      "name": "Bright facade neutral warm gray stone",
+      "rgb": [
+        0.54,
+        0.5,
+        0.44
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "Bright stone trim",
+      "rgb": [
+        0.43,
+        0.4,
+        0.35
+      ],
+      "roughness": 0.77
+    },
+    {
+      "name": "Bright dark cool blue-gray glazing; approximate",
+      "rgb": [
+        0.14,
+        0.2,
+        0.245
+      ],
+      "roughness": 0.34
+    },
+    {
+      "name": "Bright crown silver-gray rib",
+      "rgb": [
+        0.33,
+        0.38,
+        0.39
+      ],
+      "roughness": 0.62
+    },
+    {
+      "name": "Bright crown dark trim",
+      "rgb": [
+        0.07,
+        0.085,
+        0.09
+      ],
+      "roughness": 0.65
+    },
+    {
+      "name": "kaishi wall1 source-supported dusk",
+      "rgb": [
+        0.53,
+        0.43,
+        0.35
+      ],
+      "roughness": 0.8,
+      "observedAtlas": "kaishi-edge-1-dusk-gated-private.png",
+      "atlasAlphaMeaning": "Static supported appearance; alpha zero uses opaque fallback",
+      "fallbackMaterialIndex": 0
+    }
+  ],
+  "format": "V world local (X,Y,Z), Blender axes (X,-Z,Y); F triangle indices, M material index, UV per corner; v increasing up. Alpha=0 on atlas means opaque fallback material. Hide only matching mapped generic way proxy.",
+  "buildVersion": 1
+}

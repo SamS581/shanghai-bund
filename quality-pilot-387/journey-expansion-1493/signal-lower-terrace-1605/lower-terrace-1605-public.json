@@ -1,0 +1,13 @@
+{
+  "fixedCandidateYFromBinBaseM": -6.579035426964222,
+  "trainingBakeViews": 5,
+  "disjointTrainingValidationViews": 5,
+  "texelStepM": 0.075,
+  "acceptedTwoGroupTexels": 46376,
+  "acceptedRoadOrSidewalkTexels": 46376,
+  "acceptedTerrainTexels": 0,
+  "medianTwoGroupRgbMAE": 0.03660128513971964,
+  "meshTriangles": 13614,
+  "supportedMeshAreaM2": 153.1575,
+  "limits": "Plane assumes constant bin-base height; observed two independent training subsets not whole-photo holdout. Patch coverage only. Texture uses source appearance color, not albedo or verified terrain geometry; no path certification."
+}

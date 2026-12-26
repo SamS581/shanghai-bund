@@ -1,0 +1,219 @@
+{
+  "way": "1156865543",
+  "name": "Bright Financial Mansion / \u5149\u660e\u91d1\u878d\u5927\u53a6 candidate",
+  "podiumFootprintXZMap": [
+    [
+      150.2960402396054,
+      654.6400306297725
+    ],
+    [
+      183.30557399985716,
+      644.832324559855
+    ],
+    [
+      189.8446598398497,
+      613.0157252998176
+    ],
+    [
+      136.47543959906002,
+      628.823832699852
+    ],
+    [
+      143.83310095915007,
+      650.7214011898576
+    ]
+  ],
+  "towerFrontCornersTrainingMeasured": [
+    [
+      181.1417755466413,
+      101.18257319158057,
+      614.295437445377
+    ],
+    [
+      159.89624941171255,
+      99.58018963149541,
+      616.7131463661631
+    ],
+    [
+      188.48074327205913,
+      95.25386277589165,
+      615.0142527702542
+    ]
+  ],
+  "towerRearDepthMInferred": 27.0,
+  "towerBaseYInferred": 25.0,
+  "mainBodyCorniceYApproxTraining": 100.4,
+  "antennaPeakXYZTraining": [
+    171.42126718617703,
+    164.29485166292358,
+    629.4210601451209
+  ],
+  "crownPeakXYZTraining": [
+    171.02982851382617,
+    148.07722663749823,
+    630.7050002544695
+  ],
+  "crownTierWidthsAndGlassInferred": true,
+  "references": [
+    {
+      "url": "https://ditu.amap.com/place/B001550C20",
+      "evidence": "Building identity at Jinling East Road 2."
+    },
+    {
+      "url": "https://www.blissoffice.com.cn/index/Lists/show_ctbg/catid/1/id/1163.html",
+      "evidence": "Broker describes 32 above-ground stories. Not used as measured tower height."
+    }
+  ],
+  "limits": "Height and front wall corners triangulated in 2026 training images; podium, tower rear and crown tier geometry inferred. Visible fa\u00e7ade texture is source-gated dusk only; no optical material/day/night claim. No signage reconstruction claim; crown shape drawn from observed silhouette.",
+  "vertexCount": 125466,
+  "triangleCount": 41822,
+  "minTriangleAreaM2": 0.00032794568687677383,
+  "materials": [
+    {
+      "name": "Kaishi inferred warm pale stone",
+      "rgb": [
+        0.53,
+        0.43,
+        0.35
+      ],
+      "roughness": 0.83
+    },
+    {
+      "name": "Kaishi inferred carved trim",
+      "rgb": [
+        0.62,
+        0.52,
+        0.43
+      ],
+      "roughness": 0.78
+    },
+    {
+      "name": "Kaishi stone recessed trim",
+      "rgb": [
+        0.32,
+        0.27,
+        0.24
+      ],
+      "roughness": 0.85
+    },
+    {
+      "name": "Kaishi inferred roof",
+      "rgb": [
+        0.27,
+        0.25,
+        0.22
+      ],
+      "roughness": 0.78
+    },
+    {
+      "name": "Kaishi observed gold-dome appearance; metal nature inferred",
+      "rgb": [
+        0.57,
+        0.4,
+        0.16
+      ],
+      "roughness": 0.48
+    },
+    {
+      "name": "unobserved window fallback",
+      "rgb": [
+        0.038,
+        0.049,
+        0.056
+      ],
+      "roughness": 0.34
+    },
+    {
+      "name": "inferred dark sash",
+      "rgb": [
+        0.19,
+        0.16,
+        0.12
+      ],
+      "roughness": 0.64
+    },
+    {
+      "name": "Bright facade neutral warm gray stone",
+      "rgb": [
+        0.54,
+        0.5,
+        0.44
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "Bright stone trim",
+      "rgb": [
+        0.43,
+        0.4,
+        0.35
+      ],
+      "roughness": 0.77
+    },
+    {
+      "name": "Bright dark cool blue-gray glazing; approximate",
+      "rgb": [
+        0.14,
+        0.2,
+        0.245
+      ],
+      "roughness": 0.34
+    },
+    {
+      "name": "Bright crown silver-gray rib",
+      "rgb": [
+        0.33,
+        0.38,
+        0.39
+      ],
+      "roughness": 0.62
+    },
+    {
+      "name": "Bright crown dark trim",
+      "rgb": [
+        0.07,
+        0.085,
+        0.09
+      ],
+      "roughness": 0.65
+    },
+    {
+      "name": "kaishi wall1 source-supported dusk",
+      "rgb": [
+        0.53,
+        0.43,
+        0.35
+      ],
+      "roughness": 0.8,
+      "observedAtlas": "kaishi-edge-1-dusk-gated-private.png",
+      "atlasAlphaMeaning": "Static supported appearance; alpha zero uses opaque fallback",
+      "fallbackMaterialIndex": 0
+    },
+    {
+      "name": "bright wall0 source-supported dusk",
+      "rgb": [
+        0.54,
+        0.5,
+        0.44
+      ],
+      "roughness": 0.8,
+      "observedAtlas": "bright-edge-0-dusk-gated-private.png",
+      "atlasAlphaMeaning": "Static supported appearance; alpha zero uses opaque fallback",
+      "fallbackMaterialIndex": 7
+    },
+    {
+      "name": "bright wall1 source-supported dusk",
+      "rgb": [
+        0.54,
+        0.5,
+        0.44
+      ],
+      "roughness": 0.8,
+      "observedAtlas": "bright-edge-1-dusk-gated-private.png",
+      "atlasAlphaMeaning": "Static supported appearance; alpha zero uses opaque fallback",
+      "fallbackMaterialIndex": 7
+    }
+  ],
+  "format": "V world local (X,Y,Z), Blender axes (X,-Z,Y); F triangle indices, M material index, UV per corner; v increasing up. Alpha=0 on atlas means opaque fallback material. Hide only matching mapped generic way proxy.",
+  "buildVersion": 1
+}

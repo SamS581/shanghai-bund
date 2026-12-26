@@ -1,0 +1,109 @@
+{
+  "features": {
+    "dark_strip_near_left": {
+      "xyz": [
+        197.1858748099741,
+        -6.57171590993244,
+        549.3291678170899
+      ],
+      "observations": 3,
+      "medianPx": 3.1029170415605503,
+      "maxPx": 3.8595433127505374,
+      "medianLOOPx": 5.69721917064238,
+      "maxLOOPx": 6.095981879171986,
+      "accepted": false
+    },
+    "dark_strip_near_right": {
+      "xyz": [
+        200.38053266388496,
+        -6.409202151253777,
+        547.6267234290237
+      ],
+      "observations": 3,
+      "medianPx": 15.719075367832247,
+      "maxPx": 15.782969810730117,
+      "medianLOOPx": 22.6052279276688,
+      "maxLOOPx": 72.63402595657476,
+      "accepted": false
+    },
+    "bin_top_left": {
+      "xyz": [
+        189.85380228519514,
+        -5.422429553795442,
+        549.4263413418694
+      ],
+      "observations": 5,
+      "medianPx": 1.1584739494607859,
+      "maxPx": 2.826984344697645,
+      "medianLOOPx": 1.5522724226433409,
+      "maxLOOPx": 3.536786218089683,
+      "accepted": true
+    },
+    "bin_top_right": {
+      "xyz": [
+        189.13147512045614,
+        -5.595540035707242,
+        548.4637262383375
+      ],
+      "observations": 5,
+      "medianPx": 1.0737189593468255,
+      "maxPx": 2.736219344316697,
+      "medianLOOPx": 1.4381410034887285,
+      "maxLOOPx": 3.422054692967711,
+      "accepted": true
+    },
+    "bin_base_left": {
+      "xyz": [
+        189.48314358107538,
+        -6.579035426964222,
+        549.4339366328938
+      ],
+      "observations": 4,
+      "medianPx": 2.2409221136997735,
+      "maxPx": 3.7744992241611035,
+      "medianLOOPx": 4.514803517597322,
+      "maxLOOPx": 5.44670796600822,
+      "accepted": true
+    },
+    "tree_pit_center": {
+      "xyz": [
+        191.72167884316897,
+        -6.303903561690872,
+        547.7714948909739
+      ],
+      "observations": 5,
+      "medianPx": 3.8060420577928893,
+      "maxPx": 6.576236026602084,
+      "medianLOOPx": 7.517220041872856,
+      "maxLOOPx": 8.591033666345595,
+      "accepted": false
+    },
+    "bench_near_left": {
+      "xyz": [
+        189.2221915029445,
+        -5.749806197517522,
+        546.7809437625629
+      ],
+      "observations": 5,
+      "medianPx": 4.2281260381644215,
+      "maxPx": 7.721769391046836,
+      "medianLOOPx": 8.452033478760399,
+      "maxLOOPx": 10.723775600717326,
+      "accepted": false
+    },
+    "bench_near_right": {
+      "xyz": [
+        190.88412968252004,
+        -6.402346233725813,
+        544.4531210548136
+      ],
+      "observations": 5,
+      "medianPx": 4.774462802121805,
+      "maxPx": 8.220365423501947,
+      "medianLOOPx": 7.1344508457473355,
+      "maxLOOPx": 10.396618798164734,
+      "accepted": false
+    }
+  },
+  "limits": "Manual static feature picks in training source; LOO from same camera group, not independent photo validation. Reject uncertain geometry."
+}

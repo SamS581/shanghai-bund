@@ -1,0 +1,125 @@
+{
+  "way": "1156865543",
+  "originalMappedFootprintXZ": [
+    [
+      150.2960402396054,
+      654.6400306297725
+    ],
+    [
+      183.30557399985716,
+      644.832324559855
+    ],
+    [
+      189.8446598398497,
+      613.0157252998176
+    ],
+    [
+      136.47543959906002,
+      628.823832699852
+    ],
+    [
+      143.83310095915007,
+      650.7214011898576
+    ]
+  ],
+  "towerFootprintXZCandidate": [
+    [
+      159.89624941,
+      616.71314637
+    ],
+    [
+      181.14177555,
+      614.29543745
+    ],
+    [
+      188.48074327,
+      615.01425277
+    ],
+    [
+      191.53359885746139,
+      641.8411063455147
+    ],
+    [
+      162.94910499746138,
+      643.5399999455148
+    ]
+  ],
+  "corniceTopY": 100.4,
+  "baseYInferred": 25.0,
+  "gradeYInferred": -5.5602907484100275,
+  "faces": [
+    {
+      "edge": 0,
+      "topY": 100.4,
+      "bottomY": 25.0,
+      "supportedTexels": 40155,
+      "supportedAreaM2": 1298.4089720869815,
+      "totalAreaM2": 1612.2517683284518,
+      "atlas": "bright-edge-0-dusk-private.png",
+      "appearanceReserve": [
+        {
+          "i": 30,
+          "n": 23673,
+          "MAE": 0.03359325975179672
+        },
+        {
+          "i": 42,
+          "n": 37874,
+          "MAE": 0.029695730656385422
+        },
+        {
+          "i": 54,
+          "n": 34301,
+          "MAE": 0.054749175906181335
+        }
+      ]
+    },
+    {
+      "edge": 1,
+      "topY": 95.4,
+      "bottomY": 25.0,
+      "supportedTexels": 8502,
+      "supportedAreaM2": 274.61991449059565,
+      "totalAreaM2": 519.1356464000062,
+      "atlas": "bright-edge-1-dusk-private.png",
+      "appearanceReserve": [
+        {
+          "i": 30,
+          "n": 6600,
+          "MAE": 0.023702124133706093
+        },
+        {
+          "i": 42,
+          "n": 6443,
+          "MAE": 0.029390128329396248
+        },
+        {
+          "i": 54,
+          "n": 7309,
+          "MAE": 0.04465506970882416
+        }
+      ]
+    },
+    {
+      "edge": 2,
+      "atlas": null,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0
+    },
+    {
+      "edge": 3,
+      "atlas": null,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0
+    },
+    {
+      "edge": 4,
+      "atlas": null,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0
+    }
+  ],
+  "supportedAreaM2": 1573.0288865775772,
+  "supportedTexels": 48657,
+  "limits": "Triangulated front corners only; estimated rear to encompass measured crown. Source dusk static wall appearance not optical albedo. Reprojection validation uses separate refined cameras, not independent whole photos."
+}

@@ -1,0 +1,97 @@
+{
+  "trainingReferenceCameras": 16,
+  "resolution": [
+    960,
+    480
+  ],
+  "hypotheses": 65,
+  "rawCandidates": 78656,
+  "crossSupportedLower": 4601,
+  "semanticCounts": {
+    "0": 4554,
+    "9": 47
+  },
+  "rows": [
+    {
+      "referenceIndex": 0,
+      "rawCandidates": 5899,
+      "crossSupported": 117
+    },
+    {
+      "referenceIndex": 1,
+      "rawCandidates": 8013,
+      "crossSupported": 377
+    },
+    {
+      "referenceIndex": 2,
+      "rawCandidates": 10045,
+      "crossSupported": 289
+    },
+    {
+      "referenceIndex": 3,
+      "rawCandidates": 12720,
+      "crossSupported": 223
+    },
+    {
+      "referenceIndex": 4,
+      "rawCandidates": 8873,
+      "crossSupported": 61
+    },
+    {
+      "referenceIndex": 5,
+      "rawCandidates": 5837,
+      "crossSupported": 35
+    },
+    {
+      "referenceIndex": 6,
+      "rawCandidates": 5199,
+      "crossSupported": 70
+    },
+    {
+      "referenceIndex": 7,
+      "rawCandidates": 4195,
+      "crossSupported": 158
+    },
+    {
+      "referenceIndex": 8,
+      "rawCandidates": 5413,
+      "crossSupported": 352
+    },
+    {
+      "referenceIndex": 9,
+      "rawCandidates": 4520,
+      "crossSupported": 613
+    },
+    {
+      "referenceIndex": 10,
+      "rawCandidates": 3420,
+      "crossSupported": 651
+    },
+    {
+      "referenceIndex": 11,
+      "rawCandidates": 1240,
+      "crossSupported": 292
+    },
+    {
+      "referenceIndex": 12,
+      "rawCandidates": 818,
+      "crossSupported": 268
+    },
+    {
+      "referenceIndex": 13,
+      "rawCandidates": 1584,
+      "crossSupported": 654
+    },
+    {
+      "referenceIndex": 14,
+      "rawCandidates": 651,
+      "crossSupported": 347
+    },
+    {
+      "referenceIndex": 15,
+      "rawCandidates": 229,
+      "crossSupported": 114
+    }
+  ],
+  "limits": "Targeted training stereo, not whole-photo reserve. Lower height and semantic surface candidates uncertain; no measured continuous path."
+}
