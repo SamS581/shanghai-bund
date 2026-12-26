@@ -1,0 +1,41 @@
+{
+  "shapeTriangles": 50738,
+  "source": "Oct14 2026 official/news photographed structural arrangement and Oct26 official ticket kiosk cues, local Jinling prototype; exact public lane/current align unknown",
+  "waterDatumM": -2.0,
+  "floorEyeDatumM": 1.65,
+  "geometryReport": {
+    "routeSampleCount": 16726,
+    "lateralSupportSampleCount": 33684,
+    "minimumProxyRadiusM": 0.8200000000000001,
+    "logicalStateTestCount": 14400
+  },
+  "limits": "Local unregistered module with generic sky/water and no surrounding city, no claimed continuous public route or boat position. All surfaces authored from dated factual sources, illumination inferred.",
+  "renders": [
+    {
+      "case": "local-ticket-queue",
+      "cameraLocalM": [
+        -1.2,
+        1.65,
+        -4.5
+      ],
+      "actualFloorHit": "actual candidate jinling-+0.00",
+      "floorHeightM": 1.1920928955078125e-07,
+      "actualRender": true,
+      "seconds": 57.42175221443176
+    },
+    {
+      "case": "local-gangway",
+      "cameraLocalM": [
+        12.0,
+        1.65,
+        -2.5
+      ],
+      "actualFloorHit": "actual candidate jinling-+0.00",
+      "floorHeightM": 0.016000032424926758,
+      "actualRender": true,
+      "seconds": 30.983638286590576
+    }
+  ],
+  "visualAssessment": "Actual two local views show serpentine queue rails, open white overhead bridge truss, red-brown pickets and plank deck, and adjacent blue canopy. Generic sky/river and bare surroundings, not lifelike or a registered real public boarding path. Both eye floor rays logged. Historical east geometry remains archival-informed.",
+  "rgbOnlyOIDNPreview": true
+}

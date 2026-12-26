@@ -1,0 +1,1682 @@
+{
+  "geometry": {
+    "jinling": [
+      {
+        "tideM": -1.5,
+        "floatingDeckY": -2.66,
+        "rollerX": 31.15097908724251,
+        "bridgeHorizontalSpanM": 19.15097908724251,
+        "bridgePitchDeg": -7.907578890936021,
+        "rigidLengthM": 19.334828677803173,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              31.15097908724251,
+              -2.66,
+              -2.5
+            ],
+            [
+              33.2,
+              -2.66,
+              -2.5
+            ],
+            [
+              37.9,
+              -2.66,
+              -2.5
+            ],
+            [
+              39.099999999999994,
+              -2.66,
+              0.0
+            ],
+            [
+              40.3,
+              -2.66,
+              0.0
+            ]
+          ],
+          "pathSamples": 981,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1974,
+          "maxProxyGradeMismatchM": 4.440892098500626e-16
+        },
+        "arrival": {
+          "route": [
+            [
+              40.3,
+              -2.66,
+              0.0
+            ],
+            [
+              38.8,
+              -2.66,
+              0.0
+            ],
+            [
+              37.599999999999994,
+              -2.66,
+              3.0
+            ],
+            [
+              33.2,
+              -2.66,
+              3.0
+            ],
+            [
+              31.15097908724251,
+              -2.66,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 739,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1485,
+          "maxProxyGradeMismatchM": 4.440892098500626e-16
+        },
+        "obj": "jinling--1.50.obj",
+        "vertices": 33823,
+        "faces": 25412,
+        "signs": [
+          {
+            "text": "\u4e1c\u91d1\u7ebf",
+            "centerXYZ": [
+              6.94,
+              2.55,
+              -0.5
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "DONGJIN FERRY",
+            "centerXYZ": [
+              6.94,
+              2.3649999999999998,
+              -0.5
+            ],
+            "heightM": 0.10500000000000001
+          },
+          {
+            "text": "\u51fa\u53e3",
+            "centerXYZ": [
+              0.44,
+              2.55,
+              3.02
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "EXIT",
+            "centerXYZ": [
+              0.44,
+              2.3649999999999998,
+              3.02
+            ],
+            "heightM": 0.105
+          },
+          {
+            "text": "TICKETS+",
+            "centerXYZ": [
+              1.595,
+              2.066,
+              5.14
+            ],
+            "heightM": 0.13
+          }
+        ]
+      },
+      {
+        "tideM": -0.75,
+        "floatingDeckY": -1.9100000000000001,
+        "rollerX": 31.240257274787155,
+        "bridgeHorizontalSpanM": 19.240257274787155,
+        "bridgePitchDeg": -5.669236325729719,
+        "rigidLengthM": 19.334828677803173,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              31.240257274787155,
+              -1.9100000000000001,
+              -2.5
+            ],
+            [
+              33.2,
+              -1.9100000000000001,
+              -2.5
+            ],
+            [
+              37.9,
+              -1.9100000000000001,
+              -2.5
+            ],
+            [
+              39.099999999999994,
+              -1.9100000000000001,
+              0.0
+            ],
+            [
+              40.3,
+              -1.9100000000000001,
+              0.0
+            ]
+          ],
+          "pathSamples": 979,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1971,
+          "maxProxyGradeMismatchM": 4.440892098500626e-16
+        },
+        "arrival": {
+          "route": [
+            [
+              40.3,
+              -1.9100000000000001,
+              0.0
+            ],
+            [
+              38.8,
+              -1.9100000000000001,
+              0.0
+            ],
+            [
+              37.599999999999994,
+              -1.9100000000000001,
+              3.0
+            ],
+            [
+              33.2,
+              -1.9100000000000001,
+              3.0
+            ],
+            [
+              31.240257274787155,
+              -1.9100000000000001,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 737,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1482,
+          "maxProxyGradeMismatchM": 4.440892098500626e-16
+        }
+      },
+      {
+        "tideM": 0,
+        "floatingDeckY": -1.1600000000000001,
+        "rollerX": 31.3,
+        "bridgeHorizontalSpanM": 19.3,
+        "bridgePitchDeg": -3.4395464143369283,
+        "rigidLengthM": 19.334828677803173,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              31.3,
+              -1.1600000000000001,
+              -2.5
+            ],
+            [
+              33.2,
+              -1.1600000000000001,
+              -2.5
+            ],
+            [
+              37.9,
+              -1.1600000000000001,
+              -2.5
+            ],
+            [
+              39.099999999999994,
+              -1.1600000000000001,
+              0.0
+            ],
+            [
+              40.3,
+              -1.1600000000000001,
+              0.0
+            ]
+          ],
+          "pathSamples": 978,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1971,
+          "maxProxyGradeMismatchM": 2.220446049250313e-16
+        },
+        "arrival": {
+          "route": [
+            [
+              40.3,
+              -1.1600000000000001,
+              0.0
+            ],
+            [
+              38.8,
+              -1.1600000000000001,
+              0.0
+            ],
+            [
+              37.599999999999994,
+              -1.1600000000000001,
+              3.0
+            ],
+            [
+              33.2,
+              -1.1600000000000001,
+              3.0
+            ],
+            [
+              31.3,
+              -1.1600000000000001,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 736,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1482,
+          "maxProxyGradeMismatchM": 2.220446049250313e-16
+        },
+        "obj": "jinling-+0.00.obj",
+        "vertices": 33823,
+        "faces": 25412,
+        "signs": [
+          {
+            "text": "\u4e1c\u91d1\u7ebf",
+            "centerXYZ": [
+              6.94,
+              2.55,
+              -0.5
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "DONGJIN FERRY",
+            "centerXYZ": [
+              6.94,
+              2.3649999999999998,
+              -0.5
+            ],
+            "heightM": 0.10500000000000001
+          },
+          {
+            "text": "\u51fa\u53e3",
+            "centerXYZ": [
+              0.44,
+              2.55,
+              3.02
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "EXIT",
+            "centerXYZ": [
+              0.44,
+              2.3649999999999998,
+              3.02
+            ],
+            "heightM": 0.105
+          },
+          {
+            "text": "TICKETS+",
+            "centerXYZ": [
+              1.595,
+              2.066,
+              5.14
+            ],
+            "heightM": 0.13
+          }
+        ]
+      },
+      {
+        "tideM": 0.75,
+        "floatingDeckY": -0.41000000000000014,
+        "rollerX": 31.330481111446762,
+        "bridgeHorizontalSpanM": 19.330481111446762,
+        "bridgePitchDeg": -1.2150627695538365,
+        "rigidLengthM": 19.334828677803173,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              31.330481111446762,
+              -0.41000000000000014,
+              -2.5
+            ],
+            [
+              33.2,
+              -0.41000000000000014,
+              -2.5
+            ],
+            [
+              37.9,
+              -0.41000000000000014,
+              -2.5
+            ],
+            [
+              39.099999999999994,
+              -0.41000000000000014,
+              0.0
+            ],
+            [
+              40.3,
+              -0.41000000000000014,
+              0.0
+            ]
+          ],
+          "pathSamples": 978,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1968,
+          "maxProxyGradeMismatchM": 5.551115123125783e-17
+        },
+        "arrival": {
+          "route": [
+            [
+              40.3,
+              -0.41000000000000014,
+              0.0
+            ],
+            [
+              38.8,
+              -0.41000000000000014,
+              0.0
+            ],
+            [
+              37.599999999999994,
+              -0.41000000000000014,
+              3.0
+            ],
+            [
+              33.2,
+              -0.41000000000000014,
+              3.0
+            ],
+            [
+              31.330481111446762,
+              -0.41000000000000014,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 736,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1479,
+          "maxProxyGradeMismatchM": 1.1102230246251565e-16
+        }
+      },
+      {
+        "tideM": 1.5,
+        "floatingDeckY": 0.33999999999999986,
+        "rollerX": 31.331839022710696,
+        "bridgeHorizontalSpanM": 19.331839022710696,
+        "bridgePitchDeg": 1.0075894379208628,
+        "rigidLengthM": 19.334828677803173,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              31.331839022710696,
+              0.33999999999999986,
+              -2.5
+            ],
+            [
+              33.2,
+              0.33999999999999986,
+              -2.5
+            ],
+            [
+              37.9,
+              0.33999999999999986,
+              -2.5
+            ],
+            [
+              39.099999999999994,
+              0.33999999999999986,
+              0.0
+            ],
+            [
+              40.3,
+              0.33999999999999986,
+              0.0
+            ]
+          ],
+          "pathSamples": 978,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1968,
+          "maxProxyGradeMismatchM": 5.551115123125783e-17
+        },
+        "arrival": {
+          "route": [
+            [
+              40.3,
+              0.33999999999999986,
+              0.0
+            ],
+            [
+              38.8,
+              0.33999999999999986,
+              0.0
+            ],
+            [
+              37.599999999999994,
+              0.33999999999999986,
+              3.0
+            ],
+            [
+              33.2,
+              0.33999999999999986,
+              3.0
+            ],
+            [
+              31.331839022710696,
+              0.33999999999999986,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 736,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1479,
+          "maxProxyGradeMismatchM": 6.938893903907228e-17
+        },
+        "obj": "jinling-+1.50.obj",
+        "vertices": 33823,
+        "faces": 25412,
+        "signs": [
+          {
+            "text": "\u4e1c\u91d1\u7ebf",
+            "centerXYZ": [
+              6.94,
+              2.55,
+              -0.5
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "DONGJIN FERRY",
+            "centerXYZ": [
+              6.94,
+              2.3649999999999998,
+              -0.5
+            ],
+            "heightM": 0.10500000000000001
+          },
+          {
+            "text": "\u51fa\u53e3",
+            "centerXYZ": [
+              0.44,
+              2.55,
+              3.02
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "EXIT",
+            "centerXYZ": [
+              0.44,
+              2.3649999999999998,
+              3.02
+            ],
+            "heightM": 0.105
+          },
+          {
+            "text": "TICKETS+",
+            "centerXYZ": [
+              1.595,
+              2.066,
+              5.14
+            ],
+            "heightM": 0.13
+          }
+        ]
+      }
+    ],
+    "dongchang": [
+      {
+        "tideM": -1.5,
+        "floatingDeckY": -2.66,
+        "rollerX": 28.527552752903258,
+        "bridgeHorizontalSpanM": 16.527552752903258,
+        "bridgePitchDeg": -9.142970972398734,
+        "rigidLengthM": 16.74023894692068,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              28.527552752903258,
+              -2.66,
+              -2.5
+            ],
+            [
+              30.599999999999998,
+              -2.66,
+              -2.5
+            ],
+            [
+              35.300000000000004,
+              -2.66,
+              -2.5
+            ],
+            [
+              36.5,
+              -2.66,
+              0.0
+            ],
+            [
+              37.7,
+              -2.66,
+              0.0
+            ]
+          ],
+          "pathSamples": 938,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1893,
+          "maxProxyGradeMismatchM": 4.440892098500626e-16
+        },
+        "arrival": {
+          "route": [
+            [
+              37.7,
+              -2.66,
+              0.0
+            ],
+            [
+              36.2,
+              -2.66,
+              0.0
+            ],
+            [
+              35.0,
+              -2.66,
+              3.0
+            ],
+            [
+              30.599999999999998,
+              -2.66,
+              3.0
+            ],
+            [
+              28.527552752903258,
+              -2.66,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 696,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1404,
+          "maxProxyGradeMismatchM": 8.881784197001252e-16
+        },
+        "obj": "dongchang--1.50.obj",
+        "vertices": 24979,
+        "faces": 18826,
+        "signs": [
+          {
+            "text": "\u4e1c\u91d1\u7ebf",
+            "centerXYZ": [
+              6.94,
+              2.55,
+              -0.5
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "DONGJIN FERRY",
+            "centerXYZ": [
+              6.94,
+              2.3649999999999998,
+              -0.5
+            ],
+            "heightM": 0.10500000000000001
+          },
+          {
+            "text": "\u51fa\u53e3",
+            "centerXYZ": [
+              0.44,
+              2.55,
+              3.02
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "EXIT",
+            "centerXYZ": [
+              0.44,
+              2.3649999999999998,
+              3.02
+            ],
+            "heightM": 0.105
+          },
+          {
+            "text": "TICKETS+",
+            "centerXYZ": [
+              1.595,
+              2.066,
+              5.14
+            ],
+            "heightM": 0.13
+          }
+        ]
+      },
+      {
+        "tideM": -0.75,
+        "floatingDeckY": -1.9100000000000001,
+        "rollerX": 28.63091999860501,
+        "bridgeHorizontalSpanM": 16.63091999860501,
+        "bridgePitchDeg": -6.551506098523538,
+        "rigidLengthM": 16.74023894692068,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              28.63091999860501,
+              -1.9100000000000001,
+              -2.5
+            ],
+            [
+              30.599999999999998,
+              -1.9100000000000001,
+              -2.5
+            ],
+            [
+              35.300000000000004,
+              -1.9100000000000001,
+              -2.5
+            ],
+            [
+              36.5,
+              -1.9100000000000001,
+              0.0
+            ],
+            [
+              37.7,
+              -1.9100000000000001,
+              0.0
+            ]
+          ],
+          "pathSamples": 936,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1887,
+          "maxProxyGradeMismatchM": 4.440892098500626e-16
+        },
+        "arrival": {
+          "route": [
+            [
+              37.7,
+              -1.9100000000000001,
+              0.0
+            ],
+            [
+              36.2,
+              -1.9100000000000001,
+              0.0
+            ],
+            [
+              35.0,
+              -1.9100000000000001,
+              3.0
+            ],
+            [
+              30.599999999999998,
+              -1.9100000000000001,
+              3.0
+            ],
+            [
+              28.63091999860501,
+              -1.9100000000000001,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 694,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1398,
+          "maxProxyGradeMismatchM": 4.440892098500626e-16
+        }
+      },
+      {
+        "tideM": 0,
+        "floatingDeckY": -1.1600000000000001,
+        "rollerX": 28.700000000000003,
+        "bridgeHorizontalSpanM": 16.700000000000003,
+        "bridgePitchDeg": -3.9734443893437374,
+        "rigidLengthM": 16.74023894692068,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              28.700000000000003,
+              -1.1600000000000001,
+              -2.5
+            ],
+            [
+              30.599999999999998,
+              -1.1600000000000001,
+              -2.5
+            ],
+            [
+              35.300000000000004,
+              -1.1600000000000001,
+              -2.5
+            ],
+            [
+              36.5,
+              -1.1600000000000001,
+              0.0
+            ],
+            [
+              37.7,
+              -1.1600000000000001,
+              0.0
+            ]
+          ],
+          "pathSamples": 935,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1887,
+          "maxProxyGradeMismatchM": 2.220446049250313e-16
+        },
+        "arrival": {
+          "route": [
+            [
+              37.7,
+              -1.1600000000000001,
+              0.0
+            ],
+            [
+              36.2,
+              -1.1600000000000001,
+              0.0
+            ],
+            [
+              35.0,
+              -1.1600000000000001,
+              3.0
+            ],
+            [
+              30.599999999999998,
+              -1.1600000000000001,
+              3.0
+            ],
+            [
+              28.700000000000003,
+              -1.1600000000000001,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 693,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1398,
+          "maxProxyGradeMismatchM": 2.220446049250313e-16
+        },
+        "obj": "dongchang-+0.00.obj",
+        "vertices": 24979,
+        "faces": 18826,
+        "signs": [
+          {
+            "text": "\u4e1c\u91d1\u7ebf",
+            "centerXYZ": [
+              6.94,
+              2.55,
+              -0.5
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "DONGJIN FERRY",
+            "centerXYZ": [
+              6.94,
+              2.3649999999999998,
+              -0.5
+            ],
+            "heightM": 0.10500000000000001
+          },
+          {
+            "text": "\u51fa\u53e3",
+            "centerXYZ": [
+              0.44,
+              2.55,
+              3.02
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "EXIT",
+            "centerXYZ": [
+              0.44,
+              2.3649999999999998,
+              3.02
+            ],
+            "heightM": 0.105
+          },
+          {
+            "text": "TICKETS+",
+            "centerXYZ": [
+              1.595,
+              2.066,
+              5.14
+            ],
+            "heightM": 0.13
+          }
+        ]
+      },
+      {
+        "tideM": 0.75,
+        "floatingDeckY": -0.41000000000000014,
+        "rollerX": 28.735217357417262,
+        "bridgeHorizontalSpanM": 16.735217357417262,
+        "bridgePitchDeg": -1.4034219498388727,
+        "rigidLengthM": 16.74023894692068,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              28.735217357417262,
+              -0.41000000000000014,
+              -2.5
+            ],
+            [
+              30.599999999999998,
+              -0.41000000000000014,
+              -2.5
+            ],
+            [
+              35.300000000000004,
+              -0.41000000000000014,
+              -2.5
+            ],
+            [
+              36.5,
+              -0.41000000000000014,
+              0.0
+            ],
+            [
+              37.7,
+              -0.41000000000000014,
+              0.0
+            ]
+          ],
+          "pathSamples": 935,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1884,
+          "maxProxyGradeMismatchM": 1.1102230246251565e-16
+        },
+        "arrival": {
+          "route": [
+            [
+              37.7,
+              -0.41000000000000014,
+              0.0
+            ],
+            [
+              36.2,
+              -0.41000000000000014,
+              0.0
+            ],
+            [
+              35.0,
+              -0.41000000000000014,
+              3.0
+            ],
+            [
+              30.599999999999998,
+              -0.41000000000000014,
+              3.0
+            ],
+            [
+              28.735217357417262,
+              -0.41000000000000014,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 693,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1395,
+          "maxProxyGradeMismatchM": 1.1102230246251565e-16
+        }
+      },
+      {
+        "tideM": 1.5,
+        "floatingDeckY": 0.33999999999999986,
+        "rollerX": 28.736785832411194,
+        "bridgeHorizontalSpanM": 16.736785832411194,
+        "bridgePitchDeg": 1.1637769727397174,
+        "rigidLengthM": 16.74023894692068,
+        "departure": {
+          "route": [
+            [
+              -1.2,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -4.5
+            ],
+            [
+              5.5,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -2.5
+            ],
+            [
+              1.1,
+              0.0,
+              -0.5
+            ],
+            [
+              10.85,
+              0.0,
+              -0.5
+            ],
+            [
+              11.3,
+              0.0,
+              -2.5
+            ],
+            [
+              12.0,
+              0.0,
+              -2.5
+            ],
+            [
+              28.736785832411194,
+              0.33999999999999986,
+              -2.5
+            ],
+            [
+              30.599999999999998,
+              0.33999999999999986,
+              -2.5
+            ],
+            [
+              35.300000000000004,
+              0.33999999999999986,
+              -2.5
+            ],
+            [
+              36.5,
+              0.33999999999999986,
+              0.0
+            ],
+            [
+              37.7,
+              0.33999999999999986,
+              0.0
+            ]
+          ],
+          "pathSamples": 935,
+          "minimumClearRadiusM": 0.8200000000000001,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1884,
+          "maxProxyGradeMismatchM": 1.1102230246251565e-16
+        },
+        "arrival": {
+          "route": [
+            [
+              37.7,
+              0.33999999999999986,
+              0.0
+            ],
+            [
+              36.2,
+              0.33999999999999986,
+              0.0
+            ],
+            [
+              35.0,
+              0.33999999999999986,
+              3.0
+            ],
+            [
+              30.599999999999998,
+              0.33999999999999986,
+              3.0
+            ],
+            [
+              28.736785832411194,
+              0.33999999999999986,
+              3.0
+            ],
+            [
+              12.0,
+              0.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0,
+              3.0
+            ],
+            [
+              -1.2,
+              0.0,
+              3.0
+            ]
+          ],
+          "pathSamples": 693,
+          "minimumClearRadiusM": 0.96,
+          "requiredRadiusM": 0.675,
+          "supportSamples": 1395,
+          "maxProxyGradeMismatchM": 6.938893903907228e-17
+        },
+        "obj": "dongchang-+1.50.obj",
+        "vertices": 24979,
+        "faces": 18826,
+        "signs": [
+          {
+            "text": "\u4e1c\u91d1\u7ebf",
+            "centerXYZ": [
+              6.94,
+              2.55,
+              -0.5
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "DONGJIN FERRY",
+            "centerXYZ": [
+              6.94,
+              2.3649999999999998,
+              -0.5
+            ],
+            "heightM": 0.10500000000000001
+          },
+          {
+            "text": "\u51fa\u53e3",
+            "centerXYZ": [
+              0.44,
+              2.55,
+              3.02
+            ],
+            "heightM": 0.18
+          },
+          {
+            "text": "EXIT",
+            "centerXYZ": [
+              0.44,
+              2.3649999999999998,
+              3.02
+            ],
+            "heightM": 0.105
+          },
+          {
+            "text": "TICKETS+",
+            "centerXYZ": [
+              1.595,
+              2.066,
+              5.14
+            ],
+            "heightM": 0.13
+          }
+        ]
+      }
+    ]
+  },
+  "units": "metres; local independent candidate datum",
+  "referenceOrigin": "Public terminal lower street threshold unregistered, x=-1.2. Outbound and inbound boat connector x=pontoon1. Actual station-side hinge not claimed.",
+  "status": "geometry-only candidate, no true 2026 alignment, not approved for continuous traversal until source-measured lower connector exists",
+  "authoredDimensions": {
+    "queueLaneWidthM": 2.0,
+    "bridgeWidthM": 2.3,
+    "bridgePlanLengthsM": [
+      19.3,
+      16.7
+    ],
+    "waterY": -2.0,
+    "tideValidationM": [
+      -1.5,
+      -0.75,
+      0,
+      0.75,
+      1.5
+    ],
+    "minimumWalkRadiusM": 0.675,
+    "headHeightM": 1.95
+  },
+  "references": [
+    "sources.json"
+  ],
+  "routeStates": [
+    "unregisteredStreetThreshold",
+    "queue",
+    "fareControl",
+    "waitingGangway",
+    "floatingPontoon",
+    "singleBoatConnector",
+    "sailing",
+    "arrivalsOnly",
+    "exitGangway",
+    "exitThreshold"
+  ],
+  "rules": [
+    "A route from the actual raised Bund to the candidate public lower threshold is NOT inferred from OSM; opening by Signal Tower is observed but lower street connection is unresolved.",
+    "No access from upper waterfront railing directly into the ferry candidate.",
+    "Fare validation local simulation only; no real tickets purchased.",
+    "Boat gate disconnected during sailing, loading only after unloading.",
+    "Transit direction and dual-gangway module are archival-informed hypotheses, not current as-built or actual operator sequencing.",
+    "This is not structural or accessibility engineering."
+  ],
+  "verificationAggregate": {
+    "routeSampleCount": 16726,
+    "lateralSupportSampleCount": 33684,
+    "minimumProxyRadiusM": 0.8200000000000001,
+    "logicalStateTestCount": 14400
+  },
+  "artifactChecksums": {
+    "dongchang-+0.00.obj": "c06eaa3f31d3e9c835f81757ddc5a2a4a8b9933b2b9970f33e5c610e513124b3",
+    "dongchang-+1.50.obj": "09032b8527205813f77895fa70d85de14abd04d4eb5f8f73b8663e58fb69c61b",
+    "dongchang--1.50.obj": "434abbaf8ad833fec912004c15afeecc3eeb606dee3d4cc3412cf902807e9897",
+    "dongchang-closed-barriers-+0.00.obj": "b7f50dad74c82113066624907c5f7cc7f068baeed09b6df6cbd853322dde506a",
+    "dongchang-closed-barriers-+1.50.obj": "60140160af49bdf5bd7b1923cd2a75dc65cb78b7857ac1d18305e472852196f8",
+    "dongchang-closed-barriers--1.50.obj": "5546499fb258994be1d07337ae5af4610f92cd2c4ff1f3241318f0d764de418e",
+    "jinling-+0.00.obj": "f91903b338973406d5093b55d0c6192be65a88a337bfe551c60a86602e0e7e3f",
+    "jinling-+1.50.obj": "a277bec6296eb7c98ca76e7e8448bdc3ede7e4a13c448a50a7b591c55759931b",
+    "jinling--1.50.obj": "676a79982c3c17c5aaee9195f6752fd3178ab524e6e0ede0e1de776809bd498b",
+    "jinling-closed-barriers-+0.00.obj": "26c76277edfa42e6695175b64d334da362a78ad97d8df5098056c8ad6f50461f",
+    "jinling-closed-barriers-+1.50.obj": "806ddbc5ded77ede9162ddea308dbf174de0bd9d3614aca98ea0e892c19c8071",
+    "jinling-closed-barriers--1.50.obj": "d0f9acbfd406ca768a85e256bb7a84c0f63a3a301e8998991d26b534d242a176"
+  }
+}
