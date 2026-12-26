@@ -1,0 +1,74 @@
+{
+  "status": "geometry-only ray tests; modeled grade, route access and scene clipping unknown",
+  "checks": {
+    "steps": {
+      "samples": 1404,
+      "supported": 1404,
+      "withinTolerance": 1404,
+      "errorMaxM": 1.1444091807533141e-07,
+      "toleranceM": 0.012,
+      "missingIndexes": [],
+      "outlierIndexes": []
+    },
+    "roof_onto_main": {
+      "samples": 3531,
+      "supported": 3531,
+      "withinTolerance": 3531,
+      "errorMaxM": 4.76837147544984e-09,
+      "toleranceM": 0.012,
+      "missingIndexes": [],
+      "outlierIndexes": []
+    },
+    "junction_7m": {
+      "samples": 840,
+      "supported": 840,
+      "withinTolerance": 840,
+      "errorMaxM": 4.76837147544984e-09,
+      "toleranceM": 0.012,
+      "missingIndexes": [],
+      "outlierIndexes": []
+    },
+    "lower18": {
+      "samples": 675,
+      "supported": 675,
+      "withinTolerance": 675,
+      "errorMaxM": 0.0029629591651874065,
+      "toleranceM": 0.012,
+      "missingIndexes": [],
+      "outlierIndexes": []
+    },
+    "actual_mapped_main_101m": {
+      "samples": 3054,
+      "supported": 3054,
+      "withinTolerance": 3054,
+      "errorMaxM": 0.0004114745851695467,
+      "toleranceM": 0.025,
+      "missingIndexes": [],
+      "outlierIndexes": []
+    },
+    "raisedGuardVertexNearestCenterlineM": 1.1294306576125017,
+    "lower_seam_approach": {
+      "samples": 45,
+      "supported": 45,
+      "withinTolerance": 45,
+      "errorMaxM": 1.7382469661875177e-05,
+      "toleranceM": 0.012,
+      "missingIndexes": [],
+      "outlierIndexes": []
+    },
+    "prior_platform_after_seam": {
+      "samples": 45,
+      "supported": 45,
+      "withinTolerance": 45,
+      "errorMaxM": 5.7220458593576495e-08,
+      "toleranceM": 0.012,
+      "missingIndexes": [],
+      "outlierIndexes": []
+    }
+  },
+  "notes": [
+    "Rays test real NPZ triangles, not only centerline correspondence.",
+    "No renderer or scene collision test beyond local geometry; rail junction widths and nominal elevation fit remain hypotheses.",
+    "Guard clearance measured as sampled exported vertex distance; actual continuous collision not certified."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "nominal mesh diagnostics only, not as-built clearances",
+  "sameSamplingOriginalSymmetricBranchOverlapPairs": 279,
+  "sameSamplingAsymmetricBranchOverlapPairs": 0,
+  "nonlocalMainPlanOverlapPairs": 126,
+  "minimumGuardToOverpassSoffitGapM": 1.5762634700926488,
+  "gateGuardNearestCenterline": [
+    {
+      "file": "main-asymmetric-two-openings-unselected.npz",
+      "vertices": 2643,
+      "minimumDistanceToNominalJunctionCenterlineM": 1.1485210258404766
+    },
+    {
+      "file": "optional-roof-guard-links-unselected.npz",
+      "vertices": 4466,
+      "minimumDistanceToNominalJunctionCenterlineM": 1.1299376329385007
+    }
+  ],
+  "caveats": [
+    "Convex quad test excludes joints within 15m; exact exported branch rings used. Main profile remains prior nominal design datum hypothesis. Source slight elevation/offset uncertainty far exceeds narrow edge separation.",
+    "Gate guard vertex distances are not guaranteed body-swept collision tests."
+  ]
+}

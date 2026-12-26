@@ -1,0 +1,230 @@
+{
+  "status": "source-width source-linked nominal junction hypothesis; not surveyed, unselected; no real access certification",
+  "newSources": [
+    {
+      "url": "https://www.iecwww.com/en/cases/article/1152",
+      "claim": "contractor/architect public project account; confirms independent stepped north branch from riverside roof detour and north river path, landward double route and 9m C-shaped overhang."
+    },
+    {
+      "url": "https://journals.viserdata.com/index.php/ec/article/viewFile/219/209#page=3",
+      "claim": "2019 engineering bridge physical widths 2.7\u201314.6m; stated relative elevations, main and branch lengths, cycle and walk width and guard allowance. No as-built stationwise widths or stair layout."
+    },
+    {
+      "url": "https://www.archiposition.com/items/20220919022057",
+      "claim": "architect project plans/photos as factual reference only; no source art reproduced or embedded."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/964420084",
+      "claim": "exact 48m plan and source layer=1; ODbL."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/964420086",
+      "claim": "mapped raised C-loop 30.28m; ODbL."
+    }
+  ],
+  "sourceMap": "OpenStreetMap contributors ODbL1.0, existing corridor export",
+  "sourceWays": [
+    {
+      "way": "964420084",
+      "lengthM": 47.99772830408543,
+      "fromNode": "8920588299",
+      "toNode": "8920609720",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      }
+    },
+    {
+      "way": "964420085",
+      "lengthM": 28.3372463319025,
+      "fromNode": "8920609720",
+      "toNode": "8920609731",
+      "tags": {
+        "highway": "footway"
+      }
+    },
+    {
+      "way": "964420086",
+      "lengthM": 30.275212377731947,
+      "fromNode": "8920609731",
+      "toNode": "8920609728",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      }
+    },
+    {
+      "way": "964420082",
+      "lengthM": 35.56448641594158,
+      "fromNode": "8920609728",
+      "toNode": "4867879903",
+      "tags": {
+        "highway": "footway"
+      }
+    }
+  ],
+  "actualSharedNode": "4867879903",
+  "exactMappedBranchLengthM": 142.17467342966145,
+  "nominalGuardAllowanceEachSideM": 0.35,
+  "nominalClearBranchWidthM": 2.0,
+  "branchTotalWidthM": 2.7,
+  "previousInitialOverlapPairCount": 1194,
+  "candidateExactConvexQuadrilateralOverlapPairCount": 0,
+  "nearestModeledDeckEdgeClearanceM": 0.11468864245093348,
+  "sourceWidthAsymmetricOuterReachM": 1.55,
+  "candidateCycleCenterTowardInteriorFromMappedLineM": 0.3,
+  "exactPlanCrossSectionMatchErrorMaxM": 0.0,
+  "nominalVerticalJunctionDifferenceM": 4.440892098500626e-16,
+  "mainTopGuardOpeningStationM": [
+    212.9036765478222,
+    215.30709796724292,
+    1
+  ],
+  "priorStairOpeningRetained": [
+    318.10102211531614,
+    321.9290089483494,
+    -1
+  ],
+  "roofCandidateEndsAtBranchStationsM": [
+    137.95696957616272,
+    137.9699377475205
+  ],
+  "roofCandidateMappedMainNodeRemainingDistanceM": 4.217703853498733,
+  "nominalBranchGroundY": -2.6,
+  "nominalRoofY": 1.63,
+  "nominalStepRiserM": 0.15666666666666668,
+  "hypotheticalRisers": 27,
+  "smoothingPlanDeviationMaxM": 0.08932368415486514,
+  "smoothingPlanDeviationP95M": 0.04354257400220547,
+  "convexMainQuads": 687,
+  "convexBranchQuads": 964,
+  "meshes": {
+    "main": {
+      "verts": 88372,
+      "triangles": 142820,
+      "closedPositiveComponents": 8481,
+      "minTriangleDoubleAreaM2": 0.0003906596393790096,
+      "materialTriangles": {
+        "physical muted oxide-red cycle wearing surface": 1462,
+        "warm gray paving": 1330,
+        "silver-gray steel box fascia": 3404,
+        "pale green fin face": 56328,
+        "silver-gray rectangular tube edge": 77376,
+        "dark gray underside steel": 1374,
+        "inferred light concrete pier footing": 216,
+        "dark muted deck drainage/coping": 1330
+      },
+      "boundsXYZ": [
+        [
+          1060.0411376953125,
+          -4.110000133514404,
+          643.9275512695312
+        ],
+        [
+          1325.1842041015625,
+          3.399944305419922,
+          949.9314575195312
+        ]
+      ]
+    },
+    "steps": {
+      "verts": 1456,
+      "triangles": 2800,
+      "closedPositiveComponents": 28,
+      "minTriangleDoubleAreaM2": 0.019915184006094933,
+      "materialTriangles": {
+        "silver-gray steel box fascia": 1456,
+        "dark gray underside steel": 672,
+        "inferred stair stone/concrete tread": 672
+      },
+      "boundsXYZ": [
+        [
+          1055.36376953125,
+          -3.2200000286102295,
+          696.4429321289062
+        ],
+        [
+          1099.417236328125,
+          1.6299999952316284,
+          710.2282104492188
+        ]
+      ]
+    },
+    "roof": {
+      "verts": 2412,
+      "triangles": 4820,
+      "closedPositiveComponents": 1,
+      "minTriangleDoubleAreaM2": 0.00040966272354125977,
+      "materialTriangles": {
+        "warm gray paving": 1204,
+        "silver-gray steel box fascia": 2412,
+        "dark gray underside steel": 1204
+      },
+      "boundsXYZ": [
+        [
+          1095.8333740234375,
+          1.409999966621399,
+          703.3648071289062
+        ],
+        [
+          1138.21875,
+          1.6299999952316284,
+          750.1548461914062
+        ]
+      ]
+    },
+    "raisedGuard": {
+      "verts": 30176,
+      "triangles": 51720,
+      "closedPositiveComponents": 2158,
+      "minTriangleDoubleAreaM2": 0.00039106624899432063,
+      "materialTriangles": {
+        "pale green fin face": 8656,
+        "silver-gray rectangular tube edge": 43064
+      },
+      "boundsXYZ": [
+        [
+          1055.4273681640625,
+          -2.5999999046325684,
+          696.52587890625
+        ],
+        [
+          1115.4471435546875,
+          2.7999444007873535,
+          750.0248413085938
+        ]
+      ]
+    },
+    "optionalRoofGuard": {
+      "verts": 22592,
+      "triangles": 38676,
+      "closedPositiveComponents": 1627,
+      "minTriangleDoubleAreaM2": 0.0003904154582414776,
+      "materialTriangles": {
+        "pale green fin face": 6632,
+        "silver-gray rectangular tube edge": 32044
+      },
+      "boundsXYZ": [
+        [
+          1096.458984375,
+          1.6299999952316284,
+          703.4400024414062
+        ],
+        [
+          1138.1680908203125,
+          2.7999444007873535,
+          748.5733032226562
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "The candidate guard opening and lane asymmetry are inferred from a real topology and source width constraints, not measured as-built. A minimum modeled clearance of 11cm is much smaller than map/grade uncertainty; no reality claim or safe-access certification.",
+    "The three roof connector paths remain a narrow hypothetical platform route; actual roof terrain/parapet, 2m clear width and local pavement levels have not been surveyed. Optional roof guard modules are illustrative for isolated geometry only, not evidence of a current installed fence.",
+    "Main and roof share planar nominal boundary with separate closed solids. Exact topology from mapped common node, dimensions assumed. Existing actual stereo, camera references and ground routes are unchanged.",
+    "No claim of accessibility through steps; lower arrival and north waterfront datum remain independent hypotheses. No as-built riser count or guard gap dimension; do not promote full physical navigation without visual evidence.",
+    "No source imagery copied; no heavy renderer executed."
+  ]
+}
