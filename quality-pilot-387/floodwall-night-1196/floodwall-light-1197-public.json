@@ -1,0 +1,48 @@
+{
+  "officialManufacturerSource": "https://www.signify.com/en-gb/our-company/news/press-releases/2018/20181121-signify-shines-dynamic-light-on-shanghais-buildings-bridges-and-rivers",
+  "photo00": "Maple Doctor CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_Bund_at_Night.png",
+  "source03": "DvTor8303 CC0 previously used April 2026 wide #3",
+  "source04": "DvTor8303 CC0 previously used April 2026 #4",
+  "source00": {
+    "validStationRangeM": [
+      24.599999999999994,
+      272.6
+    ],
+    "topResidualMedianPx": 5.182327205723084,
+    "bottomResidualMedianPx": 0.6558878251107672,
+    "luminousPeaks": 23,
+    "peakGapMedianM": 11.25,
+    "peakGapP25P75M": [
+      6.3125,
+      13.125000000000007
+    ],
+    "brightMagentaMedianSRGB": [
+      0.5942785143852234,
+      0.039537377655506134,
+      0.5179075002670288
+    ]
+  },
+  "source03Metrics": {
+    "panelCount": 10,
+    "approxStationRangeM": [
+      -174.6459376840831,
+      42.230646393233165
+    ],
+    "medianPanelWidthM": 14.354110942848862,
+    "medianCenterGapM": 20.148170747462256,
+    "medianWallTopResidualPx": 0.6726656577829999,
+    "limits": "Source pose was rejected overall; horizontal wall inverse approximate, only repeated spacing and aperture morphology evidence, not fixture survey."
+  },
+  "source04BlueSamples": 17003,
+  "source04BlueMedianSRGB": [
+    0.1411764770746231,
+    0.09019608050584793,
+    0.4470588266849518
+  ],
+  "source04BlueNormalizedLinear": [
+    0.10484348982572556,
+    0.05091908574104309,
+    1.0
+  ],
+  "limits": "Animated floodwall waterfall-style LED effect documented by Signify. Aggregate panel-scale and light-color statistics from previously unreserved licensed training sources. Source00 camera local structural fit accepted but wall geometry uncertain, #3 coarse only. Colors/state and panel repetition inferred, not exact physical luminaires or real waterfalls. Three 2026 west00/01/02 entire reserves excluded."
+}

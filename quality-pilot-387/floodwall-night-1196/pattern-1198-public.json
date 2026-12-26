@@ -1,0 +1,19 @@
+{
+  "stationMinM": -200.9,
+  "stationMaxM": 293.69999999997185,
+  "panelCount": 25,
+  "approxSource03Panels": 10,
+  "inferredRepeats": 15,
+  "medianPeriodM": 20.148170747462256,
+  "medianWidthM": 14.354110942848862,
+  "colorBlueNormalizedLinear": [
+    0.10484348982572556,
+    0.05091908574104309,
+    1.0
+  ],
+  "programTextureSize": [
+    8192,
+    192
+  ],
+  "limits": "Procedural LED interpretation anchored to approximate source03 panel intervals and source00 luminous phase peaks. Unmeasured extensions explicitly inferred, no real waterfalls, source photo pixels never embedded. Applicable to existing physical wall only, not new walkable geometry."
+}

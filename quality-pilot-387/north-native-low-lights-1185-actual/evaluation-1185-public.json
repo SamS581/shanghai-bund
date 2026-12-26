@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "patchPixels": 3514,
+      "lowBankPixels": 97529,
+      "priorPatchMAE": 0.22662366926670074,
+      "candidatePatchMAE": 0.14748252928256989,
+      "patchRelativeImprovement": 0.34921830892562866,
+      "priorLowMAE": 0.1801612824201584,
+      "candidateLowMAE": 0.1770312339067459,
+      "priorWholeMAE": 0.09790223836898804,
+      "candidateWholeMAE": 0.09702007472515106
+    },
+    {
+      "case": "holdout--83",
+      "patchPixels": 2947,
+      "lowBankPixels": 84721,
+      "priorPatchMAE": 0.20479007065296173,
+      "candidatePatchMAE": 0.12307541817426682,
+      "patchRelativeImprovement": 0.39901667833328247,
+      "priorLowMAE": 0.1807980090379715,
+      "candidateLowMAE": 0.17762453854084015,
+      "priorWholeMAE": 0.10191460698843002,
+      "candidateWholeMAE": 0.10113050788640976
+    },
+    {
+      "case": "holdout-121",
+      "patchPixels": 2038,
+      "lowBankPixels": 64213,
+      "priorPatchMAE": 0.216172456741333,
+      "candidatePatchMAE": 0.17355026304721832,
+      "patchRelativeImprovement": 0.19716757535934448,
+      "priorLowMAE": 0.21285802125930786,
+      "candidateLowMAE": 0.21109052002429962,
+      "priorWholeMAE": 0.10630862414836884,
+      "candidateWholeMAE": 0.10584668070077896
+    }
+  ],
+  "limits": "Whole-photo independent native dusk reserve, fixed model-visible patch ROI and broad low-bank ROI. Earlier jointvis baseline used identical model geometry and source camera. Bright source cells only, no night match asserted."
+}
