@@ -1,0 +1,23 @@
+{
+  "materials": [
+    "lamp glass opal"
+  ],
+  "compatibleMaterialCount": 1,
+  "target": "dusk only",
+  "verticalEmissionMultiplier": [
+    [
+      0,
+      0.46
+    ],
+    [
+      0.58,
+      0.54
+    ],
+    [
+      1,
+      0.92
+    ]
+  ],
+  "blueChannelMultiplier": 0.68,
+  "limits": "Approximate source-observed warm gradient. World point lighting unchanged; actual independent validation required."
+}

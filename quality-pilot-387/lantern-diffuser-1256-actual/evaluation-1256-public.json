@@ -1,0 +1,97 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "pixelsCore": 2870,
+      "meanDisplayChange": 0.0002485688019078225,
+      "core": {
+        "baseMAE": 0.07033704221248627,
+        "candidateMAE": 0.0699959248304367,
+        "priorOpticalMAE": 0.07040689885616302,
+        "candidateOpticalMAE": 0.06998518109321594,
+        "baseVsCandidateImprovementPct": 0.4849754429807507,
+        "opticalVsOpticalImprovementPct": 0.5989722169252532
+      },
+      "coreHalo": {
+        "baseMAE": 0.20063942670822144,
+        "candidateMAE": 0.20125159621238708,
+        "priorOpticalMAE": 0.18257832527160645,
+        "candidateOpticalMAE": 0.18756313621997833,
+        "baseVsCandidateImprovementPct": -0.30510927697968704,
+        "opticalVsOpticalImprovementPct": -2.7302314997995625
+      },
+      "whole": {
+        "baseMAE": 0.0630357638001442,
+        "candidateMAE": 0.06304311752319336,
+        "priorOpticalMAE": 0.06276192516088486,
+        "candidateOpticalMAE": 0.06283199787139893,
+        "baseVsCandidateImprovementPct": -0.01166595374726409,
+        "opticalVsOpticalImprovementPct": -0.11164844025171039
+      }
+    },
+    {
+      "case": "holdout--83",
+      "pixelsCore": 1905,
+      "meanDisplayChange": 0.00017556727107148618,
+      "core": {
+        "baseMAE": 0.048594873398542404,
+        "candidateMAE": 0.04788118973374367,
+        "priorOpticalMAE": 0.048640310764312744,
+        "candidateOpticalMAE": 0.04747503623366356,
+        "baseVsCandidateImprovementPct": 1.4686398273858758,
+        "opticalVsOpticalImprovementPct": 2.3956971333829236
+      },
+      "coreHalo": {
+        "baseMAE": 0.1917542815208435,
+        "candidateMAE": 0.19228805601596832,
+        "priorOpticalMAE": 0.1735605001449585,
+        "candidateOpticalMAE": 0.17876315116882324,
+        "baseVsCandidateImprovementPct": -0.27836379500438824,
+        "opticalVsOpticalImprovementPct": -2.9976008478423743
+      },
+      "whole": {
+        "baseMAE": 0.059889934957027435,
+        "candidateMAE": 0.059894975274801254,
+        "priorOpticalMAE": 0.05967748537659645,
+        "candidateOpticalMAE": 0.05973401293158531,
+        "baseVsCandidateImprovementPct": -0.008415968021058262,
+        "opticalVsOpticalImprovementPct": -0.09472174410858347
+      }
+    },
+    {
+      "case": "holdout-121",
+      "pixelsCore": 4017,
+      "meanDisplayChange": 0.0004085390828549862,
+      "core": {
+        "baseMAE": 0.42243877053260803,
+        "candidateMAE": 0.38126301765441895,
+        "priorOpticalMAE": 0.42253267765045166,
+        "candidateOpticalMAE": 0.3815317153930664,
+        "baseVsCandidateImprovementPct": 9.747152901300925,
+        "opticalVsOpticalImprovementPct": 9.703619252687501
+      },
+      "coreHalo": {
+        "baseMAE": 0.3464943766593933,
+        "candidateMAE": 0.3264371156692505,
+        "priorOpticalMAE": 0.3297872543334961,
+        "candidateOpticalMAE": 0.3146098256111145,
+        "baseVsCandidateImprovementPct": 5.78862525375391,
+        "opticalVsOpticalImprovementPct": 4.602187781045497
+      },
+      "whole": {
+        "baseMAE": 0.07592608779668808,
+        "candidateMAE": 0.07557277381420135,
+        "priorOpticalMAE": 0.07561519742012024,
+        "candidateOpticalMAE": 0.07535149157047272,
+        "baseVsCandidateImprovementPct": 0.46533937509438683,
+        "opticalVsOpticalImprovementPct": 0.3487471548640708
+      }
+    },
+    {
+      "case": "walk-dusk",
+      "pixelsCore": 2266,
+      "meanDisplayChange": 0.0002912487543653697
+    }
+  ],
+  "limits": "Fixed physical emitter test, same calibrated render cameras. Optical display effect not reconstruction; walk view unmatched."
+}
