@@ -9,5 +9,6 @@
     "surface_trim": "Three actual wider captures were rendered but do not overlap the intended northern surface diagnostic; whole-frame pixel difference negligible. No selection. Repeat target-specific cameras, not a success metric.",
     "render_queue": "Real day appearance comparisons prepared; existing day full-scene renderer was killed for memory while crowd textures loaded, so both comparison variants now hide optional visitors and use adaptive 12-sample rendering for static architecture. Physical pedestal front plane refined from actual existing geometry, pending actual test."
   },
-  "quality_gate": "Day material and crane field remain provisional until actual independent and translated render checks. Neither source registration nor supported atlas coverage constitutes lifelike achievement."
+  "quality_gate": "Day material and crane field remain provisional until actual independent and translated render checks. Neither source registration nor supported atlas coverage constitutes lifelike achievement.",
+  "superseded_by": "CP693: upper 400 rows of 1024x768 diagnostic crop had been mistaken for resized 1024x400. Original registration and 197734 count invalid; see corrected 132525 atlas and 1312 tests."
 }

@@ -7,11 +7,11 @@ from PIL import Image,ImageDraw
 from scipy.ndimage import minimum_filter
 p=Path('quality-pilot-387/north-context-mapillary-1214');d=p/'aia-day-1294';out=d/'day-atlas-1304';out.mkdir(exist_ok=True)
 G=json.load(open(p/'lot91-1227/intermediate-tower-1260-private.json'));R=json.load(open(p/'lot91-1227/raffles-1246-private.json'));Q=[q for q in json.load(open(d/'registration-1303-private.json')) if q['role']=='train-candidate' and q['accepted']];assert len(Q)==3
-# coordinate system is the 1024x400 photographic contact audit, not raw image.
+# coordinate system is the upper 400 rows of 1024x768 projection, not a vertical resize.
 MASK={'2945957902423397':[[386,125],[445,133],[446,170],[385,170]],'1917787306060604':[[363,85],[443,99],[447,154],[363,154]],'4223610651105301':[[248,3],[367,3],[368,112],[310,112],[280,91],[248,65]]}
 I={};ms={}
 for q in Q:
- im=np.asarray(Image.open(d/(q['id']+'.jpg')).convert('RGB'),'f4')/255;I[q['id']]=im;h,w=im.shape[:2];M=np.zeros((h,w),'u1');cv2.fillPoly(M,[np.rint(np.asarray(MASK[q['id']])*[w/1024,h/400]).astype('i4')],1);ms[q['id']]=M
+ im=np.asarray(Image.open(d/(q['id']+'.jpg')).convert('RGB'),'f4')/255;I[q['id']]=im;h,w=im.shape[:2];M=np.zeros((h,w),'u1');cv2.fillPoly(M,[np.rint(np.asarray(MASK[q['id']])*[w/1024,h/768]).astype('i4')],1);ms[q['id']]=M
 V=np.asarray(G['footprint']);top=G['roofY'];base=-3.4;rows=[];pal=[]
 def project(P,q,w,h):
  z=(P-np.asarray(q['cameraWorldM']))@np.asarray(q['R']).T;U=z[...,:2]/np.maximum(z[...,2,None],1e-5);f,k1,k2=q['cameraParameters'];r=(U*U).sum(-1);U*=1+(k1*r+k2*r*r)[...,None];return U*f*w+[w/2,h/2],z[...,2]

@@ -1,0 +1,95 @@
+{
+  "rows": [
+    {
+      "tower": "east",
+      "face": 0,
+      "file": "east-face-0-rgba.png",
+      "modeledFloorRows": 50,
+      "inferredBayCount": 21,
+      "sourceSupportedCells": 741,
+      "cellCount": 1050,
+      "supportedTexels": 282112,
+      "sourceAtlasTexels": 82566
+    },
+    {
+      "tower": "east",
+      "face": 3,
+      "file": "east-face-3-rgba.png",
+      "modeledFloorRows": 50,
+      "inferredBayCount": 4,
+      "sourceSupportedCells": 154,
+      "cellCount": 200,
+      "supportedTexels": 49760,
+      "sourceAtlasTexels": 14850
+    },
+    {
+      "tower": "east",
+      "face": 8,
+      "file": "east-face-8-rgba.png",
+      "modeledFloorRows": 50,
+      "inferredBayCount": 21,
+      "sourceSupportedCells": 741,
+      "cellCount": 1050,
+      "supportedTexels": 282112,
+      "sourceAtlasTexels": 83160
+    },
+    {
+      "tower": "east",
+      "face": 9,
+      "file": "east-face-9-rgba.png",
+      "modeledFloorRows": 50,
+      "inferredBayCount": 19,
+      "sourceSupportedCells": 663,
+      "cellCount": 950,
+      "supportedTexels": 252416,
+      "sourceAtlasTexels": 74844
+    },
+    {
+      "tower": "west",
+      "face": 0,
+      "file": "west-face-0-rgba.png",
+      "modeledFloorRows": 50,
+      "inferredBayCount": 20,
+      "sourceSupportedCells": 702,
+      "cellCount": 1000,
+      "supportedTexels": 267264,
+      "sourceAtlasTexels": 77814
+    },
+    {
+      "tower": "west",
+      "face": 3,
+      "file": "west-face-3-rgba.png",
+      "modeledFloorRows": 50,
+      "inferredBayCount": 4,
+      "sourceSupportedCells": 154,
+      "cellCount": 200,
+      "supportedTexels": 49758,
+      "sourceAtlasTexels": 13662
+    },
+    {
+      "tower": "west",
+      "face": 8,
+      "file": "west-face-8-rgba.png",
+      "modeledFloorRows": 50,
+      "inferredBayCount": 20,
+      "sourceSupportedCells": 702,
+      "cellCount": 1000,
+      "supportedTexels": 267264,
+      "sourceAtlasTexels": 78408
+    },
+    {
+      "tower": "west",
+      "face": 9,
+      "file": "west-face-9-rgba.png",
+      "modeledFloorRows": 50,
+      "inferredBayCount": 18,
+      "sourceSupportedCells": 624,
+      "cellCount": 900,
+      "supportedTexels": 237568,
+      "sourceAtlasTexels": 70686
+    }
+  ],
+  "sourceSupportedCells": 4481,
+  "modeledCells": 6350,
+  "limits": "Source-derived fixed physical UV room-scale radiance, not observed exact window frame or occupancy. Unseen cells transparent and fallback unchanged. Dusk only; true rendered validation required."
+}

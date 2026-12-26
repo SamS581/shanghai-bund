@@ -1,0 +1,136 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "freshWideHoldout": false,
+      "regions": {
+        "CraneUpper": {
+          "pixels": 2798,
+          "priorMAE": 0.03158184513449669,
+          "combinedMAE": 0.04398239403963089,
+          "relativeImprovementPct": -39.26480182625285
+        },
+        "Lot91": {
+          "pixels": 18455,
+          "priorMAE": 0.10110706090927124,
+          "combinedMAE": 0.15470558404922485,
+          "relativeImprovementPct": -53.01165186479946
+        },
+        "Raffles": {
+          "pixels": 23735,
+          "priorMAE": 0.15253499150276184,
+          "combinedMAE": 0.15253710746765137,
+          "relativeImprovementPct": -0.0013871996639380768
+        },
+        "Intermediate": {
+          "pixels": 7760,
+          "priorMAE": 0.18903155624866486,
+          "combinedMAE": 0.1890372931957245,
+          "relativeImprovementPct": -0.0030349150022868088
+        },
+        "whole": {
+          "pixels": 480000,
+          "priorMAE": 0.06407836824655533,
+          "combinedMAE": 0.06649649143218994,
+          "relativeImprovementPct": -3.7736965715643223
+        },
+        "skylineUnion": {
+          "pixels": 52229,
+          "priorMAE": 0.13381263613700867,
+          "combinedMAE": 0.15341785550117493,
+          "relativeImprovementPct": -14.65124664616335
+        }
+      }
+    },
+    {
+      "case": "holdout--195",
+      "freshWideHoldout": true,
+      "regions": {
+        "CraneUpper": {
+          "pixels": 2939,
+          "priorMAE": 0.04536067321896553,
+          "combinedMAE": 0.055094100534915924,
+          "relativeImprovementPct": -21.45785462434626
+        },
+        "Lot91": {
+          "pixels": 18981,
+          "priorMAE": 0.10430974513292313,
+          "combinedMAE": 0.15403763949871063,
+          "relativeImprovementPct": -47.67329677818566
+        },
+        "Raffles": {
+          "pixels": 24062,
+          "priorMAE": 0.14176122844219208,
+          "combinedMAE": 0.1417618691921234,
+          "relativeImprovementPct": -0.00045199236657911257
+        },
+        "Intermediate": {
+          "pixels": 7942,
+          "priorMAE": 0.17747953534126282,
+          "combinedMAE": 0.1774907261133194,
+          "relativeImprovementPct": -0.006305387285965303
+        },
+        "whole": {
+          "pixels": 480000,
+          "priorMAE": 0.07345989346504211,
+          "combinedMAE": 0.07563594728708267,
+          "relativeImprovementPct": -2.962233838626638
+        },
+        "skylineUnion": {
+          "pixels": 53282,
+          "priorMAE": 0.12846654653549194,
+          "combinedMAE": 0.14672020077705383,
+          "relativeImprovementPct": -14.208877512340457
+        }
+      }
+    },
+    {
+      "case": "holdout-194",
+      "freshWideHoldout": true,
+      "regions": {
+        "CraneUpper": {
+          "pixels": 2059,
+          "priorMAE": 0.033684730529785156,
+          "combinedMAE": 0.04522532597184181,
+          "relativeImprovementPct": -34.26061381685117
+        },
+        "Lot91": {
+          "pixels": 14290,
+          "priorMAE": 0.16160356998443604,
+          "combinedMAE": 0.1835016906261444,
+          "relativeImprovementPct": -13.550517877678914
+        },
+        "Raffles": {
+          "pixels": 20951,
+          "priorMAE": 0.1144096702337265,
+          "combinedMAE": 0.11440836638212204,
+          "relativeImprovementPct": 0.001139634090197017
+        },
+        "Intermediate": {
+          "pixels": 5974,
+          "priorMAE": 0.13244318962097168,
+          "combinedMAE": 0.1324434131383896,
+          "relativeImprovementPct": -0.0001687647500414613
+        },
+        "whole": {
+          "pixels": 480000,
+          "priorMAE": 0.07110811769962311,
+          "combinedMAE": 0.07187880575656891,
+          "relativeImprovementPct": -1.0838257035594268
+        },
+        "skylineUnion": {
+          "pixels": 43274,
+          "priorMAE": 0.1286427080631256,
+          "combinedMAE": 0.13642245531082153,
+          "relativeImprovementPct": -6.047561781642807
+        }
+      }
+    },
+    {
+      "case": "walk-dusk",
+      "limits": "walking-height comparison, no matched source"
+    }
+  ],
+  "limits": "Fixed source-only geometric models and fresh wide source reserve crop selection. Previously evaluated whole-photo reserve explicitly identified. Actual rendered frames not a claim of complete skyline realism or final experience.",
+  "comparisonConfound": "The 1300 wrapper omitted the previously selected Lot91 lower facade shader hook 1265. Whole and Lot91 regional deltas therefore confounded. CraneUpper alone includes changing boom orientation and approximate lattice. No selection; 1310 uses identical baseline hooks."
+}
