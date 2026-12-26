@@ -1,0 +1,160 @@
+{
+  "resolution": [
+    384,
+    192
+  ],
+  "depthHypotheses": 66,
+  "trainCameras": 24,
+  "newTrainingCameras": 16,
+  "rawCandidates": 122386,
+  "crossSupported": 58095,
+  "newCrossSupported": 39875,
+  "near20m": 34609,
+  "views": [
+    {
+      "old": true,
+      "raw": 4477,
+      "crossSupported": 2346,
+      "near20m": 1618
+    },
+    {
+      "old": true,
+      "raw": 4960,
+      "crossSupported": 2584,
+      "near20m": 1953
+    },
+    {
+      "old": true,
+      "raw": 4522,
+      "crossSupported": 2463,
+      "near20m": 1771
+    },
+    {
+      "old": true,
+      "raw": 4376,
+      "crossSupported": 1758,
+      "near20m": 1121
+    },
+    {
+      "old": true,
+      "raw": 4944,
+      "crossSupported": 1846,
+      "near20m": 1211
+    },
+    {
+      "old": true,
+      "raw": 4518,
+      "crossSupported": 2336,
+      "near20m": 1696
+    },
+    {
+      "old": true,
+      "raw": 5193,
+      "crossSupported": 2402,
+      "near20m": 1696
+    },
+    {
+      "old": true,
+      "raw": 5392,
+      "crossSupported": 2485,
+      "near20m": 1778
+    },
+    {
+      "old": false,
+      "raw": 5554,
+      "crossSupported": 2442,
+      "near20m": 1736
+    },
+    {
+      "old": false,
+      "raw": 5290,
+      "crossSupported": 2163,
+      "near20m": 1438
+    },
+    {
+      "old": false,
+      "raw": 5000,
+      "crossSupported": 2420,
+      "near20m": 1416
+    },
+    {
+      "old": false,
+      "raw": 5335,
+      "crossSupported": 2827,
+      "near20m": 1582
+    },
+    {
+      "old": false,
+      "raw": 5600,
+      "crossSupported": 2549,
+      "near20m": 1299
+    },
+    {
+      "old": false,
+      "raw": 4520,
+      "crossSupported": 2067,
+      "near20m": 882
+    },
+    {
+      "old": false,
+      "raw": 4792,
+      "crossSupported": 2266,
+      "near20m": 847
+    },
+    {
+      "old": false,
+      "raw": 5732,
+      "crossSupported": 2922,
+      "near20m": 1364
+    },
+    {
+      "old": false,
+      "raw": 5569,
+      "crossSupported": 2867,
+      "near20m": 1434
+    },
+    {
+      "old": false,
+      "raw": 4876,
+      "crossSupported": 2439,
+      "near20m": 1205
+    },
+    {
+      "old": false,
+      "raw": 5032,
+      "crossSupported": 2413,
+      "near20m": 1051
+    },
+    {
+      "old": false,
+      "raw": 5989,
+      "crossSupported": 3126,
+      "near20m": 1760
+    },
+    {
+      "old": false,
+      "raw": 6114,
+      "crossSupported": 3180,
+      "near20m": 1912
+    },
+    {
+      "old": false,
+      "raw": 4977,
+      "crossSupported": 2695,
+      "near20m": 1674
+    },
+    {
+      "old": false,
+      "raw": 4762,
+      "crossSupported": 2115,
+      "near20m": 1299
+    },
+    {
+      "old": false,
+      "raw": 4862,
+      "crossSupported": 1384,
+      "near20m": 866
+    }
+  ],
+  "limits": "Photometric training-only cross-depth agreement among at least two neighbors. Downsampled. Moving object and glass contamination possible; no holdout appearance and no navigable reconstruction yet."
+}

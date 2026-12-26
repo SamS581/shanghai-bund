@@ -46,6 +46,7 @@ def prism(v,low,high,name,topmat=None):
 for i,v in enumerate(shafts):prism(v,base,base+275.,f'1515 mapped concrete shaft {i}')
 # Six mapped upper service platform polygons. Real photographed art
 # includes metal rails and equipment; estimated dimensions, simple rail.
+railsV=[];railsF=[]
 for id in range(524195879,524195885):
  q=ways[str(id)];tag={a.get('k'):a.get('v')for a in q.findall('tag')};lo=base+float(tag['min_height']);hi=base+float(tag['height']);v=poly(id);prism(v,lo,hi,f'1515 mapped service deck {id}')
  # Thin vertically inset dark service band, approximate façade.
@@ -53,7 +54,8 @@ for id in range(524195879,524195885):
  # Rail around platform top, approximate section.
  vv=v+offset
  for i in range(len(vv)):
-  a=np.array([vv[i,0],-vv[i,1],hi+1.05]);b0=np.array([vv[(i+1)%len(vv),0],-vv[(i+1)%len(vv),1],hi+1.05]);mid=(a+b0)/2;delta=b0-a;bpy.ops.mesh.primitive_cube_add(size=1,location=mid);ob=bpy.context.object;ob.name='1515 upper service rail';ob.dimensions=(np.linalg.norm(delta),.095,.095);ob.rotation_euler[2]=math.atan2(delta[1],delta[0]);ob.data.materials.append(steel)
+  a=np.array([vv[i,0],-vv[i,1],hi+1.05]);b0=np.array([vv[(i+1)%len(vv),0],-vv[(i+1)%len(vv),1],hi+1.05]);mid=(a+b0)/2;delta=b0-a;u=delta*.5;v0=np.array([-delta[1],delta[0],0.]);v0*=.0475/max(np.linalg.norm(v0),1e-6);w=np.array([0.,0.,.0475]);k=len(railsV);railsV.extend([tuple(mid+sx*u+sy*v0+sz*w)for sx,sy,sz in [(-1,-1,-1),(1,-1,-1),(1,1,-1),(-1,1,-1),(-1,-1,1),(1,-1,1),(1,1,1),(-1,1,1)]]);railsF.extend([tuple(k+j for j in face)for face in [(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)]])
+me=bpy.data.meshes.new('1515 service rail batches');me.from_pydata(railsV,[],railsF);me.update();ob=bpy.data.objects.new('1515 service rails',me);s.collection.objects.link(ob);me.materials.append(steel);print('1515 shaft and decks built',flush=True)
 # Lower sphere dimensions derived from OSM bounding ring; smooth
 # ellipsoid approximates silver-clad tower sphere, not measured detail.
 v=poly(524195885)+offset;cx,cz=v.mean(0);rx,rz=(v.max(0)-v.min(0))/2
