@@ -1,0 +1,547 @@
+{
+  "name": "Continuous source-constrained two paving bands and separator with source-gated local aprons, Signal Plaza",
+  "format": "V=(X,Y,Z) local, Blender=(X,-Z,Y); F triangle, M material index, UV corners for observed atlas. ST per-vertex metres in common oriented pavement coordinate. Alpha0 physical opaque fallback.",
+  "materials": [
+    {
+      "name": "dark granite promenade setts",
+      "rgb": [
+        0.23,
+        0.243,
+        0.24
+      ],
+      "roughness": 0.85,
+      "observedAtlas": "plaza-observed-dusk-private.png",
+      "observedDuskMedianSRGB": [
+        0.3637255132198334,
+        0.39215683937072754,
+        0.41568630933761597
+      ],
+      "atlasAlphaMeaning": "actual cross-group supported appearance only; alpha0 means opaque physically shaded fallback",
+      "physicalFallbackColorMap": "plaza-setts-basecolor.png",
+      "physicalFallbackBumpMap": "plaza-setts-height.png",
+      "physicalFallbackRoughnessMap": "plaza-setts-roughness.png",
+      "physicalTextureRepeatM": [
+        4.8,
+        4.8
+      ],
+      "physicalMapUVNote": "Use candidate ST in meters / repeat, or observed UV scaled by atlas extent / repeat. Physical maps authored, not copied capture."
+    },
+    {
+      "name": "dark granite seating band",
+      "rgb": [
+        0.225,
+        0.238,
+        0.23
+      ],
+      "roughness": 0.85,
+      "observedAtlas": "plaza-observed-dusk-private.png",
+      "observedDuskMedianSRGB": null,
+      "atlasAlphaMeaning": "actual cross-group supported appearance only; alpha0 means opaque physically shaded fallback",
+      "physicalFallbackColorMap": "plaza-setts-basecolor.png",
+      "physicalFallbackBumpMap": "plaza-setts-height.png",
+      "physicalFallbackRoughnessMap": "plaza-setts-roughness.png",
+      "physicalTextureRepeatM": [
+        4.8,
+        4.8
+      ],
+      "physicalMapUVNote": "Use candidate ST in meters / repeat, or observed UV scaled by atlas extent / repeat. Physical maps authored, not copied capture."
+    },
+    {
+      "name": "pale gray stone slabs",
+      "rgb": [
+        0.46,
+        0.45,
+        0.43
+      ],
+      "roughness": 0.85,
+      "observedAtlas": "plaza-observed-dusk-private.png",
+      "observedDuskMedianSRGB": [
+        0.5788235664367676,
+        0.5921568870544434,
+        0.6254901885986328
+      ],
+      "atlasAlphaMeaning": "actual cross-group supported appearance only; alpha0 means opaque physically shaded fallback",
+      "physicalFallbackColorMap": "plaza-slabs-basecolor.png",
+      "physicalFallbackBumpMap": "plaza-slabs-height.png",
+      "physicalFallbackRoughnessMap": "plaza-slabs-roughness.png",
+      "physicalTextureRepeatM": [
+        4.8,
+        4.8
+      ],
+      "physicalMapUVNote": "Use candidate ST in meters / repeat, or observed UV scaled by atlas extent / repeat. Physical maps authored, not copied capture."
+    }
+  ],
+  "stripDimensionsM": [
+    38.120351334294426,
+    3.732867168791001
+  ],
+  "seatPadDimensionsM": [
+    36.5640798348837,
+    3.6405189493678956
+  ],
+  "lightSeparatorWidthM": 2.339084063996049,
+  "candidateRectanglesST": [
+    {
+      "bounds": [
+        0,
+        38.120351334294426,
+        0,
+        3.732867168791001
+      ],
+      "material": 0,
+      "basis": "observed long dark strip"
+    },
+    {
+      "bounds": [
+        0.6958071036931301,
+        37.25988693857683,
+        -5.979603013363945,
+        -2.339084063996049
+      ],
+      "material": 1,
+      "basis": "observed dark seating pad"
+    },
+    {
+      "bounds": [
+        0,
+        37.25988693857683,
+        -2.339084063996049,
+        0
+      ],
+      "material": 2,
+      "basis": "observed light separator between dark strips"
+    },
+    {
+      "bounds": [
+        0,
+        0.6958071036931301,
+        -5.979603013363945,
+        -2.339084063996049
+      ],
+      "material": 2,
+      "basis": "small visible light strip at bench end"
+    },
+    {
+      "bounds": [
+        0.5,
+        1.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        1.5,
+        2.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        2.5,
+        3.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        3.5,
+        4.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        4.5,
+        5.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        5.5,
+        6.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        6.5,
+        7.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        7.5,
+        8.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        8.5,
+        9.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        9.5,
+        10.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        10.5,
+        11.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        11.5,
+        12.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        12.5,
+        13.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        13.5,
+        14.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        14.5,
+        15.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        15.5,
+        16.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        16.5,
+        17.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        17.5,
+        18.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        18.5,
+        19.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        19.5,
+        20.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        20.5,
+        21.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        21.5,
+        22.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        22.5,
+        23.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        23.5,
+        24.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        24.5,
+        25.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        25.5,
+        26.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        27.5,
+        28.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    },
+    {
+      "bounds": [
+        28.5,
+        29.5,
+        3.732867168791001,
+        5.0
+      ],
+      "material": 2,
+      "basis": "two-group observed riverward apron tile"
+    }
+  ],
+  "observedAtlasBoundsST": [
+    [
+      0.0,
+      -5.979603013363945
+    ],
+    [
+      38.120351334294426,
+      5.0
+    ]
+  ],
+  "originXZ": [
+    197.29615089613506,
+    549.3905155464381
+  ],
+  "directionS_XZ": [
+    -0.5646948011904673,
+    -0.8252998131033707
+  ],
+  "directionT_XZ": [
+    0.8252998131033707,
+    -0.5646948011904673
+  ],
+  "atlasSizePixels": [
+    1090,
+    314
+  ],
+  "actualTexelSizeM": [
+    0.03497279938926094,
+    0.034966888577592184
+  ],
+  "triangleCount": 2119,
+  "vertexCount": 6357,
+  "continuousCorePlanAreaM2": 365.09754017407977,
+  "newMeshAreaExcludingOldMeasuredHullM2": 355.13457021000966,
+  "newSourceSupportedTextureAreaM2": 110.71679007315596,
+  "newPhysicalFallbackAreaM2": 244.4361406605333,
+  "sourceAreaByClassM2": [
+    80.73030488606275,
+    0.0,
+    29.9864851870932
+  ],
+  "sourceGroupMedianError": 0.019607841968536377,
+  "reserveAppearanceDiagnostics": [
+    {
+      "camera": 58,
+      "supportedValidationTexels": 36521,
+      "MAE": 0.048458926379680634
+    },
+    {
+      "camera": 67,
+      "supportedValidationTexels": 73738,
+      "MAE": 0.03946686163544655
+    }
+  ],
+  "minHorizontalUpperSourceCameraPathClearanceM": 7.80139908507098,
+  "planterClearanceDiagnostics": [
+    {
+      "module": 0,
+      "centerST": [
+        39.8750861752716,
+        -0.2694657399099913
+      ],
+      "centerDistanceToCandidateM": 1.7753045223635349,
+      "existingInferredGroundFootY": -5.78555819593622,
+      "basePlaneIfExtrapolatedY": -6.274700791449619
+    },
+    {
+      "module": 1,
+      "centerST": [
+        39.49014198269255,
+        -1.5898243606602813
+      ],
+      "centerDistanceToCandidateM": 2.0985394726303865,
+      "existingInferredGroundFootY": -5.737223483392645,
+      "basePlaneIfExtrapolatedY": -6.276923659117518
+    },
+    {
+      "module": 2,
+      "centerST": [
+        39.10519779011348,
+        -2.91018298141055
+      ],
+      "centerDistanceToCandidateM": 1.8453108515366523,
+      "existingInferredGroundFootY": -5.688888770849069,
+      "basePlaneIfExtrapolatedY": -6.279146526785417
+    },
+    {
+      "module": 3,
+      "centerST": [
+        38.72025359753442,
+        -4.23054160216084
+      ],
+      "centerDistanceToCandidateM": 1.4603666589575965,
+      "existingInferredGroundFootY": -5.6405540583054945,
+      "basePlaneIfExtrapolatedY": -6.281369394453316
+    },
+    {
+      "module": 4,
+      "centerST": [
+        38.33530940495545,
+        -5.550900222911041
+      ],
+      "centerDistanceToCandidateM": 1.075422466378626,
+      "existingInferredGroundFootY": -5.59221934576192,
+      "basePlaneIfExtrapolatedY": -6.283592262121215
+    },
+    {
+      "module": 5,
+      "centerST": [
+        38.03704378228422,
+        -7.002929289756541
+      ],
+      "centerDistanceToCandidateM": 1.2849783763459905,
+      "existingInferredGroundFootY": -5.656444610494882,
+      "basePlaneIfExtrapolatedY": -6.2857566844780886
+    },
+    {
+      "module": 6,
+      "centerST": [
+        37.538659968761024,
+        -8.162052427134247
+      ],
+      "centerDistanceToCandidateM": 2.2001817756777315,
+      "existingInferredGroundFootY": -5.604828091146743,
+      "basePlaneIfExtrapolatedY": -6.288067467222461
+    },
+    {
+      "module": 7,
+      "centerST": [
+        37.25436271897794,
+        -9.613596767721267
+      ],
+      "centerDistanceToCandidateM": 3.6339937543573226,
+      "existingInferredGroundFootY": -5.553211571798603,
+      "basePlaneIfExtrapolatedY": -6.290200104461597
+    }
+  ],
+  "oldMeasuredHullPreserved": true,
+  "oldGradeBlendDistanceM": 2.5,
+  "candidateYRange": -6.386852264404297,
+  "candidateYMax": -6.218296527862549,
+  "limits": "Broad two-band surface measured by strip outline and near point fits, grade between observed anchors is a physical hypothesis. The full dark pad and pale connector are visible in source multiple views; occluded texels use explicit physical fallback. Small adjacent aprons require at least38% independently supported native coarse color; no inferred road, stair floor or new access. Source plane offset sweep was ambiguous: no per-cell height changes. Old source-landmark hull excluded with exact convex clipping; parent must replace only older overlapping lower plaza patches and land in candidate footprint, preserve other terrain and stairs. Do not move planter coordinates. Candidate grade not certified public walking or terrain survey; actual render required before selection."
+}
