@@ -1,0 +1,3 @@
+# Checkpoint 709: complete physical camera-sky benchmark
+
+Ten actual denoised physical renders completed for the previous and extended daytime camera sky. The three independent geometry-registered appearance reserves reduce fixed sky-region error by 2.178%, 1.320%, and 60.982%; both independent translated walk views render correctly (mean full-frame RGB change 0.006608 south, 0.001398 north). New camera sky only; physical illumination and water reflection still use the previous environment. Mode-state selector prepared, to be exercised in integrated physical review. The broader scene remains far from lifelike in the close ground, vegetation, people and architecture.

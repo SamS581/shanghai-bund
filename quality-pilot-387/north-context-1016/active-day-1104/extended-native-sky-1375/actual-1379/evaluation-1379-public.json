@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "case": "held-00",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.0014672637917101383,
+      "fixedSkyPixels": 114449,
+      "baseSkyMAE": 0.0174483060836792,
+      "extendedSkyMAE": 0.0170682854950428,
+      "reductionPct": 2.1779798383515403
+    },
+    {
+      "case": "held-03",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.0017118565738201141,
+      "fixedSkyPixels": 125149,
+      "baseSkyMAE": 0.027875132858753204,
+      "extendedSkyMAE": 0.02750725857913494,
+      "reductionPct": 1.319722067271678
+    },
+    {
+      "case": "held-south",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.007961939089000225,
+      "fixedSkyPixels": 173555,
+      "baseSkyMAE": 0.034665193408727646,
+      "extendedSkyMAE": 0.013525680638849735,
+      "reductionPct": 60.98195535974025
+    },
+    {
+      "case": "walk-south",
+      "actual": true,
+      "walkingEye": true,
+      "meanAbsChange": 0.006608129478991032
+    },
+    {
+      "case": "walk-north",
+      "actual": true,
+      "walkingEye": true,
+      "meanAbsChange": 0.001397716230712831
+    }
+  ],
+  "limits": "Actual fixed-mask sky appearance tests, no reserve appearance in fitting. Source poses geometry-registered; sky texture is camera-visible only."
+}
