@@ -1,0 +1,109 @@
+{
+  "reserveViews": 12,
+  "eligibleViewsAtLeast200Pixels": 8,
+  "wholePhotoReserveIDsExcludedFromAtlas": true,
+  "eligibleStaticGroundPixels": 679430,
+  "supportedStaticGroundPixels": 263420,
+  "meanAtlasMAE": 0.10337372370746044,
+  "meanNearestMAE": 0.11110685527132516,
+  "meanFixedColorMAE": 0.13564993297125894,
+  "rows": [
+    {
+      "reserveIndex": 16,
+      "eligibleGroundPixels": 62534,
+      "atlasSupportedPixels": 52262,
+      "atlasMAE": 0.0458674430847168,
+      "nearestMAE": 0.058802418410778046,
+      "fixedColorMAE": 0.14696004986763
+    },
+    {
+      "reserveIndex": 5,
+      "eligibleGroundPixels": 36985,
+      "atlasSupportedPixels": 2904,
+      "atlasMAE": 0.10018080472946167,
+      "nearestMAE": 0.02995147369801998,
+      "fixedColorMAE": 0.18378618359565735
+    },
+    {
+      "reserveIndex": 3,
+      "eligibleGroundPixels": 72539,
+      "atlasSupportedPixels": 0,
+      "atlasMAE": null,
+      "nearestMAE": null,
+      "fixedColorMAE": null
+    },
+    {
+      "reserveIndex": 13,
+      "eligibleGroundPixels": 242,
+      "atlasSupportedPixels": 76,
+      "atlasMAE": 0.14701755344867706,
+      "nearestMAE": 0.061885107308626175,
+      "fixedColorMAE": 0.2440144568681717
+    },
+    {
+      "reserveIndex": 0,
+      "eligibleGroundPixels": 4318,
+      "atlasSupportedPixels": 0,
+      "atlasMAE": null,
+      "nearestMAE": null,
+      "fixedColorMAE": null
+    },
+    {
+      "reserveIndex": 11,
+      "eligibleGroundPixels": 89601,
+      "atlasSupportedPixels": 14864,
+      "atlasMAE": 0.07989832013845444,
+      "nearestMAE": 0.09463959187269211,
+      "fixedColorMAE": 0.08815377205610275
+    },
+    {
+      "reserveIndex": 24,
+      "eligibleGroundPixels": 118399,
+      "atlasSupportedPixels": 102413,
+      "atlasMAE": 0.15989574790000916,
+      "nearestMAE": 0.16366995871067047,
+      "fixedColorMAE": 0.16802431643009186
+    },
+    {
+      "reserveIndex": 22,
+      "eligibleGroundPixels": 93760,
+      "atlasSupportedPixels": 43467,
+      "atlasMAE": 0.055984240025281906,
+      "nearestMAE": 0.07761446386575699,
+      "fixedColorMAE": 0.06117624044418335
+    },
+    {
+      "reserveIndex": 21,
+      "eligibleGroundPixels": 0,
+      "atlasSupportedPixels": 0,
+      "atlasMAE": null,
+      "nearestMAE": null,
+      "fixedColorMAE": null
+    },
+    {
+      "reserveIndex": 8,
+      "eligibleGroundPixels": 74247,
+      "atlasSupportedPixels": 15569,
+      "atlasMAE": 0.10298027098178864,
+      "nearestMAE": 0.10971946269273758,
+      "fixedColorMAE": 0.20318254828453064
+    },
+    {
+      "reserveIndex": 6,
+      "eligibleGroundPixels": 65128,
+      "atlasSupportedPixels": 17006,
+      "atlasMAE": 0.05391739308834076,
+      "nearestMAE": 0.07158634811639786,
+      "fixedColorMAE": 0.06213631480932236
+    },
+    {
+      "reserveIndex": 17,
+      "eligibleGroundPixels": 61677,
+      "atlasSupportedPixels": 14859,
+      "atlasMAE": 0.13581685721874237,
+      "nearestMAE": 0.10978333652019501,
+      "fixedColorMAE": 0.1420738846063614
+    }
+  ],
+  "limits": "Whole-photo reserve appearance test of explicit plane projection, not an actual Blender or walking-height render. Limited atlas coverage and uncertain segmentation. No source colors used to tune after evaluation."
+}

@@ -1,0 +1,625 @@
+{
+  "relativeCameraHeightM": 4.200000000000003,
+  "trainCameras": 104,
+  "appearanceHoldoutUsed": false,
+  "physicalAreaM2": 2768.5285259760053,
+  "atlasDimensions": [
+    9216,
+    176
+  ],
+  "supportedFraction": 0.15990039555713384,
+  "supportedAreaM2": 442.68880641477193,
+  "tiles": [
+    {
+      "tile": 0,
+      "supportedPixels": 34906,
+      "candidateObservations": 196352,
+      "medianContributors": 4.0
+    },
+    {
+      "tile": 1,
+      "supportedPixels": 35525,
+      "candidateObservations": 205713,
+      "medianContributors": 4.0
+    },
+    {
+      "tile": 2,
+      "supportedPixels": 19659,
+      "candidateObservations": 123912,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 3,
+      "supportedPixels": 2043,
+      "candidateObservations": 43519,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 4,
+      "supportedPixels": 0,
+      "candidateObservations": 6273,
+      "medianContributors": 0
+    },
+    {
+      "tile": 5,
+      "supportedPixels": 0,
+      "candidateObservations": 5612,
+      "medianContributors": 0
+    },
+    {
+      "tile": 6,
+      "supportedPixels": 0,
+      "candidateObservations": 1584,
+      "medianContributors": 0
+    },
+    {
+      "tile": 7,
+      "supportedPixels": 54,
+      "candidateObservations": 25810,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 8,
+      "supportedPixels": 7,
+      "candidateObservations": 37226,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 9,
+      "supportedPixels": 2185,
+      "candidateObservations": 28604,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 10,
+      "supportedPixels": 1497,
+      "candidateObservations": 39090,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 11,
+      "supportedPixels": 5757,
+      "candidateObservations": 79527,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 12,
+      "supportedPixels": 15283,
+      "candidateObservations": 105890,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 13,
+      "supportedPixels": 17122,
+      "candidateObservations": 90173,
+      "medianContributors": 4.0
+    },
+    {
+      "tile": 14,
+      "supportedPixels": 29670,
+      "candidateObservations": 176645,
+      "medianContributors": 4.0
+    },
+    {
+      "tile": 15,
+      "supportedPixels": 23470,
+      "candidateObservations": 198171,
+      "medianContributors": 4.0
+    },
+    {
+      "tile": 16,
+      "supportedPixels": 10831,
+      "candidateObservations": 113240,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 17,
+      "supportedPixels": 24746,
+      "candidateObservations": 141114,
+      "medianContributors": 4.0
+    },
+    {
+      "tile": 18,
+      "supportedPixels": 3170,
+      "candidateObservations": 53532,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 19,
+      "supportedPixels": 0,
+      "candidateObservations": 19960,
+      "medianContributors": 0
+    },
+    {
+      "tile": 20,
+      "supportedPixels": 0,
+      "candidateObservations": 10445,
+      "medianContributors": 0
+    },
+    {
+      "tile": 21,
+      "supportedPixels": 44,
+      "candidateObservations": 20641,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 22,
+      "supportedPixels": 1496,
+      "candidateObservations": 38771,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 23,
+      "supportedPixels": 3788,
+      "candidateObservations": 71533,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 24,
+      "supportedPixels": 1086,
+      "candidateObservations": 38112,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 25,
+      "supportedPixels": 0,
+      "candidateObservations": 17850,
+      "medianContributors": 0
+    },
+    {
+      "tile": 26,
+      "supportedPixels": 29,
+      "candidateObservations": 25999,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 27,
+      "supportedPixels": 275,
+      "candidateObservations": 36488,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 28,
+      "supportedPixels": 18,
+      "candidateObservations": 32427,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 29,
+      "supportedPixels": 836,
+      "candidateObservations": 35248,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 30,
+      "supportedPixels": 2479,
+      "candidateObservations": 53721,
+      "medianContributors": 3.0
+    },
+    {
+      "tile": 31,
+      "supportedPixels": 23385,
+      "candidateObservations": 148253,
+      "medianContributors": 4.0
+    }
+  ],
+  "maskRows": [
+    {
+      "cameraIndex": 0,
+      "groundMaskFraction": 0.07789802551269531
+    },
+    {
+      "cameraIndex": 1,
+      "groundMaskFraction": 0.06728363037109375
+    },
+    {
+      "cameraIndex": 2,
+      "groundMaskFraction": 0.012981414794921875
+    },
+    {
+      "cameraIndex": 3,
+      "groundMaskFraction": 0.09075546264648438
+    },
+    {
+      "cameraIndex": 4,
+      "groundMaskFraction": 0.050060272216796875
+    },
+    {
+      "cameraIndex": 5,
+      "groundMaskFraction": 0.11368179321289062
+    },
+    {
+      "cameraIndex": 6,
+      "groundMaskFraction": 0.09937477111816406
+    },
+    {
+      "cameraIndex": 7,
+      "groundMaskFraction": 0.13031768798828125
+    },
+    {
+      "cameraIndex": 8,
+      "groundMaskFraction": 0.012348175048828125
+    },
+    {
+      "cameraIndex": 9,
+      "groundMaskFraction": 0.09075927734375
+    },
+    {
+      "cameraIndex": 10,
+      "groundMaskFraction": 0.013813018798828125
+    },
+    {
+      "cameraIndex": 11,
+      "groundMaskFraction": 0.049594879150390625
+    },
+    {
+      "cameraIndex": 12,
+      "groundMaskFraction": 0.024974822998046875
+    },
+    {
+      "cameraIndex": 13,
+      "groundMaskFraction": 0.03969383239746094
+    },
+    {
+      "cameraIndex": 14,
+      "groundMaskFraction": 0.08985137939453125
+    },
+    {
+      "cameraIndex": 15,
+      "groundMaskFraction": 0.0038509368896484375
+    },
+    {
+      "cameraIndex": 16,
+      "groundMaskFraction": 0.054347991943359375
+    },
+    {
+      "cameraIndex": 17,
+      "groundMaskFraction": 0.008626937866210938
+    },
+    {
+      "cameraIndex": 18,
+      "groundMaskFraction": 0.06830787658691406
+    },
+    {
+      "cameraIndex": 19,
+      "groundMaskFraction": 0.0280609130859375
+    },
+    {
+      "cameraIndex": 20,
+      "groundMaskFraction": 0.15523719787597656
+    },
+    {
+      "cameraIndex": 21,
+      "groundMaskFraction": 0.10780906677246094
+    },
+    {
+      "cameraIndex": 22,
+      "groundMaskFraction": 0.17893409729003906
+    },
+    {
+      "cameraIndex": 23,
+      "groundMaskFraction": 0.1857471466064453
+    },
+    {
+      "cameraIndex": 24,
+      "groundMaskFraction": 0.21572303771972656
+    },
+    {
+      "cameraIndex": 25,
+      "groundMaskFraction": 0.14867019653320312
+    },
+    {
+      "cameraIndex": 26,
+      "groundMaskFraction": 0.2563362121582031
+    },
+    {
+      "cameraIndex": 27,
+      "groundMaskFraction": 0.22353172302246094
+    },
+    {
+      "cameraIndex": 28,
+      "groundMaskFraction": 0.22442245483398438
+    },
+    {
+      "cameraIndex": 29,
+      "groundMaskFraction": 0.15509796142578125
+    },
+    {
+      "cameraIndex": 30,
+      "groundMaskFraction": 0.08503341674804688
+    },
+    {
+      "cameraIndex": 31,
+      "groundMaskFraction": 0.05530548095703125
+    },
+    {
+      "cameraIndex": 32,
+      "groundMaskFraction": 0.11539077758789062
+    },
+    {
+      "cameraIndex": 33,
+      "groundMaskFraction": 0.060398101806640625
+    },
+    {
+      "cameraIndex": 34,
+      "groundMaskFraction": 0.0505523681640625
+    },
+    {
+      "cameraIndex": 35,
+      "groundMaskFraction": 0.032444000244140625
+    },
+    {
+      "cameraIndex": 36,
+      "groundMaskFraction": 4.1961669921875e-05
+    },
+    {
+      "cameraIndex": 37,
+      "groundMaskFraction": 0.013216018676757812
+    },
+    {
+      "cameraIndex": 38,
+      "groundMaskFraction": 0.00479888916015625
+    },
+    {
+      "cameraIndex": 39,
+      "groundMaskFraction": 0.03138160705566406
+    },
+    {
+      "cameraIndex": 40,
+      "groundMaskFraction": 0.030872344970703125
+    },
+    {
+      "cameraIndex": 41,
+      "groundMaskFraction": 0.025173187255859375
+    },
+    {
+      "cameraIndex": 42,
+      "groundMaskFraction": 0.07835578918457031
+    },
+    {
+      "cameraIndex": 43,
+      "groundMaskFraction": 0.19998741149902344
+    },
+    {
+      "cameraIndex": 44,
+      "groundMaskFraction": 0.2093181610107422
+    },
+    {
+      "cameraIndex": 45,
+      "groundMaskFraction": 0.058322906494140625
+    },
+    {
+      "cameraIndex": 46,
+      "groundMaskFraction": 0.10915565490722656
+    },
+    {
+      "cameraIndex": 47,
+      "groundMaskFraction": 0.07875823974609375
+    },
+    {
+      "cameraIndex": 48,
+      "groundMaskFraction": 0.10920333862304688
+    },
+    {
+      "cameraIndex": 49,
+      "groundMaskFraction": 0.1237335205078125
+    },
+    {
+      "cameraIndex": 50,
+      "groundMaskFraction": 0.03840065002441406
+    },
+    {
+      "cameraIndex": 51,
+      "groundMaskFraction": 0.0
+    },
+    {
+      "cameraIndex": 52,
+      "groundMaskFraction": 0.010919570922851562
+    },
+    {
+      "cameraIndex": 53,
+      "groundMaskFraction": 0.07797050476074219
+    },
+    {
+      "cameraIndex": 54,
+      "groundMaskFraction": 0.0845794677734375
+    },
+    {
+      "cameraIndex": 55,
+      "groundMaskFraction": 0.03529548645019531
+    },
+    {
+      "cameraIndex": 56,
+      "groundMaskFraction": 0.03179359436035156
+    },
+    {
+      "cameraIndex": 57,
+      "groundMaskFraction": 0.1267108917236328
+    },
+    {
+      "cameraIndex": 58,
+      "groundMaskFraction": 0.11660957336425781
+    },
+    {
+      "cameraIndex": 59,
+      "groundMaskFraction": 0.03119659423828125
+    },
+    {
+      "cameraIndex": 60,
+      "groundMaskFraction": 0.05133056640625
+    },
+    {
+      "cameraIndex": 61,
+      "groundMaskFraction": 0.08186721801757812
+    },
+    {
+      "cameraIndex": 62,
+      "groundMaskFraction": 0.24637985229492188
+    },
+    {
+      "cameraIndex": 63,
+      "groundMaskFraction": 0.18238449096679688
+    },
+    {
+      "cameraIndex": 64,
+      "groundMaskFraction": 0.16394805908203125
+    },
+    {
+      "cameraIndex": 65,
+      "groundMaskFraction": 0.21777915954589844
+    },
+    {
+      "cameraIndex": 66,
+      "groundMaskFraction": 0.19832611083984375
+    },
+    {
+      "cameraIndex": 67,
+      "groundMaskFraction": 0.2702484130859375
+    },
+    {
+      "cameraIndex": 68,
+      "groundMaskFraction": 0.1609973907470703
+    },
+    {
+      "cameraIndex": 69,
+      "groundMaskFraction": 0.16610336303710938
+    },
+    {
+      "cameraIndex": 70,
+      "groundMaskFraction": 0.13344383239746094
+    },
+    {
+      "cameraIndex": 71,
+      "groundMaskFraction": 0.19469070434570312
+    },
+    {
+      "cameraIndex": 72,
+      "groundMaskFraction": 0.2005290985107422
+    },
+    {
+      "cameraIndex": 73,
+      "groundMaskFraction": 0.22325706481933594
+    },
+    {
+      "cameraIndex": 74,
+      "groundMaskFraction": 0.1937408447265625
+    },
+    {
+      "cameraIndex": 75,
+      "groundMaskFraction": 0.09279632568359375
+    },
+    {
+      "cameraIndex": 76,
+      "groundMaskFraction": 0.1490917205810547
+    },
+    {
+      "cameraIndex": 77,
+      "groundMaskFraction": 0.09684562683105469
+    },
+    {
+      "cameraIndex": 78,
+      "groundMaskFraction": 0.1315135955810547
+    },
+    {
+      "cameraIndex": 79,
+      "groundMaskFraction": 0.08434104919433594
+    },
+    {
+      "cameraIndex": 80,
+      "groundMaskFraction": 0.03584098815917969
+    },
+    {
+      "cameraIndex": 81,
+      "groundMaskFraction": 0.03391265869140625
+    },
+    {
+      "cameraIndex": 82,
+      "groundMaskFraction": 0.021142959594726562
+    },
+    {
+      "cameraIndex": 83,
+      "groundMaskFraction": 0.03107452392578125
+    },
+    {
+      "cameraIndex": 84,
+      "groundMaskFraction": 0.001773834228515625
+    },
+    {
+      "cameraIndex": 85,
+      "groundMaskFraction": 0.18161964416503906
+    },
+    {
+      "cameraIndex": 86,
+      "groundMaskFraction": 0.08991241455078125
+    },
+    {
+      "cameraIndex": 87,
+      "groundMaskFraction": 0.17522621154785156
+    },
+    {
+      "cameraIndex": 88,
+      "groundMaskFraction": 0.18540382385253906
+    },
+    {
+      "cameraIndex": 89,
+      "groundMaskFraction": 0.23388290405273438
+    },
+    {
+      "cameraIndex": 90,
+      "groundMaskFraction": 0.2177600860595703
+    },
+    {
+      "cameraIndex": 91,
+      "groundMaskFraction": 0.2406444549560547
+    },
+    {
+      "cameraIndex": 92,
+      "groundMaskFraction": 0.2411212921142578
+    },
+    {
+      "cameraIndex": 93,
+      "groundMaskFraction": 0.23343467712402344
+    },
+    {
+      "cameraIndex": 94,
+      "groundMaskFraction": 0.24267578125
+    },
+    {
+      "cameraIndex": 95,
+      "groundMaskFraction": 0.28046607971191406
+    },
+    {
+      "cameraIndex": 96,
+      "groundMaskFraction": 0.21364212036132812
+    },
+    {
+      "cameraIndex": 97,
+      "groundMaskFraction": 0.195709228515625
+    },
+    {
+      "cameraIndex": 98,
+      "groundMaskFraction": 0.1893329620361328
+    },
+    {
+      "cameraIndex": 99,
+      "groundMaskFraction": 0.12367820739746094
+    },
+    {
+      "cameraIndex": 100,
+      "groundMaskFraction": 0.13739585876464844
+    },
+    {
+      "cameraIndex": 101,
+      "groundMaskFraction": 0.13021469116210938
+    },
+    {
+      "cameraIndex": 102,
+      "groundMaskFraction": 0.07419013977050781
+    },
+    {
+      "cameraIndex": 103,
+      "groundMaskFraction": 0.00710296630859375
+    }
+  ],
+  "limits": "Source night radiance, not physical diffuse albedo; projected onto approximately fitted ring plane. Three agreeing TRAIN observations, semantic masks conservative and imperfect, unobserved texels transparent. Need independent whole-photo evaluation before selection."
+}

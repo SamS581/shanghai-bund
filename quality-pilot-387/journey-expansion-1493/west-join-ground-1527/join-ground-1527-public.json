@@ -1,0 +1,71 @@
+{
+  "baseXZ": [
+    82.1923794788844,
+    297.65694891634934
+  ],
+  "planeABC": [
+    0.008940352276810865,
+    -0.006879396324533084,
+    -2.1533038893484364
+  ],
+  "planeFormula": "Y=a*(X-baseX)+b*(Z-baseZ)+c",
+  "groundCandidateCount": 8129,
+  "candidateCountsByCamera": [
+    917,
+    1096,
+    807,
+    481,
+    297,
+    312,
+    264,
+    442,
+    277,
+    309,
+    179,
+    259,
+    215,
+    150,
+    125,
+    275,
+    306,
+    285,
+    112,
+    283,
+    239,
+    197,
+    198,
+    104
+  ],
+  "fitCameraCount": 18,
+  "reservedCameraCount": 6,
+  "fit": {
+    "count": 6444,
+    "medianM": 0.16073298501622035,
+    "within17cm": 3374,
+    "within17cmPct": 52.358783364369955,
+    "medianY": -2.1430708882199414
+  },
+  "reserve": {
+    "count": 1685,
+    "medianM": 0.1692207341606442,
+    "within17cm": 848,
+    "within17cmPct": 50.326409495548965,
+    "medianY": -2.1414959799411677
+  },
+  "newReserve": {
+    "count": 614,
+    "medianM": 0.14842065939921723,
+    "within17cm": 327,
+    "within17cmPct": 53.25732899022802,
+    "medianY": -2.265327613102691
+  },
+  "newTrain": {
+    "count": 2899,
+    "medianM": 0.12512742522780984,
+    "within17cm": 1789,
+    "within17cmPct": 61.71093480510521,
+    "medianY": -2.2579860140082983
+  },
+  "success": true,
+  "limits": "Ground semantic candidates filtered from coarse photometric depth; camera-disjoint geometry reserve among original training role. Plane approximates sloped surface, not a survey. No final photo appearance or playable extension."
+}

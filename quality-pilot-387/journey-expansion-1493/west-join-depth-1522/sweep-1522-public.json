@@ -1,0 +1,160 @@
+{
+  "resolution": [
+    768,
+    384
+  ],
+  "depthHypotheses": 88,
+  "trainCameras": 24,
+  "newTrainingCameras": 16,
+  "rawCandidates": 265391,
+  "crossSupported": 107725,
+  "newCrossSupported": 61164,
+  "near20m": 42355,
+  "views": [
+    {
+      "old": true,
+      "raw": 14631,
+      "crossSupported": 7662,
+      "near20m": 3411
+    },
+    {
+      "old": true,
+      "raw": 15519,
+      "crossSupported": 7517,
+      "near20m": 3303
+    },
+    {
+      "old": true,
+      "raw": 12753,
+      "crossSupported": 7071,
+      "near20m": 2771
+    },
+    {
+      "old": true,
+      "raw": 11945,
+      "crossSupported": 5090,
+      "near20m": 1099
+    },
+    {
+      "old": true,
+      "raw": 13305,
+      "crossSupported": 4535,
+      "near20m": 994
+    },
+    {
+      "old": true,
+      "raw": 12716,
+      "crossSupported": 5128,
+      "near20m": 1319
+    },
+    {
+      "old": true,
+      "raw": 12588,
+      "crossSupported": 5137,
+      "near20m": 1268
+    },
+    {
+      "old": true,
+      "raw": 12724,
+      "crossSupported": 4421,
+      "near20m": 772
+    },
+    {
+      "old": false,
+      "raw": 8418,
+      "crossSupported": 3091,
+      "near20m": 183
+    },
+    {
+      "old": false,
+      "raw": 8739,
+      "crossSupported": 2800,
+      "near20m": 155
+    },
+    {
+      "old": false,
+      "raw": 8706,
+      "crossSupported": 3161,
+      "near20m": 1082
+    },
+    {
+      "old": false,
+      "raw": 9597,
+      "crossSupported": 3855,
+      "near20m": 1268
+    },
+    {
+      "old": false,
+      "raw": 10238,
+      "crossSupported": 4056,
+      "near20m": 1480
+    },
+    {
+      "old": false,
+      "raw": 10219,
+      "crossSupported": 3559,
+      "near20m": 1339
+    },
+    {
+      "old": false,
+      "raw": 9047,
+      "crossSupported": 4148,
+      "near20m": 1321
+    },
+    {
+      "old": false,
+      "raw": 10623,
+      "crossSupported": 5083,
+      "near20m": 2073
+    },
+    {
+      "old": false,
+      "raw": 10963,
+      "crossSupported": 5013,
+      "near20m": 1872
+    },
+    {
+      "old": false,
+      "raw": 10436,
+      "crossSupported": 4556,
+      "near20m": 2005
+    },
+    {
+      "old": false,
+      "raw": 9357,
+      "crossSupported": 3970,
+      "near20m": 1578
+    },
+    {
+      "old": false,
+      "raw": 11395,
+      "crossSupported": 4599,
+      "near20m": 2945
+    },
+    {
+      "old": false,
+      "raw": 12292,
+      "crossSupported": 5108,
+      "near20m": 3686
+    },
+    {
+      "old": false,
+      "raw": 9957,
+      "crossSupported": 4077,
+      "near20m": 3319
+    },
+    {
+      "old": false,
+      "raw": 9450,
+      "crossSupported": 2517,
+      "near20m": 1943
+    },
+    {
+      "old": false,
+      "raw": 9773,
+      "crossSupported": 1571,
+      "near20m": 1169
+    }
+  ],
+  "limits": "Higher resolution local-research semantic static masks in both reference and neighbor images, plus RGB/gradient/gray cost, weak coarse support prior and two independent reverse depth agreements. Night semantic classes and moving/glass surfaces may still be imperfect; no holdout appearance or walkable geometry yet."
+}
