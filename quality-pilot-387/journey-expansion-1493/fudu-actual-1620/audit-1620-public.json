@@ -1,0 +1,671 @@
+{
+  "newCandidates": [
+    {
+      "name": "1620 four lower local substrates",
+      "triangles": 6264
+    },
+    {
+      "name": "1620 four reconstructed candidate stone surfaces",
+      "triangles": 128060
+    },
+    {
+      "name": "1620 mapped seawall candidate",
+      "triangles": 12840
+    },
+    {
+      "name": "1620 evidence-guided optional railing",
+      "triangles": 60324
+    },
+    {
+      "name": "1620 coarse satellite-supported optional grass patches",
+      "triangles": 8436
+    },
+    {
+      "name": "1620 named Paulaner source-informed exterior",
+      "triangles": 4836
+    },
+    {
+      "name": "1620 rounded mapped upper public bypass candidate",
+      "triangles": 7784
+    }
+  ],
+  "hiddenPavilionExactObjects": [
+    "solid east context 160074088"
+  ],
+  "broadPavilionOldTrianglesRemoved": 0,
+  "terrainClip": {
+    "originalFaces": 85668,
+    "bboxCandidates": 70,
+    "facesCut": 26,
+    "newClippedTriangles": 3218,
+    "outputFaces": 88860,
+    "originalIntersectionFaceAreaM2": 58085.55279751971,
+    "retainedFromCutFaceAreaM2": 54374.27230800685,
+    "removedTerrainAreaM2": 3711.2804895128575,
+    "unionPlatformAreaM2": 1590.636940503301,
+    "failureCount": 0,
+    "materialIDsPreserved": true,
+    "scope": "Only actual difference inside four candidate polygons on overlapping old land, road or green layers above candidate floor; values cumulative across layers, water excluded; terrain material and affine face elevations unchanged outside cut. No real-world survey, access or continuity assertion."
+  },
+  "actualFloorRayChecks": {
+    "lower": [
+      {
+        "xz": [
+          1042.267286171924,
+          691.4068198148691
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          1026.4127493913309,
+          676.0105974381685
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          1010.5582126107378,
+          660.6143750614677
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.3600001335144043
+      },
+      {
+        "xz": [
+          994.7036758301447,
+          645.2181526847669
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          1033.9426493771819,
+          682.4168031443993
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          1018.0881125965888,
+          667.0205807676986
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.3600001335144043
+      },
+      {
+        "xz": [
+          1002.2335758159957,
+          651.6243583909978
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          1041.472549363033,
+          688.8230088506303
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          1025.6180125824399,
+          673.4267864739295
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          1009.7634758018469,
+          658.030564097229
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          993.9089390212537,
+          642.6343417205281
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999656677246
+      },
+      {
+        "xz": [
+          973.0107374815369,
+          620.714458907521
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          957.0156265914094,
+          605.4643301338832
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          941.0205157012819,
+          590.2142013602455
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          968.2903648948615,
+          615.31585683163
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          952.2952540047339,
+          600.0657280579923
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          979.5651031983136,
+          625.1673835293767
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          963.5699923081859,
+          609.917254755739
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          947.3288027889795,
+          594.432508616353
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.3600001335144043
+      },
+      {
+        "xz": [
+          918.2468207590763,
+          568.5011909190839
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          902.2517098689486,
+          553.2510621454462
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.3600001335144043
+      },
+      {
+        "xz": [
+          886.2565989788211,
+          538.0009333718086
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          870.2614880886936,
+          522.7508045981707
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          916.2374972379401,
+          565.6873834651135
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          900.2423863478126,
+          550.4372546914759
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.3600001335144043
+      },
+      {
+        "xz": [
+          884.247275457685,
+          535.1871259178381
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          868.2521645675574,
+          519.9369971442004
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.3600001335144043
+      },
+      {
+        "xz": [
+          914.228173716804,
+          562.8735760111432
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          898.2330628266765,
+          547.6234472375055
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          882.2379519365489,
+          532.3733184638677
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          854.2671025970429,
+          508.71240631527047
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          838.1856879748589,
+          493.553313210822
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          855.460784503104,
+          508.94442296975734
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          839.3793698809201,
+          493.7853298653089
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          856.6544664091654,
+          509.1764396242441
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          840.5730517869814,
+          494.01734651979564
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      },
+      {
+        "xz": [
+          824.2493569342599,
+          478.6300403482248
+        ],
+        "hit": "actual far east bank walk strip",
+        "Y": -3.359999895095825
+      }
+    ],
+    "upper": [
+      {
+        "xz": [
+          792.3923891194653,
+          404.1817205700232
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          786.6181201468114,
+          398.50552689934403
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          780.8438511741576,
+          392.8293332286649
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          775.0695822015039,
+          387.15313955798575
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          769.2953132288499,
+          381.47694588730667
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          763.5210442561961,
+          375.80075221662753
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          757.7467752835423,
+          370.1245585459484
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          751.9725063108884,
+          364.44836487526925
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          746.1982392841462,
+          358.7721692881265
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          740.4364714446244,
+          353.08366366949497
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          734.8093793912014,
+          347.2625199589887
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          729.2144079914111,
+          341.40954634223925
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          723.5979146804732,
+          335.5771996811096
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          717.9797672061468,
+          329.7464385213708
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          712.3616195548967,
+          323.9156775312113
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          706.7434719036469,
+          318.0849165410519
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          701.1253242523969,
+          312.2541555508924
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          695.5071766011469,
+          306.42339456073313
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          689.8890256337195,
+          300.59263678192224
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          684.2663967343494,
+          294.76621538253085
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000410079956
+      },
+      {
+        "xz": [
+          678.6247234136688,
+          288.95824225957494
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000410079956
+      },
+      {
+        "xz": [
+          673.0104685086299,
+          283.12378376440984
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          667.4054605566229,
+          277.2803908105026
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          661.8090192265308,
+          271.42929001729954
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          656.4484678350077,
+          265.3659745451689
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          651.2273687921156,
+          259.17720295748734
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          646.0071159608563,
+          252.98767008879878
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          640.7868631306933,
+          246.79813721912393
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          635.5666091375506,
+          240.6086053303835
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          630.3461769859587,
+          234.41922371233065
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          625.1254539727566,
+          228.23008742630913
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          619.9047209127956,
+          222.0409596143926
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          614.6839877428204,
+          215.8518326537881
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.0699999332427979
+      },
+      {
+        "xz": [
+          609.4498549025914,
+          209.76659981969178
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          603.4935190626995,
+          209.2809562585051
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          596.8819962022997,
+          213.8752844496862
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.070000171661377
+      },
+      {
+        "xz": [
+          590.2613455990423,
+          218.53665084990055
+        ],
+        "hit": "1620 rounded mapped upper public bypass candidate",
+        "Y": -1.1500000953674316
+      }
+    ]
+  },
+  "limits": "Plan-constrained disconnected candidates; lower and upper grade hypotheses and 29.385m connector unresolved. Optional foliage broad cover and rail modeled approximations. Not an accepted continuous or real-world accessed route.",
+  "renders": [
+    {
+      "case": "lower-physical-day",
+      "cameraWorldM": [
+        898.3027077421323,
+        -2.1200000000000006,
+        548.5879178085191
+      ],
+      "actualRender": true,
+      "seconds": 63.688661336898804
+    },
+    {
+      "case": "upper-public-bypass-day",
+      "cameraWorldM": [
+        779.5606802913456,
+        0.5799999999999996,
+        391.56795685740286
+      ],
+      "actualRender": true,
+      "seconds": 76.11001873016357
+    }
+  ]
+}
