@@ -1,0 +1,2512 @@
+{
+  "checkpoint": 748,
+  "actualTowerViews": [
+    {
+      "case": "aerial-day",
+      "cameraWorldM": [
+        874.2232341982018,
+        95.3020433957275,
+        -231.56733073825637
+      ],
+      "actualRender": true,
+      "seconds": 106.08426976203918,
+      "newTower": false,
+      "renderNightIllustrativeTowerLighting": false,
+      "limits": "Physical metric candidate, not selected original route, not a photorealism claim. Podium height weakly constrained; ring context buildings/ground still simplified. Gallery base datum approximate."
+    },
+    {
+      "case": "ring-eye-day",
+      "cameraWorldM": [
+        887.223656366784,
+        6.120000000000001,
+        -50.304087190093924
+      ],
+      "actualRender": true,
+      "seconds": 42.32138013839722,
+      "newTower": true,
+      "renderNightIllustrativeTowerLighting": false,
+      "limits": "Physical metric candidate, not selected original route, not a photorealism claim. Podium height weakly constrained; ring context buildings/ground still simplified. Gallery base datum approximate."
+    },
+    {
+      "case": "ring-eye-night",
+      "cameraWorldM": [
+        887.223656366784,
+        6.120000000000001,
+        -50.304087190093924
+      ],
+      "actualRender": true,
+      "seconds": 73.36139345169067,
+      "newTower": true,
+      "renderNightIllustrativeTowerLighting": true,
+      "limits": "Physical metric candidate, not selected original route, not a photorealism claim. Podium height weakly constrained; ring context buildings/ground still simplified. Gallery base datum approximate."
+    },
+    {
+      "case": "glass-down-new-day",
+      "cameraWorldM": [
+        847.9416540351156,
+        257.21999999999997,
+        -250.84762117693327
+      ],
+      "actualRender": true,
+      "seconds": 123.86181259155273,
+      "newTower": true,
+      "renderNightIllustrativeTowerLighting": false,
+      "limits": "Physical metric candidate, not selected original route, not a photorealism claim. Podium height weakly constrained; ring context buildings/ground still simplified. Gallery base datum approximate."
+    }
+  ],
+  "renderReview": "Day full structural tower visibly eliminates warped photo shell. Night geometry stable but dark/flat illustrative lighting. Downward glass test FAILED because opaque structural annular deck blocked pane; corrected geometry aperture split 1546 prepared; not selected until actual rerender.",
+  "actualRoadEvidence": {
+    "sourceAerial": "https://commons.wikimedia.org/wiki/File:\u660e\u73e0\u73af.jpg",
+    "sourceDate": "2023-09-17",
+    "islandCenterXZ": [
+      948.3648099069127,
+      -56.304087190093924
+    ],
+    "islandRadiusM": 24.479538800781942,
+    "islandFitMedianPx": 9.686342450383371,
+    "islandReserveMedianPx": 13.302282434452245,
+    "initialAerialLineCandidates": 443,
+    "recentCandidateTested": 150,
+    "recentCorroboratedSegments": 53,
+    "recentCorroboratedLengthM": 451.0397476809412,
+    "roadGradeAssumedY": -3.43,
+    "paintSegments": [
+      {
+        "startXZ": [
+          981.0678469404552,
+          -53.762404950611796
+        ],
+        "endXZ": [
+          991.5078469404551,
+          -37.6824049506118
+        ],
+        "widthM": 0.14,
+        "lengthM": 19.171854370404514,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          981.5374741279285,
+          -56.08797613829129
+        ],
+        "endXZ": [
+          990.8974741279285,
+          -40.7279761382913
+        ],
+        "widthM": 0.14,
+        "lengthM": 17.987195445649665,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          913.2641384508995,
+          -39.398052901038035
+        ],
+        "endXZ": [
+          929.7041384508994,
+          -32.55805290103803
+        ],
+        "widthM": 0.14,
+        "lengthM": 17.80615623878433,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          981.8446829452995,
+          -52.93048123209563
+        ],
+        "endXZ": [
+          991.2046829452995,
+          -38.29048123209562
+        ],
+        "widthM": 0.14,
+        "lengthM": 17.376397785502046,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          912.5319666830683,
+          -37.8429615997817
+        ],
+        "endXZ": [
+          927.8919666830683,
+          -31.8429615997817
+        ],
+        "widthM": 0.14,
+        "lengthM": 16.49028805084982,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          980.9796216612223,
+          -51.077891963423035
+        ],
+        "endXZ": [
+          989.6196216612223,
+          -38.47789196342304
+        ],
+        "widthM": 0.14,
+        "lengthM": 15.277748525224508,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          914.0675264506671,
+          -40.96525205298924
+        ],
+        "endXZ": [
+          926.3075264506671,
+          -35.32525205298924
+        ],
+        "widthM": 0.14,
+        "lengthM": 13.476913593252732,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          911.3671069052294,
+          -35.168501605805304
+        ],
+        "endXZ": [
+          923.7271069052294,
+          -30.12850160580531
+        ],
+        "widthM": 0.14,
+        "lengthM": 13.348078513404102,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          980.3799116654245,
+          -49.307180649851595
+        ],
+        "endXZ": [
+          987.5799116654246,
+          -38.627180649851596
+        ],
+        "widthM": 0.14,
+        "lengthM": 12.88031055526227,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          981.6695878142219,
+          -47.39978419925047
+        ],
+        "endXZ": [
+          988.0295878142219,
+          -38.03978419925047
+        ],
+        "widthM": 0.14,
+        "lengthM": 11.316324491635973,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          910.6419735139083,
+          -33.97062259711315
+        ],
+        "endXZ": [
+          920.9619735139083,
+          -29.650622597113145
+        ],
+        "widthM": 0.14,
+        "lengthM": 11.187707539974447,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          978.5404171051806,
+          -47.20324603745394
+        ],
+        "endXZ": [
+          984.1804171051806,
+          -38.323246037453934
+        ],
+        "widthM": 0.14,
+        "lengthM": 10.51969581309269,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          976.3548609178645,
+          -26.721579938487054
+        ],
+        "endXZ": [
+          985.8348609178644,
+          -29.361579938487054
+        ],
+        "widthM": 0.14,
+        "lengthM": 9.840731680113944,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          985.0308577456856,
+          -52.677944873800975
+        ],
+        "endXZ": [
+          990.6708577456856,
+          -44.637944873800976
+        ],
+        "widthM": 0.14,
+        "lengthM": 9.820957183492851,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          980.713656366784,
+          -51.80408719009393
+        ],
+        "endXZ": [
+          985.993656366784,
+          -43.644087190093934
+        ],
+        "widthM": 0.14,
+        "lengthM": 9.719259231031945,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          913.9847698581483,
+          -40.93814259050606
+        ],
+        "endXZ": [
+          922.1447698581484,
+          -37.21814259050606
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.967942907936097,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          983.8310555124666,
+          -57.23766363705053
+        ],
+        "endXZ": [
+          988.9910555124666,
+          -49.91766363705053
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.955891915381722,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          904.183656366784,
+          -55.04408719009393
+        ],
+        "endXZ": [
+          904.183656366784,
+          -46.16408719009393
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.880000000000003,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          919.1257860199051,
+          -36.800561872028574
+        ],
+        "endXZ": [
+          927.2857860199051,
+          -33.560561872028565
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.77970386744334,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          948.6177659558251,
+          -19.815046094203524
+        ],
+        "endXZ": [
+          954.3777659558251,
+          -26.415046094203518
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.759999999999991,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          926.3209278722144,
+          -69.0714742028341
+        ],
+        "endXZ": [
+          930.4009278722143,
+          -76.7514742028341
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.696482047356822,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          930.913656366784,
+          -80.36408719009393
+        ],
+        "endXZ": [
+          937.633656366784,
+          -85.16408719009394
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.25823225636086,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          913.1408868938003,
+          -36.56955982137268
+        ],
+        "endXZ": [
+          916.3808868938003,
+          -44.12955982137268
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.225034954333026,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          983.9641396679477,
+          -56.82989322730399
+        ],
+        "endXZ": [
+          988.7641396679478,
+          -50.22989322730399
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.160882305241307,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          934.8056693653275,
+          -82.05779495962494
+        ],
+        "endXZ": [
+          941.8856693653275,
+          -85.65779495962494
+        ],
+        "widthM": 0.14,
+        "lengthM": 7.942694756819032,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          904.7097685572209,
+          -37.70431894422727
+        ],
+        "endXZ": [
+          908.1897685572209,
+          -44.30431894422727
+        ],
+        "widthM": 0.14,
+        "lengthM": 7.46125994722072,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          966.9630734560176,
+          -78.76215281471106
+        ],
+        "endXZ": [
+          970.8030734560176,
+          -72.64215281471105
+        ],
+        "widthM": 0.14,
+        "lengthM": 7.224956747275398,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          912.9654952461461,
+          -76.04501449577015
+        ],
+        "endXZ": [
+          913.9254952461462,
+          -68.96501449577015
+        ],
+        "widthM": 0.14,
+        "lengthM": 7.144788310370017,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          947.5817004754238,
+          -88.3685135736118
+        ],
+        "endXZ": [
+          954.5417004754238,
+          -87.64851357361181
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.997142273814396,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          953.8055506277194,
+          -23.02657661546267
+        ],
+        "endXZ": [
+          957.1655506277194,
+          -29.14657661546266
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.981690339738649,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          949.4726169447202,
+          -87.39506473030869
+        ],
+        "endXZ": [
+          956.3126169447202,
+          -86.0750647303087
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.966204131375915,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          987.8983455629442,
+          -54.04655499197995
+        ],
+        "endXZ": [
+          991.3783455629441,
+          -48.40655499197995
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.627216610312307,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          911.2594047580653,
+          -33.6884581682972
+        ],
+        "endXZ": [
+          917.2594047580653,
+          -31.2884581682972
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.462197768561407,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          970.753656366784,
+          -30.684087190093933
+        ],
+        "endXZ": [
+          976.873656366784,
+          -31.76408719009393
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.214563540587549,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          931.2644809570303,
+          -20.429899992411755
+        ],
+        "endXZ": [
+          936.7844809570303,
+          -22.94989999241175
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.068014502289837,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          965.353656366784,
+          -80.54408719009393
+        ],
+        "endXZ": [
+          968.953656366784,
+          -75.74408719009394
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.0000000000000115,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          948.433656366784,
+          -21.41408719009393
+        ],
+        "endXZ": [
+          952.033656366784,
+          -26.214087190093927
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.0000000000000115,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          908.4201017561401,
+          -31.76358931614521
+        ],
+        "endXZ": [
+          913.8201017561402,
+          -29.363589316145205
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.909314681077748,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          963.2369484347055,
+          -21.267227295774944
+        ],
+        "endXZ": [
+          968.9969484347055,
+          -22.107227295774948
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.820927761104746,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          913.2711580577915,
+          -39.375275227637076
+        ],
+        "endXZ": [
+          918.4311580577914,
+          -37.095275227637075
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.641276451300688,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          948.9415243324281,
+          -18.1762192244499
+        ],
+        "endXZ": [
+          952.781524332428,
+          -22.0162192244499
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.430580079512629,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          966.5502481559811,
+          -24.71404846542567
+        ],
+        "endXZ": [
+          971.830248155981,
+          -24.834048465425674
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.281363460319666,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          965.1978096382527,
+          -28.116391211030706
+        ],
+        "endXZ": [
+          966.0378096382527,
+          -22.95639121103071
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.227925018590073,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          971.1775331320232,
+          -73.28677982297464
+        ],
+        "endXZ": [
+          972.7375331320231,
+          -68.36677982297465
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.161395160225547,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          912.1670204217882,
+          -39.77880947982879
+        ],
+        "endXZ": [
+          914.3270204217882,
+          -44.33880947982878
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.045711049990904,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          979.9802213140624,
+          -42.97556648734504
+        ],
+        "endXZ": [
+          982.2602213140624,
+          -38.535566487345044
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.991192242340487,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          974.3250555184216,
+          -38.9879212303959
+        ],
+        "endXZ": [
+          977.3250555184216,
+          -42.5879212303959
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.686149805543994,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          934.2858793860745,
+          -20.669083603287078
+        ],
+        "endXZ": [
+          938.6058793860744,
+          -21.629083603287086
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.425381339500525,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          906.7895154834937,
+          -29.21097724685515
+        ],
+        "endXZ": [
+          910.7495154834936,
+          -27.410977246855154
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.349896550493975,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          983.0599152824288,
+          -28.647756949289764
+        ],
+        "endXZ": [
+          987.3799152824289,
+          -29.127756949289754
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.346584866306008,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          934.2759866857011,
+          -20.59243559550848
+        ],
+        "endXZ": [
+          938.4759866857011,
+          -21.432435595508483
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.283176391417873,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          948.9361184870298,
+          -17.941625069848058
+        ],
+        "endXZ": [
+          951.9361184870298,
+          -20.941625069848058
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.242640687119285,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          935.9193846381054,
+          -19.763597693846762
+        ],
+        "endXZ": [
+          940.1193846381054,
+          -19.883597693846767
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.201713936002829,
+        "agreeingTrainViews": 6
+      }
+    ],
+    "limits": "Approximate ground/camera height. Aerial source candidate markings corroborated by local 2026 intensity contrast in at least three train photos, not guaranteed current paint exactness; no dynamic vehicles or source texture baked. Whole holdout photos untouched. Physical road/land geometry candidate."
+  },
+  "mappedIslandCorrection": {
+    "mappedGrassWay": "https://www.openstreetmap.org/way/165367190",
+    "centerXZ": [
+      951.0091386066225,
+      -63.31787808531044
+    ],
+    "radiusM": 24.957930808926132,
+    "mapNodeMedianRadialDeviationM": 0.002921374194198023,
+    "sourceReserveMedianPx": 5.71768173726377,
+    "priorWeakPhotoFitReserveMedianPx": 13.302282434452245,
+    "retainedCorroboratedStripeSegments": 47,
+    "retainedPaintLengthM": 400.827430748317,
+    "trimmedOriginalSegmentCount": 53,
+    "paintSegments": [
+      {
+        "startXZ": [
+          981.0678469404552,
+          -53.762404950611796
+        ],
+        "endXZ": [
+          991.5078469404551,
+          -37.6824049506118
+        ],
+        "widthM": 0.14,
+        "lengthM": 19.171854370404514,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          981.5374741279285,
+          -56.08797613829129
+        ],
+        "endXZ": [
+          990.8974741279285,
+          -40.7279761382913
+        ],
+        "widthM": 0.14,
+        "lengthM": 17.987195445649665,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          913.2641384508995,
+          -39.398052901038035
+        ],
+        "endXZ": [
+          929.7041384508994,
+          -32.55805290103803
+        ],
+        "widthM": 0.14,
+        "lengthM": 17.80615623878433,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          981.8446829452995,
+          -52.93048123209563
+        ],
+        "endXZ": [
+          991.2046829452995,
+          -38.29048123209562
+        ],
+        "widthM": 0.14,
+        "lengthM": 17.376397785502046,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          912.5319666830683,
+          -37.8429615997817
+        ],
+        "endXZ": [
+          927.8919666830683,
+          -31.8429615997817
+        ],
+        "widthM": 0.14,
+        "lengthM": 16.49028805084982,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          980.9796216612223,
+          -51.077891963423035
+        ],
+        "endXZ": [
+          989.6196216612223,
+          -38.47789196342304
+        ],
+        "widthM": 0.14,
+        "lengthM": 15.277748525224508,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          914.0675264506671,
+          -40.96525205298924
+        ],
+        "endXZ": [
+          926.3075264506671,
+          -35.32525205298924
+        ],
+        "widthM": 0.14,
+        "lengthM": 13.476913593252732,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          911.3671069052294,
+          -35.168501605805304
+        ],
+        "endXZ": [
+          923.7271069052294,
+          -30.12850160580531
+        ],
+        "widthM": 0.14,
+        "lengthM": 13.348078513404102,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          980.3799116654245,
+          -49.307180649851595
+        ],
+        "endXZ": [
+          987.5799116654246,
+          -38.627180649851596
+        ],
+        "widthM": 0.14,
+        "lengthM": 12.88031055526227,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          981.6695878142219,
+          -47.39978419925047
+        ],
+        "endXZ": [
+          988.0295878142219,
+          -38.03978419925047
+        ],
+        "widthM": 0.14,
+        "lengthM": 11.316324491635973,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          910.6419735139083,
+          -33.97062259711315
+        ],
+        "endXZ": [
+          920.9619735139083,
+          -29.650622597113145
+        ],
+        "widthM": 0.14,
+        "lengthM": 11.187707539974447,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          978.5404171051806,
+          -47.20324603745394
+        ],
+        "endXZ": [
+          984.1804171051806,
+          -38.323246037453934
+        ],
+        "widthM": 0.14,
+        "lengthM": 10.51969581309269,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          976.3548609178645,
+          -26.721579938487054
+        ],
+        "endXZ": [
+          985.8348609178644,
+          -29.361579938487054
+        ],
+        "widthM": 0.14,
+        "lengthM": 9.840731680113944,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          985.0308577456856,
+          -52.677944873800975
+        ],
+        "endXZ": [
+          990.6708577456856,
+          -44.637944873800976
+        ],
+        "widthM": 0.14,
+        "lengthM": 9.820957183492851,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          980.713656366784,
+          -51.80408719009393
+        ],
+        "endXZ": [
+          985.993656366784,
+          -43.644087190093934
+        ],
+        "widthM": 0.14,
+        "lengthM": 9.719259231031945,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          913.9847698581483,
+          -40.93814259050606
+        ],
+        "endXZ": [
+          922.1447698581484,
+          -37.21814259050606
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.967942907936097,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          983.8310555124666,
+          -57.23766363705053
+        ],
+        "endXZ": [
+          988.9910555124666,
+          -49.91766363705053
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.955891915381722,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          904.183656366784,
+          -55.04408719009393
+        ],
+        "endXZ": [
+          904.183656366784,
+          -46.16408719009393
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.880000000000003,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          919.1257860199051,
+          -36.800561872028574
+        ],
+        "endXZ": [
+          927.2857860199051,
+          -33.560561872028565
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.77970386744334,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          948.6177659558251,
+          -19.815046094203524
+        ],
+        "endXZ": [
+          954.3777659558251,
+          -26.415046094203518
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.759999999999991,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          930.913656366784,
+          -80.36408719009393
+        ],
+        "endXZ": [
+          935.6425452556729,
+          -83.7418649678717
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.81134862484653,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          936.6381008112284,
+          -84.45297607898283
+        ],
+        "endXZ": [
+          937.633656366784,
+          -85.16408719009394
+        ],
+        "widthM": 0.14,
+        "lengthM": 1.2234418157572062,
+        "agreeingTrainViews": 6
+      },
+      {
+        "startXZ": [
+          913.1408868938003,
+          -36.56955982137268
+        ],
+        "endXZ": [
+          916.3808868938003,
+          -44.12955982137268
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.225034954333026,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          983.9641396679477,
+          -56.82989322730399
+        ],
+        "endXZ": [
+          988.7641396679478,
+          -50.22989322730399
+        ],
+        "widthM": 0.14,
+        "lengthM": 8.160882305241307,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          904.7097685572209,
+          -37.70431894422727
+        ],
+        "endXZ": [
+          908.1897685572209,
+          -44.30431894422727
+        ],
+        "widthM": 0.14,
+        "lengthM": 7.46125994722072,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          912.9654952461461,
+          -76.04501449577015
+        ],
+        "endXZ": [
+          913.9254952461462,
+          -68.96501449577015
+        ],
+        "widthM": 0.14,
+        "lengthM": 7.144788310370017,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          953.8055506277194,
+          -23.02657661546267
+        ],
+        "endXZ": [
+          957.1655506277194,
+          -29.14657661546266
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.981690339738649,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          987.8983455629442,
+          -54.04655499197995
+        ],
+        "endXZ": [
+          991.3783455629441,
+          -48.40655499197995
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.627216610312307,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          911.2594047580653,
+          -33.6884581682972
+        ],
+        "endXZ": [
+          917.2594047580653,
+          -31.2884581682972
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.462197768561407,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          970.753656366784,
+          -30.684087190093933
+        ],
+        "endXZ": [
+          976.873656366784,
+          -31.76408719009393
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.214563540587549,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          931.2644809570303,
+          -20.429899992411755
+        ],
+        "endXZ": [
+          936.7844809570303,
+          -22.94989999241175
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.068014502289837,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          948.433656366784,
+          -21.41408719009393
+        ],
+        "endXZ": [
+          952.033656366784,
+          -26.214087190093927
+        ],
+        "widthM": 0.14,
+        "lengthM": 6.0000000000000115,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          908.4201017561401,
+          -31.76358931614521
+        ],
+        "endXZ": [
+          913.8201017561402,
+          -29.363589316145205
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.909314681077748,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          963.2369484347055,
+          -21.267227295774944
+        ],
+        "endXZ": [
+          968.9969484347055,
+          -22.107227295774948
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.820927761104746,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          913.2711580577915,
+          -39.375275227637076
+        ],
+        "endXZ": [
+          918.4311580577914,
+          -37.095275227637075
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.641276451300688,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          948.9415243324281,
+          -18.1762192244499
+        ],
+        "endXZ": [
+          952.781524332428,
+          -22.0162192244499
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.430580079512629,
+        "agreeingTrainViews": 7
+      },
+      {
+        "startXZ": [
+          966.5502481559811,
+          -24.71404846542567
+        ],
+        "endXZ": [
+          971.830248155981,
+          -24.834048465425674
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.281363460319666,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          965.1978096382527,
+          -28.116391211030706
+        ],
+        "endXZ": [
+          966.0378096382527,
+          -22.95639121103071
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.227925018590073,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          912.1670204217882,
+          -39.77880947982879
+        ],
+        "endXZ": [
+          914.3270204217882,
+          -44.33880947982878
+        ],
+        "widthM": 0.14,
+        "lengthM": 5.045711049990904,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          979.9802213140624,
+          -42.97556648734504
+        ],
+        "endXZ": [
+          982.2602213140624,
+          -38.535566487345044
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.991192242340487,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          974.3250555184216,
+          -38.9879212303959
+        ],
+        "endXZ": [
+          977.3250555184216,
+          -42.5879212303959
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.686149805543994,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          934.2858793860745,
+          -20.669083603287078
+        ],
+        "endXZ": [
+          938.6058793860744,
+          -21.629083603287086
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.425381339500525,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          906.7895154834937,
+          -29.21097724685515
+        ],
+        "endXZ": [
+          910.7495154834936,
+          -27.410977246855154
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.349896550493975,
+        "agreeingTrainViews": 3
+      },
+      {
+        "startXZ": [
+          983.0599152824288,
+          -28.647756949289764
+        ],
+        "endXZ": [
+          987.3799152824289,
+          -29.127756949289754
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.346584866306008,
+        "agreeingTrainViews": 4
+      },
+      {
+        "startXZ": [
+          934.2759866857011,
+          -20.59243559550848
+        ],
+        "endXZ": [
+          938.4759866857011,
+          -21.432435595508483
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.283176391417873,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          948.9361184870298,
+          -17.941625069848058
+        ],
+        "endXZ": [
+          951.9361184870298,
+          -20.941625069848058
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.242640687119285,
+        "agreeingTrainViews": 5
+      },
+      {
+        "startXZ": [
+          935.9193846381054,
+          -19.763597693846762
+        ],
+        "endXZ": [
+          940.1193846381054,
+          -19.883597693846767
+        ],
+        "widthM": 0.14,
+        "lengthM": 4.201713936002829,
+        "agreeingTrainViews": 6
+      }
+    ],
+    "limits": "Exact mapped grass outline in shared geographic frame; edge contour from archival aerial only approximate independent check. 2026 contrast-correlated paint segment candidates clipped against mapped island, not a survey or traffic navigation system."
+  },
+  "joinStaticFusion": {
+    "inputStaticClassDepthPoints": 56076,
+    "multiCameraVoxels": 4365,
+    "voxelMeters": 0.5,
+    "vegetationVoxels": 4080,
+    "newZoneVoxels": 4101,
+    "pathLengthM": 89.22045853838682,
+    "newCameraPathLengthM": 59.529141202883764,
+    "riverEdgeCandidates": [
+      {
+        "stationM": 3.0,
+        "offsetM": 3.5935556150512644,
+        "fitPoints": 319,
+        "fitCameras": 2,
+        "reserveSupportPoints": 91,
+        "reserveMedianResidualM": 0.10601807405761399,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 8.0,
+        "offsetM": 5.3914296027913835,
+        "fitPoints": 138,
+        "fitCameras": 3,
+        "reserveSupportPoints": 214,
+        "reserveMedianResidualM": 0.07353622559899042,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 13.0,
+        "offsetM": 6.770396694207513,
+        "fitPoints": 104,
+        "fitCameras": 2,
+        "reserveSupportPoints": 47,
+        "reserveMedianResidualM": 0.12825503532698157,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 18.0,
+        "offsetM": 6.808757135915683,
+        "fitPoints": 233,
+        "fitCameras": 2,
+        "reserveSupportPoints": 120,
+        "reserveMedianResidualM": 0.17483240852914195,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      }
+    ],
+    "westPlanterCandidates": [
+      {
+        "stationM": 3.0,
+        "offsetM": -12.622972203074696,
+        "fitPoints": 50,
+        "fitCameras": 3,
+        "reserveSupportPoints": 21,
+        "reserveMedianResidualM": 0.1869739084054043,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 8.0,
+        "offsetM": -13.34753877004761,
+        "fitPoints": 217,
+        "fitCameras": 3,
+        "reserveSupportPoints": 100,
+        "reserveMedianResidualM": 0.17504194594430444,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 13.0,
+        "offsetM": -11.52683063038313,
+        "fitPoints": 95,
+        "fitCameras": 4,
+        "reserveSupportPoints": 42,
+        "reserveMedianResidualM": 0.11716564999314993,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 18.0,
+        "offsetM": -10.878594735933259,
+        "fitPoints": 87,
+        "fitCameras": 5,
+        "reserveSupportPoints": 27,
+        "reserveMedianResidualM": 0.11125040349899429,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 23.0,
+        "offsetM": -11.333578688739967,
+        "fitPoints": 99,
+        "fitCameras": 6,
+        "reserveSupportPoints": 90,
+        "reserveMedianResidualM": 0.2192097784968059,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 28.0,
+        "offsetM": -11.303622210293723,
+        "fitPoints": 152,
+        "fitCameras": 3,
+        "reserveSupportPoints": 115,
+        "reserveMedianResidualM": 0.27938572298056563,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 33.0,
+        "offsetM": -10.971728146852602,
+        "fitPoints": 8,
+        "fitCameras": 2,
+        "reserveSupportPoints": 3,
+        "reserveMedianResidualM": 0.06882469546275871,
+        "qualifiedLocal": false,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 38.0,
+        "offsetM": -11.24410162765316,
+        "fitPoints": 33,
+        "fitCameras": 3,
+        "reserveSupportPoints": 16,
+        "reserveMedianResidualM": 0.16462997008105873,
+        "qualifiedLocal": true,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 78.0,
+        "offsetM": -10.204885242333523,
+        "fitPoints": 88,
+        "fitCameras": 3,
+        "reserveSupportPoints": 0,
+        "reserveMedianResidualM": null,
+        "qualifiedLocal": false,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      },
+      {
+        "stationM": 83.0,
+        "offsetM": -10.229187138638537,
+        "fitPoints": 115,
+        "fitCameras": 3,
+        "reserveSupportPoints": 3,
+        "reserveMedianResidualM": 0.32790298309349986,
+        "qualifiedLocal": false,
+        "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+      }
+    ],
+    "qualifiedRiverSections": 4,
+    "qualifiedPlanterSections": 7,
+    "limits": "Coarse multi-camera semantic evidence, not explicit surface or actual railing. Labels imperfect. Local reserved camera support measured only on compatible observed edges; continuous geometry gaps must be modeled as candidate, not guaranteed position."
+  },
+  "railVisibleEdgeFitRejectedExact": {
+    "heightPriorAbovePlaneM": 1.05,
+    "trainingViews": 6,
+    "reservedGeometryViews": 2,
+    "fit": {
+      "count": 18,
+      "medianM": 0.26872886623056047,
+      "p90M": 1.1807594375255395
+    },
+    "reserve": {
+      "count": 6,
+      "medianM": 1.1101038364081774,
+      "p90M": 1.4258653937088992
+    },
+    "stationKnotsM": [
+      27.0,
+      37.0,
+      47.0,
+      57.0,
+      67.0,
+      77.0,
+      87.0
+    ],
+    "lateralKnotsM": [
+      6.8252270232541745,
+      7.028986442253847,
+      7.986820572811891,
+      7.694841967801331,
+      7.692335549782385,
+      8.09350087943624,
+      8.608962299838216
+    ],
+    "observedTrainingOffsetRangeM": [
+      6.630467870922066,
+      9.38599163602596
+    ],
+    "limits": "Manual rail top visible edge picks from TRAIN role imagery; height assumed from existing railing. Reserve is two entire geometry views, not appearance holdout photos. Approximate physical rail line, not measured fence section or safe navigation."
+  },
+  "sourceNightPalette": {
+    "trainingPhotoCount": 6,
+    "magentaPhaseCount": 5,
+    "bluePhaseCount": 1,
+    "rows": [
+      {
+        "trainIndex": 0,
+        "phase": "magenta",
+        "shaft": {
+          "median": [
+            0.5882353186607361,
+            0.4686274528503418,
+            0.6313725709915161
+          ],
+          "q25": [
+            0.4892156720161438,
+            0.3323529362678528,
+            0.5098039507865906
+          ],
+          "q75": [
+            0.6352941393852234,
+            0.5372549295425415,
+            0.658823549747467
+          ]
+        },
+        "silverBowl": {
+          "median": [
+            0.7647058963775635,
+            0.386274516582489,
+            0.7901960611343384
+          ],
+          "q25": [
+            0.6823529601097107,
+            0.3176470696926117,
+            0.6480392217636108
+          ],
+          "q75": [
+            0.9176470637321472,
+            0.47843137383461,
+            0.9764705896377563
+          ]
+        },
+        "glazedBand": {
+          "median": [
+            0.45490196347236633,
+            0.48235294222831726,
+            0.5372549295425415
+          ],
+          "q25": [
+            0.21666666865348816,
+            0.27450981736183167,
+            0.3333333432674408
+          ],
+          "q75": [
+            0.6421568989753723,
+            0.6392157077789307,
+            0.7137255072593689
+          ]
+        },
+        "sky": {
+          "median": [
+            0.0470588244497776,
+            0.06862745434045792,
+            0.13725490868091583
+          ],
+          "q25": [
+            0.03529411926865578,
+            0.054901961237192154,
+            0.12156862765550613
+          ],
+          "q75": [
+            0.05882352963089943,
+            0.0784313753247261,
+            0.15294118225574493
+          ]
+        },
+        "brightNode": {
+          "median": [
+            0.9215686321258545,
+            0.8901960849761963,
+            0.9254902005195618
+          ],
+          "q25": [
+            0.8588235378265381,
+            0.8588235378265381,
+            0.8901960849761963
+          ],
+          "q75": [
+            0.95686274766922,
+            0.9411764740943909,
+            0.9725490212440491
+          ]
+        },
+        "antennaTip": {
+          "median": [
+            0.7647058963775635,
+            0.8039215803146362,
+            0.8941176533699036
+          ],
+          "q25": [
+            0.6235294342041016,
+            0.6705882549285889,
+            0.7333333492279053
+          ],
+          "q75": [
+            0.8901960849761963,
+            0.9176470637321472,
+            0.9607843160629272
+          ]
+        }
+      },
+      {
+        "trainIndex": 1,
+        "phase": "magenta",
+        "shaft": {
+          "median": [
+            0.8549019694328308,
+            0.4490196108818054,
+            0.6392157077789307
+          ],
+          "q25": [
+            0.7637255191802979,
+            0.3333333432674408,
+            0.5921568870544434
+          ],
+          "q75": [
+            0.8784313797950745,
+            0.5137255191802979,
+            0.6598039269447327
+          ]
+        },
+        "silverBowl": {
+          "median": [
+            0.8274509906768799,
+            0.40392157435417175,
+            0.9274510145187378
+          ],
+          "q25": [
+            0.7882353067398071,
+            0.32156863808631897,
+            0.6352941393852234
+          ],
+          "q75": [
+            0.8735294342041016,
+            0.5372549295425415,
+            0.9725490212440491
+          ]
+        },
+        "glazedBand": {
+          "median": [
+            0.7137255072593689,
+            0.5411764979362488,
+            0.6431372761726379
+          ],
+          "q25": [
+            0.479411780834198,
+            0.36176472902297974,
+            0.49803921580314636
+          ],
+          "q75": [
+            0.800000011920929,
+            0.6352941393852234,
+            0.7676470875740051
+          ]
+        },
+        "sky": {
+          "median": [
+            0.0941176488995552,
+            0.09019608050584793,
+            0.14901961386203766
+          ],
+          "q25": [
+            0.09019608050584793,
+            0.08627451211214066,
+            0.14509804546833038
+          ],
+          "q75": [
+            0.09803921729326248,
+            0.0941176488995552,
+            0.14901961386203766
+          ]
+        },
+        "brightNode": {
+          "median": [
+            0.95686274766922,
+            0.8666666746139526,
+            0.9411764740943909
+          ],
+          "q25": [
+            0.9098039269447327,
+            0.8235294222831726,
+            0.9137254953384399
+          ],
+          "q75": [
+            0.9686274528503418,
+            0.9019607901573181,
+            0.9686274528503418
+          ]
+        },
+        "antennaTip": {
+          "median": [
+            0.9215686321258545,
+            0.9333333373069763,
+            0.9607843160629272
+          ],
+          "q25": [
+            0.8313725590705872,
+            0.843137264251709,
+            0.8627451062202454
+          ],
+          "q75": [
+            0.9686274528503418,
+            0.9843137264251709,
+            0.9960784316062927
+          ]
+        }
+      },
+      {
+        "trainIndex": 3,
+        "phase": "blue",
+        "shaft": {
+          "median": [
+            0.658823549747467,
+            0.39803922176361084,
+            0.8705882430076599
+          ],
+          "q25": [
+            0.5529412031173706,
+            0.2774509787559509,
+            0.8196078538894653
+          ],
+          "q75": [
+            0.7215686440467834,
+            0.47058823704719543,
+            0.9107843041419983
+          ]
+        },
+        "silverBowl": {
+          "median": [
+            0.3960784375667572,
+            0.5333333611488342,
+            0.9470587968826294
+          ],
+          "q25": [
+            0.3294117748737335,
+            0.3803921639919281,
+            0.8549019694328308
+          ],
+          "q75": [
+            0.6137255430221558,
+            0.772549033164978,
+            0.9803921580314636
+          ]
+        },
+        "glazedBand": {
+          "median": [
+            0.27450981736183167,
+            0.21176470816135406,
+            0.5529412031173706
+          ],
+          "q25": [
+            0.13725490868091583,
+            0.10196078568696976,
+            0.42450982332229614
+          ],
+          "q75": [
+            0.4117647111415863,
+            0.37254902720451355,
+            0.7176470756530762
+          ]
+        },
+        "sky": {
+          "median": [
+            0.0470588244497776,
+            0.0313725508749485,
+            0.16470588743686676
+          ],
+          "q25": [
+            0.04313725605607033,
+            0.027450980618596077,
+            0.16078431904315948
+          ],
+          "q75": [
+            0.05098039284348488,
+            0.03921568766236305,
+            0.16862745583057404
+          ]
+        },
+        "brightNode": {
+          "median": [
+            0.686274528503418,
+            0.6980392336845398,
+            0.929411768913269
+          ],
+          "q25": [
+            0.6470588445663452,
+            0.6000000238418579,
+            0.8666666746139526
+          ],
+          "q75": [
+            0.7529411911964417,
+            0.8705882430076599,
+            0.9764705896377563
+          ]
+        },
+        "antennaTip": {
+          "median": [
+            0.8784313797950745,
+            0.886274516582489,
+            0.95686274766922
+          ],
+          "q25": [
+            0.4901960790157318,
+            0.4941176474094391,
+            0.615686297416687
+          ],
+          "q75": [
+            0.9058823585510254,
+            0.9176470637321472,
+            0.9843137264251709
+          ]
+        }
+      },
+      {
+        "trainIndex": 4,
+        "phase": "magenta",
+        "shaft": {
+          "median": [
+            0.8078431487083435,
+            0.4803921580314636,
+            0.7137255072593689
+          ],
+          "q25": [
+            0.7558823823928833,
+            0.4156862795352936,
+            0.6843137741088867
+          ],
+          "q75": [
+            0.8627451062202454,
+            0.5137255191802979,
+            0.7372549176216125
+          ]
+        },
+        "silverBowl": {
+          "median": [
+            0.8117647171020508,
+            0.32156863808631897,
+            0.7882353067398071
+          ],
+          "q25": [
+            0.7333333492279053,
+            0.24313725531101227,
+            0.6705882549285889
+          ],
+          "q75": [
+            0.9019607901573181,
+            0.41960784792900085,
+            0.9480392336845398
+          ]
+        },
+        "glazedBand": {
+          "median": [
+            0.31960785388946533,
+            0.3137255012989044,
+            0.4588235318660736
+          ],
+          "q25": [
+            0.16960784792900085,
+            0.1764705926179886,
+            0.30980393290519714
+          ],
+          "q75": [
+            0.5843137502670288,
+            0.5568627715110779,
+            0.6784313917160034
+          ]
+        },
+        "sky": {
+          "median": [
+            0.054901961237192154,
+            0.0470588244497776,
+            0.1352941244840622
+          ],
+          "q25": [
+            0.05098039284348488,
+            0.04313725605607033,
+            0.125490203499794
+          ],
+          "q75": [
+            0.054901961237192154,
+            0.0470588244497776,
+            0.1411764770746231
+          ]
+        },
+        "brightNode": {
+          "median": [
+            0.8392156958580017,
+            0.8392156958580017,
+            0.9098039269447327
+          ],
+          "q25": [
+            0.7803921699523926,
+            0.7843137383460999,
+            0.8627451062202454
+          ],
+          "q75": [
+            0.8784313797950745,
+            0.9019607901573181,
+            0.9647058844566345
+          ]
+        },
+        "antennaTip": {
+          "median": [
+            0.572549045085907,
+            0.5647059082984924,
+            0.6470588445663452
+          ],
+          "q25": [
+            0.14901961386203766,
+            0.1411764770746231,
+            0.2235294133424759
+          ],
+          "q75": [
+            0.7450980544090271,
+            0.7411764860153198,
+            0.8117647171020508
+          ]
+        }
+      },
+      {
+        "trainIndex": 5,
+        "phase": "magenta",
+        "shaft": {
+          "median": [
+            0.8509804010391235,
+            0.5254902243614197,
+            0.6784313917160034
+          ],
+          "q25": [
+            0.8147059082984924,
+            0.41862744092941284,
+            0.6343137621879578
+          ],
+          "q75": [
+            0.929411768913269,
+            0.6000000238418579,
+            0.7460784316062927
+          ]
+        },
+        "silverBowl": {
+          "median": [
+            0.8823529481887817,
+            0.34117648005485535,
+            0.7823529243469238
+          ],
+          "q25": [
+            0.7921568751335144,
+            0.2235294133424759,
+            0.6274510025978088
+          ],
+          "q75": [
+            0.929411768913269,
+            0.43529412150382996,
+            0.9725490212440491
+          ]
+        },
+        "glazedBand": {
+          "median": [
+            0.4490196108818054,
+            0.3549019694328308,
+            0.4941176474094391
+          ],
+          "q25": [
+            0.3019607961177826,
+            0.2549019753932953,
+            0.3686274588108063
+          ],
+          "q75": [
+            0.6078431606292725,
+            0.4745098054409027,
+            0.6107843518257141
+          ]
+        },
+        "sky": {
+          "median": [
+            0.11372549086809158,
+            0.09019608050584793,
+            0.14901961386203766
+          ],
+          "q25": [
+            0.10196078568696976,
+            0.08627451211214066,
+            0.14509804546833038
+          ],
+          "q75": [
+            0.11764705926179886,
+            0.09019608050584793,
+            0.15294118225574493
+          ]
+        },
+        "brightNode": {
+          "median": [
+            0.8784313797950745,
+            0.8313725590705872,
+            0.929411768913269
+          ],
+          "q25": [
+            0.7960784435272217,
+            0.7647058963775635,
+            0.8470588326454163
+          ],
+          "q75": [
+            0.9607843160629272,
+            0.9098039269447327,
+            0.9803921580314636
+          ]
+        },
+        "antennaTip": {
+          "median": [
+            0.5843137502670288,
+            0.5843137502670288,
+            0.6313725709915161
+          ],
+          "q25": [
+            0.26274511218070984,
+            0.2549019753932953,
+            0.2980392277240753
+          ],
+          "q75": [
+            0.8470588326454163,
+            0.8470588326454163,
+            0.8941176533699036
+          ]
+        }
+      },
+      {
+        "trainIndex": 7,
+        "phase": "magenta",
+        "shaft": {
+          "median": [
+            0.772549033164978,
+            0.5,
+            0.7176470756530762
+          ],
+          "q25": [
+            0.729411780834198,
+            0.40784314274787903,
+            0.686274528503418
+          ],
+          "q75": [
+            0.9333333373069763,
+            0.6196078658103943,
+            0.8313725590705872
+          ]
+        },
+        "silverBowl": {
+          "median": [
+            0.8509804010391235,
+            0.4470588266849518,
+            0.9117647409439087
+          ],
+          "q25": [
+            0.7882353067398071,
+            0.3343137502670288,
+            0.7019608020782471
+          ],
+          "q75": [
+            0.9137254953384399,
+            0.5333333611488342,
+            0.9803921580314636
+          ]
+        },
+        "glazedBand": {
+          "median": [
+            0.43529412150382996,
+            0.45098039507865906,
+            0.5529412031173706
+          ],
+          "q25": [
+            0.26274511218070984,
+            0.3029412031173706,
+            0.3921568691730499
+          ],
+          "q75": [
+            0.6029412150382996,
+            0.6274510025978088,
+            0.6500000357627869
+          ]
+        },
+        "sky": {
+          "median": [
+            0.05882353335618973,
+            0.06862745434045792,
+            0.14705882966518402
+          ],
+          "q25": [
+            0.054901961237192154,
+            0.06666667014360428,
+            0.1411764770746231
+          ],
+          "q75": [
+            0.062745101749897,
+            0.07058823853731155,
+            0.16078431904315948
+          ]
+        },
+        "brightNode": {
+          "median": [
+            0.8392156958580017,
+            0.8941176533699036,
+            0.8901960849761963
+          ],
+          "q25": [
+            0.800000011920929,
+            0.8392156958580017,
+            0.8313725590705872
+          ],
+          "q75": [
+            0.9215686321258545,
+            0.95686274766922,
+            0.9529411792755127
+          ]
+        },
+        "antennaTip": {
+          "median": [
+            0.6901960968971252,
+            0.7098039388656616,
+            0.7607843279838562
+          ],
+          "q25": [
+            0.3137255012989044,
+            0.32549020648002625,
+            0.3921568691730499
+          ],
+          "q75": [
+            0.8666666746139526,
+            0.8901960849761963,
+            0.9215686321258545
+          ]
+        }
+      }
+    ],
+    "magentaPaletteSRGB": {
+      "shaft": {
+        "median": [
+          0.8078431487083435,
+          0.4803921580314636,
+          0.6784313917160034
+        ],
+        "q25": [
+          0.7558823823928833,
+          0.40784314274787903,
+          0.6343137621879578
+        ],
+        "q75": [
+          0.8784313797950745,
+          0.5372549295425415,
+          0.7372549176216125
+        ]
+      },
+      "silverBowl": {
+        "median": [
+          0.8274509906768799,
+          0.386274516582489,
+          0.7901960611343384
+        ],
+        "q25": [
+          0.7882353067398071,
+          0.3176470696926117,
+          0.6480392217636108
+        ],
+        "q75": [
+          0.9137254953384399,
+          0.47843137383461,
+          0.9725490212440491
+        ]
+      },
+      "glazedBand": {
+        "median": [
+          0.4490196108818054,
+          0.45098039507865906,
+          0.5372549295425415
+        ],
+        "q25": [
+          0.26274511218070984,
+          0.27450981736183167,
+          0.3686274588108063
+        ],
+        "q75": [
+          0.6078431606292725,
+          0.6274510025978088,
+          0.6784313917160034
+        ]
+      },
+      "sky": {
+        "median": [
+          0.05882353335618973,
+          0.06862745434045792,
+          0.14705882966518402
+        ],
+        "q25": [
+          0.054901961237192154,
+          0.06666667014360428,
+          0.1411764770746231
+        ],
+        "q75": [
+          0.062745101749897,
+          0.0784313753247261,
+          0.15294118225574493
+        ]
+      },
+      "brightNode": {
+        "median": [
+          0.8784313797950745,
+          0.8666666746139526,
+          0.9254902005195618
+        ],
+        "q25": [
+          0.800000011920929,
+          0.8235294222831726,
+          0.8627451062202454
+        ],
+        "q75": [
+          0.95686274766922,
+          0.9098039269447327,
+          0.9686274528503418
+        ]
+      },
+      "antennaTip": {
+        "median": [
+          0.6901960968971252,
+          0.7098039388656616,
+          0.7607843279838562
+        ],
+        "q25": [
+          0.3137255012989044,
+          0.32549020648002625,
+          0.3921568691730499
+        ],
+        "q75": [
+          0.8666666746139526,
+          0.8901960849761963,
+          0.9215686321258545
+        ]
+      }
+    },
+    "bluePaletteSRGB": {
+      "shaft": {
+        "median": [
+          0.658823549747467,
+          0.39803922176361084,
+          0.8705882430076599
+        ],
+        "q25": [
+          0.5529412031173706,
+          0.2774509787559509,
+          0.8196078538894653
+        ],
+        "q75": [
+          0.7215686440467834,
+          0.47058823704719543,
+          0.9107843041419983
+        ]
+      },
+      "silverBowl": {
+        "median": [
+          0.3960784375667572,
+          0.5333333611488342,
+          0.9470587968826294
+        ],
+        "q25": [
+          0.3294117748737335,
+          0.3803921639919281,
+          0.8549019694328308
+        ],
+        "q75": [
+          0.6137255430221558,
+          0.772549033164978,
+          0.9803921580314636
+        ]
+      },
+      "glazedBand": {
+        "median": [
+          0.27450981736183167,
+          0.21176470816135406,
+          0.5529412031173706
+        ],
+        "q25": [
+          0.13725490868091583,
+          0.10196078568696976,
+          0.42450982332229614
+        ],
+        "q75": [
+          0.4117647111415863,
+          0.37254902720451355,
+          0.7176470756530762
+        ]
+      },
+      "sky": {
+        "median": [
+          0.0470588244497776,
+          0.0313725508749485,
+          0.16470588743686676
+        ],
+        "q25": [
+          0.04313725605607033,
+          0.027450980618596077,
+          0.16078431904315948
+        ],
+        "q75": [
+          0.05098039284348488,
+          0.03921568766236305,
+          0.16862745583057404
+        ]
+      },
+      "brightNode": {
+        "median": [
+          0.686274528503418,
+          0.6980392336845398,
+          0.929411768913269
+        ],
+        "q25": [
+          0.6470588445663452,
+          0.6000000238418579,
+          0.8666666746139526
+        ],
+        "q75": [
+          0.7529411911964417,
+          0.8705882430076599,
+          0.9764705896377563
+        ]
+      },
+      "antennaTip": {
+        "median": [
+          0.8784313797950745,
+          0.886274516582489,
+          0.95686274766922
+        ],
+        "q25": [
+          0.4901960790157318,
+          0.4941176474094391,
+          0.615686297416687
+        ],
+        "q75": [
+          0.9058823585510254,
+          0.9176470637321472,
+          0.9843137264251709
+        ]
+      }
+    },
+    "limits": "Approximate manually located region source sRGB radiance, not albedo or absolute luminance. Color palette only from training photos. Source lighting changes and exposure differ; compensate with actual physical render checks."
+  },
+  "correctedApertureCandidate": {
+    "axisXZ": [
+      870.7398954988998,
+      -250.84762117693327
+    ],
+    "baseYAssumed": -3.43,
+    "towerHeightM": 468,
+    "verticalShaftDiameterM": 9,
+    "inclinSupportDiameterM": 7,
+    "lowerSphereDiameterM": 50,
+    "lowerSphereCenterHeightM": 93,
+    "upperSphereDiameterM": 45,
+    "upperSphereCenterHeightM": 272.5,
+    "topSphereDiameterM": 14,
+    "topSphereCenterHeightM": 342,
+    "galleryFloorY": 255.57,
+    "inclinedSupportFit": [
+      {
+        "sourceParts": 10,
+        "footXZ": [
+          892.0540006849028,
+          -303.4381721131508
+        ],
+        "topXZ": [
+          871.7129800605235,
+          -253.46353614297476
+        ],
+        "angleDeg": 59.87901341868554,
+        "mappedFitRMSM": 0.16829557243376284
+      },
+      {
+        "sourceParts": 10,
+        "footXZ": [
+          908.8335497095541,
+          -208.45580278373612
+        ],
+        "topXZ": [
+          872.6991531127983,
+          -248.5331147434287
+        ],
+        "angleDeg": 59.87617662652021,
+        "mappedFitRMSM": 0.1706852463285339
+      },
+      {
+        "sourceParts": 10,
+        "footXZ": [
+          814.3396502490119,
+          -242.61491655521345
+        ],
+        "topXZ": [
+          867.7281240161673,
+          -250.46699372693834
+        ],
+        "angleDeg": 59.87575513354377,
+        "mappedFitRMSM": 0.1710725861691166
+      }
+    ],
+    "sourceMapShiftXZ": [
+      2.103119201530262,
+      -6.6095556953665096
+    ],
+    "vertices": 201336,
+    "faces": 249376,
+    "materialsCount": 18,
+    "publishedEngineeringSources": [
+      "https://www.cnssce.org/50/201308/1220.html",
+      "https://tzb.jcu.edu.cn/info/1008/1013.htm",
+      "https://photo.china.com.cn/news/2013-11/01/content_30471168_3.htm",
+      "https://smgpictures.opg.cn/cn/newsCenter/newsInfo/1579741574330097664.html"
+    ],
+    "limits": "Independent metric structural approximation, not survey/engineering design. Glazing band tessellation, small service spheres, rails, lighting and podium detail inferred. Nominal deck base datum provisional; preserve older scene until actual near/far checks. No artistic source photo embedded."
+  }
+}

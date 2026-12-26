@@ -1,0 +1,156 @@
+{
+  "inputStaticClassDepthPoints": 56076,
+  "multiCameraVoxels": 4365,
+  "voxelMeters": 0.5,
+  "vegetationVoxels": 4080,
+  "newZoneVoxels": 4101,
+  "pathLengthM": 89.22045853838682,
+  "newCameraPathLengthM": 59.529141202883764,
+  "riverEdgeCandidates": [
+    {
+      "stationM": 3.0,
+      "offsetM": 3.5935556150512644,
+      "fitPoints": 319,
+      "fitCameras": 2,
+      "reserveSupportPoints": 91,
+      "reserveMedianResidualM": 0.10601807405761399,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 8.0,
+      "offsetM": 5.3914296027913835,
+      "fitPoints": 138,
+      "fitCameras": 3,
+      "reserveSupportPoints": 214,
+      "reserveMedianResidualM": 0.07353622559899042,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 13.0,
+      "offsetM": 6.770396694207513,
+      "fitPoints": 104,
+      "fitCameras": 2,
+      "reserveSupportPoints": 47,
+      "reserveMedianResidualM": 0.12825503532698157,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 18.0,
+      "offsetM": 6.808757135915683,
+      "fitPoints": 233,
+      "fitCameras": 2,
+      "reserveSupportPoints": 120,
+      "reserveMedianResidualM": 0.17483240852914195,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    }
+  ],
+  "westPlanterCandidates": [
+    {
+      "stationM": 3.0,
+      "offsetM": -12.622972203074696,
+      "fitPoints": 50,
+      "fitCameras": 3,
+      "reserveSupportPoints": 21,
+      "reserveMedianResidualM": 0.1869739084054043,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 8.0,
+      "offsetM": -13.34753877004761,
+      "fitPoints": 217,
+      "fitCameras": 3,
+      "reserveSupportPoints": 100,
+      "reserveMedianResidualM": 0.17504194594430444,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 13.0,
+      "offsetM": -11.52683063038313,
+      "fitPoints": 95,
+      "fitCameras": 4,
+      "reserveSupportPoints": 42,
+      "reserveMedianResidualM": 0.11716564999314993,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 18.0,
+      "offsetM": -10.878594735933259,
+      "fitPoints": 87,
+      "fitCameras": 5,
+      "reserveSupportPoints": 27,
+      "reserveMedianResidualM": 0.11125040349899429,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 23.0,
+      "offsetM": -11.333578688739967,
+      "fitPoints": 99,
+      "fitCameras": 6,
+      "reserveSupportPoints": 90,
+      "reserveMedianResidualM": 0.2192097784968059,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 28.0,
+      "offsetM": -11.303622210293723,
+      "fitPoints": 152,
+      "fitCameras": 3,
+      "reserveSupportPoints": 115,
+      "reserveMedianResidualM": 0.27938572298056563,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 33.0,
+      "offsetM": -10.971728146852602,
+      "fitPoints": 8,
+      "fitCameras": 2,
+      "reserveSupportPoints": 3,
+      "reserveMedianResidualM": 0.06882469546275871,
+      "qualifiedLocal": false,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 38.0,
+      "offsetM": -11.24410162765316,
+      "fitPoints": 33,
+      "fitCameras": 3,
+      "reserveSupportPoints": 16,
+      "reserveMedianResidualM": 0.16462997008105873,
+      "qualifiedLocal": true,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 78.0,
+      "offsetM": -10.204885242333523,
+      "fitPoints": 88,
+      "fitCameras": 3,
+      "reserveSupportPoints": 0,
+      "reserveMedianResidualM": null,
+      "qualifiedLocal": false,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    },
+    {
+      "stationM": 83.0,
+      "offsetM": -10.229187138638537,
+      "fitPoints": 115,
+      "fitCameras": 3,
+      "reserveSupportPoints": 3,
+      "reserveMedianResidualM": 0.32790298309349986,
+      "qualifiedLocal": false,
+      "limits": "low semantic wall/fence/pole geometric edge candidates; exact railing cross-section not established"
+    }
+  ],
+  "qualifiedRiverSections": 4,
+  "qualifiedPlanterSections": 7,
+  "limits": "Coarse multi-camera semantic evidence, not explicit surface or actual railing. Labels imperfect. Local reserved camera support measured only on compatible observed edges; continuous geometry gaps must be modeled as candidate, not guaranteed position."
+}

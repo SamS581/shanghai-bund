@@ -1,0 +1,38 @@
+{
+  "heightPriorAbovePlaneM": 1.05,
+  "trainingViews": 6,
+  "reservedGeometryViews": 2,
+  "fit": {
+    "count": 18,
+    "medianM": 0.26872886623056047,
+    "p90M": 1.1807594375255395
+  },
+  "reserve": {
+    "count": 6,
+    "medianM": 1.1101038364081774,
+    "p90M": 1.4258653937088992
+  },
+  "stationKnotsM": [
+    27.0,
+    37.0,
+    47.0,
+    57.0,
+    67.0,
+    77.0,
+    87.0
+  ],
+  "lateralKnotsM": [
+    6.8252270232541745,
+    7.028986442253847,
+    7.986820572811891,
+    7.694841967801331,
+    7.692335549782385,
+    8.09350087943624,
+    8.608962299838216
+  ],
+  "observedTrainingOffsetRangeM": [
+    6.630467870922066,
+    9.38599163602596
+  ],
+  "limits": "Manual rail top visible edge picks from TRAIN role imagery; height assumed from existing railing. Reserve is two entire geometry views, not appearance holdout photos. Approximate physical rail line, not measured fence section or safe navigation."
+}
