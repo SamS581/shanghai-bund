@@ -1,0 +1,206 @@
+{
+  "centersXYZ": [
+    [
+      883.4889083593732,
+      269.1,
+      -251.6992518569958
+    ],
+    [
+      883.4889083593732,
+      89.6,
+      -251.6992518569958
+    ]
+  ],
+  "radiiM": [
+    22.5,
+    25.0
+  ],
+  "sourceDimensions": "Shanghai Civil Engineering Society https://www.cnssce.org/50/201308/1220.html; published 50m and 45m ball diameters, architectural center heights approximate using published 90/263m observation levels.",
+  "rows": [
+    {
+      "index": 7,
+      "id": "760535738156097",
+      "role": "train-candidate",
+      "radialAdjustmentM": 1.710416949274386,
+      "heightAdjustmentM": -0.5367708143277893,
+      "centerErrorDeg": [
+        0.0007775042422205702,
+        0.0007775033046952952
+      ],
+      "independentWidthCheck": [
+        {
+          "observedRadiusM": 21.514550049277393,
+          "publishedRadiusM": 22.5,
+          "differenceM": -0.9854499507226073
+        },
+        {
+          "observedRadiusM": 24.85570745921789,
+          "publishedRadiusM": 25.0,
+          "differenceM": -0.14429254078211073
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "id": "506575973702662",
+      "role": "train-candidate",
+      "radialAdjustmentM": 4.137693325262908,
+      "heightAdjustmentM": -1.6813922924690783,
+      "centerErrorDeg": [
+        0.0021785702165886068,
+        0.0021785702165886068
+      ],
+      "independentWidthCheck": [
+        {
+          "observedRadiusM": 22.51006951630009,
+          "publishedRadiusM": 22.5,
+          "differenceM": 0.010069516300088566
+        },
+        {
+          "observedRadiusM": 26.01844503788009,
+          "publishedRadiusM": 25.0,
+          "differenceM": 1.0184450378800918
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "id": "841800183083109",
+      "role": "train-candidate",
+      "radialAdjustmentM": -3.088847949752967,
+      "heightAdjustmentM": 2.65680162979095,
+      "centerErrorDeg": [
+        0.0026426276303297197,
+        0.002642627768247263
+      ],
+      "independentWidthCheck": [
+        {
+          "observedRadiusM": 23.670328343460945,
+          "publishedRadiusM": 22.5,
+          "differenceM": 1.1703283434609446
+        },
+        {
+          "observedRadiusM": 26.52467070110478,
+          "publishedRadiusM": 25.0,
+          "differenceM": 1.5246707011047818
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "id": "802238847062611",
+      "role": "train-candidate",
+      "radialAdjustmentM": 13.234377938306071,
+      "heightAdjustmentM": -2.9999999999999996,
+      "centerErrorDeg": [
+        0.01001462833679348,
+        0.01001462833679348
+      ],
+      "independentWidthCheck": [
+        {
+          "observedRadiusM": 22.321968499991996,
+          "publishedRadiusM": 22.5,
+          "differenceM": -0.17803150000800372
+        },
+        {
+          "observedRadiusM": 28.297991015393297,
+          "publishedRadiusM": 25.0,
+          "differenceM": 3.297991015393297
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "id": "474281073776474",
+      "role": "train-candidate",
+      "radialAdjustmentM": 0.14765721099524717,
+      "heightAdjustmentM": -1.8376766958763386,
+      "centerErrorDeg": [
+        0.0017748689211364594,
+        0.0017748689211364594
+      ],
+      "independentWidthCheck": [
+        {
+          "observedRadiusM": 24.001808845955885,
+          "publishedRadiusM": 22.5,
+          "differenceM": 1.5018088459558854
+        },
+        {
+          "observedRadiusM": 28.227913325345302,
+          "publishedRadiusM": 25.0,
+          "differenceM": 3.227913325345302
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "id": "1133163667173136",
+      "role": "train-candidate",
+      "radialAdjustmentM": -21.999999999917872,
+      "heightAdjustmentM": -2.999999999999997,
+      "centerErrorDeg": [
+        0.18171074519967817,
+        0.18171074519767244
+      ],
+      "independentWidthCheck": [
+        {
+          "observedRadiusM": 21.521889880047866,
+          "publishedRadiusM": 22.5,
+          "differenceM": -0.9781101199521345
+        },
+        {
+          "observedRadiusM": 24.289294513676598,
+          "publishedRadiusM": 25.0,
+          "differenceM": -0.7107054863234019
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "id": "255741639632742",
+      "role": "holdout",
+      "radialAdjustmentM": -21.999999999999996,
+      "heightAdjustmentM": 2.9999999999999996,
+      "centerErrorDeg": [
+        0.394051027240378,
+        0.394051027240378
+      ],
+      "independentWidthCheck": [
+        {
+          "observedRadiusM": 22.051605079765636,
+          "publishedRadiusM": 22.5,
+          "differenceM": -0.4483949202343638
+        },
+        {
+          "observedRadiusM": 24.238080394552707,
+          "publishedRadiusM": 25.0,
+          "differenceM": -0.761919605447293
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "id": "3910725815701714",
+      "role": "holdout",
+      "radialAdjustmentM": 17.418776290898336,
+      "heightAdjustmentM": -2.9999999999999996,
+      "centerErrorDeg": [
+        0.012416058336360749,
+        0.012416058424423655
+      ],
+      "independentWidthCheck": [
+        {
+          "observedRadiusM": 24.78090506070699,
+          "publishedRadiusM": 22.5,
+          "differenceM": 2.2809050607069885
+        },
+        {
+          "observedRadiusM": 29.759094485359558,
+          "publishedRadiusM": 25.0,
+          "differenceM": 4.759094485359558
+        }
+      ]
+    }
+  ],
+  "limits": "Manual photogrammetric orientation from approximate fixed geometry and source center controls. Camera center bounded \u00b122m radial, \u00b13m height. Independent angular widths demonstrate accuracy limits. Historic 2017 structural appearance only; current lighting not transferred as exact evidence."
+}

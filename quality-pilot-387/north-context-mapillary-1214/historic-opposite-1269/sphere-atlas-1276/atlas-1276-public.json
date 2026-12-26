@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "sphere": "upper",
+      "radiusM": 21.6,
+      "corroboratedTexels": 121092,
+      "observedFraction": 0.23096466064453125,
+      "observedLatitudeRows": 229,
+      "sourceSupport": [
+        {
+          "id": "760535738156097",
+          "eligibleTexels": 117403,
+          "independentRadiusErrorM": 0.26016569782155585
+        },
+        {
+          "id": "506575973702662",
+          "eligibleTexels": 117867,
+          "independentRadiusErrorM": 0.7204781049129068
+        },
+        {
+          "id": "802238847062611",
+          "eligibleTexels": 118908,
+          "independentRadiusErrorM": 0.319129442419392
+        },
+        {
+          "id": "474281073776474",
+          "eligibleTexels": 119681,
+          "independentRadiusErrorM": 2.4644128472115803
+        },
+        {
+          "id": "1133163667173136",
+          "eligibleTexels": 119757,
+          "independentRadiusErrorM": 0.9022174362865698
+        }
+      ],
+      "limits": "Observed UV appearance and inferred normalized diffuse candidate; historic dusk illumination not direct current albedo; unknown longitude uses explicit band-color prior."
+    },
+    {
+      "sphere": "lower",
+      "radiusM": 24.0,
+      "corroboratedTexels": 111904,
+      "observedFraction": 0.21343994140625,
+      "observedLatitudeRows": 304,
+      "sourceSupport": [
+        {
+          "id": "760535738156097",
+          "eligibleTexels": 110958,
+          "independentRadiusErrorM": 0.14680138752065375
+        },
+        {
+          "id": "506575973702662",
+          "eligibleTexels": 109629,
+          "independentRadiusErrorM": 1.2579340738902545
+        },
+        {
+          "id": "802238847062611",
+          "eligibleTexels": 106425,
+          "independentRadiusErrorM": 2.6827629670307864
+        },
+        {
+          "id": "474281073776474",
+          "eligibleTexels": 105267,
+          "independentRadiusErrorM": 4.245195754187698
+        },
+        {
+          "id": "1133163667173136",
+          "eligibleTexels": 104347,
+          "independentRadiusErrorM": 3.290478768163915
+        }
+      ],
+      "limits": "Observed UV appearance and inferred normalized diffuse candidate; historic dusk illumination not direct current albedo; unknown longitude uses explicit band-color prior."
+    }
+  ],
+  "sourceCount": 5,
+  "limits": "Fixed candidate sphere texture, not a surveyed shape or present-day exact appearance. Entire 2017 reserve colors excluded."
+}

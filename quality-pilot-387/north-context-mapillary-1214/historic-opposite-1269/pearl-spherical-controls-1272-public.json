@@ -1,0 +1,44 @@
+{
+  "trainingViews": 6,
+  "summaryMedianP25P75": {
+    "upper": {
+      "centerY": [
+        309.3170828647494,
+        307.6664868423296,
+        311.649857170459
+      ],
+      "meanApparentRadiusM": [
+        24.450554644296837,
+        24.261359950654363,
+        26.13254084686199
+      ],
+      "axisResidualM": [
+        0.9501703239763211,
+        0.30006158521214765,
+        1.2303011468006366
+      ]
+    },
+    "lower": {
+      "centerY": [
+        105.41070897539839,
+        104.01736103264133,
+        106.55942332745447
+      ],
+      "meanApparentRadiusM": [
+        27.85295935662481,
+        26.693452393650546,
+        28.20720645090542
+      ],
+      "axisResidualM": [
+        1.0658141036401503e-14,
+        1.7763568394002505e-15,
+        1.4210854715202004e-14
+      ]
+    }
+  },
+  "officialControl": "https://english.pudong.gov.cn/2017-07/19/c_84797.htm (published 468m overall and lower corridor 90m)",
+  "limits": "Known axis+tip control and meridian orientation. Source camera locations imperfect, manual quarter-native center approximations, roll and camera alignment not surveyed. Estimates are angular apparent radii, especially susceptible to panoramic stitching/occlusions. Historic 2017 structure only, not modern illumination or ground context. Entire two reserve photographs excluded.",
+  "selected": false,
+  "rejectReason": "Native close crop proves highest observed point is a blurred small cap, not confidently the 468m antenna tip. Earlier candidate incorrectly treated it as tip. Inferred sphere heights biased upward and not selected. Use source geometry with published observation levels instead.",
+  "officialObservationHeightsSource": "https://www.meet-in-shanghai.net/en/pudong-new-area/the-oriental-pearl-tv-tower-341119/"
+}

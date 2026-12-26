@@ -1,0 +1,31 @@
+{
+  "rows": [
+    {
+      "sphere": "upper",
+      "textureSize": [
+        2048,
+        1024
+      ],
+      "modeledTriangularPanelRhythm": 44,
+      "sourceChromaDetailPixels": 22626,
+      "modeledPortholeCount": 0,
+      "portholeLatitudeRad": null,
+      "modeledPortholeRadiusM": null,
+      "limits": "Known fixed sphere radii, inferred material parameters and phase; 28 approx lower aperture count measured via source angular pitch."
+    },
+    {
+      "sphere": "lower",
+      "textureSize": [
+        2048,
+        1024
+      ],
+      "modeledTriangularPanelRhythm": 44,
+      "sourceChromaDetailPixels": 109122,
+      "modeledPortholeCount": 28,
+      "portholeLatitudeRad": -0.5692536157208856,
+      "modeledPortholeRadiusM": 0.53,
+      "limits": "Known fixed sphere radii, inferred material parameters and phase; 28 approx lower aperture count measured via source angular pitch."
+    }
+  ],
+  "limits": "Physically shaded style reconstruction from close historic source geometry, not photometric material scanning or new actual render. Current day/night material validation pending."
+}
