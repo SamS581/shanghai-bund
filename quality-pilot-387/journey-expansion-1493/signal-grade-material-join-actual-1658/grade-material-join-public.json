@@ -1,0 +1,113 @@
+{
+  "oldMeasuredGradeTriangles": 5,
+  "newPartitionTriangles": 37,
+  "originalAreaM2": 45.50550842285156,
+  "partitionAreaM2": 45.505511611215425,
+  "materialAreasM2": [
+    17.87620324059855,
+    12.987497553445943,
+    14.641810817170938
+  ],
+  "actualPriorGradeSupportRays": [
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 0.0
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": -9.536743217353205e-08
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 9.536743128535363e-08
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": -2.622604364788117e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 0.0
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 2.861022947442393e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": -2.861022947442393e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 3.8146972691777137e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 9.536743128535363e-08
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": -9.536743128535363e-08
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 0.0
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 2.7656555268151806e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 3.8146972691777137e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 9.536743128535363e-08
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 4.76837158203125e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 2.956390385833174e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 1.9073486345888568e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 1.9073486257070726e-07
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 9.536743128535363e-08
+    },
+    {
+      "hit": "1658 unchanged measured local grade, joined material classes",
+      "deltaM": 1.478195184034803e-07
+    }
+  ],
+  "trainingColorEmission": [
+    1.17,
+    0.73,
+    1.15
+  ],
+  "limits": "Same physical measured grade planes, texture class partition and color appearance are source-informed/inferred; class gain based on source65 training comparison. Reserve87 uses raw prior pose and is only qualitative without independent calibrated ground mask. No geometry or public route expansion.",
+  "views": [
+    {
+      "id": "source65-context",
+      "seconds": 55.63473320007324
+    },
+    {
+      "id": "source62-context",
+      "seconds": 28.78712511062622
+    },
+    {
+      "id": "reserve87",
+      "seconds": 43.66490721702576
+    }
+  ]
+}
