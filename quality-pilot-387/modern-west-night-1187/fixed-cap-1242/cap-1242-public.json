@@ -1,0 +1,30 @@
+{
+  "sourceSamples": [
+    {
+      "source": "opposite-2025",
+      "capOnlyTexels": 46682,
+      "attribution": "Maple Doctor CC BY-SA 4.0, The Bund at Night.png"
+    },
+    {
+      "source": "close-2025",
+      "capOnlyTexels": 28549,
+      "attribution": "The Bund by night 20250503-2.jpg CC0"
+    }
+  ],
+  "bothViewTexels": 4330,
+  "uniqueSupportedTexels": 70901,
+  "totalTexels": 262144,
+  "relativeSourceExposureGain": [
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.4500000476837158,
+      1.4500000476837158,
+      0.6499999761581421
+    ]
+  ],
+  "limits": "Source-aligned measured cap only; back or obscured UVs are unsupported. Source masks conservative and two 2025 lighting states differ; nighttime radiance not measured absolute photometry. No reserve colors used, render actual candidate needed."
+}

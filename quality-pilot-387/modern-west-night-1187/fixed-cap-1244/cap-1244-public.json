@@ -1,0 +1,28 @@
+{
+  "sourceSamples": [
+    {
+      "source": "opposite-2025",
+      "capOnlyTexels": 46682,
+      "attribution": "Maple Doctor CC BY-SA 4.0, The Bund at Night.png"
+    },
+    {
+      "source": "close-2025",
+      "capOnlyTexels": 28549,
+      "attribution": "The Bund by night 20250503-2.jpg CC0"
+    }
+  ],
+  "bothViewTexels": 4330,
+  "uniqueSupportedTexels": 70901,
+  "totalTexels": 262144,
+  "relativeSourceBrightnessGain": [
+    1.5007829069529675,
+    1.1703720017152084
+  ],
+  "trainingTargetSRGB": [
+    0.929411768913269,
+    0.7098039388656616,
+    0.42352941632270813
+  ],
+  "inferredCompletionTexels": 191243,
+  "limits": "Source-aligned measured cap only; back or obscured UVs are unsupported. Source masks conservative; separate 2026 training dome color calibrates two 2025 states. Completed lightmap fallback explicitly inferred from observed vertical profile, not an exact backside survey or photometry. No reserve colors used, render actual candidate needed."
+}

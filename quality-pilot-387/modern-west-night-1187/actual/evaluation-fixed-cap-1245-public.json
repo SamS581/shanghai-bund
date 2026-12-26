@@ -1,0 +1,142 @@
+{
+  "rows": [
+    {
+      "case": "west-00",
+      "comparisonBaseline": "balanced or projected if fresh",
+      "regions": {
+        "Customs-shaft": {
+          "baseMAE": 0.21627125144004822,
+          "balancedMAE": 0.20051494240760803,
+          "fixedCapMAE": 0.20280368626117706,
+          "improvementVsBalancedPct": -1.1414330653305882,
+          "physicalNearClippedFraction": 0.0
+        },
+        "HSBC-main": {
+          "baseMAE": 0.340554803609848,
+          "balancedMAE": 0.23098696768283844,
+          "fixedCapMAE": 0.23113596439361572,
+          "improvementVsBalancedPct": -0.06450437973706258,
+          "physicalNearClippedFraction": 0.319515897781901
+        },
+        "Customs-front": {
+          "baseMAE": 0.21599355340003967,
+          "balancedMAE": 0.15002155303955078,
+          "fixedCapMAE": 0.14976635575294495,
+          "improvementVsBalancedPct": 0.1701070822394124,
+          "physicalNearClippedFraction": 0.0012851818532322323
+        },
+        "HSBC-dome": {
+          "baseMAE": 0.29702869057655334,
+          "balancedMAE": 0.3649481534957886,
+          "fixedCapMAE": 0.2240181416273117,
+          "improvementVsBalancedPct": 38.61644743740378,
+          "physicalNearClippedFraction": 0.0019206145966709346
+        },
+        "Customs-clock": {
+          "baseMAE": 0.21160335838794708,
+          "balancedMAE": 0.21364575624465942,
+          "fixedCapMAE": 0.2141004204750061,
+          "improvementVsBalancedPct": -0.21281219825681763,
+          "physicalNearClippedFraction": 0.011220196353436185
+        }
+      }
+    },
+    {
+      "case": "west-01",
+      "comparisonBaseline": "balanced or projected if fresh",
+      "regions": {
+        "HSBC-main": {
+          "baseMAE": 0.37201419472694397,
+          "balancedMAE": 0.24906350672245026,
+          "fixedCapMAE": 0.2499648779630661,
+          "improvementVsBalancedPct": -0.3619041795714706,
+          "physicalNearClippedFraction": 0.09772543378584914
+        },
+        "Customs-front": {
+          "baseMAE": 0.2627301812171936,
+          "balancedMAE": 0.1831710785627365,
+          "fixedCapMAE": 0.18315786123275757,
+          "improvementVsBalancedPct": 0.0072158389209930895,
+          "physicalNearClippedFraction": 0.0
+        },
+        "Customs-clock": {
+          "baseMAE": 0.18609625101089478,
+          "balancedMAE": 0.16434797644615173,
+          "fixedCapMAE": 0.16440390050411224,
+          "improvementVsBalancedPct": -0.034027834823291414,
+          "physicalNearClippedFraction": 0.014973262032085561
+        },
+        "Customs-shaft": {
+          "baseMAE": 0.20517192780971527,
+          "balancedMAE": 0.18020887672901154,
+          "fixedCapMAE": 0.18021398782730103,
+          "improvementVsBalancedPct": -0.0028362078396293455,
+          "physicalNearClippedFraction": 0.0
+        },
+        "HSBC-dome": {
+          "baseMAE": 0.3803679347038269,
+          "balancedMAE": 0.2782626152038574,
+          "fixedCapMAE": 0.27273502945899963,
+          "improvementVsBalancedPct": 1.986463665199234,
+          "physicalNearClippedFraction": 0.0014265335235378032
+        }
+      }
+    },
+    {
+      "case": "west-02",
+      "comparisonBaseline": "balanced or projected if fresh",
+      "regions": {
+        "Customs-front": {
+          "baseMAE": 0.18627794086933136,
+          "balancedMAE": 0.1453772932291031,
+          "fixedCapMAE": 0.1451074779033661,
+          "improvementVsBalancedPct": 0.18559660848258552,
+          "physicalNearClippedFraction": 0.010484927916120577
+        },
+        "BankChina-front": {
+          "baseMAE": 0.18614253401756287,
+          "balancedMAE": 0.18630214035511017,
+          "fixedCapMAE": 0.18623051047325134,
+          "improvementVsBalancedPct": 0.03844823345684478,
+          "physicalNearClippedFraction": 0.0
+        },
+        "HSBC-main": {
+          "baseMAE": 0.2764754891395569,
+          "balancedMAE": 0.226418137550354,
+          "fixedCapMAE": 0.23231440782546997,
+          "improvementVsBalancedPct": -2.6041510361795472,
+          "physicalNearClippedFraction": 0.2501333333333333
+        },
+        "Customs-shaft": {
+          "baseMAE": 0.20569056272506714,
+          "balancedMAE": 0.17735694348812103,
+          "fixedCapMAE": 0.1835055947303772,
+          "improvementVsBalancedPct": -3.4668229623995517,
+          "physicalNearClippedFraction": 0.0
+        },
+        "HSBC-dome": {
+          "baseMAE": 0.2986225485801697,
+          "balancedMAE": 0.38457345962524414,
+          "fixedCapMAE": 0.20141790807247162,
+          "improvementVsBalancedPct": 47.625634834825156,
+          "physicalNearClippedFraction": 0.04723127035830619
+        },
+        "Peace-roof": {
+          "baseMAE": 0.17957867681980133,
+          "balancedMAE": 0.1794215887784958,
+          "fixedCapMAE": 0.17946086823940277,
+          "improvementVsBalancedPct": -0.02189227125586335,
+          "physicalNearClippedFraction": 0.008583690987124463
+        },
+        "Customs-clock": {
+          "baseMAE": 0.14445552229881287,
+          "balancedMAE": 0.13074110448360443,
+          "fixedCapMAE": 0.13215908408164978,
+          "improvementVsBalancedPct": -1.0845706127740273,
+          "physicalNearClippedFraction": 0.00847457627118644
+        }
+      }
+    }
+  ],
+  "limits": "Independent modern photo appearance, approximated physical color and power from training sources; no absolute photometry or actual fixture placement."
+}

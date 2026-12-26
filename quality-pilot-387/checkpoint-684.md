@@ -1,0 +1,3 @@
+# CP684: historical landmark night cap
+
+Two source training views provide fixed UV cap radiance with 70,901 observed pixels, 4,330 shared; unseen illumination is modeled explicitly rather than inferred as direct observation. 12/12 candidate dr/lantern light positions pass visibility test. Three actual independent night renders show fixed-region dome RGB error reduction 38.6%, 2.0%, 47.6% vs balanced physical lighting, or 24.6%, 28.3%, 32.6% vs prior physical base. Near-clipped dome fraction 0.2%,0.1%,4.7%. Some other fixed regions regress slightly; candidate provisionally preferred for dome, walking views pending. Source-derived private textures remain outside repository. No claim of lifelike whole scene.
