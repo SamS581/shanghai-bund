@@ -1,0 +1,109 @@
+{
+  "rows": [
+    {
+      "case": "reserve-00",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.001971897901967168,
+      "fixedWholeGround": {
+        "pixels": 96187,
+        "priorMAE": 0.08227350562810898,
+        "candidateMAE": 0.08281948417425156,
+        "relativeRGBReductionPct": -0.663614054092343
+      },
+      "materialSeparatedLighting": {
+        "light": {
+          "pixels": 50963,
+          "priorMedianCenteredLogLumaError": 0.24992498147631292,
+          "candidateMedianCenteredLogLumaError": 0.25020996045989863,
+          "relativeReductionPct": -0.11402580962587283
+        },
+        "dark": {
+          "pixels": 14684,
+          "priorMedianCenteredLogLumaError": 0.3056872621247251,
+          "candidateMedianCenteredLogLumaError": 0.3049227183643397,
+          "relativeReductionPct": 0.25010651574792764
+        }
+      }
+    },
+    {
+      "case": "reserve-02",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.0011128279147669673,
+      "fixedWholeGround": {
+        "pixels": 153898,
+        "priorMAE": 0.08041899651288986,
+        "candidateMAE": 0.08054142445325851,
+        "relativeRGBReductionPct": -0.1522375877309301
+      },
+      "materialSeparatedLighting": {
+        "light": {
+          "pixels": 108395,
+          "priorMedianCenteredLogLumaError": 0.16720053916791122,
+          "candidateMedianCenteredLogLumaError": 0.16742120364962076,
+          "relativeReductionPct": -0.13197593907752214
+        },
+        "dark": {
+          "pixels": 14932,
+          "priorMedianCenteredLogLumaError": 0.19475631541967986,
+          "candidateMedianCenteredLogLumaError": 0.19425772661298868,
+          "relativeReductionPct": 0.25600648975966367
+        }
+      }
+    },
+    {
+      "case": "reserve-04",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.0014847965212538838,
+      "fixedWholeGround": {
+        "pixels": 104861,
+        "priorMAE": 0.10098851472139359,
+        "candidateMAE": 0.09991778433322906,
+        "relativeRGBReductionPct": 1.0602496641508585
+      },
+      "materialSeparatedLighting": {
+        "light": {
+          "pixels": 94443,
+          "priorMedianCenteredLogLumaError": 0.15406751586128387,
+          "candidateMedianCenteredLogLumaError": 0.1553600417998875,
+          "relativeReductionPct": -0.8389347562190563
+        }
+      }
+    },
+    {
+      "case": "reserve-06",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.0012910864315927029,
+      "fixedWholeGround": {
+        "pixels": 159822,
+        "priorMAE": 0.11023732274770737,
+        "candidateMAE": 0.10942164063453674,
+        "relativeRGBReductionPct": 0.7399328039174313
+      },
+      "materialSeparatedLighting": {
+        "light": {
+          "pixels": 99183,
+          "priorMedianCenteredLogLumaError": 0.11274247995680198,
+          "candidateMedianCenteredLogLumaError": 0.11350603879987364,
+          "relativeReductionPct": -0.6772592224015606
+        },
+        "dark": {
+          "pixels": 14404,
+          "priorMedianCenteredLogLumaError": 0.27492208909457316,
+          "candidateMedianCenteredLogLumaError": 0.27596269305862764,
+          "relativeReductionPct": -0.3785086776699531
+        }
+      }
+    },
+    {
+      "case": "walk-central-dusk",
+      "actual": true,
+      "walkingEye": true,
+      "meanAbsChange": 0.0003090660320594907
+    }
+  ],
+  "limits": "Actual physical source reserve renders and translated walking eye. Fixed material-separated mask allows relative spatial irradiance evaluation; source lighting and occlusions remain approximate. No whole-photo reserve used for fit."
+}
