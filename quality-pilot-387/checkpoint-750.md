@@ -1,0 +1,2 @@
+# Checkpoint 750
+Actual 3D downward render through the corrected Pearl observation glass now shows the city below rather than an opaque slab. Thick support frames, grain, incomplete and generic neighbouring structures and landscaping remain; not lifelike. The independent local ray test was 70/72 clear. Also prepare a source-preserving estimated pavement fill renderer for the extension seam; its actual walking test remains pending. No private imagery is published.
