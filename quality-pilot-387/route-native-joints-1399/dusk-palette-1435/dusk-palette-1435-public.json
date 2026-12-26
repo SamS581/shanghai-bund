@@ -1,0 +1,264 @@
+{
+  "sourceCamerasWithDistinctGroundClasses": 116,
+  "fitSourceCameras": 77,
+  "globalFitMedianLightSRGB": [
+    0.545098066329956,
+    0.5137255191802979,
+    0.5137255191802979
+  ],
+  "globalFitMedianDarkSRGB": [
+    0.35686275362968445,
+    0.3450980484485626,
+    0.3686274588108063
+  ],
+  "qualifiedLocalPalettes": 8,
+  "tiles": [
+    {
+      "tile": "tile-00",
+      "fitCameraCount": 5,
+      "geometryReserveCameraCount": 2,
+      "qualifiedLocalPalette": true,
+      "fitMedianLightSRGB": [
+        0.545098066329956,
+        0.5098039507865906,
+        0.5137255191802979
+      ],
+      "fitMedianDarkSRGB": [
+        0.40784314274787903,
+        0.4000000059604645,
+        0.4117647111415863
+      ],
+      "globalPriorReserveMAE": 0.058496733506520585,
+      "localReserveMAE": 0.044771244128545135,
+      "reserveWins": 2,
+      "relativeReductionPct": 23.46368515849775
+    },
+    {
+      "tile": "tile-01",
+      "fitCameraCount": 6,
+      "geometryReserveCameraCount": 3,
+      "qualifiedLocalPalette": true,
+      "fitMedianLightSRGB": [
+        0.5529412031173706,
+        0.5137255191802979,
+        0.5254902243614197
+      ],
+      "fitMedianDarkSRGB": [
+        0.40392157435417175,
+        0.3901960849761963,
+        0.4176470637321472
+      ],
+      "globalPriorReserveMAE": 0.04335511889722612,
+      "localReserveMAE": 0.02135076291031308,
+      "reserveWins": 3,
+      "relativeReductionPct": 50.75376690599016
+    },
+    {
+      "tile": "tile-02",
+      "fitCameraCount": 6,
+      "geometryReserveCameraCount": 4,
+      "qualifiedLocalPalette": true,
+      "fitMedianLightSRGB": [
+        0.4941176474094391,
+        0.4647058844566345,
+        0.49215686321258545
+      ],
+      "fitMedianDarkSRGB": [
+        0.3705882430076599,
+        0.36666667461395264,
+        0.3960784375667572
+      ],
+      "globalPriorReserveMAE": 0.03611111889282863,
+      "localReserveMAE": 0.02140523244937261,
+      "reserveWins": 4,
+      "relativeReductionPct": 40.72398445226932
+    },
+    {
+      "tile": "tile-03",
+      "fitCameraCount": 0,
+      "geometryReserveCameraCount": 0,
+      "qualifiedLocalPalette": false
+    },
+    {
+      "tile": "tile-04",
+      "fitCameraCount": 7,
+      "geometryReserveCameraCount": 3,
+      "qualifiedLocalPalette": false,
+      "fitMedianLightSRGB": [
+        0.5254902243614197,
+        0.4941176474094391,
+        0.5137255191802979
+      ],
+      "fitMedianDarkSRGB": [
+        0.3294117748737335,
+        0.32549020648002625,
+        0.3607843220233917
+      ],
+      "globalPriorReserveMAE": 0.02505446639325884,
+      "localReserveMAE": 0.02549019787046644,
+      "reserveWins": 1,
+      "relativeReductionPct": -1.7391369281959168
+    },
+    {
+      "tile": "tile-05",
+      "fitCameraCount": 7,
+      "geometryReserveCameraCount": 4,
+      "qualifiedLocalPalette": true,
+      "fitMedianLightSRGB": [
+        0.545098066329956,
+        0.5176470875740051,
+        0.5215686559677124
+      ],
+      "fitMedianDarkSRGB": [
+        0.30980393290519714,
+        0.2980392277240753,
+        0.3137255012989044
+      ],
+      "globalPriorReserveMAE": 0.038235294322172805,
+      "localReserveMAE": 0.018954249719778698,
+      "reserveWins": 4,
+      "relativeReductionPct": 50.42734715190345
+    },
+    {
+      "tile": "tile-06",
+      "fitCameraCount": 7,
+      "geometryReserveCameraCount": 3,
+      "qualifiedLocalPalette": true,
+      "fitMedianLightSRGB": [
+        0.5568627715110779,
+        0.5137255191802979,
+        0.5058823823928833
+      ],
+      "fitMedianDarkSRGB": [
+        0.32156863808631897,
+        0.3019607961177826,
+        0.32156863808631897
+      ],
+      "globalPriorReserveMAE": 0.02973856528600057,
+      "localReserveMAE": 0.013616561889648438,
+      "reserveWins": 3,
+      "relativeReductionPct": 54.21244515767398
+    },
+    {
+      "tile": "tile-07",
+      "fitCameraCount": 7,
+      "geometryReserveCameraCount": 3,
+      "qualifiedLocalPalette": true,
+      "fitMedianLightSRGB": [
+        0.5372549295425415,
+        0.5058823823928833,
+        0.5137255191802979
+      ],
+      "fitMedianDarkSRGB": [
+        0.34117648005485535,
+        0.3294117748737335,
+        0.3529411852359772
+      ],
+      "globalPriorReserveMAE": 0.019172112147013348,
+      "localReserveMAE": 0.010457515716552734,
+      "reserveWins": 3,
+      "relativeReductionPct": 45.45454545454546
+    },
+    {
+      "tile": "tile-08",
+      "fitCameraCount": 8,
+      "geometryReserveCameraCount": 4,
+      "qualifiedLocalPalette": false,
+      "fitMedianLightSRGB": [
+        0.5490196347236633,
+        0.5176470875740051,
+        0.5196078717708588
+      ],
+      "fitMedianDarkSRGB": [
+        0.34705883264541626,
+        0.33725491166114807,
+        0.3588235378265381
+      ],
+      "globalPriorReserveMAE": 0.035130719343821205,
+      "localReserveMAE": 0.034640523294607796,
+      "reserveWins": 2,
+      "relativeReductionPct": 1.3953487385666818
+    },
+    {
+      "tile": "tile-09",
+      "fitCameraCount": 7,
+      "geometryReserveCameraCount": 4,
+      "qualifiedLocalPalette": true,
+      "fitMedianLightSRGB": [
+        0.5529412031173706,
+        0.5254902243614197,
+        0.5372549295425415
+      ],
+      "fitMedianDarkSRGB": [
+        0.3921568691730499,
+        0.3843137323856354,
+        0.4000000059604645
+      ],
+      "globalPriorReserveMAE": 0.03186274319887161,
+      "localReserveMAE": 0.021405227482318878,
+      "reserveWins": 3,
+      "relativeReductionPct": 32.820512820512825
+    },
+    {
+      "tile": "tile-10",
+      "fitCameraCount": 8,
+      "geometryReserveCameraCount": 4,
+      "qualifiedLocalPalette": true,
+      "fitMedianLightSRGB": [
+        0.5647059082984924,
+        0.5313725769519806,
+        0.5156863033771515
+      ],
+      "fitMedianDarkSRGB": [
+        0.3843137323856354,
+        0.37843137979507446,
+        0.3803921639919281
+      ],
+      "globalPriorReserveMAE": 0.03815359125534694,
+      "localReserveMAE": 0.02246731768051783,
+      "reserveWins": 4,
+      "relativeReductionPct": 41.113491702123305
+    },
+    {
+      "tile": "tile-11",
+      "fitCameraCount": 4,
+      "geometryReserveCameraCount": 3,
+      "qualifiedLocalPalette": false,
+      "fitMedianLightSRGB": [
+        0.5529412031173706,
+        0.5254902243614197,
+        0.5137255191802979
+      ],
+      "fitMedianDarkSRGB": [
+        0.3764705955982208,
+        0.3745098114013672,
+        0.3803921639919281
+      ],
+      "globalPriorReserveMAE": 0.014596952332390679,
+      "localReserveMAE": 0.01732026371690962,
+      "reserveWins": 1,
+      "relativeReductionPct": -18.656712185569766
+    },
+    {
+      "tile": "tile-12",
+      "fitCameraCount": 5,
+      "geometryReserveCameraCount": 2,
+      "qualifiedLocalPalette": false,
+      "fitMedianLightSRGB": [
+        0.5254902243614197,
+        0.49803921580314636,
+        0.4941176474094391
+      ],
+      "fitMedianDarkSRGB": [
+        0.3235294222831726,
+        0.3450980484485626,
+        0.34117648005485535
+      ],
+      "globalPriorReserveMAE": 0.018627457320690155,
+      "localReserveMAE": 0.01633987079064051,
+      "reserveWins": 1,
+      "relativeReductionPct": 12.28072350759727
+    }
+  ],
+  "limits": "Source dusk radiance under actual distributed light and exposure, not diffuse material albedo. Independent camera source palette consistency only. Do not directly convert to emission or select without physical illumination calibration."
+}
