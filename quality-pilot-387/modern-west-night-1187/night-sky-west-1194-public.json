@@ -1,0 +1,24 @@
+{
+  "trainingSource": "https://commons.wikimedia.org/wiki/File:Shanghai_Bund_at_night_20260417_(3).jpg",
+  "trainingLicense": "CC0",
+  "trainingSkySamples": 22147,
+  "samePhotoReservedBlockSamples": 7276,
+  "samePhotoBlockMAE": 0.01130162192755779,
+  "approxTrainingBearingDeg": 221.131922730183,
+  "trainingMedianRGB": [
+    0.3176470696926117,
+    0.3137255012989044,
+    0.3019607961177826
+  ],
+  "trainingElevationRangeDeg": [
+    9.791142824506396,
+    18.204635435547008
+  ],
+  "separatePreviouslyUsedSource4SkyMedianRGB": [
+    0.11372549086809158,
+    0.12156862765550613,
+    0.1568627506494522
+  ],
+  "stateExposureFactor": 0.82,
+  "limits": "Source #3 prior geometry pose failed full structural validation; angular orientation only for smooth haze. No absolute radiance calibration, #4 demonstrates exposure-state variability. World-fixed broad western haze, no pixels of skyline or camera-dependent photo. New 2026 west00/01/02 entire photos withheld."
+}

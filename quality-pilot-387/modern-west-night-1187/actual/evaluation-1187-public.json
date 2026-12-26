@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "case": "west-00",
+      "registrationHeldoutMedianPx1200": 3.7301153796644853,
+      "regions": {
+        "HSBC-dome": {
+          "pixels": 3124,
+          "baseMAE": 0.29702872037887573,
+          "projectedMAE": 0.3334534168243408,
+          "relativeImprovementPct": -12.263023376464844
+        },
+        "HSBC-main": {
+          "pixels": 23714,
+          "baseMAE": 0.340554803609848,
+          "projectedMAE": 0.3281640112400055,
+          "relativeImprovementPct": 3.6384165287017822
+        },
+        "Customs-clock": {
+          "pixels": 713,
+          "baseMAE": 0.21160335838794708,
+          "projectedMAE": 0.2141095995903015,
+          "relativeImprovementPct": -1.184403896331787
+        },
+        "Customs-shaft": {
+          "pixels": 1381,
+          "baseMAE": 0.21627125144004822,
+          "projectedMAE": 0.20289361476898193,
+          "relativeImprovementPct": 6.185585021972656
+        },
+        "Customs-front": {
+          "pixels": 7781,
+          "baseMAE": 0.21599353849887848,
+          "projectedMAE": 0.1503583788871765,
+          "relativeImprovementPct": 30.387556076049805
+        }
+      }
+    },
+    {
+      "case": "west-01",
+      "registrationHeldoutMedianPx1200": 3.0326457933662976,
+      "regions": {
+        "HSBC-dome": {
+          "pixels": 2804,
+          "baseMAE": 0.3803679645061493,
+          "projectedMAE": 0.27058500051498413,
+          "relativeImprovementPct": 28.862302780151367
+        },
+        "HSBC-main": {
+          "pixels": 11123,
+          "baseMAE": 0.37201422452926636,
+          "projectedMAE": 0.3636537194252014,
+          "relativeImprovementPct": 2.247363328933716
+        },
+        "Customs-clock": {
+          "pixels": 935,
+          "baseMAE": 0.18609625101089478,
+          "projectedMAE": 0.16439411044120789,
+          "relativeImprovementPct": 11.661779403686523
+        },
+        "Customs-shaft": {
+          "pixels": 2047,
+          "baseMAE": 0.20517192780971527,
+          "projectedMAE": 0.18022038042545319,
+          "relativeImprovementPct": 12.161284446716309
+        },
+        "Customs-front": {
+          "pixels": 12362,
+          "baseMAE": 0.2627301812171936,
+          "projectedMAE": 0.18318705260753632,
+          "relativeImprovementPct": 30.27559471130371
+        }
+      }
+    }
+  ],
+  "limits": "Actual offshore camera comparison of fixed regions; both complete 2026 reference images withheld from material fitting. Geometry-only camera fit has independent reserved controls. Exposure, seasonal and lighting state differences not corrected. Not a walkable offshore pose."
+}
