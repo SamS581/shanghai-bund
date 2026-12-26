@@ -1,0 +1,47 @@
+{
+  "name": "commons-165-day",
+  "W": 4032,
+  "H": 2268,
+  "fx": 3351.843241871169,
+  "fy": 3351.843241871169,
+  "cx": 2016.0,
+  "cy": 1134.0,
+  "trainLandmarks": [
+    "PearlTip",
+    "PearlLargeSphere",
+    "ShanghaiTop",
+    "SWFCtop"
+  ],
+  "reserveLandmarks": [
+    "PearlSmallSphere",
+    "JinMaoSpire"
+  ],
+  "trainMedianPx1200": 4.5347032821588416,
+  "reserveMedianPx1200": 6.627945746153154,
+  "perLandmarkPx": {
+    "PearlTip": 9.956234162948935,
+    "PearlLargeSphere": 6.255057885950345,
+    "PearlSmallSphere": 4.805318593072099,
+    "ShanghaiTop": 1.6918073525053536,
+    "SWFCtop": 2.8143486783673377,
+    "JinMaoSpire": 8.45057289923421
+  },
+  "focalPrior35mmEquivalent": 28,
+  "source": {
+    "number": 165,
+    "title": "File:Shanghai, 30 June 2024 (165).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai,_30_June_2024_(165).jpg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:%E3%83%A1%E3%82%A4%E3%83%89%E7%90%86%E4%B8%96\" class=\"mw-redirect\" title=\"User:\u30e1\u30a4\u30c9\u7406\u4e16\">\u30e1\u30a4\u30c9\u7406\u4e16</a>",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "gps": [
+      "31.234864",
+      "121.487494"
+    ],
+    "width": 4032,
+    "height": 2268,
+    "sha256": "2c6efa33ad040b483b445844c4e2168c1a52f8003679843635d5c8527258403e",
+    "bytes": 3044383
+  },
+  "limits": "Geotag and EXIF focal prior; control correspondences physical model skyline landmarks, not exact surveyed camera. Independent landmark reserve differs from unseen whole-photo holdout; no source colors used in fitting."
+}
