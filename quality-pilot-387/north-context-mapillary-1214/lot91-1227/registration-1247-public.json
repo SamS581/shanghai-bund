@@ -1,0 +1,133 @@
+{
+  "knownControl": "OSM mapped east Raffles City office tower footprint 730914401 and CapitaLand published 263m; separate roof geometry only, no target image texture used.",
+  "trainingRegistration": [
+    {
+      "case": "train--189",
+      "yawPitchDeg": [
+        -0.2851141865602138,
+        0.04338361748277793
+      ],
+      "priorRoofCenterPx": 8.87822375514043,
+      "registeredRoofCenterPx": 0.000411176016562434
+    },
+    {
+      "case": "train--145",
+      "yawPitchDeg": [
+        -0.26457937673806753,
+        0.03234121408026269
+      ],
+      "priorRoofCenterPx": 8.203259882663662,
+      "registeredRoofCenterPx": 0.0003801346999507858
+    },
+    {
+      "case": "train--91",
+      "yawPitchDeg": [
+        -0.3803464545431042,
+        0.006370049334820405
+      ],
+      "priorRoofCenterPx": 11.68450935751204,
+      "registeredRoofCenterPx": 0.0005435450202432882
+    },
+    {
+      "case": "train--21",
+      "yawPitchDeg": [
+        -0.4748935299278398,
+        -0.002646849342224706
+      ],
+      "priorRoofCenterPx": 14.574976215874068,
+      "registeredRoofCenterPx": 0.0006790457126657829
+    },
+    {
+      "case": "train-59",
+      "yawPitchDeg": [
+        -0.39263407131651973,
+        0.018341995858189845
+      ],
+      "priorRoofCenterPx": 12.06930065453658,
+      "registeredRoofCenterPx": 0.0005618027568841794
+    },
+    {
+      "case": "train-150",
+      "yawPitchDeg": [
+        0.47524769724752836,
+        0.1055990626965385
+      ],
+      "priorRoofCenterPx": 14.9180066949965,
+      "registeredRoofCenterPx": 0.0006953424322524362
+    },
+    {
+      "case": "train-250",
+      "yawPitchDeg": [
+        0.3977606608040965,
+        0.18848225057780904
+      ],
+      "priorRoofCenterPx": 13.394284344182402,
+      "registeredRoofCenterPx": 0.0006337509474239037
+    }
+  ],
+  "reserveCameraRegistration": [
+    {
+      "case": "holdout--160",
+      "yawPitchDeg": [
+        -0.385185029341245,
+        0.0909779712102363
+      ],
+      "priorRoofCenterPx": 12.179292182040403,
+      "registeredRoofCenterPx": 0.0005645058832451071
+    },
+    {
+      "case": "holdout--83",
+      "yawPitchDeg": [
+        -0.2670975267059014,
+        0.09350316169724499
+      ],
+      "priorRoofCenterPx": 8.698905582890871,
+      "registeredRoofCenterPx": 0.00040409334618658706
+    },
+    {
+      "case": "holdout-121",
+      "yawPitchDeg": [
+        0.2048552830701316,
+        0.13994986043411098
+      ],
+      "priorRoofCenterPx": 7.503234113797696,
+      "registeredRoofCenterPx": 0.00035986467269112806
+    }
+  ],
+  "lot91": {
+    "centerXZ": [
+      1169.383488563107,
+      -1695.5039213446921
+    ],
+    "profileHeightsY": [
+      250.57123969553467,
+      149.63661656139314,
+      107.1318449857716
+    ],
+    "profileRadiiM": [
+      30.95340563284047,
+      39.07045661939391,
+      40.860610870546914
+    ],
+    "siteClearanceM": 15.473202087175629,
+    "trainMedianPx": 1.9368410390816848,
+    "oldUnregisteredReserveMedianPx": 5.728144185111091,
+    "newRawCameraReserveMedianPx": 4.722405996454199,
+    "newKnownRoofRegisteredReserveMedianPx": 5.293408811629831,
+    "perReserveRegistered": [
+      4.718779292804015,
+      4.1026528888725124,
+      7.1423395115377275
+    ]
+  },
+  "rafflesWest": {
+    "rawReserveMedianPx": 4.833401574200934,
+    "knownEastRegisteredReserveMedianPx": 1.5920508656162156,
+    "perReserveRegistered": [
+      1.5920508656162156,
+      2.2146465743005592,
+      1.3925009216275157
+    ]
+  },
+  "limits": "Reserve camera orientation registered solely against separate published East Tower roof, not Lot91 or West Tower observations. Targets needed for evaluation stayed excluded from shape fitting. Roof manual readings approximate, camera drift may partly include footprint error. No rendered validation yet."
+}

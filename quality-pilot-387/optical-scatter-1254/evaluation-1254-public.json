@@ -1,0 +1,86 @@
+{
+  "frozenParameters": {
+    "fraction": 0.14,
+    "narrowSigmaAt800": 2.3,
+    "wideSigmaAt800": 8.5,
+    "narrowShare": 0.55,
+    "thresholdLinear": 0.8,
+    "model": "linear highlight scattering with normalized two-lobe PSF; reflect boundary"
+  },
+  "rows": [
+    {
+      "case": "holdout--160",
+      "brightWarmCorePixels": 2870,
+      "fixedHaloPixels": 3792,
+      "relativeEnergyChange": 3.4642548030205944e-07,
+      "meanDisplayChange": 0.000320856663165614,
+      "brightCore": {
+        "baseMAE": 0.07033704221248627,
+        "opticalMAE": 0.07040689885616302,
+        "relativeImprovementPct": -0.09931700492284978
+      },
+      "haloRegion": {
+        "baseMAE": 0.29925963282585144,
+        "opticalMAE": 0.26747602224349976,
+        "relativeImprovementPct": 10.620747704000411
+      },
+      "wholeFrame": {
+        "baseMAE": 0.0630357638001442,
+        "opticalMAE": 0.06276192516088486,
+        "relativeImprovementPct": 0.4344178966840917
+      }
+    },
+    {
+      "case": "holdout--83",
+      "brightWarmCorePixels": 1905,
+      "fixedHaloPixels": 3200,
+      "relativeEnergyChange": 8.647209881473827e-08,
+      "meanDisplayChange": 0.00024272172595374286,
+      "brightCore": {
+        "baseMAE": 0.048594873398542404,
+        "opticalMAE": 0.048640310764312744,
+        "relativeImprovementPct": -0.09350238531891097
+      },
+      "haloRegion": {
+        "baseMAE": 0.27697888016700745,
+        "opticalMAE": 0.24792703986167908,
+        "relativeImprovementPct": 10.48882871062633
+      },
+      "wholeFrame": {
+        "baseMAE": 0.059889934957027435,
+        "opticalMAE": 0.05967748537659645,
+        "relativeImprovementPct": 0.3547333630991911
+      }
+    },
+    {
+      "case": "holdout-121",
+      "brightWarmCorePixels": 4017,
+      "fixedHaloPixels": 4447,
+      "relativeEnergyChange": -1.5364626904101897e-07,
+      "meanDisplayChange": 0.0004266687610652298,
+      "brightCore": {
+        "baseMAE": 0.42243877053260803,
+        "opticalMAE": 0.42253267765045166,
+        "relativeImprovementPct": -0.02222975834467178
+      },
+      "haloRegion": {
+        "baseMAE": 0.2778933346271515,
+        "opticalMAE": 0.2460097372531891,
+        "relativeImprovementPct": 11.473322099193384
+      },
+      "wholeFrame": {
+        "baseMAE": 0.07592608779668808,
+        "opticalMAE": 0.07561519742012024,
+        "relativeImprovementPct": 0.40946450105572296
+      }
+    },
+    {
+      "case": "walk-dusk",
+      "brightWarmCorePixels": 2266,
+      "fixedHaloPixels": 6240,
+      "relativeEnergyChange": -3.2145618433787604e-07,
+      "meanDisplayChange": 0.0002459296665620059
+    }
+  ],
+  "limits": "Actual scene-linear HDR frames and fixed highlight PSF; no holdout image used to derive effect. Not yet part of runtime renderer. Walking view has no matched photo."
+}

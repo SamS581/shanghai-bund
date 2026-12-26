@@ -1,0 +1,184 @@
+{
+  "source": "Mapillary 2026 full-resolution 4032x3024 training originals, CC BY-SA 4.0; measured street roof fit and 2D roof landmark correction with small constrained UV affine alignment on training sources only.",
+  "faces": [
+    {
+      "face": "front",
+      "worldWidthM": 35.588725849536694,
+      "worldHeightM": 85.11926419967651,
+      "textureSize": [
+        214,
+        511
+      ],
+      "twoViewSupportedTexels": 66057,
+      "fullSurfaceCoverage": 0.604065694899135,
+      "variableExposureGain": [
+        [
+          1.037821888923645,
+          1.0527580976486206,
+          1.0458625555038452
+        ],
+        [
+          1.0062801837921143,
+          1.0334504842758179,
+          1.0357840061187744
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sourceImageIds": [
+        "2217639875833610",
+        "1111185578455436",
+        "1125712576721417"
+      ],
+      "geometryEndpoints": [
+        [
+          502.12911233970596,
+          81.7192641996765,
+          -1380.3225978304495
+        ],
+        [
+          518.3273928577956,
+          81.7192641996765,
+          -1348.6339071687835
+        ]
+      ]
+    },
+    {
+      "face": "right",
+      "worldWidthM": 61.086555660441256,
+      "worldHeightM": 85.11926419967651,
+      "textureSize": [
+        245,
+        341
+      ],
+      "twoViewSupportedTexels": 42890,
+      "fullSurfaceCoverage": 0.5133760248967623,
+      "variableExposureGain": [
+        [
+          1.0230578184127808,
+          1.0377235412597656,
+          1.0340774059295654
+        ],
+        [
+          1.0095818042755127,
+          1.0178481340408325,
+          1.0184226036071777
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sourceImageIds": [
+        "2217639875833610",
+        "1111185578455436",
+        "1125712576721417"
+      ],
+      "geometryEndpoints": [
+        [
+          518.3273928577956,
+          81.7192641996765,
+          -1348.6339071687835
+        ],
+        [
+          572.8058323300996,
+          81.7192641996765,
+          -1376.2684311400535
+        ]
+      ]
+    }
+  ],
+  "alignments": [
+    {
+      "face": "front",
+      "sourceToFixedAtlasRegistration": [
+        {
+          "source": 0,
+          "accepted": true,
+          "warp": [
+            [
+              0.8977577686309814,
+              0.0027096865233033895,
+              3.535954236984253
+            ],
+            [
+              -0.004787565674632788,
+              1.007725715637207,
+              1.8764294385910034
+            ]
+          ],
+          "priorGrayMAE": 0.2265453189611435,
+          "registeredGrayMAE": 0.05828723683953285,
+          "ECC": 0.9412976424404309
+        },
+        {
+          "source": 1,
+          "accepted": false,
+          "warp": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "priorGrayMAE": 0.2481294870376587,
+          "registeredGrayMAE": 0.2481294870376587,
+          "ECC": 0.40983667460822903
+        }
+      ]
+    },
+    {
+      "face": "right",
+      "sourceToFixedAtlasRegistration": [
+        {
+          "source": 0,
+          "accepted": false,
+          "warp": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "priorGrayMAE": 0.22194460034370422,
+          "registeredGrayMAE": 0.22194460034370422,
+          "ECC": null
+        },
+        {
+          "source": 1,
+          "accepted": true,
+          "warp": [
+            [
+              0.8690022826194763,
+              0.011127346195280552,
+              18.651105880737305
+            ],
+            [
+              -0.041835952550172806,
+              0.9780282974243164,
+              7.506776809692383
+            ]
+          ],
+          "priorGrayMAE": 0.19027496874332428,
+          "registeredGrayMAE": 0.15951375663280487,
+          "ECC": 0.32634536192903774
+        }
+      ]
+    }
+  ],
+  "limits": "Observed daytime appearance, not intrinsic measured albedo; partial upper facades only, no lower tree occlusions, no unseen faces, no independent source texture or actual test yet. No scene selection."
+}

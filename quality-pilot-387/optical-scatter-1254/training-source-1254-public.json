@@ -1,0 +1,181 @@
+{
+  "sourceProfiles": [
+    {
+      "case": "train--189",
+      "coreBBox": [
+        242,
+        527,
+        49,
+        66
+      ],
+      "offsetPx": [
+        2,
+        4,
+        6,
+        9,
+        12,
+        18,
+        24
+      ],
+      "warmChromaAboveLocalBackground": [
+        0.11372548341751099,
+        0.1450980305671692,
+        0.17254900932312012,
+        0.19607841968536377,
+        0.19999998807907104,
+        0.15686273574829102,
+        0.08627450466156006
+      ],
+      "limits": "Unknown source exposure and urban background; spatial proxy only."
+    },
+    {
+      "case": "train--145",
+      "coreBBox": [
+        252,
+        524,
+        43,
+        65
+      ],
+      "offsetPx": [
+        2,
+        4,
+        6,
+        9,
+        12,
+        18,
+        24
+      ],
+      "warmChromaAboveLocalBackground": [
+        0.07058823108673096,
+        0.10196077823638916,
+        0.13333332538604736,
+        0.1764705777168274,
+        0.21176469326019287,
+        0.1764705777168274,
+        0.09019607305526733
+      ],
+      "limits": "Unknown source exposure and urban background; spatial proxy only."
+    },
+    {
+      "case": "train--91",
+      "coreBBox": [
+        477,
+        514,
+        54,
+        57
+      ],
+      "offsetPx": [
+        2,
+        4,
+        6,
+        9,
+        12,
+        18,
+        24
+      ],
+      "warmChromaAboveLocalBackground": [
+        0.12156862020492554,
+        0.16470587253570557,
+        0.19999998807907104,
+        0.2078431248664856,
+        0.19607841968536377,
+        0.1294117569923401,
+        0.05098038911819458
+      ],
+      "limits": "Unknown source exposure and urban background; spatial proxy only."
+    },
+    {
+      "case": "train--21",
+      "coreBBox": [
+        89,
+        508,
+        48,
+        74
+      ],
+      "offsetPx": [
+        2,
+        4,
+        6,
+        9,
+        12,
+        18,
+        24
+      ],
+      "warmChromaAboveLocalBackground": [
+        0.039215654134750366,
+        0.07058820128440857,
+        0.10196074843406677,
+        0.12549015879631042,
+        0.15686270594596863,
+        0.14117643237113953,
+        0.05490192770957947
+      ],
+      "limits": "Unknown source exposure and urban background; spatial proxy only."
+    },
+    {
+      "case": "train-59",
+      "coreBBox": [
+        131,
+        482,
+        64,
+        102
+      ],
+      "offsetPx": [
+        2,
+        4,
+        6,
+        9,
+        12,
+        18,
+        24
+      ],
+      "warmChromaAboveLocalBackground": [
+        0.1294117569923401,
+        0.20392155647277832,
+        0.23529410362243652,
+        0.23529410362243652,
+        0.23529410362243652,
+        0.2235293984413147,
+        0.1450980305671692
+      ],
+      "limits": "Unknown source exposure and urban background; spatial proxy only."
+    },
+    {
+      "case": "train-250",
+      "coreBBox": [
+        682,
+        412,
+        108,
+        159
+      ],
+      "offsetPx": [
+        2,
+        4,
+        6,
+        9,
+        12,
+        18,
+        24
+      ],
+      "warmChromaAboveLocalBackground": [
+        -2.9802322387695312e-08,
+        0.09019604325294495,
+        0.18823525309562683,
+        0.28235289454460144,
+        0.29803916811943054,
+        0.2235293686389923,
+        0.10980391502380371
+      ],
+      "limits": "Unknown source exposure and urban background; spatial proxy only."
+    }
+  ],
+  "frozenParameters": {
+    "fraction": 0.14,
+    "narrowSigmaAt800": 2.3,
+    "wideSigmaAt800": 8.5,
+    "narrowShare": 0.55,
+    "thresholdLinear": 0.8,
+    "model": "linear highlight scattering with normalized two-lobe PSF; reflect boundary"
+  },
+  "scope": "Source-supported approximate glow scale, not measured camera lens calibration."
+}
