@@ -1,0 +1,710 @@
+{
+  "buildings": [
+    {
+      "way": "439877627",
+      "name": "building west of Kaishi; map six storeys",
+      "mapFootprintXZ": [
+        [
+          65.14514952006289,
+          551.4531661998149
+        ],
+        [
+          93.7381828001031,
+          543.2819332200371
+        ],
+        [
+          100.62944647947701,
+          563.7100156698768
+        ],
+        [
+          69.989974399193,
+          572.3822097999717
+        ]
+      ],
+      "candidateFootprintXZ": [
+        [
+          65.14514952006289,
+          551.4531661998149
+        ],
+        [
+          93.7381828001031,
+          543.2819332200371
+        ],
+        [
+          100.62944647947701,
+          563.7100156698768
+        ],
+        [
+          69.989974399193,
+          572.3822097999717
+        ]
+      ],
+      "inferredRoofY": 16.5,
+      "horizontalStereoFit": {
+        "selected": false,
+        "reason": "Insufficient multi-direction support",
+        "edges": []
+      },
+      "supportedPixels": 0,
+      "possiblePixels": 139008,
+      "faces": [
+        {
+          "edge": 0,
+          "trainCameraCount": 5,
+          "supportedTexels": 0,
+          "supportedFraction": 0.0,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 1,
+          "trainCameraCount": 21,
+          "supportedTexels": 0,
+          "supportedFraction": 0.0,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 2,
+          "trainCameraCount": 7,
+          "supportedTexels": 0,
+          "supportedFraction": 0.0,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 3,
+          "trainCameraCount": 0,
+          "supportedTexels": 0,
+          "supportedFraction": 0,
+          "reserveAppearance": []
+        }
+      ]
+    },
+    {
+      "way": "1156865542",
+      "name": "Jin Yan building",
+      "mapFootprintXZ": [
+        [
+          116.59166912002583,
+          567.7956321597657
+        ],
+        [
+          120.30381392012201,
+          571.4693472599826
+        ],
+        [
+          137.25594184006525,
+          556.5184400500779
+        ],
+        [
+          146.26979087922015,
+          565.869714849803
+        ],
+        [
+          130.47889799932088,
+          579.2286788500883
+        ],
+        [
+          140.69205535896467,
+          588.6244835299382
+        ],
+        [
+          131.4973582397253,
+          594.9588589600029
+        ],
+        [
+          113.52677007937763,
+          599.0444754498918
+        ],
+        [
+          99.23025344003383,
+          582.5016250299723
+        ]
+      ],
+      "candidateFootprintXZ": [
+        [
+          117.99915150882518,
+          567.301588164899
+        ],
+        [
+          121.71129630892136,
+          570.9753032651159
+        ],
+        [
+          138.6634242288646,
+          556.0243960552112
+        ],
+        [
+          147.67727326801952,
+          565.3756708549364
+        ],
+        [
+          131.88638038812024,
+          578.7346348552217
+        ],
+        [
+          142.09953774776403,
+          588.1304395350716
+        ],
+        [
+          132.90484062852465,
+          594.4648149651363
+        ],
+        [
+          114.93425246817698,
+          598.5504314550252
+        ],
+        [
+          100.63773582883319,
+          582.0075810351057
+        ]
+      ],
+      "inferredRoofY": 28.5,
+      "horizontalStereoFit": {
+        "selected": true,
+        "fitReferenceGroups": 13,
+        "reserveReferenceGroups": 4,
+        "reserveMedianOffsetBeforeM": 1.6848677360881965,
+        "reserveMedianOffsetAfterM": 0.4416972490829587,
+        "selectedHorizontalShiftM": [
+          1.4074823887993577,
+          -0.49404399486659606
+        ],
+        "edges": [
+          {
+            "edge": 2,
+            "pointCount": 256,
+            "heightQuantilesM": [
+              16.261537551879883,
+              18.4975528717041,
+              19.976036071777344,
+              20.75410900115967
+            ],
+            "offsetMedianM": 1.4274664481404888,
+            "referenceCount": 18
+          },
+          {
+            "edge": 3,
+            "pointCount": 46,
+            "heightQuantilesM": [
+              -1.3163983225822449,
+              18.45258617401123,
+              20.235650062561035,
+              20.768141555786134
+            ],
+            "offsetMedianM": 0.7808626267417031,
+            "referenceCount": 13
+          },
+          {
+            "edge": 4,
+            "pointCount": 1,
+            "heightQuantilesM": [
+              20.727859497070312,
+              20.727859497070312,
+              20.727859497070312,
+              20.727859497070312
+            ],
+            "offsetMedianM": 2.8372347999789813,
+            "referenceCount": 1
+          },
+          {
+            "edge": 5,
+            "pointCount": 17,
+            "heightQuantilesM": [
+              22.98503189086914,
+              24.819379806518555,
+              26.562553787231444,
+              27.25793022155762
+            ],
+            "offsetMedianM": 0.9470984349353437,
+            "referenceCount": 5
+          }
+        ]
+      },
+      "supportedPixels": 32705,
+      "possiblePixels": 330858,
+      "faces": [
+        {
+          "edge": 0,
+          "trainCameraCount": 21,
+          "supportedTexels": 2851,
+          "supportedFraction": 0.20868101302883912,
+          "reserveAppearance": [
+            {
+              "wholeReserveIndex": 87,
+              "eligibleTexels": 2851,
+              "consensusRGBMAE": 0.140802800655365,
+              "flatFaceRGBMAE": 0.1257483345152296
+            },
+            {
+              "wholeReserveIndex": 92,
+              "eligibleTexels": 2851,
+              "consensusRGBMAE": 0.1563955396413803,
+              "flatFaceRGBMAE": 0.12476622219758554
+            },
+            {
+              "wholeReserveIndex": 97,
+              "eligibleTexels": 2851,
+              "consensusRGBMAE": 0.1513877660036087,
+              "flatFaceRGBMAE": 0.13772440857803747
+            }
+          ]
+        },
+        {
+          "edge": 1,
+          "trainCameraCount": 5,
+          "supportedTexels": 0,
+          "supportedFraction": 0.0,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 2,
+          "trainCameraCount": 21,
+          "supportedTexels": 8314,
+          "supportedFraction": 0.24772801763952207,
+          "reserveAppearance": [
+            {
+              "wholeReserveIndex": 87,
+              "eligibleTexels": 8314,
+              "consensusRGBMAE": 0.0806211605668068,
+              "flatFaceRGBMAE": 0.16151070844579724
+            },
+            {
+              "wholeReserveIndex": 92,
+              "eligibleTexels": 8314,
+              "consensusRGBMAE": 0.11465556919574738,
+              "flatFaceRGBMAE": 0.13107885033326186
+            },
+            {
+              "wholeReserveIndex": 97,
+              "eligibleTexels": 8314,
+              "consensusRGBMAE": 0.13062265515327454,
+              "flatFaceRGBMAE": 0.1401843672165192
+            }
+          ]
+        },
+        {
+          "edge": 3,
+          "trainCameraCount": 12,
+          "supportedTexels": 13370,
+          "supportedFraction": 0.2500935278713057,
+          "reserveAppearance": [
+            {
+              "wholeReserveIndex": 87,
+              "eligibleTexels": 13370,
+              "consensusRGBMAE": 0.11530355364084244,
+              "flatFaceRGBMAE": 0.12629152606963523
+            }
+          ]
+        },
+        {
+          "edge": 4,
+          "trainCameraCount": 21,
+          "supportedTexels": 8170,
+          "supportedFraction": 0.22734229345799595,
+          "reserveAppearance": [
+            {
+              "wholeReserveIndex": 87,
+              "eligibleTexels": 8170,
+              "consensusRGBMAE": 0.18715065717697144,
+              "flatFaceRGBMAE": 0.20536876238173124
+            },
+            {
+              "wholeReserveIndex": 92,
+              "eligibleTexels": 8170,
+              "consensusRGBMAE": 0.20864391326904297,
+              "flatFaceRGBMAE": 0.2313371906025082
+            },
+            {
+              "wholeReserveIndex": 97,
+              "eligibleTexels": 8170,
+              "consensusRGBMAE": 0.19111065566539764,
+              "flatFaceRGBMAE": 0.2301933626229949
+            }
+          ]
+        },
+        {
+          "edge": 5,
+          "trainCameraCount": 8,
+          "supportedTexels": 0,
+          "supportedFraction": 0.0,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 6,
+          "trainCameraCount": 1,
+          "supportedTexels": 0,
+          "supportedFraction": 0.0,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 7,
+          "trainCameraCount": 0,
+          "supportedTexels": 0,
+          "supportedFraction": 0,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 8,
+          "trainCameraCount": 4,
+          "supportedTexels": 0,
+          "supportedFraction": 0.0,
+          "reserveAppearance": []
+        }
+      ]
+    },
+    {
+      "way": "1156865544",
+      "name": "adjacent mapped building south of Bright",
+      "mapFootprintXZ": [
+        [
+          137.2083502401854,
+          600.0575302198653
+        ],
+        [
+          159.76676864004153,
+          580.7649597098482
+        ],
+        [
+          177.17577591991338,
+          601.1151148699637
+        ],
+        [
+          158.66264351931233,
+          616.9566196799929
+        ],
+        [
+          144.33757191895853,
+          621.6767869597825
+        ]
+      ],
+      "candidateFootprintXZ": [
+        [
+          137.60501929739857,
+          598.5629615966565
+        ],
+        [
+          160.1634376972547,
+          579.2703910866394
+        ],
+        [
+          177.57244497712654,
+          599.6205462467549
+        ],
+        [
+          159.05931257652549,
+          615.462051056784
+        ],
+        [
+          144.7342409761717,
+          620.1822183365737
+        ]
+      ],
+      "inferredRoofY": 39.0,
+      "horizontalStereoFit": {
+        "selected": true,
+        "fitReferenceGroups": 22,
+        "reserveReferenceGroups": 10,
+        "reserveMedianOffsetBeforeM": 1.5000755616051986,
+        "reserveMedianOffsetAfterM": 0.949074988633511,
+        "selectedHorizontalShiftM": [
+          0.3966690572131534,
+          -1.494568623208831
+        ],
+        "edges": [
+          {
+            "edge": 0,
+            "pointCount": 176,
+            "heightQuantilesM": [
+              13.805192947387695,
+              29.784167289733887,
+              33.590030670166016,
+              34.934688568115234
+            ],
+            "offsetMedianM": 1.60239579568906,
+            "referenceCount": 13
+          },
+          {
+            "edge": 1,
+            "pointCount": 2376,
+            "heightQuantilesM": [
+              24.40806484222412,
+              30.23175048828125,
+              33.65287971496582,
+              34.92482376098633
+            ],
+            "offsetMedianM": 1.346577491732545,
+            "referenceCount": 22
+          },
+          {
+            "edge": 2,
+            "pointCount": 67,
+            "heightQuantilesM": [
+              16.513147354125977,
+              29.630037307739258,
+              37.96048812866211,
+              39.90418334960937
+            ],
+            "offsetMedianM": 1.5782072325202525,
+            "referenceCount": 13
+          }
+        ]
+      },
+      "supportedPixels": 62001,
+      "possiblePixels": 273152,
+      "faces": [
+        {
+          "edge": 0,
+          "trainCameraCount": 7,
+          "supportedTexels": 8535,
+          "supportedFraction": 0.08493213390120606,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 1,
+          "trainCameraCount": 21,
+          "supportedTexels": 50465,
+          "supportedFraction": 0.558216450599531,
+          "reserveAppearance": [
+            {
+              "wholeReserveIndex": 87,
+              "eligibleTexels": 50465,
+              "consensusRGBMAE": 0.07365710288286209,
+              "flatFaceRGBMAE": 0.10439990791686402
+            },
+            {
+              "wholeReserveIndex": 92,
+              "eligibleTexels": 50465,
+              "consensusRGBMAE": 0.07827375829219818,
+              "flatFaceRGBMAE": 0.0935394476342102
+            },
+            {
+              "wholeReserveIndex": 97,
+              "eligibleTexels": 50465,
+              "consensusRGBMAE": 0.07866727560758591,
+              "flatFaceRGBMAE": 0.09420020769017214
+            }
+          ]
+        },
+        {
+          "edge": 2,
+          "trainCameraCount": 6,
+          "supportedTexels": 3001,
+          "supportedFraction": 0.036483660766387864,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 3,
+          "trainCameraCount": 0,
+          "supportedTexels": 0,
+          "supportedFraction": 0,
+          "reserveAppearance": []
+        },
+        {
+          "edge": 4,
+          "trainCameraCount": 0,
+          "supportedTexels": 0,
+          "supportedFraction": 0,
+          "reserveAppearance": []
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "building west of Kaishi; map six storeys inferred roof",
+      "rgb": [
+        0.23,
+        0.24,
+        0.23
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "building west of Kaishi; map six storeys facade 0",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "building west of Kaishi; map six storeys facade 1",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "building west of Kaishi; map six storeys facade 2",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "building west of Kaishi; map six storeys facade 3",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "Jin Yan building inferred roof",
+      "rgb": [
+        0.23,
+        0.24,
+        0.23
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "Jin Yan building facade 0",
+      "rgb": [
+        0.16044351385276137,
+        0.11129942002596886,
+        0.09151835879001373
+      ],
+      "roughness": 0.79,
+      "observedAtlas": "1156865542-face-0-dusk-consensus-private.png"
+    },
+    {
+      "name": "Jin Yan building facade 1",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "Jin Yan building facade 2",
+      "rgb": [
+        0.17343903880421097,
+        0.12613116199027097,
+        0.10489095327313465
+      ],
+      "roughness": 0.79,
+      "observedAtlas": "1156865542-face-2-dusk-consensus-private.png"
+    },
+    {
+      "name": "Jin Yan building facade 3",
+      "rgb": [
+        0.29765266912523664,
+        0.19397216841446904,
+        0.14799802670085124
+      ],
+      "roughness": 0.79,
+      "observedAtlas": "1156865542-face-3-dusk-consensus-private.png"
+    },
+    {
+      "name": "Jin Yan building facade 4",
+      "rgb": [
+        0.23489528791762052,
+        0.1717843833268661,
+        0.1360985539822753
+      ],
+      "roughness": 0.79,
+      "observedAtlas": "1156865542-face-4-dusk-consensus-private.png"
+    },
+    {
+      "name": "Jin Yan building facade 5",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "Jin Yan building facade 6",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "Jin Yan building facade 7",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "Jin Yan building facade 8",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "adjacent mapped building south of Bright inferred roof",
+      "rgb": [
+        0.23,
+        0.24,
+        0.23
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "adjacent mapped building south of Bright facade 0",
+      "rgb": [
+        0.2120443978333047,
+        0.23882801299944037,
+        0.2844520903123097
+      ],
+      "roughness": 0.79,
+      "observedAtlas": "1156865544-face-0-dusk-consensus-private.png"
+    },
+    {
+      "name": "adjacent mapped building south of Bright facade 1",
+      "rgb": [
+        0.25491588535767284,
+        0.2801243940308071,
+        0.329729061324538
+      ],
+      "roughness": 0.79,
+      "observedAtlas": "1156865544-face-1-dusk-consensus-private.png"
+    },
+    {
+      "name": "adjacent mapped building south of Bright facade 2",
+      "rgb": [
+        0.15105805044700465,
+        0.11392093851686434,
+        0.09387587225607781
+      ],
+      "roughness": 0.79,
+      "observedAtlas": "1156865544-face-2-dusk-consensus-private.png"
+    },
+    {
+      "name": "adjacent mapped building south of Bright facade 3",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    },
+    {
+      "name": "adjacent mapped building south of Bright facade 4",
+      "rgb": [
+        0.18993949870259125,
+        0.17261062707677471,
+        0.1483024886265502
+      ],
+      "roughness": 0.79
+    }
+  ],
+  "limits": "Map footprint candidate and source constrained translation only; inferred roof and facade planes, not surveyed. Raw whole reserve camera registrations not refined, no semantic reserve masking. Source consensus may contain imperfect projection and occlusion. Only 3+ agreeing static training pixels in texture, all other coverage physical fallback."
+}
