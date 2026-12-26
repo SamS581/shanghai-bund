@@ -1,0 +1,88 @@
+{
+  "trainColorSources": [
+    "owner-night-00",
+    "owner-night-02",
+    "owner-night-04",
+    "owner-night-05",
+    "owner-night-06"
+  ],
+  "candidateReserveColorSources": [
+    "owner-night-01",
+    "owner-night-03"
+  ],
+  "modifiedMaterialNames": [
+    "1672 projected 407 east dusk context glass curtainwall",
+    "1672 projected 407 east dusk context masonry with modeled windo",
+    "1672 projected 407 east dusk measured eastFacadeLandmarks",
+    "1672 projected 407 east dusk measured pearlLandmark",
+    "1672 projected 407 east dusk measured upperLandmarks",
+    "1672 projected 407 east dusk Pearl structural concrete"
+  ],
+  "materialSlots": 1112,
+  "limits": "Current exact modeled depth, new conservative alpha gates and source-view angle weights. Original authorized night imagery captured different exposures/lighting states. Night appearance on existing explicit 3D surfaces, not an exact reconstruction of lighting or geometry; source camera fits not globally unseen. Independent new-color reserve test is local image benchmark.",
+  "actualPreviewViews": [
+    {
+      "name": "owner-night-01-baseline-quality",
+      "seconds": 31.323872089385986,
+      "candidate": false,
+      "resolution": [
+        1024,
+        768
+      ]
+    },
+    {
+      "name": "owner-night-01-native-quality",
+      "seconds": 36.146124839782715,
+      "candidate": true,
+      "resolution": [
+        1024,
+        768
+      ]
+    },
+    {
+      "name": "owner-night-03-baseline-quality",
+      "seconds": 29.44727087020874,
+      "candidate": false,
+      "resolution": [
+        768,
+        1024
+      ]
+    },
+    {
+      "name": "owner-night-03-native-quality",
+      "seconds": 45.30748105049133,
+      "candidate": true,
+      "resolution": [
+        768,
+        1024
+      ]
+    },
+    {
+      "name": "walk-baseline-quality",
+      "seconds": 61.23100209236145,
+      "candidate": false,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "name": "walk-native-quality",
+      "seconds": 49.49632740020752,
+      "candidate": true,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "name": "walk-translated-native-quality",
+      "seconds": 67.77018857002258,
+      "candidate": true,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ]
+}
