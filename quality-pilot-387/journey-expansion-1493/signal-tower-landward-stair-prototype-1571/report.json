@@ -1,0 +1,179 @@
+{
+  "title": "Actual observed landward stair opening near the Bund Gutzlaff Signal Tower.\nGeometry split into source-constrained guard/upper notch and visibly inferred descent.\nDo not treat the descent or street connection as validated or construction CAD.",
+  "sourceAnchors": {
+    "north_near_guard_top": {
+      "worldXYZ": [
+        190.27018704282347,
+        -2.1639652223891424,
+        511.46951730419164
+      ],
+      "observationCount": 4,
+      "medianFitPixelError": 2.7890564169718486,
+      "medianLeaveOneViewOutPixelError": 3.8917050495171766,
+      "maxLeaveOneViewOutPixelError": 4.213724712849217
+    },
+    "north_near_curb_base": {
+      "worldXYZ": [
+        190.52490852743213,
+        -2.950074515314319,
+        511.36512048634
+      ],
+      "observationCount": 4,
+      "medianFitPixelError": 1.4152932215610057,
+      "medianLeaveOneViewOutPixelError": 2.013078584253843,
+      "maxLeaveOneViewOutPixelError": 3.961511601943227
+    },
+    "south_near_guard_corner": {
+      "worldXYZ": [
+        197.67812532590034,
+        -1.9980971282374351,
+        521.877653965135
+      ],
+      "observationCount": 4,
+      "medianFitPixelError": 3.7728246900069156,
+      "medianLeaveOneViewOutPixelError": 5.73299073140491,
+      "maxLeaveOneViewOutPixelError": 11.747494521600954
+    },
+    "south_far_guard_corner": {
+      "worldXYZ": [
+        193.6884979700511,
+        -2.026793042690779,
+        524.4991366150347
+      ],
+      "observationCount": 5,
+      "medianFitPixelError": 4.317393931437502,
+      "medianLeaveOneViewOutPixelError": 6.890816402505541,
+      "maxLeaveOneViewOutPixelError": 9.463411036453204
+    },
+    "north_far_coping_uncertain": {
+      "worldXYZ": [
+        187.4971844388766,
+        -1.8371211034621378,
+        512.4947105404278
+      ],
+      "observationCount": 3,
+      "medianFitPixelError": 2.748775639735289,
+      "medianLeaveOneViewOutPixelError": 11.647611546037442,
+      "maxLeaveOneViewOutPixelError": 15.934810729996036
+    },
+    "lower_plaza_far_tile_corner_uncertain": {
+      "worldXYZ": [
+        198.25867852897474,
+        -5.796475674085527,
+        548.5688357781817
+      ],
+      "observationCount": 4,
+      "medianFitPixelError": 5.001174307912919,
+      "medianLeaveOneViewOutPixelError": 8.244690870861081,
+      "maxLeaveOneViewOutPixelError": 12.864069289985654
+    }
+  },
+  "sourceCalibration": "west-full-feature-refine-1559",
+  "originWGS84": {
+    "lat": 31.239699856274573,
+    "lon": 121.48613468143118,
+    "metersPerDegLon": 95183.2,
+    "metersPerDegLat": 111324.7
+  },
+  "selectedGeometryScope": "near/south guard-top points and north curb-base selected as source-constrained; exact structural profile not surveyed",
+  "measuredCandidateDimensions": {
+    "nearGuardTopHorizontalSpanM": 12.775243964744812,
+    "southEndGuardTopSpanM": 4.773813750269881,
+    "projectedOpeningWidthAtSouthM": 4.770505251775686,
+    "southEndShearM": -0.17770021116022675,
+    "northTopToCurbBaseHeightDifferenceM": 0.7861092929251767
+  },
+  "notMeasured": [
+    "north-far fourth corner",
+    "net width between exact inner wall faces",
+    "complete tread count, rise/run, lower plaza elevation at stair foot",
+    "upper deck connection to public ferry terminal doorway"
+  ],
+  "openingLocalS_T": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      12.775243964744812,
+      0.0
+    ],
+    [
+      12.597543753584585,
+      4.770505251775686
+    ],
+    [
+      0.0,
+      4.770505251775686
+    ]
+  ],
+  "frameOriginXYZ": [
+    190.27018704282347,
+    -2.1639652223891424,
+    511.46951730419164
+  ],
+  "longitudinalDirectionXZ": [
+    0.5798666783601302,
+    0.8147113816116659
+  ],
+  "landwardDirectionXZ": [
+    -0.8147113816116659,
+    0.5798666783601302
+  ],
+  "northFarInferredXYZ": [
+    186.3836021181636,
+    -2.1639652223891424,
+    514.2357743386384
+  ],
+  "geometryFiles": {
+    "source-constrained-guard.obj": [
+      320,
+      240
+    ],
+    "upper-notch-context-inferred.obj": [
+      16,
+      16
+    ],
+    "unselected-descent-proxy.obj": [
+      416,
+      416
+    ]
+  },
+  "unselectedProxyParameters": {
+    "status": "disabled until further evidence",
+    "upperFloorYFromCurbCandidate": -2.950074515314319,
+    "lowerFloorYFromUncertainDistantTile": -5.796475674085527,
+    "nominalDropM": 2.846401158771208,
+    "nominalRunM": 7.026384180609647,
+    "nominalStepCount": 17,
+    "nominalStepRiserM": 0.16743536228065928,
+    "routeLocalST": [
+      [
+        -1.45,
+        -0.8
+      ],
+      [
+        -1.45,
+        2.385252625887843
+      ],
+      [
+        0,
+        2.385252625887843
+      ],
+      [
+        7.026384180609647,
+        2.385252625887843
+      ],
+      [
+        12.097543753584585,
+        2.385252625887843
+      ]
+    ]
+  },
+  "validation": {
+    "routeCenterlineSamples": 404,
+    "openingLateralSupportSamples": 609,
+    "northApproachSamples": 201
+  },
+  "limits": "Test ensures authored descending geometry lies wholly within the plan opening, and candidate path only passes from the north opening, not near/south guarded perimeter. Does NOT validate collision against external existing promenade mesh, actual stair count/level, accessibility or continuous lower street sidewalk access to ferry. Upper context strip is a separate patch needing cutout integration. No render or photorealism claim."
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "case": "aerial-improved-day",
+    "actualRender": true,
+    "cameraWorldM": [
+      874.2232341982018,
+      95.3020433957275,
+      -231.56733073825637
+    ],
+    "seconds": 59.54279899597168,
+    "islandTriangleCount": 102174,
+    "towerFacadeCount": 17,
+    "sourceBandCounts": [
+      44,
+      41
+    ],
+    "wholeReserveCamera": false,
+    "hiddenOldTowerObjects": [
+      "solid east context 164968674",
+      "solid east context 423304682",
+      "solid east context 255624910",
+      "solid east context 40779113"
+    ],
+    "oldMaterialOverrides": [
+      "measured eastFacadeLandmarks",
+      "measured upperLandmarks",
+      "solid east context 135635393",
+      "solid east context 281583582"
+    ],
+    "terrainCutFaces": 6,
+    "terrainCutAreaM2Approx": 1063.120701611524,
+    "appleTriangles": 88762,
+    "mallFaces": 24,
+    "limits": "Actual physical candidate. Central ornaments source-informed approximation; near buildings other than two IFC towers still generic, vehicle traffic/crowds not represented. Night color atlas limited; exact IFC taper and calibrated photometry unresolved."
+  },
+  {
+    "case": "ring-eye-ifc-night",
+    "actualRender": true,
+    "cameraWorldM": [
+      915.973656366784,
+      6.120000000000001,
+      -100.8170805680358
+    ],
+    "seconds": 63.62803888320923,
+    "islandTriangleCount": 102174,
+    "towerFacadeCount": 17,
+    "sourceBandCounts": [
+      44,
+      41
+    ],
+    "wholeReserveCamera": false,
+    "hiddenOldTowerObjects": [
+      "solid east context 164968674",
+      "solid east context 423304682",
+      "solid east context 255624910",
+      "solid east context 40779113"
+    ],
+    "oldMaterialOverrides": [
+      "measured eastFacadeLandmarks",
+      "measured upperLandmarks",
+      "solid east context 135635393",
+      "solid east context 281583582"
+    ],
+    "terrainCutFaces": 6,
+    "terrainCutAreaM2Approx": 1063.120701611524,
+    "appleTriangles": 88762,
+    "mallFaces": 24,
+    "limits": "Actual physical candidate. Central ornaments source-informed approximation; near buildings other than two IFC towers still generic, vehicle traffic/crowds not represented. Night color atlas limited; exact IFC taper and calibrated photometry unresolved."
+  }
+]

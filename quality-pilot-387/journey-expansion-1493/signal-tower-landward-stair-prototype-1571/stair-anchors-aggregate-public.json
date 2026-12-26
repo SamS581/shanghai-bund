@@ -1,0 +1,78 @@
+{
+  "source": "November 2026 training-only calibrated west panoramas; no holdout images used",
+  "cameraCalibration": "west-full-feature-refine-1559",
+  "perspectiveSizePx": [
+    800,
+    540
+  ],
+  "focalPx": 350,
+  "anchors": {
+    "north_near_guard_top": {
+      "worldXYZ": [
+        190.27018704282347,
+        -2.1639652223891424,
+        511.46951730419164
+      ],
+      "observationCount": 4,
+      "medianFitPixelError": 2.7890564169718486,
+      "medianLeaveOneViewOutPixelError": 3.8917050495171766,
+      "maxLeaveOneViewOutPixelError": 4.213724712849217
+    },
+    "north_near_curb_base": {
+      "worldXYZ": [
+        190.52490852743213,
+        -2.950074515314319,
+        511.36512048634
+      ],
+      "observationCount": 4,
+      "medianFitPixelError": 1.4152932215610057,
+      "medianLeaveOneViewOutPixelError": 2.013078584253843,
+      "maxLeaveOneViewOutPixelError": 3.961511601943227
+    },
+    "south_near_guard_corner": {
+      "worldXYZ": [
+        197.67812532590034,
+        -1.9980971282374351,
+        521.877653965135
+      ],
+      "observationCount": 4,
+      "medianFitPixelError": 3.7728246900069156,
+      "medianLeaveOneViewOutPixelError": 5.73299073140491,
+      "maxLeaveOneViewOutPixelError": 11.747494521600954
+    },
+    "south_far_guard_corner": {
+      "worldXYZ": [
+        193.6884979700511,
+        -2.026793042690779,
+        524.4991366150347
+      ],
+      "observationCount": 5,
+      "medianFitPixelError": 4.317393931437502,
+      "medianLeaveOneViewOutPixelError": 6.890816402505541,
+      "maxLeaveOneViewOutPixelError": 9.463411036453204
+    },
+    "north_far_coping_uncertain": {
+      "worldXYZ": [
+        187.4971844388766,
+        -1.8371211034621378,
+        512.4947105404278
+      ],
+      "observationCount": 3,
+      "medianFitPixelError": 2.748775639735289,
+      "medianLeaveOneViewOutPixelError": 11.647611546037442,
+      "maxLeaveOneViewOutPixelError": 15.934810729996036
+    },
+    "lower_plaza_far_tile_corner_uncertain": {
+      "worldXYZ": [
+        198.25867852897474,
+        -5.796475674085527,
+        548.5688357781817
+      ],
+      "observationCount": 4,
+      "medianFitPixelError": 5.001174307912919,
+      "medianLeaveOneViewOutPixelError": 8.244690870861081,
+      "maxLeaveOneViewOutPixelError": 12.864069289985654
+    }
+  },
+  "limits": "Manual static appearance correspondences. LOO at same training cameras is a point consistency test, not true independent-photo validation. Lower plaza tile and north-far coping uncertain, retained only as nonselected hypotheses."
+}

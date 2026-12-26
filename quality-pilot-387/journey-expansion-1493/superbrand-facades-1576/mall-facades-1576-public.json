@@ -1,0 +1,640 @@
+{
+  "mappedWay": "40779113",
+  "heightCandidateM": 50.176373453292236,
+  "daySourceTexels": 80656,
+  "daySourceAreaM2": 2055.448875286665,
+  "nightSupportedTexels": 392821,
+  "nightSupportedAreaM2": 10025.976076828354,
+  "projectedAdExcludedTexels": 199333,
+  "faces": [
+    {
+      "edge": 0,
+      "startXZ": [
+        888.8795989596033,
+        134.519899760111
+      ],
+      "endXZ": [
+        737.3384262399534,
+        210.99996866002374
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 1061,
+      "atlasHeight": 314,
+      "dayTexture": "face-00-day-private.png",
+      "nightTexture": "face-00-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 25876,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 1,
+      "startXZ": [
+        737.3384262399534,
+        210.99996866002374
+      ],
+      "endXZ": [
+        712.8287522396132,
+        161.47160962985402
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 346,
+      "atlasHeight": 314,
+      "dayTexture": "face-01-day-private.png",
+      "nightTexture": "face-01-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 2,
+      "startXZ": [
+        712.8287522396132,
+        161.47160962985402
+      ],
+      "endXZ": [
+        715.1321856794787,
+        159.9353287700941
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 18,
+      "atlasHeight": 314,
+      "dayTexture": "face-02-day-private.png",
+      "nightTexture": "face-02-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 3,
+      "startXZ": [
+        715.1321856794787,
+        159.9353287700941
+      ],
+      "endXZ": [
+        711.6579988801343,
+        154.9145847999559
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 39,
+      "atlasHeight": 314,
+      "dayTexture": "face-03-day-private.png",
+      "nightTexture": "face-03-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 4,
+      "startXZ": [
+        711.6579988801343,
+        154.9145847999559
+      ],
+      "endXZ": [
+        708.3170685596419,
+        148.45775220004214
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 46,
+      "atlasHeight": 314,
+      "dayTexture": "face-04-day-private.png",
+      "nightTexture": "face-04-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 5,
+      "startXZ": [
+        708.3170685596419,
+        148.45775220004214
+      ],
+      "endXZ": [
+        706.0612267196564,
+        138.89496046982276
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 62,
+      "atlasHeight": 314,
+      "dayTexture": "face-05-day-private.png",
+      "nightTexture": "face-05-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 6,
+      "startXZ": [
+        706.0612267196564,
+        138.89496046982276
+      ],
+      "endXZ": [
+        701.597134639565,
+        138.75023836010905
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 28,
+      "atlasHeight": 314,
+      "dayTexture": "face-06-day-private.png",
+      "nightTexture": "face-06-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 7,
+      "startXZ": [
+        701.597134639565,
+        138.75023836010905
+      ],
+      "endXZ": [
+        700.3216797595388,
+        135.42162982997007
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 23,
+      "atlasHeight": 314,
+      "dayTexture": "face-07-day-private.png",
+      "nightTexture": "face-07-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 8,
+      "startXZ": [
+        700.3216797595388,
+        135.42162982997007
+      ],
+      "endXZ": [
+        699.3032195191345,
+        129.81086495005593
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 36,
+      "atlasHeight": 314,
+      "dayTexture": "face-08-day-private.png",
+      "nightTexture": "face-08-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 9,
+      "startXZ": [
+        699.3032195191345,
+        129.81086495005593
+      ],
+      "endXZ": [
+        700.3216797595388,
+        120.87149154000281
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 57,
+      "atlasHeight": 314,
+      "dayTexture": "face-09-day-private.png",
+      "nightTexture": "face-09-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 10,
+      "startXZ": [
+        700.3216797595388,
+        120.87149154000281
+      ],
+      "endXZ": [
+        705.680493919265,
+        112.95630537005329
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 60,
+      "atlasHeight": 314,
+      "dayTexture": "face-10-day-private.png",
+      "nightTexture": "face-10-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 11,
+      "startXZ": [
+        705.680493919265,
+        112.95630537005329
+      ],
+      "endXZ": [
+        718.1970847201269,
+        105.29716600993193
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 92,
+      "atlasHeight": 314,
+      "dayTexture": "face-11-day-private.png",
+      "nightTexture": "face-11-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 22338,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 569.3453657426824,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 8
+    },
+    {
+      "edge": 12,
+      "startXZ": [
+        718.1970847201269,
+        105.29716600993193
+      ],
+      "endXZ": [
+        728.8004931995969,
+        102.9148174297769
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 68,
+      "atlasHeight": 314,
+      "dayTexture": "face-12-day-private.png",
+      "nightTexture": "face-12-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 18416,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 470.3221232114166,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 8
+    },
+    {
+      "edge": 13,
+      "startXZ": [
+        728.8004931995969,
+        102.9148174297769
+      ],
+      "endXZ": [
+        744.0488418392429,
+        100.91097283009006
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 97,
+      "atlasHeight": 314,
+      "dayTexture": "face-13-day-private.png",
+      "nightTexture": "face-13-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 21911,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 555.1379704554722,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 8
+    },
+    {
+      "edge": 14,
+      "startXZ": [
+        744.0488418392429,
+        100.91097283009006
+      ],
+      "endXZ": [
+        756.7177257591792,
+        104.57355545978135
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 83,
+      "atlasHeight": 314,
+      "dayTexture": "face-14-day-private.png",
+      "nightTexture": "face-14-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 15,
+      "startXZ": [
+        756.7177257591792,
+        104.57355545978135
+      ],
+      "endXZ": [
+        762.6952307200485,
+        108.43652254983681
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 45,
+      "atlasHeight": 314,
+      "dayTexture": "face-15-day-private.png",
+      "nightTexture": "face-15-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 16,
+      "startXZ": [
+        762.6952307200485,
+        108.43652254983681
+      ],
+      "endXZ": [
+        765.8457946396688,
+        103.38238117009934
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 38,
+      "atlasHeight": 314,
+      "dayTexture": "face-16-day-private.png",
+      "nightTexture": "face-16-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 17,
+      "startXZ": [
+        765.8457946396688,
+        103.38238117009934
+      ],
+      "endXZ": [
+        756.6320608802071,
+        86.37196700985739
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 121,
+      "atlasHeight": 314,
+      "dayTexture": "face-17-day-private.png",
+      "nightTexture": "face-17-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 0
+    },
+    {
+      "edge": 18,
+      "startXZ": [
+        756.6320608802071,
+        86.37196700985739
+      ],
+      "endXZ": [
+        847.2464672800229,
+        40.79563482999287
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 634,
+      "atlasHeight": 314,
+      "dayTexture": "face-18-day-private.png",
+      "nightTexture": "face-18-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 162065,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 4143.226918326741,
+      "excludedProjectedAdTexels": 0,
+      "nightTrainingViews": 8
+    },
+    {
+      "edge": 19,
+      "startXZ": [
+        847.2464672800229,
+        40.79563482999287
+      ],
+      "endXZ": [
+        896.7131763198444,
+        15.903431909796177
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 347,
+      "atlasHeight": 314,
+      "dayTexture": "face-19-day-private.png",
+      "nightTexture": "face-19-night-private.png",
+      "daySourceTexels": 48103,
+      "nightSupportedTexels": 56151,
+      "daySourceAreaM2": 1226.7025007703755,
+      "nightSupportedAreaM2": 1431.9392162808424,
+      "excludedProjectedAdTexels": 34149,
+      "nightTrainingViews": 8
+    },
+    {
+      "edge": 20,
+      "startXZ": [
+        896.7131763198444,
+        15.903431909796177
+      ],
+      "endXZ": [
+        913.9318172001969,
+        27.982161859754182
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 132,
+      "atlasHeight": 314,
+      "dayTexture": "face-20-day-private.png",
+      "nightTexture": "face-20-night-private.png",
+      "daySourceTexels": 23956,
+      "nightSupportedTexels": 23447,
+      "daySourceAreaM2": 609.9671076247877,
+      "nightSupportedAreaM2": 597.0069616162295,
+      "excludedProjectedAdTexels": 10159,
+      "nightTrainingViews": 8
+    },
+    {
+      "edge": 21,
+      "startXZ": [
+        913.9318172001969,
+        27.982161859754182
+      ],
+      "endXZ": [
+        933.4824464800721,
+        41.70849736998204
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 150,
+      "atlasHeight": 314,
+      "dayTexture": "face-21-day-private.png",
+      "nightTexture": "face-21-night-private.png",
+      "daySourceTexels": 8597,
+      "nightSupportedTexels": 15663,
+      "daySourceAreaM2": 218.77926689150198,
+      "nightSupportedAreaM2": 398.5971452043265,
+      "excludedProjectedAdTexels": 20532,
+      "nightTrainingViews": 8
+    },
+    {
+      "edge": 22,
+      "startXZ": [
+        933.4824464800721,
+        41.70849736998204
+      ],
+      "endXZ": [
+        935.1195975189145,
+        129.93332211990497
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 552,
+      "atlasHeight": 314,
+      "dayTexture": "face-22-day-private.png",
+      "nightTexture": "face-22-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 72830,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 1860.4003759906432,
+      "excludedProjectedAdTexels": 87009,
+      "nightTrainingViews": 8
+    },
+    {
+      "edge": 23,
+      "startXZ": [
+        935.1195975189145,
+        129.93332211990497
+      ],
+      "endXZ": [
+        888.8795989596033,
+        134.519899760111
+      ],
+      "bottomY": -3.43,
+      "topY": 46.746373453292236,
+      "atlasWidth": 291,
+      "atlasHeight": 314,
+      "dayTexture": "face-23-day-private.png",
+      "nightTexture": "face-23-night-private.png",
+      "daySourceTexels": 0,
+      "nightSupportedTexels": 0,
+      "daySourceAreaM2": 0.0,
+      "nightSupportedAreaM2": 0.0,
+      "excludedProjectedAdTexels": 21608,
+      "nightTrainingViews": 0
+    }
+  ],
+  "holdouts": [
+    {
+      "holdoutIndex": 0,
+      "supportedPixels": 4209,
+      "atlasMAE": 0.22285421192646027,
+      "nearestMAE": 0.24628829956054688
+    },
+    {
+      "holdoutIndex": 2,
+      "supportedPixels": 4451,
+      "atlasMAE": 0.20769216120243073,
+      "nearestMAE": 0.22899195551872253
+    },
+    {
+      "holdoutIndex": 4,
+      "supportedPixels": 10428,
+      "atlasMAE": 0.11784661561250687,
+      "nearestMAE": 0.14748339354991913
+    },
+    {
+      "holdoutIndex": 6,
+      "supportedPixels": 32069,
+      "atlasMAE": 0.17734044790267944,
+      "nearestMAE": 0.19176115095615387
+    },
+    {
+      "holdoutIndex": 9,
+      "supportedPixels": 16383,
+      "atlasMAE": 0.09613624215126038,
+      "nearestMAE": 0.13637571036815643
+    },
+    {
+      "holdoutIndex": 11,
+      "supportedPixels": 4263,
+      "atlasMAE": 0.15931950509548187,
+      "nearestMAE": 0.18294520676136017
+    },
+    {
+      "holdoutIndex": 13,
+      "supportedPixels": 4929,
+      "atlasMAE": 0.18534643948078156,
+      "nearestMAE": 0.20399264991283417
+    },
+    {
+      "holdoutIndex": 15,
+      "supportedPixels": 14156,
+      "atlasMAE": 0.10872241854667664,
+      "nearestMAE": 0.14150936901569366
+    },
+    {
+      "holdoutIndex": 18,
+      "supportedPixels": 26185,
+      "atlasMAE": 0.07599466294050217,
+      "nearestMAE": 0.07048499584197998
+    },
+    {
+      "holdoutIndex": 20,
+      "supportedPixels": 36122,
+      "atlasMAE": 0.14569731056690216,
+      "nearestMAE": 0.1945793777704239
+    },
+    {
+      "holdoutIndex": 22,
+      "supportedPixels": 7254,
+      "atlasMAE": 0.10554555058479309,
+      "nearestMAE": 0.14324700832366943
+    },
+    {
+      "holdoutIndex": 25,
+      "supportedPixels": 4385,
+      "atlasMAE": 0.18892182409763336,
+      "nearestMAE": 0.21087725460529327
+    }
+  ],
+  "meanNightMAE": 0.14928478250900903,
+  "meanNearestMAE": 0.17487803101539612,
+  "limits": "Approximate static mapped envelope, archival day appearance single reference only. 2026 night three-view gated RGB, dynamic displays manually masked in common projection and saturation gated; no guarantee all content excluded. Holdouts comparison on eligible support, not whole-image visual fidelity."
+}

@@ -1,0 +1,529 @@
+{
+  "cameraNetworkLengthM": 337.652099609375,
+  "atlasLengthM": 337.65000000000003,
+  "atlasWidthCandidateM": 16.0,
+  "texelPitchM": 0.025,
+  "atlasSize": [
+    640,
+    13506
+  ],
+  "sourceSupportedTexels": 5787224,
+  "sourceSupportedAreaM2": 3617.0150000000003,
+  "anySingleSourceAreaM2": 4636.726250000001,
+  "meanContributorsSupported": 4.679478451153783,
+  "meshVertices": 22341,
+  "meshTriangles": 43264,
+  "rows": [
+    {
+      "stationM": 2.0,
+      "sourceViews": 6,
+      "supportedTexels": 70386,
+      "sourcePixels": 90312
+    },
+    {
+      "stationM": 6.0,
+      "sourceViews": 7,
+      "supportedTexels": 73525,
+      "sourcePixels": 89172
+    },
+    {
+      "stationM": 10.0,
+      "sourceViews": 8,
+      "supportedTexels": 85620,
+      "sourcePixels": 92346
+    },
+    {
+      "stationM": 14.0,
+      "sourceViews": 9,
+      "supportedTexels": 83709,
+      "sourcePixels": 91251
+    },
+    {
+      "stationM": 18.0,
+      "sourceViews": 9,
+      "supportedTexels": 76542,
+      "sourcePixels": 92215
+    },
+    {
+      "stationM": 22.0,
+      "sourceViews": 9,
+      "supportedTexels": 94127,
+      "sourcePixels": 100246
+    },
+    {
+      "stationM": 26.0,
+      "sourceViews": 9,
+      "supportedTexels": 99384,
+      "sourcePixels": 102351
+    },
+    {
+      "stationM": 30.0,
+      "sourceViews": 9,
+      "supportedTexels": 85873,
+      "sourcePixels": 98963
+    },
+    {
+      "stationM": 34.0,
+      "sourceViews": 9,
+      "supportedTexels": 69493,
+      "sourcePixels": 87865
+    },
+    {
+      "stationM": 38.0,
+      "sourceViews": 9,
+      "supportedTexels": 74507,
+      "sourcePixels": 83182
+    },
+    {
+      "stationM": 42.0,
+      "sourceViews": 9,
+      "supportedTexels": 72838,
+      "sourcePixels": 91665
+    },
+    {
+      "stationM": 46.0,
+      "sourceViews": 9,
+      "supportedTexels": 82161,
+      "sourcePixels": 98147
+    },
+    {
+      "stationM": 50.0,
+      "sourceViews": 9,
+      "supportedTexels": 83849,
+      "sourcePixels": 96121
+    },
+    {
+      "stationM": 54.0,
+      "sourceViews": 9,
+      "supportedTexels": 67758,
+      "sourcePixels": 80503
+    },
+    {
+      "stationM": 58.0,
+      "sourceViews": 9,
+      "supportedTexels": 84634,
+      "sourcePixels": 90739
+    },
+    {
+      "stationM": 62.0,
+      "sourceViews": 9,
+      "supportedTexels": 58319,
+      "sourcePixels": 72812
+    },
+    {
+      "stationM": 66.0,
+      "sourceViews": 9,
+      "supportedTexels": 78844,
+      "sourcePixels": 89686
+    },
+    {
+      "stationM": 70.0,
+      "sourceViews": 9,
+      "supportedTexels": 77899,
+      "sourcePixels": 87627
+    },
+    {
+      "stationM": 74.0,
+      "sourceViews": 9,
+      "supportedTexels": 80549,
+      "sourcePixels": 91077
+    },
+    {
+      "stationM": 78.0,
+      "sourceViews": 9,
+      "supportedTexels": 83775,
+      "sourcePixels": 100691
+    },
+    {
+      "stationM": 82.0,
+      "sourceViews": 9,
+      "supportedTexels": 94702,
+      "sourcePixels": 102400
+    },
+    {
+      "stationM": 86.0,
+      "sourceViews": 9,
+      "supportedTexels": 83870,
+      "sourcePixels": 96164
+    },
+    {
+      "stationM": 90.0,
+      "sourceViews": 9,
+      "supportedTexels": 83738,
+      "sourcePixels": 90281
+    },
+    {
+      "stationM": 94.0,
+      "sourceViews": 9,
+      "supportedTexels": 76118,
+      "sourcePixels": 84521
+    },
+    {
+      "stationM": 98.0,
+      "sourceViews": 9,
+      "supportedTexels": 81005,
+      "sourcePixels": 100579
+    },
+    {
+      "stationM": 102.0,
+      "sourceViews": 9,
+      "supportedTexels": 78256,
+      "sourcePixels": 95764
+    },
+    {
+      "stationM": 106.0,
+      "sourceViews": 9,
+      "supportedTexels": 84775,
+      "sourcePixels": 100978
+    },
+    {
+      "stationM": 110.0,
+      "sourceViews": 9,
+      "supportedTexels": 86794,
+      "sourcePixels": 100449
+    },
+    {
+      "stationM": 114.0,
+      "sourceViews": 9,
+      "supportedTexels": 87279,
+      "sourcePixels": 100849
+    },
+    {
+      "stationM": 118.0,
+      "sourceViews": 9,
+      "supportedTexels": 61138,
+      "sourcePixels": 89303
+    },
+    {
+      "stationM": 122.0,
+      "sourceViews": 9,
+      "supportedTexels": 68746,
+      "sourcePixels": 94416
+    },
+    {
+      "stationM": 126.0,
+      "sourceViews": 9,
+      "supportedTexels": 91354,
+      "sourcePixels": 102275
+    },
+    {
+      "stationM": 130.0,
+      "sourceViews": 9,
+      "supportedTexels": 75497,
+      "sourcePixels": 95571
+    },
+    {
+      "stationM": 134.0,
+      "sourceViews": 9,
+      "supportedTexels": 69062,
+      "sourcePixels": 89374
+    },
+    {
+      "stationM": 138.0,
+      "sourceViews": 9,
+      "supportedTexels": 56493,
+      "sourcePixels": 84431
+    },
+    {
+      "stationM": 142.0,
+      "sourceViews": 9,
+      "supportedTexels": 73614,
+      "sourcePixels": 84613
+    },
+    {
+      "stationM": 146.0,
+      "sourceViews": 9,
+      "supportedTexels": 65578,
+      "sourcePixels": 80289
+    },
+    {
+      "stationM": 150.0,
+      "sourceViews": 9,
+      "supportedTexels": 65182,
+      "sourcePixels": 91869
+    },
+    {
+      "stationM": 154.0,
+      "sourceViews": 9,
+      "supportedTexels": 63256,
+      "sourcePixels": 86451
+    },
+    {
+      "stationM": 158.0,
+      "sourceViews": 9,
+      "supportedTexels": 69305,
+      "sourcePixels": 89051
+    },
+    {
+      "stationM": 162.0,
+      "sourceViews": 9,
+      "supportedTexels": 68901,
+      "sourcePixels": 92788
+    },
+    {
+      "stationM": 166.0,
+      "sourceViews": 9,
+      "supportedTexels": 43202,
+      "sourcePixels": 83923
+    },
+    {
+      "stationM": 170.0,
+      "sourceViews": 9,
+      "supportedTexels": 36147,
+      "sourcePixels": 67012
+    },
+    {
+      "stationM": 174.0,
+      "sourceViews": 9,
+      "supportedTexels": 48734,
+      "sourcePixels": 70744
+    },
+    {
+      "stationM": 178.0,
+      "sourceViews": 9,
+      "supportedTexels": 32423,
+      "sourcePixels": 59870
+    },
+    {
+      "stationM": 182.0,
+      "sourceViews": 9,
+      "supportedTexels": 15434,
+      "sourcePixels": 55645
+    },
+    {
+      "stationM": 186.0,
+      "sourceViews": 9,
+      "supportedTexels": 16058,
+      "sourcePixels": 47253
+    },
+    {
+      "stationM": 190.0,
+      "sourceViews": 9,
+      "supportedTexels": 36054,
+      "sourcePixels": 63901
+    },
+    {
+      "stationM": 194.0,
+      "sourceViews": 9,
+      "supportedTexels": 54855,
+      "sourcePixels": 75027
+    },
+    {
+      "stationM": 198.0,
+      "sourceViews": 9,
+      "supportedTexels": 42507,
+      "sourcePixels": 59724
+    },
+    {
+      "stationM": 202.0,
+      "sourceViews": 9,
+      "supportedTexels": 35862,
+      "sourcePixels": 63612
+    },
+    {
+      "stationM": 206.0,
+      "sourceViews": 9,
+      "supportedTexels": 51055,
+      "sourcePixels": 76363
+    },
+    {
+      "stationM": 210.0,
+      "sourceViews": 9,
+      "supportedTexels": 64054,
+      "sourcePixels": 79559
+    },
+    {
+      "stationM": 214.0,
+      "sourceViews": 9,
+      "supportedTexels": 61231,
+      "sourcePixels": 81824
+    },
+    {
+      "stationM": 218.0,
+      "sourceViews": 9,
+      "supportedTexels": 57665,
+      "sourcePixels": 82592
+    },
+    {
+      "stationM": 222.0,
+      "sourceViews": 9,
+      "supportedTexels": 59313,
+      "sourcePixels": 80950
+    },
+    {
+      "stationM": 226.0,
+      "sourceViews": 9,
+      "supportedTexels": 68977,
+      "sourcePixels": 86480
+    },
+    {
+      "stationM": 230.0,
+      "sourceViews": 9,
+      "supportedTexels": 90053,
+      "sourcePixels": 95632
+    },
+    {
+      "stationM": 234.0,
+      "sourceViews": 9,
+      "supportedTexels": 82990,
+      "sourcePixels": 97509
+    },
+    {
+      "stationM": 238.0,
+      "sourceViews": 9,
+      "supportedTexels": 61334,
+      "sourcePixels": 90434
+    },
+    {
+      "stationM": 242.0,
+      "sourceViews": 9,
+      "supportedTexels": 50945,
+      "sourcePixels": 97718
+    },
+    {
+      "stationM": 246.0,
+      "sourceViews": 9,
+      "supportedTexels": 52720,
+      "sourcePixels": 101634
+    },
+    {
+      "stationM": 250.0,
+      "sourceViews": 9,
+      "supportedTexels": 59484,
+      "sourcePixels": 99437
+    },
+    {
+      "stationM": 254.0,
+      "sourceViews": 9,
+      "supportedTexels": 53825,
+      "sourcePixels": 100680
+    },
+    {
+      "stationM": 258.0,
+      "sourceViews": 9,
+      "supportedTexels": 25112,
+      "sourcePixels": 87929
+    },
+    {
+      "stationM": 262.0,
+      "sourceViews": 9,
+      "supportedTexels": 44287,
+      "sourcePixels": 96247
+    },
+    {
+      "stationM": 266.0,
+      "sourceViews": 9,
+      "supportedTexels": 67359,
+      "sourcePixels": 87226
+    },
+    {
+      "stationM": 270.0,
+      "sourceViews": 9,
+      "supportedTexels": 65850,
+      "sourcePixels": 92887
+    },
+    {
+      "stationM": 274.0,
+      "sourceViews": 9,
+      "supportedTexels": 68919,
+      "sourcePixels": 80806
+    },
+    {
+      "stationM": 278.0,
+      "sourceViews": 9,
+      "supportedTexels": 69014,
+      "sourcePixels": 78080
+    },
+    {
+      "stationM": 282.0,
+      "sourceViews": 9,
+      "supportedTexels": 56999,
+      "sourcePixels": 81075
+    },
+    {
+      "stationM": 286.0,
+      "sourceViews": 9,
+      "supportedTexels": 64020,
+      "sourcePixels": 82914
+    },
+    {
+      "stationM": 290.0,
+      "sourceViews": 9,
+      "supportedTexels": 64667,
+      "sourcePixels": 84599
+    },
+    {
+      "stationM": 294.0,
+      "sourceViews": 9,
+      "supportedTexels": 73810,
+      "sourcePixels": 89012
+    },
+    {
+      "stationM": 298.0,
+      "sourceViews": 8,
+      "supportedTexels": 79809,
+      "sourcePixels": 88648
+    },
+    {
+      "stationM": 302.0,
+      "sourceViews": 9,
+      "supportedTexels": 78271,
+      "sourcePixels": 88682
+    },
+    {
+      "stationM": 306.0,
+      "sourceViews": 9,
+      "supportedTexels": 82714,
+      "sourcePixels": 96219
+    },
+    {
+      "stationM": 310.0,
+      "sourceViews": 9,
+      "supportedTexels": 72833,
+      "sourcePixels": 92265
+    },
+    {
+      "stationM": 314.0,
+      "sourceViews": 9,
+      "supportedTexels": 87787,
+      "sourcePixels": 97599
+    },
+    {
+      "stationM": 318.0,
+      "sourceViews": 9,
+      "supportedTexels": 86405,
+      "sourcePixels": 100194
+    },
+    {
+      "stationM": 322.0,
+      "sourceViews": 9,
+      "supportedTexels": 87478,
+      "sourcePixels": 96122
+    },
+    {
+      "stationM": 326.0,
+      "sourceViews": 8,
+      "supportedTexels": 83762,
+      "sourcePixels": 89326
+    },
+    {
+      "stationM": 330.0,
+      "sourceViews": 7,
+      "supportedTexels": 80308,
+      "sourcePixels": 89942
+    },
+    {
+      "stationM": 334.0,
+      "sourceViews": 6,
+      "supportedTexels": 74714,
+      "sourcePixels": 84170
+    },
+    {
+      "stationM": 336.82501220703125,
+      "sourceViews": 6,
+      "supportedTexels": 29729,
+      "sourcePixels": 37910
+    }
+  ],
+  "limits": "Curvilinear chart follows camera path; atlas area uses nominal chart area, not surveyed projected physical area. Ground profile fitted by source image agreement and independent geometry reserve, pose/semantic masks uncertain. Three training color agreeing observations required, no holdout images in bake. Source appearance dusk, not physical albedo. Chart width not walkable area."
+}

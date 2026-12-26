@@ -1,0 +1,400 @@
+{
+  "status": "standalone physical exterior candidate, not surveyed or validated in integrated renderer",
+  "coordinateFrame": "existing x east/y up/z south",
+  "centerXZ": [
+    1032.2732161435679,
+    40.55115296510121
+  ],
+  "sourceCircleRadiusM": 17.487259529108083,
+  "circleFitRMSEM": 0.0027164289991642105,
+  "circleFitMaxM": 0.005664023464262868,
+  "sourceShapeWay": "255624910",
+  "legacyObjectToExclude": {
+    "osmWay": "255624910",
+    "reason": "location=underground, layer=-2, level=-2; way coincides exactly with pedestrian area 166128036, not 10m glass pavilion"
+  },
+  "terrainCutRequired": {
+    "courtPolygonXZ": [
+      [
+        1017.3198090391436,
+        31.488889909997155
+      ],
+      [
+        1015.8635060790331,
+        34.50578928005301
+      ],
+      [
+        1015.0163755992781,
+        37.745338049942234
+      ],
+      [
+        1014.7974542401014,
+        41.196403749930234
+      ],
+      [
+        1015.2162603195851,
+        44.391422640090084
+      ],
+      [
+        1016.2061655989795,
+        47.463984360005405
+      ],
+      [
+        1018.1954944799086,
+        50.926182530123505
+      ],
+      [
+        1020.2228966399298,
+        53.219471350028776
+      ],
+      [
+        1022.6024766393325,
+        55.12312372012678
+      ],
+      [
+        1026.581134399838,
+        57.08243844008424
+      ],
+      [
+        1032.2730897600757,
+        58.039830859802784
+      ],
+      [
+        1035.4046170394734,
+        57.761519110109944
+      ],
+      [
+        1040.6872846396623,
+        55.880131679876634
+      ],
+      [
+        1043.7997752801905,
+        53.6981675600858
+      ],
+      [
+        1046.4934598398822,
+        50.725798069759314
+      ],
+      [
+        1048.4447154390136,
+        47.21907001991185
+      ],
+      [
+        1049.7201703190397,
+        41.76415971984151
+      ],
+      [
+        1049.62498711928,
+        38.39102130997316
+      ],
+      [
+        1047.9687994402152,
+        32.84705125004857
+      ],
+      [
+        1046.388758319335,
+        30.230920799930082
+      ],
+      [
+        1042.019849439003,
+        26.033979609926813
+      ],
+      [
+        1039.1262801590046,
+        24.464301339776622
+      ],
+      [
+        1036.0804177599314,
+        23.484643979797887
+      ],
+      [
+        1032.9108172000886,
+        23.07274259012593
+      ],
+      [
+        1028.6466098389515,
+        23.440114100068516
+      ],
+      [
+        1023.3449055998929,
+        25.51075352014042
+      ],
+      [
+        1019.4804676793696,
+        28.62784511978511
+      ]
+    ],
+    "stepEndpointsXZ": [
+      [
+        1023.3449055998929,
+        25.51075352014042
+      ],
+      [
+        1013.4648894394079,
+        9.769440940095633
+      ]
+    ],
+    "stepWidthEstimatedM": 4.0,
+    "reason": "remove/clip legacy grade within polygon for the sunken court and below-grade stairs; preserve outside sidewalks; do not delete surrounding terrain indiscriminately"
+  },
+  "gradeAssumedY": -3.43,
+  "plazaAssumedDepthM": 3.0,
+  "plazaFloorY": -6.43,
+  "pavilionTopNominalY": 6.57,
+  "pavilion": {
+    "radiusM": 5,
+    "heightM": 13,
+    "paneCount": 12,
+    "panelHeightM": 12.8,
+    "panelSegmentDeg": 30,
+    "internalFullHeightFins": 12,
+    "entranceAzimuthApproxDegFromEastTowardSouth": 225
+  },
+  "spiral": {
+    "outerDiameterM": 6.25,
+    "widthM": 1.7,
+    "innerRadiusM": 1.425,
+    "descentM": 4.9,
+    "treads": 32,
+    "riseM": 0.153125,
+    "turnEstimate": 1.18,
+    "note": "visible staircase approximation only; underground retail not built or represented as accessible"
+  },
+  "plazaSteps": {
+    "mapWay": 166128038,
+    "estimatedWidthM": 4.0,
+    "mappedLengthM": 18.58503809719313,
+    "estimatedTreads": 19
+  },
+  "groups": {
+    "0": "pavilion, glass and suspended original approximated public signage",
+    "1": "pavilion threshold and visible descent only",
+    "2": "sunken court/estimated step access",
+    "3": "optional approximate planter tree geometry"
+  },
+  "materials": [
+    {
+      "name": "clear low-iron curved glass",
+      "rgb": [
+        0.91,
+        0.95,
+        0.96
+      ],
+      "roughness": 0.035,
+      "metallic": 0,
+      "transmission": 1,
+      "ior": 1.46,
+      "alpha": 0.13
+    },
+    {
+      "name": "clear low-iron glass fin/roof beam",
+      "rgb": [
+        0.88,
+        0.95,
+        0.95
+      ],
+      "roughness": 0.06,
+      "metallic": 0,
+      "transmission": 1,
+      "ior": 1.46,
+      "alpha": 0.24
+    },
+    {
+      "name": "dark narrow glass seams",
+      "rgb": [
+        0.12,
+        0.16,
+        0.17
+      ],
+      "roughness": 0.32,
+      "metallic": 0.5
+    },
+    {
+      "name": "brushed stainless-steel fittings and handrail",
+      "rgb": [
+        0.52,
+        0.55,
+        0.56
+      ],
+      "roughness": 0.27,
+      "metallic": 0.85
+    },
+    {
+      "name": "light gray granite paving",
+      "rgb": [
+        0.49,
+        0.49,
+        0.47
+      ],
+      "roughness": 0.6,
+      "metallic": 0
+    },
+    {
+      "name": "granite joints",
+      "rgb": [
+        0.28,
+        0.28,
+        0.27
+      ],
+      "roughness": 0.75,
+      "metallic": 0
+    },
+    {
+      "name": "fritted translucent stair treads",
+      "rgb": [
+        0.65,
+        0.77,
+        0.78
+      ],
+      "roughness": 0.39,
+      "metallic": 0,
+      "transmission": 0.45,
+      "alpha": 0.78,
+      "ior": 1.46
+    },
+    {
+      "name": "gray concrete retaining wall",
+      "rgb": [
+        0.55,
+        0.55,
+        0.53
+      ],
+      "roughness": 0.72,
+      "metallic": 0
+    },
+    {
+      "name": "subsurface dark depth boundary",
+      "rgb": [
+        0.035,
+        0.045,
+        0.05
+      ],
+      "roughness": 0.86,
+      "metallic": 0
+    },
+    {
+      "name": "warm-white suspended luminous signage",
+      "rgb": [
+        0.98,
+        0.98,
+        0.96
+      ],
+      "roughness": 0.28,
+      "metallic": 0,
+      "emission": [
+        2.4,
+        2.4,
+        2.25
+      ]
+    },
+    {
+      "name": "gray stone tree planter",
+      "rgb": [
+        0.61,
+        0.6,
+        0.56
+      ],
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "soil",
+      "rgb": [
+        0.16,
+        0.12,
+        0.09
+      ],
+      "roughness": 0.9,
+      "metallic": 0
+    },
+    {
+      "name": "tree bark",
+      "rgb": [
+        0.23,
+        0.16,
+        0.11
+      ],
+      "roughness": 0.87,
+      "metallic": 0
+    },
+    {
+      "name": "vegetation",
+      "rgb": [
+        0.13,
+        0.24,
+        0.09
+      ],
+      "roughness": 0.85,
+      "metallic": 0
+    },
+    {
+      "name": "historical reflecting pool optional",
+      "rgb": [
+        0.12,
+        0.2,
+        0.21
+      ],
+      "roughness": 0.12,
+      "metallic": 0,
+      "transmission": 0.85,
+      "ior": 1.333,
+      "alpha": 0.7
+    }
+  ],
+  "counts": {
+    "vertices": 55858,
+    "triangles": 88762,
+    "minTriangleDoubleAreaM2": 1.3944955753686372e-05,
+    "perGroupTriangles": {
+      "0": 15214,
+      "1": 5120,
+      "2": 67396,
+      "3": 1032
+    }
+  },
+  "historicalWaterEnabled": false,
+  "references": [
+    {
+      "url": "https://www.eocengineers.com/projects/apple-pudong-109/",
+      "supports": "13m total; radius5; one-piece curved glass shell and full-height internal fins; radial beam roof and central glass drum"
+    },
+    {
+      "url": "https://automation.northglass.global/a/company-news/eglass.html",
+      "supports": "12 curved glass panels 12.8m; maker report 2025"
+    },
+    {
+      "url": "https://www.dbz.de/artikel/dbz_Makellose_Glashuelle_Apple_Flagship_Store_in_Shanghai_CN-1982740.html",
+      "supports": "32 fritted treads, 4.9m descent, 6.25m OD, 1.7m width; historic 3m reflecting pool absent in entrance segments; dimensions vary slightly by source, prefer engineer/maker for tower envelope"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_Store_Pudong_20251126.jpg",
+      "author": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "supports": "current glazing, joints, stone and trees; no pixels embedded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_Store_Pudong_20251126_(II).jpg",
+      "author": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "supports": "same current fa\u00e7ade, narrow joints, store insignia"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Shanghai_IFC_and_Apple_Store_Pudong_20251126.jpg",
+      "author": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "supports": "sunken circular court, curved retaining wall with glass parapet, plaza vegetation"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/166128036",
+      "license": "ODbL 1.0",
+      "supports": "mapped plaza footprint, identical to underground store polygon; center fit not survey"
+    }
+  ],
+  "limitations": [
+    "Current water presence unconfirmed; default no pool because 2025 photos front public access paved, optional historical configuration explicitly separate.",
+    "Grade, plaza depth, entrance exact azimuth, external step width/count and stair turn inferred; source dimensions only where identified.",
+    "Logo outline manually approximated for landmark identification; no logo file copied. Current decorative stickers not reproduced.",
+    "No underground retail room, no claim accessible stairs, no integrated render. Actual collision/terrain cut must be applied by downstream renderer.",
+    "Clear glass requires transmission/refraction rather than opaque face material. Alpha field is fallback only."
+  ]
+}
