@@ -1,0 +1,50 @@
+{
+  "region": "Actual prior paving triangle projection intersected with independently defined ground label, eroded 3 pixels; raw native benchmark filtered equally 1.2px; candidate-reserve62/70 excluded from new ground color fit.",
+  "rows": [
+    {
+      "camera": 65,
+      "candidateReserve": false,
+      "staticGroundPixels": 70963,
+      "groundMAE": [
+        0.04117061197757721,
+        0.027283305302262306
+      ],
+      "groundImprovementPct": 33.73111549295979,
+      "wholeMAE": [
+        0.11249540001153946,
+        0.11052168160676956
+      ],
+      "wholeImprovementPct": 1.7544880986844253
+    },
+    {
+      "camera": 62,
+      "candidateReserve": true,
+      "staticGroundPixels": 47444,
+      "groundMAE": [
+        0.12394143640995026,
+        0.12558186054229736
+      ],
+      "groundImprovementPct": -1.3235477818098051,
+      "wholeMAE": [
+        0.13320989906787872,
+        0.13341201841831207
+      ],
+      "wholeImprovementPct": -0.15172997791279552
+    },
+    {
+      "camera": 70,
+      "candidateReserve": true,
+      "staticGroundPixels": 3769,
+      "groundMAE": [
+        0.12104876339435577,
+        0.11526238173246384
+      ],
+      "groundImprovementPct": 4.780207165802193,
+      "wholeMAE": [
+        0.15325704216957092,
+        0.15316732227802277
+      ],
+      "wholeImprovementPct": 0.05854210043339239
+    }
+  ]
+}

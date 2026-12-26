@@ -1,0 +1,99 @@
+{
+  "trainCameras": [
+    60,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    73
+  ],
+  "candidateReserveCameras": [
+    62,
+    70
+  ],
+  "atlasDimensions": [
+    1449,
+    418
+  ],
+  "texelPitchM": 0.026287508889588022,
+  "existingGeometryAreaRasterM2": 355.0942809034602,
+  "observedCorroboratedAreaM2": 184.1257757885941,
+  "strongAlphaAreaM2": 168.24237944218453,
+  "cameraSamples": [
+    {
+      "camera": 60,
+      "eligibleTexels": 182557
+    },
+    {
+      "camera": 63,
+      "eligibleTexels": 263976
+    },
+    {
+      "camera": 64,
+      "eligibleTexels": 196876
+    },
+    {
+      "camera": 65,
+      "eligibleTexels": 181377
+    },
+    {
+      "camera": 66,
+      "eligibleTexels": 155588
+    },
+    {
+      "camera": 67,
+      "eligibleTexels": 71356
+    },
+    {
+      "camera": 68,
+      "eligibleTexels": 59567
+    },
+    {
+      "camera": 69,
+      "eligibleTexels": 36913
+    },
+    {
+      "camera": 73,
+      "eligibleTexels": 9
+    }
+  ],
+  "boundsST": [
+    [
+      0.0,
+      -5.979603013363945
+    ],
+    [
+      38.120351334294426,
+      5.0
+    ]
+  ],
+  "limits": "Native radiance only on actual selected existing triangles. Coarse semantic mask, color agreement 0.075 mean RGB, minimum two views; source geometry was inferred outside measured hull; no additional walkable area. No new texture at unsupported texels. Candidate reserve not unused in older global models. Prior source atlas protected from conflicting replacement. Exact 1637 target mesh only, separate measured grade unmodified.",
+  "newStrongAlphaAreaAfterPriorProtectionM2": 133.22565796897968,
+  "guardedOldAreaM2": 121.76141844812108,
+  "modifiedObjects": [
+    "1637 continuous paving bands candidate"
+  ],
+  "unchangedPolygons": 2119,
+  "materialCopies": 3,
+  "views": [
+    {
+      "label": "source62-plaza",
+      "seconds": 50.01198124885559
+    },
+    {
+      "label": "source70-plaza",
+      "seconds": 38.81785011291504
+    },
+    {
+      "label": "source65-plaza",
+      "seconds": 47.548293113708496
+    },
+    {
+      "label": "walk-plaza",
+      "seconds": 45.05930948257446
+    }
+  ]
+}
