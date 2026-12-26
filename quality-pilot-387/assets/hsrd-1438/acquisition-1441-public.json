@@ -1,0 +1,705 @@
+{
+  "sourcePage": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+  "license": "CC BY 4.0",
+  "credit": "3D scans by Digital Reality Lab (www.digitalrealitylab.com), adapted from HSRD-100.",
+  "newSelectedPoseIds": 27,
+  "verifiedLOD2": 27,
+  "verifiedLOD1": 6,
+  "assets": [
+    {
+      "poseId": "HSR0015-Body-023",
+      "activity": "standing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0015/HSR0015-Body-023/scans/HSR0015-Body-023-Scan-LOD2.zip",
+      "heightM": 1.63,
+      "zipSHA256": "00dca2546189fe0482897f233dbe1bc74deca634c5a3d2d10792f22503d60ed1",
+      "zipBytes": 24023985,
+      "meshSHA256": "1c80e905367c70f4490b8dea7b29587bff6fa48b7163a7b84358ed37bec31738",
+      "textureSHA256": "4e917edfc54e7fd6a5ec73f65d3aa1776846fc7faca0b35295d2dbb67ab1e099",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0015-Body-023-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0015-Body-035",
+      "activity": "walking",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0015/HSR0015-Body-035/scans/HSR0015-Body-035-Scan-LOD2.zip",
+      "heightM": 1.63,
+      "zipSHA256": "ddb51a31f82b3827c60e4c3307f7346a3a09fc5677b871c73875655af6eebcb8",
+      "zipBytes": 24430580,
+      "meshSHA256": "564a1063585466dd84333802da7b5a7a87311d3a3dc79ac70d9a455b844794de",
+      "textureSHA256": "3fa0fb87db1a867b8f56342afcbc83627e0b0989a5f413021de310a4f1b65fa5",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0015-Body-035-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0015-Body-049",
+      "activity": "photographing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0015/HSR0015-Body-049/scans/HSR0015-Body-049-Scan-LOD2.zip",
+      "heightM": 1.63,
+      "zipSHA256": "3c28ca7b078991cd4d4b596422c55fbb4b447ddf84b6d1c252db9ab0c3c84faf",
+      "zipBytes": 23859944,
+      "meshSHA256": "3837e253a221acc4fa31594358cb64bbf0d1b68aa62cb54024a8c2ea432fe74c",
+      "textureSHA256": "29f74fb4907bb7115785e5d0ede166d7a6d0192deebbf64e048f80480c7f60a1",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0015-Body-049-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0023-Body-029",
+      "activity": "standing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0023/HSR0023-Body-029/scans/HSR0023-Body-029-Scan-LOD2.zip",
+      "heightM": 1.67,
+      "zipSHA256": "67554a8bcb83767cc0f7ef17b996a83d31ac1817263da6a0f2e97bbcac4c4e3a",
+      "zipBytes": 26458020,
+      "meshSHA256": "b11b08d0b63c10b10382dc0e31d0e2d1d0c8f1aad28c8528c780584ea7bf11f9",
+      "textureSHA256": "df4d6e7b7f07f1134f9182b6fbf2f9e761be9f2b601aaeead96b07939cedf575",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0023-Body-029-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0023-Body-046",
+      "activity": "phone",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0023/HSR0023-Body-046/scans/HSR0023-Body-046-Scan-LOD2.zip",
+      "heightM": 1.67,
+      "zipSHA256": "ea9d4614fddee7f3ab5dddb99990087b62f7cdfa7c66101d8dd4c662c25af332",
+      "zipBytes": 21085927,
+      "meshSHA256": "2cb59161c34423d2c03ef41b07abb61cb3e75b3608464639de1148cecb1eb0f6",
+      "textureSHA256": "0899a7caa876a76b873841850c897582765a7443253d4aef6083e5d7198c9bc7",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0023-Body-046-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0027-Body-004",
+      "activity": "walking",
+      "lod": "lod1",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0027/HSR0027-Body-004/scans/HSR0027-Body-004-Scan-LOD1.zip",
+      "heightM": 1.64,
+      "zipSHA256": "6d0da2219e25856fb0986f8086cbba1c9c1f0ff0f1c323166c1d897391fc9c96",
+      "zipBytes": 79473994,
+      "meshSHA256": "cb9ed999aea5d62c9ec26cfceccdc3cc68a9fce239472d91999ab50ea74083de",
+      "textureSHA256": "8721cefe70954dab4966d6d70a49790405df1c50880185950bd351f42f99f612",
+      "originalTextureResolution": [
+        8192,
+        8192
+      ],
+      "previewTextureResolution": [
+        4096,
+        4096
+      ],
+      "path": "HSR0027-Body-004-LOD1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0027-Body-004",
+      "activity": "walking",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0027/HSR0027-Body-004/scans/HSR0027-Body-004-Scan-LOD2.zip",
+      "heightM": 1.64,
+      "zipSHA256": "293991d47c941c6652377f04c49f011592710f2247a3fb5dc0cac3bc770eb1ae",
+      "zipBytes": 20597791,
+      "meshSHA256": "de66a037ca4804dad721663980281d03c55a746f23379c7640b08493d739a7f2",
+      "textureSHA256": "92ebd8f99f02a9d743d65ec301f8dd515f69184e48afc3515c1203a9f1edaf1f",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0027-Body-004-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0027-Body-029",
+      "activity": "photographing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0027/HSR0027-Body-029/scans/HSR0027-Body-029-Scan-LOD2.zip",
+      "heightM": 1.64,
+      "zipSHA256": "ea44f27deae8f00189ba7b01a406ce34fde3f63695fe0e03e96f00bd2c162675",
+      "zipBytes": 24279952,
+      "meshSHA256": "7b4e712970ed217070f67b0d4f39c2e866f3198549df8e06ee710fcd5cc13f8a",
+      "textureSHA256": "eb00585dfa956f0a76b6260622e73456793c1c719446d25d7776b496c093ee2c",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0027-Body-029-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0028-Body-016",
+      "activity": "gesture",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0028/HSR0028-Body-016/scans/HSR0028-Body-016-Scan-LOD2.zip",
+      "heightM": 1.63,
+      "zipSHA256": "9e383fd31864d7f10522de10085fee232be04067173b7126c4289ef0173e42f3",
+      "zipBytes": 21466898,
+      "meshSHA256": "b352f2fe06dfa970aa45186d36608b4151e55ad514d664e521810bd06acbe7e7",
+      "textureSHA256": "693faeba032c3cb82e6c0832b81d9448b575c34dc986eb875a48dc9fcc9c399c",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0028-Body-016-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0028-Body-021",
+      "activity": "phone",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0028/HSR0028-Body-021/scans/HSR0028-Body-021-Scan-LOD2.zip",
+      "heightM": 1.63,
+      "zipSHA256": "d7015592de1b81251505fe14ec299c15e9343cd08df4ca8f0a43f8cc3adbdbaf",
+      "zipBytes": 21045756,
+      "meshSHA256": "09d3eab14da9c39174515b7ef6bef77f84511dedf771ca429116edf639de0e85",
+      "textureSHA256": "2d0afa1961b56afbb16acebe0b387be4d0ba3c41bb76aa6102cbeb765811f526",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0028-Body-021-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0028-Body-055",
+      "activity": "photographing",
+      "lod": "lod1",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0028/HSR0028-Body-055/scans/HSR0028-Body-055-Scan-LOD1.zip",
+      "heightM": 1.63,
+      "zipSHA256": "132aebd4f86a841c67fbd4d470fa7583c5091bc6c51ca2bba55b7ffc92ad5e55",
+      "zipBytes": 84887937,
+      "meshSHA256": "cd62aa89f884927259e70a8e3356866e3d9a4339bab6a33ece4abf53ef8dc24c",
+      "textureSHA256": "9609c66ba105eeb70479b6191f7e06dd5456659b695414d4bb0fec743c86731d",
+      "originalTextureResolution": [
+        8192,
+        8192
+      ],
+      "previewTextureResolution": [
+        4096,
+        4096
+      ],
+      "path": "HSR0028-Body-055-LOD1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0028-Body-055",
+      "activity": "photographing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0028/HSR0028-Body-055/scans/HSR0028-Body-055-Scan-LOD2.zip",
+      "heightM": 1.63,
+      "zipSHA256": "276497619658428bf54b2dd9c73bdfc961122ab667328f702d524adc2d360004",
+      "zipBytes": 22463739,
+      "meshSHA256": "c023f6320a8188a16631367afc9daa00d2d06e6597e8dcef1744e0d18bd671eb",
+      "textureSHA256": "5647f0fcc00db02fc92aa1abaea40eca50dac37f5d03ed0dc9e34c00342714ec",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0028-Body-055-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0028-Body-058",
+      "activity": "walking",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0028/HSR0028-Body-058/scans/HSR0028-Body-058-Scan-LOD2.zip",
+      "heightM": 1.63,
+      "zipSHA256": "a1015cd686685a252a13d6f9023b3d7aa66d0847c54f6b3a62b774b483870488",
+      "zipBytes": 23506866,
+      "meshSHA256": "190449fa395e8c7fb0fe6b1900e5c81c55c3e716003ae9231dcb96849760e3f6",
+      "textureSHA256": "d6cfcc027e48b600809eefe26f40b7b0b27709873c883ac06ca85f3c2312979e",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0028-Body-058-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0040-Body-004",
+      "activity": "standing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0040/HSR0040-Body-004/scans/HSR0040-Body-004-Scan-LOD2.zip",
+      "heightM": 1.8,
+      "zipSHA256": "21a4af8dbb047115069491ba27b474e4b3d9e2a88b183e2d4b08337082ca1c81",
+      "zipBytes": 23356602,
+      "meshSHA256": "4651f3b396ddebc335f38d7a14a840a7a27f2ec1991608502e5a67727a88e760",
+      "textureSHA256": "98be67b032ff3a60365d36bfefa563865c80bf3c24a60c8d6c38804078b3c2bf",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0040-Body-004-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0040-Body-031",
+      "activity": "photographing",
+      "lod": "lod1",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0040/HSR0040-Body-031/scans/HSR0040-Body-031-Scan-LOD1.zip",
+      "heightM": 1.8,
+      "zipSHA256": "3957e0e48b3601c8455dbc1477a3a13584f672c340ecfa0ca062559b9a932e05",
+      "zipBytes": 100489178,
+      "meshSHA256": "c681cd3c838a711d8bbd0ad41c970b9a72ff8bb9d3cbda888ae5b8efc819fd84",
+      "textureSHA256": "59b0b4ded3d00464c1355fe0342f5f7dccf579a77ef3d36106a14d0e03036885",
+      "originalTextureResolution": [
+        8192,
+        8192
+      ],
+      "previewTextureResolution": [
+        4096,
+        4096
+      ],
+      "path": "HSR0040-Body-031-LOD1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0040-Body-031",
+      "activity": "photographing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0040/HSR0040-Body-031/scans/HSR0040-Body-031-Scan-LOD2.zip",
+      "heightM": 1.8,
+      "zipSHA256": "ef21141668caeaeca86f5cc365b211e43f0779c4107a028fdf813850018804b4",
+      "zipBytes": 30856166,
+      "meshSHA256": "804169e2970717f5c6d4eb353c67391bd38f94dda42bbeb7e7630431c56b8173",
+      "textureSHA256": "f0dc87cbf6edebcdc1e7c11cd6b8360c7c97048560d2b52e17c5810f787c2709",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0040-Body-031-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0040-Body-037",
+      "activity": "walking",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0040/HSR0040-Body-037/scans/HSR0040-Body-037-Scan-LOD2.zip",
+      "heightM": 1.8,
+      "zipSHA256": "f30b1573c6d381543d68d29de3f01ca65ec88d6109969640c9691f6d95a84e66",
+      "zipBytes": 27538027,
+      "meshSHA256": "29a80ff3a869bb081ab5832dc8df711e7d2490eb2b1d9606174ea0fa3ae82417",
+      "textureSHA256": "375724d3228a6a2d2e192e093d5438791e899fd0748771043aade04affe4cedc",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0040-Body-037-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0042-Body-008",
+      "activity": "phone",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0042/HSR0042-Body-008/scans/HSR0042-Body-008-Scan-LOD2.zip",
+      "heightM": 1.79,
+      "zipSHA256": "0ce47bee657cf29fe9fba91d1b1674f20cbd92500b5ee6a98d0f1cfe03a21420",
+      "zipBytes": 16252667,
+      "meshSHA256": "3223459e5a3d78c3c4664e7aec7fa62dea1b51e2afd71dc1137da122ef6f7f74",
+      "textureSHA256": "2203193486f249aa7c0081e9b9821378da63fe99a8ec12fbb8270734b84657bf",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0042-Body-008-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0042-Body-010",
+      "activity": "gesture",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0042/HSR0042-Body-010/scans/HSR0042-Body-010-Scan-LOD2.zip",
+      "heightM": 1.79,
+      "zipSHA256": "98833d363a21012f6ee26c710cd7f9e20fd98d95a05af7aa29af0f359634877a",
+      "zipBytes": 17847690,
+      "meshSHA256": "0f821f479cdc80df321b5370f01d49a7debb7460d2c0e6c79bb813d9d50e7b58",
+      "textureSHA256": "0093b1eff82297ba9c217be1fbe342bd2bb5d503bc387cafa890a7a6350f1116",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0042-Body-010-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0081-Body-010",
+      "activity": "photographing",
+      "lod": "lod1",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0081/HSR0081-Body-010/scans/HSR0081-Body-010-Scan-LOD1.zip",
+      "heightM": 1.75,
+      "zipSHA256": "45c84453b1d2f99c0416cb92cc66ae8321aa3b0d126bb1a9d9a77ead9f511369",
+      "zipBytes": 77706958,
+      "meshSHA256": "2ff76f34ba4d706cb1f10b179a2fa0b199a08221dce9a63246884e5567a5f134",
+      "textureSHA256": "369288c9d58e86a47eb521c85426a91324b9a222026c8da95abc40ff46ef971b",
+      "originalTextureResolution": [
+        8192,
+        8192
+      ],
+      "previewTextureResolution": [
+        4096,
+        4096
+      ],
+      "path": "HSR0081-Body-010-LOD1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0081-Body-010",
+      "activity": "photographing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0081/HSR0081-Body-010/scans/HSR0081-Body-010-Scan-LOD2.zip",
+      "heightM": 1.75,
+      "zipSHA256": "acfab72d76e48fec5a96d78b136d837882bc1f91f2f2859257010363af9f5df8",
+      "zipBytes": 21555947,
+      "meshSHA256": "52afcfb12ec10ed08fe9d06fd967f014c4f060fe0351599b029853f59f8a61d7",
+      "textureSHA256": "6d833343522baf1331dce3f83a0fca53e4373e735dc66139bb7218bacbe0d9e0",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0081-Body-010-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0081-Body-011",
+      "activity": "phone",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0081/HSR0081-Body-011/scans/HSR0081-Body-011-Scan-LOD2.zip",
+      "heightM": 1.75,
+      "zipSHA256": "4600ff8d0cf768c1c082649c012ee6a1b927620d32af3b6a0c2613d7b61b4943",
+      "zipBytes": 20187020,
+      "meshSHA256": "e03883fe4ee2ded7cb402d27b92d4040c0479a877fe90da1c0927191f29db9de",
+      "textureSHA256": "7d6c98eed5f8f0e6d6086044bfb416030f9adc6a24d5293c5544f2cab8021cd5",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0081-Body-011-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0081-Body-020",
+      "activity": "walking",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0081/HSR0081-Body-020/scans/HSR0081-Body-020-Scan-LOD2.zip",
+      "heightM": 1.75,
+      "zipSHA256": "06e45858acb3f925736be3e96f8cd491e97edd43b7a0d71ed36baf0cc1588b36",
+      "zipBytes": 26526346,
+      "meshSHA256": "89d87e91ec3e0e0a733be5e59d11b33e51b3cee0a4d4a597961e045273c86676",
+      "textureSHA256": "e3720d925cc321b6b4f3fcddc4a931fbbcc83e9694caba39ee1911c69f0b5be1",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0081-Body-020-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0102-Body-022",
+      "activity": "photographing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0102/HSR0102-Body-022/scans/HSR0102-Body-022-Scan-LOD2.zip",
+      "heightM": 1.66,
+      "zipSHA256": "ecdd704f205f3d4ab7022a80103fbaa99cd2dfef0fd28d32c508331dfed6d6cf",
+      "zipBytes": 23070680,
+      "meshSHA256": "cf888a18bf38f0261be2955dbb8fce94023219b6b4efb46177b6b555d58fd210",
+      "textureSHA256": "055b9934e8458721cedd4ec72189771bb7beb0e7f4d4aa32b4789b1d1dad6022",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0102-Body-022-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0102-Body-043",
+      "activity": "walking",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0102/HSR0102-Body-043/scans/HSR0102-Body-043-Scan-LOD2.zip",
+      "heightM": 1.66,
+      "zipSHA256": "2b09be3ff2f06e52b9ff98d84dd1ee0b46401d05977accbd1f556df59b5c5b7f",
+      "zipBytes": 21677243,
+      "meshSHA256": "e15899b06d33e75bbf4654daf1a88586aeb7a6bb61dc1d88f6a84249fdd35dda",
+      "textureSHA256": "37e59b2f24509dac90ed1a91a27b4b0534b3e1d41dda8f1256e72261e5cd85a9",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0102-Body-043-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0112-Body-036",
+      "activity": "walking",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0112/HSR0112-Body-036/scans/HSR0112-Body-036-Scan-LOD2.zip",
+      "heightM": 1.65,
+      "zipSHA256": "06ef730008665e432db84fd526588fa1bb8d587112d83e90efe5ec6fcc1921bd",
+      "zipBytes": 19947221,
+      "meshSHA256": "eecd609d851bf150b6b5c85e7d7718807df4211fad923d20c72d12133c3efdc6",
+      "textureSHA256": "688176b3e0e3d0589ff281206b210262d60357e5144fb54da3e403e3fc6e1aa9",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0112-Body-036-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0112-Body-062",
+      "activity": "walking",
+      "lod": "lod1",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0112/HSR0112-Body-062/scans/HSR0112-Body-062-Scan-LOD1.zip",
+      "heightM": 1.65,
+      "zipSHA256": "e209e7403362650317d518a73134fc7e823813fcd8f332c7cad0777b0f710657",
+      "zipBytes": 47315396,
+      "meshSHA256": "9c8571bc1363fd97223842dc6a8d63ff38e67a975c2a9c112f04b3e7ab6f0148",
+      "textureSHA256": "31d2829f7806ae0f38bf3b70713a1b2071f0516c791fdb82fcefa14875300654",
+      "originalTextureResolution": [
+        8192,
+        8192
+      ],
+      "previewTextureResolution": [
+        4096,
+        4096
+      ],
+      "path": "HSR0112-Body-062-LOD1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0112-Body-062",
+      "activity": "walking",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0112/HSR0112-Body-062/scans/HSR0112-Body-062-Scan-LOD2.zip",
+      "heightM": 1.65,
+      "zipSHA256": "1066c3a08fb48a5f28d829fb5c04df9280b8923399b8715a72cc08fdb6a4711e",
+      "zipBytes": 13874826,
+      "meshSHA256": "764d23109d30618a0567dd4bed30262ed1efd03ce83eba427a34c8277975e27c",
+      "textureSHA256": "7fb701aaaf99a8abb832e98bd009b09989c65bfdd0b434b78ad49ad61ec917f1",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0112-Body-062-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0112-Body-065",
+      "activity": "drink",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0112/HSR0112-Body-065/scans/HSR0112-Body-065-Scan-LOD2.zip",
+      "heightM": 1.65,
+      "zipSHA256": "79ad7170639ab314621715a53e601c92c8469d849caae11503025426bd971a3d",
+      "zipBytes": 13717363,
+      "meshSHA256": "ab61bb7591795b43bbbd064506e92d2723ea89c59a3ccf617619e2286b3306b4",
+      "textureSHA256": "158865468a73a5e3d9efc03a6b6e0dfad9f94cdbce832569777faef07cc9db3f",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0112-Body-065-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0161-Body-007",
+      "activity": "phone",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0161/HSR0161-Body-007/scans/HSR0161-Body-007-Scan-LOD2.zip",
+      "heightM": 1.72,
+      "zipSHA256": "75dd7ddd654dc453201ef4a7c301b62e84da96dc072e7952056e49ffc3f115ba",
+      "zipBytes": 13045466,
+      "meshSHA256": "8d886f65c77f56a8e9c5920ea700ea1060f224e10afb02c1e3e126f7dada0144",
+      "textureSHA256": "8962b913d91583e07911210915437446f2f0a79ec4d5db012f7316ff9323d177",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0161-Body-007-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0161-Body-011",
+      "activity": "photographing",
+      "lod": "lod1",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0161/HSR0161-Body-011/scans/HSR0161-Body-011-Scan-LOD1.zip",
+      "heightM": 1.72,
+      "zipSHA256": "1a90e46f920b6ae38c37587b837875f9db90b85a4a3c44b8462e0657c1260b63",
+      "zipBytes": 50526028,
+      "meshSHA256": "d812e9c54989f5726e1e8ee3730b429e23be60f49945d66275f2ee1442311494",
+      "textureSHA256": "0622bf5a4589ea6ed7bd09ee17b76b0760977db3591c2bf499bd37c1efb02db6",
+      "originalTextureResolution": [
+        8192,
+        8192
+      ],
+      "previewTextureResolution": [
+        4096,
+        4096
+      ],
+      "path": "HSR0161-Body-011-LOD1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0161-Body-011",
+      "activity": "photographing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0161/HSR0161-Body-011/scans/HSR0161-Body-011-Scan-LOD2.zip",
+      "heightM": 1.72,
+      "zipSHA256": "e6f1657013a8e17f1e8fd13a06c9b1d33f80d3e38e5e61dfae1bcc32903f97bc",
+      "zipBytes": 13231859,
+      "meshSHA256": "792a00c35897fab0f74ac5258a9e3b7e5a0ba5f3f0752225890bb7a980d03c76",
+      "textureSHA256": "9843b8a1a08786e8885cffcf2dddc4fbd8b4215de7e209369ea31a77f0feb17f",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0161-Body-011-LOD2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "poseId": "HSR0161-Body-015",
+      "activity": "standing",
+      "lod": "lod2",
+      "sourceUrl": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0161/HSR0161-Body-015/scans/HSR0161-Body-015-Scan-LOD2.zip",
+      "heightM": 1.72,
+      "zipSHA256": "1c6744858ee892bbd62822b7b470508424fe25246afeadb56e652a64df4d002b",
+      "zipBytes": 22182723,
+      "meshSHA256": "ca46145d3000eeb324a19be8a9dfa9e0b35ad73f04b2209d5d1f750707b14692",
+      "textureSHA256": "26cc19c804def19e3739a74cfb7da5b6d21f42f805c5e63204178812da78b982",
+      "originalTextureResolution": [
+        4096,
+        4096
+      ],
+      "previewTextureResolution": [
+        2048,
+        2048
+      ],
+      "path": "HSR0161-Body-015-LOD2",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "failed": [],
+  "limits": "Multiple poses of the same ten previously used subjects; no new identities. Clothed scan previews only; static poses and baked texture lighting remain approximations. Converted previews with source archive checksum and original URL."
+}
