@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "case": "held-00",
+      "actualRawRender": true,
+      "regions": {
+        "head": {
+          "MAE": {
+            "base": 0.07614926993846893,
+            "anchored": 0.0821792408823967,
+            "lowered": 0.06723709404468536
+          },
+          "loweredRelativeImprovementPct": 11.703560521308864
+        },
+        "pier": {
+          "MAE": {
+            "base": 0.1614302396774292,
+            "anchored": 0.13755390048027039,
+            "lowered": 0.13752871751785278
+          },
+          "loweredRelativeImprovementPct": 14.806099654771355
+        }
+      }
+    },
+    {
+      "case": "held-03",
+      "actualRawRender": true,
+      "regions": {
+        "head": {
+          "MAE": {
+            "base": 0.09328178316354752,
+            "anchored": 0.10422611236572266,
+            "lowered": 0.0724661573767662
+          },
+          "loweredRelativeImprovementPct": 22.314781172531873
+        },
+        "pier": {
+          "MAE": {
+            "base": 0.16062632203102112,
+            "anchored": 0.13639399409294128,
+            "lowered": 0.13637672364711761
+          },
+          "loweredRelativeImprovementPct": 15.096901975518229
+        }
+      }
+    }
+  ],
+  "limits": "Six actual native crop Cycles raw frames, not denoised final or walk validation. Fixed source masks. Candidate head placement and material under test; no selection until final OIDN and visual tests."
+}
