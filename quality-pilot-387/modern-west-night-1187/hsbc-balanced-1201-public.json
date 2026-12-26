@@ -1,0 +1,10 @@
+{
+  "trainingOnlyMedianStoneLuminanceTargetSRGB": 0.6819853766391675,
+  "priorRenderMedianLuminanceSRGB": 0.3130509915351868,
+  "firstWarmRenderMedianLuminanceSRGB": 0.8872886341691016,
+  "firstWarmRenderNearClippedPixelFraction": 0.6062241713755587,
+  "calculatedRelativeLightPower": 0.5023162927505642,
+  "chosenPowerMultiplier": 0.5,
+  "warmerColorExponent": 0.82,
+  "limits": "Power interpolation from actual renderer values and separate training-only stone appearance; source tone mapping and incomplete geometry make exposure approximate. No reference colors from modern reserves used to derive power; re-test actual images independently and on walking eye."
+}

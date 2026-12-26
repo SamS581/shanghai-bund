@@ -1,0 +1,609 @@
+{
+  "trials": [
+    {
+      "object": "solid north context 1323407615",
+      "id": 25,
+      "stereoPointCount": 5,
+      "heightP90P95P99M": [
+        134.67535400390625,
+        134.68531799316406,
+        134.6932830810547
+      ],
+      "priorTopM": 163.60000610351562,
+      "minimumHeightPriorM": 132.67535400390625,
+      "selectedTopM": null,
+      "trials": [
+        {
+          "heightM": 132.68,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 3454,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 7606,
+            "falseSkyRemoved": 7092,
+            "buildingOverlapLost": 3265
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 328,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4197,
+            "falseSkyRemoved": 2273,
+            "buildingOverlapLost": 1491
+          },
+          "objective": -2703,
+          "qualified": false
+        },
+        {
+          "heightM": 136.69,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 3984,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 8270,
+            "falseSkyRemoved": 6562,
+            "buildingOverlapLost": 2601
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 610,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4348,
+            "falseSkyRemoved": 1991,
+            "buildingOverlapLost": 1340
+          },
+          "objective": -1241,
+          "qualified": false
+        },
+        {
+          "heightM": 137.68,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 4119,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 8399,
+            "falseSkyRemoved": 6427,
+            "buildingOverlapLost": 2472
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 679,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4384,
+            "falseSkyRemoved": 1922,
+            "buildingOverlapLost": 1304
+          },
+          "objective": -989,
+          "qualified": false
+        },
+        {
+          "heightM": 142.68,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 5062,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 9019,
+            "falseSkyRemoved": 5484,
+            "buildingOverlapLost": 1852
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1029,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4571,
+            "falseSkyRemoved": 1572,
+            "buildingOverlapLost": 1117
+          },
+          "objective": -72,
+          "qualified": false
+        },
+        {
+          "heightM": 147.68,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 6036,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 9533,
+            "falseSkyRemoved": 4510,
+            "buildingOverlapLost": 1338
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1387,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4734,
+            "falseSkyRemoved": 1214,
+            "buildingOverlapLost": 954
+          },
+          "objective": 496,
+          "qualified": false
+        },
+        {
+          "heightM": 152.68,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 7308,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 9935,
+            "falseSkyRemoved": 3238,
+            "buildingOverlapLost": 936
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1768,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4911,
+            "falseSkyRemoved": 833,
+            "buildingOverlapLost": 777
+          },
+          "objective": 430,
+          "qualified": false
+        },
+        {
+          "heightM": 157.68,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 8702,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 10346,
+            "falseSkyRemoved": 1844,
+            "buildingOverlapLost": 525
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2149,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5256,
+            "falseSkyRemoved": 452,
+            "buildingOverlapLost": 432
+          },
+          "objective": 269,
+          "qualified": false
+        }
+      ]
+    },
+    {
+      "object": "solid north context 446939503",
+      "id": 110,
+      "stereoPointCount": 31,
+      "heightP90P95P99M": [
+        71.708984375,
+        72.20655822753906,
+        72.34176635742188
+      ],
+      "priorTopM": 119.19999694824219,
+      "minimumHeightPriorM": 69.708984375,
+      "selectedTopM": null,
+      "trials": [
+        {
+          "heightM": 69.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 49152,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 2247
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21098,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 760
+          },
+          "objective": -6569,
+          "qualified": false
+        },
+        {
+          "heightM": 74.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 49337,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 2062
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21161,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 697
+          },
+          "objective": -6014,
+          "qualified": false
+        },
+        {
+          "heightM": 79.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 49527,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 1872
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21225,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 633
+          },
+          "objective": -5444,
+          "qualified": false
+        },
+        {
+          "heightM": 84.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 49712,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 1687
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21288,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 570
+          },
+          "objective": -4889,
+          "qualified": false
+        },
+        {
+          "heightM": 89.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 49909,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 1490
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21349,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 509
+          },
+          "objective": -4298,
+          "qualified": false
+        },
+        {
+          "heightM": 94.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 50114,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 1285
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21411,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 447
+          },
+          "objective": -3683,
+          "qualified": false
+        },
+        {
+          "heightM": 99.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 50311,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 1088
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21473,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 385
+          },
+          "objective": -3092,
+          "qualified": false
+        },
+        {
+          "heightM": 104.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 50498,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 901
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21536,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 322
+          },
+          "objective": -2531,
+          "qualified": false
+        },
+        {
+          "heightM": 109.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 50680,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 719
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21593,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 265
+          },
+          "objective": -1985,
+          "qualified": false
+        },
+        {
+          "heightM": 114.71,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 50867,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 532
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21655,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 203
+          },
+          "objective": -1424,
+          "qualified": false
+        }
+      ]
+    },
+    {
+      "object": "solid north context 446939476",
+      "id": 101,
+      "stereoPointCount": 254,
+      "heightP90P95P99M": [
+        121.49942016601562,
+        126.65576934814453,
+        145.51019287109375
+      ],
+      "priorTopM": 141.1999969482422,
+      "minimumHeightPriorM": 119.49942016601562,
+      "selectedTopM": null,
+      "trials": [
+        {
+          "heightM": 119.5,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 845,
+            "priorBuildingOverlap": 33823,
+            "newBuildingOverlap": 26778,
+            "falseSkyRemoved": 1225,
+            "buildingOverlapLost": 7045
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 17,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 10888,
+            "falseSkyRemoved": 51,
+            "buildingOverlapLost": 3695
+          },
+          "objective": -19910,
+          "qualified": false
+        },
+        {
+          "heightM": 124.5,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 1036,
+            "priorBuildingOverlap": 33823,
+            "newBuildingOverlap": 28097,
+            "falseSkyRemoved": 1034,
+            "buildingOverlapLost": 5726
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 26,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 11544,
+            "falseSkyRemoved": 42,
+            "buildingOverlapLost": 3039
+          },
+          "objective": -16144,
+          "qualified": false
+        },
+        {
+          "heightM": 129.5,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 1232,
+            "priorBuildingOverlap": 33823,
+            "newBuildingOverlap": 29340,
+            "falseSkyRemoved": 838,
+            "buildingOverlapLost": 4483
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 34,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 12196,
+            "falseSkyRemoved": 34,
+            "buildingOverlapLost": 2387
+          },
+          "objective": -12611,
+          "qualified": false
+        },
+        {
+          "heightM": 134.5,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 1546,
+            "priorBuildingOverlap": 33823,
+            "newBuildingOverlap": 30759,
+            "falseSkyRemoved": 524,
+            "buildingOverlapLost": 3064
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 43,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 12941,
+            "falseSkyRemoved": 25,
+            "buildingOverlapLost": 1642
+          },
+          "objective": -8668,
+          "qualified": false
+        },
+        {
+          "heightM": 139.5,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 1860,
+            "priorBuildingOverlap": 33823,
+            "newBuildingOverlap": 32955,
+            "falseSkyRemoved": 210,
+            "buildingOverlapLost": 868
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 52,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 14085,
+            "falseSkyRemoved": 16,
+            "buildingOverlapLost": 498
+          },
+          "objective": -2394,
+          "qualified": false
+        }
+      ]
+    },
+    {
+      "object": "solid north context 446933531",
+      "id": 90,
+      "stereoPointCount": 363,
+      "heightP90P95P99M": [
+        135.6540069580078,
+        136.3703155517578,
+        138.2286834716797
+      ],
+      "priorTopM": 106.9000015258789,
+      "minimumHeightPriorM": 133.6540069580078,
+      "selectedTopM": null,
+      "trials": []
+    }
+  ],
+  "independentGeometryComparison": [
+    {
+      "case": "train--189",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 197662,
+      "candidateTotalBuildingOverlap": 197662
+    },
+    {
+      "case": "train--142",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 183261,
+      "candidateTotalBuildingOverlap": 183261
+    },
+    {
+      "case": "train--91",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 167385,
+      "candidateTotalBuildingOverlap": 167385
+    },
+    {
+      "case": "train--21",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 114831,
+      "candidateTotalBuildingOverlap": 114831
+    },
+    {
+      "case": "train-59",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 128588,
+      "candidateTotalBuildingOverlap": 128588
+    },
+    {
+      "case": "train-150",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 100029,
+      "candidateTotalBuildingOverlap": 100029
+    },
+    {
+      "case": "train-250",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 77093,
+      "candidateTotalBuildingOverlap": 77093
+    },
+    {
+      "case": "holdout--160",
+      "role": "holdout",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 200382,
+      "candidateTotalBuildingOverlap": 200382
+    },
+    {
+      "case": "holdout--83",
+      "role": "holdout",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 174967,
+      "candidateTotalBuildingOverlap": 174967
+    },
+    {
+      "case": "holdout-121",
+      "role": "holdout",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 116187,
+      "candidateTotalBuildingOverlap": 116187
+    }
+  ],
+  "selectedObjects": [],
+  "limits": "Training-only semantic sky and building silhouettes, stereo roof constraints. Two distinct source checks during fit; frozen whole-photo reserves used only after selection for geometry diagnostic. No actual rendered validation yet, estimated uniform roof heights."
+}

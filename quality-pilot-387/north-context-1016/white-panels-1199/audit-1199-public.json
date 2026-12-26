@@ -1,0 +1,515 @@
+{
+  "patches": [
+    {
+      "view": "holdout--160",
+      "patch": "panel-A",
+      "rect": [
+        506,
+        290,
+        598,
+        342
+      ],
+      "topModelIDs": [
+        {
+          "id": 25,
+          "object": "solid north context 1323407615",
+          "fraction": 0.8074832775919732
+        },
+        {
+          "id": 101,
+          "object": "solid north context 446939476",
+          "fraction": 0.16074414715719063
+        },
+        {
+          "id": -1,
+          "object": "no modeled city triangle",
+          "fraction": 0.026755852842809364
+        },
+        {
+          "id": 76,
+          "object": "solid north context 1561003242",
+          "fraction": 0.005016722408026756
+        }
+      ],
+      "actualMedianRGB": [
+        0.7647058963775635,
+        0.729411780834198,
+        0.7882353067398071
+      ],
+      "sourceMedianRGB": [
+        0.7607843279838562,
+        0.7529411911964417,
+        0.8392156958580017
+      ]
+    },
+    {
+      "view": "holdout--160",
+      "patch": "panel-B",
+      "rect": [
+        645,
+        298,
+        708,
+        353
+      ],
+      "topModelIDs": [
+        {
+          "id": 110,
+          "object": "solid north context 446939503",
+          "fraction": 1.0
+        }
+      ],
+      "actualMedianRGB": [
+        0.7568627595901489,
+        0.7333333492279053,
+        0.7921568751335144
+      ],
+      "sourceMedianRGB": [
+        0.7490196228027344,
+        0.7568627595901489,
+        0.8392156958580017
+      ]
+    },
+    {
+      "view": "holdout--160",
+      "patch": "vertical-seam",
+      "rect": [
+        371,
+        230,
+        397,
+        375
+      ],
+      "topModelIDs": [
+        {
+          "id": 101,
+          "object": "solid north context 446939476",
+          "fraction": 0.8846153846153846
+        },
+        {
+          "id": 98,
+          "object": "solid north context 446937834",
+          "fraction": 0.11538461538461539
+        }
+      ],
+      "actualMedianRGB": [
+        0.7431372404098511,
+        0.6980392336845398,
+        0.7215686440467834
+      ],
+      "sourceMedianRGB": [
+        0.7607843279838562,
+        0.7333333492279053,
+        0.7764706015586853
+      ]
+    },
+    {
+      "view": "holdout--160",
+      "patch": "panel-C",
+      "rect": [
+        248,
+        292,
+        273,
+        319
+      ],
+      "topModelIDs": [
+        {
+          "id": 90,
+          "object": "solid north context 446933531",
+          "fraction": 1.0
+        }
+      ],
+      "actualMedianRGB": [
+        0.7529411911964417,
+        0.729411780834198,
+        0.772549033164978
+      ],
+      "sourceMedianRGB": [
+        0.7803921699523926,
+        0.772549033164978,
+        0.8196078538894653
+      ]
+    }
+  ],
+  "training": [
+    {
+      "id": 25,
+      "object": "solid north context 1323407615",
+      "rows": [
+        {
+          "source": "train--189",
+          "pixels": 5571,
+          "skyLikeFraction": 0.021540118470651588,
+          "sourceNonSkyMedian": [
+            0.7019608020782471,
+            0.7372549176216125,
+            0.8509804010391235
+          ]
+        },
+        {
+          "source": "train--142",
+          "pixels": 5804,
+          "skyLikeFraction": 0.7015851137146796,
+          "sourceNonSkyMedian": [
+            0.7843137383460999,
+            0.7529411911964417,
+            0.8196078538894653
+          ]
+        },
+        {
+          "source": "train--91",
+          "pixels": 5560,
+          "skyLikeFraction": 0.7877697841726619,
+          "sourceNonSkyMedian": [
+            0.7764706015586853,
+            0.7333333492279053,
+            0.7843137383460999
+          ]
+        },
+        {
+          "source": "train--21",
+          "pixels": 5397,
+          "skyLikeFraction": 0.5929219937002038,
+          "sourceNonSkyMedian": [
+            0.7882353067398071,
+            0.7764706015586853,
+            0.8313725590705872
+          ]
+        },
+        {
+          "source": "train-59",
+          "pixels": 4755,
+          "skyLikeFraction": 0.6950578338590957,
+          "sourceNonSkyMedian": [
+            0.6882352828979492,
+            0.6705882549285889,
+            0.6784313917160034
+          ]
+        },
+        {
+          "source": "train-150",
+          "pixels": 3101,
+          "skyLikeFraction": 0.5004837149306676,
+          "sourceNonSkyMedian": [
+            0.6274510025978088,
+            0.5568627715110779,
+            0.5607843399047852
+          ]
+        },
+        {
+          "source": "train-250",
+          "pixels": 1383,
+          "skyLikeFraction": 0.7939262472885033,
+          "sourceNonSkyMedian": [
+            0.5607843399047852,
+            0.5215686559677124,
+            0.5254902243614197
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "object": "solid north context 446933531",
+      "rows": [
+        {
+          "source": "train--189",
+          "pixels": 25835,
+          "skyLikeFraction": 0.004760983162376621,
+          "sourceNonSkyMedian": [
+            0.6117647290229797,
+            0.5529412031173706,
+            0.6039215922355652
+          ]
+        },
+        {
+          "source": "train--142",
+          "pixels": 22836,
+          "skyLikeFraction": 0.05307409353652128,
+          "sourceNonSkyMedian": [
+            0.6235294342041016,
+            0.5607843399047852,
+            0.5803921818733215
+          ]
+        },
+        {
+          "source": "train--91",
+          "pixels": 19964,
+          "skyLikeFraction": 0.06927469445001001,
+          "sourceNonSkyMedian": [
+            0.6117647290229797,
+            0.5333333611488342,
+            0.5372549295425415
+          ]
+        },
+        {
+          "source": "train--21",
+          "pixels": 16890,
+          "skyLikeFraction": 0.029366489046773237,
+          "sourceNonSkyMedian": [
+            0.6352941393852234,
+            0.5843137502670288,
+            0.5686274766921997
+          ]
+        },
+        {
+          "source": "train-59",
+          "pixels": 13889,
+          "skyLikeFraction": 0.08567931456548347,
+          "sourceNonSkyMedian": [
+            0.6549019813537598,
+            0.615686297416687,
+            0.5882353186607361
+          ]
+        },
+        {
+          "source": "train-150",
+          "pixels": 10953,
+          "skyLikeFraction": 0.1886241212453209,
+          "sourceNonSkyMedian": [
+            0.5803921818733215,
+            0.5254902243614197,
+            0.48627451062202454
+          ]
+        },
+        {
+          "source": "train-250",
+          "pixels": 9078,
+          "skyLikeFraction": 0.09616655651024454,
+          "sourceNonSkyMedian": [
+            0.40784314274787903,
+            0.40392157435417175,
+            0.4000000059604645
+          ]
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "object": "solid north context 446937834",
+      "rows": [
+        {
+          "source": "train--189",
+          "pixels": 19686,
+          "skyLikeFraction": 0.0,
+          "sourceNonSkyMedian": [
+            0.6313725709915161,
+            0.5568627715110779,
+            0.5843137502670288
+          ]
+        },
+        {
+          "source": "train--142",
+          "pixels": 17651,
+          "skyLikeFraction": 0.001586312390232848,
+          "sourceNonSkyMedian": [
+            0.6352941393852234,
+            0.5490196347236633,
+            0.5490196347236633
+          ]
+        },
+        {
+          "source": "train--91",
+          "pixels": 15584,
+          "skyLikeFraction": 0.0003208418891170431,
+          "sourceNonSkyMedian": [
+            0.6274510025978088,
+            0.5215686559677124,
+            0.5137255191802979
+          ]
+        },
+        {
+          "source": "train--21",
+          "pixels": 13461,
+          "skyLikeFraction": 0.003640145605824233,
+          "sourceNonSkyMedian": [
+            0.6235294342041016,
+            0.5490196347236633,
+            0.5372549295425415
+          ]
+        },
+        {
+          "source": "train-59",
+          "pixels": 11051,
+          "skyLikeFraction": 0.0034386028413718214,
+          "sourceNonSkyMedian": [
+            0.5882353186607361,
+            0.5333333611488342,
+            0.5254902243614197
+          ]
+        },
+        {
+          "source": "train-150",
+          "pixels": 8774,
+          "skyLikeFraction": 0.06200136767722817,
+          "sourceNonSkyMedian": [
+            0.8352941274642944,
+            0.7254902124404907,
+            0.6235294342041016
+          ]
+        },
+        {
+          "source": "train-250",
+          "pixels": 7026,
+          "skyLikeFraction": 0.2561912894961571,
+          "sourceNonSkyMedian": [
+            0.5882353186607361,
+            0.529411792755127,
+            0.5215686559677124
+          ]
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "object": "solid north context 446939476",
+      "rows": [
+        {
+          "source": "train--189",
+          "pixels": 6837,
+          "skyLikeFraction": 0.025888547608600262,
+          "sourceNonSkyMedian": [
+            0.7098039388656616,
+            0.7372549176216125,
+            0.8235294222831726
+          ]
+        },
+        {
+          "source": "train--142",
+          "pixels": 7849,
+          "skyLikeFraction": 0.17709262326411007,
+          "sourceNonSkyMedian": [
+            0.7803921699523926,
+            0.7568627595901489,
+            0.8117647171020508
+          ]
+        },
+        {
+          "source": "train--91",
+          "pixels": 8087,
+          "skyLikeFraction": 0.1771979720539137,
+          "sourceNonSkyMedian": [
+            0.7764706015586853,
+            0.729411780834198,
+            0.7647058963775635
+          ]
+        },
+        {
+          "source": "train--21",
+          "pixels": 8890,
+          "skyLikeFraction": 0.3606299212598425,
+          "sourceNonSkyMedian": [
+            0.7803921699523926,
+            0.7647058963775635,
+            0.8117647171020508
+          ]
+        },
+        {
+          "source": "train-59",
+          "pixels": 8162,
+          "skyLikeFraction": 0.5876010781671159,
+          "sourceNonSkyMedian": [
+            0.7803921699523926,
+            0.7607843279838562,
+            0.8117647171020508
+          ]
+        },
+        {
+          "source": "train-150",
+          "pixels": 7281,
+          "skyLikeFraction": 0.6953715149017992,
+          "sourceNonSkyMedian": [
+            0.6549019813537598,
+            0.5960784554481506,
+            0.5882353186607361
+          ]
+        },
+        {
+          "source": "train-250",
+          "pixels": 6806,
+          "skyLikeFraction": 0.606670584778137,
+          "sourceNonSkyMedian": [
+            0.5411764979362488,
+            0.5137255191802979,
+            0.5137255191802979
+          ]
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "object": "solid north context 446939503",
+      "rows": [
+        {
+          "source": "train--189",
+          "pixels": 11569,
+          "skyLikeFraction": 0.047022214538853836,
+          "sourceNonSkyMedian": [
+            0.686274528503418,
+            0.7019608020782471,
+            0.7803921699523926
+          ]
+        },
+        {
+          "source": "train--142",
+          "pixels": 12664,
+          "skyLikeFraction": 0.08543903979785218,
+          "sourceNonSkyMedian": [
+            0.6901960968971252,
+            0.6235294342041016,
+            0.6274510025978088
+          ]
+        },
+        {
+          "source": "train--91",
+          "pixels": 12786,
+          "skyLikeFraction": 0.12060065696855936,
+          "sourceNonSkyMedian": [
+            0.6470588445663452,
+            0.5529412031173706,
+            0.5607843399047852
+          ]
+        },
+        {
+          "source": "train--21",
+          "pixels": 12406,
+          "skyLikeFraction": 0.00870546509753345,
+          "sourceNonSkyMedian": [
+            0.686274528503418,
+            0.6235294342041016,
+            0.5921568870544434
+          ]
+        },
+        {
+          "source": "train-59",
+          "pixels": 11829,
+          "skyLikeFraction": 0.052075407895849184,
+          "sourceNonSkyMedian": [
+            0.658823549747467,
+            0.5921568870544434,
+            0.572549045085907
+          ]
+        },
+        {
+          "source": "train-150",
+          "pixels": 11027,
+          "skyLikeFraction": 0.27595900970345516,
+          "sourceNonSkyMedian": [
+            0.5686274766921997,
+            0.5098039507865906,
+            0.5176470875740051
+          ]
+        },
+        {
+          "source": "train-250",
+          "pixels": 9782,
+          "skyLikeFraction": 0.23001431200163566,
+          "sourceNonSkyMedian": [
+            0.5058823823928833,
+            0.47058823704719543,
+            0.47843137383461
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": "Approximate raster of same authored mesh envelope and fixed geometry, not renderer ray IDs for all scene blockers. Diagnostic reserve masks identify gross issue only. Future candidate fit must use training sources and a distinct actual test."
+}

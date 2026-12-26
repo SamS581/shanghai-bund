@@ -1,0 +1,25 @@
+{
+  "regions": {
+    "HSBC-main": {
+      "priorMAE": 0.3281640112400055,
+      "warmMAE": 0.2914970815181732,
+      "relativeImprovementPct": 11.173354928007505
+    },
+    "HSBC-dome": {
+      "priorMAE": 0.3334534168243408,
+      "warmMAE": 0.33384886384010315,
+      "relativeImprovementPct": -0.11859138212719778
+    },
+    "Customs-front": {
+      "priorMAE": 0.1503583788871765,
+      "warmMAE": 0.1510048359632492,
+      "relativeImprovementPct": -0.42994416463999485
+    },
+    "Customs-clock": {
+      "priorMAE": 0.21410958468914032,
+      "warmMAE": 0.21414075791835785,
+      "relativeImprovementPct": -0.014559473954789404
+    }
+  },
+  "limits": "Same camera and geometry with night-only estimated lighting. 2026 reserve color not used in fitting; absolute exposure not calibrated. Translated eye actual output not a matched reference."
+}
