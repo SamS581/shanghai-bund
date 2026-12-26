@@ -1,0 +1,42 @@
+{
+  "checkpoint": 749,
+  "actualJoin": [
+    {
+      "case": "join-walk-dusk",
+      "actual": true,
+      "stationM": 44.0,
+      "cameraWorldM": [
+        88.36592280710879,
+        -0.5326342380544613,
+        309.9434922217669
+      ],
+      "seconds": 67.66,
+      "timingSource": "Blender log saved actual PNG before report variable naming error",
+      "candidateGroundAtlasAreaM2": 1190.6624000000002,
+      "vegetationAnchorVoxels": 3973,
+      "limits": "Actual normal eye-height candidate. Source appearance visible, but transparent holes create severe gray patches; tree canopies/sparse building geometry and inferred rail are incomplete. Reject visual selection. Second case failed before render due variable report error; corrected only for next test."
+    }
+  ],
+  "candidateFallback": {
+    "originalSupportM2": 1190.6624000000002,
+    "inferredNearbyUnder0p8M2": 566.336,
+    "farNeutralFallbackM2": 5707.9616000000005,
+    "medianSourceBGR": [
+      0.4941176474094391,
+      0.4901960790157318,
+      0.5058823823928833
+    ],
+    "originalTexelsBitExact": true,
+    "limits": "Estimated fill is NOT reconstructed photographic area. This is a render test to remove jarring discontinuity, preserve source-observed pixels, and use procedurally shaded details for missing texture. No performance claim before actual comparison."
+  },
+  "glassLocalRayAudit": {
+    "testedPaneCenters": 72,
+    "clearBelowGlassWithin1m": 70,
+    "firstHitCounts": {
+      "clear": 70,
+      "fixed source-material far skyline depth mesh": 2
+    },
+    "limits": "Local clearance ray test only, not exact glass support or independent structural validation."
+  },
+  "next": "Actual glass and road renders underway. Reject patchy join selection; test physical material blend with separate measured and inferred masks. No route claimed playable."
+}
