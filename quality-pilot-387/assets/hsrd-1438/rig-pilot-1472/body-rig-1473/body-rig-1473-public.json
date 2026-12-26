@@ -1,0 +1,275 @@
+{
+  "modelSource": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task",
+  "modelSHA256": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1",
+  "mediapipeVersion": "1.5.0",
+  "modelLicenseReference": "https://github.com/google-ai-edge/mediapipe/issues/6306",
+  "fitReserveViewCountsPerPose": [
+    6,
+    2
+  ],
+  "bodyJointCountAttempted": 16,
+  "summary": [
+    {
+      "poseId": "HSR0027-Body-004",
+      "detectedViews": 8,
+      "estimatedBodyJoints": 15,
+      "qualifiedPrimaryJoints": 11,
+      "requiredPrimaryJoints": 12,
+      "medianFitResidualM": 0.014908436210909277,
+      "medianReservedResidualM": 0.02151591352312013,
+      "allPrimaryQualified": false,
+      "boneLengthChecks": [
+        {
+          "bodyBone": "leftShoulder-rightShoulder",
+          "lengthM": 0.4003184395632132,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftShoulder-leftElbow",
+          "lengthM": 0.30148774802396133,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightShoulder-rightElbow",
+          "lengthM": 0.2937948947896713,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightElbow-rightWrist",
+          "lengthM": 0.2529503154834482,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftShoulder-leftHip",
+          "lengthM": 0.5251178711840289,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightShoulder-rightHip",
+          "lengthM": 0.5250869636896087,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftHip-rightHip",
+          "lengthM": 0.23947963862120691,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftHip-leftKnee",
+          "lengthM": 0.34182669488644113,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftKnee-leftAnkle",
+          "lengthM": 0.35021057084668106,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightHip-rightKnee",
+          "lengthM": 0.3464383221962363,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightKnee-rightAnkle",
+          "lengthM": 0.33730218861817857,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftAnkle-leftHeel",
+          "lengthM": 0.06222206147363481,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftHeel-leftFootIndex",
+          "lengthM": 0.20174607986940926,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightAnkle-rightHeel",
+          "lengthM": 0.07032641242104443,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightHeel-rightFootIndex",
+          "lengthM": 0.17829893699551108,
+          "qualifiedEndpoints": true
+        }
+      ]
+    },
+    {
+      "poseId": "HSR0040-Body-004",
+      "detectedViews": 8,
+      "estimatedBodyJoints": 14,
+      "qualifiedPrimaryJoints": 10,
+      "requiredPrimaryJoints": 12,
+      "medianFitResidualM": 0.022066075144594514,
+      "medianReservedResidualM": 0.02341389734810894,
+      "allPrimaryQualified": false,
+      "boneLengthChecks": [
+        {
+          "bodyBone": "leftShoulder-rightShoulder",
+          "lengthM": 0.40508764405868813,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftShoulder-leftElbow",
+          "lengthM": 0.2997061651234706,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightShoulder-rightElbow",
+          "lengthM": 0.30408733213674227,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftShoulder-leftHip",
+          "lengthM": 0.5963754668055757,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightShoulder-rightHip",
+          "lengthM": 0.5914335504011817,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftHip-rightHip",
+          "lengthM": 0.2514883694015276,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftHip-leftKnee",
+          "lengthM": 0.41823060293543013,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftKnee-leftAnkle",
+          "lengthM": 0.39487820196138207,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightHip-rightKnee",
+          "lengthM": 0.4187315948025227,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightKnee-rightAnkle",
+          "lengthM": 0.38314320332159935,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftAnkle-leftHeel",
+          "lengthM": 0.09280662093652198,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftHeel-leftFootIndex",
+          "lengthM": 0.2607160222779418,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightAnkle-rightHeel",
+          "lengthM": 0.08702074355729772,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightHeel-rightFootIndex",
+          "lengthM": 0.2543955045412822,
+          "qualifiedEndpoints": true
+        }
+      ]
+    },
+    {
+      "poseId": "HSR0112-Body-062",
+      "detectedViews": 8,
+      "estimatedBodyJoints": 16,
+      "qualifiedPrimaryJoints": 12,
+      "requiredPrimaryJoints": 12,
+      "medianFitResidualM": 0.02417413764857424,
+      "medianReservedResidualM": 0.02832982519303187,
+      "allPrimaryQualified": true,
+      "boneLengthChecks": [
+        {
+          "bodyBone": "leftShoulder-rightShoulder",
+          "lengthM": 0.319258161382256,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftShoulder-leftElbow",
+          "lengthM": 0.2825058547933419,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftElbow-leftWrist",
+          "lengthM": 0.2553706017820145,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightShoulder-rightElbow",
+          "lengthM": 0.307951992998103,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightElbow-rightWrist",
+          "lengthM": 0.2698121186367867,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftShoulder-leftHip",
+          "lengthM": 0.5140883566297723,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightShoulder-rightHip",
+          "lengthM": 0.5365550392765809,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftHip-rightHip",
+          "lengthM": 0.2024697921076868,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftHip-leftKnee",
+          "lengthM": 0.3721909191920562,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftKnee-leftAnkle",
+          "lengthM": 0.42707348967477454,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightHip-rightKnee",
+          "lengthM": 0.3854242771552385,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightKnee-rightAnkle",
+          "lengthM": 0.41933197472171424,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftAnkle-leftHeel",
+          "lengthM": 0.05838702870794864,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "leftHeel-leftFootIndex",
+          "lengthM": 0.14889878796978437,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightAnkle-rightHeel",
+          "lengthM": 0.050555247804441275,
+          "qualifiedEndpoints": true
+        },
+        {
+          "bodyBone": "rightHeel-rightFootIndex",
+          "lengthM": 0.14503994112068214,
+          "qualifiedEndpoints": true
+        }
+      ]
+    }
+  ],
+  "limits": "Local body-only joint hypotheses on licensed HSRD scan projections. Orthographic painter projection, detection/triangulation approximate, no actual Bund inhabitants or face/identity tracking. Must inspect joint alignment and bone lengths before any skinning; no animated result."
+}

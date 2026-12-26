@@ -1,0 +1,89 @@
+{
+  "poseId": "HSR0112-Body-062",
+  "sourceLOD1VertexCount": 49970,
+  "sourceLOD1FaceCount": 100004,
+  "bones": [
+    "pelvis",
+    "spine",
+    "neck",
+    "head",
+    "left upper arm",
+    "left forearm",
+    "left hand",
+    "right upper arm",
+    "right forearm",
+    "right hand",
+    "left thigh",
+    "left shin",
+    "left foot",
+    "right thigh",
+    "right shin",
+    "right foot"
+  ],
+  "LOD2VertexCount": 5003,
+  "medianNearestLODGeometryDistanceM": 0.006874925365003701,
+  "p95NearestLODGeometryDistanceM": 0.016568583984859678,
+  "exactRestIdentityMaxM": 1.1920928955078125e-07,
+  "loopClosureRMSErrorM": 0.0,
+  "phases": [
+    {
+      "timeS": 0.0,
+      "medianVertexDisplacementM": 0.002252619480714202,
+      "maxVertexDisplacementM": 0.01216099876910448,
+      "medianEdgeStretchRatioLOD2": 1.0,
+      "p01P99EdgeStretchLOD2": [
+        0.9745541977882385,
+        1.0137684750556946
+      ],
+      "maxGroundFootVertexDisplacementM": 3.4142850324769825e-08
+    },
+    {
+      "timeS": 0.5,
+      "medianVertexDisplacementM": 0.00829365011304617,
+      "maxVertexDisplacementM": 0.054404616355895996,
+      "medianEdgeStretchRatioLOD2": 1.0,
+      "p01P99EdgeStretchLOD2": [
+        0.8438249385356903,
+        1.114969391822815
+      ],
+      "maxGroundFootVertexDisplacementM": 3.4142850324769825e-08
+    },
+    {
+      "timeS": 1.0,
+      "medianVertexDisplacementM": 0.0022495484445244074,
+      "maxVertexDisplacementM": 0.012047696858644485,
+      "medianEdgeStretchRatioLOD2": 1.0,
+      "p01P99EdgeStretchLOD2": [
+        0.9865141105651856,
+        1.0259449434280394
+      ],
+      "maxGroundFootVertexDisplacementM": 3.4142850324769825e-08
+    },
+    {
+      "timeS": 1.5,
+      "medianVertexDisplacementM": 0.008343372493982315,
+      "maxVertexDisplacementM": 0.05606159195303917,
+      "medianEdgeStretchRatioLOD2": 1.0,
+      "p01P99EdgeStretchLOD2": [
+        0.9249347293376923,
+        1.1951393985748289
+      ],
+      "maxGroundFootVertexDisplacementM": 3.4142850324769825e-08
+    },
+    {
+      "timeS": 2.0,
+      "medianVertexDisplacementM": 0.002252619480714202,
+      "maxVertexDisplacementM": 0.01216099876910448,
+      "medianEdgeStretchRatioLOD2": 1.0,
+      "p01P99EdgeStretchLOD2": [
+        0.9745541977882385,
+        1.0137684750556946
+      ],
+      "maxGroundFootVertexDisplacementM": 3.4142850324769825e-08
+    }
+  ],
+  "qualifiedPrimitiveDeformation": true,
+  "source": "HSRD-100 CC BY 4.0",
+  "sourceTexturePath": "HSR0112-Body-062-LOD1/diffuse.jpg",
+  "limits": "Inferred body rig and conservative capsule/adjacency weights on a licensed static scan. Mild two-second idle, no gait or actual person motion, feet held still, head rigid, no facial landmark fit. Numerical geometry checks are not actual rendered quality; physical preview and visual inspection required before integration."
+}
