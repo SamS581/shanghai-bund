@@ -1,0 +1,341 @@
+{
+  "checkpoint": 706,
+  "profile": {
+    "trainingSegments": 325,
+    "geometryReservedSegments": 270,
+    "trainingMedianFWHMM": 0.01,
+    "reservedMedianFWHMM": 0.01,
+    "trainingRelativeDarkness": 0.277093768119812,
+    "reservedRelativeDarkness": 0.272288054227829,
+    "qualifiedProfile": true,
+    "rows": [
+      {
+        "name": "wp/new-01.jpg",
+        "role": "fit",
+        "segments": 62,
+        "medianFWHMM": 0.01,
+        "medianRelativeDarkness": 0.2958683967590332
+      },
+      {
+        "name": "wp/new-06.jpg",
+        "role": "fit",
+        "segments": 55,
+        "medianFWHMM": 0.009000000000000001,
+        "medianRelativeDarkness": 0.2992895841598511
+      },
+      {
+        "name": "wp/new-13.jpg",
+        "role": "geometry-reserve",
+        "segments": 42,
+        "medianFWHMM": 0.009000000000000001,
+        "medianRelativeDarkness": 0.30731430649757385
+      },
+      {
+        "name": "wp/old-00.jpg",
+        "role": "fit",
+        "segments": 74,
+        "medianFWHMM": 0.012,
+        "medianRelativeDarkness": 0.24620896577835083
+      },
+      {
+        "name": "wp/old-01.jpg",
+        "role": "geometry-reserve",
+        "segments": 79,
+        "medianFWHMM": 0.011,
+        "medianRelativeDarkness": 0.23698878288269043
+      },
+      {
+        "name": "wp/old-02.jpg",
+        "role": "fit",
+        "segments": 63,
+        "medianFWHMM": 0.01,
+        "medianRelativeDarkness": 0.3046581745147705
+      },
+      {
+        "name": "wp/old-03.jpg",
+        "role": "geometry-reserve",
+        "segments": 83,
+        "medianFWHMM": 0.01,
+        "medianRelativeDarkness": 0.27956169843673706
+      },
+      {
+        "name": "wp/old-04.jpg",
+        "role": "fit",
+        "segments": 71,
+        "medianFWHMM": 0.012,
+        "medianRelativeDarkness": 0.22248709201812744
+      },
+      {
+        "name": "wp/old-05.jpg",
+        "role": "geometry-reserve",
+        "segments": 66,
+        "medianFWHMM": 0.01,
+        "medianRelativeDarkness": 0.28261926770210266
+      }
+    ],
+    "limits": "Half-resolution source imagery and approximate ground projection; observed profile FWHM is an upper-bound proxy due optical blur. No exact groove depth recovered. Relative observed luminance, not true albedo or measured shadow."
+  },
+  "phasePoseRefinement": {
+    "rows": [
+      {
+        "name": "wp/new-01.jpg",
+        "trainingLineGroups": 9,
+        "reservedLineGroups": 6,
+        "reservedJointBeforeM": 0.2182133503404719,
+        "reservedJointAfterM": 0.0656851326915575,
+        "reservedFixtureBeforePx768": 1.8502915493998555,
+        "reservedFixtureAfterPx768": 4.373191643894392,
+        "fitFixtureMedianPx": 2.7898312544326336,
+        "cameraCorrectionM": 0.6594008855458665,
+        "qualified": true,
+        "selectedConservative": false
+      },
+      {
+        "name": "wp/new-06.jpg",
+        "trainingLineGroups": 10,
+        "reservedLineGroups": 6,
+        "reservedJointBeforeM": 0.10295788726599023,
+        "reservedJointAfterM": 0.05208668560168371,
+        "reservedFixtureBeforePx768": 3.283036428126657,
+        "reservedFixtureAfterPx768": 3.813795842271775,
+        "fitFixtureMedianPx": 4.253275183971328,
+        "cameraCorrectionM": 0.1266004543880874,
+        "qualified": true,
+        "selectedConservative": true
+      },
+      {
+        "name": "wp/new-13.jpg",
+        "trainingLineGroups": 8,
+        "reservedLineGroups": 4,
+        "reservedJointBeforeM": 0.08728222277930095,
+        "reservedJointAfterM": 0.09081293283430081,
+        "reservedFixtureBeforePx768": 0.8349815496479124,
+        "reservedFixtureAfterPx768": 2.03771366754563,
+        "fitFixtureMedianPx": 2.1222574131875107,
+        "cameraCorrectionM": 0.2761583743719187,
+        "qualified": false,
+        "selectedConservative": false
+      },
+      {
+        "name": "wp/old-00.jpg",
+        "trainingLineGroups": 10,
+        "reservedLineGroups": 6,
+        "reservedJointBeforeM": 0.014633579324415651,
+        "reservedJointAfterM": 0.028840574145200797,
+        "reservedFixtureBeforePx768": 2.2955744082597307,
+        "reservedFixtureAfterPx768": 1.3224801311027712,
+        "fitFixtureMedianPx": 3.054974550201975,
+        "cameraCorrectionM": 0.10149253337482042,
+        "qualified": false,
+        "selectedConservative": false
+      },
+      {
+        "name": "wp/old-01.jpg",
+        "trainingLineGroups": 11,
+        "reservedLineGroups": 7,
+        "reservedJointBeforeM": 0.06749970149159118,
+        "reservedJointAfterM": 0.034312523005274556,
+        "reservedFixtureBeforePx768": 4.464872824790164,
+        "reservedFixtureAfterPx768": 2.7993406122466924,
+        "fitFixtureMedianPx": 2.869087774712235,
+        "cameraCorrectionM": 0.14389866954057035,
+        "qualified": true,
+        "selectedConservative": true
+      },
+      {
+        "name": "wp/old-02.jpg",
+        "trainingLineGroups": 9,
+        "reservedLineGroups": 4,
+        "reservedJointBeforeM": 0.015086359788405303,
+        "reservedJointAfterM": 0.007727788876425407,
+        "reservedFixtureBeforePx768": 1.9232239022461464,
+        "reservedFixtureAfterPx768": 2.386080325553392,
+        "fitFixtureMedianPx": 2.215160474656205,
+        "cameraCorrectionM": 0.02079253059372325,
+        "qualified": true,
+        "selectedConservative": true
+      },
+      {
+        "name": "wp/old-03.jpg",
+        "trainingLineGroups": 10,
+        "reservedLineGroups": 6,
+        "reservedJointBeforeM": 0.27845207839698144,
+        "reservedJointAfterM": 0.02687090446324925,
+        "reservedFixtureBeforePx768": 5.412500821474965,
+        "reservedFixtureAfterPx768": 5.674855670017609,
+        "fitFixtureMedianPx": 3.3706090598344938,
+        "cameraCorrectionM": 0.3127728459016742,
+        "qualified": true,
+        "selectedConservative": true
+      },
+      {
+        "name": "wp/old-04.jpg",
+        "trainingLineGroups": 9,
+        "reservedLineGroups": 7,
+        "reservedJointBeforeM": 0.2566005313523385,
+        "reservedJointAfterM": 0.05603460569331397,
+        "reservedFixtureBeforePx768": 8.37101890675814,
+        "reservedFixtureAfterPx768": 13.176561176174582,
+        "fitFixtureMedianPx": 4.475548296711258,
+        "cameraCorrectionM": 0.39626817530800185,
+        "qualified": false,
+        "selectedConservative": false
+      },
+      {
+        "name": "wp/old-05.jpg",
+        "trainingLineGroups": 10,
+        "reservedLineGroups": 5,
+        "reservedJointBeforeM": 0.19512676382325153,
+        "reservedJointAfterM": 0.06153766300731931,
+        "reservedFixtureBeforePx768": 1.2469882089062205,
+        "reservedFixtureAfterPx768": 6.872973853095535,
+        "fitFixtureMedianPx": 5.9608797762933,
+        "cameraCorrectionM": 0.400922970895374,
+        "qualified": false,
+        "selectedConservative": false
+      }
+    ],
+    "qualifiedNewPoses": 5,
+    "selectedConservativePoses": 4,
+    "limits": "Fixed train-derived lattice phase, refine TRAIN cameras from subset of line groups and fixture controls. Other line groups and named fixture points reserved. Not an independent appearance fit, nor proof of exact absolute slab placement."
+  },
+  "canopy": {
+    "trainingDuskCameras": 49,
+    "denseStereoVegetationPoints": 463337,
+    "multiCameraStereoVoxels": 46938,
+    "qualifiedCrossDateVoxels": 8592,
+    "pitchM": 0.45,
+    "medianStereoSupport": 12.0,
+    "medianDaySupport": 3.0,
+    "daySourceChecks": [
+      {
+        "source": "old-00",
+        "role": "fit",
+        "visibleStereoVoxels": 23318,
+        "greenHits": 18398,
+        "skyContradictions": 1785
+      },
+      {
+        "source": "old-01",
+        "role": "geometry-reserve",
+        "visibleStereoVoxels": 19014,
+        "greenHits": 15521,
+        "skyContradictions": 1213
+      },
+      {
+        "source": "old-02",
+        "role": "fit",
+        "visibleStereoVoxels": 13862,
+        "greenHits": 11454,
+        "skyContradictions": 545
+      },
+      {
+        "source": "old-03",
+        "role": "fit",
+        "visibleStereoVoxels": 4028,
+        "greenHits": 2516,
+        "skyContradictions": 249
+      },
+      {
+        "source": "old-04",
+        "role": "fit",
+        "visibleStereoVoxels": 10865,
+        "greenHits": 8762,
+        "skyContradictions": 264
+      },
+      {
+        "source": "old-05",
+        "role": "geometry-reserve",
+        "visibleStereoVoxels": 17188,
+        "greenHits": 13433,
+        "skyContradictions": 981
+      },
+      {
+        "source": "new-01",
+        "role": "fit",
+        "visibleStereoVoxels": 3575,
+        "greenHits": 696,
+        "skyContradictions": 1582
+      },
+      {
+        "source": "new-06",
+        "role": "fit",
+        "visibleStereoVoxels": 0,
+        "greenHits": 0,
+        "skyContradictions": 0
+      },
+      {
+        "source": "new-13",
+        "role": "geometry-reserve",
+        "visibleStereoVoxels": 22171,
+        "greenHits": 16760,
+        "skyContradictions": 2356
+      }
+    ],
+    "geometryReserveChecks": [
+      {
+        "source": "old-05",
+        "allVisibleVoxels": 17188,
+        "selectedVisibleVoxels": 8592,
+        "rawGreenFraction": 0.7815336281126367,
+        "selectedGreenFraction": 0.9155027932960894,
+        "rawSkyFraction": 0.057074703281359086,
+        "selectedSkyFraction": 0.00011638733705772812
+      },
+      {
+        "source": "old-01",
+        "allVisibleVoxels": 19014,
+        "selectedVisibleVoxels": 8592,
+        "rawGreenFraction": 0.8162932575996634,
+        "selectedGreenFraction": 0.9411080074487895,
+        "rawSkyFraction": 0.06379509834858525,
+        "selectedSkyFraction": 0.0
+      },
+      {
+        "source": "new-13",
+        "allVisibleVoxels": 22171,
+        "selectedVisibleVoxels": 8592,
+        "rawGreenFraction": 0.7559424473411213,
+        "selectedGreenFraction": 0.9024674115456238,
+        "rawSkyFraction": 0.1062649406882865,
+        "selectedSkyFraction": 0.002094972067039106
+      }
+    ],
+    "limits": "Actual stereo from 2026 and 2025 geometry-registered green image evidence; color only from day train source. Different dates/season and approximate poses, not measured individual leaves. Green mask conservative; seed selection and reserve projection only, no actual render."
+  },
+  "actualFoliageChroma": {
+    "rows": [
+      {
+        "case": "held-00",
+        "actual": true,
+        "walkingEye": false,
+        "tree-region": {
+          "pixels": 29121,
+          "baseMAE": 0.13047832250595093,
+          "candidateMAE": 0.13046830892562866,
+          "relativeImprovementPct": 0.007674516448363811
+        },
+        "green-interior": {
+          "pixels": 23575,
+          "baseMAE": 0.08641418814659119,
+          "candidateMAE": 0.08594442903995514,
+          "relativeImprovementPct": 0.5436134004281334
+        }
+      },
+      {
+        "case": "walk-day",
+        "actual": true,
+        "walkingEye": true,
+        "meanRGBChange": 0.0004886442911811173
+      },
+      {
+        "case": "walk-translated-day",
+        "actual": true,
+        "walkingEye": true,
+        "meanRGBChange": 0.00040432598325423896
+      }
+    ],
+    "limits": "One independent actual registered tree-rich appearance reserve, two unmatched local eye-height views. No coverage improvement or measured geometry claim from a color change."
+  },
+  "limits": "Foliage geometry is projection-tested from reserved training-role camera views only; actual physical foliage RGB experiment not yet rendered. Existing optional chroma change rejected. New rectangular paving candidate not yet rendered."
+}
