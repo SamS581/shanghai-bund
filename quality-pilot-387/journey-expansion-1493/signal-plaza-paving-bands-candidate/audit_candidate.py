@@ -52,4 +52,4 @@ for a0 in p['planterClearanceDiagnostics']:
  x,y=px(a0['centerST']);dr.ellipse((x-7,y-7,x+7,y+7),fill=(180,24,43));dr.text((x+8,y),str(a0['module']),fill='black')
 dr.text((5,5),'Signal lower plaza candidate ST: dark observed paving bands, pale connector/aprons, amber old hull, red existing planter centers',fill='black');im.save(O/'geometry-scope-public.png')
 report={'rectanglesPlanAreaM2':rectsum,'existingMeasuredHullRemovedM2':hullRemoved,'exactNewMeshPlanAreaM2':mesh,'meshOldHullOverlapM2':over,'pairwiseCandidateRectangleOverlapM2':rectOverlap,'areaClosureDifferenceM2':rectsum-hullRemoved-mesh,'reserveCornerDiagnostics':rows,'limits':'Whole reserves unrefined, raw pose bias and manual picking ambiguity; only clearly visible corners, no independent terrain survey. No actual rendering or lower public access claim.'}
-(O/'continuous-plaza-audit-public.json').write_text(json.dumps(report,indent=2));print(report)
+(O/'continuous-plaza-audit-public.json').write_text(json.dumps(report,indent=2,default=lambda x: float(x)));print(report)

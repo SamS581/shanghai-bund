@@ -12,7 +12,9 @@ q=json.load(open(D8/'continuous-plaza-geometry-v1-public.json'));a=np.load(D8/'c
 def to_st(v):
  xz=np.array([v[0],-v[1]])-orig;return np.array([np.dot(xz,s0),np.dot(xz,t0)])
 def clip_st(o):
- old=o.data;uvnames=[x.name for x in old.uv_layers];verts=[];faces=[];mids=[];loopuv=[];changed=0;inv=o.matrix_world.inverted()
+ old=o.data
+ if not len(old.vertices) or not len(old.polygons):return 0
+ uvnames=[x.name for x in old.uv_layers];verts=[];faces=[];mids=[];loopuv=[];changed=0;inv=o.matrix_world.inverted()
  pos=np.array([tuple(o.matrix_world@x.co)for x in old.vertices]);xz=pos[:,[0,1]].copy();xz[:,1]*=-1;st=(xz-orig)@np.array([s0,t0]).T
  for face in old.polygons:
   ids=[old.loops[k].vertex_index for k in face.loop_indices];stf=st[ids];mins=stf.min(0);maxs=stf.max(0);over=[r for r in rects if not(maxs[0]<=r[0] or mins[0]>=r[1] or maxs[1]<=r[2] or mins[1]>=r[3])]
@@ -69,6 +71,12 @@ for mid in range(3):
  for k in inds[np.linspace(0,len(inds)-1,min(35,len(inds))).astype(int)]:
   Q=V[F[k]].mean(0);row=down(Q);row.update({'material':mid,'expectedWorldY':float(Q[1])});S.append(row)
 G=[down(Q)for Q in samplesg];stairs=[down(Q)for Q in samplesst];r={'candidateTriangles':len(F),'newPlanAreaM2':q['newMeshAreaExcludingOldMeasuredHullM2'],'sourceTextureAreaM2':q['newSourceSupportedTextureAreaM2'],'physicalFallbackAreaM2':q['newPhysicalFallbackAreaM2'],'scopedOverlapOperations':cuts,'actualNewFloorRays':S,'previousGradeRays':G,'previousStairRays':stairs,'limits':'Source-informed continuous lower plaza candidate, measured outlines plus partially inferred plane outside surveyed local hull. No change to planters/stairs/upper route, no certified lower walk or ferry connection.'};(O/'actual-1637-audit-public.json').write_text(json.dumps(r,indent=2));print('1637',len(F),Counter(x['firstHit']for x in S),Counter(x['firstHit']for x in G),Counter(x['firstHit']for x in stairs),flush=True)
-cams=np.load(J/'west-full-feature-refine-1559/west-full-corrected-1559-private.npz')['C'];cases={'source65-plaza':(65,np.array([191.,-5.5,546.8]),850),'source62-stair-view':(62,np.array([191.5,-4.1,518.0]),720)};keys=sys.argv[sys.argv.index('--')+1:]if '--'in sys.argv else list(cases);s.render.resolution_x=810;s.render.resolution_y=540;s.cycles.samples=16;s.cycles.adaptive_threshold=.075;s.cycles.use_denoising=False;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';rows=[]
+# Old candidate cuts produce many orphan meshes. Free only zero-user mesh
+# datablocks; never change the saved base scene, any in-use asset or photo.
+import gc
+orphans=[m for m in bpy.data.meshes if m.users==0]
+for m in orphans:bpy.data.meshes.remove(m)
+gc.collect();r['orphanMeshesReleasedBeforePreview']=len(orphans);(O/'actual-1637-audit-public.json').write_text(json.dumps(r,indent=2));print('released orphan meshes',len(orphans),flush=True)
+cams=np.load(J/'west-full-feature-refine-1559/west-full-corrected-1559-private.npz')['C'];cases={'source65-plaza':(65,np.array([191.,-5.5,546.8]),850),'source62-stair-view':(62,np.array([191.5,-4.1,518.0]),720)};keys=sys.argv[sys.argv.index('--')+1:]if '--'in sys.argv else list(cases);s.render.resolution_x=810;s.render.resolution_y=540;s.cycles.samples=16;s.cycles.adaptive_threshold=.075;s.cycles.use_denoising=False;s.render.use_simplify=True;s.cycles.texture_limit_render='512';rows=[]
 for k in keys:
  idx,tar,ff=cases[k];c=cams[idx];fw=tar-c;fw/=np.linalg.norm(fw);cam=s.camera;cam.location=world(c);cam.rotation_euler=world(fw).to_track_quat('-Z','Y').to_euler();cam.data.sensor_width=36.;cam.data.sensor_fit='HORIZONTAL';cam.data.lens=36*ff/1080;cam.data.shift_x=cam.data.shift_y=0.;cam.data.clip_end=5000;s.render.filepath=str(O/(k+'.png'));tstart=time.time();bpy.ops.render.render(write_still=True);rows.append({'case':k,'cameraIndex':idx,'actualRender':True,'seconds':time.time()-tstart});r['renders']=rows;(O/'actual-1637-audit-public.json').write_text(json.dumps(r,indent=2))

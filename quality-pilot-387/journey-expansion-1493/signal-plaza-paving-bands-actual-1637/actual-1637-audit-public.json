@@ -1,0 +1,1751 @@
+{
+  "candidateTriangles": 2119,
+  "newPlanAreaM2": 355.13457021000966,
+  "sourceTextureAreaM2": 110.71679007315596,
+  "physicalFallbackAreaM2": 244.4361406605333,
+  "scopedOverlapOperations": {
+    "1606 lower-terrace supported patches": 2184,
+    "1608 inferred local lower stone cell": 2,
+    "1608 inferred local lower stone cell.001": 4,
+    "1608 inferred local lower stone cell.002": 3,
+    "1608 inferred local lower stone cell.003": 2,
+    "1608 inferred local lower stone cell.004": 2,
+    "1608 inferred local lower stone cell.005": 3,
+    "1608 inferred local lower stone cell.006": 5,
+    "1608 inferred local lower stone cell.007": 4,
+    "1608 inferred local lower stone cell.008": 1,
+    "1608 inferred local lower stone cell.009": 3,
+    "1608 inferred local lower stone cell.010": 2,
+    "1608 inferred local lower stone cell.011": 4,
+    "1608 inferred local lower stone cell.013": 4,
+    "1608 inferred local lower stone cell.014": 4,
+    "1608 inferred local lower stone cell.017": 1,
+    "1608 inferred local lower stone cell.021": 4,
+    "1608 inferred local lower stone cell.022": 3,
+    "1608 inferred local lower stone cell.024": 2,
+    "1626 inferred near-hull visibility skirt": 7,
+    "1628 connected texture-supported lower plaza tiles": 167,
+    "actual west land underlying existing promenade": 121,
+    "extended physical Huangpu water": 120
+  },
+  "actualNewFloorRays": [
+    {
+      "point": [
+        197.4642791748047,
+        -6.363582611083984,
+        549.2689819335938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.363582611083984,
+      "material": 0,
+      "expectedWorldY": -6.363582611083984
+    },
+    {
+      "point": [
+        196.9836883544922,
+        -6.328460216522217,
+        544.15966796875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.328460693359375,
+      "material": 0,
+      "expectedWorldY": -6.328460216522217
+    },
+    {
+      "point": [
+        196.6518096923828,
+        -6.329690456390381,
+        543.3074340820312
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.329689979553223,
+      "material": 0,
+      "expectedWorldY": -6.329690456390381
+    },
+    {
+      "point": [
+        194.6024627685547,
+        -6.3173441886901855,
+        542.8829956054688
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.317342758178711,
+      "material": 0,
+      "expectedWorldY": -6.3173441886901855
+    },
+    {
+      "point": [
+        192.8458251953125,
+        -6.311018466949463,
+        542.5191040039062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.311019420623779,
+      "material": 0,
+      "expectedWorldY": -6.311018466949463
+    },
+    {
+      "point": [
+        194.8275604248047,
+        -6.3414459228515625,
+        540.6412963867188
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.341446876525879,
+      "material": 0,
+      "expectedWorldY": -6.3414459228515625
+    },
+    {
+      "point": [
+        192.5274658203125,
+        -6.340356349945068,
+        540.5848388671875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.34035587310791,
+      "material": 0,
+      "expectedWorldY": -6.340356349945068
+    },
+    {
+      "point": [
+        191.67918395996094,
+        -6.339669704437256,
+        540.4468383789062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.339669704437256,
+      "material": 0,
+      "expectedWorldY": -6.339669704437256
+    },
+    {
+      "point": [
+        193.36814880371094,
+        -6.335657596588135,
+        538.50830078125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.335657596588135,
+      "material": 0,
+      "expectedWorldY": -6.335657596588135
+    },
+    {
+      "point": [
+        191.83221435546875,
+        -6.333135604858398,
+        537.7324829101562
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.333135604858398,
+      "material": 0,
+      "expectedWorldY": -6.333135604858398
+    },
+    {
+      "point": [
+        190.0756072998047,
+        -6.331523895263672,
+        537.3687133789062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.331524848937988,
+      "material": 0,
+      "expectedWorldY": -6.331523895263672
+    },
+    {
+      "point": [
+        191.7645721435547,
+        -6.327512264251709,
+        535.43017578125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.327512264251709,
+      "material": 0,
+      "expectedWorldY": -6.327512264251709
+    },
+    {
+      "point": [
+        190.0079345703125,
+        -6.325900554656982,
+        535.0663452148438
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.325900554656982,
+      "material": 0,
+      "expectedWorldY": -6.325900554656982
+    },
+    {
+      "point": [
+        188.5441131591797,
+        -6.324556827545166,
+        534.76318359375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.324557304382324,
+      "material": 0,
+      "expectedWorldY": -6.324556827545166
+    },
+    {
+      "point": [
+        190.2330780029297,
+        -6.320545196533203,
+        532.8246459960938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.320545196533203,
+      "material": 0,
+      "expectedWorldY": -6.320545196533203
+    },
+    {
+      "point": [
+        188.4764404296875,
+        -6.318933486938477,
+        532.4608764648438
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.318933010101318,
+      "material": 0,
+      "expectedWorldY": -6.318933486938477
+    },
+    {
+      "point": [
+        185.97686767578125,
+        -6.317615032196045,
+        532.3444213867188
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.317615509033203,
+      "material": 0,
+      "expectedWorldY": -6.317615032196045
+    },
+    {
+      "point": [
+        186.57566833496094,
+        -6.314964294433594,
+        531.1517944335938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.314964771270752,
+      "material": 0,
+      "expectedWorldY": -6.314964294433594
+    },
+    {
+      "point": [
+        187.7511749267578,
+        -6.311594009399414,
+        529.5646362304688
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.311594009399414,
+      "material": 0,
+      "expectedWorldY": -6.311594009399414
+    },
+    {
+      "point": [
+        184.9676513671875,
+        -6.3112640380859375,
+        529.9035034179688
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.311264991760254,
+      "material": 0,
+      "expectedWorldY": -6.3112640380859375
+    },
+    {
+      "point": [
+        185.5328369140625,
+        -6.308617115020752,
+        528.7180786132812
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.30861759185791,
+      "material": 0,
+      "expectedWorldY": -6.308617115020752
+    },
+    {
+      "point": [
+        186.291748046875,
+        -6.305805206298828,
+        527.4317016601562
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.305805683135986,
+      "material": 0,
+      "expectedWorldY": -6.305805206298828
+    },
+    {
+      "point": [
+        183.8009796142578,
+        -6.305744171142578,
+        527.8311157226562
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.305744647979736,
+      "material": 0,
+      "expectedWorldY": -6.305744171142578
+    },
+    {
+      "point": [
+        184.8549041748047,
+        -6.301891326904297,
+        526.0662231445312
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.301891803741455,
+      "material": 0,
+      "expectedWorldY": -6.301891326904297
+    },
+    {
+      "point": [
+        181.9002227783203,
+        -6.3017754554748535,
+        526.5221557617188
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.30177640914917,
+      "material": 0,
+      "expectedWorldY": -6.3017754554748535
+    },
+    {
+      "point": [
+        183.5891876220703,
+        -6.297763824462891,
+        524.5836791992188
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.297764301300049,
+      "material": 0,
+      "expectedWorldY": -6.297763824462891
+    },
+    {
+      "point": [
+        182.1253204345703,
+        -6.296421051025391,
+        524.2804565429688
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.296421051025391,
+      "material": 0,
+      "expectedWorldY": -6.296421051025391
+    },
+    {
+      "point": [
+        180.36871337890625,
+        -6.294808864593506,
+        523.9166870117188
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.294808864593506,
+      "material": 0,
+      "expectedWorldY": -6.294808864593506
+    },
+    {
+      "point": [
+        182.05767822265625,
+        -6.290796756744385,
+        521.9780883789062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.290797233581543,
+      "material": 0,
+      "expectedWorldY": -6.290796756744385
+    },
+    {
+      "point": [
+        180.3010711669922,
+        -6.289185047149658,
+        521.6142578125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.289185047149658,
+      "material": 0,
+      "expectedWorldY": -6.289185047149658
+    },
+    {
+      "point": [
+        178.76513671875,
+        -6.286663055419922,
+        520.8385620117188
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.286664009094238,
+      "material": 0,
+      "expectedWorldY": -6.286663055419922
+    },
+    {
+      "point": [
+        180.4541015625,
+        -6.282651901245117,
+        518.8999633789062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.282651901245117,
+      "material": 0,
+      "expectedWorldY": -6.282651901245117
+    },
+    {
+      "point": [
+        178.69749450683594,
+        -6.281040191650391,
+        518.5361938476562
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.281040191650391,
+      "material": 0,
+      "expectedWorldY": -6.281040191650391
+    },
+    {
+      "point": [
+        176.9408721923828,
+        -6.279428005218506,
+        518.1723022460938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.279427528381348,
+      "material": 0,
+      "expectedWorldY": -6.279428005218506
+    },
+    {
+      "point": [
+        178.922607421875,
+        -6.275684356689453,
+        516.29443359375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.275684833526611,
+      "material": 0,
+      "expectedWorldY": -6.275684356689453
+    },
+    {
+      "point": [
+        191.89369201660156,
+        -6.367170333862305,
+        551.7257690429688
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.367170333862305,
+      "material": 1,
+      "expectedWorldY": -6.367170333862305
+    },
+    {
+      "point": [
+        193.5344696044922,
+        -6.343771457672119,
+        549.8258056640625
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.343770980834961,
+      "material": 1,
+      "expectedWorldY": -6.343771457672119
+    },
+    {
+      "point": [
+        192.0961456298828,
+        -6.33594274520874,
+        549.5145263671875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.335942268371582,
+      "material": 1,
+      "expectedWorldY": -6.33594274520874
+    },
+    {
+      "point": [
+        190.3701629638672,
+        -6.3292083740234375,
+        549.1409912109375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.329208850860596,
+      "material": 1,
+      "expectedWorldY": -6.3292083740234375
+    },
+    {
+      "point": [
+        189.74993896484375,
+        -6.285923480987549,
+        547.751708984375
+      ],
+      "firstHit": "1633 source-shell young tree crown",
+      "worldHitY": -2.4091575145721436,
+      "material": 1,
+      "expectedWorldY": -6.285923480987549
+    },
+    {
+      "point": [
+        188.98895263671875,
+        -6.276035785675049,
+        546.9769897460938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.276035308837891,
+      "material": 1,
+      "expectedWorldY": -6.276035785675049
+    },
+    {
+      "point": [
+        187.47227478027344,
+        -6.238257884979248,
+        544.9057006835938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.23825740814209,
+      "material": 1,
+      "expectedWorldY": -6.238257884979248
+    },
+    {
+      "point": [
+        187.3353271484375,
+        -6.232737064361572,
+        544.2221069335938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.232737064361572,
+      "material": 1,
+      "expectedWorldY": -6.232737064361572
+    },
+    {
+      "point": [
+        186.6309051513672,
+        -6.286235332489014,
+        543.6787719726562
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.286235332489014,
+      "material": 1,
+      "expectedWorldY": -6.286235332489014
+    },
+    {
+      "point": [
+        186.5986328125,
+        -6.314666748046875,
+        542.91259765625
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.314667224884033,
+      "material": 1,
+      "expectedWorldY": -6.314666748046875
+    },
+    {
+      "point": [
+        186.73716735839844,
+        -6.335755825042725,
+        542.04052734375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.335756301879883,
+      "material": 1,
+      "expectedWorldY": -6.335755825042725
+    },
+    {
+      "point": [
+        187.163330078125,
+        -6.3397040367126465,
+        541.2307739257812
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.339703559875488,
+      "material": 1,
+      "expectedWorldY": -6.3397040367126465
+    },
+    {
+      "point": [
+        187.2501220703125,
+        -6.336516857147217,
+        539.904541015625
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.336516857147217,
+      "material": 1,
+      "expectedWorldY": -6.336516857147217
+    },
+    {
+      "point": [
+        184.310791015625,
+        -6.337879180908203,
+        540.9660034179688
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.337879180908203,
+      "material": 1,
+      "expectedWorldY": -6.337879180908203
+    },
+    {
+      "point": [
+        185.213623046875,
+        -6.3345818519592285,
+        539.4557495117188
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.334582328796387,
+      "material": 1,
+      "expectedWorldY": -6.3345818519592285
+    },
+    {
+      "point": [
+        183.70074462890625,
+        -6.332063674926758,
+        538.6773071289062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.332063674926758,
+      "material": 1,
+      "expectedWorldY": -6.332063674926758
+    },
+    {
+      "point": [
+        185.3415069580078,
+        -6.328125476837158,
+        536.77734375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.328125476837158,
+      "material": 1,
+      "expectedWorldY": -6.328125476837158
+    },
+    {
+      "point": [
+        183.9031982421875,
+        -6.326773166656494,
+        536.466064453125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.326772689819336,
+      "material": 1,
+      "expectedWorldY": -6.326773166656494
+    },
+    {
+      "point": [
+        182.3903045654297,
+        -6.324254512786865,
+        535.6876220703125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.324254989624023,
+      "material": 1,
+      "expectedWorldY": -6.324254512786865
+    },
+    {
+      "point": [
+        180.66432189941406,
+        -6.3226318359375,
+        535.3140869140625
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.3226318359375,
+      "material": 1,
+      "expectedWorldY": -6.3226318359375
+    },
+    {
+      "point": [
+        182.5927734375,
+        -6.31896448135376,
+        533.4763793945312
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.31896448135376,
+      "material": 1,
+      "expectedWorldY": -6.31896448135376
+    },
+    {
+      "point": [
+        181.0798797607422,
+        -6.316445827484131,
+        532.697998046875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.316445350646973,
+      "material": 1,
+      "expectedWorldY": -6.316445827484131
+    },
+    {
+      "point": [
+        179.3538818359375,
+        -6.314823150634766,
+        532.3244018554688
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.314823150634766,
+      "material": 1,
+      "expectedWorldY": -6.314823150634766
+    },
+    {
+      "point": [
+        181.28233337402344,
+        -6.311155319213867,
+        530.4867553710938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.311155319213867,
+      "material": 1,
+      "expectedWorldY": -6.311155319213867
+    },
+    {
+      "point": [
+        179.7694549560547,
+        -6.3086371421813965,
+        529.708251953125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.308636665344238,
+      "material": 1,
+      "expectedWorldY": -6.3086371421813965
+    },
+    {
+      "point": [
+        178.04345703125,
+        -6.307013988494873,
+        529.334716796875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.307013511657715,
+      "material": 1,
+      "expectedWorldY": -6.307013988494873
+    },
+    {
+      "point": [
+        176.6051483154297,
+        -6.305661678314209,
+        529.0234375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.305661201477051,
+      "material": 1,
+      "expectedWorldY": -6.305661678314209
+    },
+    {
+      "point": [
+        178.45899963378906,
+        -6.300827503204346,
+        526.7186279296875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.300827503204346,
+      "material": 1,
+      "expectedWorldY": -6.300827503204346
+    },
+    {
+      "point": [
+        176.7330322265625,
+        -6.299205303192139,
+        526.3450317382812
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.2992048263549805,
+      "material": 1,
+      "expectedWorldY": -6.299205303192139
+    },
+    {
+      "point": [
+        175.2947235107422,
+        -6.297852039337158,
+        526.0337524414062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.297852039337158,
+      "material": 1,
+      "expectedWorldY": -6.297852039337158
+    },
+    {
+      "point": [
+        173.7818145751953,
+        -6.2953338623046875,
+        525.2553100585938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.295332908630371,
+      "material": 1,
+      "expectedWorldY": -6.2953338623046875
+    },
+    {
+      "point": [
+        175.42259216308594,
+        -6.291395664215088,
+        523.3553466796875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.291395664215088,
+      "material": 1,
+      "expectedWorldY": -6.291395664215088
+    },
+    {
+      "point": [
+        173.9842529296875,
+        -6.290043354034424,
+        523.0440673828125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.290042877197266,
+      "material": 1,
+      "expectedWorldY": -6.290043354034424
+    },
+    {
+      "point": [
+        172.47137451171875,
+        -6.287524700164795,
+        522.265625
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.287524223327637,
+      "material": 1,
+      "expectedWorldY": -6.287524700164795
+    },
+    {
+      "point": [
+        174.3998260498047,
+        -6.2838568687438965,
+        520.4279174804688
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.2838568687438965,
+      "material": 1,
+      "expectedWorldY": -6.2838568687438965
+    },
+    {
+      "point": [
+        195.5162811279297,
+        -6.360859394073486,
+        550.5862426757812
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.3608598709106445,
+      "material": 2,
+      "expectedWorldY": -6.360859394073486
+    },
+    {
+      "point": [
+        195.7417755126953,
+        -6.342756748199463,
+        549.15673828125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.342756271362305,
+      "material": 2,
+      "expectedWorldY": -6.342756748199463
+    },
+    {
+      "point": [
+        193.03187561035156,
+        -6.2843017578125,
+        543.4863891601562
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.284302711486816,
+      "material": 2,
+      "expectedWorldY": -6.2843017578125
+    },
+    {
+      "point": [
+        190.9704132080078,
+        -6.286919116973877,
+        542.561767578125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.2869181632995605,
+      "material": 2,
+      "expectedWorldY": -6.286919116973877
+    },
+    {
+      "point": [
+        189.7622528076172,
+        -6.31096076965332,
+        541.8316040039062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.310959815979004,
+      "material": 2,
+      "expectedWorldY": -6.31096076965332
+    },
+    {
+      "point": [
+        190.2027587890625,
+        -6.337276458740234,
+        539.7139282226562
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.337276458740234,
+      "material": 2,
+      "expectedWorldY": -6.337276458740234
+    },
+    {
+      "point": [
+        188.4310302734375,
+        -6.334444046020508,
+        538.8504638671875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.334444046020508,
+      "material": 2,
+      "expectedWorldY": -6.334444046020508
+    },
+    {
+      "point": [
+        188.1881103515625,
+        -6.330963611602783,
+        537.4598999023438
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.330963611602783,
+      "material": 2,
+      "expectedWorldY": -6.330963611602783
+    },
+    {
+      "point": [
+        187.1807861328125,
+        -6.3278069496154785,
+        536.3328857421875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.327807426452637,
+      "material": 2,
+      "expectedWorldY": -6.3278069496154785
+    },
+    {
+      "point": [
+        186.44984436035156,
+        -6.3249359130859375,
+        535.2761840820312
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.324936389923096,
+      "material": 2,
+      "expectedWorldY": -6.3249359130859375
+    },
+    {
+      "point": [
+        186.0115203857422,
+        -6.322330474853516,
+        534.27880859375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.322330951690674,
+      "material": 2,
+      "expectedWorldY": -6.322330474853516
+    },
+    {
+      "point": [
+        185.48680114746094,
+        -6.3185715675354,
+        532.821533203125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.3185715675354,
+      "material": 2,
+      "expectedWorldY": -6.3185715675354
+    },
+    {
+      "point": [
+        183.71507263183594,
+        -6.315738677978516,
+        531.9580688476562
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.315739154815674,
+      "material": 2,
+      "expectedWorldY": -6.315738677978516
+    },
+    {
+      "point": [
+        182.1441650390625,
+        -6.31202507019043,
+        530.6978149414062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.312025547027588,
+      "material": 2,
+      "expectedWorldY": -6.31202507019043
+    },
+    {
+      "point": [
+        182.58465576171875,
+        -6.307060718536377,
+        528.580078125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.307061195373535,
+      "material": 2,
+      "expectedWorldY": -6.307060718536377
+    },
+    {
+      "point": [
+        180.8129425048828,
+        -6.30422830581665,
+        527.7166137695312
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.30422830581665,
+      "material": 2,
+      "expectedWorldY": -6.30422830581665
+    },
+    {
+      "point": [
+        179.2420196533203,
+        -6.300514221191406,
+        526.456298828125
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.300514221191406,
+      "material": 2,
+      "expectedWorldY": -6.300514221191406
+    },
+    {
+      "point": [
+        179.6825408935547,
+        -6.2955498695373535,
+        524.338623046875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.2955498695373535,
+      "material": 2,
+      "expectedWorldY": -6.2955498695373535
+    },
+    {
+      "point": [
+        177.9108123779297,
+        -6.292717456817627,
+        523.4751586914062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.292717933654785,
+      "material": 2,
+      "expectedWorldY": -6.292717456817627
+    },
+    {
+      "point": [
+        176.3398895263672,
+        -6.289003849029541,
+        522.21484375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.289003849029541,
+      "material": 2,
+      "expectedWorldY": -6.289003849029541
+    },
+    {
+      "point": [
+        176.7803955078125,
+        -6.28403902053833,
+        520.09716796875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.284039497375488,
+      "material": 2,
+      "expectedWorldY": -6.28403902053833
+    },
+    {
+      "point": [
+        192.60801696777344,
+        -6.369133472442627,
+        552.41162109375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.369133949279785,
+      "material": 2,
+      "expectedWorldY": -6.369133472442627
+    },
+    {
+      "point": [
+        192.4330596923828,
+        -6.368439197540283,
+        552.1559448242188
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.368439674377441,
+      "material": 2,
+      "expectedWorldY": -6.368439197540283
+    },
+    {
+      "point": [
+        200.0387725830078,
+        -6.364759922027588,
+        545.29248046875
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.36475944519043,
+      "material": 2,
+      "expectedWorldY": -6.364759922027588
+    },
+    {
+      "point": [
+        199.4601593017578,
+        -6.353828430175781,
+        544.0728149414062
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.3538289070129395,
+      "material": 2,
+      "expectedWorldY": -6.353828430175781
+    },
+    {
+      "point": [
+        197.24317932128906,
+        -6.344584941864014,
+        541.9547729492188
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.3445844650268555,
+      "material": 2,
+      "expectedWorldY": -6.344584941864014
+    },
+    {
+      "point": [
+        196.08592224121094,
+        -6.339231491088867,
+        539.515380859375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.339231014251709,
+      "material": 2,
+      "expectedWorldY": -6.339231491088867
+    },
+    {
+      "point": [
+        195.2249298095703,
+        -6.334907531738281,
+        537.8831176757812
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.334907531738281,
+      "material": 2,
+      "expectedWorldY": -6.334907531738281
+    },
+    {
+      "point": [
+        193.0079803466797,
+        -6.328840732574463,
+        535.7649536132812
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.328841209411621,
+      "material": 2,
+      "expectedWorldY": -6.328840732574463
+    },
+    {
+      "point": [
+        191.8507080078125,
+        -6.322432994842529,
+        533.32568359375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.3224334716796875,
+      "material": 2,
+      "expectedWorldY": -6.322432994842529
+    },
+    {
+      "point": [
+        190.7073974609375,
+        -6.316989421844482,
+        531.2807006835938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.316989421844482,
+      "material": 2,
+      "expectedWorldY": -6.316989421844482
+    },
+    {
+      "point": [
+        188.49041748046875,
+        -6.310923099517822,
+        529.1625366210938
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.310922622680664,
+      "material": 2,
+      "expectedWorldY": -6.310923099517822
+    },
+    {
+      "point": [
+        187.33314514160156,
+        -6.304515361785889,
+        526.7232666015625
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.3045148849487305,
+      "material": 2,
+      "expectedWorldY": -6.304515361785889
+    },
+    {
+      "point": [
+        185.15374755859375,
+        -6.297420501708984,
+        524.175537109375
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.297420501708984,
+      "material": 2,
+      "expectedWorldY": -6.297420501708984
+    },
+    {
+      "point": [
+        184.8570098876953,
+        -6.293373107910156,
+        522.56103515625
+      ],
+      "firstHit": "1637 continuous paving bands candidate",
+      "worldHitY": -6.293373107910156,
+      "material": 2,
+      "expectedWorldY": -6.293373107910156
+    }
+  ],
+  "previousGradeRays": [
+    {
+      "point": [
+        196.63844299316406,
+        -6.34999942779541,
+        548.6441040039062
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.349998474121094
+    },
+    {
+      "point": [
+        197.85403442382812,
+        -6.359793663024902,
+        547.826904296875
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.3597941398620605
+    },
+    {
+      "point": [
+        194.0821990966797,
+        -6.3155927658081055,
+        548.0109252929688
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.3155927658081055
+    },
+    {
+      "point": [
+        196.20272827148438,
+        -6.342000484466553,
+        548.1727294921875
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.342000484466553
+    },
+    {
+      "point": [
+        192.21377563476562,
+        -6.287710189819336,
+        547.08251953125
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.287710666656494
+    },
+    {
+      "point": [
+        195.98562622070312,
+        -6.331911087036133,
+        546.8984985351562
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.331911563873291
+    },
+    {
+      "point": [
+        191.033203125,
+        -6.266351699829102,
+        545.8587646484375
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.266351699829102
+    },
+    {
+      "point": [
+        193.05593872070312,
+        -6.2951340675354,
+        546.625
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.295134544372559
+    },
+    {
+      "point": [
+        190.42626953125,
+        -6.254805088043213,
+        545.1331787109375
+      ],
+      "firstHit": "1622 observed L bench candidate",
+      "worldHitY": -5.865389823913574
+    },
+    {
+      "point": [
+        195.37867736816406,
+        -6.320364475250244,
+        546.1729125976562
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.320364475250244
+    },
+    {
+      "point": [
+        190.39297485351562,
+        -6.253069877624512,
+        544.9058227539062
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.253069877624512
+    },
+    {
+      "point": [
+        192.0249786376953,
+        -6.275547981262207,
+        545.397216796875
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.275547981262207
+    },
+    {
+      "point": [
+        190.57986450195312,
+        -6.253785133361816,
+        544.6455688476562
+      ],
+      "firstHit": "1622 observed L bench candidate",
+      "worldHitY": -5.865388870239258
+    },
+    {
+      "point": [
+        195.5655517578125,
+        -6.321079730987549,
+        545.9126586914062
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.321079730987549
+    },
+    {
+      "point": [
+        190.98690795898438,
+        -6.256950855255127,
+        544.3524780273438
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.256950378417969
+    },
+    {
+      "point": [
+        192.33248901367188,
+        -6.276684761047363,
+        544.962158203125
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.276684284210205
+    },
+    {
+      "point": [
+        193.01412963867188,
+        -6.281639575958252,
+        544.412353515625
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.281639099121094
+    },
+    {
+      "point": [
+        197.59278869628906,
+        -6.345768451690674,
+        545.9725952148438
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.345768928527832
+    },
+    {
+      "point": [
+        196.6615447998047,
+        -6.32785177230835,
+        544.8251953125
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.32785177230835
+    },
+    {
+      "point": [
+        195.6876220703125,
+        -6.317501068115234,
+        545.0535888671875
+      ],
+      "firstHit": "1622 bounded local sloped lower plaza",
+      "worldHitY": -6.317501068115234
+    }
+  ],
+  "previousStairRays": [
+    {
+      "point": [
+        188.75184631347656,
+        -2.9926130771636963,
+        512.9003295898438
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -2.9926130771636963
+    },
+    {
+      "point": [
+        189.55165100097656,
+        -2.9926130771636963,
+        512.4144287109375
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -2.9926130771636963
+    },
+    {
+      "point": [
+        188.8352813720703,
+        -2.9926130771636963,
+        513.0175170898438
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -2.9926130771636963
+    },
+    {
+      "point": [
+        189.600341796875,
+        -2.9926130771636963,
+        512.4828491210938
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -2.9926130771636963
+    },
+    {
+      "point": [
+        188.88397216796875,
+        -3.1493632793426514,
+        513.0859375
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.149362802505493
+    },
+    {
+      "point": [
+        189.68377685546875,
+        -3.1493632793426514,
+        512.60009765625
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.149362802505493
+    },
+    {
+      "point": [
+        188.9674072265625,
+        -3.1493632793426514,
+        513.203125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.149362802505493
+    },
+    {
+      "point": [
+        189.73243713378906,
+        -3.1493632793426514,
+        512.66845703125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.149362802505493
+    },
+    {
+      "point": [
+        189.01609802246094,
+        -3.3061130046844482,
+        513.2715454101562
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.3061130046844482
+    },
+    {
+      "point": [
+        189.8158721923828,
+        -3.3061130046844482,
+        512.7857055664062
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.3061130046844482
+    },
+    {
+      "point": [
+        189.0995330810547,
+        -3.3061130046844482,
+        513.3888549804688
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.3061130046844482
+    },
+    {
+      "point": [
+        189.8645782470703,
+        -3.3061130046844482,
+        512.8540649414062
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.3061130046844482
+    },
+    {
+      "point": [
+        189.14820861816406,
+        -3.462862968444824,
+        513.4572143554688
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.462862968444824
+    },
+    {
+      "point": [
+        189.94801330566406,
+        -3.462862968444824,
+        512.9713134765625
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.462862968444824
+    },
+    {
+      "point": [
+        189.23167419433594,
+        -3.462862968444824,
+        513.5744018554688
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.462862968444824
+    },
+    {
+      "point": [
+        189.9967041015625,
+        -3.462862968444824,
+        513.0397338867188
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.462862968444824
+    },
+    {
+      "point": [
+        189.28033447265625,
+        -3.6196129322052,
+        513.642822265625
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.6196129322052
+    },
+    {
+      "point": [
+        190.08013916015625,
+        -3.6196129322052,
+        513.156982421875
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.6196129322052
+    },
+    {
+      "point": [
+        189.36378479003906,
+        -3.6196129322052,
+        513.7600708007812
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.6196129322052
+    },
+    {
+      "point": [
+        190.1288299560547,
+        -3.6196129322052,
+        513.2254028320312
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.6196129322052
+    },
+    {
+      "point": [
+        189.4124755859375,
+        -3.776362657546997,
+        513.8284301757812
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.776362657546997
+    },
+    {
+      "point": [
+        190.21226501464844,
+        -3.776362657546997,
+        513.3425903320312
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.776362657546997
+    },
+    {
+      "point": [
+        189.4958953857422,
+        -3.776362657546997,
+        513.9457397460938
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.776362657546997
+    },
+    {
+      "point": [
+        190.2609405517578,
+        -3.776362657546997,
+        513.4109497070312
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.776362657546997
+    },
+    {
+      "point": [
+        189.54457092285156,
+        -3.933112382888794,
+        514.0140991210938
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.933112382888794
+    },
+    {
+      "point": [
+        190.34437561035156,
+        -3.933112382888794,
+        513.5281982421875
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.933112382888794
+    },
+    {
+      "point": [
+        189.62803649902344,
+        -3.933112382888794,
+        514.1312866210938
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.933112382888794
+    },
+    {
+      "point": [
+        190.39306640625,
+        -3.933112382888794,
+        513.5966186523438
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -3.933112382888794
+    },
+    {
+      "point": [
+        189.6767120361328,
+        -4.089862823486328,
+        514.19970703125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.089862823486328
+    },
+    {
+      "point": [
+        190.47650146484375,
+        -4.089862823486328,
+        513.7138671875
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.089862823486328
+    },
+    {
+      "point": [
+        189.76014709472656,
+        -4.089862823486328,
+        514.3169555664062
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.089862823486328
+    },
+    {
+      "point": [
+        190.5251922607422,
+        -4.089862823486328,
+        513.7822875976562
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.089862823486328
+    },
+    {
+      "point": [
+        189.808837890625,
+        -4.246612548828125,
+        514.3853149414062
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.246612548828125
+    },
+    {
+      "point": [
+        190.60862731933594,
+        -4.246612548828125,
+        513.8994750976562
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.246612548828125
+    },
+    {
+      "point": [
+        189.8922576904297,
+        -4.246612548828125,
+        514.5026245117188
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.246612548828125
+    },
+    {
+      "point": [
+        190.6573028564453,
+        -4.246612548828125,
+        513.9678955078125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.246612548828125
+    },
+    {
+      "point": [
+        189.94093322753906,
+        -4.403362274169922,
+        514.5709838867188
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.403362274169922
+    },
+    {
+      "point": [
+        190.74073791503906,
+        -4.403362274169922,
+        514.0851440429688
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.403362274169922
+    },
+    {
+      "point": [
+        190.02439880371094,
+        -4.403362274169922,
+        514.688232421875
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.403362274169922
+    },
+    {
+      "point": [
+        190.7894287109375,
+        -4.403362274169922,
+        514.153564453125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -4.403362274169922
+    },
+    {
+      "point": [
+        188.7054901123047,
+        -2.8358631134033203,
+        512.835205078125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -2.8358631134033203
+    },
+    {
+      "point": [
+        189.4693603515625,
+        -2.8358631134033203,
+        512.298828125
+      ],
+      "firstHit": "1622 eleven observed upper stair nosings",
+      "worldHitY": -2.8358631134033203
+    }
+  ],
+  "limits": "Source-informed continuous lower plaza candidate, measured outlines plus partially inferred plane outside surveyed local hull. No change to planters/stairs/upper route, no certified lower walk or ferry connection."
+}

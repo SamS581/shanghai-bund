@@ -1,0 +1,176 @@
+{
+  "rectanglesPlanAreaM2": 400.5772594479313,
+  "existingMeasuredHullRemovedM2": 45.478100789623795,
+  "exactNewMeshPlanAreaM2": 355.10137939453125,
+  "meshOldHullOverlapM2": 1.0874361737752884e-06,
+  "pairwiseCandidateRectangleOverlapM2": 0.0,
+  "areaClosureDifferenceM2": -0.0022207362237622874,
+  "reserveCornerDiagnostics": [
+    {
+      "name": "whole87-near",
+      "cornerCount": 2,
+      "medianRawPx": 8.827765560500932,
+      "individualPx": [
+        7.04805769706291,
+        10.607473423938956
+      ],
+      "predicted": [
+        [
+          375.2445012851045,
+          518.9641719210252
+        ],
+        [
+          464.8711323457661,
+          632.2851068397151
+        ]
+      ],
+      "manualPick": [
+        [
+          379,
+          513
+        ],
+        [
+          470,
+          623
+        ]
+      ]
+    },
+    {
+      "name": "whole87-far",
+      "cornerCount": 2,
+      "medianRawPx": 0.7337620880336857,
+      "individualPx": [
+        0.4658834483569988,
+        1.0016407277103725
+      ],
+      "predicted": [
+        [
+          541.1975446295312,
+          386.57807168049965
+        ],
+        [
+          630.1976006211639,
+          391.40046736181284
+        ]
+      ],
+      "manualPick": [
+        [
+          541,
+          387
+        ],
+        [
+          631,
+          392
+        ]
+      ]
+    },
+    {
+      "name": "whole82-far",
+      "cornerCount": 2,
+      "medianRawPx": 14.66060972557462,
+      "individualPx": [
+        16.715098837222676,
+        12.606120613926564
+      ],
+      "predicted": [
+        [
+          541.0626992586783,
+          380.37492435073597
+        ],
+        [
+          607.3137560543666,
+          383.50716772350324
+        ]
+      ],
+      "manualPick": [
+        [
+          547,
+          396
+        ],
+        [
+          609,
+          396
+        ]
+      ]
+    },
+    {
+      "name": "whole92-far-landward",
+      "cornerCount": 1,
+      "medianRawPx": 10.568968372428266,
+      "individualPx": [
+        10.568968372428266
+      ],
+      "predicted": [
+        [
+          545.0881245468624,
+          396.15992489159265
+        ]
+      ],
+      "manualPick": [
+        [
+          548,
+          386
+        ]
+      ]
+    },
+    {
+      "name": "refined71-far",
+      "cornerCount": 2,
+      "medianRawPx": 14.336372426566445,
+      "individualPx": [
+        11.046311267132094,
+        17.626433586000797
+      ],
+      "predicted": [
+        [
+          900.9626459186704,
+          290.6430228180887
+        ],
+        [
+          962.44764770189,
+          296.50414668748255
+        ]
+      ],
+      "manualPick": [
+        [
+          890,
+          292
+        ],
+        [
+          945,
+          294
+        ]
+      ]
+    },
+    {
+      "name": "refined72-far",
+      "cornerCount": 2,
+      "medianRawPx": 14.651760595036741,
+      "individualPx": [
+        15.292397041230016,
+        14.011124148843468
+      ],
+      "predicted": [
+        [
+          852.0026727573654,
+          294.0373630998676
+        ],
+        [
+          908.6015430416178,
+          298.63702114170735
+        ]
+      ],
+      "manualPick": [
+        [
+          837,
+          297
+        ],
+        [
+          895,
+          302
+        ]
+      ]
+    }
+  ],
+  "limits": "Whole reserves unrefined, raw pose bias and manual picking ambiguity; only clearly visible corners, no independent terrain survey. No actual rendering or lower public access claim."
+}
