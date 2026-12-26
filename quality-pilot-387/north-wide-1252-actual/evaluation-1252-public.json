@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "case": "holdout--160",
+      "regions": {
+        "twinTowerRegion": {
+          "pixels": 29250,
+          "baseMAE": 0.11646777391433716,
+          "candidateMAE": 0.16083042323589325,
+          "relativeImprovementPct": -38.09006374088091
+        },
+        "upperTowers": {
+          "pixels": 18000,
+          "baseMAE": 0.0962061733007431,
+          "candidateMAE": 0.11835693567991257,
+          "relativeImprovementPct": -23.024263016808266
+        },
+        "wholeFrame": {
+          "pixels": 480000,
+          "baseMAE": 0.06296268105506897,
+          "candidateMAE": 0.06619470566511154,
+          "relativeImprovementPct": -5.133238540486795
+        }
+      }
+    },
+    {
+      "case": "holdout--83",
+      "regions": {
+        "twinTowerRegion": {
+          "pixels": 30000,
+          "baseMAE": 0.1121373251080513,
+          "candidateMAE": 0.12374003976583481,
+          "relativeImprovementPct": -10.346880172684303
+        },
+        "upperTowers": {
+          "pixels": 18750,
+          "baseMAE": 0.10592284798622131,
+          "candidateMAE": 0.0886562392115593,
+          "relativeImprovementPct": 16.30111831670925
+        },
+        "wholeFrame": {
+          "pixels": 480000,
+          "baseMAE": 0.059885747730731964,
+          "candidateMAE": 0.06114492192864418,
+          "relativeImprovementPct": -2.1026274959008884
+        }
+      }
+    },
+    {
+      "case": "holdout-121",
+      "regions": {
+        "twinTowerRegion": {
+          "pixels": 30750,
+          "baseMAE": 0.13416838645935059,
+          "candidateMAE": 0.0973270907998085,
+          "relativeImprovementPct": 27.458998823619307
+        },
+        "upperTowers": {
+          "pixels": 19500,
+          "baseMAE": 0.1136912927031517,
+          "candidateMAE": 0.06283123791217804,
+          "relativeImprovementPct": 44.73522429177529
+        },
+        "wholeFrame": {
+          "pixels": 480000,
+          "baseMAE": 0.07591928541660309,
+          "candidateMAE": 0.07390449941158295,
+          "relativeImprovementPct": 2.6538526989079325
+        }
+      }
+    }
+  ],
+  "limits": "Fixed whole-photo reserve region, actual same-camera addition of known Raffles towers. Source dusk surface support and modeled windows, no final lifelike claim."
+}
