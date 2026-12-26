@@ -1,0 +1,74 @@
+{
+  "selectedLampIndices": [
+    22,
+    21
+  ],
+  "candidatePairScores": [
+    {
+      "first": 22,
+      "next": 21,
+      "score": 21.004884619051452
+    },
+    {
+      "first": 21,
+      "next": 20,
+      "score": 33.69465298217871
+    },
+    {
+      "first": 20,
+      "next": 19,
+      "score": 64.26739335413896
+    },
+    {
+      "first": 6,
+      "next": 7,
+      "score": 16932593.054912675
+    }
+  ],
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "medianControlPx768": 8.277781849570532,
+      "maxControlPx768": 79.0433091928176,
+      "reservedLandmarkErrorsPx768": [
+        14.234169870655336,
+        8.955734343983346,
+        20.13679100929528
+      ],
+      "reservedMedianPx768": 14.234169870655336,
+      "eyeHeightM": 1.0822462663359387,
+      "geopriorDeltaM": 1.6229901084586458,
+      "qualifiedCandidate": false
+    },
+    {
+      "sourceIndex": 1,
+      "medianControlPx768": 9.257591560733394,
+      "maxControlPx768": 74.14879698278666,
+      "reservedLandmarkErrorsPx768": [
+        17.70522996319254,
+        11.799783632659267,
+        16.594153184037324
+      ],
+      "reservedMedianPx768": 16.594153184037324,
+      "eyeHeightM": 1.0895184963105613,
+      "geopriorDeltaM": 1.3988057295135856,
+      "qualifiedCandidate": false
+    },
+    {
+      "sourceIndex": 3,
+      "medianControlPx768": 13.704994435353766,
+      "maxControlPx768": 56.73473704943783,
+      "reservedLandmarkErrorsPx768": [
+        25.339702270643095,
+        20.75467536555484,
+        16.781847226168658
+      ],
+      "reservedMedianPx768": 20.75467536555484,
+      "eyeHeightM": 1.1149042695204665,
+      "geopriorDeltaM": 0.8886124094047483,
+      "qualifiedCandidate": false
+    }
+  ],
+  "qualifiedTrainingCameras": 0,
+  "limits": "Geographic physical landmark candidate, approximate crown silhouette and lamp profile controls. Three TRAIN source cameras only; one whole south appearance reserve untouched. Reserve geometry controls independent of optimization; true surveyed accuracy unknown."
+}

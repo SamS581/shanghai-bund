@@ -1,0 +1,108 @@
+{
+  "pairRows": [
+    {
+      "a": "wp/new-00.jpg",
+      "b": "wp/new-13.jpg",
+      "baselineM": 11.106133753140638,
+      "viewAngleDeg": 7.51368712340489,
+      "rectifiedFocalPx": 866.0600399220598,
+      "bidirectionalStaticPixels": 0,
+      "samplePoints": 0,
+      "within35M": 0,
+      "status": "candidate"
+    },
+    {
+      "a": "wp/new-00.jpg",
+      "b": "wp/old-05.jpg",
+      "baselineM": 9.854999741564457,
+      "viewAngleDeg": 14.971609827219737,
+      "rectifiedFocalPx": 946.3245113078307,
+      "bidirectionalStaticPixels": 0,
+      "samplePoints": 0,
+      "within35M": 0,
+      "status": "candidate"
+    },
+    {
+      "a": "wp/new-03.jpg",
+      "b": "wp/new-04.jpg",
+      "baselineM": 3.718139726156239,
+      "viewAngleDeg": 13.461181952936226,
+      "rectifiedFocalPx": 1432.1121839541554,
+      "bidirectionalStaticPixels": 21,
+      "samplePoints": 5,
+      "within35M": 0,
+      "status": "candidate"
+    },
+    {
+      "a": "wp/new-13.jpg",
+      "b": "wp/old-00.jpg",
+      "baselineM": 11.687844249090155,
+      "status": "rejected rectification geometry",
+      "focalPx": 24987.430459054096
+    },
+    {
+      "a": "wp/old-00.jpg",
+      "b": "wp/old-03.jpg",
+      "baselineM": 10.095855166656351,
+      "status": "rejected rectification geometry",
+      "focalPx": 16489.101574947883
+    },
+    {
+      "a": "wp/old-00.jpg",
+      "b": "wp/old-04.jpg",
+      "baselineM": 10.264893460582135,
+      "status": "rejected rectification geometry",
+      "focalPx": 17156.08456324453
+    },
+    {
+      "a": "wp/old-00.jpg",
+      "b": "wp/old-05.jpg",
+      "baselineM": 10.44001917643138,
+      "viewAngleDeg": 4.287929940480528,
+      "rectifiedFocalPx": 773.2271491676831,
+      "bidirectionalStaticPixels": 0,
+      "samplePoints": 0,
+      "within35M": 0,
+      "status": "candidate"
+    },
+    {
+      "a": "wp/old-01.jpg",
+      "b": "wp/old-03.jpg",
+      "baselineM": 9.53438858874156,
+      "status": "rejected rectification geometry",
+      "focalPx": 61985.04475281717
+    },
+    {
+      "a": "wp/old-01.jpg",
+      "b": "wp/old-04.jpg",
+      "baselineM": 9.701070607715462,
+      "status": "rejected rectification geometry",
+      "focalPx": 43135.47946965159
+    },
+    {
+      "a": "wp/old-01.jpg",
+      "b": "wp/old-05.jpg",
+      "baselineM": 9.871365894820253,
+      "status": "rejected rectification geometry",
+      "focalPx": 9926.598736585616
+    },
+    {
+      "a": "wp/old-02.jpg",
+      "b": "wp/old-03.jpg",
+      "baselineM": 9.4590564338958,
+      "status": "rejected rectification geometry",
+      "focalPx": 39279.1019158516
+    },
+    {
+      "a": "wp/old-02.jpg",
+      "b": "wp/old-04.jpg",
+      "baselineM": 9.62526944665494,
+      "status": "rejected rectification geometry",
+      "focalPx": 131775.02955271475
+    }
+  ],
+  "totalStaticBidirectionalSamples": 5,
+  "disjointPairAgreedVoxels": 0,
+  "voxelM": 0.4,
+  "limits": "Fixed 1351 candidate metric poses, source static strips, SGBM LR consistency; >=2 disjoint pairs in common 0.4m world voxel is a conservative corroboration proxy, not exact surfaces. No holdout colors and no actual final render."
+}

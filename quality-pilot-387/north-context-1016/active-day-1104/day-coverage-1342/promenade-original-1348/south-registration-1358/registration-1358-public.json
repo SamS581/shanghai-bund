@@ -1,0 +1,58 @@
+{
+  "providerFocalNormalized": 0.51048159395342,
+  "sharedFittedFocalNormalized": 0.39142291446045446,
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "medianControlPx768": 1.3844411862948232,
+      "maxControlPx768": 3.301885592825975,
+      "independentFinanceParapetPx768": [
+        1.3084543929628434,
+        3.9201537101408594
+      ],
+      "independentCrownTipBoundsPx768": [
+        2.190846123020833,
+        2.2665845098360933
+      ],
+      "independentCrownTipMedianPx768": 2.228715316428463,
+      "eyeHeightM": 1.5480073572038155,
+      "geopriorDeltaM": 2.1854733655333947,
+      "qualifiedCandidate": true
+    },
+    {
+      "sourceIndex": 1,
+      "medianControlPx768": 1.6931106332040293,
+      "maxControlPx768": 3.0617409503497472,
+      "independentFinanceParapetPx768": [
+        2.9259970896566285,
+        6.268175518609127
+      ],
+      "independentCrownTipBoundsPx768": [
+        1.8248649793987397,
+        6.615279182317408
+      ],
+      "independentCrownTipMedianPx768": 4.220072080858074,
+      "eyeHeightM": 1.5768265563810921,
+      "geopriorDeltaM": 1.7005260093650534,
+      "qualifiedCandidate": true
+    },
+    {
+      "sourceIndex": 3,
+      "medianControlPx768": 2.3469568252706385,
+      "maxControlPx768": 3.4666834980052057,
+      "independentFinanceParapetPx768": [
+        4.466116236344468,
+        8.088078816210315
+      ],
+      "independentCrownTipBoundsPx768": [
+        0.4007119469015379
+      ],
+      "independentCrownTipMedianPx768": 0.4007119469015379,
+      "eyeHeightM": 1.5582175577659894,
+      "geopriorDeltaM": 1.490797498544895,
+      "qualifiedCandidate": true
+    }
+  ],
+  "qualifiedTrainingCameras": 3,
+  "limits": "TRAIN-only shared-intrinsic fit to independent measured physical landmarks. Approximate source crown control and crown bounds reserve, no direct surveyed camera or independent appearance validation yet."
+}

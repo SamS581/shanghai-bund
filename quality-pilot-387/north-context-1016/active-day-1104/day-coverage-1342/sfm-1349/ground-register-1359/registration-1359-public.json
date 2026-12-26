@@ -1,0 +1,418 @@
+{
+  "pairRows": [
+    {
+      "i": 2,
+      "j": 1,
+      "sourceI": "wp/new-03.jpg",
+      "sourceJ": "wp/new-01.jpg",
+      "crossStation": false,
+      "overlapM2": 60.832,
+      "matches": 41,
+      "trainInliers": 27,
+      "reservedMatches": 10,
+      "reservedBeforeM": 0.4572456479072571,
+      "reservedAfterM": 0.018512222832028538,
+      "scale": 0.9637736265044925,
+      "angleDeg": -0.3410041638352469,
+      "shiftM": 0.4004151790533919,
+      "qualified": true,
+      "A": [
+        [
+          0.963756557120073,
+          0.005736005028286184,
+          17.844203616744092
+        ],
+        [
+          -0.005736005028286184,
+          0.963756557120073,
+          17.203955875630896
+        ]
+      ]
+    },
+    {
+      "i": 4,
+      "j": 3,
+      "sourceI": "wp/new-05.jpg",
+      "sourceJ": "wp/new-04.jpg",
+      "crossStation": false,
+      "overlapM2": 77.1168,
+      "matches": 49,
+      "trainInliers": 31,
+      "reservedMatches": 16,
+      "reservedBeforeM": 0.7230358123779297,
+      "reservedAfterM": 0.015669404267663833,
+      "scale": 1.0701023433559114,
+      "angleDeg": -0.24284411788625265,
+      "shiftM": 0.7110186753199708,
+      "qualified": true,
+      "A": [
+        [
+          1.0700927315590973,
+          0.004535539681493828,
+          -17.72044313382574
+        ],
+        [
+          -0.004535539681493828,
+          1.0700927315590973,
+          -59.451097337892136
+        ]
+      ]
+    },
+    {
+      "i": 8,
+      "j": 6,
+      "sourceI": "wp/new-10.jpg",
+      "sourceJ": "wp/new-08.jpg",
+      "crossStation": false,
+      "overlapM2": 20.5344,
+      "matches": 30,
+      "trainInliers": 22,
+      "reservedMatches": 6,
+      "reservedBeforeM": 1.5587795972824097,
+      "reservedAfterM": 0.020884063115639326,
+      "scale": 1.2705312154489166,
+      "angleDeg": -0.06645284822590952,
+      "shiftM": 1.507852393896426,
+      "qualified": false,
+      "A": [
+        [
+          1.270530360899405,
+          0.0014735884530228862,
+          -107.248155763935
+        ],
+        [
+          -0.0014735884530228862,
+          1.270530360899405,
+          -144.09268116412628
+        ]
+      ]
+    },
+    {
+      "i": 11,
+      "j": 0,
+      "sourceI": "wp/old-00.jpg",
+      "sourceJ": "wp/new-00.jpg",
+      "crossStation": false,
+      "overlapM2": 60.382400000000004,
+      "matches": 37,
+      "trainInliers": 24,
+      "reservedMatches": 10,
+      "reservedBeforeM": 1.4857192039489746,
+      "reservedAfterM": 0.053224398619124993,
+      "scale": 1.084435412140728,
+      "angleDeg": -0.43825448247913334,
+      "shiftM": 1.4209826129975651,
+      "qualified": true,
+      "A": [
+        [
+          1.0844036887904478,
+          0.008294747886483936,
+          -10.016069257590106
+        ],
+        [
+          -0.008294747886483936,
+          1.0844036887904478,
+          -81.84375500281176
+        ]
+      ]
+    },
+    {
+      "i": 12,
+      "j": 11,
+      "sourceI": "wp/old-01.jpg",
+      "sourceJ": "wp/old-00.jpg",
+      "crossStation": false,
+      "overlapM2": 56.232,
+      "matches": 50,
+      "trainInliers": 33,
+      "reservedMatches": 13,
+      "reservedBeforeM": 0.20927609503269196,
+      "reservedAfterM": 0.031278895044046975,
+      "scale": 0.9799186644095567,
+      "angleDeg": -0.2267825914413668,
+      "shiftM": 0.21120661366179794,
+      "qualified": true,
+      "A": [
+        [
+          0.9799109884331788,
+          0.003878608786642766,
+          1.3654602736515409
+        ],
+        [
+          -0.003878608786642766,
+          0.9799109884331788,
+          17.18224527489001
+        ]
+      ]
+    },
+    {
+      "i": 13,
+      "j": 1,
+      "sourceI": "wp/old-02.jpg",
+      "sourceJ": "wp/new-01.jpg",
+      "crossStation": false,
+      "overlapM2": 60.1792,
+      "matches": 47,
+      "trainInliers": 27,
+      "reservedMatches": 14,
+      "reservedBeforeM": 1.6727155447006226,
+      "reservedAfterM": 0.032071188728353794,
+      "scale": 0.9525596764317582,
+      "angleDeg": 0.16789739285526054,
+      "shiftM": 1.6784823974715162,
+      "qualified": true,
+      "A": [
+        [
+          0.9525555866086297,
+          -0.0027913409797513363,
+          -10.152488879393987
+        ],
+        [
+          0.0027913409797513363,
+          0.9525555866086297,
+          56.6784067834737
+        ]
+      ]
+    },
+    {
+      "i": 13,
+      "j": 11,
+      "sourceI": "wp/old-02.jpg",
+      "sourceJ": "wp/old-00.jpg",
+      "crossStation": false,
+      "overlapM2": 47.6224,
+      "matches": 43,
+      "trainInliers": 26,
+      "reservedMatches": 12,
+      "reservedBeforeM": 0.06401227414608002,
+      "reservedAfterM": 0.02722244886315616,
+      "scale": 0.991086521461379,
+      "angleDeg": 0.07667150672524549,
+      "shiftM": 0.071411896969907,
+      "qualified": true,
+      "A": [
+        [
+          0.9910856340924038,
+          -0.0013262420873344748,
+          3.3529503904483624
+        ],
+        [
+          0.0013262420873344748,
+          0.9910856340924038,
+          6.273193544821748
+        ]
+      ]
+    },
+    {
+      "i": 13,
+      "j": 12,
+      "sourceI": "wp/old-02.jpg",
+      "sourceJ": "wp/old-01.jpg",
+      "crossStation": false,
+      "overlapM2": 71.248,
+      "matches": 101,
+      "trainInliers": 73,
+      "reservedMatches": 23,
+      "reservedBeforeM": 0.16468864679336548,
+      "reservedAfterM": 0.022621601792243116,
+      "scale": 1.0059853614181946,
+      "angleDeg": 0.08987278748351644,
+      "shiftM": 0.1631299852963395,
+      "qualified": true,
+      "A": [
+        [
+          1.0059841238397529,
+          -0.0015779638970221995,
+          1.7840242173401908
+        ],
+        [
+          0.0015779638970221995,
+          1.0059841238397529,
+          -6.6569386877422225
+        ]
+      ]
+    },
+    {
+      "i": 14,
+      "j": 9,
+      "sourceI": "wp/old-03.jpg",
+      "sourceJ": "wp/new-11.jpg",
+      "crossStation": false,
+      "overlapM2": 37.3888,
+      "matches": 38,
+      "trainInliers": 25,
+      "reservedMatches": 11,
+      "reservedBeforeM": 0.295688271522522,
+      "reservedAfterM": 0.030097093947417015,
+      "scale": 1.1330782342749028,
+      "angleDeg": 0.0529928459604219,
+      "shiftM": 0.2090004282129317,
+      "qualified": false,
+      "A": [
+        [
+          1.1330777496350846,
+          -0.0010479835038375218,
+          -66.5039970257676
+        ],
+        [
+          0.0010479835038375218,
+          1.1330777496350846,
+          -71.38471574511414
+        ]
+      ]
+    },
+    {
+      "i": 15,
+      "j": 9,
+      "sourceI": "wp/old-04.jpg",
+      "sourceJ": "wp/new-11.jpg",
+      "crossStation": false,
+      "overlapM2": 33.3648,
+      "matches": 39,
+      "trainInliers": 29,
+      "reservedMatches": 5,
+      "reservedBeforeM": 0.23668108880519867,
+      "reservedAfterM": 0.025405700069908277,
+      "scale": 1.118522607236718,
+      "angleDeg": -0.10046545151036217,
+      "shiftM": 0.16688159630264418,
+      "qualified": false,
+      "A": [
+        [
+          1.1185208877339656,
+          0.0019612757192941288,
+          -62.284954243191514
+        ],
+        [
+          -0.0019612757192941288,
+          1.1185208877339656,
+          -59.40673178539559
+        ]
+      ]
+    },
+    {
+      "i": 15,
+      "j": 14,
+      "sourceI": "wp/old-04.jpg",
+      "sourceJ": "wp/old-03.jpg",
+      "crossStation": false,
+      "overlapM2": 42.2528,
+      "matches": 56,
+      "trainInliers": 41,
+      "reservedMatches": 7,
+      "reservedBeforeM": 0.1836393177509308,
+      "reservedAfterM": 0.05220560142135956,
+      "scale": 0.9881322699148256,
+      "angleDeg": -0.05550903124508741,
+      "shiftM": 0.1281203783679093,
+      "qualified": true,
+      "A": [
+        [
+          0.9881318061828059,
+          0.0009573175708695717,
+          3.9467896799137026
+        ],
+        [
+          -0.0009573175708695717,
+          0.9881318061828059,
+          9.177918753050168
+        ]
+      ]
+    },
+    {
+      "i": 16,
+      "j": 15,
+      "sourceI": "wp/old-05.jpg",
+      "sourceJ": "wp/old-04.jpg",
+      "crossStation": false,
+      "overlapM2": 28.171200000000002,
+      "matches": 43,
+      "trainInliers": 30,
+      "reservedMatches": 10,
+      "reservedBeforeM": 0.07535699009895325,
+      "reservedAfterM": 0.04350395209199878,
+      "scale": 1.001458202560357,
+      "angleDeg": 0.23876138003033567,
+      "shiftM": 0.04654422220628091,
+      "qualified": true,
+      "A": [
+        [
+          1.0014495072497538,
+          -0.004173236711025593,
+          1.288769782814101
+        ],
+        [
+          0.004173236711025593,
+          1.0014495072497538,
+          -1.5485322504291055
+        ]
+      ]
+    }
+  ],
+  "qualifiedEdges": 9,
+  "qualifiedCrossStationEdges": 0,
+  "connectedSources": [
+    "wp/new-00.jpg",
+    "wp/new-01.jpg",
+    "wp/new-03.jpg",
+    "wp/old-00.jpg",
+    "wp/old-01.jpg",
+    "wp/old-02.jpg"
+  ],
+  "connectedGroups": 1,
+  "limits": "Train-only ortho feature registration, bounded pairwise similarity and globally regularized consensus. Reserved pair features are geometric checks within train images, not whole-photo appearance reserves.",
+  "globalReservedEdgeRows": [
+    {
+      "i": "wp/new-03.jpg",
+      "j": "wp/new-01.jpg",
+      "crossStation": false,
+      "beforeMedianM": 0.4572456479072571,
+      "afterMedianM": 0.027223186808117278,
+      "reservedCount": 10
+    },
+    {
+      "i": "wp/old-00.jpg",
+      "j": "wp/new-00.jpg",
+      "crossStation": false,
+      "beforeMedianM": 1.4857192039489746,
+      "afterMedianM": 0.04882777609887968,
+      "reservedCount": 10
+    },
+    {
+      "i": "wp/old-01.jpg",
+      "j": "wp/old-00.jpg",
+      "crossStation": false,
+      "beforeMedianM": 0.20927609503269196,
+      "afterMedianM": 0.03032583987688683,
+      "reservedCount": 13
+    },
+    {
+      "i": "wp/old-02.jpg",
+      "j": "wp/new-01.jpg",
+      "crossStation": false,
+      "beforeMedianM": 1.6727155447006226,
+      "afterMedianM": 0.033725439826627686,
+      "reservedCount": 14
+    },
+    {
+      "i": "wp/old-02.jpg",
+      "j": "wp/old-00.jpg",
+      "crossStation": false,
+      "beforeMedianM": 0.06401227414608002,
+      "afterMedianM": 0.02818808528442257,
+      "reservedCount": 12
+    },
+    {
+      "i": "wp/old-02.jpg",
+      "j": "wp/old-01.jpg",
+      "crossStation": false,
+      "beforeMedianM": 0.16468864679336548,
+      "afterMedianM": 0.017802272271535823,
+      "reservedCount": 23
+    }
+  ],
+  "globalMedianReservedM": 0.029256962580654702,
+  "crossStationGlobalMedianReservedM": null,
+  "qualifiedCrossStationBridge": false,
+  "globalTransformsAtGridStepM": 0.04
+}

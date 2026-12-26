@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "reference": "wp/old-00.jpg",
+      "independentTargets": [
+        "wp/old-05.jpg",
+        "wp/new-13.jpg",
+        "wp/old-04.jpg"
+      ],
+      "individualStaticDepthPixels": 204,
+      "within35M": 5,
+      "crossReferenceSupportedPoints": 50,
+      "crossReferenceSupportedWithin35M": 0
+    },
+    {
+      "reference": "wp/old-05.jpg",
+      "independentTargets": [
+        "wp/old-00.jpg",
+        "wp/new-00.jpg",
+        "wp/old-01.jpg"
+      ],
+      "individualStaticDepthPixels": 214,
+      "within35M": 125,
+      "crossReferenceSupportedPoints": 76,
+      "crossReferenceSupportedWithin35M": 15
+    },
+    {
+      "reference": "wp/old-01.jpg",
+      "independentTargets": [
+        "wp/old-03.jpg",
+        "wp/old-04.jpg",
+        "wp/old-05.jpg"
+      ],
+      "individualStaticDepthPixels": 676,
+      "within35M": 35,
+      "crossReferenceSupportedPoints": 285,
+      "crossReferenceSupportedWithin35M": 4
+    },
+    {
+      "reference": "wp/old-03.jpg",
+      "independentTargets": [
+        "wp/old-01.jpg",
+        "wp/old-02.jpg",
+        "wp/new-00.jpg"
+      ],
+      "individualStaticDepthPixels": 985,
+      "within35M": 146,
+      "crossReferenceSupportedPoints": 332,
+      "crossReferenceSupportedWithin35M": 10
+    }
+  ],
+  "crossReferenceSupportedPoints": 743,
+  "limits": "Direct unrectified moderate-resolution plane sweep, local NCC, two-target support and winner margin, cross-reference depth gate. Camera pose metric candidate, static source masks, no complete geometry or photorealism claim."
+}
