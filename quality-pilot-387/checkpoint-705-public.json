@@ -1,0 +1,69 @@
+{
+  "checkpoint": 705,
+  "directPavement": {
+    "trainingCameraCount": 5,
+    "geometryReservedCameraCount": 4,
+    "orientationDeg": -12.749984767505033,
+    "detectedSegments": 980,
+    "familySegments": 894,
+    "axes": [
+      {
+        "axis": 0,
+        "pitchM": 1.1183063043932684,
+        "phase": 0.7262737262737263,
+        "allGeometryReserveCount": 4,
+        "qualifiedPitchReserveCount": 4,
+        "reservedFixedPhaseMedianM": 0.22069867716101912,
+        "reservedBestPhaseMedianM": 0.03556840227737875,
+        "qualifiedPitch": true
+      },
+      {
+        "axis": 1,
+        "pitchM": 0.5616524378777271,
+        "phase": 0.6723276723276723,
+        "allGeometryReserveCount": 4,
+        "qualifiedPitchReserveCount": 3,
+        "reservedFixedPhaseMedianM": 0.14219711498149157,
+        "reservedBestPhaseMedianM": 0.027923027780474632,
+        "qualifiedPitch": true
+      }
+    ]
+  },
+  "newNearCameraQualification": {
+    "jointSelected": 1,
+    "additionalQualified": 1,
+    "nearCorrection": {
+      "name": "wp/new-01.jpg",
+      "controlMedianPx768": 1.7583246639283912,
+      "nearReservedMedianBefore": 2.715808113136935,
+      "nearReservedMedianAfter": 1.2657039565186754,
+      "nearPriorFitMedian": 3.5949090721285097,
+      "reservedTags": [
+        "8t",
+        "9t",
+        "pearlSphere"
+      ],
+      "reservedAfterPx768": [
+        1.8502915493998555,
+        0.6811163636374954,
+        2.973174025704128
+      ],
+      "eyeHeightM": 1.429416773781123,
+      "cameraCorrectionM": 0.9405994300720355,
+      "qualifiedCandidate": true,
+      "selectedOverPrior": true
+    }
+  },
+  "financeRayAudit": {
+    "rays": 96,
+    "baseFrontmost": {
+      "no hit": 9,
+      "solid south spire measured crown 474": 87
+    },
+    "nativeFrontmost": {
+      "no hit": 9,
+      "solid south spire measured crown 474": 87
+    }
+  },
+  "limits": "Measured source-image line families and actual scene raycast, not a finished rendered material. Absolute grout phase still uncertain. Reserve cameras are previously training-role images reserved for this geometry fit; actual appearance reserve and translated eye comparison must precede selection."
+}
