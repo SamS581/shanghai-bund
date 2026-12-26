@@ -1,0 +1,28 @@
+{
+  "sourceFocalPixels": 720,
+  "sourceCropSize": [
+    1080,
+    720
+  ],
+  "checks": [
+    {
+      "reserveIndex": 87,
+      "matchedConsecutiveNosingRidges": 4,
+      "medianAbsoluteRawPx": 1.0683499233299187,
+      "meanVerticalOffsetPx": -1.1346449410279007,
+      "medianAbsoluteAfterOffsetDiagnosticPx": 0.31642341821151376,
+      "observedSpacingMedianPx": 3.75,
+      "modelSpacingMedianPx": 3.3671531635769725
+    },
+    {
+      "reserveIndex": 92,
+      "matchedConsecutiveNosingRidges": 11,
+      "medianAbsoluteRawPx": 7.755016929414467,
+      "meanVerticalOffsetPx": -7.691118894537701,
+      "medianAbsoluteAfterOffsetDiagnosticPx": 0.1993775383901948,
+      "observedSpacingMedianPx": 6.375,
+      "modelSpacingMedianPx": 6.497667786382095
+    }
+  ],
+  "limits": "Whole 360 photographs not used during fit. Registered provider camera poses unrefined; raw differences include pose. Removing constant vertical offset is diagnostic only, not pose correction or independent full placement. Ridge count matches visible sequence, hidden lower flight/landing not tested. Other whole reserves side-view occlusion prevent ridge matching."
+}

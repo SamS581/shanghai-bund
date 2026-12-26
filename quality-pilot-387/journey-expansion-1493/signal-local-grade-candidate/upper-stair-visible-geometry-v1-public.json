@@ -1,0 +1,97 @@
+{
+  "format": "V=(X,Y,Z) local, Blender=(X,-Z,Y), F triangle indices, material M, per-corner UV. No photo atlas",
+  "materials": [
+    {
+      "name": "upper staircase dark gray stone tread; authored approximation",
+      "rgb": [
+        0.255,
+        0.26,
+        0.25
+      ],
+      "roughness": 0.82
+    },
+    {
+      "name": "lighter narrow observed nose-band appearance; material estimated",
+      "rgb": [
+        0.54,
+        0.55,
+        0.52
+      ],
+      "roughness": 0.78
+    },
+    {
+      "name": "shadowed stone riser",
+      "rgb": [
+        0.205,
+        0.21,
+        0.2
+      ],
+      "roughness": 0.83
+    }
+  ],
+  "triangleCount": 62,
+  "stepNosingEvidenceCount": 11,
+  "constructedConsecutiveTreadIntervals": 10,
+  "firstNosingY": -2.835863175337948,
+  "lastNosingY": -4.403362467021986,
+  "runM": 0.22784883696905958,
+  "riseM": 0.15674992916840383,
+  "physicalLengthM": 2.2784883696905958,
+  "interiorCandidateWidthM": 2.8,
+  "modelClearWidthEstimateM": 3.2187181750838554,
+  "firstNosingEndXYZ": [
+    [
+      190.23324572629883,
+      -2.835863175337948,
+      511.76252170557603
+    ],
+    [
+      187.95205385778615,
+      -2.835863175337948,
+      513.3861484049844
+    ]
+  ],
+  "lastNosingEndXYZ": [
+    [
+      191.5544652089135,
+      -4.403362467021986,
+      513.6188321132328
+    ],
+    [
+      189.27327334040083,
+      -4.403362467021986,
+      515.2424588126411
+    ]
+  ],
+  "ridgeFitTrainingMedianPx": 0.27738540657009025,
+  "disjointRefinedFrame64MedianPx": 1.816721618472684,
+  "wholeReserveTests": {
+    "sourceFocalPixels": 720,
+    "sourceCropSize": [
+      1080,
+      720
+    ],
+    "checks": [
+      {
+        "reserveIndex": 87,
+        "matchedConsecutiveNosingRidges": 4,
+        "medianAbsoluteRawPx": 1.0683499233299187,
+        "meanVerticalOffsetPx": -1.1346449410279007,
+        "medianAbsoluteAfterOffsetDiagnosticPx": 0.31642341821151376,
+        "observedSpacingMedianPx": 3.75,
+        "modelSpacingMedianPx": 3.3671531635769725
+      },
+      {
+        "reserveIndex": 92,
+        "matchedConsecutiveNosingRidges": 11,
+        "medianAbsoluteRawPx": 7.755016929414467,
+        "meanVerticalOffsetPx": -7.691118894537701,
+        "medianAbsoluteAfterOffsetDiagnosticPx": 0.1993775383901948,
+        "observedSpacingMedianPx": 6.375,
+        "modelSpacingMedianPx": 6.497667786382095
+      }
+    ],
+    "limits": "Whole 360 photographs not used during fit. Registered provider camera poses unrefined; raw differences include pose. Removing constant vertical offset is diagnostic only, not pose correction or independent full placement. Ridge count matches visible sequence, hidden lower flight/landing not tested. Other whole reserves side-view occlusion prevent ridge matching."
+  },
+  "limits": "Only the directly observed upper sequence of 11 nosing ridges is reconstructed, constrained on prior guard axis. Width conservative interior based on source side picks; no claim of exact clear width. No unseen descent, intermediate landing, lower stair count, public route opening, connection to actual street or ferry. No collision proof against full scene. Source model top nosing Y differs prior curb-base Y by 0.114m; integrate only after actual same-camera inspection, not certify seamless landing. No backfilled stair solid or unverified walkway."
+}

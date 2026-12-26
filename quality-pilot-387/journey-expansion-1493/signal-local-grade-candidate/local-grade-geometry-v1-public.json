@@ -1,0 +1,90 @@
+{
+  "format": "V=(X,Y,Z), Blender=(X,-Z,Y), triangle F, material M, per-corner UV; source atlas alpha means supported appearance not transparency",
+  "materials": [
+    {
+      "name": "bounded sloped lower plaza pavement source dusk",
+      "rgb": [
+        0.43,
+        0.4,
+        0.36
+      ],
+      "roughness": 0.86,
+      "observedAtlas": "grade-local-dusk-private.png",
+      "atlasAlphaMeaning": "source supported; alpha0 opaque fallback"
+    }
+  ],
+  "hullXZ": [
+    [
+      200.34773222684908,
+      547.3263469500829
+    ],
+    [
+      197.30877576395304,
+      549.3692765377689
+    ],
+    [
+      190.91815894251783,
+      547.7862969910078
+    ],
+    [
+      187.96670132407021,
+      544.7270114519541
+    ],
+    [
+      187.88346905936092,
+      544.1585678126481
+    ],
+    [
+      188.901101863767,
+      543.425758316289
+    ],
+    [
+      198.01962314419987,
+      544.4579370436919
+    ]
+  ],
+  "hullPlanAreaM2": 45.50161726064285,
+  "surfaceAreaM2": 45.50550842285156,
+  "gradePlaneCenterXYZ": [
+    194.0363466570223,
+    -6.300076154628564,
+    545.4622108869627
+  ],
+  "gradePlaneXZSlopeIntercept": [
+    -0.012005144624341744,
+    -0.005872039892728088,
+    -6.300076154628564
+  ],
+  "pointResidualsM": [
+    -0.01915511751865484,
+    0.016842930721785443,
+    0.01920374542287906,
+    -0.018471930600862052,
+    -0.004838711242374671,
+    -0.009084315628713924,
+    0.018278971649436926,
+    -0.0627718762502063,
+    0.03146348024542345,
+    0.01204754541287123,
+    0.016485277788411246
+  ],
+  "gradePlaneYRange": [
+    -6.386791532502433,
+    -6.218554925074513
+  ],
+  "binBaseOutlierPredictedYM": -6.268736425220906,
+  "binBasePriorY": -6.579035426964222,
+  "texturePitchM": 0.035,
+  "textureTexels": 16902,
+  "supportedTextureAreaM2": 20.63151729990179,
+  "twoGroupMedianRGBMAE": 0.026143789291381836,
+  "heightOnBenchReferenceXYZ": -6.263164613493228,
+  "refinedTextureValidation": [
+    {
+      "index": 58,
+      "samples": 1308,
+      "MAE": 0.16036058962345123
+    }
+  ],
+  "limits": "Plane fit only within convex hull of 10 manually triangulated pavement landmarks plus separately source-fit near tree pit. Outside is unknown. No continuity or route certification. All pixels are observed dusk appearance not optical albedo; plane is physical candidate not terrain survey. This patch must replace overlapping old flat geometry, not float above it; do not blend/extrapolate beyond evidence without separately validating grade."
+}

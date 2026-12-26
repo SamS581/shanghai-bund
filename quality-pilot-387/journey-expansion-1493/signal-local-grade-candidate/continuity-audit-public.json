@@ -1,0 +1,78 @@
+{
+  "title": "Signal lower route continuity audit, local source geometry only",
+  "nearStairGroundFeatureTrials": [
+    {
+      "feature": "planted_strip_north_near_corner",
+      "xyzCandidate": [
+        174.98002571259147,
+        -5.96019184256853,
+        520.3236391672111
+      ],
+      "trainMedianPx": 1.41577149879739,
+      "trainMaxPx": 1.8055135699243359,
+      "leaveOneOutMedianPx": 2.200694499479325,
+      "separateRefinedFrameChecks": {
+        "62": 0.8116960538154723
+      },
+      "selectedForNavigation": false
+    },
+    {
+      "feature": "dark_band_north_tip_unresolved",
+      "xyzCandidate": [
+        180.78767113410208,
+        -5.574627508816688,
+        516.1907132037014
+      ],
+      "trainMedianPx": 1.395194332369085,
+      "trainMaxPx": 2.687195174833396,
+      "leaveOneOutMedianPx": 3.8380531842930594,
+      "separateRefinedFrameChecks": {
+        "62": 5.222934182321146
+      },
+      "selectedForNavigation": false
+    }
+  ],
+  "sourceEvidence": "2026-11-20 Mapillary andreymaznyak CC BY-SA 4.0. Elevated capture camera Y~1.1m, upper grade candidate \u22122.95m, lower grade around \u22126.3m. Source photos visibly show pedestrians descending upper flight and others crossing lower plaza. Distant lower surface and exact lower stair foot hidden by near rail/wall/body occlusions. Plant row and band end belong to visible plaza, not a directly identified stair-foot landing. No image-derived continuous lower access route.",
+  "publicEvidence": [
+    {
+      "url": "https://www.shanghai.gov.cn/nw9822/20200906/0001-9822_361953.html",
+      "evidence": "Official 2009 release described 2,566m\u00b2 plaza around Signal Tower and three longitudinal pedestrian space layers. It does not provide as-built exact stair dimensions or public entrance connection."
+    },
+    {
+      "url": "https://ghzyj.sh.gov.cn/ghgs/20191231/0032-174998.html",
+      "evidence": "2008 official plan documented multi-level platforms, plazas, slope links and generally surface pedestrian crossings. Historical design intent only."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/909084827",
+      "evidence": "Mapped longitudinal paving-stone footway; no layer tag in captured map. Cannot substitute for surveyed lower alignment."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/914661627",
+      "evidence": "Mapped footway loop to Jinling ferry stop, foot/bicycle yes and motor_vehicle no. Not evidence of lower staircase connector."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/745201532",
+      "evidence": "Mapped marked crossing west of plaza, about X155.71,Z523.56 to X132.16,Z544.94. No mapped source grade connecting it to observed stair; do not use as inferred route."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/178412241",
+      "evidence": "Named Bund Parking Lot Entrance service way. Do not assume pedestrian crossing or public ferry access."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/53669861",
+      "evidence": "Bund Tunnel explicitly tagged foot=no; other adjacent mapped underground trunk lanes also foot=no."
+    }
+  ],
+  "selectedGeometry": [
+    "local-grade-geometry-v1-private.npz",
+    "upper-stair-visible-geometry-v1-private.npz"
+  ],
+  "explicitExclusions": [
+    "No lower-flight toe or as-built intermediate landing measured",
+    "No route cut into existing deck",
+    "No pedestrian access inferred through parking entrance or motor tunnel",
+    "No street-connection topology from OSM",
+    "No overall plaza grade extrapolated between physically separated measurements",
+    "No raw user/third-party photographs distributed"
+  ]
+}

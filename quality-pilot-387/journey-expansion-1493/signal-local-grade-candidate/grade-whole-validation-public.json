@@ -1,0 +1,30 @@
+{
+  "sourceCrop": [
+    1080,
+    720,
+    850
+  ],
+  "rows": [
+    {
+      "reserveIndex": 87,
+      "matchedPoints": 10,
+      "rawMedianPx": 13.418359057876103,
+      "medianCommonImageOffsetXY": [
+        4.891066502856006,
+        -12.365867136512406
+      ],
+      "translationRemovedMedianPx": 3.135930244524601
+    },
+    {
+      "reserveIndex": 92,
+      "matchedPoints": 4,
+      "rawMedianPx": 19.554954399955356,
+      "medianCommonImageOffsetXY": [
+        7.5061084569686045,
+        -17.92444078770049
+      ],
+      "translationRemovedMedianPx": 2.870595856950379
+    }
+  ],
+  "limits": "Registered whole-photo poses unrefined; raw reprojection errors include pose. Translation removal diagnostic only, not calibrated ground or independent placement. Reserve82 and97 occlusion prevented reliable matching. Geometry not changed based on reserve."
+}
