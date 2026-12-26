@@ -1,0 +1,73 @@
+{
+  "sourceCamera": 65,
+  "nativeCropXYXY": [
+    24,
+    16,
+    260,
+    164
+  ],
+  "nativeCropPixels": [
+    236,
+    148
+  ],
+  "sourceMedianRGB": [
+    135.0,
+    141.0,
+    154.0
+  ],
+  "mirroredTilePixels": [
+    472,
+    296
+  ],
+  "approximateTileWidthXM": 18,
+  "approximateTileHeightM": 12,
+  "limits": "Source-derived fabric radiance patch, mild low-frequency normalization and mirrored repeat. Represents opaque inferred fallback on the existing actual modeled wall, not exact fold locations; original depth-gated source on covered pixels kept.",
+  "physicalFallbackMaterialNames": [
+    "1678 architecture 1665 observed blue-gray construction fabric"
+  ],
+  "radianceFallbackBlend": 0.78,
+  "views": [
+    {
+      "view": "source65",
+      "seconds": 52.38369059562683
+    },
+    {
+      "view": "source70",
+      "seconds": 50.69966721534729
+    },
+    {
+      "view": "walk",
+      "seconds": 45.26190447807312
+    }
+  ],
+  "fixedRawMetrics": [
+    {
+      "camera": 65,
+      "roi": "covered facade semantic architecture",
+      "priorError": 0.01293162693163883,
+      "candidateError": 0.014003316999523403,
+      "relativeReduction": -0.08287356831046133
+    },
+    {
+      "camera": 65,
+      "roi": "whole frame",
+      "priorError": 0.15751036068748483,
+      "candidateError": 0.15982494795449043,
+      "relativeReduction": -0.014694825514354193
+    },
+    {
+      "camera": 70,
+      "roi": "covered facade semantic architecture",
+      "priorError": 0.08456125207817036,
+      "candidateError": 0.07509180814750831,
+      "relativeReduction": 0.1119832511693214
+    },
+    {
+      "camera": 70,
+      "roi": "whole frame",
+      "priorError": 0.21267086419753087,
+      "candidateError": 0.2190111982570806,
+      "relativeReduction": -0.029812894603469253
+    }
+  ]
+}
