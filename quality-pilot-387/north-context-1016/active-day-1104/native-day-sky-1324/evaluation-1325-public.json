@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "allSkyPixels": 117702,
+      "nativeSupportedSkyPixels": 114601,
+      "regions": {
+        "wholeFixedSky": {
+          "priorMapMAE": 0.02326573245227337,
+          "candidateMapMAE": 0.016453105956315994,
+          "relativeImprovementPct": 29.28180537592183
+        },
+        "sourceSupportedSky": {
+          "priorMapMAE": 0.023141726851463318,
+          "candidateMapMAE": 0.016144411638379097,
+          "relativeImprovementPct": 30.23678940641269
+        }
+      }
+    },
+    {
+      "sourceIndex": 3,
+      "allSkyPixels": 101729,
+      "nativeSupportedSkyPixels": 71095,
+      "regions": {
+        "wholeFixedSky": {
+          "priorMapMAE": 0.02621341496706009,
+          "candidateMapMAE": 0.025233851745724678,
+          "relativeImprovementPct": 3.7368775589381786
+        },
+        "sourceSupportedSky": {
+          "priorMapMAE": 0.026268087327480316,
+          "candidateMapMAE": 0.02485985867679119,
+          "relativeImprovementPct": 5.360986634211118
+        }
+      }
+    }
+  ],
+  "limits": "Direct camera-ray environment mapping only; separate actual Blender sky orientation, exposure and visible render required. All source colors withheld from sky fit."
+}

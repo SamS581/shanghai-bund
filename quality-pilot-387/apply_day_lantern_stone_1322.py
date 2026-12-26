@@ -33,7 +33,7 @@ for j in range(len(levels)-1):
   th=2*math.pi*(k+.5)/K
   # Four modest black upright frame joints, leaving broad front panel.
   # Lower shell and rim measured in source silhouette; azimuth inferred.
-  rib=abs((th+math.pi/4)%(math.pi/2)-math.pi/4)<.09
+  rib=abs(th%(math.pi/2)-math.pi/4)<.09
   idx.append(2 if t>.845 else 1 if t<.225 or rib else 0)
 faces.extend([list(range(K))[::-1],list(range((len(levels)-1)*K,len(levels)*K))]);idx.extend([1,2])
 me=bpy.data.meshes.new('1322 source-profile actual lantern style');me.from_pydata(verts,[],faces);me.materials.append(glass);me.materials.append(frame);me.materials.append(cap);me.update()

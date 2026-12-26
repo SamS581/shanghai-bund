@@ -1,0 +1,28 @@
+{
+  "selection": "current verified north day geometry + corrected source visibility",
+  "reserveImprovementsPct": [
+    16.08166302266317,
+    3.6998555508588993
+  ],
+  "modeChecks": [
+    {
+      "mode": "day",
+      "geometryObjectsChanged": 6,
+      "projectorTextureBindingsChanged": 18,
+      "projectorVectorConstantsChanged": 24
+    },
+    {
+      "mode": "dusk",
+      "geometryObjectsChanged": 0,
+      "projectorTextureBindingsChanged": 0,
+      "projectorVectorConstantsChanged": 0
+    },
+    {
+      "mode": "night",
+      "geometryObjectsChanged": 0,
+      "projectorTextureBindingsChanged": 0,
+      "projectorVectorConstantsChanged": 0
+    }
+  ],
+  "limits": "State-level geometry/camera/texture equivalence test only for unchanged dusk/night. Current daytime holdout and walk actual renders validated. Original full .blend not overwritten. Neither full night nor full lifelike target claimed."
+}

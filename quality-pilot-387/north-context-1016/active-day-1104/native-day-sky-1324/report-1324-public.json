@@ -1,0 +1,43 @@
+{
+  "sources": [
+    {
+      "sourceIndex": 0,
+      "skyPixelsNative": 507486,
+      "skyAngularSamples": 164052
+    },
+    {
+      "sourceIndex": 1,
+      "skyPixelsNative": 474346,
+      "skyAngularSamples": 155859
+    },
+    {
+      "sourceIndex": 2,
+      "skyPixelsNative": 471023,
+      "skyAngularSamples": 153072
+    },
+    {
+      "sourceIndex": 3,
+      "skyPixelsNative": 496541,
+      "skyAngularSamples": 167204
+    },
+    {
+      "sourceIndex": 4,
+      "skyPixelsNative": 470156,
+      "skyAngularSamples": 157945
+    },
+    {
+      "sourceIndex": 5,
+      "skyPixelsNative": 508251,
+      "skyAngularSamples": 169903
+    }
+  ],
+  "resolution": [
+    3072,
+    1536
+  ],
+  "twoViewSupportedSkySamples": 193069,
+  "featheredSkySamples": 189355,
+  "upperSkyFraction": 0.08183330959743923,
+  "oldSkyFile": "overcast-sky-isotropic-256.png",
+  "limits": "World angular direct native photo sky only where at least two training sources agree. Existing overcast dome elsewhere, cloud timing and source exposure unmeasured. Not a full hemispherical survey or exact HDR environment. Actual source reserve and translated view required."
+}
