@@ -1,0 +1,181 @@
+{
+  "checkpoint": 680,
+  "scope": "Recover actual November 2026 North Bund Lot91 construction mass (not future finished skyscraper)",
+  "identityEvidence": "Street triangulation matches mapped OSM construction polygon 442978942 and Hongkou official Lot 91 project; visible in all seven original native promenade training crops. Construction core observable around 300 m, cranes not included.",
+  "profileFit5": {
+    "source": "OSM construction way 442978942 (ODbL 1.0); Hongkou District official Lot 91 project https://www.shhk.gov.cn/English/006002/006002001/20251229/196cb8dd-6cb2-49ec-a1e2-f11de299d414.html; 2026 Mapillary street photos and calibrated promenade source photos CC BY-SA 4.0.",
+    "centerXZ": [
+      1140.4690025435486,
+      -1675.2596543896552
+    ],
+    "upperJacketY": 247.3557483040581,
+    "wideBandTopY": 149.08499361952946,
+    "wideBandBottomY": 108.00635273639486,
+    "profileRadiiM": [
+      29.73528586400563,
+      38.22027776483255,
+      40.405451240158406
+    ],
+    "estimatedCoreTopY": 287.2093798372892,
+    "fitMedianPx": 1.6638915357181077,
+    "checkMedianPx": 18.31982798875498,
+    "checkMaxPx": 27.859381950915406,
+    "views": [
+      {
+        "case": "train--189",
+        "role": "fit",
+        "medianAbsPx": 1.1090873147840057,
+        "maxAbsPx": 2.419740571826992
+      },
+      {
+        "case": "train--145",
+        "role": "fit",
+        "medianAbsPx": 2.2995639769907257,
+        "maxAbsPx": 3.456137401048011
+      },
+      {
+        "case": "train--91",
+        "role": "fit",
+        "medianAbsPx": 0.8918842623718888,
+        "maxAbsPx": 2.8746613296225405
+      },
+      {
+        "case": "train--21",
+        "role": "fit",
+        "medianAbsPx": 1.7780101576834682,
+        "maxAbsPx": 6.505524250125802
+      },
+      {
+        "case": "train-59",
+        "role": "fit",
+        "medianAbsPx": 1.8331981479396973,
+        "maxAbsPx": 3.5889137715545303
+      },
+      {
+        "case": "train-150",
+        "role": "check",
+        "medianAbsPx": 16.249463767447594,
+        "maxAbsPx": 22.227119906347752
+      },
+      {
+        "case": "train-250",
+        "role": "check",
+        "medianAbsPx": 24.392628683584178,
+        "maxAbsPx": 27.859381950915406
+      }
+    ],
+    "limits": "Approximate circular/rounded envelope of observed construction stage; manual scanline estimates, no final 480 m tower, cranes omitted. Two separated training camera checks and actual whole-photo reserve evaluation still needed."
+  },
+  "profileAllTraining": {
+    "source": "OSM construction way 442978942 (ODbL 1.0); Hongkou District official Lot 91 project https://www.shhk.gov.cn/English/006002/006002001/20251229/196cb8dd-6cb2-49ec-a1e2-f11de299d414.html; 2026 Mapillary street photos and calibrated promenade source photos CC BY-SA 4.0.",
+    "centerXZ": [
+      1189.9852471598672,
+      -1739.999097688016
+    ],
+    "upperJacketY": 258.2382220905776,
+    "wideBandTopY": 155.10849729385143,
+    "wideBandBottomY": 110.47279773924306,
+    "profileRadiiM": [
+      31.136379158963923,
+      38.61921531125081,
+      40.950512943091795
+    ],
+    "estimatedCoreTopY": 298.33207122172723,
+    "fitMedianPx": 2.4563440186334446,
+    "checkMedianPx": null,
+    "checkMaxPx": null,
+    "views": [
+      {
+        "case": "train--189",
+        "role": "fit",
+        "medianAbsPx": 0.9543537060288827,
+        "maxAbsPx": 4.141971794816357
+      },
+      {
+        "case": "train--145",
+        "role": "fit",
+        "medianAbsPx": 2.888624213771891,
+        "maxAbsPx": 5.591677439011903
+      },
+      {
+        "case": "train--91",
+        "role": "fit",
+        "medianAbsPx": 1.6171456715879344,
+        "maxAbsPx": 3.439856093296328
+      },
+      {
+        "case": "train--21",
+        "role": "fit",
+        "medianAbsPx": 0.9568189282173307,
+        "maxAbsPx": 5.54998284989415
+      },
+      {
+        "case": "train-59",
+        "role": "fit",
+        "medianAbsPx": 4.49994980156373,
+        "maxAbsPx": 9.461516256919424
+      },
+      {
+        "case": "train-150",
+        "role": "fit",
+        "medianAbsPx": 8.678825239531193,
+        "maxAbsPx": 15.302706002825346
+      },
+      {
+        "case": "train-250",
+        "role": "fit",
+        "medianAbsPx": 15.64865946665401,
+        "maxAbsPx": 18.456217705114227
+      }
+    ],
+    "limits": "Approximate circular/rounded envelope of observed construction stage; manual scanline estimates, no final 480 m tower, cranes omitted. All seven training views used after 1229 exposed baseline-related offset; whole-photo reserves are frozen and untouched for validation."
+  },
+  "frozenWholePhotoComparison": {
+    "results": [
+      {
+        "fit": 1228,
+        "medianAbsPx": 6.3909857270873545,
+        "perView": [
+          {
+            "case": "holdout--160",
+            "medianAbsPx": 4.85767333617207,
+            "maxAbsPx": 9.212591916964357
+          },
+          {
+            "case": "holdout--83",
+            "medianAbsPx": 3.604933733300129,
+            "maxAbsPx": 7.569658481103204
+          },
+          {
+            "case": "holdout-121",
+            "medianAbsPx": 9.852145802840425,
+            "maxAbsPx": 13.44381110079513
+          }
+        ]
+      },
+      {
+        "fit": 1229,
+        "medianAbsPx": 4.619153299721006,
+        "perView": [
+          {
+            "case": "holdout--160",
+            "medianAbsPx": 3.0364959622936,
+            "maxAbsPx": 11.025251118212168
+          },
+          {
+            "case": "holdout--83",
+            "medianAbsPx": 1.9696134241787036,
+            "maxAbsPx": 10.729577648873942
+          },
+          {
+            "case": "holdout-121",
+            "medianAbsPx": 4.768786482013866,
+            "maxAbsPx": 8.6073151281675
+          }
+        ]
+      }
+    ],
+    "limits": "Frozen construction-stage models from 1228/1229, approximate manual edge observations on three entire withheld panoramas, no fit. Geometry-only diagnostic; still need actual rendering and exact site/shape evidence."
+  },
+  "decision": "1229 improves frozen three whole-photo manual-edge diagnostic to 4.62 px median. Candidate plausible as-built envelope, not yet a rendered model; exact footprint near lot edge needs verification, and actual rendering must compare integrated skyline."
+}
