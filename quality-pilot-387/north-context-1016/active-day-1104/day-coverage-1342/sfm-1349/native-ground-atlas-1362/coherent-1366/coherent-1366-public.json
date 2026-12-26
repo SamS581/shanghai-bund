@@ -1,0 +1,22 @@
+{
+  "gridM": 0.02,
+  "boundsXZ": [
+    14.32,
+    107.0,
+    32.64,
+    122.6
+  ],
+  "observedCoherentAreaM2": 38.2924,
+  "opaqueCoreAreaM2": 25.474800000000002,
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "fixedAtlasSupportedStaticGroundPixels": 638
+    },
+    {
+      "sourceIndex": 3,
+      "fixedAtlasSupportedStaticGroundPixels": 21282
+    }
+  ],
+  "limits": "No source hole fill, only pruning and inward alpha feather. Evaluation support comes from qualified source geometry projection and fixed reserve person/ground exclusions; no reserve color fit."
+}

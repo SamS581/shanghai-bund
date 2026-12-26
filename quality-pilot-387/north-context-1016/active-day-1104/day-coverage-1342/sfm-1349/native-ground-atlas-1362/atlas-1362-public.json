@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "source": "wp/new-00.jpg",
+      "group": 0,
+      "pixelsNativeMapped": 233400,
+      "medianSourceResolutionPer2cmTexel": 0.8816553354263306
+    },
+    {
+      "source": "wp/new-01.jpg",
+      "group": 0,
+      "pixelsNativeMapped": 232103,
+      "medianSourceResolutionPer2cmTexel": 0.8072150349617004
+    },
+    {
+      "source": "wp/new-03.jpg",
+      "group": 0,
+      "pixelsNativeMapped": 250855,
+      "medianSourceResolutionPer2cmTexel": 0.8060569763183594
+    },
+    {
+      "source": "wp/old-00.jpg",
+      "group": 0,
+      "pixelsNativeMapped": 229291,
+      "medianSourceResolutionPer2cmTexel": 0.972870945930481
+    },
+    {
+      "source": "wp/old-01.jpg",
+      "group": 0,
+      "pixelsNativeMapped": 215391,
+      "medianSourceResolutionPer2cmTexel": 0.9942288994789124
+    },
+    {
+      "source": "wp/old-02.jpg",
+      "group": 0,
+      "pixelsNativeMapped": 217639,
+      "medianSourceResolutionPer2cmTexel": 0.9812543392181396
+    },
+    {
+      "source": "wp/new-08.jpg",
+      "group": 1,
+      "pixelsNativeMapped": 214232,
+      "medianSourceResolutionPer2cmTexel": 1.032475471496582
+    },
+    {
+      "source": "wp/new-13.jpg",
+      "group": 1,
+      "pixelsNativeMapped": 126854,
+      "medianSourceResolutionPer2cmTexel": 0.7965766191482544
+    }
+  ],
+  "gridM": 0.02,
+  "boundsXZ": [
+    14.32,
+    107.0,
+    32.64,
+    122.6
+  ],
+  "textureShape": [
+    780,
+    916
+  ],
+  "crossStationCorroboratedAreaM2": 45.6764,
+  "crossStationInsideWalkableM2": 15.296000000000001,
+  "multipleCompatiblePairsAreaM2": 16.8764,
+  "medianCompatiblePairRGBCrossError": 0.0235294122248888,
+  "limits": "Original source radiance on modeled ground plane after independently constrained train-only structure registration. Native dusk anchor direct structure correspondence qualifies, not surveyed; separate whole-photo appearance and actual walking render still required. No source reserve colors or fill."
+}

@@ -1,0 +1,354 @@
+{
+  "rows": [
+    {
+      "sourceI": "wp/new-04.jpg",
+      "sourceJ": "independent native 2026 dusk atlas",
+      "i": 3,
+      "j": 17,
+      "nominalOverlapM2": 48.9536,
+      "trainBefore": {
+        "n": 2018,
+        "fraction": 0.25225,
+        "bandCorr": -0.12772953510284424,
+        "groutCorr": -0.0004971447633579373,
+        "bandMAE": 0.03067520260810852,
+        "groutMAE": 0.014653482474386692
+      },
+      "trainAfter": {
+        "n": 1370,
+        "fraction": 0.17125,
+        "bandCorr": 0.5953282713890076,
+        "groutCorr": 0.07942995429039001,
+        "bandMAE": 0.022867094725370407,
+        "groutMAE": 0.013050723820924759
+      },
+      "reservedBefore": {
+        "n": 1904,
+        "fraction": 0.238,
+        "bandCorr": -0.023292679339647293,
+        "groutCorr": 0.08771180361509323,
+        "bandMAE": 0.028554363176226616,
+        "groutMAE": 0.012291474267840385
+      },
+      "reservedAfter": {
+        "n": 1278,
+        "fraction": 0.15975,
+        "bandCorr": 0.3076477646827698,
+        "groutCorr": 0.060582999140024185,
+        "bandMAE": 0.013764027506113052,
+        "groutMAE": 0.0122727295383811
+      },
+      "translationM": [
+        1.4384530762284007,
+        1.2899029878035329
+      ],
+      "rotationDeg": 4.064472478054089,
+      "scale": 1.0225469012482744,
+      "sourceIToJMatrix": [
+        [
+          1.0199751188503812,
+          -0.07247704587384043,
+          81.72894812358919
+        ],
+        [
+          0.07247704587384043,
+          1.0199751188503812,
+          -12.613159771470237
+        ]
+      ],
+      "qualifiedBridge": false
+    },
+    {
+      "sourceI": "wp/new-01.jpg",
+      "sourceJ": "independent native 2026 dusk atlas",
+      "i": 1,
+      "j": 17,
+      "nominalOverlapM2": 94.16640000000001,
+      "trainBefore": {
+        "n": 2803,
+        "fraction": 0.350375,
+        "bandCorr": 0.5174475908279419,
+        "groutCorr": 0.03744371980428696,
+        "bandMAE": 0.02553717792034149,
+        "groutMAE": 0.01505905669182539
+      },
+      "trainAfter": {
+        "n": 2969,
+        "fraction": 0.371125,
+        "bandCorr": 0.7353518009185791,
+        "groutCorr": 0.2525346577167511,
+        "bandMAE": 0.01999954879283905,
+        "groutMAE": 0.012926286086440086
+      },
+      "reservedBefore": {
+        "n": 2970,
+        "fraction": 0.37125,
+        "bandCorr": 0.4403853714466095,
+        "groutCorr": 0.055421922355890274,
+        "bandMAE": 0.024995550513267517,
+        "groutMAE": 0.014272824861109257
+      },
+      "reservedAfter": {
+        "n": 2938,
+        "fraction": 0.36725,
+        "bandCorr": 0.7251282930374146,
+        "groutCorr": 0.06349269300699234,
+        "bandMAE": 0.020745573565363884,
+        "groutMAE": 0.013571295887231827
+      },
+      "translationM": [
+        -0.12097195036010208,
+        -0.10082047824164754
+      ],
+      "rotationDeg": 3.2006216082247994,
+      "scale": 1.091295692434605,
+      "sourceIToJMatrix": [
+        [
+          1.0895934441352102,
+          -0.060929589067169096,
+          1.8274712202821775
+        ],
+        [
+          0.060929589067169096,
+          1.0895934441352102,
+          -79.9950027041192
+        ]
+      ],
+      "qualifiedBridge": false
+    },
+    {
+      "sourceI": "wp/new-00.jpg",
+      "sourceJ": "independent native 2026 dusk atlas",
+      "i": 0,
+      "j": 17,
+      "nominalOverlapM2": 91.3216,
+      "trainBefore": {
+        "n": 4755,
+        "fraction": 0.594375,
+        "bandCorr": -0.2960064709186554,
+        "groutCorr": -0.05551775544881821,
+        "bandMAE": 0.05842853710055351,
+        "groutMAE": 0.01567878946661949
+      },
+      "trainAfter": {
+        "n": 5205,
+        "fraction": 0.650625,
+        "bandCorr": 0.7331833243370056,
+        "groutCorr": 0.28987589478492737,
+        "bandMAE": 0.026623491197824478,
+        "groutMAE": 0.012182432226836681
+      },
+      "reservedBefore": {
+        "n": 4828,
+        "fraction": 0.6035,
+        "bandCorr": -0.32952916622161865,
+        "groutCorr": -0.10130101442337036,
+        "bandMAE": 0.05557376891374588,
+        "groutMAE": 0.01492320280522108
+      },
+      "reservedAfter": {
+        "n": 4980,
+        "fraction": 0.6225,
+        "bandCorr": 0.7188411355018616,
+        "groutCorr": 0.2729090452194214,
+        "bandMAE": 0.02923811972141266,
+        "groutMAE": 0.011881197802722454
+      },
+      "translationM": [
+        0.6696842632249557,
+        1.4387194391502849
+      ],
+      "rotationDeg": -0.7583589329659258,
+      "scale": 0.9993094413214119,
+      "sourceIToJMatrix": [
+        [
+          0.9992219090892653,
+          0.01322633396358592,
+          9.27624275704369
+        ],
+        [
+          -0.01322633396358592,
+          0.9992219090892653,
+          39.14617698917948
+        ]
+      ],
+      "qualifiedBridge": true
+    },
+    {
+      "sourceI": "wp/old-00.jpg",
+      "sourceJ": "independent native 2026 dusk atlas",
+      "i": 11,
+      "j": 17,
+      "nominalOverlapM2": 94.3264,
+      "trainBefore": {
+        "n": 4360,
+        "fraction": 0.545,
+        "bandCorr": 0.4903104901313782,
+        "groutCorr": 0.010564358904957771,
+        "bandMAE": 0.030574925243854523,
+        "groutMAE": 0.019392315298318863
+      },
+      "trainAfter": {
+        "n": 4265,
+        "fraction": 0.533125,
+        "bandCorr": 0.6185607314109802,
+        "groutCorr": 0.21122412383556366,
+        "bandMAE": 0.02530108205974102,
+        "groutMAE": 0.016073718667030334
+      },
+      "reservedBefore": {
+        "n": 4820,
+        "fraction": 0.6025,
+        "bandCorr": 0.7107749581336975,
+        "groutCorr": 0.024114420637488365,
+        "bandMAE": 0.026725202798843384,
+        "groutMAE": 0.018581321462988853
+      },
+      "reservedAfter": {
+        "n": 4808,
+        "fraction": 0.601,
+        "bandCorr": 0.6717628240585327,
+        "groutCorr": 0.160234272480011,
+        "bandMAE": 0.03006722778081894,
+        "groutMAE": 0.015937892720103264
+      },
+      "translationM": [
+        0.34410192669498074,
+        0.2275180163302457
+      ],
+      "rotationDeg": 0.06644145388877294,
+      "scale": 1.0797341461589534,
+      "sourceIToJMatrix": [
+        [
+          1.079733420187103,
+          -0.0012520833299696085,
+          -7.36148822654107
+        ],
+        [
+          0.0012520833299696085,
+          1.079733420187103,
+          -40.30097070499687
+        ]
+      ],
+      "qualifiedBridge": false
+    },
+    {
+      "sourceI": "wp/new-08.jpg",
+      "sourceJ": "independent native 2026 dusk atlas",
+      "i": 6,
+      "j": 17,
+      "nominalOverlapM2": 48.089600000000004,
+      "trainBefore": {
+        "n": 1315,
+        "fraction": 0.164375,
+        "bandCorr": 0.04591454565525055,
+        "groutCorr": -0.025473613291978836,
+        "bandMAE": 0.046322427690029144,
+        "groutMAE": 0.015830006450414658
+      },
+      "trainAfter": {
+        "n": 1295,
+        "fraction": 0.161875,
+        "bandCorr": 0.3880048394203186,
+        "groutCorr": 0.10944385826587677,
+        "bandMAE": 0.04551415890455246,
+        "groutMAE": 0.016037948429584503
+      },
+      "reservedBefore": {
+        "n": 1684,
+        "fraction": 0.2105,
+        "bandCorr": -0.15126968920230865,
+        "groutCorr": -0.044943489134311676,
+        "bandMAE": 0.04113943502306938,
+        "groutMAE": 0.01594562456011772
+      },
+      "reservedAfter": {
+        "n": 1495,
+        "fraction": 0.186875,
+        "bandCorr": 0.004214871674776077,
+        "groutCorr": 0.11019178479909897,
+        "bandMAE": 0.04174123331904411,
+        "groutMAE": 0.01784774847328663
+      },
+      "translationM": [
+        -0.16087905373345196,
+        0.8109716364813658
+      ],
+      "rotationDeg": 4.056347116432933,
+      "scale": 1.0694336951112622,
+      "sourceIToJMatrix": [
+        [
+          1.066754727744056,
+          -0.07564905204318804,
+          13.635702991885978
+        ],
+        [
+          0.07564905204318804,
+          1.066754727744056,
+          -68.18102234305604
+        ]
+      ],
+      "qualifiedBridge": false
+    },
+    {
+      "sourceI": "wp/new-13.jpg",
+      "sourceJ": "independent native 2026 dusk atlas",
+      "i": 10,
+      "j": 17,
+      "nominalOverlapM2": 52.9808,
+      "trainBefore": {
+        "n": 2992,
+        "fraction": 0.374,
+        "bandCorr": 0.02602081000804901,
+        "groutCorr": -0.009842627681791782,
+        "bandMAE": 0.046633072197437286,
+        "groutMAE": 0.02524799294769764
+      },
+      "trainAfter": {
+        "n": 2766,
+        "fraction": 0.34575,
+        "bandCorr": 0.2457316517829895,
+        "groutCorr": 0.11374799907207489,
+        "bandMAE": 0.04471850022673607,
+        "groutMAE": 0.0262304600328207
+      },
+      "reservedBefore": {
+        "n": 3044,
+        "fraction": 0.3805,
+        "bandCorr": -0.3240157961845398,
+        "groutCorr": 0.007634609006345272,
+        "bandMAE": 0.05224301666021347,
+        "groutMAE": 0.030695369467139244
+      },
+      "reservedAfter": {
+        "n": 2523,
+        "fraction": 0.315375,
+        "bandCorr": -0.014439535327255726,
+        "groutCorr": 0.009421667084097862,
+        "bandMAE": 0.048836227506399155,
+        "groutMAE": 0.03310772776603699
+      },
+      "translationM": [
+        1.2158590584765232,
+        0.8923875784843952
+      ],
+      "rotationDeg": -4.588774313794131,
+      "scale": 1.0267894626886094,
+      "sourceIToJMatrix": [
+        [
+          1.0234981633169316,
+          0.08214688293070418,
+          -13.532536389224731
+        ],
+        [
+          -0.08214688293070418,
+          1.0234981633169316,
+          37.633029316359
+        ]
+      ],
+      "qualifiedBridge": false
+    }
+  ],
+  "qualifiedBridges": 1,
+  "limits": "Train-only 2025 day to independent 2026 dusk native metric anchor structure registration, spatial heldout grid cells, not independent photo. Must improve fine grout AND stripe correlation, not just repeated dark bands. Scene ground texture not selected by this test alone."
+}

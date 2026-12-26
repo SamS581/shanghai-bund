@@ -1,0 +1,56 @@
+{
+  "trainingTextureRows": [
+    {
+      "tower": "finance",
+      "sourceIndex": 0,
+      "nativeMaskPixels": 23643
+    },
+    {
+      "tower": "bund",
+      "sourceIndex": 0,
+      "nativeMaskPixels": 45507
+    },
+    {
+      "tower": "finance",
+      "sourceIndex": 1,
+      "nativeMaskPixels": 23434
+    },
+    {
+      "tower": "bund",
+      "sourceIndex": 1,
+      "nativeMaskPixels": 60080
+    },
+    {
+      "tower": "finance",
+      "sourceIndex": 3,
+      "nativeMaskPixels": 24289
+    },
+    {
+      "tower": "bund",
+      "sourceIndex": 3,
+      "nativeMaskPixels": 74364
+    }
+  ],
+  "reservedPhotoGeometry": {
+    "sourceIndex": 2,
+    "intrinsicsNormalized": [
+      0.39142291446045446,
+      0.521897219280606,
+      0.5,
+      0.5
+    ],
+    "controlMedianPx768": 2.581049455972853,
+    "controlMaxPx768": 2.7940505044799737,
+    "independentFinanceParapetPx768": [
+      5.063334872234713,
+      8.689158465973412
+    ],
+    "qualifiedGeometryOnly": true,
+    "appearanceReserve": true,
+    "fixedEvaluationMaskPixels": {
+      "finance": 2465,
+      "bund": 7468
+    }
+  },
+  "limits": "Three source train crops; one independent appearance reserve used exclusively for physical landmark geometric registration and fixed evaluation regions. No appearance optimization on reserve."
+}

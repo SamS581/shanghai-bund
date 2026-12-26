@@ -1,0 +1,19 @@
+{
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "fixedPixels": 638,
+      "priorActualMAE": 0.09088451415300369,
+      "projectedSourceRadianceMAE": 0.06224722042679787,
+      "diagnosticReductionPct": 31.509541524307505
+    },
+    {
+      "sourceIndex": 3,
+      "fixedPixels": 21282,
+      "priorActualMAE": 0.07247218489646912,
+      "projectedSourceRadianceMAE": 0.08792277425527573,
+      "diagnosticReductionPct": -21.319337040657338
+    }
+  ],
+  "limits": "Direct ground-color projection diagnostic, NOT actual new Blender rendering. Actual prior native cloud render as baseline. Same geometry-defined mask, no reserve color fitting."
+}

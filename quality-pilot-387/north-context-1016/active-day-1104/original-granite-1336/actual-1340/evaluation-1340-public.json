@@ -1,0 +1,231 @@
+{
+  "rows": [
+    {
+      "case": "held-00",
+      "regions": {
+        "whole": {
+          "pixels": 441156,
+          "sourceRelativeHighpassRMS": 0.058024043601229,
+          "variants": {
+            "base": {
+              "MAE": 0.06302633136510849,
+              "relativeHighpassRMS": 0.018149512669609392,
+              "grainRMSAbsDeviation": 0.039874530931619606,
+              "regionRGBMean": [
+                0.4801114499568939,
+                0.49041885137557983,
+                0.5028455257415771
+              ]
+            },
+            "grain": {
+              "MAE": 0.06427386403083801,
+              "relativeHighpassRMS": 0.03118834153980934,
+              "grainRMSAbsDeviation": 0.02683570206141966,
+              "regionRGBMean": [
+                0.4798135459423065,
+                0.49017226696014404,
+                0.5024032592773438
+              ]
+            },
+            "contrast": {
+              "MAE": 0.06422106921672821,
+              "relativeHighpassRMS": 0.031216549448896333,
+              "grainRMSAbsDeviation": 0.02680749415233267,
+              "regionRGBMean": [
+                0.4795732796192169,
+                0.4899308979511261,
+                0.50217205286026
+              ]
+            }
+          }
+        },
+        "light": {
+          "pixels": 27508,
+          "sourceRelativeHighpassRMS": 0.05834725135481916,
+          "variants": {
+            "base": {
+              "MAE": 0.03909989073872566,
+              "relativeHighpassRMS": 0.015915297026866053,
+              "grainRMSAbsDeviation": 0.04243195432795311,
+              "regionRGBMean": [
+                0.4724739193916321,
+                0.4835403263568878,
+                0.4970346987247467
+              ]
+            },
+            "grain": {
+              "MAE": 0.040784869343042374,
+              "relativeHighpassRMS": 0.028801339766068083,
+              "grainRMSAbsDeviation": 0.02954591158875108,
+              "regionRGBMean": [
+                0.4722355604171753,
+                0.4833723306655884,
+                0.49661439657211304
+              ]
+            },
+            "contrast": {
+              "MAE": 0.04112197831273079,
+              "relativeHighpassRMS": 0.02889748733864115,
+              "grainRMSAbsDeviation": 0.029449764016178014,
+              "regionRGBMean": [
+                0.47190147638320923,
+                0.4830320179462433,
+                0.496282696723938
+              ]
+            }
+          }
+        },
+        "dark": {
+          "pixels": 14949,
+          "sourceRelativeHighpassRMS": 0.035320984044458915,
+          "variants": {
+            "base": {
+              "MAE": 0.15787333250045776,
+              "relativeHighpassRMS": 0.02012667951325979,
+              "grainRMSAbsDeviation": 0.015194304531199125,
+              "regionRGBMean": [
+                0.47267988324165344,
+                0.48238489031791687,
+                0.4902360737323761
+              ]
+            },
+            "grain": {
+              "MAE": 0.15710268914699554,
+              "relativeHighpassRMS": 0.03152627688105593,
+              "grainRMSAbsDeviation": 0.003794707163402987,
+              "regionRGBMean": [
+                0.47192147374153137,
+                0.4816308617591858,
+                0.48943907022476196
+              ]
+            },
+            "contrast": {
+              "MAE": 0.1546631157398224,
+              "relativeHighpassRMS": 0.03183608286336769,
+              "grainRMSAbsDeviation": 0.003484901181091224,
+              "regionRGBMean": [
+                0.46948927640914917,
+                0.4791392385959625,
+                0.48703113198280334
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "held-03",
+      "regions": {
+        "whole": {
+          "pixels": 441156,
+          "sourceRelativeHighpassRMS": 0.06672354472767968,
+          "variants": {
+            "base": {
+              "MAE": 0.054649218916893005,
+              "relativeHighpassRMS": 0.015105390234471144,
+              "grainRMSAbsDeviation": 0.05161815449320853,
+              "regionRGBMean": [
+                0.47220849990844727,
+                0.47225087881088257,
+                0.48176267743110657
+              ]
+            },
+            "grain": {
+              "MAE": 0.05582159385085106,
+              "relativeHighpassRMS": 0.02850973861755631,
+              "grainRMSAbsDeviation": 0.038213806110123365,
+              "regionRGBMean": [
+                0.47187697887420654,
+                0.47196102142333984,
+                0.48144596815109253
+              ]
+            },
+            "contrast": {
+              "MAE": 0.05630584433674812,
+              "relativeHighpassRMS": 0.028451450649861664,
+              "grainRMSAbsDeviation": 0.03827209407781801,
+              "regionRGBMean": [
+                0.46965518593788147,
+                0.4698236584663391,
+                0.47927939891815186
+              ]
+            }
+          }
+        },
+        "light": {
+          "pixels": 31598,
+          "sourceRelativeHighpassRMS": 0.05799841843839743,
+          "variants": {
+            "base": {
+              "MAE": 0.045060817152261734,
+              "relativeHighpassRMS": 0.014612601308444013,
+              "grainRMSAbsDeviation": 0.043385817129953416,
+              "regionRGBMean": [
+                0.497269868850708,
+                0.4950348734855652,
+                0.5054560899734497
+              ]
+            },
+            "grain": {
+              "MAE": 0.04680701717734337,
+              "relativeHighpassRMS": 0.029701357109447372,
+              "grainRMSAbsDeviation": 0.02829706132895006,
+              "regionRGBMean": [
+                0.4969189763069153,
+                0.494741290807724,
+                0.5051578879356384
+              ]
+            },
+            "contrast": {
+              "MAE": 0.046807099133729935,
+              "relativeHighpassRMS": 0.029704815863555164,
+              "grainRMSAbsDeviation": 0.02829360257484227,
+              "regionRGBMean": [
+                0.4969152510166168,
+                0.4947407841682434,
+                0.5051600933074951
+              ]
+            }
+          }
+        },
+        "dark": {
+          "pixels": 16686,
+          "sourceRelativeHighpassRMS": 0.044317745459225774,
+          "variants": {
+            "base": {
+              "MAE": 0.14215369522571564,
+              "relativeHighpassRMS": 0.013242950647645853,
+              "grainRMSAbsDeviation": 0.03107479481157992,
+              "regionRGBMean": [
+                0.49028319120407104,
+                0.48774945735931396,
+                0.4966975748538971
+              ]
+            },
+            "grain": {
+              "MAE": 0.14183713495731354,
+              "relativeHighpassRMS": 0.028741894496909573,
+              "grainRMSAbsDeviation": 0.015575850962316201,
+              "regionRGBMean": [
+                0.4899314343929291,
+                0.4874616265296936,
+                0.49637672305107117
+              ]
+            },
+            "contrast": {
+              "MAE": 0.14122739434242249,
+              "relativeHighpassRMS": 0.028927607756551985,
+              "grainRMSAbsDeviation": 0.015390137702673789,
+              "regionRGBMean": [
+                0.48930856585502625,
+                0.4868476390838623,
+                0.4957674741744995
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "limits": "Same actual source crop projection and static ground masks. Relative texture style and contrast, not exact slab photogrammetry. Novel walking frames reviewed separately."
+}

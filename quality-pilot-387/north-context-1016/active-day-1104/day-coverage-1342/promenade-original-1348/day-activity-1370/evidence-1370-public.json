@@ -1,0 +1,56 @@
+{
+  "trainingRows": [
+    {
+      "sourceIndex": 0,
+      "projectedBounds": {
+        "red": [
+          173.61465279999763,
+          217.04901036778432,
+          353.14203118789067,
+          373.33465352570363
+        ],
+        "blue": [
+          260.6895591542719,
+          272.7145770715568,
+          314.42125542965573,
+          332.35538951584726
+        ]
+      }
+    },
+    {
+      "sourceIndex": 1,
+      "projectedBounds": {
+        "red": [
+          187.33430841278422,
+          213.25302287114647,
+          369.3736652945467,
+          372.0701137680684
+        ],
+        "blue": [
+          276.0647348920398,
+          270.326808578874,
+          330.8764233906399,
+          330.2253306559671
+        ]
+      }
+    },
+    {
+      "sourceIndex": 3,
+      "projectedBounds": {
+        "red": [
+          199.12033241816425,
+          200.50052580401905,
+          403.51637072264464,
+          397.1041781408513
+        ],
+        "blue": [
+          301.79035532409955,
+          272.731698739359,
+          359.5138582413316,
+          338.21834444400537
+        ]
+      }
+    }
+  ],
+  "observation": "The original central red umbrella and small blue cart at x30\u201332, z121\u2013126 are absent in these three 2025 DAY TRAIN views. Different capture dates; remove only from day appearance candidate, not permanent geometry or real dusk survey. Other vendor locations not assessed."
+}
