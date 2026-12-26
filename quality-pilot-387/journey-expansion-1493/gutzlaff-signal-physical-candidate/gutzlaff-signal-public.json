@@ -1,0 +1,332 @@
+{
+  "status": "source-informed physical exterior candidate; no actual downstream render or survey",
+  "osmWayToReplace": "440730276",
+  "mapFootprintXZ": [
+    [
+      148.0116434399624,
+      499.4979287097607
+    ],
+    [
+      153.9510751190342,
+      495.14513293991365
+    ],
+    [
+      165.83945679931793,
+      511.37627419975
+    ],
+    [
+      159.90002511889352,
+      515.7290699699926
+    ]
+  ],
+  "mapOverallLengthWidthM": [
+    20.119233722308326,
+    7.363672975109619
+  ],
+  "axisXZ": [
+    152.8409564739268,
+    495.9301533384496
+  ],
+  "streetGradeApproxY": -5.5602907484100275,
+  "measuredFeatures": {
+    "mastTip": {
+      "xyz": [
+        153.0362359433728,
+        43.821024575362465,
+        496.0148882041576
+      ],
+      "n": 6,
+      "medianPx": 1.221721052079264,
+      "medianLOOPx": 1.899727880428379
+    },
+    "crossbar": {
+      "xyz": [
+        152.70798388132,
+        40.17353903636932,
+        495.74348417997834
+      ],
+      "n": 6,
+      "medianPx": 1.4371566689304434,
+      "medianLOOPx": 1.72510384229755
+    },
+    "crown": {
+      "xyz": [
+        152.97392906653363,
+        31.471916612348323,
+        495.97943597325894
+      ],
+      "n": 6,
+      "medianPx": 2.056075519377552,
+      "medianLOOPx": 2.4687711490937754
+    },
+    "upperBand": {
+      "xyz": [
+        152.674508324293,
+        28.385959713694884,
+        495.8188043232428
+      ],
+      "n": 6,
+      "medianPx": 2.073079787875665,
+      "medianLOOPx": 2.516601128827766
+    },
+    "middleBand": {
+      "xyz": [
+        153.14053476446165,
+        21.654140833713186,
+        496.08391407180767
+      ],
+      "n": 6,
+      "medianPx": 2.834996618473075,
+      "medianLOOPx": 3.416469646798058
+    },
+    "lowerBand": {
+      "xyz": [
+        152.6445955376647,
+        14.890443755835852,
+        495.8808707036402
+      ],
+      "n": 6,
+      "medianPx": 2.228322048263397,
+      "medianLOOPx": 2.716211289822744
+    },
+    "basePlatform": {
+      "xyz": [
+        152.11570765965772,
+        6.9552716439373725,
+        495.46229618359826
+      ],
+      "n": 6,
+      "medianPx": 2.4967441762604126,
+      "medianLOOPx": 3.04019152211195
+    },
+    "southArchApex": {
+      "xyz": [
+        161.70234932747556,
+        -2.435105621947452,
+        510.11003392299637
+      ],
+      "n": 3,
+      "medianPx": 0.7981533589385214,
+      "medianLOOPx": 2.2175329313077348
+    },
+    "southDoorSill": {
+      "xyz": [
+        161.44762628584718,
+        -5.410290748410027,
+        509.91079031833374
+      ],
+      "n": 3,
+      "medianPx": 0.8553345357340857,
+      "medianLOOPx": 1.742378726517807
+    },
+    "southRoofCrest": {
+      "xyz": [
+        162.3692215025236,
+        3.8255848712276457,
+        510.07846908367947
+      ],
+      "n": 3,
+      "medianPx": 1.1181468804626147,
+      "medianLOOPx": 1.741280977303377
+    }
+  },
+  "localHeightM": {
+    "mastTip": 49.38131532377249,
+    "crossbar": 45.733829784779346,
+    "crown": 37.03220736075835,
+    "upperBand": 33.94625046210491,
+    "middleBand": 27.21443158212321,
+    "lowerBand": 20.45073450424588,
+    "basePlatform": 12.5155623923474,
+    "southArchApex": 3.1251851264625756,
+    "southDoorSill": 0.15000000000000036,
+    "southRoofCrest": 9.385875619637673
+  },
+  "towerCrownHeightM": 37.03220736075835,
+  "mastTopHeightM": 49.38131532377249,
+  "sourceNominalTowerHeightM": 36.8,
+  "sourceNominalTotalM": 49.8,
+  "annex": {
+    "observedSouthDoorProjectedLengthM": 16.364493498488077,
+    "estimatedWallWidthM": 6.2,
+    "roofHeightEstimateM": 8.735875619637673,
+    "actualFa\u00e7adeNotes": "two full-height upper windows, cream pilasters, red/cream bands, arch crest and south porch. Other elevations and exact profiles inferred."
+  },
+  "counts": {
+    "vertices": 39227,
+    "triangles": 55973,
+    "minTriangleDoubleAreaM2": 0.00012420852726791054
+  },
+  "materialNames": [
+    {
+      "name": "cream painted concrete and pale broad brick joints",
+      "rgb": [
+        0.81,
+        0.77,
+        0.66
+      ],
+      "roughness": 0.78,
+      "metallic": 0
+    },
+    {
+      "name": "red-brown ceramic brick band",
+      "rgb": [
+        0.35,
+        0.125,
+        0.09
+      ],
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    {
+      "name": "light cream moulded limestone/concrete",
+      "rgb": [
+        0.88,
+        0.83,
+        0.71
+      ],
+      "roughness": 0.72,
+      "metallic": 0
+    },
+    {
+      "name": "dark brown timber frame",
+      "rgb": [
+        0.094,
+        0.054,
+        0.038
+      ],
+      "roughness": 0.64,
+      "metallic": 0
+    },
+    {
+      "name": "dark reflective glazing",
+      "rgb": [
+        0.075,
+        0.085,
+        0.08
+      ],
+      "roughness": 0.32,
+      "metallic": 0.05
+    },
+    {
+      "name": "black iron rail",
+      "rgb": [
+        0.045,
+        0.041,
+        0.035
+      ],
+      "roughness": 0.53,
+      "metallic": 0.7
+    },
+    {
+      "name": "brown glazed lantern cornice",
+      "rgb": [
+        0.31,
+        0.115,
+        0.075
+      ],
+      "roughness": 0.55,
+      "metallic": 0.1
+    },
+    {
+      "name": "aged warm shaft pale stucco",
+      "rgb": [
+        0.78,
+        0.73,
+        0.6
+      ],
+      "roughness": 0.8,
+      "metallic": 0
+    },
+    {
+      "name": "dim warm evening window/door highlight",
+      "rgb": [
+        0.94,
+        0.61,
+        0.29
+      ],
+      "roughness": 0.48,
+      "metallic": 0,
+      "emission": [
+        1.2,
+        0.6,
+        0.24
+      ]
+    },
+    {
+      "name": "dark flat roof",
+      "rgb": [
+        0.2,
+        0.14,
+        0.115
+      ],
+      "roughness": 0.74,
+      "metallic": 0
+    },
+    {
+      "name": "red brick inset variation",
+      "rgb": [
+        0.39,
+        0.16,
+        0.12
+      ],
+      "roughness": 0.82,
+      "metallic": 0
+    },
+    {
+      "name": "weathered base granite",
+      "rgb": [
+        0.43,
+        0.42,
+        0.39
+      ],
+      "roughness": 0.74,
+      "metallic": 0
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.ccphistory.org.cn/shds/shhm/content/cd3b2386-e4fd-4709-b69b-a0dab039eb45.html",
+      "supports": "36.8m tower, approx 49.8m total"
+    },
+    {
+      "url": "https://www.meet-in-shanghai.net/cn/shanghai-cultural-relics-protection-unit/bund-signal-station-264644/",
+      "supports": "red and gray bands, curved buttress piers, semicircular arches over cornice"
+    },
+    {
+      "url": "https://www1.meet-in-shanghai.net/en/news/the-bunds-first-note-sounds-again-gutzlaff-signal-tower-reopens-to-the-public-813052/",
+      "supports": "2026 reopening; physical exterior history"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Shanghai,_30_June_2024_(163).jpg",
+      "credit": "\u30e1\u30a4\u30c9\u7406\u4e16 CC BY-SA4",
+      "supports": "landward two-bay fa\u00e7ade, stepped ornate concrete bands, spiral stair, iron balcony"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Gutzlaff_Signal_Tower.jpg",
+      "credit": "\u9489\u9489 CC BY-SA4",
+      "supports": "2022 complete tower silhouette, open signal mast and three red bands"
+    },
+    {
+      "source": "November2026 calibrated training captures 55,58,62,65,68,69",
+      "supports": "tower shaft heights and axis; actual restored illuminated south doorway in source; triangulated manual points not survey nor independent holdouts"
+    }
+  ],
+  "limitations": [
+    "Base street height inferred from door sill, not surveyed grade. Exact 3D fa\u00e7ade detail, frame dimensions, annex projection and lantern/mast shape estimated from silhouette/photos.",
+    "OSM footprint is approximate prior. Measured shaft is north of bounding-box center. Geometry has no interior and no verified walking access.",
+    "Input source imagery is not embedded. This candidate is not a final accepted photorealistic reconstruction. Leave-one-out tests reuse same camera network."
+  ],
+  "commonAxisTrainingProjectionTest": {
+    "legacyFootprintCentroid": {
+      "medianPx": 47.27296149485154,
+      "maxPx": 95.0614986464686,
+      "marks": 30
+    },
+    "measuredCommonAxis": {
+      "medianPx": 1.9851092061041182,
+      "maxPx": 4.2168122902098695,
+      "marks": 30
+    }
+  }
+}
