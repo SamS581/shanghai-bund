@@ -1,0 +1,300 @@
+{
+  "skyTrain": "Commons 165 2024 CC BY-SA4.0 by \u30e1\u30a4\u30c9\u7406\u4e16",
+  "skyReference": "Commons 163 separate unregistered actual clouds, same weather",
+  "stats": {
+    "source165": {
+      "pixels": 2110301,
+      "medianSRGB": [
+        0.803921568627451,
+        0.8235294117647058,
+        0.8431372549019608
+      ],
+      "p10SRGB": [
+        0.7450980392156863,
+        0.7725490196078432,
+        0.796078431372549
+      ],
+      "p90SRGB": [
+        0.8627450980392157,
+        0.8823529411764706,
+        0.8980392156862745
+      ],
+      "luminanceP10P50P90": [
+        0.7675419607843137,
+        0.8210596078431373,
+        0.879316862745098
+      ]
+    },
+    "independentSource163": {
+      "pixels": 1425412,
+      "medianSRGB": [
+        0.807843137254902,
+        0.8274509803921568,
+        0.8509803921568627
+      ],
+      "p10SRGB": [
+        0.7686274509803922,
+        0.792156862745098,
+        0.8196078431372549
+      ],
+      "p90SRGB": [
+        0.8509803921568627,
+        0.8705882352941177,
+        0.8901960784313725
+      ],
+      "luminanceP10P50P90": [
+        0.7885858823529411,
+        0.8244462745098039,
+        0.868118431372549
+      ]
+    },
+    "source165PolygonsPreview1200": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          148,
+          0
+        ],
+        [
+          148,
+          252
+        ],
+        [
+          0,
+          252
+        ]
+      ],
+      [
+        [
+          196,
+          0
+        ],
+        [
+          270,
+          0
+        ],
+        [
+          270,
+          241
+        ],
+        [
+          196,
+          260
+        ]
+      ],
+      [
+        [
+          369,
+          0
+        ],
+        [
+          814,
+          0
+        ],
+        [
+          814,
+          206
+        ],
+        [
+          749,
+          236
+        ],
+        [
+          730,
+          287
+        ],
+        [
+          586,
+          287
+        ],
+        [
+          519,
+          298
+        ],
+        [
+          421,
+          330
+        ],
+        [
+          369,
+          337
+        ]
+      ],
+      [
+        [
+          965,
+          0
+        ],
+        [
+          1199,
+          0
+        ],
+        [
+          1199,
+          283
+        ],
+        [
+          1049,
+          285
+        ],
+        [
+          988,
+          275
+        ],
+        [
+          965,
+          193
+        ]
+      ]
+    ],
+    "source163PolygonsPreview1200": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          355,
+          0
+        ],
+        [
+          355,
+          171
+        ],
+        [
+          285,
+          179
+        ],
+        [
+          226,
+          205
+        ],
+        [
+          120,
+          226
+        ],
+        [
+          0,
+          195
+        ]
+      ],
+      [
+        [
+          472,
+          0
+        ],
+        [
+          999,
+          0
+        ],
+        [
+          999,
+          105
+        ],
+        [
+          970,
+          156
+        ],
+        [
+          849,
+          177
+        ],
+        [
+          740,
+          166
+        ],
+        [
+          667,
+          174
+        ],
+        [
+          555,
+          180
+        ],
+        [
+          472,
+          167
+        ]
+      ]
+    ],
+    "license": "Both sources are CC BY-SA4.0 by \u30e1\u30a4\u30c9\u7406\u4e16; exact source pages / SHA in CP846 manifest. Sky source165 copied only in qualified angular region; fallback is procedural approximation calibrated to training source colors, not surveyed HDRI."
+  },
+  "limits": "Calibrated LDR colors and angular real cloud source in qualified direction. Inferred direction-continuous procedural fallback elsewhere, no measured HDR radiance or weather continuity. Uses same selected CP847 local geometry in both cases. Day facade transfer CP1706 remains approximate.",
+  "actualViews": [
+    {
+      "label": "commons165",
+      "candidate": false,
+      "seconds": 24.986286640167236,
+      "resolution": [
+        900,
+        506
+      ]
+    },
+    {
+      "label": "commons165",
+      "candidate": true,
+      "seconds": 24.880361080169678,
+      "resolution": [
+        900,
+        506
+      ]
+    },
+    {
+      "label": "day-north-reserve",
+      "candidate": false,
+      "seconds": 22.41683077812195,
+      "resolution": [
+        900,
+        400
+      ]
+    },
+    {
+      "label": "day-north-reserve",
+      "candidate": true,
+      "seconds": 19.269197463989258,
+      "resolution": [
+        900,
+        400
+      ]
+    },
+    {
+      "label": "walk-east",
+      "candidate": false,
+      "seconds": 35.692458391189575,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walk-east",
+      "candidate": true,
+      "seconds": 57.86902451515198,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walk-translated",
+      "candidate": true,
+      "seconds": 41.98866605758667,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walk-west",
+      "candidate": true,
+      "seconds": 31.166921138763428,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ]
+}

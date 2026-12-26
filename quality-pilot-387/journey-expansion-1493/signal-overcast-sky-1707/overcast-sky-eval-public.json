@@ -1,0 +1,23 @@
+{
+  "skyTrainingSource165": {
+    "maskPixels": 105255,
+    "flatMAE": 0.040039071001858856,
+    "cloudMAE": 0.003363968550699934,
+    "improvementPct": 91.59828520860597,
+    "limits": "Training angular sky source, not independent geometry calibration"
+  },
+  "independentSkylineColorReserve": {
+    "originalAlpha": {
+      "pixels": 76805,
+      "flatMAE": 0.14881668328204053,
+      "cloudMAE": 0.1445395924574287,
+      "improvementPct": 2.8740667580299473
+    },
+    "conservativeDepthOverlap": {
+      "pixels": 56697,
+      "flatMAE": 0.10736453531621655,
+      "cloudMAE": 0.10542368266306353,
+      "improvementPct": 1.8077223055422476
+    }
+  }
+}

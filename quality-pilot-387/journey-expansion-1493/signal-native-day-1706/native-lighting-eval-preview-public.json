@@ -1,0 +1,52 @@
+{
+  "north-day-1": {
+    "originalAlpha": {
+      "pixels": 8285,
+      "baselineMAE": 0.2605261102630551,
+      "candidateMAE": 0.2584066803144513,
+      "improvementPct": 0.8135192079073428
+    },
+    "newGeometryAlpha": {
+      "pixels": 345,
+      "baselineMAE": 0.13847115657857345,
+      "candidateMAE": 0.11151652931704081,
+      "improvementPct": 19.465878618727082
+    }
+  },
+  "north-day-3": {
+    "originalAlpha": {
+      "pixels": 4436,
+      "baselineMAE": 0.30908490838475455,
+      "candidateMAE": 0.3082754291978288,
+      "improvementPct": 0.2618954096322623
+    },
+    "newGeometryAlpha": {
+      "pixels": 132,
+      "baselineMAE": 0.09619726678550208,
+      "candidateMAE": 0.09505842741136858,
+      "improvementPct": 1.1838583487749799
+    }
+  },
+  "north-day-5": {
+    "originalAlpha": {
+      "pixels": 2386,
+      "baselineMAE": 0.32567920713968734,
+      "candidateMAE": 0.32567482427449884,
+      "improvementPct": 0.0013457614402190288
+    }
+  },
+  "day-north-color": {
+    "originalAlpha": {
+      "pixels": 55714,
+      "baselineMAE": 0.15023461323599213,
+      "candidateMAE": 0.14681495433846198,
+      "improvementPct": 2.2762124013049334
+    },
+    "newGeometryAlpha": {
+      "pixels": 41347,
+      "baselineMAE": 0.10940266271857296,
+      "candidateMAE": 0.105911249142638,
+      "improvementPct": 3.1913424126762457
+    }
+  }
+}
