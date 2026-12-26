@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "case": "west-00",
+      "regions": {
+        "Customs-shaft": {
+          "pixels": 1381,
+          "baseMAE": 0.21627125144004822,
+          "sharedIDMAE": 0.20289361476898193,
+          "uniqueMeshMAE": 0.2054530829191208,
+          "improvementVsSharedPct": -1.2614828480694618
+        },
+        "HSBC-main": {
+          "pixels": 23714,
+          "baseMAE": 0.340554803609848,
+          "sharedIDMAE": 0.3281640112400055,
+          "uniqueMeshMAE": 0.335509330034256,
+          "improvementVsSharedPct": -2.238307231343062
+        },
+        "Customs-front": {
+          "pixels": 7781,
+          "baseMAE": 0.21599355340003967,
+          "sharedIDMAE": 0.1503583788871765,
+          "uniqueMeshMAE": 0.15762192010879517,
+          "improvementVsSharedPct": -4.830819057359581
+        },
+        "HSBC-dome": {
+          "pixels": 3124,
+          "baseMAE": 0.29702869057655334,
+          "sharedIDMAE": 0.3334534168243408,
+          "uniqueMeshMAE": 0.3394922912120819,
+          "improvementVsSharedPct": -1.8110098991495072
+        },
+        "Customs-clock": {
+          "pixels": 713,
+          "baseMAE": 0.21160335838794708,
+          "sharedIDMAE": 0.21410958468914032,
+          "uniqueMeshMAE": 0.21140170097351074,
+          "improvementVsSharedPct": 1.2647185877087574
+        }
+      }
+    },
+    {
+      "case": "west-01",
+      "regions": {
+        "HSBC-main": {
+          "pixels": 11123,
+          "baseMAE": 0.37201419472694397,
+          "sharedIDMAE": 0.3636537194252014,
+          "uniqueMeshMAE": 0.37166255712509155,
+          "improvementVsSharedPct": -2.2023252539666194
+        },
+        "Customs-front": {
+          "pixels": 12362,
+          "baseMAE": 0.2627301812171936,
+          "sharedIDMAE": 0.18318705260753632,
+          "uniqueMeshMAE": 0.20057080686092377,
+          "improvementVsSharedPct": -9.489619493267764
+        },
+        "Customs-clock": {
+          "pixels": 935,
+          "baseMAE": 0.18609625101089478,
+          "sharedIDMAE": 0.16439411044120789,
+          "uniqueMeshMAE": 0.16720421612262726,
+          "improvementVsSharedPct": -1.70937126267936
+        },
+        "Customs-shaft": {
+          "pixels": 2047,
+          "baseMAE": 0.20517192780971527,
+          "sharedIDMAE": 0.18022038042545319,
+          "uniqueMeshMAE": 0.17887550592422485,
+          "improvementVsSharedPct": 0.7462388538152176
+        },
+        "HSBC-dome": {
+          "pixels": 2804,
+          "baseMAE": 0.3803679347038269,
+          "sharedIDMAE": 0.27058497071266174,
+          "uniqueMeshMAE": 0.2981110215187073,
+          "improvementVsSharedPct": -10.172793682349734
+        }
+      }
+    }
+  ],
+  "limits": "Same actual authored geometry/cameras, strict distinct mesh identity, source-facing and boundary gates; photograph alignment and 3D fidelity still limited. Photo materials withheld from both references."
+}

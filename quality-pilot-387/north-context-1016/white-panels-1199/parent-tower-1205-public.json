@@ -1,0 +1,1664 @@
+{
+  "mappedSource": "OpenStreetMap ODbL 1.0: overlapping 446933531 and child 446933497 tagged 30 floors; 446943992 has 28 floors. Parent height untagged and hypotheses only.",
+  "trials": [
+    {
+      "heightsM": [
+        18.0,
+        98.6,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 63693,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 6009
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 25850,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 2822
+      },
+      "objective": -16893,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        18.0,
+        98.6,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 63693,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 6009
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 25850,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 2822
+      },
+      "objective": -16893,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        18.0,
+        98.6,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2471,
+        "newFalseSky": 2412,
+        "priorBuildingOverlap": 70090,
+        "newBuildingOverlap": 66871,
+        "falseSkyRemoved": 59,
+        "buildingOverlapLost": 3219
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 223,
+        "priorBuildingOverlap": 29131,
+        "newBuildingOverlap": 27351,
+        "falseSkyRemoved": 531,
+        "buildingOverlapLost": 1780
+      },
+      "objective": -9598,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        18.0,
+        110.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 68495,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 1257
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 27350,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 1394
+      },
+      "objective": -4442,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        18.0,
+        110.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 68495,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 1257
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 27350,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 1394
+      },
+      "objective": -4442,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        18.0,
+        110.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2473,
+        "newFalseSky": 4219,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 71673,
+        "falseSkyRemoved": -1746,
+        "buildingOverlapLost": -1533
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 1193,
+        "priorBuildingOverlap": 29203,
+        "newBuildingOverlap": 28851,
+        "falseSkyRemoved": -439,
+        "buildingOverlapLost": 352
+      },
+      "objective": -1746,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        18.0,
+        120.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69433,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": 319
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 28884,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -37
+      },
+      "objective": -7927,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        18.0,
+        120.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69433,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": 319
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 28884,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -37
+      },
+      "objective": -7927,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        18.0,
+        120.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2609,
+        "newFalseSky": 10536,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 72611,
+        "falseSkyRemoved": -7927,
+        "buildingOverlapLost": -2471
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2465,
+        "priorBuildingOverlap": 29214,
+        "newBuildingOverlap": 30286,
+        "falseSkyRemoved": -1711,
+        "buildingOverlapLost": -1072
+      },
+      "objective": -7927,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        28.0,
+        98.6,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 63702,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 6000
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 25916,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 2756
+      },
+      "objective": -16866,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        28.0,
+        98.6,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 63702,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 6000
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 25916,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 2756
+      },
+      "objective": -16866,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        28.0,
+        98.6,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2471,
+        "newFalseSky": 2412,
+        "priorBuildingOverlap": 70090,
+        "newBuildingOverlap": 66880,
+        "falseSkyRemoved": 59,
+        "buildingOverlapLost": 3210
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 223,
+        "priorBuildingOverlap": 29131,
+        "newBuildingOverlap": 27417,
+        "falseSkyRemoved": 531,
+        "buildingOverlapLost": 1714
+      },
+      "objective": -9571,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        28.0,
+        110.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 68504,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 1248
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 27416,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 1328
+      },
+      "objective": -4415,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        28.0,
+        110.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 68504,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 1248
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 27416,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 1328
+      },
+      "objective": -4415,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        28.0,
+        110.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2473,
+        "newFalseSky": 4219,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 71682,
+        "falseSkyRemoved": -1746,
+        "buildingOverlapLost": -1542
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 1193,
+        "priorBuildingOverlap": 29203,
+        "newBuildingOverlap": 28917,
+        "falseSkyRemoved": -439,
+        "buildingOverlapLost": 286
+      },
+      "objective": -1746,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        28.0,
+        120.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69442,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": 310
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 28950,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -103
+      },
+      "objective": -7900,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        28.0,
+        120.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69442,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": 310
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 28950,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -103
+      },
+      "objective": -7900,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        28.0,
+        120.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2609,
+        "newFalseSky": 10536,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 72620,
+        "falseSkyRemoved": -7927,
+        "buildingOverlapLost": -2480
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2465,
+        "priorBuildingOverlap": 29214,
+        "newBuildingOverlap": 30352,
+        "falseSkyRemoved": -1711,
+        "buildingOverlapLost": -1138
+      },
+      "objective": -7927,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        40.0,
+        98.6,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 63823,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 5879
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 26155,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 2517
+      },
+      "objective": -16503,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        40.0,
+        98.6,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 63823,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 5879
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 26155,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 2517
+      },
+      "objective": -16503,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        40.0,
+        98.6,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2471,
+        "newFalseSky": 2412,
+        "priorBuildingOverlap": 70090,
+        "newBuildingOverlap": 67001,
+        "falseSkyRemoved": 59,
+        "buildingOverlapLost": 3089
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 223,
+        "priorBuildingOverlap": 29131,
+        "newBuildingOverlap": 27656,
+        "falseSkyRemoved": 531,
+        "buildingOverlapLost": 1475
+      },
+      "objective": -9208,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        40.0,
+        110.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 68625,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 1127
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 27655,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 1089
+      },
+      "objective": -4052,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        40.0,
+        110.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 68625,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 1127
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 27655,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 1089
+      },
+      "objective": -4052,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        40.0,
+        110.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2473,
+        "newFalseSky": 4219,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 71803,
+        "falseSkyRemoved": -1746,
+        "buildingOverlapLost": -1663
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 1193,
+        "priorBuildingOverlap": 29203,
+        "newBuildingOverlap": 29156,
+        "falseSkyRemoved": -439,
+        "buildingOverlapLost": 47
+      },
+      "objective": -1746,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        40.0,
+        120.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69563,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": 189
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 29189,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -342
+      },
+      "objective": -7537,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        40.0,
+        120.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69563,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": 189
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 29189,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -342
+      },
+      "objective": -7537,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        40.0,
+        120.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2609,
+        "newFalseSky": 10536,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 72741,
+        "falseSkyRemoved": -7927,
+        "buildingOverlapLost": -2601
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2465,
+        "priorBuildingOverlap": 29214,
+        "newBuildingOverlap": 30591,
+        "falseSkyRemoved": -1711,
+        "buildingOverlapLost": -1377
+      },
+      "objective": -7927,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        55.0,
+        98.6,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 64179,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 5523
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 26465,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 2207
+      },
+      "objective": -15435,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        55.0,
+        98.6,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 64179,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 5523
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 26465,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 2207
+      },
+      "objective": -15435,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        55.0,
+        98.6,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2471,
+        "newFalseSky": 2412,
+        "priorBuildingOverlap": 70090,
+        "newBuildingOverlap": 67357,
+        "falseSkyRemoved": 59,
+        "buildingOverlapLost": 2733
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 223,
+        "priorBuildingOverlap": 29131,
+        "newBuildingOverlap": 27966,
+        "falseSkyRemoved": 531,
+        "buildingOverlapLost": 1165
+      },
+      "objective": -8140,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        55.0,
+        110.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 68981,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 771
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 27965,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 779
+      },
+      "objective": -2984,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        55.0,
+        110.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 68981,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 771
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 27965,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 779
+      },
+      "objective": -2984,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        55.0,
+        110.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2473,
+        "newFalseSky": 4219,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 72159,
+        "falseSkyRemoved": -1746,
+        "buildingOverlapLost": -2019
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 1193,
+        "priorBuildingOverlap": 29203,
+        "newBuildingOverlap": 29466,
+        "falseSkyRemoved": -439,
+        "buildingOverlapLost": -263
+      },
+      "objective": -1746,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        55.0,
+        120.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69919,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": -167
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 29499,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -652
+      },
+      "objective": -6970,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        55.0,
+        120.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69919,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": -167
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 29499,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -652
+      },
+      "objective": -6970,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        55.0,
+        120.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2609,
+        "newFalseSky": 10536,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 73097,
+        "falseSkyRemoved": -7927,
+        "buildingOverlapLost": -2957
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2465,
+        "priorBuildingOverlap": 29214,
+        "newBuildingOverlap": 30901,
+        "falseSkyRemoved": -1711,
+        "buildingOverlapLost": -1687
+      },
+      "objective": -7927,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        72.0,
+        98.6,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 64659,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 5043
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 26821,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 1851
+      },
+      "objective": -13995,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        72.0,
+        98.6,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 64659,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 5043
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 26821,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 1851
+      },
+      "objective": -13995,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        72.0,
+        98.6,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2471,
+        "newFalseSky": 2412,
+        "priorBuildingOverlap": 70090,
+        "newBuildingOverlap": 67837,
+        "falseSkyRemoved": 59,
+        "buildingOverlapLost": 2253
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 223,
+        "priorBuildingOverlap": 29131,
+        "newBuildingOverlap": 28322,
+        "falseSkyRemoved": 531,
+        "buildingOverlapLost": 809
+      },
+      "objective": -6700,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        72.0,
+        110.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69461,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 291
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 28321,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 423
+      },
+      "objective": -1544,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        72.0,
+        110.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69461,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": 291
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 28321,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 423
+      },
+      "objective": -1544,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        72.0,
+        110.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2473,
+        "newFalseSky": 4219,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 72639,
+        "falseSkyRemoved": -1746,
+        "buildingOverlapLost": -2499
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 1193,
+        "priorBuildingOverlap": 29203,
+        "newBuildingOverlap": 29822,
+        "falseSkyRemoved": -439,
+        "buildingOverlapLost": -619
+      },
+      "objective": -1746,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        72.0,
+        120.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 70399,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": -647
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 29855,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -1008
+      },
+      "objective": -6970,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        72.0,
+        120.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 70399,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": -647
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 29855,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -1008
+      },
+      "objective": -6970,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        72.0,
+        120.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2609,
+        "newFalseSky": 10536,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 73577,
+        "falseSkyRemoved": -7927,
+        "buildingOverlapLost": -3437
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2465,
+        "priorBuildingOverlap": 29214,
+        "newBuildingOverlap": 31257,
+        "falseSkyRemoved": -1711,
+        "buildingOverlapLost": -2043
+      },
+      "objective": -7927,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        90.0,
+        98.6,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 65165,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 4537
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 27199,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 1473
+      },
+      "objective": -12477,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        90.0,
+        98.6,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 1083,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 65165,
+        "falseSkyRemoved": 1134,
+        "buildingOverlapLost": 4537
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 0,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 27199,
+        "falseSkyRemoved": 754,
+        "buildingOverlapLost": 1473
+      },
+      "objective": -12477,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        90.0,
+        98.6,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2471,
+        "newFalseSky": 2412,
+        "priorBuildingOverlap": 70090,
+        "newBuildingOverlap": 68343,
+        "falseSkyRemoved": 59,
+        "buildingOverlapLost": 1747
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 223,
+        "priorBuildingOverlap": 29131,
+        "newBuildingOverlap": 28700,
+        "falseSkyRemoved": 531,
+        "buildingOverlapLost": 431
+      },
+      "objective": -5182,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        90.0,
+        110.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69967,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": -215
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 28699,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 45
+      },
+      "objective": -671,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        90.0,
+        110.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 69967,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": -215
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 28699,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": 45
+      },
+      "objective": -671,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        90.0,
+        110.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2473,
+        "newFalseSky": 4219,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 73145,
+        "falseSkyRemoved": -1746,
+        "buildingOverlapLost": -3005
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 1193,
+        "priorBuildingOverlap": 29203,
+        "newBuildingOverlap": 30200,
+        "falseSkyRemoved": -439,
+        "buildingOverlapLost": -997
+      },
+      "objective": -1746,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        90.0,
+        120.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 70905,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": -1153
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 30233,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -1386
+      },
+      "objective": -6970,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        90.0,
+        120.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 70905,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": -1153
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 30233,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -1386
+      },
+      "objective": -6970,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        90.0,
+        120.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2609,
+        "newFalseSky": 10536,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 74083,
+        "falseSkyRemoved": -7927,
+        "buildingOverlapLost": -3943
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2465,
+        "priorBuildingOverlap": 29214,
+        "newBuildingOverlap": 31635,
+        "falseSkyRemoved": -1711,
+        "buildingOverlapLost": -2421
+      },
+      "objective": -7927,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        106.9,
+        98.6,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 2217,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 69702,
+        "falseSkyRemoved": 0,
+        "buildingOverlapLost": 0
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 754,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 28672,
+        "falseSkyRemoved": 0,
+        "buildingOverlapLost": 0
+      },
+      "objective": 0,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        106.9,
+        98.6,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2217,
+        "newFalseSky": 2217,
+        "priorBuildingOverlap": 69702,
+        "newBuildingOverlap": 69702,
+        "falseSkyRemoved": 0,
+        "buildingOverlapLost": 0
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 754,
+        "priorBuildingOverlap": 28672,
+        "newBuildingOverlap": 28672,
+        "falseSkyRemoved": 0,
+        "buildingOverlapLost": 0
+      },
+      "objective": 0,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        106.9,
+        98.6,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2471,
+        "newFalseSky": 3546,
+        "priorBuildingOverlap": 70090,
+        "newBuildingOverlap": 72880,
+        "falseSkyRemoved": -1075,
+        "buildingOverlapLost": -2790
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 977,
+        "priorBuildingOverlap": 29131,
+        "newBuildingOverlap": 30173,
+        "falseSkyRemoved": -223,
+        "buildingOverlapLost": -1042
+      },
+      "objective": -1075,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        106.9,
+        110.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 70453,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": -701
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 29065,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": -321
+      },
+      "objective": -671,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        106.9,
+        110.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2219,
+        "newFalseSky": 2890,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 70453,
+        "falseSkyRemoved": -671,
+        "buildingOverlapLost": -701
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 970,
+        "priorBuildingOverlap": 28744,
+        "newBuildingOverlap": 29065,
+        "falseSkyRemoved": -216,
+        "buildingOverlapLost": -321
+      },
+      "objective": -671,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        106.9,
+        110.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2473,
+        "newFalseSky": 4219,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 73631,
+        "falseSkyRemoved": -1746,
+        "buildingOverlapLost": -3491
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 1193,
+        "priorBuildingOverlap": 29203,
+        "newBuildingOverlap": 30566,
+        "falseSkyRemoved": -439,
+        "buildingOverlapLost": -1363
+      },
+      "objective": -1746,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        106.9,
+        120.0,
+        91.8
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 71391,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": -1639
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 30599,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -1752
+      },
+      "objective": -6970,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        106.9,
+        120.0,
+        105.0
+      ],
+      "fit": {
+        "priorFalseSky": 2450,
+        "newFalseSky": 9420,
+        "priorBuildingOverlap": 69752,
+        "newBuildingOverlap": 71391,
+        "falseSkyRemoved": -6970,
+        "buildingOverlapLost": -1639
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2268,
+        "priorBuildingOverlap": 28847,
+        "newBuildingOverlap": 30599,
+        "falseSkyRemoved": -1514,
+        "buildingOverlapLost": -1752
+      },
+      "objective": -6970,
+      "qualified": false
+    },
+    {
+      "heightsM": [
+        106.9,
+        120.0,
+        116.0
+      ],
+      "fit": {
+        "priorFalseSky": 2609,
+        "newFalseSky": 10536,
+        "priorBuildingOverlap": 70140,
+        "newBuildingOverlap": 74569,
+        "falseSkyRemoved": -7927,
+        "buildingOverlapLost": -4429
+      },
+      "check": {
+        "priorFalseSky": 754,
+        "newFalseSky": 2465,
+        "priorBuildingOverlap": 29214,
+        "newBuildingOverlap": 32001,
+        "falseSkyRemoved": -1711,
+        "buildingOverlapLost": -2787
+      },
+      "objective": -7927,
+      "qualified": false
+    }
+  ],
+  "chosenHeights": null,
+  "independentGeometryComparison": [
+    {
+      "case": "train--189",
+      "role": "train",
+      "priorFalseSkyTarget": 2185,
+      "candidateFalseSkyTarget": 2185,
+      "priorTotalBuildingOverlap": 197662,
+      "candidateTotalBuildingOverlap": 197662
+    },
+    {
+      "case": "train--142",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 183261,
+      "candidateTotalBuildingOverlap": 183261
+    },
+    {
+      "case": "train--91",
+      "role": "train",
+      "priorFalseSkyTarget": 754,
+      "candidateFalseSkyTarget": 754,
+      "priorTotalBuildingOverlap": 167385,
+      "candidateTotalBuildingOverlap": 167385
+    },
+    {
+      "case": "train--21",
+      "role": "train",
+      "priorFalseSkyTarget": 32,
+      "candidateFalseSkyTarget": 32,
+      "priorTotalBuildingOverlap": 114831,
+      "candidateTotalBuildingOverlap": 114831
+    },
+    {
+      "case": "train-59",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 128588,
+      "candidateTotalBuildingOverlap": 128588
+    },
+    {
+      "case": "train-150",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 100029,
+      "candidateTotalBuildingOverlap": 100029
+    },
+    {
+      "case": "train-250",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 77093,
+      "candidateTotalBuildingOverlap": 77093
+    },
+    {
+      "case": "holdout--160",
+      "role": "holdout",
+      "priorFalseSkyTarget": 226,
+      "candidateFalseSkyTarget": 226,
+      "priorTotalBuildingOverlap": 200382,
+      "candidateTotalBuildingOverlap": 200382
+    },
+    {
+      "case": "holdout--83",
+      "role": "holdout",
+      "priorFalseSkyTarget": 881,
+      "candidateFalseSkyTarget": 881,
+      "priorTotalBuildingOverlap": 174967,
+      "candidateTotalBuildingOverlap": 174967
+    },
+    {
+      "case": "holdout-121",
+      "role": "holdout",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 116187,
+      "candidateTotalBuildingOverlap": 116187
+    }
+  ],
+  "limits": "Train-only joint geometry test with two separate training checks, whole-photo holds evaluated after selection; no actual building height survey or rendered validation."
+}

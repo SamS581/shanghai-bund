@@ -1,11 +1,11 @@
 """Night-only fixed-source surface radiance on exact authored geometry.
 Depth and object identity gates, no viewer-based source switch. 2025 source
 was used in candidate and is not its independent appearance benchmark."""
-import bpy,json,numpy as np
+import bpy,json,numpy as np,os
 from pathlib import Path
 p=Path.cwd()/'quality-pilot-387';d=p/'customs-cc0-night-1165/architecture-1176';src=(p/'physical_projection_404.py').read_text();s=src[src.index('def scalar'):src.index('groups={mode:')];old="ID=scalar(n,l,'MULTIPLY',sep.outputs[2],255);sameID";new="idt=image(n,s['idTexture'],uv,True);ids=n.new('ShaderNodeSeparateColor');l.new(idt.outputs['Color'],ids.inputs[0]);ID=scalar(n,l,'ADD',scalar(n,l,'MULTIPLY',ids.outputs[0],255*256),scalar(n,l,'MULTIPLY',ids.outputs[1],255));sameID";assert old in s
 s=s.replace(old,new).replace("xyz[2],140.","xyz[2],15.").replace("scalar(n,l,'MAXIMUM',8.,scalar(n,l,'MULTIPLY',distance,.02))","scalar(n,l,'MAXIMUM',.65,scalar(n,l,'MULTIPLY',distance,.008))").replace("distance,1200.","distance,220.");exec(compile(s,'1178 exact night landmark projector','exec'))
-rows=json.load(open(d/'manifest.json'))['sources'];vis=json.load(open(d/'visibility-1177-private.json'));groups={q['key']:make_group('1178 2025 close night '+q['key'],[q]) for q in rows if q['actualSourceAlphaAndModeledVisibilityPixels']>200};gates=[];count=0;objs=0
+rows=json.load(open(d/'manifest.json'))['sources'];vis=json.load(open(d/'visibility-1177-private.json'));enabled=set(os.getenv('BUND_1178_GROUPS','HSBC,Customs,nearNorth').split(','));groups={q['key']:make_group('1178 2025 close night '+q['key'],[q]) for q in rows if q['key'] in enabled and q['actualSourceAlphaAndModeledVisibilityPixels']>200};gates=[];count=0;objs=0
 # Copy per distinct original material and target group, keep original pass
 # index for all pre-existing exact visibility shaders.
 copied={}
