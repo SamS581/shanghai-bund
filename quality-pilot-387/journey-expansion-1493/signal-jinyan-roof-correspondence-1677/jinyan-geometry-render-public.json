@@ -1,0 +1,241 @@
+{
+  "mapWay": "1156865542",
+  "name": "\u91d1\u5ef6\u5927\u697c",
+  "priorCornersXYZ": [
+    [
+      147.768,
+      28.5,
+      565.483
+    ],
+    [
+      138.663,
+      28.5,
+      556.024
+    ]
+  ],
+  "triangulatedCorniceXYZ": [
+    [
+      154.32782308418572,
+      18.08901326963212,
+      571.9713336648434
+    ],
+    [
+      145.6036237993632,
+      18.26509318822957,
+      562.1088230123817
+    ]
+  ],
+  "fittedCornersXYZ": [
+    [
+      154.51822344177447,
+      18.177053228930845,
+      571.7695783386125
+    ],
+    [
+      145.41322344177445,
+      18.177053228930845,
+      562.3105783386126
+    ]
+  ],
+  "rigidHorizontalShiftXZ": [
+    6.750223441774452,
+    6.286578338612571
+  ],
+  "oldCorniceY": 28.5,
+  "newCorniceY": 18.177053228930845,
+  "fixedBaseY": -5.58,
+  "horizontalShiftM": 9.224238923694145,
+  "trainingMarks": 5,
+  "reservedMarks": 2,
+  "rows": [
+    {
+      "corner": 0,
+      "camera": 60,
+      "role": "fit",
+      "markedPhotoXY": [
+        29,
+        74
+      ],
+      "priorProjectedXY": [
+        132.69190025769785,
+        -13.30152303186884
+      ],
+      "candidateProjectedXY": [
+        29.32914901756334,
+        73.73457139744824
+      ],
+      "priorPixelError": 135.54912800433755,
+      "candidatePixelError": 0.42283734321307725
+    },
+    {
+      "corner": 0,
+      "camera": 65,
+      "role": "fit",
+      "markedPhotoXY": [
+        219,
+        70
+      ],
+      "priorProjectedXY": [
+        311.8927644077063,
+        -22.554953815931697
+      ],
+      "candidateProjectedXY": [
+        219.55710559747422,
+        66.84827902124763
+      ],
+      "priorPixelError": 131.1315566718205,
+      "candidatePixelError": 3.200579912241667
+    },
+    {
+      "corner": 0,
+      "camera": 62,
+      "role": "candidate-reserve",
+      "markedPhotoXY": [
+        89,
+        72
+      ],
+      "priorProjectedXY": [
+        189.23107937520575,
+        -15.744006960802835
+      ],
+      "candidateProjectedXY": [
+        89.53620500431083,
+        71.82014673423444
+      ],
+      "priorPixelError": 133.21141103620295,
+      "candidatePixelError": 0.5655643233572231
+    },
+    {
+      "corner": 1,
+      "camera": 60,
+      "role": "fit",
+      "markedPhotoXY": [
+        181,
+        91
+      ],
+      "priorProjectedXY": [
+        261.12746926805806,
+        13.829202554397341
+      ],
+      "candidateProjectedXY": [
+        178.148643549695,
+        93.26959694915641
+      ],
+      "priorPixelError": 111.24631818489016,
+      "candidatePixelError": 3.6443523318027244
+    },
+    {
+      "corner": 1,
+      "camera": 65,
+      "role": "fit",
+      "markedPhotoXY": [
+        349,
+        87
+      ],
+      "priorProjectedXY": [
+        425.30571408313966,
+        6.35492164286552
+      ],
+      "candidateProjectedXY": [
+        351.6636379869824,
+        87.7830648727145
+      ],
+      "priorPixelError": 111.02337891167886,
+      "candidatePixelError": 2.7763569512177293
+    },
+    {
+      "corner": 1,
+      "camera": 73,
+      "role": "fit",
+      "markedPhotoXY": [
+        565,
+        128
+      ],
+      "priorProjectedXY": [
+        610.5887541468371,
+        59.98242273277097
+      ],
+      "candidateProjectedXY": [
+        562.0575836478489,
+        128.87528557941488
+      ],
+      "priorPixelError": 81.88238712912704,
+      "candidatePixelError": 3.069843454467641
+    },
+    {
+      "corner": 1,
+      "camera": 62,
+      "role": "candidate-reserve",
+      "markedPhotoXY": [
+        230,
+        92
+      ],
+      "priorProjectedXY": [
+        312.74131092325524,
+        11.825189633025786
+      ],
+      "candidateProjectedXY": [
+        232.82628602263392,
+        91.71053501665764
+      ],
+      "priorPixelError": 115.21338789688927,
+      "candidatePixelError": 2.8410706887223465
+    }
+  ],
+  "limits": "Two manually marked matching outer wall-cornice corners. Candidate fits one horizontal translation and common height, not an architectural survey. Roof additions and window pattern are not yet fully modeled. Source62 excluded from this geometry fit, not whole-photo prior holdout.",
+  "actualModifiedVertices": 22645,
+  "actualModifiedTriangles": 11319,
+  "unchangedOtherTriangles": 11983,
+  "heightScale": 0.6970966323043088,
+  "geometryMaterialSource": "CP813 physical authored stone/window mesh with observed corner correction",
+  "views": [
+    {
+      "view": "source65",
+      "seconds": 60.25106954574585
+    },
+    {
+      "view": "source62",
+      "seconds": 31.240304946899414
+    },
+    {
+      "view": "source70",
+      "seconds": 38.14155697822571
+    },
+    {
+      "view": "walk",
+      "seconds": 26.52661681175232
+    }
+  ],
+  "rawFixedMetrics": [
+    {
+      "camera": 65,
+      "roi": "facade-and-roof",
+      "baselineError": 0.21969952922894098,
+      "candidateError": 0.199747421423892,
+      "relativeReduction": 0.09081543267331083
+    },
+    {
+      "camera": 65,
+      "roi": "whole-frame",
+      "baselineError": 0.194921704187848,
+      "candidateError": 0.18858413217138706,
+      "relativeReduction": 0.032513424007176495
+    },
+    {
+      "camera": 70,
+      "roi": "facade-and-roof",
+      "baselineError": 0.2336769200298612,
+      "candidateError": 0.21918688392217803,
+      "relativeReduction": 0.06200884582795563
+    },
+    {
+      "camera": 70,
+      "roi": "whole-frame",
+      "baselineError": 0.2272260348583878,
+      "candidateError": 0.22245394335511984,
+      "relativeReduction": 0.021001517305189177
+    }
+  ],
+  "reserveMedianPixelErrorBefore": 124.21239946654612,
+  "reserveMedianPixelErrorAfter": 1.7033175060397847
+}
