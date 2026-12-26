@@ -1,0 +1,19 @@
+{
+  "rows": [
+    {
+      "case": "held-02",
+      "actual": true,
+      "geometryFixedPixels": 57500,
+      "baseMAE": 0.17503637075424194,
+      "candidateMAE": 0.12984582781791687,
+      "relativeImprovementPct": 25.81780160408742
+    },
+    {
+      "case": "walk-south",
+      "actual": true,
+      "unmatchedNovelView": true,
+      "meanFrameRGBChange": 0.0041045197285711765
+    }
+  ],
+  "limits": "Actual day source-conditioned local temporary activity test. Geometry-defined bounds, moving people source/reference not reconstructed. No permanent geometry removal."
+}

@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "case": "old-public-0",
+      "fixedSkyPixels": 114321,
+      "newSupportedPixels": 108779,
+      "all fixed sky": {
+        "oldMAE": 0.01747884601354599,
+        "newMAE": 0.017102738842368126,
+        "reductionPct": 2.1517849112371756
+      },
+      "new supported sky": {
+        "oldMAE": 0.01726590283215046,
+        "newMAE": 0.016867781057953835,
+        "reductionPct": 2.305826565033664
+      }
+    },
+    {
+      "case": "old-public-3",
+      "fixedSkyPixels": 124825,
+      "newSupportedPixels": 114636,
+      "all fixed sky": {
+        "oldMAE": 0.02783357724547386,
+        "newMAE": 0.027473868802189827,
+        "reductionPct": 1.2923543391912706
+      },
+      "new supported sky": {
+        "oldMAE": 0.027123896405100822,
+        "newMAE": 0.026739295572042465,
+        "reductionPct": 1.417940945188212
+      }
+    },
+    {
+      "case": "new-south-reserve-2",
+      "fixedSkyPixels": 96493,
+      "newSupportedPixels": 90031,
+      "all fixed sky": {
+        "oldMAE": 0.03458791226148605,
+        "newMAE": 0.01343478448688984,
+        "reductionPct": 61.15757324315412
+      },
+      "new supported sky": {
+        "oldMAE": 0.03508952632546425,
+        "newMAE": 0.012456079013645649,
+        "reductionPct": 64.50200296774497
+      }
+    }
+  ],
+  "limits": "Map-level ray/color diagnostic only, not actual Blender render. Source appearance reserve colors never entered fitting or map construction. Conservative sky-only masks; south reference geometrically registered."
+}
