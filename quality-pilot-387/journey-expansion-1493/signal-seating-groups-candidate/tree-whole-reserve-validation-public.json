@@ -1,0 +1,109 @@
+{
+  "B": {
+    "rawReserveResidualsPx": {
+      "87": {
+        "freeSourceRootXYZ": 3.7503865660383062,
+        "renderGroundRootXYZ": 3.675703206165323,
+        "tieXYZ": 10.548177247120327
+      },
+      "92": {
+        "freeSourceRootXYZ": 24.889090821242647,
+        "renderGroundRootXYZ": 24.78616448182011,
+        "tieXYZ": 24.17048962689566
+      }
+    },
+    "reserveMedianPx": {
+      "freeSourceRootXYZ": 14.319738693640476,
+      "renderGroundRootXYZ": 14.230933843992716,
+      "tieXYZ": 17.359333437007994
+    }
+  },
+  "C": {
+    "rawReserveResidualsPx": {
+      "87": {
+        "freeSourceRootXYZ": 12.66242270439512,
+        "renderGroundRootXYZ": 10.332647616051476,
+        "tieXYZ": 11.409329768430316
+      },
+      "92": {
+        "freeSourceRootXYZ": 23.883322720518823,
+        "renderGroundRootXYZ": 17.296521644083484,
+        "tieXYZ": 20.204996061236567
+      },
+      "97": {
+        "tieXYZ": 43.733632873658514
+      }
+    },
+    "reserveMedianPx": {
+      "freeSourceRootXYZ": 18.272872712456973,
+      "renderGroundRootXYZ": 13.814584630067479,
+      "tieXYZ": 20.204996061236567
+    }
+  },
+  "D": {
+    "rawReserveResidualsPx": {
+      "87": {
+        "tieXYZ": 19.767901566778292
+      },
+      "92": {
+        "freeSourceRootXYZ": 18.298598108059448,
+        "renderGroundRootXYZ": 33.05733314515224,
+        "tieXYZ": 17.73437434421076
+      },
+      "97": {
+        "freeSourceRootXYZ": 27.813299165918085,
+        "renderGroundRootXYZ": 41.044745195607895,
+        "tieXYZ": 18.451842958447067
+      }
+    },
+    "reserveMedianPx": {
+      "freeSourceRootXYZ": 23.055948636988767,
+      "renderGroundRootXYZ": 37.051039170380065,
+      "tieXYZ": 18.451842958447067
+    }
+  },
+  "E": {
+    "rawReserveResidualsPx": {
+      "92": {
+        "freeSourceRootXYZ": 16.35250992193688,
+        "renderGroundRootXYZ": 31.221921790024425,
+        "tieXYZ": 4.572972921641124
+      },
+      "97": {
+        "freeSourceRootXYZ": 23.58166537661301,
+        "renderGroundRootXYZ": 38.44485031916976,
+        "tieXYZ": 25.844580231455954
+      },
+      "102": {
+        "freeSourceRootXYZ": 6.676741112464916,
+        "renderGroundRootXYZ": 18.114409997947963,
+        "tieXYZ": 12.065111153606741
+      }
+    },
+    "reserveMedianPx": {
+      "freeSourceRootXYZ": 16.35250992193688,
+      "renderGroundRootXYZ": 31.221921790024425,
+      "tieXYZ": 12.065111153606741
+    }
+  },
+  "F": {
+    "rawReserveResidualsPx": {
+      "92": {
+        "freeSourceRootXYZ": 11.400853741521885,
+        "renderGroundRootXYZ": 26.673883612406982,
+        "tieXYZ": 7.820641255216632
+      },
+      "97": {
+        "freeSourceRootXYZ": 12.127355301182241,
+        "renderGroundRootXYZ": 28.518205084907716,
+        "tieXYZ": 25.24586528932072
+      }
+    },
+    "reserveMedianPx": {
+      "freeSourceRootXYZ": 11.764104521352063,
+      "renderGroundRootXYZ": 27.59604434865735,
+      "tieXYZ": 16.533253272268674
+    }
+  },
+  "limitations": "Approximate human annotations to clear root/trunk tie only, wholly withheld panorama raw candidate poses without reserve fitting. 1100px focal length; plausible ~2\u20135px annotation uncertainty; source root vs selected physical ground root compared separately. No independent canopy segmentation metric or whole-image appearance claim."
+}

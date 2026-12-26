@@ -1,0 +1,127 @@
+{
+  "B": {
+    "trainingIds": [
+      61,
+      62,
+      64,
+      65,
+      66,
+      68
+    ],
+    "supportRule": "manual source crop polygon + olive/green color, 3px mask dilation, \u22652 of each position group and \u22655 of six",
+    "supportedVoxelCount": 16527,
+    "volumePitchM": 0.1,
+    "minXYZ": [
+      185.60115972869184,
+      -3.9531799759628052,
+      541.7350366397502
+    ],
+    "maxXYZ": [
+      189.50115972869162,
+      -0.15317997596281874,
+      544.5350366397508
+    ],
+    "boundedHorizontalRadiusM": 2.0,
+    "note": "Color/silhouette occupancy, not surveyed leaves; B upper sparse/bare branches excluded from leaf support."
+  },
+  "C": {
+    "trainingIds": [
+      60,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "supportRule": "manual source crop polygon + olive/green color, 3px mask dilation, \u22652 of each position group and \u22655 of six",
+    "supportedVoxelCount": 29539,
+    "volumePitchM": 0.1,
+    "minXYZ": [
+      181.43919625867645,
+      -4.5063692268947,
+      536.6962824638562
+    ],
+    "maxXYZ": [
+      185.33919625867622,
+      1.7936307731052779,
+      539.3962824638568
+    ],
+    "boundedHorizontalRadiusM": 2.0,
+    "note": "Color/silhouette occupancy, not surveyed leaves; B upper sparse/bare branches excluded from leaf support."
+  },
+  "D": {
+    "trainingIds": [
+      57,
+      59,
+      61,
+      62,
+      63,
+      65
+    ],
+    "supportRule": "manual source crop polygon + olive/green color, 3px mask dilation, \u22652 of each position group and \u22655 of six",
+    "supportedVoxelCount": 28221,
+    "volumePitchM": 0.1,
+    "minXYZ": [
+      179.8735794730716,
+      -4.0577204216541745,
+      531.2674238303881
+    ],
+    "maxXYZ": [
+      183.3735794730714,
+      1.0422795783458305,
+      534.2674238303888
+    ],
+    "boundedHorizontalRadiusM": 1.85,
+    "note": "Color/silhouette occupancy, not surveyed leaves; B upper sparse/bare branches excluded from leaf support."
+  },
+  "E": {
+    "trainingIds": [
+      55,
+      57,
+      59,
+      60,
+      61,
+      63
+    ],
+    "supportRule": "manual source crop polygon + olive/green color, 3px mask dilation, \u22652 of each position group and \u22655 of six",
+    "supportedVoxelCount": 41442,
+    "volumePitchM": 0.1,
+    "minXYZ": [
+      176.63372087021168,
+      -4.00322391286346,
+      526.6961052025717
+    ],
+    "maxXYZ": [
+      180.33372087021147,
+      2.0967760871365186,
+      530.2961052025726
+    ],
+    "boundedHorizontalRadiusM": 1.9,
+    "note": "Color/silhouette occupancy, not surveyed leaves; B upper sparse/bare branches excluded from leaf support."
+  },
+  "F": {
+    "trainingIds": [
+      54,
+      55,
+      57,
+      59,
+      60,
+      63
+    ],
+    "supportRule": "manual source crop polygon + olive/green color, 3px mask dilation, \u22652 of each position group and \u22655 of six",
+    "supportedVoxelCount": 24408,
+    "volumePitchM": 0.1,
+    "minXYZ": [
+      173.98271896561403,
+      -4.026500054748278,
+      522.5429248382173
+    ],
+    "maxXYZ": [
+      176.88271896561386,
+      0.673499945251705,
+      525.442924838218
+    ],
+    "boundedHorizontalRadiusM": 1.55,
+    "note": "Color/silhouette occupancy, not surveyed leaves; B upper sparse/bare branches excluded from leaf support."
+  }
+}

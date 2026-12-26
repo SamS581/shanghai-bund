@@ -1,0 +1,66 @@
+{
+  "BC": {
+    "independentReservePhotos": [
+      "87",
+      "92"
+    ],
+    "visibleCornerCount": 3,
+    "medianAbsolutePx": 14.873764501186441,
+    "individualErrorsPx": {
+      "87": {
+        "1": 8.839923375166794,
+        "2": 14.873764501186441
+      },
+      "92": {
+        "2": 32.73203427800593
+      }
+    }
+  },
+  "CD": {
+    "independentReservePhotos": [
+      "87"
+    ],
+    "visibleCornerCount": 2,
+    "medianAbsolutePx": 10.941152632799366,
+    "individualErrorsPx": {
+      "87": {
+        "1": 3.812327415873916,
+        "2": 18.069977849724815
+      }
+    }
+  },
+  "DE": {
+    "independentReservePhotos": [
+      "92"
+    ],
+    "visibleCornerCount": 2,
+    "medianAbsolutePx": 18.695169946330328,
+    "individualErrorsPx": {
+      "92": {
+        "1": 22.160889537528625,
+        "2": 15.229450355132032
+      }
+    }
+  },
+  "EF": {
+    "independentReservePhotos": [
+      "92",
+      "97"
+    ],
+    "visibleCornerCount": 6,
+    "medianAbsolutePx": 22.38616444993113,
+    "individualErrorsPx": {
+      "92": {
+        "1": 15.873174056070312,
+        "0": 20.15456600395078,
+        "2": 16.051874425122794
+      },
+      "97": {
+        "1": 25.543086931169686,
+        "0": 24.61776289591148,
+        "2": 29.80532570153639
+      }
+    }
+  },
+  "limits": "Manual coarse (~2\u20136px annotation uncertainty at 1400 focal-length perspective) visible endpoint comparison; independent whole-photo raw calibrated poses, not fitted to reserve. Some photos fully occluded; no inference behind people or sign/rail. Raw pose and local selected-grade mismatch included. Not an appearance-render test."
+}

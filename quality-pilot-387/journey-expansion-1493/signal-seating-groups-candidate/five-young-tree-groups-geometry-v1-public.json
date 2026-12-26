@@ -1,0 +1,387 @@
+{
+  "name": "Five individually observed young tree groups B\u2013F on Signal Plaza measured paving band, no cloned or rear row",
+  "format": "V local XYZ (Y up), Blender X,-Z,Y; F, M per-face, UV triangle corners; physical mats, leaf double-sided",
+  "materials": [
+    {
+      "name": "young-tree weathered warm-gray bark, physical estimate",
+      "rgb": [
+        0.2,
+        0.175,
+        0.13
+      ],
+      "roughness": 0.91
+    },
+    {
+      "name": "slender weathered tripod support wood",
+      "rgb": [
+        0.25,
+        0.22,
+        0.19
+      ],
+      "roughness": 0.89
+    },
+    {
+      "name": "dark ties around trunk and stake tops",
+      "rgb": [
+        0.047,
+        0.043,
+        0.036
+      ],
+      "roughness": 0.86
+    },
+    {
+      "name": "dark soil pit; authored appearance",
+      "rgb": [
+        0.063,
+        0.051,
+        0.034
+      ],
+      "roughness": 0.95
+    },
+    {
+      "name": "gold-olive autumn broadleaf 0",
+      "rgb": [
+        0.29,
+        0.28,
+        0.07
+      ],
+      "roughness": 0.76,
+      "twoSided": true
+    },
+    {
+      "name": "gold-olive autumn broadleaf 1",
+      "rgb": [
+        0.37,
+        0.32,
+        0.069
+      ],
+      "roughness": 0.76,
+      "twoSided": true
+    },
+    {
+      "name": "gold-olive autumn broadleaf 2",
+      "rgb": [
+        0.46,
+        0.36,
+        0.07
+      ],
+      "roughness": 0.76,
+      "twoSided": true
+    },
+    {
+      "name": "gold-olive autumn broadleaf 3",
+      "rgb": [
+        0.35,
+        0.34,
+        0.093
+      ],
+      "roughness": 0.76,
+      "twoSided": true
+    },
+    {
+      "name": "gold-olive autumn broadleaf 4",
+      "rgb": [
+        0.23,
+        0.255,
+        0.07
+      ],
+      "roughness": 0.76,
+      "twoSided": true
+    },
+    {
+      "name": "gold-olive autumn broadleaf 5",
+      "rgb": [
+        0.52,
+        0.44,
+        0.12
+      ],
+      "roughness": 0.76,
+      "twoSided": true
+    },
+    {
+      "name": "gold-olive autumn broadleaf 6",
+      "rgb": [
+        0.4,
+        0.385,
+        0.115
+      ],
+      "roughness": 0.76,
+      "twoSided": true
+    },
+    {
+      "name": "green-olive autumn broadleaf 0",
+      "rgb": [
+        0.16,
+        0.245,
+        0.059
+      ],
+      "roughness": 0.74,
+      "twoSided": true
+    },
+    {
+      "name": "green-olive autumn broadleaf 1",
+      "rgb": [
+        0.22,
+        0.3,
+        0.068
+      ],
+      "roughness": 0.74,
+      "twoSided": true
+    },
+    {
+      "name": "green-olive autumn broadleaf 2",
+      "rgb": [
+        0.28,
+        0.34,
+        0.08
+      ],
+      "roughness": 0.74,
+      "twoSided": true
+    },
+    {
+      "name": "green-olive autumn broadleaf 3",
+      "rgb": [
+        0.2,
+        0.295,
+        0.083
+      ],
+      "roughness": 0.74,
+      "twoSided": true
+    },
+    {
+      "name": "green-olive autumn broadleaf 4",
+      "rgb": [
+        0.13,
+        0.22,
+        0.053
+      ],
+      "roughness": 0.74,
+      "twoSided": true
+    },
+    {
+      "name": "green-olive autumn broadleaf 5",
+      "rgb": [
+        0.35,
+        0.37,
+        0.1
+      ],
+      "roughness": 0.74,
+      "twoSided": true
+    },
+    {
+      "name": "green-olive autumn broadleaf 6",
+      "rgb": [
+        0.26,
+        0.31,
+        0.09
+      ],
+      "roughness": 0.74,
+      "twoSided": true
+    }
+  ],
+  "groups": {
+    "B": {
+      "freeSourceRootXYZ": [
+        187.60115972869184,
+        -6.258871302754473,
+        543.1350366397501
+      ],
+      "renderGroundRootXYZ": [
+        187.60115972869184,
+        -6.256455484450852,
+        543.1350366397501
+      ],
+      "sourceRootToRenderedGradeDeltaM": -0.0024158183036213643,
+      "tieXYZ": [
+        187.48207617054217,
+        -4.053179975962804,
+        543.081796919465
+      ],
+      "pitRadiusM": 0.39899196163878237,
+      "twigClusters": 135,
+      "mainBranchGroups": 30,
+      "physicalLeafCount": 1724,
+      "leafMinXYZ": [
+        185.66862262518134,
+        -3.9399160709372802,
+        541.7390543461232
+      ],
+      "leafMaxXYZ": [
+        189.4278629398434,
+        -0.1288603558836992,
+        544.464046137873
+      ],
+      "stemTopY": 2.15,
+      "heightAboveRenderFloorM": 8.406455484450852,
+      "observedColorMedianSRGB": [
+        0.403921568627451,
+        0.33529411764705885,
+        0.14901960784313725
+      ],
+      "limits": "Independently triangulated horizontal root; authored lower trunk extends to current selected grade. Original source root elevation preserved in metadata; no terrain changes. Color hull constrains physical shape only, actual stems/twigs and leaf positions inferred."
+    },
+    "C": {
+      "freeSourceRootXYZ": [
+        183.43919625867645,
+        -6.508192104927112,
+        538.196282463856
+      ],
+      "renderGroundRootXYZ": [
+        183.43919625867645,
+        -6.330786164447894,
+        538.196282463856
+      ],
+      "sourceRootToRenderedGradeDeltaM": -0.17740594047921743,
+      "tieXYZ": [
+        183.3102641657435,
+        -4.2063692268947,
+        538.1954315952187
+      ],
+      "pitRadiusM": 0.3978181974271758,
+      "twigClusters": 205,
+      "mainBranchGroups": 54,
+      "physicalLeafCount": 2666,
+      "leafMinXYZ": [
+        181.40651370113258,
+        -4.328795598936627,
+        536.6684990293286
+      ],
+      "leafMaxXYZ": [
+        185.3721824112858,
+        1.8112640126472972,
+        539.3240627325342
+      ],
+      "stemTopY": 1.823630773105278,
+      "heightAboveRenderFloorM": 8.154416937553172,
+      "observedColorMedianSRGB": [
+        0.4392156862745098,
+        0.36470588235294116,
+        0.20980392156862743
+      ],
+      "limits": "Independently triangulated horizontal root; authored lower trunk extends to current selected grade. Original source root elevation preserved in metadata; no terrain changes. Color hull constrains physical shape only, actual stems/twigs and leaf positions inferred."
+    },
+    "D": {
+      "freeSourceRootXYZ": [
+        181.6235794730716,
+        -5.973002643888875,
+        533.0174238303881
+      ],
+      "renderGroundRootXYZ": [
+        181.6235794730716,
+        -6.317447299698404,
+        533.0174238303881
+      ],
+      "sourceRootToRenderedGradeDeltaM": 0.34444465580952954,
+      "tieXYZ": [
+        181.64826946674773,
+        -3.757720421654174,
+        532.8762698782316
+      ],
+      "pitRadiusM": 0.3964280439823785,
+      "twigClusters": 190,
+      "mainBranchGroups": 39,
+      "physicalLeafCount": 2436,
+      "leafMinXYZ": [
+        179.84245257469075,
+        -4.087739263399735,
+        531.2326410040953
+      ],
+      "leafMaxXYZ": [
+        183.40730472682716,
+        1.0731380825899732,
+        534.2868178504777
+      ],
+      "stemTopY": 1.0722795783458299,
+      "heightAboveRenderFloorM": 7.389726878044234,
+      "observedColorMedianSRGB": [
+        0.40784313725490196,
+        0.3411764705882353,
+        0.1803921568627451
+      ],
+      "limits": "Independently triangulated horizontal root; authored lower trunk extends to current selected grade. Original source root elevation preserved in metadata; no terrain changes. Color hull constrains physical shape only, actual stems/twigs and leaf positions inferred."
+    },
+    "E": {
+      "freeSourceRootXYZ": [
+        178.4337208702117,
+        -5.92019249327641,
+        528.4961052025717
+      ],
+      "renderGroundRootXYZ": [
+        178.4337208702117,
+        -6.305137227112342,
+        528.4961052025717
+      ],
+      "sourceRootToRenderedGradeDeltaM": 0.38494473383593153,
+      "tieXYZ": [
+        178.2823079743761,
+        -3.8032239128634595,
+        528.56935853863
+      ],
+      "pitRadiusM": 0.3362775812121413,
+      "twigClusters": 235,
+      "mainBranchGroups": 55,
+      "physicalLeafCount": 3267,
+      "leafMinXYZ": [
+        176.59993558031604,
+        -3.92116421951892,
+        526.7090494555492
+      ],
+      "leafMaxXYZ": [
+        180.26442490366315,
+        2.120370179651828,
+        530.3267869332199
+      ],
+      "stemTopY": 2.126776087136519,
+      "heightAboveRenderFloorM": 8.43191331424886,
+      "observedColorMedianSRGB": [
+        0.3196078431372549,
+        0.2980392156862745,
+        0.13333333333333333
+      ],
+      "limits": "Independently triangulated horizontal root; authored lower trunk extends to current selected grade. Original source root elevation preserved in metadata; no terrain changes. Color hull constrains physical shape only, actual stems/twigs and leaf positions inferred."
+    },
+    "F": {
+      "freeSourceRootXYZ": [
+        175.43271896561404,
+        -5.852264180346031,
+        523.9929248382173
+      ],
+      "renderGroundRootXYZ": [
+        175.43271896561404,
+        -6.292949474023926,
+        523.9929248382173
+      ],
+      "sourceRootToRenderedGradeDeltaM": 0.44068529367789466,
+      "tieXYZ": [
+        175.36546077753343,
+        -3.8265000547482777,
+        524.007949792646
+      ],
+      "pitRadiusM": 0.36729018348519904,
+      "twigClusters": 165,
+      "mainBranchGroups": 41,
+      "physicalLeafCount": 2110,
+      "leafMinXYZ": [
+        173.9498694196801,
+        -3.9589319708336084,
+        522.6526354736351
+      ],
+      "leafMaxXYZ": [
+        176.89982271274508,
+        0.6080618243556467,
+        525.4712057808102
+      ],
+      "stemTopY": 0.6034999452517057,
+      "heightAboveRenderFloorM": 6.896449419275632,
+      "observedColorMedianSRGB": [
+        0.44313725490196076,
+        0.34509803921568627,
+        0.1411764705882353
+      ],
+      "limits": "Independently triangulated horizontal root; authored lower trunk extends to current selected grade. Original source root elevation preserved in metadata; no terrain changes. Color hull constrains physical shape only, actual stems/twigs and leaf positions inferred."
+    }
+  },
+  "triangleCount": 89960,
+  "vertexCount": 269880,
+  "limits": "Retains all independently measured XZ roots. Physical pit disks follow current inferred grade, trunk extensions reconcile demonstrable vertical discrepancy with selected floor. Do not treat source-visible vertical roots as actually grounded on selected grade. No changes to ground or navigation. Crown source position and silhouette constrained by multi-view color; actual individual leaves/twigs inferred."
+}
