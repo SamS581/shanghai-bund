@@ -1,0 +1,64 @@
+{
+  "actualRenderedViews": [
+    {
+      "case": "west-center",
+      "variant": "base",
+      "actual": true,
+      "verifiedSafeEnvelope": true,
+      "cameraWorldM": [
+        32.0738077179181,
+        -0.27128768719157925,
+        145.0
+      ],
+      "targetWorldM": [
+        -55.0,
+        23.0,
+        149.0
+      ],
+      "samples": 32,
+      "seconds": 253.5878553390503,
+      "limits": "Actual 1.65 m walking eye, independent translation; no source image matched at this position, no final realism claim."
+    },
+    {
+      "case": "west-center",
+      "variant": "fixedCapWalk",
+      "actual": true,
+      "verifiedSafeEnvelope": true,
+      "cameraWorldM": [
+        32.0738077179181,
+        -0.27128768719157925,
+        145.0
+      ],
+      "targetWorldM": [
+        -55.0,
+        23.0,
+        149.0
+      ],
+      "samples": 32,
+      "seconds": 251.10519075393677,
+      "limits": "Actual 1.65 m walking eye, independent translation; no source image matched at this position, no final realism claim."
+    },
+    {
+      "case": "west-translated",
+      "variant": "fixedCapWalk",
+      "actual": true,
+      "verifiedSafeEnvelope": true,
+      "cameraWorldM": [
+        38.10440530556589,
+        -0.3183853102907688,
+        171.0
+      ],
+      "targetWorldM": [
+        -55.0,
+        23.0,
+        149.0
+      ],
+      "samples": 32,
+      "seconds": 216.13386511802673,
+      "limits": "Actual 1.65 m walking eye, independent translation; no source image matched at this position, no final realism claim."
+    }
+  ],
+  "walkingTranslationM": 26.690266492679406,
+  "samePositionMeanRGBChange": 0.1282413899898529,
+  "limits": "Actual physical-rendered walking-height images, not matched photograph quality evaluation. Fixed night illumination and haze clearly improve recognizability; mistextured pedestal, inaccurate foliage, facade overexposure and foreground lighting remain. No lifelike claim."
+}
