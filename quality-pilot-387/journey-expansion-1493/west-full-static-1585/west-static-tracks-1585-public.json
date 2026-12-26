@@ -1,0 +1,15 @@
+{
+  "pairObservations": 36338,
+  "geometricCandidates": 13469,
+  "semanticStaticColorAgreedPairs": 7014,
+  "fusedVoxelsThreeCameraAndTwoPairSupport": 438,
+  "nearPath15m": 11,
+  "nearVegetation": 10,
+  "semanticClassCounts": {
+    "2": 372,
+    "3": 0,
+    "4": 1,
+    "8": 65
+  },
+  "limits": "Sparse matched feature pairs fused in 0.40m voxels requiring three distinct camera references, at least two pairs, static class and color agreement. Pose, labels and depth uncertainty; not complete surface, no exact rail or collision claim."
+}

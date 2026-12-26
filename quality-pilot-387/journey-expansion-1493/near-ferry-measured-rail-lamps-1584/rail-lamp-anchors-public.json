@@ -1,0 +1,193 @@
+{
+  "source": "November 2026 training panoramas; calibrated west network 1559",
+  "perspectiveResolution": [
+    800,
+    540
+  ],
+  "focalPx": 400.0,
+  "pointReserveLimits": "Development point observations on other training cameras excluded from fit; marks explored during selection. Not independently held-out full-photo validation.",
+  "anchors": {
+    "lamp1_shade_top": {
+      "worldXYZ": [
+        242.37628783850323,
+        1.9478349456136592,
+        570.8326763791351
+      ],
+      "trainCameraCount": 4,
+      "reserveCameraCount": 6,
+      "trainingBaselineMaxM": 22.996580072398817,
+      "medianTrainResidualPx": 4.704705955869519,
+      "medianReserveResidualPx": 3.641630410987779,
+      "maxReserveResidualPx": 5.443598862397302,
+      "geometryStatus": "local candidate only"
+    },
+    "lamp1_shaft_foot": {
+      "worldXYZ": [
+        242.2293355577826,
+        -1.2574491907490593,
+        570.7807985588522
+      ],
+      "trainCameraCount": 4,
+      "reserveCameraCount": 5,
+      "trainingBaselineMaxM": 22.996580072398817,
+      "medianTrainResidualPx": 5.122134695315429,
+      "medianReserveResidualPx": 3.437620866477607,
+      "maxReserveResidualPx": 5.222338794877539,
+      "geometryStatus": "local candidate only"
+    },
+    "lamp1_shade_neck": {
+      "worldXYZ": [
+        242.35528259168424,
+        1.3337729286057256,
+        570.8662788421672
+      ],
+      "trainCameraCount": 4,
+      "reserveCameraCount": 5,
+      "trainingBaselineMaxM": 22.996580072398817,
+      "medianTrainResidualPx": 4.274351033137548,
+      "medianReserveResidualPx": 4.700993926194514,
+      "maxReserveResidualPx": 7.5624841554328865,
+      "geometryStatus": "local candidate only"
+    },
+    "lamp2_shade_top": {
+      "worldXYZ": [
+        248.96148317154328,
+        1.8469344838858544,
+        578.7272156622149
+      ],
+      "trainCameraCount": 4,
+      "reserveCameraCount": 5,
+      "trainingBaselineMaxM": 33.92056179513664,
+      "medianTrainResidualPx": 5.725876012750891,
+      "medianReserveResidualPx": 5.02273892589528,
+      "maxReserveResidualPx": 7.485132605746928,
+      "geometryStatus": "local candidate only"
+    },
+    "lamp2_shaft_foot": {
+      "worldXYZ": [
+        249.02775996383644,
+        -1.1930477028401862,
+        579.0519168375582
+      ],
+      "trainCameraCount": 4,
+      "reserveCameraCount": 4,
+      "trainingBaselineMaxM": 33.92056179513664,
+      "medianTrainResidualPx": 1.2444638251092621,
+      "medianReserveResidualPx": 3.311434547542791,
+      "maxReserveResidualPx": 9.966150894716124,
+      "geometryStatus": "local candidate only"
+    },
+    "rail_post_top": {
+      "worldXYZ": [
+        243.7189905427707,
+        -1.5187436186316252,
+        572.4959664484792
+      ],
+      "trainCameraCount": 3,
+      "reserveCameraCount": 2,
+      "trainingBaselineMaxM": 13.39153630116482,
+      "medianTrainResidualPx": 0.28640124537819495,
+      "medianReserveResidualPx": 1.7194893973864018,
+      "maxReserveResidualPx": 2.045315341025512,
+      "geometryStatus": "local candidate only"
+    },
+    "rail_post_base": {
+      "worldXYZ": [
+        243.83942206266926,
+        -2.326941937698585,
+        572.4483029438197
+      ],
+      "trainCameraCount": 3,
+      "reserveCameraCount": 2,
+      "trainingBaselineMaxM": 13.39153630116482,
+      "medianTrainResidualPx": 1.3929966866480883,
+      "medianReserveResidualPx": 1.8082145670616436,
+      "maxReserveResidualPx": 2.369450771267957,
+      "geometryStatus": "local candidate only"
+    },
+    "south_pier_rail_join": {
+      "worldXYZ": [
+        242.7753082446111,
+        -1.3932708311291782,
+        571.45041166295
+      ],
+      "trainCameraCount": 4,
+      "reserveCameraCount": 3,
+      "trainingBaselineMaxM": 16.549810868787237,
+      "medianTrainResidualPx": 3.5668236432240947,
+      "medianReserveResidualPx": 4.258644046398775,
+      "maxReserveResidualPx": 4.472636103681252,
+      "geometryStatus": "local candidate only"
+    },
+    "south_pier_visible_front_edge": {
+      "worldXYZ": [
+        242.78886723491976,
+        -1.6719327355556344,
+        571.3519474177303
+      ],
+      "trainCameraCount": 4,
+      "reserveCameraCount": 3,
+      "trainingBaselineMaxM": 16.549810868787237,
+      "medianTrainResidualPx": 4.077278388459922,
+      "medianReserveResidualPx": 2.8054831342428934,
+      "maxReserveResidualPx": 3.686789571436732,
+      "geometryStatus": "not selected"
+    },
+    "rejected_lamp2_neck": {
+      "worldXYZ": [
+        249.01828548702855,
+        1.2747230641395948,
+        578.8483786456387
+      ],
+      "trainCameraCount": 4,
+      "reserveCameraCount": 5,
+      "trainingBaselineMaxM": 33.92056179513664,
+      "medianTrainResidualPx": 5.510878377018852,
+      "medianReserveResidualPx": 2.597503663478005,
+      "maxReserveResidualPx": 11.870711745984336,
+      "geometryStatus": "not selected"
+    },
+    "rejected_next_post": {
+      "worldXYZ": [
+        244.4151827454679,
+        -1.3702616526722062,
+        573.6899607392234
+      ],
+      "trainCameraCount": 3,
+      "reserveCameraCount": 2,
+      "trainingBaselineMaxM": 6.302183378050927,
+      "medianTrainResidualPx": 2.510702129688442,
+      "medianReserveResidualPx": 18.59783208084269,
+      "maxReserveResidualPx": 21.44345130680405,
+      "geometryStatus": "not selected"
+    },
+    "rejected_north_post": {
+      "worldXYZ": [
+        240.80625892394883,
+        -1.5055466984472416,
+        568.977147391481
+      ],
+      "trainCameraCount": 3,
+      "reserveCameraCount": 4,
+      "trainingBaselineMaxM": 6.302183378050927,
+      "medianTrainResidualPx": 10.012705577899688,
+      "medianReserveResidualPx": 17.00390820750274,
+      "maxReserveResidualPx": 28.024284340973715,
+      "geometryStatus": "not selected"
+    },
+    "uncertain_north_rail_join": {
+      "worldXYZ": [
+        241.63854466350412,
+        -1.2898988591048768,
+        570.2034446306783
+      ],
+      "trainCameraCount": 4,
+      "reserveCameraCount": 4,
+      "trainingBaselineMaxM": 9.695697469404006,
+      "medianTrainResidualPx": 2.9159776683129217,
+      "medianReserveResidualPx": 7.872070327112764,
+      "maxReserveResidualPx": 10.07036919517199,
+      "geometryStatus": "not selected"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "case": "mid-walk-5cm-dusk",
+    "actualRender": true,
+    "stationM": 150.0,
+    "cameraWorldM": [
+      165.72502466517247,
+      -1.005542196383462,
+      456.9391179136596
+    ],
+    "texelPitchM": 0.05,
+    "seconds": 77.53869271278381,
+    "oldSeamFacesRemoved": 2256,
+    "newGroundTriangles": 42688,
+    "sourceStairCutTriangleCount": 191,
+    "stairCutAreaM2": 17.77343195325375,
+    "limits": "Actual candidate extended ground at normal eye height. Ground chart width not walkability, nearby foliage/buildings and rail mostly incomplete, old legacy scene city context. Notch and guard source constraints only, descending flight not verified or included."
+  },
+  {
+    "case": "mid-walk-2p5cm-dusk",
+    "actualRender": true,
+    "stationM": 150.0,
+    "cameraWorldM": [
+      165.72502466517247,
+      -1.005542196383462,
+      456.9391179136596
+    ],
+    "texelPitchM": 0.025,
+    "seconds": 55.77020621299744,
+    "oldSeamFacesRemoved": 2256,
+    "newGroundTriangles": 42688,
+    "sourceStairCutTriangleCount": 191,
+    "stairCutAreaM2": 17.77343195325375,
+    "limits": "Actual candidate extended ground at normal eye height. Ground chart width not walkability, nearby foliage/buildings and rail mostly incomplete, old legacy scene city context. Notch and guard source constraints only, descending flight not verified or included."
+  },
+  {
+    "case": "stair-guard-dusk",
+    "actualRender": true,
+    "stationM": 215.0,
+    "cameraWorldM": [
+      198.2684032039239,
+      -1.3040547083560545,
+      511.57360281022926
+    ],
+    "texelPitchM": 0.025,
+    "seconds": 65.9900209903717,
+    "oldSeamFacesRemoved": 2256,
+    "newGroundTriangles": 42688,
+    "sourceStairCutTriangleCount": 191,
+    "stairCutAreaM2": 17.77343195325375,
+    "limits": "Actual candidate extended ground at normal eye height. Ground chart width not walkability, nearby foliage/buildings and rail mostly incomplete, old legacy scene city context. Notch and guard source constraints only, descending flight not verified or included."
+  },
+  {
+    "case": "ferry-approach-dusk",
+    "actualRender": true,
+    "stationM": 295.0,
+    "cameraWorldM": [
+      237.5844107477099,
+      -0.5302784079042167,
+      576.247265274353
+    ],
+    "texelPitchM": 0.025,
+    "seconds": 63.74249768257141,
+    "oldSeamFacesRemoved": 2256,
+    "newGroundTriangles": 42688,
+    "sourceStairCutTriangleCount": 191,
+    "stairCutAreaM2": 17.77343195325375,
+    "limits": "Actual candidate extended ground at normal eye height. Ground chart width not walkability, nearby foliage/buildings and rail mostly incomplete, old legacy scene city context. Notch and guard source constraints only, descending flight not verified or included."
+  }
+]

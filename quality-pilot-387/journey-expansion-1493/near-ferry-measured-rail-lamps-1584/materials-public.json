@@ -1,0 +1,25 @@
+{
+  "shade": {
+    "baseColor": [
+      0.8,
+      0.77,
+      0.62
+    ],
+    "roughness": 0.32,
+    "transmissionCandidate": 0.48,
+    "emissionMode": "runtime-specific; do not infer fixed lighting state or measured power"
+  },
+  "pole": {
+    "roughness": 0.38,
+    "metallic": 0.65
+  },
+  "rail": {
+    "roughness": 0.33,
+    "metallic": 0.75
+  },
+  "wire": {
+    "roughness": 0.25,
+    "metallic": 0.8
+  },
+  "limits": "Independently authored physical material candidates, no photographic textures or measured PBR response."
+}
