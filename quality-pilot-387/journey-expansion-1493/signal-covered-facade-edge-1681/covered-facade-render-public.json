@@ -1,0 +1,192 @@
+{
+  "mapWay": "1156865544",
+  "priorCornerXZ": [
+    160.163,
+    579.27
+  ],
+  "triangulatedCornerXZ": [
+    159.21802360805918,
+    574.867590730828
+  ],
+  "rigidHorizontalShiftXZ": [
+    -0.9449763919408269,
+    -4.402409269171926
+  ],
+  "oldTopY": 39.0,
+  "estimatedTopY": 27.847710213320592,
+  "fixedBaseY": -5.58,
+  "rows": [
+    {
+      "camera": 65,
+      "markedXY": [
+        154,
+        5
+      ],
+      "role": "fit",
+      "previousProjectedX": 100.59691412578269,
+      "candidateProjectedX": 153.81287359246437,
+      "previousPixelError": 53.40308587421731,
+      "candidatePixelError": 0.18712640753562937
+    },
+    {
+      "camera": 65,
+      "markedXY": [
+        158,
+        125
+      ],
+      "role": "fit",
+      "previousProjectedX": 105.86799759780104,
+      "candidateProjectedX": 158.2799923655475,
+      "previousPixelError": 52.132002402198964,
+      "candidatePixelError": 0.27999236554751405
+    },
+    {
+      "camera": 65,
+      "markedXY": [
+        165,
+        303
+      ],
+      "role": "fit",
+      "previousProjectedX": 113.6867714146282,
+      "candidateProjectedX": 164.9062185456208,
+      "previousPixelError": 51.3132285853718,
+      "candidatePixelError": 0.09378145437921148
+    },
+    {
+      "camera": 73,
+      "markedXY": [
+        445,
+        18
+      ],
+      "role": "fit",
+      "previousProjectedX": 403.7881670928166,
+      "candidateProjectedX": 444.98528608638094,
+      "previousPixelError": 41.21183290718341,
+      "candidatePixelError": 0.014713913619061714
+    },
+    {
+      "camera": 73,
+      "markedXY": [
+        445,
+        70
+      ],
+      "role": "fit",
+      "previousProjectedX": 404.0879157103973,
+      "candidateProjectedX": 445.0148906585084,
+      "previousPixelError": 40.91208428960272,
+      "candidatePixelError": 0.014890658508420529
+    },
+    {
+      "camera": 70,
+      "markedXY": [
+        363,
+        5
+      ],
+      "role": "candidate-reserve",
+      "previousProjectedX": 320.1812047193421,
+      "candidateProjectedX": 364.6030623930633,
+      "previousPixelError": 42.81879528065792,
+      "candidatePixelError": 1.6030623930632828
+    },
+    {
+      "camera": 70,
+      "markedXY": [
+        365,
+        85
+      ],
+      "role": "candidate-reserve",
+      "previousProjectedX": 321.48366795726815,
+      "candidateProjectedX": 365.4581209327408,
+      "previousPixelError": 43.51633204273185,
+      "candidatePixelError": 0.458120932740826
+    },
+    {
+      "camera": 70,
+      "markedXY": [
+        368,
+        310
+      ],
+      "role": "candidate-reserve",
+      "previousProjectedX": 325.1468458139352,
+      "candidateProjectedX": 367.8629730755839,
+      "previousPixelError": 42.853154186064785,
+      "candidatePixelError": 0.13702692441609088
+    }
+  ],
+  "reserveMedianPixelErrorBefore": 42.853154186064785,
+  "reserveMedianPixelErrorAfter": 0.458120932740826,
+  "limits": "Horizontal edge fit source65/73 and reserve70. Source62 is ambiguous (visible side corner), excluded. Top height estimated from visible upper edge in source73 only, not separately surveyed. Existing whole mesh is translated and scaled vertically; unseen footprint stays prior.",
+  "modifiedGeometryVertices": 10821,
+  "modifiedTriangles": 5409,
+  "otherFacadeTrianglesUnchanged": 17893,
+  "verticalScale": 0.7498364785401659,
+  "projectiveDepthMapsReplaced": 3,
+  "views": [
+    {
+      "view": "source70",
+      "seconds": 46.82705521583557
+    },
+    {
+      "view": "source65",
+      "seconds": 32.72598385810852
+    },
+    {
+      "view": "source62",
+      "seconds": 28.452372550964355
+    },
+    {
+      "view": "walk",
+      "seconds": 45.440101861953735
+    }
+  ],
+  "actualRawFixedMetrics": [
+    {
+      "camera": 65,
+      "roi": "covered-facade semantic architecture",
+      "pixels": 29663,
+      "priorError": 0.08361368303066319,
+      "candidateError": 0.01293162693163883,
+      "relativeReduction": 0.8453407808038251
+    },
+    {
+      "camera": 65,
+      "roi": "whole-frame",
+      "pixels": 540000,
+      "priorError": 0.16106427499394818,
+      "candidateError": 0.15751036068748483,
+      "relativeReduction": 0.022065192958506064
+    },
+    {
+      "camera": 70,
+      "roi": "covered-facade semantic architecture",
+      "pixels": 30849,
+      "priorError": 0.1376326220678121,
+      "candidateError": 0.08456125207817036,
+      "relativeReduction": 0.385601677802035
+    },
+    {
+      "camera": 70,
+      "roi": "whole-frame",
+      "pixels": 540000,
+      "priorError": 0.2139248244977003,
+      "candidateError": 0.21267086419753087,
+      "relativeReduction": 0.005861686707532732
+    },
+    {
+      "camera": 62,
+      "roi": "covered-facade semantic architecture",
+      "pixels": 7671,
+      "priorError": 0.253399655608126,
+      "candidateError": 0.0887317739419237,
+      "relativeReduction": 0.6498346703393141
+    },
+    {
+      "camera": 62,
+      "roi": "whole-frame",
+      "pixels": 540000,
+      "priorError": 0.18449976519002664,
+      "candidateError": 0.18125970709271363,
+      "relativeReduction": 0.01756131285032203
+    }
+  ]
+}
