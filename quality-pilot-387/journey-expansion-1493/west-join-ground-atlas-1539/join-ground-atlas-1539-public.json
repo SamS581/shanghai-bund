@@ -1,0 +1,638 @@
+{
+  "originXZ": [
+    57.599998474121094,
+    252.0
+  ],
+  "pitchM": 0.04,
+  "atlasSize": [
+    1620,
+    2880
+  ],
+  "planeABC": [
+    0.008940352276810865,
+    -0.006879396324533084,
+    -2.1533038893484364
+  ],
+  "planeOriginXZ": [
+    82.1923794788844,
+    297.65694891634934
+  ],
+  "trainViews": 24,
+  "appearanceHoldoutsOpened": false,
+  "supportedPixels": 53289,
+  "supportedAreaM2": 85.2624,
+  "candidateCorridorAreaM2": 2096.0624000000003,
+  "tileRows": [
+    {
+      "tile": [
+        2,
+        0
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 177,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        1,
+        1
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 21284,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        2,
+        1
+      ],
+      "supportPixels": 745,
+      "depthAgreedPixels": 2175,
+      "regionPixels": 31540,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        3,
+        1
+      ],
+      "supportPixels": 186,
+      "depthAgreedPixels": 439,
+      "regionPixels": 12243,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        0,
+        2
+      ],
+      "supportPixels": 389,
+      "depthAgreedPixels": 395,
+      "regionPixels": 575,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        1,
+        2
+      ],
+      "supportPixels": 2773,
+      "depthAgreedPixels": 2815,
+      "regionPixels": 32086,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        2,
+        2
+      ],
+      "supportPixels": 62,
+      "depthAgreedPixels": 62,
+      "regionPixels": 32400,
+      "medianContributorCount": 4.0
+    },
+    {
+      "tile": [
+        3,
+        2
+      ],
+      "supportPixels": 2641,
+      "depthAgreedPixels": 3478,
+      "regionPixels": 26517,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        1,
+        3
+      ],
+      "supportPixels": 4229,
+      "depthAgreedPixels": 4624,
+      "regionPixels": 25584,
+      "medianContributorCount": 4.0
+    },
+    {
+      "tile": [
+        2,
+        3
+      ],
+      "supportPixels": 51,
+      "depthAgreedPixels": 51,
+      "regionPixels": 32400,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        3,
+        3
+      ],
+      "supportPixels": 829,
+      "depthAgreedPixels": 1250,
+      "regionPixels": 32310,
+      "medianContributorCount": 4.0
+    },
+    {
+      "tile": [
+        4,
+        3
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 3230,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        1,
+        4
+      ],
+      "supportPixels": 1530,
+      "depthAgreedPixels": 2041,
+      "regionPixels": 16457,
+      "medianContributorCount": 4.0
+    },
+    {
+      "tile": [
+        2,
+        4
+      ],
+      "supportPixels": 37,
+      "depthAgreedPixels": 61,
+      "regionPixels": 32400,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        3,
+        4
+      ],
+      "supportPixels": 218,
+      "depthAgreedPixels": 822,
+      "regionPixels": 32400,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        4,
+        4
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 19,
+      "regionPixels": 12584,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        1,
+        5
+      ],
+      "supportPixels": 162,
+      "depthAgreedPixels": 527,
+      "regionPixels": 6817,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        2,
+        5
+      ],
+      "supportPixels": 2890,
+      "depthAgreedPixels": 3172,
+      "regionPixels": 32400,
+      "medianContributorCount": 4.0
+    },
+    {
+      "tile": [
+        3,
+        5
+      ],
+      "supportPixels": 45,
+      "depthAgreedPixels": 45,
+      "regionPixels": 32400,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        4,
+        5
+      ],
+      "supportPixels": 262,
+      "depthAgreedPixels": 268,
+      "regionPixels": 27249,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        5,
+        5
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 1522,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        2,
+        6
+      ],
+      "supportPixels": 1274,
+      "depthAgreedPixels": 1472,
+      "regionPixels": 25413,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        3,
+        6
+      ],
+      "supportPixels": 158,
+      "depthAgreedPixels": 158,
+      "regionPixels": 32400,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        4,
+        6
+      ],
+      "supportPixels": 79,
+      "depthAgreedPixels": 79,
+      "regionPixels": 32400,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        5,
+        6
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 11381,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        2,
+        7
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 12820,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        3,
+        7
+      ],
+      "supportPixels": 469,
+      "depthAgreedPixels": 469,
+      "regionPixels": 32400,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        4,
+        7
+      ],
+      "supportPixels": 684,
+      "depthAgreedPixels": 685,
+      "regionPixels": 32400,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        5,
+        7
+      ],
+      "supportPixels": 34,
+      "depthAgreedPixels": 58,
+      "regionPixels": 18129,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        2,
+        8
+      ],
+      "supportPixels": 74,
+      "depthAgreedPixels": 74,
+      "regionPixels": 3216,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        3,
+        8
+      ],
+      "supportPixels": 898,
+      "depthAgreedPixels": 1018,
+      "regionPixels": 31084,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        4,
+        8
+      ],
+      "supportPixels": 53,
+      "depthAgreedPixels": 53,
+      "regionPixels": 32400,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        5,
+        8
+      ],
+      "supportPixels": 79,
+      "depthAgreedPixels": 108,
+      "regionPixels": 31057,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        6,
+        8
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 3054,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        3,
+        9
+      ],
+      "supportPixels": 6332,
+      "depthAgreedPixels": 6338,
+      "regionPixels": 18009,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        4,
+        9
+      ],
+      "supportPixels": 2762,
+      "depthAgreedPixels": 2767,
+      "regionPixels": 32400,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        5,
+        9
+      ],
+      "supportPixels": 21,
+      "depthAgreedPixels": 21,
+      "regionPixels": 32400,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        6,
+        9
+      ],
+      "supportPixels": 102,
+      "depthAgreedPixels": 129,
+      "regionPixels": 19538,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        3,
+        10
+      ],
+      "supportPixels": 820,
+      "depthAgreedPixels": 820,
+      "regionPixels": 2654,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        4,
+        10
+      ],
+      "supportPixels": 2808,
+      "depthAgreedPixels": 2808,
+      "regionPixels": 30580,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        5,
+        10
+      ],
+      "supportPixels": 262,
+      "depthAgreedPixels": 262,
+      "regionPixels": 32400,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        6,
+        10
+      ],
+      "supportPixels": 115,
+      "depthAgreedPixels": 134,
+      "regionPixels": 30571,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        7,
+        10
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 1156,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        4,
+        11
+      ],
+      "supportPixels": 5877,
+      "depthAgreedPixels": 5921,
+      "regionPixels": 19918,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        5,
+        11
+      ],
+      "supportPixels": 1382,
+      "depthAgreedPixels": 1382,
+      "regionPixels": 32400,
+      "medianContributorCount": 6.0
+    },
+    {
+      "tile": [
+        6,
+        11
+      ],
+      "supportPixels": 324,
+      "depthAgreedPixels": 352,
+      "regionPixels": 32400,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        7,
+        11
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 11833,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        4,
+        12
+      ],
+      "supportPixels": 1293,
+      "depthAgreedPixels": 1368,
+      "regionPixels": 7716,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        5,
+        12
+      ],
+      "supportPixels": 1659,
+      "depthAgreedPixels": 1673,
+      "regionPixels": 32400,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        6,
+        12
+      ],
+      "supportPixels": 498,
+      "depthAgreedPixels": 500,
+      "regionPixels": 32400,
+      "medianContributorCount": 4.0
+    },
+    {
+      "tile": [
+        7,
+        12
+      ],
+      "supportPixels": 114,
+      "depthAgreedPixels": 114,
+      "regionPixels": 26064,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        5,
+        13
+      ],
+      "supportPixels": 4627,
+      "depthAgreedPixels": 4645,
+      "regionPixels": 25756,
+      "medianContributorCount": 5.0
+    },
+    {
+      "tile": [
+        6,
+        13
+      ],
+      "supportPixels": 2856,
+      "depthAgreedPixels": 2868,
+      "regionPixels": 32400,
+      "medianContributorCount": 4.0
+    },
+    {
+      "tile": [
+        7,
+        13
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 32400,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        8,
+        13
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 5812,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        5,
+        14
+      ],
+      "supportPixels": 24,
+      "depthAgreedPixels": 24,
+      "regionPixels": 9386,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        6,
+        14
+      ],
+      "supportPixels": 562,
+      "depthAgreedPixels": 2053,
+      "regionPixels": 31895,
+      "medianContributorCount": 3.0
+    },
+    {
+      "tile": [
+        7,
+        14
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 28931,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        8,
+        14
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 2133,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        6,
+        15
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 73,
+      "regionPixels": 2576,
+      "medianContributorCount": 0
+    },
+    {
+      "tile": [
+        7,
+        15
+      ],
+      "supportPixels": 0,
+      "depthAgreedPixels": 0,
+      "regionPixels": 1182,
+      "medianContributorCount": 0
+    }
+  ],
+  "limits": "Observed ground appearance in capture lighting; semantic boundaries, approximate plane and camera pose, no absolute albedo. At least three color agreeing train observations and one independent reverse-depth-supported contributor; not navigability/ground truth. Holes remain transparent."
+}

@@ -1,0 +1,93 @@
+{
+  "wholePhotoHoldoutViews": 7,
+  "newReserveViews": 5,
+  "qualifiedViews": 7,
+  "eligibleStaticPixels": 1150502,
+  "atlasPixels": 691083,
+  "meanAtlasMAE": 0.043928962783351684,
+  "meanNearestMAE": 0.08206817839258086,
+  "meanFixedColorMAE": 0.05924371712948382,
+  "depthSubsetQualifyingViews": 7,
+  "depthSubsetAtlasMAE": 0.037885045578220325,
+  "depthSubsetNearestMAE": 0.05189285703560573,
+  "rows": [
+    {
+      "oldHoldout": false,
+      "eligibleGroundPixels": 143467,
+      "atlasPixels": 3904,
+      "depthCorroboratedPixels": 165,
+      "atlasMAE": 0.03096693940460682,
+      "nearestMAE": 0.036659568548202515,
+      "fixedColorMAE": 0.0504855178296566,
+      "depthSubsetAtlasMAE": 0.03595234081149101,
+      "depthSubsetNearestMAE": 0.039191924035549164
+    },
+    {
+      "oldHoldout": false,
+      "eligibleGroundPixels": 163322,
+      "atlasPixels": 134999,
+      "depthCorroboratedPixels": 3692,
+      "atlasMAE": 0.039280686527490616,
+      "nearestMAE": 0.0712704062461853,
+      "fixedColorMAE": 0.058321766555309296,
+      "depthSubsetAtlasMAE": 0.027964413166046143,
+      "depthSubsetNearestMAE": 0.05136667564511299
+    },
+    {
+      "oldHoldout": false,
+      "eligibleGroundPixels": 158520,
+      "atlasPixels": 146797,
+      "depthCorroboratedPixels": 3611,
+      "atlasMAE": 0.040562719106674194,
+      "nearestMAE": 0.08810741454362869,
+      "fixedColorMAE": 0.05372459068894386,
+      "depthSubsetAtlasMAE": 0.03733997792005539,
+      "depthSubsetNearestMAE": 0.041519470512866974
+    },
+    {
+      "oldHoldout": false,
+      "eligibleGroundPixels": 157031,
+      "atlasPixels": 118341,
+      "depthCorroboratedPixels": 2940,
+      "atlasMAE": 0.054553430527448654,
+      "nearestMAE": 0.10601624101400375,
+      "fixedColorMAE": 0.07458093762397766,
+      "depthSubsetAtlasMAE": 0.03131280839443207,
+      "depthSubsetNearestMAE": 0.04723445326089859
+    },
+    {
+      "oldHoldout": false,
+      "eligibleGroundPixels": 153872,
+      "atlasPixels": 125422,
+      "depthCorroboratedPixels": 803,
+      "atlasMAE": 0.045168209820985794,
+      "nearestMAE": 0.09355423599481583,
+      "fixedColorMAE": 0.05970228463411331,
+      "depthSubsetAtlasMAE": 0.028302600607275963,
+      "depthSubsetNearestMAE": 0.04053427651524544
+    },
+    {
+      "oldHoldout": true,
+      "eligibleGroundPixels": 175484,
+      "atlasPixels": 120776,
+      "depthCorroboratedPixels": 1230,
+      "atlasMAE": 0.037475861608982086,
+      "nearestMAE": 0.0603751465678215,
+      "fixedColorMAE": 0.04992344602942467,
+      "depthSubsetAtlasMAE": 0.05917234346270561,
+      "depthSubsetNearestMAE": 0.0886954739689827
+    },
+    {
+      "oldHoldout": true,
+      "eligibleGroundPixels": 198806,
+      "atlasPixels": 40844,
+      "depthCorroboratedPixels": 1640,
+      "atlasMAE": 0.05712335184216499,
+      "nearestMAE": 0.05988077074289322,
+      "fixedColorMAE": 0.06467840075492859,
+      "depthSubsetAtlasMAE": 0.062121517956256866,
+      "depthSubsetNearestMAE": 0.06350629776716232
+    }
+  ],
+  "limits": "Whole-photo reserved test of fixed plane atlas, semantic mask imperfect, no alignment or appearance training after opening reserve. Not a normal walking-height physical render."
+}
