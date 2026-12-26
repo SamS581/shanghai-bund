@@ -1,0 +1,532 @@
+{
+  "source65CameraLocalXYZ": [
+    206.21428981567811,
+    1.0758535105904907,
+    539.7555569419028
+  ],
+  "source65LatLon": [
+    31.234851376494777,
+    121.48830118024416
+  ],
+  "nearRegisteredCountWithin170M": 87,
+  "nearRegisteredLocalHourCounts": {
+    "2026-11-20T16": 83,
+    "2026-11-20T17": 4
+  },
+  "metadataSequenceMatrix": [
+    {
+      "sequence": "IQpKGHf2E0LPNCTrkDoi48",
+      "localTime": "2026-11-20 16:59",
+      "count": 60,
+      "panoCount": 60,
+      "maxWidth": 7680,
+      "metadataLightingHeuristic": "day",
+      "bboxCenterLatLon": [
+        31.2362093182,
+        121.487488717635
+      ],
+      "bboxCenterLocalXZ": [
+        128.88149879556846,
+        388.58310399038
+      ],
+      "approxDistanceCenterToSource65M": 169.8042140182049,
+      "minimumBboxDistanceToSource65M": 84.12722618182859,
+      "registeredPoseCount": 65,
+      "sourceEvidence": "2026 survey; actual local source crops verified visually as dusk; timestamp heuristic called it day"
+    },
+    {
+      "sequence": "y8tgVQZH7P5xe9XYdcmiGR",
+      "localTime": "2026-11-20 16:55",
+      "count": 55,
+      "panoCount": 55,
+      "maxWidth": 7680,
+      "metadataLightingHeuristic": "day",
+      "bboxCenterLatLon": [
+        31.234852432179,
+        121.48840389161501
+      ],
+      "bboxCenterLocalXZ": [
+        215.99068676846832,
+        539.6380332124028
+      ],
+      "approxDistanceCenterToSource65M": 9.77710331363647,
+      "minimumBboxDistanceToSource65M": 0.0,
+      "registeredPoseCount": 56,
+      "sourceEvidence": "2026 survey; actual local source crops verified visually as dusk; timestamp heuristic called it day"
+    },
+    {
+      "sequence": "ATml5aovDLeF3Yfk9zQ6hO",
+      "localTime": "2025-11-15 21:32",
+      "count": 25,
+      "panoCount": 0,
+      "maxWidth": 4032,
+      "metadataLightingHeuristic": "night",
+      "bboxCenterLatLon": [
+        31.235210026346003,
+        121.488059792435
+      ],
+      "bboxCenterLocalXZ": [
+        183.23822569823778,
+        499.8289698492558
+      ],
+      "approxDistanceCenterToSource65M": 46.06551724658536,
+      "minimumBboxDistanceToSource65M": 44.216760281383294,
+      "registeredPoseCount": 0,
+      "sourceEvidence": "CP733 metadata only; image directions and actual lighting not verified"
+    },
+    {
+      "sequence": "lH2tZPg83o0RcSBv5kTrjf",
+      "localTime": "2025-04-24 10:26",
+      "count": 5,
+      "panoCount": 0,
+      "maxWidth": 4032,
+      "metadataLightingHeuristic": "day",
+      "bboxCenterLatLon": [
+        31.235982649847003,
+        121.48702522366
+      ],
+      "bboxCenterLocalXZ": [
+        84.76465907389344,
+        413.81689038751296
+      ],
+      "approxDistanceCenterToSource65M": 174.95873953825125,
+      "minimumBboxDistanceToSource65M": 161.24434933643056,
+      "registeredPoseCount": 0,
+      "sourceEvidence": "CP733 metadata only; image directions and actual lighting not verified"
+    },
+    {
+      "sequence": "BFekPZSqLA0GmTNhfnj782",
+      "localTime": "2026-11-20 09:03",
+      "count": 4,
+      "panoCount": 0,
+      "maxWidth": 4032,
+      "metadataLightingHeuristic": "day",
+      "bboxCenterLatLon": [
+        31.235989679888498,
+        121.48691805359499
+      ],
+      "bboxCenterLocalXZ": [
+        74.56386934297005,
+        413.0342731267307
+      ],
+      "approxDistanceCenterToSource65M": 182.7296280913586,
+      "minimumBboxDistanceToSource65M": 167.8602568034375,
+      "registeredPoseCount": 0,
+      "sourceEvidence": "CP733 metadata only; image directions and actual lighting not verified"
+    },
+    {
+      "sequence": "NBjo5qmOc3UJ1fQiMrVYPR",
+      "localTime": "2025-04-24 10:26",
+      "count": 2,
+      "panoCount": 0,
+      "maxWidth": 4032,
+      "metadataLightingHeuristic": "day",
+      "bboxCenterLatLon": [
+        31.236312685638502,
+        121.48687549710999
+      ],
+      "bboxCenterLocalXZ": [
+        70.51320692000677,
+        377.07575490957043
+      ],
+      "approxDistanceCenterToSource65M": 211.84782719758235,
+      "minimumBboxDistanceToSource65M": 210.9662808627305,
+      "registeredPoseCount": 0,
+      "sourceEvidence": "CP733 metadata only; image directions and actual lighting not verified"
+    }
+  ],
+  "verifiedLocalDuskCrops": [
+    {
+      "cameraIndex1559": 60,
+      "cameraLocalXYZ": [
+        204.44961149005218,
+        1.1185419277596038,
+        520.7536991169803
+      ],
+      "latLon": [
+        31.235022065100495,
+        121.4882826404354
+      ],
+      "distanceToSource65M": 19.08362361794796,
+      "localTime": "2026-11-20T16:57:10+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source60-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": false
+    },
+    {
+      "cameraIndex1559": 62,
+      "cameraLocalXYZ": [
+        205.17313072867114,
+        1.0779559148351465,
+        526.7780403948572
+      ],
+      "latLon": [
+        31.234967950054347,
+        121.48829024176881
+      ],
+      "distanceToSource65M": 13.019214568218029,
+      "localTime": "2026-11-20T16:57:04+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source62-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": true
+    },
+    {
+      "cameraIndex1559": 63,
+      "cameraLocalXYZ": [
+        204.3687324727529,
+        1.0657799884868895,
+        533.295382751663
+      ],
+      "latLon": [
+        31.234909406511388,
+        121.48828179071593
+      ],
+      "distanceToSource65M": 6.71862578763432,
+      "localTime": "2026-11-20T16:56:58+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source63-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": false
+    },
+    {
+      "cameraIndex1559": 64,
+      "cameraLocalXYZ": [
+        204.49781784321715,
+        1.0555569213170868,
+        537.1804761869648
+      ],
+      "latLon": [
+        31.23487450775635,
+        121.48828314689403
+      ],
+      "distanceToSource65M": 3.0947240469379413,
+      "localTime": "2026-11-20T16:56:55+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source64-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": false
+    },
+    {
+      "cameraIndex1559": 65,
+      "cameraLocalXYZ": [
+        206.21428981567811,
+        1.0758535105904907,
+        539.7555569419028
+      ],
+      "latLon": [
+        31.234851376494777,
+        121.48830118024416
+      ],
+      "distanceToSource65M": 0.0,
+      "localTime": "2026-11-20T16:56:52+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source65-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": false
+    },
+    {
+      "cameraIndex1559": 66,
+      "cameraLocalXYZ": [
+        208.0431130758253,
+        1.0875881628359254,
+        542.335959616414
+      ],
+      "latLon": [
+        31.234828197427827,
+        121.48832039396318
+      ],
+      "distanceToSource65M": 3.162763424519766,
+      "localTime": "2026-11-20T16:56:49+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source66-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": false
+    },
+    {
+      "cameraIndex1559": 67,
+      "cameraLocalXYZ": [
+        211.4134764112461,
+        1.5622615224355663,
+        548.0584357646976
+      ],
+      "latLon": [
+        31.234776793955387,
+        121.48835580318809
+      ],
+      "distanceToSource65M": 9.796394132615758,
+      "localTime": "2026-11-20T16:56:43+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source67-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": false
+    },
+    {
+      "cameraIndex1559": 68,
+      "cameraLocalXYZ": [
+        213.15370001616463,
+        1.8329745195978087,
+        550.0456147572253
+      ],
+      "latLon": [
+        31.23475894365808,
+        121.48837408607419
+      ],
+      "distanceToSource65M": 12.411313539400078,
+      "localTime": "2026-11-20T16:56:40+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source68-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": false
+    },
+    {
+      "cameraIndex1559": 69,
+      "cameraLocalXYZ": [
+        215.80855246523117,
+        2.1701524419647713,
+        552.3619567765255
+      ],
+      "latLon": [
+        31.23473813657736,
+        121.48840197810186
+      ],
+      "distanceToSource65M": 15.842070337521692,
+      "localTime": "2026-11-20T16:56:37+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source69-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": false
+    },
+    {
+      "cameraIndex1559": 70,
+      "cameraLocalXYZ": [
+        219.4427569796374,
+        2.349270430208937,
+        554.0221107124283
+      ],
+      "latLon": [
+        31.234723223858655,
+        121.48844015925688
+      ],
+      "distanceToSource65M": 19.455767782209108,
+      "localTime": "2026-11-20T16:56:34+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source70-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": true
+    },
+    {
+      "cameraIndex1559": 73,
+      "cameraLocalXYZ": [
+        225.65011656174482,
+        2.279731574431981,
+        561.0774878949637
+      ],
+      "latLon": [
+        31.234659847292782,
+        121.48850537412234
+      ],
+      "distanceToSource65M": 28.850928942933876,
+      "localTime": "2026-11-20T16:56:18+08:00",
+      "correctedPoseNPZ": "west-full-feature-refine-1559/west-full-corrected-1559-private.npz",
+      "actualCrop": "signal-west-native-facade-1674/source73-west-photo-private.jpg",
+      "holdoutOfLatestLandmarkAudit": false
+    }
+  ],
+  "sampledDuskEncodedColors": [
+    {
+      "region": "west_high_sky_left",
+      "rawCropXYXY": [
+        174,
+        7,
+        190,
+        33
+      ],
+      "medianEncodedSRGB8bit": [
+        254.0,
+        246.0,
+        223.0
+      ],
+      "p95EncodedSRGB8bit": [
+        255.0,
+        248.0,
+        224.0
+      ],
+      "pixelCount": 416
+    },
+    {
+      "region": "west_high_sky_right",
+      "rawCropXYXY": [
+        780,
+        5,
+        849,
+        28
+      ],
+      "medianEncodedSRGB8bit": [
+        244.0,
+        234.0,
+        228.0
+      ],
+      "p95EncodedSRGB8bit": [
+        248.0,
+        235.0,
+        231.0
+      ],
+      "pixelCount": 1587
+    },
+    {
+      "region": "west_horizon_gap",
+      "rawCropXYXY": [
+        171,
+        110,
+        186,
+        148
+      ],
+      "medianEncodedSRGB8bit": [
+        254.0,
+        254.0,
+        184.0
+      ],
+      "p95EncodedSRGB8bit": [
+        255.0,
+        255.0,
+        192.0
+      ],
+      "pixelCount": 570
+    },
+    {
+      "region": "historic_unlit_stone_facing",
+      "rawCropXYXY": [
+        253,
+        119,
+        264,
+        137
+      ],
+      "medianEncodedSRGB8bit": [
+        149.5,
+        117.0,
+        104.0
+      ],
+      "p95EncodedSRGB8bit": [
+        177.0,
+        144.0,
+        130.7499999999999
+      ],
+      "pixelCount": 198
+    },
+    {
+      "region": "asphalt_unoccluded",
+      "rawCropXYXY": [
+        355,
+        345,
+        387,
+        351
+      ],
+      "medianEncodedSRGB8bit": [
+        96.0,
+        85.0,
+        81.0
+      ],
+      "p95EncodedSRGB8bit": [
+        156.45,
+        142.0,
+        132.45
+      ],
+      "pixelCount": 192
+    },
+    {
+      "region": "foreground_dark_granite",
+      "rawCropXYXY": [
+        660,
+        539,
+        715,
+        565
+      ],
+      "medianEncodedSRGB8bit": [
+        94.0,
+        101.0,
+        107.0
+      ],
+      "p95EncodedSRGB8bit": [
+        107.0,
+        115.0,
+        120.0
+      ],
+      "pixelCount": 1430
+    },
+    {
+      "region": "foreground_light_gray_slab",
+      "rawCropXYXY": [
+        431,
+        531,
+        457,
+        548
+      ],
+      "medianEncodedSRGB8bit": [
+        148.0,
+        151.0,
+        160.0
+      ],
+      "p95EncodedSRGB8bit": [
+        164.95,
+        168.95,
+        177.95
+      ],
+      "pixelCount": 442
+    },
+    {
+      "region": "warm_facade_entry_core",
+      "rawCropXYXY": [
+        404,
+        274,
+        411,
+        281
+      ],
+      "medianEncodedSRGB8bit": [
+        38.0,
+        15.0,
+        8.0
+      ],
+      "p95EncodedSRGB8bit": [
+        127.59999999999997,
+        102.79999999999998,
+        88.79999999999998
+      ],
+      "pixelCount": 49
+    },
+    {
+      "region": "visible_road_lamp_core",
+      "rawCropXYXY": [
+        632,
+        212,
+        639,
+        218
+      ],
+      "medianEncodedSRGB8bit": [
+        229.5,
+        206.5,
+        195.0
+      ],
+      "p95EncodedSRGB8bit": [
+        255.0,
+        251.95,
+        240.95
+      ],
+      "pixelCount": 42
+    }
+  ],
+  "genericOvercastEvidence": {
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai,_30_June_2024_(170).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "sourceRectNormalized": [
+      0.15,
+      0.03,
+      0.85,
+      0.2
+    ],
+    "sourceMedianSkySRGB": [
+      0.8352941176470589,
+      0.8431372549019608,
+      0.8431372549019608
+    ],
+    "sourceMedianSkyLinear": [
+      0.665387298282272,
+      0.6795424696330938,
+      0.6795424696330938
+    ],
+    "targetSkyLuminanceLinear": 0.6765330802039091,
+    "limits": "Representative nearby 2024 overcast source sky exposure, not verified same weather or calibrated radiance. Generic pure sky HDRI test only."
+  },
+  "localSourceLimits": "No distinct day/night source photographs or registered poses for this compact Signal scene found in restored workspace. Nonpanoramic Mapillary sequence inventory metadata only, no image download/calibration or direction check. Day/night material and lighting must remain inferred until actual relevant independent photos acquired. Do not use synthetic renders as measured references."
+}
