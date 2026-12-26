@@ -1,0 +1,83 @@
+{
+  "rows": [
+    {
+      "source": 1,
+      "samplePixels": 5278,
+      "brightGridMedianRGB": [
+        0.9921568632125854,
+        0.9960784316062927,
+        1.0
+      ],
+      "darkGlassMedianRGB": [
+        0.24705882370471954,
+        0.2549019753932953,
+        0.32156863808631897
+      ],
+      "brightFractionAbovePoint65": 0.5702917771883289
+    },
+    {
+      "source": 2,
+      "samplePixels": 8682,
+      "brightGridMedianRGB": [
+        0.9686274528503418,
+        0.9843137264251709,
+        0.9921568632125854
+      ],
+      "darkGlassMedianRGB": [
+        0.37254902720451355,
+        0.3686274588108063,
+        0.43529412150382996
+      ],
+      "brightFractionAbovePoint65": 0.55137065192352
+    },
+    {
+      "source": 4,
+      "samplePixels": 20240,
+      "brightGridMedianRGB": [
+        0.9725490212440491,
+        0.9960784316062927,
+        1.0
+      ],
+      "darkGlassMedianRGB": [
+        0.2235294133424759,
+        0.2549019753932953,
+        0.3019607961177826
+      ],
+      "brightFractionAbovePoint65": 0.4800395256916996
+    },
+    {
+      "source": 5,
+      "samplePixels": 14008,
+      "brightGridMedianRGB": [
+        0.9529411792755127,
+        0.9921568632125854,
+        0.9921568632125854
+      ],
+      "darkGlassMedianRGB": [
+        0.13725490868091583,
+        0.16470588743686676,
+        0.1882352977991104
+      ],
+      "brightFractionAbovePoint65": 0.2523557966876071
+    }
+  ],
+  "approxFloorRowsVisible": [
+    8,
+    12
+  ],
+  "nominalGridVerticalPitchM": 2.8,
+  "nominalHorizontalPitchM": 2.45,
+  "estimatedBowDepthM": 1.6,
+  "gridMedianRGB": [
+    0.9705882370471954,
+    0.9941176474094391,
+    0.9960784316062927
+  ],
+  "darkGlassMedianRGB": [
+    0.23529411852359772,
+    0.2549019753932953,
+    0.3117647171020508
+  ],
+  "architectReference": "https://www.sparkarchitects.com/work/shanghai-international-cruise-terminal",
+  "limits": "Photographic color, approximate manually read grid frequency and inferred bow depth, not a surveyed or exact animated illumination state."
+}

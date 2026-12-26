@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "variant": "base",
+      "regions": {
+        "clockFaces": {
+          "pixels": 1932,
+          "rgbError": 0.3337034285068512,
+          "perChannelMedianGainToPhoto": [
+            1.6363636255264282,
+            2.5193369388580322,
+            4.0
+          ],
+          "exposureNormalizedError": 0.1541941910982132
+        },
+        "eastBody": {
+          "pixels": 8497,
+          "rgbError": 0.3020675480365753,
+          "perChannelMedianGainToPhoto": [
+            1.4736841917037964,
+            2.0352940559387207,
+            3.5
+          ],
+          "exposureNormalizedError": 0.1847269982099533
+        },
+        "northUpperBody": {
+          "pixels": 3840,
+          "rgbError": 0.10891035199165344,
+          "perChannelMedianGainToPhoto": [
+            1.5636364221572876,
+            1.4473683834075928,
+            1.0
+          ],
+          "exposureNormalizedError": 0.08936664462089539
+        },
+        "upperStone": {
+          "pixels": 5034,
+          "rgbError": 0.36295074224472046,
+          "perChannelMedianGainToPhoto": [
+            2.610389471054077,
+            2.7192983627319336,
+            2.1621620655059814
+          ],
+          "exposureNormalizedError": 0.23169845342636108
+        },
+        "HSBCdome": {
+          "pixels": 2257,
+          "rgbError": 0.502179741859436,
+          "perChannelMedianGainToPhoto": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "exposureNormalizedError": 0.3181827962398529
+        }
+      }
+    }
+  ],
+  "limits": "Manual region masks in public reference, mapped with calibrated radial lens correction. Source exposure/lighting and foliage can differ; no exact photometric accuracy claim. This photo is a whole-photo appearance reserve only while not used for material training."
+}

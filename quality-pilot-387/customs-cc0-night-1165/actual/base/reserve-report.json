@@ -1,0 +1,64 @@
+{
+  "case": "reserve",
+  "variant": "base",
+  "actual": true,
+  "cameraWorldM": [
+    1.5849682422786728,
+    3.56724868214104,
+    1.0527815916981065
+  ],
+  "resolution": [
+    768,
+    512
+  ],
+  "matchedPhoto": true,
+  "cameraCalibrationErrorPx": 0.00010718679115814598,
+  "diagnosticRays": [
+    {
+      "pixel": [
+        266,
+        170
+      ],
+      "hit": true,
+      "object": "landmark 178407318 part 617 luminous dial east",
+      "distanceM": 136.41586807442894
+    },
+    {
+      "pixel": [
+        290,
+        170
+      ],
+      "hit": true,
+      "object": "landmark 178407318 part 617 luminous dial north",
+      "distanceM": 135.03285009755496
+    },
+    {
+      "pixel": [
+        235,
+        320
+      ],
+      "hit": true,
+      "object": "landmark 178407318 part 679 east opening 4 jamb",
+      "distanceM": 121.86519041050673
+    },
+    {
+      "pixel": [
+        320,
+        330
+      ],
+      "hit": true,
+      "object": "landmark 178407318 part 679 north measured body masonry",
+      "distanceM": 112.01879970262316
+    },
+    {
+      "pixel": [
+        384,
+        440
+      ],
+      "hit": true,
+      "object": "landmark 178405872 part 700 solid front masonry",
+      "distanceM": 86.41979885693902
+    }
+  ],
+  "seconds": 72.77518486976624
+}

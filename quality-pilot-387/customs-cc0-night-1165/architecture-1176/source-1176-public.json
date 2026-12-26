@@ -1,0 +1,17 @@
+{
+  "groups": [
+    {
+      "key": "HSBC",
+      "sourceNativeMaskedPixels": 57437
+    },
+    {
+      "key": "Customs",
+      "sourceNativeMaskedPixels": 285034
+    },
+    {
+      "key": "nearNorth",
+      "sourceNativeMaskedPixels": 210717
+    }
+  ],
+  "limits": "Actual CC0 source, conservative per-architecture masks; camera calibrated from Customs landmarks, other geometry must pass actual visibility and independent rendered validation."
+}
