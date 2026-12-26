@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "key": "HSBC",
+      "sourceMaskPixels": 9954,
+      "supportedPixels": 9741,
+      "coverage": 0.9786015672091621
+    },
+    {
+      "key": "Customs",
+      "sourceMaskPixels": 50666,
+      "supportedPixels": 48138,
+      "coverage": 0.9501046066395611
+    },
+    {
+      "key": "nearNorth",
+      "sourceMaskPixels": 37038,
+      "supportedPixels": 12772,
+      "coverage": 0.3448350342891085
+    }
+  ],
+  "limits": "Actual source mask intersected with authored physical depth and object identity, not measured real-world surface support. Test all source regions and translated views."
+}

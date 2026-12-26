@@ -1,0 +1,31 @@
+{
+  "trainingCameras": 144,
+  "longitudinalSamples": 704,
+  "lateralSpacingM": 0.6,
+  "longitudinalSpacingM": 0.7,
+  "medianMappedPhysicalWidthM": 16.121732980257697,
+  "medianConservativeWidthM": 6.4,
+  "supportedOutsideNavigationCells": 4828,
+  "supportedOutsideNavigationAreaApproxM2": 2027.7599999999998,
+  "regions": [
+    {
+      "region": "westEdge",
+      "groundQualifiedCells": 970,
+      "meanSourcePersonClassCoverage": 0.11571677545813179,
+      "medianIndependentGroundViews": 5.0
+    },
+    {
+      "region": "eastEdge",
+      "groundQualifiedCells": 573,
+      "meanSourcePersonClassCoverage": 0.3020239551749034,
+      "medianIndependentGroundViews": 5.0
+    },
+    {
+      "region": "outsideCenter",
+      "groundQualifiedCells": 4828,
+      "meanSourcePersonClassCoverage": 0.2237578175411534,
+      "medianIndependentGroundViews": 5.0
+    }
+  ],
+  "limits": "Mapped west border and rail, stereo ground points from 3+ distinct training cameras within .58 m, anonymous person-class torso occupancy, not real individuals, exact tracked positions or counts. Static semantic ground support outside the current navigation envelope does not certify walkability."
+}

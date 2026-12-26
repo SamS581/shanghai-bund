@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "case": "central-north-night",
+      "matchedReference": false,
+      "wholeFrameMeanRGBChange": 0.0011241439497098327
+    },
+    {
+      "case": "held-0",
+      "matchedRegisteredPublicAppearanceReserve": true,
+      "fixedNorthSkylineMaskPixels": 8462,
+      "baseMaskedMAE": 0.17525531351566315,
+      "candidateMaskedMAE": 0.18610705435276031,
+      "wholeFrameChange": 0.0003204618988092989
+    }
+  ],
+  "limits": "Night is source-independent virtual walking position with no matched night photograph. Day public source colors excluded from training; registered camera and broader fixed north skyline mask; no claim of exact Hyatt photometry."
+}

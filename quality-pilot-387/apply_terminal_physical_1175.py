@@ -3,6 +3,7 @@ mullion illumination, fixed on multi-photo-supported mapped face candidates.
 Physical curved surfaces, no source billboard. Dimensions, exact cladding
 and light state inferred; no claim of precise architectural reconstruction."""
 import bpy,numpy as np,math,json,os
+from mathutils import Vector
 from pathlib import Path
 p=Path.cwd()/'quality-pilot-387';d=p/'north-night-context-1158';S=json.load(open(d/'terminal-1173-surface-private.json'));G=json.load(open(p/'north-context-1016/actual-north-context-1029-private.json'));R=json.load(open(d/'terminal-1174-grid-public.json'));created=[];power=[];rows=[];modes=set(os.getenv('BUND_TERMINAL_MODES','night,day,dusk').split(','))
 def B(x):return (float(x[0]),float(-x[2]),float(x[1]))
