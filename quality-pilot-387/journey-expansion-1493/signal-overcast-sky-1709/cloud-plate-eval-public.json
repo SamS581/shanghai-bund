@@ -1,0 +1,27 @@
+{
+  "source165SkyTraining": {
+    "pixels": 102436,
+    "MAE": {
+      "flat": 0.039995028300150816,
+      "partial": 0.003373112036541483,
+      "completed": 0.012070090248602857
+    }
+  },
+  "independentDayNorthStaticSkylineOriginalAlpha": {
+    "pixels": 75972,
+    "MAE": {
+      "flat": 0.14840312684859128,
+      "partial": 0.1441548984851316,
+      "completed": 0.14392684749007975
+    }
+  },
+  "independentDayNorthDepthGatedOverlap": {
+    "pixels": 55768,
+    "MAE": {
+      "flat": 0.10747058542252073,
+      "partial": 0.1054975889844294,
+      "completed": 0.10535605960454283
+    }
+  },
+  "limits": "Mask thresholds .95, Lanczos resizing. Sky training not independent; skyline reserves do not validate unseen clouds. Full west and north visual diagnostics."
+}
