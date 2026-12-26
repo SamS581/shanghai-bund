@@ -1,0 +1,293 @@
+{
+  "materials": [
+    {
+      "id": 0,
+      "name": "marine_white",
+      "baseColor": [
+        0.78,
+        0.8,
+        0.78
+      ],
+      "roughness": 0.45,
+      "metallic": 0.02,
+      "emissionStrength": 0
+    },
+    {
+      "id": 1,
+      "name": "navy_waterline",
+      "baseColor": [
+        0.024,
+        0.055,
+        0.115
+      ],
+      "roughness": 0.52,
+      "metallic": 0.06,
+      "emissionStrength": 0
+    },
+    {
+      "id": 2,
+      "name": "marine_blue_trim",
+      "baseColor": [
+        0.058,
+        0.21,
+        0.34
+      ],
+      "roughness": 0.44,
+      "metallic": 0.08,
+      "emissionStrength": 0
+    },
+    {
+      "id": 3,
+      "name": "pale_teal_trim",
+      "baseColor": [
+        0.22,
+        0.48,
+        0.5
+      ],
+      "roughness": 0.5,
+      "metallic": 0.06,
+      "emissionStrength": 0
+    },
+    {
+      "id": 4,
+      "name": "dark_glass",
+      "baseColor": [
+        0.035,
+        0.068,
+        0.076
+      ],
+      "roughness": 0.18,
+      "metallic": 0.1,
+      "emissionStrength": 0
+    },
+    {
+      "id": 5,
+      "name": "window_frame",
+      "baseColor": [
+        0.38,
+        0.41,
+        0.41
+      ],
+      "roughness": 0.3,
+      "metallic": 0.71,
+      "emissionStrength": 0
+    },
+    {
+      "id": 6,
+      "name": "upper_deck_wood",
+      "baseColor": [
+        0.36,
+        0.245,
+        0.15
+      ],
+      "roughness": 0.76,
+      "metallic": 0,
+      "emissionStrength": 0
+    },
+    {
+      "id": 7,
+      "name": "ship_stainless",
+      "baseColor": [
+        0.58,
+        0.61,
+        0.59
+      ],
+      "roughness": 0.27,
+      "metallic": 0.8,
+      "emissionStrength": 0
+    },
+    {
+      "id": 8,
+      "name": "amber_rail_light",
+      "baseColor": [
+        1.0,
+        0.77,
+        0.3
+      ],
+      "roughness": 0.28,
+      "metallic": 0,
+      "emissionStrength": 2.2
+    },
+    {
+      "id": 9,
+      "name": "light_cabin_glass",
+      "baseColor": [
+        0.58,
+        0.64,
+        0.43
+      ],
+      "roughness": 0.23,
+      "metallic": 0.05,
+      "emissionStrength": 0
+    },
+    {
+      "id": 10,
+      "name": "roof_green",
+      "baseColor": [
+        0.38,
+        0.5,
+        0.42
+      ],
+      "roughness": 0.38,
+      "metallic": 0.08,
+      "emissionStrength": 0
+    },
+    {
+      "id": 11,
+      "name": "dark_blue_glass",
+      "baseColor": [
+        0.019,
+        0.038,
+        0.05
+      ],
+      "roughness": 0.24,
+      "metallic": 0.05,
+      "emissionStrength": 0
+    },
+    {
+      "id": 12,
+      "name": "red_ad_marker",
+      "baseColor": [
+        0.56,
+        0.025,
+        0.037
+      ],
+      "roughness": 0.62,
+      "metallic": 0.02,
+      "emissionStrength": 0
+    },
+    {
+      "id": 13,
+      "name": "red_flag",
+      "baseColor": [
+        0.55,
+        0.017,
+        0.019
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "emissionStrength": 0
+    },
+    {
+      "id": 14,
+      "name": "rubber",
+      "baseColor": [
+        0.035,
+        0.038,
+        0.04
+      ],
+      "roughness": 0.86,
+      "metallic": 0,
+      "emissionStrength": 0
+    },
+    {
+      "id": 15,
+      "name": "dock_gray",
+      "baseColor": [
+        0.34,
+        0.39,
+        0.41
+      ],
+      "roughness": 0.76,
+      "metallic": 0.12,
+      "emissionStrength": 0
+    },
+    {
+      "id": 16,
+      "name": "dock_maroon",
+      "baseColor": [
+        0.24,
+        0.065,
+        0.047
+      ],
+      "roughness": 0.63,
+      "metallic": 0.25,
+      "emissionStrength": 0
+    },
+    {
+      "id": 17,
+      "name": "dock_plank",
+      "baseColor": [
+        0.3,
+        0.17,
+        0.11
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "emissionStrength": 0
+    },
+    {
+      "id": 18,
+      "name": "dock_white",
+      "baseColor": [
+        0.76,
+        0.79,
+        0.78
+      ],
+      "roughness": 0.53,
+      "metallic": 0.08,
+      "emissionStrength": 0
+    },
+    {
+      "id": 19,
+      "name": "dock_dark_box",
+      "baseColor": [
+        0.045,
+        0.055,
+        0.056
+      ],
+      "roughness": 0.65,
+      "metallic": 0.1,
+      "emissionStrength": 0
+    },
+    {
+      "id": 20,
+      "name": "warm_interior",
+      "baseColor": [
+        0.85,
+        0.62,
+        0.34
+      ],
+      "roughness": 0.36,
+      "metallic": 0,
+      "emissionStrength": 1.2
+    },
+    {
+      "id": 21,
+      "name": "red_cylinders",
+      "baseColor": [
+        0.57,
+        0.027,
+        0.025
+      ],
+      "roughness": 0.5,
+      "metallic": 0.05,
+      "emissionStrength": 0
+    },
+    {
+      "id": 22,
+      "name": "hairline_joint",
+      "baseColor": [
+        0.15,
+        0.15,
+        0.14
+      ],
+      "roughness": 0.85,
+      "metallic": 0,
+      "emissionStrength": 0
+    },
+    {
+      "id": 23,
+      "name": "red_flota",
+      "baseColor": [
+        0.42,
+        0.075,
+        0.045
+      ],
+      "roughness": 0.67,
+      "metallic": 0.05,
+      "emissionStrength": 0
+    }
+  ],
+  "limits": "Independently authored approximation of photographed colors; no raw photo pixels, logo, OCR or texture maps."
+}

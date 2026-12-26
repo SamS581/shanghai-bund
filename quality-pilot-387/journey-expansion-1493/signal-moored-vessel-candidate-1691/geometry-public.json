@@ -1,0 +1,68 @@
+{
+  "status": "isolated measured-datum visual candidates; NOT selected in current scene, no global water correction or public route",
+  "referenceSourceCameraTrain": [
+    63,
+    65,
+    67,
+    69
+  ],
+  "reserve": [
+    62,
+    70
+  ],
+  "estimatedPhotoWaterY": -10.44,
+  "selectedSceneWaterY": -5.56,
+  "longAxisXZ": [
+    0.3658688595165828,
+    0.9306664158741492
+  ],
+  "shoreSideNormalXZ": [
+    -0.9306664158741492,
+    0.3658688595165828
+  ],
+  "centerlineReferenceXZ": [
+    259.7215203218321,
+    541.1448785709439
+  ],
+  "candidateLengthM": 25.7,
+  "candidateBeamM": 7.0,
+  "candidateBeamStatus": "inferred, not independently measured",
+  "boat": {
+    "vertices": 40842,
+    "triangles": 13614,
+    "boundsXYZ": [
+      [
+        251.8852081298828,
+        -11.119999885559082,
+        528.2860717773438
+      ],
+      [
+        267.0273132324219,
+        0.5339524745941162,
+        553.1205444335938
+      ]
+    ]
+  },
+  "dock": {
+    "vertices": 17556,
+    "triangles": 5852,
+    "boundsXYZ": [
+      [
+        247.2609405517578,
+        -10.920000076293945,
+        531.6630859375
+      ],
+      [
+        260.5523376464844,
+        -4.269999980926514,
+        559.3283081054688
+      ]
+    ]
+  },
+  "limits": [
+    "No exact named vessel identity. Red heart and approximate color-block fascia are independent physical marker approximations, not photographed advertisement copied.",
+    "Hull forms, unseen opposite surfaces, exact cabin/roof dimensions, deck heights and underwater shape remain authored estimates.",
+    "Dock visual strip and short canopy stub only; no walking routes, boarding, ticketing, boat ride, collision or user-transfer mechanics.",
+    "Dry dock geometry is independently below current modeled water elevation; true water tide datum not established. Keep candidate isolated until parent resolves."
+  ]
+}

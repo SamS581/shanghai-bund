@@ -1,0 +1,766 @@
+{
+  "status": "evidence for a persistent scene-water height discrepancy, not a surveyed tide correction",
+  "captureSpanSeconds": 30.0,
+  "captureDateUTC": "2026-11-20T08:56:34+00:00",
+  "trainIndices": [
+    63,
+    65,
+    67,
+    69
+  ],
+  "reserveIndices": [
+    62,
+    70
+  ],
+  "cameraBaselineM": 22.262600140636454,
+  "cameraSource": "corrected west 1559 pose file; y-drift near upper stair and unsupported scale/datum remain possible",
+  "projection": "1200x800 perspective, 850 px focal length, fixed east/down bearing; all feature marks approximate",
+  "vesselFeatures": {
+    "heart_center": {
+      "point": [
+        256.46418786627254,
+        -4.431262778625573,
+        542.425419579252
+      ]
+    },
+    "round_sign_center": {
+      "point": [
+        254.10589769514903,
+        -4.639778730415828,
+        536.4364037285725
+      ]
+    },
+    "black_square_bridge": {
+      "point": [
+        256.53073409693917,
+        -1.934981116614682,
+        539.4141776272263
+      ]
+    },
+    "green_roof_far_end": {
+      "point": [
+        259.52820657326635,
+        -2.305708596748263,
+        547.240517447014
+      ]
+    },
+    "bow_upper_rail_tip": {
+      "point": [
+        265.1063191195801,
+        -3.6422438073100474,
+        552.1554942397826
+      ]
+    },
+    "stern_outside_top_rail": {
+      "point": [
+        257.2977816233983,
+        -3.984307450117153,
+        528.679810696907
+      ]
+    },
+    "stern_near_upper_corner": {
+      "point": [
+        257.32607550030724,
+        -4.658666409223129,
+        534.8340783380261
+      ]
+    },
+    "stern_outside_deck_edge": {
+      "point": [
+        257.3484942074976,
+        -5.5470796200330295,
+        528.5907883637892
+      ]
+    },
+    "stern_near_deck_corner": {
+      "point": [
+        257.35966924387776,
+        -6.189765402407615,
+        534.6439175853094
+      ]
+    },
+    "stern_outside_waterline": {
+      "point": [
+        261.88152993541195,
+        -10.402775448080032,
+        527.6996623346647
+      ]
+    },
+    "stern_near_waterline": {
+      "point": [
+        257.45451238812126,
+        -10.479557609020965,
+        534.0534750446124
+      ]
+    },
+    "mast_top": {
+      "point": [
+        258.8883653390768,
+        0.5339524646505293,
+        536.9274271199828
+      ]
+    }
+  },
+  "dockFeatures": {
+    "white_canopy_outer_eave": {
+      "point": [
+        253.98588052347415,
+        -4.517569887501518,
+        554.1326825456862
+      ]
+    },
+    "white_canopy_first_truss_bottom": {
+      "point": [
+        252.8228826214277,
+        -6.246676205539085,
+        555.2647835376215
+      ]
+    },
+    "gray_beam_lower_edge_under_joint": {
+      "point": [
+        252.6381645681634,
+        -7.031721560204155,
+        555.2380182544614
+      ]
+    },
+    "white_service_box_top": {
+      "point": [
+        257.748483170832,
+        -6.666405096517739,
+        543.6528142879429
+      ]
+    },
+    "white_service_box_base": {
+      "point": [
+        255.1339712398988,
+        -8.132752496145729,
+        543.9848433728944
+      ]
+    },
+    "small_white_kiosk_canopy_near_tip": {
+      "point": [
+        260.0140630731538,
+        -5.884555429187201,
+        544.5968937218836
+      ]
+    },
+    "crossdeck_dark_railing_corner_top": {
+      "point": [
+        257.5540504920496,
+        -8.94047525457215,
+        543.5691330769241
+      ]
+    },
+    "dock_low_outer_corner_possible": {
+      "point": [
+        249.2016651748134,
+        -9.095635337604756,
+        536.9198110867939
+      ]
+    }
+  },
+  "rows": [
+    {
+      "group": "vessel",
+      "feature": "heart_center",
+      "pointXYZ": [
+        256.46418786627254,
+        -4.431262778625573,
+        542.425419579252
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 6.060158073275366,
+      "trainMaxPx": 8.725651380071938,
+      "reserveCount": 2,
+      "reserveMedianPx": 11.664144549860575,
+      "reserveMaxPx": 16.14580387149505,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -4.844480797878302,
+          -4.039184550885141
+        ],
+        "simulatedXZ95SpreadM": 2.016411157711832
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "round_sign_center",
+      "pointXYZ": [
+        254.10589769514903,
+        -4.639778730415828,
+        536.4364037285725
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 3.8136923730111,
+      "trainMaxPx": 18.35430845973745,
+      "reserveCount": 2,
+      "reserveMedianPx": 18.646039215064206,
+      "reserveMaxPx": 19.78449247573492,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -4.919127000807955,
+          -4.093786572332015
+        ],
+        "simulatedXZ95SpreadM": 1.7219779837855735
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "black_square_bridge",
+      "pointXYZ": [
+        256.53073409693917,
+        -1.934981116614682,
+        539.4141776272263
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 10.348691949034356,
+      "trainMaxPx": 14.602369195253948,
+      "reserveCount": 2,
+      "reserveMedianPx": 17.280996823906126,
+      "reserveMaxPx": 17.785591182053274,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -2.1782896637394575,
+          -1.4460489060063506
+        ],
+        "simulatedXZ95SpreadM": 1.9195368696577924
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "green_roof_far_end",
+      "pointXYZ": [
+        259.52820657326635,
+        -2.305708596748263,
+        547.240517447014
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 3.5934509655754683,
+      "trainMaxPx": 23.393462490576717,
+      "reserveCount": 2,
+      "reserveMedianPx": 18.34031683843045,
+      "reserveMaxPx": 22.760663323568135,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -2.903352242122286,
+          -2.068408944993704
+        ],
+        "simulatedXZ95SpreadM": 2.7417908544499556
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "bow_upper_rail_tip",
+      "pointXYZ": [
+        265.1063191195801,
+        -3.6422438073100474,
+        552.1554942397826
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 6.760622327828598,
+      "trainMaxPx": 14.100135369385793,
+      "reserveCount": 2,
+      "reserveMedianPx": 12.545255907585165,
+      "reserveMaxPx": 14.178027402081756,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -4.334448311489498,
+          -3.470175345469208
+        ],
+        "simulatedXZ95SpreadM": 2.9882549477329956
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "stern_outside_top_rail",
+      "pointXYZ": [
+        257.2977816233983,
+        -3.984307450117153,
+        528.679810696907
+      ],
+      "trainCount": 3,
+      "trainMedianPx": 4.16083386353482,
+      "trainMaxPx": 10.994953744043858,
+      "reserveCount": 1,
+      "reserveMedianPx": 4.789651772798847,
+      "reserveMaxPx": 4.789651772798847,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -4.369471525015836,
+          -3.448852244327999
+        ],
+        "simulatedXZ95SpreadM": 2.8302924931607385
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "stern_near_upper_corner",
+      "pointXYZ": [
+        257.32607550030724,
+        -4.658666409223129,
+        534.8340783380261
+      ],
+      "trainCount": 3,
+      "trainMedianPx": 4.507396348498446,
+      "trainMaxPx": 8.593378075887053,
+      "reserveCount": 1,
+      "reserveMedianPx": 17.506624060637527,
+      "reserveMaxPx": 17.506624060637527,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -5.127208799114624,
+          -4.056766616476795
+        ],
+        "simulatedXZ95SpreadM": 3.0873886834626987
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "stern_outside_deck_edge",
+      "pointXYZ": [
+        257.3484942074976,
+        -5.5470796200330295,
+        528.5907883637892
+      ],
+      "trainCount": 3,
+      "trainMedianPx": 2.6971081341609864,
+      "trainMaxPx": 10.828719558527496,
+      "reserveCount": 1,
+      "reserveMedianPx": 4.314063642755578,
+      "reserveMaxPx": 4.314063642755578,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -6.094682292871674,
+          -5.03757259478993
+        ],
+        "simulatedXZ95SpreadM": 2.8614308352469164
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "stern_near_deck_corner",
+      "pointXYZ": [
+        257.35966924387776,
+        -6.189765402407615,
+        534.6439175853094
+      ],
+      "trainCount": 3,
+      "trainMedianPx": 4.23214029708316,
+      "trainMaxPx": 12.458657152738496,
+      "reserveCount": 1,
+      "reserveMedianPx": 18.814787454420696,
+      "reserveMaxPx": 18.814787454420696,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -6.70091400255886,
+          -5.538941049136095
+        ],
+        "simulatedXZ95SpreadM": 2.9514884374020376
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "stern_outside_waterline",
+      "pointXYZ": [
+        261.88152993541195,
+        -10.402775448080032,
+        527.6996623346647
+      ],
+      "trainCount": 2,
+      "trainMedianPx": 3.191666881551497,
+      "trainMaxPx": 3.4584107758996274,
+      "reserveCount": 1,
+      "reserveMedianPx": 18.240050946580265,
+      "reserveMaxPx": 18.240050946580265,
+      "status": "near-vessel contact only; no independent shore datum",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -12.04892939397874,
+          -8.77815381389418
+        ],
+        "simulatedXZ95SpreadM": 7.895994422963804
+      },
+      "forcedSceneWater": {
+        "point": [
+          241.30803540028694,
+          -5.56,
+          531.0674696605666
+        ],
+        "train": {
+          "63": 34.582795352627066,
+          "65": 33.717834865185594
+        },
+        "reserve": {
+          "62": 71.86692819854945
+        }
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "stern_near_waterline",
+      "pointXYZ": [
+        257.45451238812126,
+        -10.479557609020965,
+        534.0534750446124
+      ],
+      "trainCount": 3,
+      "trainMedianPx": 4.348060657819132,
+      "trainMaxPx": 6.823543119595554,
+      "reserveCount": 1,
+      "reserveMedianPx": 33.18849337695157,
+      "reserveMaxPx": 33.18849337695157,
+      "status": "near-vessel contact only; no independent shore datum",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -11.226404824126822,
+          -9.668850902578372
+        ],
+        "simulatedXZ95SpreadM": 2.876677115332897
+      },
+      "forcedSceneWater": {
+        "point": [
+          244.28644083407977,
+          -5.56,
+          536.3214344550494
+        ],
+        "train": {
+          "63": 66.58010185556503,
+          "65": 44.52498863177692,
+          "67": 67.73417361192662
+        },
+        "reserve": {
+          "62": 68.1023504855395
+        }
+      }
+    },
+    {
+      "group": "vessel",
+      "feature": "mast_top",
+      "pointXYZ": [
+        258.8883653390768,
+        0.5339524646505293,
+        536.9274271199828
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 3.138293768038088,
+      "trainMaxPx": 3.4589755704755856,
+      "reserveCount": 2,
+      "reserveMedianPx": 11.737789609462975,
+      "reserveMaxPx": 21.047926198806696,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          0.18887983107583498,
+          0.8576665855582813
+        ],
+        "simulatedXZ95SpreadM": 2.0238534692228627
+      }
+    },
+    {
+      "group": "dock",
+      "feature": "white_canopy_outer_eave",
+      "pointXYZ": [
+        253.98588052347415,
+        -4.517569887501518,
+        554.1326825456862
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 3.8747067018858976,
+      "trainMaxPx": 5.5856286937265285,
+      "reserveCount": 2,
+      "reserveMedianPx": 9.740740531750173,
+      "reserveMaxPx": 10.867408933441117,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -4.974203594509939,
+          -3.984660292552053
+        ],
+        "simulatedXZ95SpreadM": 2.366393738030713
+      }
+    },
+    {
+      "group": "dock",
+      "feature": "white_canopy_first_truss_bottom",
+      "pointXYZ": [
+        252.8228826214277,
+        -6.246676205539085,
+        555.2647835376215
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 3.927168311926006,
+      "trainMaxPx": 6.943969238781726,
+      "reserveCount": 2,
+      "reserveMedianPx": 8.528809689939573,
+      "reserveMaxPx": 9.998784713122014,
+      "status": "strong direct dry structure below selected water plane, not water contact",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -6.794262071940307,
+          -5.731339110407813
+        ],
+        "simulatedXZ95SpreadM": 2.301936870964819
+      }
+    },
+    {
+      "group": "dock",
+      "feature": "gray_beam_lower_edge_under_joint",
+      "pointXYZ": [
+        252.6381645681634,
+        -7.031721560204155,
+        555.2380182544614
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 3.6532200564717656,
+      "trainMaxPx": 24.817986369950944,
+      "reserveCount": 1,
+      "reserveMedianPx": 26.70976753820247,
+      "reserveMaxPx": 26.70976753820247,
+      "status": "not used for direct level; residual outlier and rim match ambiguity",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -7.5336129388263835,
+          -6.46772221391725
+        ],
+        "simulatedXZ95SpreadM": 2.2091702059278666
+      }
+    },
+    {
+      "group": "dock",
+      "feature": "white_service_box_top",
+      "pointXYZ": [
+        257.748483170832,
+        -6.666405096517739,
+        543.6528142879429
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 9.432221742703438,
+      "trainMaxPx": 12.104173165865987,
+      "reserveCount": 1,
+      "reserveMedianPx": 18.38982348062661,
+      "reserveMaxPx": 18.38982348062661,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -7.262833580271473,
+          -6.259168623494532
+        ],
+        "simulatedXZ95SpreadM": 2.105584913389206
+      }
+    },
+    {
+      "group": "dock",
+      "feature": "white_service_box_base",
+      "pointXYZ": [
+        255.1339712398988,
+        -8.132752496145729,
+        543.9848433728944
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 6.511193893299354,
+      "trainMaxPx": 19.146033668610652,
+      "reserveCount": 1,
+      "reserveMedianPx": 6.534234386987114,
+      "reserveMaxPx": 6.534234386987114,
+      "status": "dry platform feature; mixed training residual but credible held-out location",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -9.170126857409674,
+          -8.102731416102502
+        ],
+        "simulatedXZ95SpreadM": 2.050200138726005
+      }
+    },
+    {
+      "group": "dock",
+      "feature": "small_white_kiosk_canopy_near_tip",
+      "pointXYZ": [
+        260.0140630731538,
+        -5.884555429187201,
+        544.5968937218836
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 2.28049219403079,
+      "trainMaxPx": 7.559676562167803,
+      "reserveCount": 1,
+      "reserveMedianPx": 15.674032709691017,
+      "reserveMaxPx": 15.674032709691017,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -6.262564035296915,
+          -5.328033857384458
+        ],
+        "simulatedXZ95SpreadM": 2.365662081627718
+      }
+    },
+    {
+      "group": "dock",
+      "feature": "crossdeck_dark_railing_corner_top",
+      "pointXYZ": [
+        257.5540504920496,
+        -8.94047525457215,
+        543.5691330769241
+      ],
+      "trainCount": 4,
+      "trainMedianPx": 7.714104322495032,
+      "trainMaxPx": 12.708752237879926,
+      "reserveCount": 1,
+      "reserveMedianPx": 21.028068858422177,
+      "reserveMaxPx": 21.028068858422177,
+      "status": "approximate landmark",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -9.415550448035106,
+          -8.304813639104621
+        ],
+        "simulatedXZ95SpreadM": 1.9935526525200404
+      }
+    },
+    {
+      "group": "dock",
+      "feature": "dock_low_outer_corner_possible",
+      "pointXYZ": [
+        249.2016651748134,
+        -9.095635337604756,
+        536.9198110867939
+      ],
+      "trainCount": 3,
+      "trainMedianPx": 11.261426037321712,
+      "trainMaxPx": 13.758838166680853,
+      "reserveCount": 1,
+      "reserveMedianPx": 22.957305533849308,
+      "reserveMaxPx": 22.957305533849308,
+      "status": "rejected; ambiguous corner, occlusion and LOO up to 66px",
+      "sensitivity": {
+        "simulatedY95IntervalM": [
+          -9.891801438998622,
+          -8.807929219385027
+        ],
+        "simulatedXZ95SpreadM": 1.5248613082824956
+      }
+    }
+  ],
+  "vesselFitAggregate": {
+    "measuredGeometry": {
+      "train": {
+        "count": 41,
+        "medianPixel": 4.038707868765633,
+        "meanPixel": 6.128253214017126,
+        "p90Pixel": 12.458657152738496
+      },
+      "reserve": {
+        "count": 18,
+        "medianPixel": 17.141513263198252,
+        "meanPixel": 15.404597619042416,
+        "p90Pixel": 21.56174733623513
+      }
+    },
+    "sceneWaterConstrained": {
+      "parameters": [
+        -1.0403643941669554,
+        0.15257783626725385,
+        0.9747134812345811,
+        0.3084276754095001
+      ],
+      "train": {
+        "count": 41,
+        "medianPixel": 20.82156371266908,
+        "meanPixel": 28.03504228227596,
+        "p90Pixel": 66.42970917407828
+      },
+      "reserve": {
+        "count": 18,
+        "medianPixel": 25.327724838833838,
+        "meanPixel": 31.42103722438579,
+        "p90Pixel": 66.82813088595967
+      }
+    },
+    "measuredWaterY": -10.44,
+    "sceneWaterY": -5.56,
+    "originXYZ": [
+      259.0,
+      -10.44,
+      541.0
+    ],
+    "transformedMarkers": {
+      "heart_center": [
+        255.48794533321066,
+        -3.7067391466649466,
+        542.5419535165798
+      ],
+      "round_sign_center": [
+        253.18928811075358,
+        -3.771051236961414,
+        536.704379027595
+      ],
+      "black_square_bridge": [
+        255.55280884136678,
+        -2.9368167964835634,
+        539.6068553906813
+      ],
+      "green_roof_far_end": [
+        258.47448567367246,
+        -3.051159411391586,
+        547.2352943217514
+      ],
+      "bow_upper_rail_tip": [
+        263.9115471724083,
+        -3.4633838594881037,
+        552.025988461618
+      ],
+      "stern_outside_top_rail": [
+        256.3004604061541,
+        -3.5688857536812053,
+        529.1439232311805
+      ],
+      "stern_near_upper_corner": [
+        256.3280388294137,
+        -3.7768767198298314,
+        535.1425708681049
+      ],
+      "stern_outside_deck_edge": [
+        256.34989064554395,
+        -4.050887941243019,
+        529.0571519629596
+      ],
+      "stern_near_deck_corner": [
+        256.360783104157,
+        -4.249110023119549,
+        534.9572186188303
+      ],
+      "stern_outside_waterline": [
+        260.76830168046007,
+        -5.548518917983164,
+        528.1885594088928
+      ],
+      "stern_near_waterline": [
+        256.4532279954538,
+        -5.572200661395094,
+        534.3817063145185
+      ],
+      "mast_top": [
+        257.85082379685815,
+        -2.175329351273483,
+        537.1829861468042
+      ]
+    }
+  },
+  "waterAssessment": [
+    "Observed same attached vessel and adjacent pontoon structures across 30s capture; coherent tracked masts, fascia, roof and rail features support approximate stationary local geometry. Does not prove no sub-metre movement.",
+    "Two approximate vessel water-contact triangulations give Y=-10.40/-10.48. Other dock contact/waterline features occluded or ambiguous; attempted low corner rejected. No independently precise shore water datum.",
+    "Dry bottom of white dock truss Y=-6.25 (4 train, 2 reserve; controlled matching) and service-box base Y=-8.13 support water below nominal -5.56. Actual water below these by visible image geometry, but exact waterline not resolved.",
+    "Existing physical water nominal -5.56 conflicts with source camera calibration near the ferry/dock. Forcing selected water plane increases held-out errors and compresses vessel height. Do not select or change global river datum solely from this evidence."
+  ],
+  "sensitivityMethod": "500 independent synthetic perturbations per feature, 4px mark sigma and 0.25m independent per-camera XYZ noise, linear ray fit. Illustrative precision test only; does not model systematic registration/scale error or vessel movement.",
+  "rawSourcePolicy": "Private reference-only original panoramas and derived perspective crops/overlays; no raster embedded in generated visual meshes."
+}

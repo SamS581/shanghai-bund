@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "camera": 65,
+      "reserve": false,
+      "boatDock": {
+        "box900": [
+          595,
+          360,
+          900,
+          535
+        ],
+        "priorMAE": 0.20035196840763092,
+        "candidateMAE": 0.15651117265224457,
+        "improvementPct": 21.881889209188603
+      },
+      "nearDeck": {
+        "box900": [
+          0,
+          465,
+          595,
+          600
+        ],
+        "priorMAE": 0.19225220382213593,
+        "candidateMAE": 0.16914638876914978,
+        "improvementPct": 12.018491644632965
+      },
+      "wholeFrame": {
+        "box900": [
+          0,
+          0,
+          900,
+          600
+        ],
+        "priorMAE": 0.08281960338354111,
+        "candidateMAE": 0.07451803237199783,
+        "improvementPct": 10.02367878181974
+      }
+    },
+    {
+      "camera": 70,
+      "reserve": true,
+      "boatDock": {
+        "box900": [
+          345,
+          360,
+          900,
+          600
+        ],
+        "priorMAE": 0.17885752022266388,
+        "candidateMAE": 0.16340099275112152,
+        "improvementPct": 8.64181022542422
+      },
+      "nearDeck": {
+        "box900": [
+          0,
+          465,
+          345,
+          600
+        ],
+        "priorMAE": 0.035911187529563904,
+        "candidateMAE": 0.03852182999253273,
+        "improvementPct": -7.26971911140397
+      },
+      "wholeFrame": {
+        "box900": [
+          0,
+          0,
+          900,
+          600
+        ],
+        "priorMAE": 0.08021380752325058,
+        "candidateMAE": 0.07632702589035034,
+        "improvementPct": 4.845526914769162
+      }
+    },
+    {
+      "camera": 62,
+      "reserve": true,
+      "boatDock": {
+        "box900": [
+          770,
+          380,
+          900,
+          575
+        ],
+        "priorMAE": 0.18898576498031616,
+        "candidateMAE": 0.16237609088420868,
+        "improvementPct": 14.080253133816198
+      },
+      "nearDeck": {
+        "box900": [
+          0,
+          480,
+          760,
+          600
+        ],
+        "priorMAE": 0.09633904695510864,
+        "candidateMAE": 0.09519712626934052,
+        "improvementPct": 1.185314492783213
+      },
+      "wholeFrame": {
+        "box900": [
+          0,
+          0,
+          900,
+          600
+        ],
+        "priorMAE": 0.05976654961705208,
+        "candidateMAE": 0.057089053094387054,
+        "improvementPct": 4.479924874065515
+      }
+    }
+  ],
+  "limits": "Actual preview (504x336) compared to downsampled full-quality prior, different sample count. Combined candidate includes provisional 4.88m water lowering, moored scenery and incomplete local 7.77m rail extension. No precise tide, hull identity, dock integrity, ferry travel or navigation claim. Inspect floating/occluded geometry and validate full views before selection."
+}
