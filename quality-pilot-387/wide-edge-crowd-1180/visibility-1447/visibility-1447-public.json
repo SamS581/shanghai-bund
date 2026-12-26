@@ -1,0 +1,22 @@
+{
+  "fitCameraCount": 91,
+  "cameraReserveCount": 30,
+  "comparedGroundSupportedCells": 4828,
+  "eligibleAggregateRays": 639622,
+  "stereoConstrainedAggregateRays": 52474,
+  "inferredOcclusionAggregateRays": 299,
+  "occlusionFraction": 0.0004674635956862022,
+  "scores": {
+    "raw": {
+      "meanAbsoluteGatedReserveCoverageError": 0.08416390419006348,
+      "meanAbsoluteRawReserveCoverageError": 0.08416228741407394,
+      "meanCoverage": 0.22853638231754303
+    },
+    "depthGated": {
+      "meanAbsoluteGatedReserveCoverageError": 0.0841727927327156,
+      "meanAbsoluteRawReserveCoverageError": 0.08417179435491562,
+      "meanCoverage": 0.22858090698719025
+    }
+  },
+  "limits": "Anonymous aggregate ground-supported lattice occupancy; approximate static sparse stereo occlusion, no exact people positions/counts, identification, real movement, or actual authored crowd render. Requires separate actual scene placement and novel views."
+}

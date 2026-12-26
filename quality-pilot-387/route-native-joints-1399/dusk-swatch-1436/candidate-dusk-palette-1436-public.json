@@ -1,0 +1,447 @@
+{
+  "allThreeIndependentSwatchFitsQualified": true,
+  "qualifiedSourceLocalPalettes": 8,
+  "stations": [
+    {
+      "stationM": -170,
+      "independentColoredSwatchMAE": 0.002355663933687737,
+      "maxColorError": 0.00784313678741455,
+      "qualified": true,
+      "neutralResponseMinimumRGB": [
+        0.2549019753932953,
+        0.2666666805744171,
+        0.3019607961177826
+      ],
+      "neutralResponseMaximumRGB": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "stationM": 52,
+      "independentColoredSwatchMAE": 0.0017647053632471321,
+      "maxColorError": 0.003921568393707275,
+      "qualified": true,
+      "neutralResponseMinimumRGB": [
+        0.26274511218070984,
+        0.27450981736183167,
+        0.30588236451148987
+      ],
+      "neutralResponseMaximumRGB": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "stationM": 240,
+      "independentColoredSwatchMAE": 0.002145969371000922,
+      "maxColorError": 0.006535927454630497,
+      "qualified": true,
+      "neutralResponseMinimumRGB": [
+        0.2666666805744171,
+        0.27843138575553894,
+        0.30588236451148987
+      ],
+      "neutralResponseMaximumRGB": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "tile": "tile-00",
+      "sourceLocalPaletteQualified": true,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.545098066329956,
+          0.5098039507865906,
+          0.5137255191802979
+        ],
+        "candidateLinearAlbedo": [
+          0.22235294906531755,
+          0.17714285817681497,
+          0.15142858176814955
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.40784314274787903,
+          0.4000000059604645,
+          0.4117647111415863
+        ],
+        "candidateLinearAlbedo": [
+          0.11294117647058824,
+          0.1011764705882353,
+          0.08666666666666667
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-01",
+      "sourceLocalPaletteQualified": true,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.5529412031173706,
+          0.5137255191802979,
+          0.5254902243614197
+        ],
+        "candidateLinearAlbedo": [
+          0.2281973417139663,
+          0.1790168922476642,
+          0.1594568030482642
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.40392157435417175,
+          0.3901960849761963,
+          0.4176470637321472
+        ],
+        "candidateLinearAlbedo": [
+          0.10977861685214625,
+          0.09448449920508743,
+          0.08955109981960882
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-02",
+      "sourceLocalPaletteQualified": true,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.4941176474094391,
+          0.4647058844566345,
+          0.49215686321258545
+        ],
+        "candidateLinearAlbedo": [
+          0.17442161569733733,
+          0.14183010793011924,
+          0.13469527154381808
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.3705882430076599,
+          0.36666667461395264,
+          0.3960784375667572
+        ],
+        "candidateLinearAlbedo": [
+          0.08856597774244834,
+          0.07930873180873181,
+          0.07704027664768104
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-03",
+      "sourceLocalPaletteQualified": false,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.545098066329956,
+          0.5137255191802979,
+          0.5137255191802979
+        ],
+        "candidateLinearAlbedo": [
+          0.21750060163307772,
+          0.17607191261842853,
+          0.14947597374905247
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.35686275362968445,
+          0.3450980484485626,
+          0.3686274588108063
+        ],
+        "candidateLinearAlbedo": [
+          0.07927917099792099,
+          0.06774070945945945,
+          0.06343667239842857
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-04",
+      "sourceLocalPaletteQualified": false,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.545098066329956,
+          0.5137255191802979,
+          0.5137255191802979
+        ],
+        "candidateLinearAlbedo": [
+          0.21568223772639847,
+          0.17459990542911866,
+          0.1487655680886133
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.35686275362968445,
+          0.3450980484485626,
+          0.3686274588108063
+        ],
+        "candidateLinearAlbedo": [
+          0.07828839656964656,
+          0.06674993503118502,
+          0.06301537991233903
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-05",
+      "sourceLocalPaletteQualified": true,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.545098066329956,
+          0.5176470875740051,
+          0.5215686559677124
+        ],
+        "candidateLinearAlbedo": [
+          0.2138632773554986,
+          0.17598455743768587,
+          0.1535702571466678
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.30980393290519714,
+          0.2980392277240753,
+          0.3137255012989044
+        ],
+        "candidateLinearAlbedo": [
+          0.05436664320900775,
+          0.04499296270232231,
+          0.038663663663663674
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-06",
+      "sourceLocalPaletteQualified": true,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.5568627715110779,
+          0.5137255191802979,
+          0.5058823823928833
+        ],
+        "candidateLinearAlbedo": [
+          0.2226325518743416,
+          0.171654925799883,
+          0.14191652331468682
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.32156863808631897,
+          0.3019607961177826,
+          0.32156863808631897
+        ],
+        "candidateLinearAlbedo": [
+          0.058998505717255706,
+          0.04587257118800752,
+          0.04171067942942944
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-07",
+      "sourceLocalPaletteQualified": true,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.5372549295425415,
+          0.5058823823928833,
+          0.5137255191802979
+        ],
+        "candidateLinearAlbedo": [
+          0.20385902687968033,
+          0.1652237895418232,
+          0.14727273857790252
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.34117648005485535,
+          0.3294117748737335,
+          0.3529411852359772
+        ],
+        "candidateLinearAlbedo": [
+          0.06813139320785597,
+          0.05659293166939443,
+          0.055
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-08",
+      "sourceLocalPaletteQualified": false,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.545098066329956,
+          0.5137255191802979,
+          0.5137255191802979
+        ],
+        "candidateLinearAlbedo": [
+          0.2097865777821999,
+          0.17035847613350327,
+          0.14727273857790252
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.35686275362968445,
+          0.3450980484485626,
+          0.3686274588108063
+        ],
+        "candidateLinearAlbedo": [
+          0.07543358735679215,
+          0.06389512581833061,
+          0.062142857142857146
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-09",
+      "sourceLocalPaletteQualified": true,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.5529412031173706,
+          0.5254902243614197,
+          0.5372549295425415
+        ],
+        "candidateLinearAlbedo": [
+          0.21557731007247583,
+          0.1783503045483684,
+          0.16363636928895126
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.3921568691730499,
+          0.3843137323856354,
+          0.4000000059604645
+        ],
+        "candidateLinearAlbedo": [
+          0.09511201501877348,
+          0.08334730913642054,
+          0.07642857142857143
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-10",
+      "sourceLocalPaletteQualified": true,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.5647059082984924,
+          0.5313725769519806,
+          0.5156863033771515
+        ],
+        "candidateLinearAlbedo": [
+          0.22461043696127742,
+          0.1825402847309137,
+          0.1486363744704899
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.3843137323856354,
+          0.37843137979507446,
+          0.3803921639919281
+        ],
+        "candidateLinearAlbedo": [
+          0.08992881727158948,
+          0.07946105257774141,
+          0.0675
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-11",
+      "sourceLocalPaletteQualified": false,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.545098066329956,
+          0.5137255191802979,
+          0.5137255191802979
+        ],
+        "candidateLinearAlbedo": [
+          0.20674805705707927,
+          0.1686196849694333,
+          0.14727273857790252
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.35686275362968445,
+          0.3450980484485626,
+          0.3686274588108063
+        ],
+        "candidateLinearAlbedo": [
+          0.07426324672667758,
+          0.06272478518821605,
+          0.062142857142857146
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    },
+    {
+      "tile": "tile-12",
+      "sourceLocalPaletteQualified": false,
+      "light": {
+        "sourceTrainingMedianSRGB": [
+          0.545098066329956,
+          0.5137255191802979,
+          0.5137255191802979
+        ],
+        "candidateLinearAlbedo": [
+          0.20666666666666667,
+          0.16857143270725983,
+          0.14727273857790252
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      },
+      "dark": {
+        "sourceTrainingMedianSRGB": [
+          0.35686275362968445,
+          0.3450980484485626,
+          0.3686274588108063
+        ],
+        "candidateLinearAlbedo": [
+          0.07423076923076924,
+          0.06269230769230769,
+          0.062142857142857146
+        ],
+        "outsideSwatchRangeRGBChannels": 0
+      }
+    }
+  ],
+  "limits": "Actual isolated configured dusk world+sun response, native training source radiance, interpolated between stations. No local occlusion/indirect field, not a measured absolute material BRDF. Mode-specific candidate, actual physical route appearance comparison required."
+}

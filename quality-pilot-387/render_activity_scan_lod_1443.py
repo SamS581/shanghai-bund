@@ -35,3 +35,18 @@ for q in N[:5]:
   ob=bpy.data.objects.new('1445 isolated clothing',None);ob.instance_type='COLLECTION';ob.instance_collection=bpy.data.collections[t['collection']];s.collection.objects.link(ob);f=o/(id+'-clothing-'+kind+'.png');s.render.filepath=str(f)
   if not f.exists():bpy.ops.render.render(write_still=True)
   bpy.data.objects.remove(ob,do_unlink=True);print('1445 isolated clothing actual',id,kind,flush=True)
+# Actual orientation verification front/side candidates per common activity.
+# The direction came from source shoe/ankle geometry, not any source person's
+# identity. Contact sheets reveal any orientation errors before selection.
+A={q['poseId']:q for q in json.load(open(p/'wardrobe-orientation-1444-public.json'))['rows']}
+selected={}
+for (id,lod),q in P.items():
+ a=A[id]
+ if lod=='lod2' and a['tentativeForwardQualified'] and q['activity'] not in selected:selected[q['activity']]=q
+s.render.resolution_x=448;s.render.resolution_y=576;s.cycles.samples=12
+for activity,q in sorted(selected.items()):
+ id=q['poseId'];v=np.array(A[id]['feetDirectionLocalXY']);v=v/max(np.linalg.norm(v),1e-6);side=np.array([-v[1],v[0]])
+ cam.location=(float(2.9*v[0]+.45*side[0]),float(2.9*v[1]+.45*side[1]),1.65);cam.rotation_euler=(Vector((0,0,.93))-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.lens=25
+ co=bpy.data.collections[q['collection']];ob=bpy.data.objects.new('1446 isolated estimated front orientation',None);ob.instance_type='COLLECTION';ob.instance_collection=co;s.collection.objects.link(ob);f=o/(id+'-orientation-'+activity+'.png');s.render.filepath=str(f)
+ if not f.exists():bpy.ops.render.render(write_still=True)
+ bpy.data.objects.remove(ob,do_unlink=True);print('1446 actual estimated front orientation',id,activity,flush=True)
