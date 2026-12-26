@@ -1,0 +1,54 @@
+{
+  "boundedLowerCandidateVoxels": 2269,
+  "horizontalDistanceToStereoAnchoredVoxelsMaxM": 1.4,
+  "verticalBelowAnchorMaxM": 4.2,
+  "minCameraSupport": 3,
+  "limits": "Downward canopy completion inferred, not measured. Source visual hull only allowed immediately below and within 1.4m of a stereo-bounded crown.",
+  "newLowerLeafCount": 36304,
+  "newLowerTriangles": 181316,
+  "priorStereoConstrainedObjectUnchanged": true,
+  "views": [
+    {
+      "view": "source65",
+      "seconds": 40.59011721611023
+    },
+    {
+      "view": "source70",
+      "seconds": 32.490890979766846
+    },
+    {
+      "view": "walk",
+      "seconds": 29.10189700126648
+    }
+  ],
+  "rawFixedAppearanceMetrics": [
+    {
+      "camera": 65,
+      "roi": "mature region",
+      "baselineError": 0.1552135827511081,
+      "candidateError": 0.15024073322815718,
+      "relativeReduction": 0.032038752245833524
+    },
+    {
+      "camera": 65,
+      "roi": "whole frame",
+      "baselineError": 0.19541301137739045,
+      "candidateError": 0.194921704187848,
+      "relativeReduction": 0.0025141989577839308
+    },
+    {
+      "camera": 70,
+      "roi": "mature region",
+      "baselineError": 0.19778514010968373,
+      "candidateError": 0.19660292990759523,
+      "relativeReduction": 0.0059772448093566855
+    },
+    {
+      "camera": 70,
+      "roi": "whole frame",
+      "baselineError": 0.2277039481965626,
+      "candidateError": 0.2272260348583878,
+      "relativeReduction": 0.0020988364143876836
+    }
+  ]
+}
