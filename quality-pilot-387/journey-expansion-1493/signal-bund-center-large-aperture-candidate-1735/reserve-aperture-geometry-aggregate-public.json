@@ -1,0 +1,53 @@
+{
+  "method": "Reserve-only fixed manual static body polygons, saturation mask and two-class luminance split for observed dark aperture proxy; software raster exact CP828 occluders and transformed body, old relief geometric pane labels vs newly recessed opening labels; both evaluated only common visible body pixels, no reserve fitting. Comparison is geometry projection, not actual rendering. Existing neighboring CP832 changed geometry not in CP828 export and photo grid overlays are masked by saturation.",
+  "results": [
+    {
+      "reserve": 2,
+      "commonStaticPixels": 2626,
+      "actualDarkFraction": 0.3735719725818736,
+      "old": {
+        "predictedDarkFraction": 0.5148514851485149,
+        "pixelIoU": 0.2932372505543237,
+        "precision": 0.39127218934911245,
+        "recall": 0.5392456676860347,
+        "onePixelTolerancePrecision": 0.7677514792899408,
+        "onePixelToleranceRecall": 0.9643221202854231
+      },
+      "candidate": {
+        "predictedDarkFraction": 0.3743335872048743,
+        "pixelIoU": 0.22443890274314215,
+        "precision": 0.3662258392675483,
+        "recall": 0.3669724770642202,
+        "onePixelTolerancePrecision": 0.7690742624618515,
+        "onePixelToleranceRecall": 0.7920489296636085
+      },
+      "oldBodyPixels": 2626,
+      "candidateBodyPixels": 2630,
+      "silhouetteChange": 18
+    },
+    {
+      "reserve": 3,
+      "commonStaticPixels": 1852,
+      "actualDarkFraction": 0.38930885529157666,
+      "old": {
+        "predictedDarkFraction": 0.5048596112311015,
+        "pixelIoU": 0.28074245939675174,
+        "precision": 0.38823529411764707,
+        "recall": 0.5034674063800277,
+        "onePixelTolerancePrecision": 0.7518716577540107,
+        "onePixelToleranceRecall": 0.9653259361997226
+      },
+      "candidate": {
+        "predictedDarkFraction": 0.3547516198704104,
+        "pixelIoU": 0.18998272884283246,
+        "precision": 0.334855403348554,
+        "recall": 0.30513176144244103,
+        "onePixelTolerancePrecision": 0.7351598173515982,
+        "onePixelToleranceRecall": 0.7614424410540915
+      },
+      "oldBodyPixels": 1852,
+      "candidateBodyPixels": 1860,
+      "silhouetteChange": 15
+    }
+  ]
+}

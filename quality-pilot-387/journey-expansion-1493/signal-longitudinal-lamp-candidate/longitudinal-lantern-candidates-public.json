@@ -1,0 +1,164 @@
+{
+  "description": "Two additional separately visible local lantern shades south of already selected A/B, source-calibrated XYZ; no actual light placed, anchoring unresolved. Northern close highlights rejected (ambiguous feature identity).",
+  "candidates": {
+    "C": {
+      "axisXZ": [
+        202.3333295230557,
+        508.1326925753207
+      ],
+      "capTopY": 1.3206604811875369,
+      "lowerRimY": 0.6793395806690089,
+      "shadeHeightM": 0.641320900518528,
+      "visibleWidthMedianM": 0.5650242647566808,
+      "footCandidateY": -1.6430596570711222,
+      "footFreeXYZ": [
+        202.388497463972,
+        -1.6176748036251254,
+        508.6124481191839
+      ],
+      "nominalPoleHeightM": 2.963720138258659,
+      "footPixelErrors": {
+        "65": 0.4554749471691268,
+        "67": 6.287178961085324,
+        "68": 4.535424427864148,
+        "69": 14.104231813336986,
+        "70": 6.7859895798566034
+      },
+      "training": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "reserved": [
+        69,
+        70
+      ],
+      "trainMedianPx": 2.2692753624090543,
+      "trainMaxPx": 5.7148820077657385,
+      "reserveMedianPx": 4.997995012862571,
+      "reserveMaxPx": 8.266491010945444,
+      "leaveOneTrainingView": [
+        {
+          "excluded": 65,
+          "axisDisplacementM": 0.21339802172947334,
+          "reserveErrorMedianPx": 5.470156485218503
+        },
+        {
+          "excluded": 66,
+          "axisDisplacementM": 0.027952669026968247,
+          "reserveErrorMedianPx": 1.7903864830193164
+        },
+        {
+          "excluded": 67,
+          "axisDisplacementM": 0.2445218511150527,
+          "reserveErrorMedianPx": 5.604927588192429
+        },
+        {
+          "excluded": 68,
+          "axisDisplacementM": 0.4079190988201042,
+          "reserveErrorMedianPx": 3.0852586357140073
+        }
+      ],
+      "distanceToExistingAxesM": {
+        "A": 24.280311573700978,
+        "B": 10.320001700114238
+      },
+      "mapCheck": {
+        "way": "160033684",
+        "nearestXZ": [
+          201.71683389098018,
+          508.5431483040466
+        ],
+        "distanceM": 0.7406353823658047,
+        "signedOffsetM": -0.7406353823658047,
+        "segment": 68,
+        "note": "Negative is waterward in this segment, like previously accepted A/B lamp-axis fits. Map is not independently surveyed rail."
+      },
+      "emittingLensAppearanceSRGB": [
+        252.0,
+        252.0,
+        205.0
+      ],
+      "colorSampleCount": 249,
+      "appearanceNote": "Dusk apparent illuminated shade only; clipped white/yellow pixels, no calibrated output, power or illumination intensity. Use existing selected lantern material as comparative starting point, not assumed watts.",
+      "limits": "Cap/rim manual silhouette mark fit; foot estimates are uncertain, often obscured by rail/people. No pier geometry validated; support/clearance and possible duplicates need actual scene check. Do not extrapolate shoreline."
+    },
+    "D": {
+      "axisXZ": [
+        207.01057355122828,
+        514.3947455078062
+      ],
+      "capTopY": 0.9316782439923281,
+      "lowerRimY": 0.32688016324172736,
+      "shadeHeightM": 0.6047980807506008,
+      "visibleWidthMedianM": 0.60842498453636,
+      "footCandidateY": -1.8294676198701139,
+      "footFreeXYZ": [
+        206.8954964208477,
+        -1.8528428447349188,
+        514.2130152211222
+      ],
+      "nominalPoleHeightM": 2.761145863862442,
+      "footPixelErrors": {
+        "67": 5.83959154910557,
+        "68": 3.549010163444254,
+        "69": 3.7692179006477824,
+        "70": 12.39573156956136
+      },
+      "training": [
+        67,
+        68,
+        69
+      ],
+      "reserved": [
+        70
+      ],
+      "trainMedianPx": 1.7784573148661482,
+      "trainMaxPx": 2.630957710353851,
+      "reserveMedianPx": 7.767295913000676,
+      "reserveMaxPx": 7.787869246913013,
+      "leaveOneTrainingView": [
+        {
+          "excluded": 67,
+          "axisDisplacementM": 0.519106943627539,
+          "reserveErrorMedianPx": 2.110149174707069
+        },
+        {
+          "excluded": 68,
+          "axisDisplacementM": 0.01567274962543776,
+          "reserveErrorMedianPx": 1.787809550520188
+        },
+        {
+          "excluded": 69,
+          "axisDisplacementM": 0.6510681756497365,
+          "reserveErrorMedianPx": 3.5489898828377027
+        }
+      ],
+      "distanceToExistingAxesM": {
+        "A": 32.069126916232705,
+        "B": 18.0965168909319
+      },
+      "mapCheck": {
+        "way": "160033684",
+        "nearestXZ": [
+          206.04207213645444,
+          515.0395626537685
+        ],
+        "distanceM": 1.1635222998060184,
+        "signedOffsetM": -1.1635222998060184,
+        "segment": 68,
+        "note": "Negative is waterward in this segment, like previously accepted A/B lamp-axis fits. Map is not independently surveyed rail."
+      },
+      "emittingLensAppearanceSRGB": [
+        249.0,
+        237.0,
+        177.0
+      ],
+      "colorSampleCount": 191,
+      "appearanceNote": "Dusk apparent illuminated shade only; clipped white/yellow pixels, no calibrated output, power or illumination intensity. Use existing selected lantern material as comparative starting point, not assumed watts.",
+      "limits": "Cap/rim manual silhouette mark fit; foot estimates are uncertain, often obscured by rail/people. No pier geometry validated; support/clearance and possible duplicates need actual scene check. Do not extrapolate shoreline."
+    }
+  },
+  "northRejection": "N1/N2 discrete bright highlights directly before A near shoreline bend: inconsistent triangulation, training horizontal errors up to17.4px and fit roots within 4\u20135m from A, no stable pier; reject these identifications. Need additional north-looking captures or larger viewpoint separation."
+}

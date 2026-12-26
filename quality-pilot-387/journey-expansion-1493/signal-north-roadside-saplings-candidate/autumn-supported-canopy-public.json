@@ -1,0 +1,153 @@
+{
+  "description": "Native 1200x900 calibrated crown visual volume for autumn lower-plaza saplings immediately north of Signal Tower, preserving sparse gaps. No stems, no navigation, no Shared scene changes.",
+  "training": [
+    63,
+    64,
+    66,
+    67,
+    68
+  ],
+  "wholeReserved": [
+    62,
+    69,
+    70
+  ],
+  "rawPatchCount": 31,
+  "crossReferencePatchCount": 11,
+  "voxelCount": 934,
+  "spacingM": 0.5,
+  "voteCounts": {
+    "3": 77,
+    "4": 153,
+    "5": 704
+  },
+  "volumeM3": 116.75,
+  "boundsXYZ": [
+    [
+      120.5,
+      -0.5,
+      459.0
+    ],
+    [
+      140.0,
+      4.5,
+      477.0
+    ]
+  ],
+  "components": [
+    {
+      "n": 258,
+      "boundsXYZ": [
+        [
+          120.5,
+          1.0,
+          459.0
+        ],
+        [
+          123.5,
+          4.5,
+          463.0
+        ]
+      ]
+    },
+    {
+      "n": 401,
+      "boundsXYZ": [
+        [
+          134.0,
+          -0.5,
+          471.5
+        ],
+        [
+          139.0,
+          3.0,
+          477.0
+        ]
+      ]
+    },
+    {
+      "n": 275,
+      "boundsXYZ": [
+        [
+          135.0,
+          -0.5,
+          462.0
+        ],
+        [
+          140.0,
+          3.0,
+          466.5
+        ]
+      ]
+    }
+  ],
+  "validation": {
+    "63": {
+      "expectedPixels": 5388,
+      "projectedPixels": 2230,
+      "precision": 0.8170403587443946,
+      "recall": 0.338158871566444
+    },
+    "64": {
+      "expectedPixels": 5049,
+      "projectedPixels": 2089,
+      "precision": 0.8808042125418861,
+      "recall": 0.36442859972271735
+    },
+    "66": {
+      "expectedPixels": 4344,
+      "projectedPixels": 1854,
+      "precision": 0.8505933117583603,
+      "recall": 0.3630294659300184
+    },
+    "67": {
+      "expectedPixels": 3798,
+      "projectedPixels": 1659,
+      "precision": 0.7872212176009644,
+      "recall": 0.3438651922064244
+    },
+    "68": {
+      "expectedPixels": 3500,
+      "projectedPixels": 1587,
+      "precision": 0.7542533081285444,
+      "recall": 0.342
+    },
+    "62": {
+      "expectedPixels": 5261,
+      "projectedPixels": 2620,
+      "precision": 0.7190839694656489,
+      "recall": 0.3581068237977571
+    },
+    "69": {
+      "expectedPixels": 3382,
+      "projectedPixels": 1522,
+      "precision": 0.7910643889618922,
+      "recall": 0.35600236546422237
+    },
+    "70": {
+      "expectedPixels": 3206,
+      "projectedPixels": 1427,
+      "precision": 0.8297126839523475,
+      "recall": 0.36930754834684965
+    }
+  },
+  "colors": {
+    "twoViewConsistentSamples": 845,
+    "medianSRGB": [
+      92.0,
+      73.0,
+      20.0
+    ],
+    "p10SRGB": [
+      62.0,
+      53.0,
+      9.0
+    ],
+    "p90SRGB": [
+      112.0,
+      91.0,
+      41.30000000000001
+    ]
+  },
+  "limits": "11 spatially corroborated patch estimates, native scale still small in distant lower plaza. Autumn masks color-gated and hand-traced: exact leaf geometry and root positions not established. Excluded within .9m of CP858 dark hull; existing other selected saplings must be audited by scene owner. Need actual render and independent canopy clearance before any selection."
+}

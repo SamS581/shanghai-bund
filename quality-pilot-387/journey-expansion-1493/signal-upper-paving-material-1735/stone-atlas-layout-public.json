@@ -1,0 +1,22 @@
+{
+  "tiles": [
+    "light01",
+    "light02",
+    "light03",
+    "light04",
+    "light05",
+    "light06",
+    "dark01",
+    "dark02"
+  ],
+  "tileResolution": [
+    256,
+    512
+  ],
+  "atlasResolution": [
+    1024,
+    1024
+  ],
+  "layout": "row zero starts lower-left Blender UV; .01 UV inset each tile; 180\u00b0 deterministic slab orientation, no source-wide photo projection",
+  "limits": "Source optical interiors resized; inferred material maps, not calibrated albedo or true height."
+}

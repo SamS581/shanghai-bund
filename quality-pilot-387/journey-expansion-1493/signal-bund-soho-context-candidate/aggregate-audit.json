@@ -1,0 +1,673 @@
+{
+  "scope": "isolated provisional Bund SOHO tall mass only; x east y up z south; does not replace nearby buildings",
+  "OSM_way": "1287050297",
+  "OSM_license": "ODbL",
+  "identity_confidence": "group high; individual numbered tower designation unverified",
+  "evidence_urls": [
+    "https://www.sohochina.com/project.aspx?projectid=11",
+    "https://www.gmp.de/cn/projects/669/bund-soho"
+  ],
+  "site_verified_design": "four towers together, developer height range 60\u2013135m; pale stone and glazing/vertical articulations. Individual exact height and all-side fa\u00e7ade grid not verified.",
+  "coordinate_frame": "current corrected local scene",
+  "base_grade_m": -3.43,
+  "conditional_fit": {
+    "height_m": 126.9152522202376,
+    "translation_xz_m": [
+      6.3859490730112025,
+      -0.502020654293832
+    ],
+    "footprint_scale": 0.9895937555225026,
+    "original_polygon_xz": [
+      [
+        328.65983871889586,
+        851.0390663697965
+      ],
+      [
+        372.0824145590983,
+        828.2731652199267
+      ],
+      [
+        387.8352341599053,
+        858.3308342199753
+      ],
+      [
+        344.4126583197028,
+        881.0856029001105
+      ]
+    ],
+    "fitted_polygon_xz": [
+      [
+        335.35368460791295,
+        850.5749567131634
+      ],
+      [
+        378.32439450807954,
+        828.0459630964097
+      ],
+      [
+        393.9132864169107,
+        857.79084464442
+      ],
+      [
+        350.942576516744,
+        880.3088216386409
+      ]
+    ],
+    "fit_rows": [
+      62,
+      64,
+      66,
+      68
+    ],
+    "reserved_rows": [
+      63,
+      65,
+      67,
+      69,
+      70
+    ],
+    "median_fit_px": 1.4376376374714597,
+    "median_reserved_px": 2.6201822929171166,
+    "median_unfitted_135_58m_reserved_px": 21.77452657476276,
+    "camera_px": {
+      "resolution": [
+        1000,
+        650
+      ],
+      "focal_px": 580,
+      "forward_xyz": [
+        0.48164908629975717,
+        0.019996001199600138,
+        0.8761360154694217
+      ]
+    }
+  },
+  "rows": {
+    "62": {
+      "split": "fit",
+      "marked_px": [
+        [
+          489,
+          133
+        ],
+        [
+          570,
+          130
+        ]
+      ],
+      "fitted_px": [
+        [
+          489.05659427402003,
+          133.5955949524045
+        ],
+        [
+          569.6803054351662,
+          133.03789568049632
+        ]
+      ],
+      "fitted_error_px": [
+        0.5982777441803838,
+        3.0546709774315204
+      ],
+      "unfitted_135_58m_error_px": [
+        18.007908611170418,
+        16.68559590419587
+      ],
+      "source_RGB_appearance_median_cap": [
+        191.0,
+        177.0,
+        175.0
+      ],
+      "source_RGB_appearance_median_body": [
+        169.0,
+        164.0,
+        161.0
+      ],
+      "source": {
+        "image_id": "2385854028855336",
+        "url": "https://www.mapillary.com/app/?pKey=2385854028855336",
+        "capture_utc": "2026-11-20T08:57:04+00:00",
+        "license": "Mapillary / andreymaznyak CC BY-SA 4.0",
+        "creator": "andreymaznyak",
+        "original_sha256": "5d5149d9193e4a1ce36563171c4bb7a150fcced4085b4dd1b322b754deae2dd9",
+        "size": [
+          7680,
+          3840
+        ],
+        "dataset_split": "train-candidate"
+      }
+    },
+    "63": {
+      "split": "fit-local-reserve",
+      "marked_px": [
+        [
+          482,
+          130
+        ],
+        [
+          565,
+          128
+        ]
+      ],
+      "fitted_px": [
+        [
+          482.41427100170404,
+          130.43852038591314
+        ],
+        [
+          564.2686232169636,
+          129.86337262147475
+        ]
+      ],
+      "fitted_error_px": [
+        0.6032583125944246,
+        2.0017666010867243
+      ],
+      "unfitted_135_58m_error_px": [
+        18.61006113357735,
+        17.676095078298513
+      ],
+      "source_RGB_appearance_median_cap": [
+        199.0,
+        187.0,
+        179.0
+      ],
+      "source_RGB_appearance_median_body": [
+        177.0,
+        169.0,
+        165.0
+      ],
+      "source": {
+        "image_id": "1696685321905924",
+        "url": "https://www.mapillary.com/app/?pKey=1696685321905924",
+        "capture_utc": "2026-11-20T08:56:58+00:00",
+        "license": "Mapillary / andreymaznyak CC BY-SA 4.0",
+        "creator": "andreymaznyak",
+        "original_sha256": "07b9863f747749831c186f0b8621ce36e0d9308f950ee66c3fb04a53141932c9",
+        "size": [
+          7680,
+          3840
+        ],
+        "dataset_split": "train-candidate"
+      }
+    },
+    "64": {
+      "split": "fit",
+      "marked_px": [
+        [
+          479,
+          130
+        ],
+        [
+          561,
+          127
+        ]
+      ],
+      "fitted_px": [
+        [
+          479.24461103143807,
+          128.32581165818667
+        ],
+        [
+          561.9242998286087,
+          127.7388478268993
+        ]
+      ],
+      "fitted_error_px": [
+        1.6919636995411211,
+        1.1833115754017984
+      ],
+      "unfitted_135_58m_error_px": [
+        20.554706834891345,
+        19.76290180869614
+      ],
+      "source_RGB_appearance_median_cap": [
+        188.0,
+        178.0,
+        173.0
+      ],
+      "source_RGB_appearance_median_body": [
+        167.0,
+        163.0,
+        155.0
+      ],
+      "source": {
+        "image_id": "1914791813012398",
+        "url": "https://www.mapillary.com/app/?pKey=1914791813012398",
+        "capture_utc": "2026-11-20T08:56:55+00:00",
+        "license": "Mapillary / andreymaznyak CC BY-SA 4.0",
+        "creator": "andreymaznyak",
+        "original_sha256": "9dcab93a2572755c75ada79d89428966a74ffc0b792a201611f5b46424382d1e",
+        "size": [
+          7680,
+          3840
+        ],
+        "dataset_split": "train-candidate"
+      }
+    },
+    "65": {
+      "split": "fit-local-reserve",
+      "marked_px": [
+        [
+          479,
+          129
+        ],
+        [
+          562,
+          127
+        ]
+      ],
+      "fitted_px": [
+        [
+          479.5077196825509,
+          126.46034416908358
+        ],
+        [
+          562.94467839244,
+          125.86270418675872
+        ]
+      ],
+      "fitted_error_px": [
+        2.5899094608803077,
+        1.4784650932501366
+      ],
+      "unfitted_135_58m_error_px": [
+        21.631397723147735,
+        21.50338953585825
+      ],
+      "source_RGB_appearance_median_cap": [
+        191.0,
+        179.0,
+        170.0
+      ],
+      "source_RGB_appearance_median_body": [
+        160.0,
+        155.0,
+        148.0
+      ],
+      "source": {
+        "image_id": "1551860606764762",
+        "url": "https://www.mapillary.com/app/?pKey=1551860606764762",
+        "capture_utc": "2026-11-20T08:56:52+00:00",
+        "license": "Mapillary / andreymaznyak CC BY-SA 4.0",
+        "creator": "andreymaznyak",
+        "original_sha256": "b4c96c8fedfb98023b71376580617c62f07c11eca6a10c9d6512b7dd52cee7f8",
+        "size": [
+          7680,
+          3840
+        ],
+        "dataset_split": "train-candidate"
+      }
+    },
+    "66": {
+      "split": "fit",
+      "marked_px": [
+        [
+          481,
+          125
+        ],
+        [
+          565,
+          122
+        ]
+      ],
+      "fitted_px": [
+        [
+          479.9382605348571,
+          124.50856725992736
+        ],
+        [
+          564.1617392088721,
+          123.89969934407915
+        ]
+      ],
+      "fitted_error_px": [
+        1.1699559093646554,
+        2.0764245114709077
+      ],
+      "unfitted_135_58m_error_px": [
+        19.29114588363883,
+        18.19811968710827
+      ],
+      "source_RGB_appearance_median_cap": [
+        196.0,
+        182.0,
+        176.0
+      ],
+      "source_RGB_appearance_median_body": [
+        171.0,
+        162.0,
+        160.0
+      ],
+      "source": {
+        "image_id": "1160008089745788",
+        "url": "https://www.mapillary.com/app/?pKey=1160008089745788",
+        "capture_utc": "2026-11-20T08:56:49+00:00",
+        "license": "Mapillary / andreymaznyak CC BY-SA 4.0",
+        "creator": "andreymaznyak",
+        "original_sha256": "75ee9b8a546e20c6305711640575a74b347b073ca4d5f7e8cc0c0f879bb0192d",
+        "size": [
+          7680,
+          3840
+        ],
+        "dataset_split": "train-candidate"
+      }
+    },
+    "67": {
+      "split": "fit-local-reserve",
+      "marked_px": [
+        [
+          481,
+          124
+        ],
+        [
+          566,
+          121
+        ]
+      ],
+      "fitted_px": [
+        [
+          479.87960216812814,
+          121.05179114521013
+        ],
+        [
+          565.8138689342014,
+          120.42042912821702
+        ]
+      ],
+      "fitted_error_px": [
+        3.15392243930071,
+        0.6087258570773826
+      ],
+      "unfitted_135_58m_error_px": [
+        21.91765542637778,
+        21.072952448473902
+      ],
+      "source_RGB_appearance_median_cap": [
+        190.0,
+        179.0,
+        171.0
+      ],
+      "source_RGB_appearance_median_body": [
+        167.0,
+        162.0,
+        158.0
+      ],
+      "source": {
+        "image_id": "1879768376775989",
+        "url": "https://www.mapillary.com/app/?pKey=1879768376775989",
+        "capture_utc": "2026-11-20T08:56:43+00:00",
+        "license": "Mapillary / andreymaznyak CC BY-SA 4.0",
+        "creator": "andreymaznyak",
+        "original_sha256": "c8154b63402212b8a55ad854aefb1318c21a4bc999e14f781275a7d814820578",
+        "size": [
+          7680,
+          3840
+        ],
+        "dataset_split": "train-candidate"
+      }
+    },
+    "68": {
+      "split": "fit",
+      "marked_px": [
+        [
+          480,
+          123
+        ],
+        [
+          567,
+          120
+        ]
+      ],
+      "fitted_px": [
+        [
+          480.7312019102432,
+          119.82290581758579
+        ],
+        [
+          567.3522463303057,
+          119.18288830567684
+        ]
+      ],
+      "fitted_error_px": [
+        3.2601508672872077,
+        0.8898027861349218
+      ],
+      "unfitted_135_58m_error_px": [
+        23.08628467362788,
+        21.74491025667752
+      ],
+      "source_RGB_appearance_median_cap": [
+        192.0,
+        178.0,
+        172.0
+      ],
+      "source_RGB_appearance_median_body": [
+        159.0,
+        153.0,
+        150.0
+      ],
+      "source": {
+        "image_id": "5012396085658167",
+        "url": "https://www.mapillary.com/app/?pKey=5012396085658167",
+        "capture_utc": "2026-11-20T08:56:40+00:00",
+        "license": "Mapillary / andreymaznyak CC BY-SA 4.0",
+        "creator": "andreymaznyak",
+        "original_sha256": "5162b957e7a6e60b76673dc318114d7b3f5eea0437abb2f1c7e1c7f70af54baf",
+        "size": [
+          7680,
+          3840
+        ],
+        "dataset_split": "train-candidate"
+      }
+    },
+    "69": {
+      "split": "fit-local-reserve",
+      "marked_px": [
+        [
+          481,
+          122
+        ],
+        [
+          568,
+          119
+        ]
+      ],
+      "fitted_px": [
+        [
+          482.71193711941794,
+          118.19992032283406
+        ],
+        [
+          570.2326229888606,
+          117.54845810028525
+        ]
+      ],
+      "fitted_error_px": [
+        4.167893263226709,
+        2.66300193334823
+      ],
+      "unfitted_135_58m_error_px": [
+        24.323407300649084,
+        23.57761044852795
+      ],
+      "source_RGB_appearance_median_cap": [
+        188.0,
+        179.0,
+        174.0
+      ],
+      "source_RGB_appearance_median_body": [
+        162.0,
+        159.0,
+        158.0
+      ],
+      "source": {
+        "image_id": "1695977538978988",
+        "url": "https://www.mapillary.com/app/?pKey=1695977538978988",
+        "capture_utc": "2026-11-20T08:56:37+00:00",
+        "license": "Mapillary / andreymaznyak CC BY-SA 4.0",
+        "creator": "andreymaznyak",
+        "original_sha256": "6165a639bf2839ae04ac2e4e9b30213e7df3c91cefc494eadf0c073f06b72c84",
+        "size": [
+          7680,
+          3840
+        ],
+        "dataset_split": "train-candidate"
+      }
+    },
+    "70": {
+      "split": "fit-local-reserve",
+      "marked_px": [
+        [
+          484,
+          120
+        ],
+        [
+          573,
+          117
+        ]
+      ],
+      "fitted_px": [
+        [
+          486.87389005809496,
+          116.32915215959576
+        ],
+        [
+          575.289972387867,
+          115.66548179772579
+        ]
+      ],
+      "fitted_error_px": [
+        4.662013291853368,
+        2.6504551249539254
+      ],
+      "unfitted_135_58m_error_px": [
+        25.028095071177653,
+        23.769513675325395
+      ],
+      "source_RGB_appearance_median_cap": [
+        180.0,
+        169.0,
+        169.0
+      ],
+      "source_RGB_appearance_median_body": [
+        158.0,
+        154.0,
+        152.0
+      ],
+      "source": {
+        "image_id": "1693476982189104",
+        "url": "https://www.mapillary.com/app/?pKey=1693476982189104",
+        "capture_utc": "2026-11-20T08:56:34+00:00",
+        "license": "Mapillary / andreymaznyak CC BY-SA 4.0",
+        "creator": "andreymaznyak",
+        "original_sha256": "a75ca1f61c17f1aecef66d46a2193057f4369f7851223148bea8e60522b56b7a",
+        "size": [
+          7680,
+          3840
+        ],
+        "dataset_split": "train-candidate"
+      }
+    }
+  },
+  "material_palette": [
+    {
+      "name": "stone-pale-limestone",
+      "base_color_linear": [
+        0.58,
+        0.55,
+        0.49
+      ],
+      "roughness": 0.72,
+      "metallic": 0
+    },
+    {
+      "name": "recessed-smoky-glass",
+      "base_color_linear": [
+        0.13,
+        0.16,
+        0.18
+      ],
+      "roughness": 0.3,
+      "metallic": 0.25
+    },
+    {
+      "name": "dark-glazed-spandrel",
+      "base_color_linear": [
+        0.085,
+        0.095,
+        0.1
+      ],
+      "roughness": 0.45,
+      "metallic": 0.15
+    },
+    {
+      "name": "warm-selected-interior",
+      "base_color_linear": [
+        0.42,
+        0.3,
+        0.15
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "emission_color_linear": [
+        0.35,
+        0.18,
+        0.05
+      ],
+      "emission_strength": 0.2
+    },
+    {
+      "name": "roof-stone",
+      "base_color_linear": [
+        0.39,
+        0.37,
+        0.32
+      ],
+      "roughness": 0.8,
+      "metallic": 0
+    }
+  ],
+  "sides": [
+    {
+      "side": 0,
+      "length_m": 48.51842395119615,
+      "inferred_bays": 12,
+      "inferred_floor_strips": 29,
+      "spacing_m": 4.017767317939228
+    },
+    {
+      "side": 1,
+      "length_m": 33.58230976645868,
+      "inferred_bays": 8,
+      "inferred_floor_strips": 29,
+      "spacing_m": 4.017767317939228
+    },
+    {
+      "side": 2,
+      "length_m": 48.513309485506625,
+      "inferred_bays": 12,
+      "inferred_floor_strips": 29,
+      "spacing_m": 4.017767317939228
+    },
+    {
+      "side": 3,
+      "length_m": 33.57255239554717,
+      "inferred_bays": 8,
+      "inferred_floor_strips": 29,
+      "spacing_m": 4.017767317939228
+    }
+  ],
+  "mesh": {
+    "vertices": 1872,
+    "triangles": 2808,
+    "min_area_m2": 0.010499999999992833,
+    "sha256": "fd2b58c4f4baad327533f8fb92456147fb1fa4320750c40286e8ac9f6534740f"
+  },
+  "limitations": [
+    "Local reserved views are taken from existing TRAINING population, not global whole-photo holdouts; nearby camera baselines and hand-marked roof edge only.",
+    "Original panorama pixels and proof contact sheet remain private; mesh has entirely procedural colors, no photograph embedded.",
+    "The glazing width, floor rhythm and side/back patterns are estimated based on source appearance; only roof edge validated; not a measured structural floor plan or legally precise survey.",
+    "Existing neighboring wing 1287050298 partly obscured; not modified. Avoid removing nearby other mapped structures."
+  ]
+}

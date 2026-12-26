@@ -1,0 +1,324 @@
+{
+  "description": "Three partially observed autumn foliage clusters. Detailed leaves inside own voxel and optional continuous smooth opacity cores inside \u22654-mask support, no trunk/ground.",
+  "sourceGeometryReport": "autumn-supported-canopy-public.json",
+  "sourceColorEvidence": {
+    "twoViewConsistentSamples": 845,
+    "medianSRGB": [
+      92.0,
+      73.0,
+      20.0
+    ],
+    "p10SRGB": [
+      62.0,
+      53.0,
+      9.0
+    ],
+    "p90SRGB": [
+      112.0,
+      91.0,
+      41.30000000000001
+    ]
+  },
+  "materials": [
+    {
+      "name": "autumn foliage 0",
+      "rgb": [
+        0.07791281896817884,
+        0.056298918153988096,
+        0.0060020619406737025
+      ],
+      "roughness": 0.78,
+      "metallic": 0
+    },
+    {
+      "name": "autumn foliage 1",
+      "rgb": [
+        0.10852142641996337,
+        0.07535393660610715,
+        0.006729584600149302
+      ],
+      "roughness": 0.805,
+      "metallic": 0
+    },
+    {
+      "name": "autumn foliage 2",
+      "rgb": [
+        0.1321735321781605,
+        0.08141689702269048,
+        0.0075480475920593525
+      ],
+      "roughness": 0.8300000000000001,
+      "metallic": 0
+    },
+    {
+      "name": "autumn foliage 3",
+      "rgb": [
+        0.1391300338717479,
+        0.08661372023690476,
+        0.009094033243445003
+      ],
+      "roughness": 0.78,
+      "metallic": 0
+    },
+    {
+      "name": "autumn foliage 4",
+      "rgb": [
+        0.1586082386137926,
+        0.09527509226059525,
+        0.010458138229961753
+      ],
+      "roughness": 0.805,
+      "metallic": 0
+    },
+    {
+      "name": "autumn foliage 5",
+      "rgb": [
+        0.19199944674301211,
+        0.10133805267717858,
+        0.007093345929887103
+      ],
+      "roughness": 0.8300000000000001,
+      "metallic": 0
+    },
+    {
+      "name": "autumn foliage 6",
+      "rgb": [
+        0.18365164471070725,
+        0.07881848541558334,
+        0.005001718283894752
+      ],
+      "roughness": 0.78,
+      "metallic": 0
+    },
+    {
+      "name": "autumn foliage 7",
+      "rgb": [
+        0.10434752540381093,
+        0.10393646428428571,
+        0.0074571072596249025
+      ],
+      "roughness": 0.805,
+      "metallic": 0
+    }
+  ],
+  "materialNote": "Linear PBR base colors estimated from dusk median sRGB\u00d71.3 in linear space, not observed reflectance; colors/hue variation plausible.",
+  "leafDetail": {
+    "1": {
+      "vertices": 52115,
+      "triangles": 41692,
+      "degenerateBelow1e-9M2": 0,
+      "surfaceAreaM2": 9.360932350158691,
+      "allVerticesInAccepted": true,
+      "boundsXYZ": [
+        [
+          120.27005004882812,
+          0.779956579208374,
+          458.77044677734375
+        ],
+        [
+          123.7291488647461,
+          4.728370189666748,
+          463.22076416015625
+        ]
+      ],
+      "leaves": 10423,
+      "ownVoxelVertexContainment": true
+    },
+    "2": {
+      "vertices": 78985,
+      "triangles": 63188,
+      "degenerateBelow1e-9M2": 0,
+      "surfaceAreaM2": 14.25985336303711,
+      "allVerticesInAccepted": true,
+      "boundsXYZ": [
+        [
+          133.76600646972656,
+          -0.7253330945968628,
+          471.27947998046875
+        ],
+        [
+          139.2245635986328,
+          3.222294569015503,
+          477.2157287597656
+        ]
+      ],
+      "leaves": 15797,
+      "ownVoxelVertexContainment": true
+    },
+    "3": {
+      "vertices": 68900,
+      "triangles": 55120,
+      "degenerateBelow1e-9M2": 0,
+      "surfaceAreaM2": 12.377300262451172,
+      "allVerticesInAccepted": true,
+      "boundsXYZ": [
+        [
+          134.77542114257812,
+          -0.7193589806556702,
+          461.7735595703125
+        ],
+        [
+          140.2100067138672,
+          3.228017568588257,
+          466.7196044921875
+        ]
+      ],
+      "leaves": 13780,
+      "ownVoxelVertexContainment": true
+    }
+  },
+  "leafCount": 40000,
+  "leafLengthM": [
+    0.03000083260927032,
+    0.08099673368305649
+  ],
+  "leafWidthM": [
+    0.012261961124297971,
+    0.053182950250879414
+  ],
+  "coreDetail": {
+    "1": {
+      "vertices": 7418,
+      "triangles": 14840,
+      "degenerateBelow1e-9M2": 0,
+      "surfaceAreaM2": 62.78777313232422,
+      "allVerticesInAccepted": true,
+      "boundsXYZ": [
+        [
+          120.36699676513672,
+          0.8669999837875366,
+          458.86700439453125
+        ],
+        [
+          123.63300323486328,
+          4.633000373840332,
+          463.13299560546875
+        ]
+      ],
+      "volumeM3": 20.535768508911133,
+      "acceptedVoxelVolumeM3": 32.25,
+      "allVerticesIn4ViewUnion": true
+    },
+    "2": {
+      "vertices": 11102,
+      "triangles": 22216,
+      "degenerateBelow1e-9M2": 0,
+      "surfaceAreaM2": 96.03700256347656,
+      "allVerticesInAccepted": true,
+      "boundsXYZ": [
+        [
+          133.86700439453125,
+          -0.6330000162124634,
+          471.36700439453125
+        ],
+        [
+          139.13299560546875,
+          3.133000135421753,
+          477.13299560546875
+        ]
+      ],
+      "volumeM3": 36.58583068847656,
+      "acceptedVoxelVolumeM3": 50.125,
+      "allVerticesIn4ViewUnion": true
+    },
+    "3": {
+      "vertices": 10542,
+      "triangles": 21132,
+      "degenerateBelow1e-9M2": 0,
+      "surfaceAreaM2": 89.45869445800781,
+      "allVerticesInAccepted": true,
+      "boundsXYZ": [
+        [
+          134.86700439453125,
+          -0.6330000162124634,
+          461.86700439453125
+        ],
+        [
+          140.115966796875,
+          3.133000135421753,
+          466.63299560546875
+        ]
+      ],
+      "volumeM3": 17.821359634399414,
+      "acceptedVoxelVolumeM3": 34.375,
+      "allVerticesIn4ViewUnion": true
+    }
+  },
+  "coreGridSpacingM": 0.1,
+  "coreGaussianSigmaM": 0.19,
+  "coreRejectedOutsideTriangles": 0,
+  "coreAllTriangleChecks": "vertices, centroid, edge quarter/midpoint, interior barycentric sample containment; no unsupported face retained",
+  "limitations": "No species/trunk location claim. Existing scene duplicate audit needed before placement. Core is optional sparse occlusion approximation; actual render may show excessive solidity or unsupported floating appearance, reject if worse. Preserve each component independently; no joining.",
+  "independentProjectedMeshes": {
+    "62": {
+      "coreOnly": {
+        "pixels": 2096,
+        "overlap": 1621,
+        "precision": 0.7733778625954199,
+        "recall": 0.3081163276943547,
+        "IoU": 0.2826011157601116
+      },
+      "leavesOnly": {
+        "pixels": 2380,
+        "overlap": 1745,
+        "precision": 0.7331932773109243,
+        "recall": 0.3316859912564151,
+        "IoU": 0.29596336499321574
+      },
+      "coreAndLeaves": {
+        "pixels": 2383,
+        "overlap": 1748,
+        "precision": 0.7335291649181703,
+        "recall": 0.3322562250522714,
+        "IoU": 0.296472184531886
+      }
+    },
+    "69": {
+      "coreOnly": {
+        "pixels": 1157,
+        "overlap": 1051,
+        "precision": 0.9083837510803803,
+        "recall": 0.31076286221170907,
+        "IoU": 0.30131880733944955
+      },
+      "leavesOnly": {
+        "pixels": 1360,
+        "overlap": 1131,
+        "precision": 0.8316176470588236,
+        "recall": 0.3344175044352454,
+        "IoU": 0.31320963721960676
+      },
+      "coreAndLeaves": {
+        "pixels": 1360,
+        "overlap": 1131,
+        "precision": 0.8316176470588236,
+        "recall": 0.3344175044352454,
+        "IoU": 0.31320963721960676
+      }
+    },
+    "70": {
+      "coreOnly": {
+        "pixels": 1080,
+        "overlap": 1002,
+        "precision": 0.9277777777777778,
+        "recall": 0.3125389893948846,
+        "IoU": 0.305115712545676
+      },
+      "leavesOnly": {
+        "pixels": 1290,
+        "overlap": 1120,
+        "precision": 0.8682170542635659,
+        "recall": 0.34934497816593885,
+        "IoU": 0.33175355450236965
+      },
+      "coreAndLeaves": {
+        "pixels": 1290,
+        "overlap": 1120,
+        "precision": 0.8682170542635659,
+        "recall": 0.34934497816593885,
+        "IoU": 0.33175355450236965
+      }
+    }
+  },
+  "projectedMeshMethod": "CPU triangle rasterized silhouette at native derivative 1200x900; not actual shaded render or color comparison."
+}

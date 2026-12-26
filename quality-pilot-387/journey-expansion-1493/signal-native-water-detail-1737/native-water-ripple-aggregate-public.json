@@ -1,0 +1,201 @@
+{
+  "method": "8x8m approximate planar rectification, native perspective ray intersection with current inferred water datum; 5cm grid, view-dependent texture. All source photos are training-only. 2.5px sampling cutoff. 1m gaussian highpass suppresses broad reflection. Angular axis relative to each camera cross-direction, not actual wind.",
+  "waterDatumY": -10.44,
+  "patches": [
+    {
+      "camera": 63,
+      "centerPixels": [
+        170,
+        850
+      ],
+      "depthM": 111.66508067241664,
+      "crossSampleMPerImagePixel": 0.07827871008916054,
+      "rangeSampleMPerImagePixel": 0.742131335354928,
+      "apparentMedianWavelengthM": 1.1428571428571428,
+      "directionalConcentration": 0.9203789713687641,
+      "dominantLuminanceGradientAxisDegFromCameraCross": 1.148371881485974,
+      "highPassLumaStdSRGB": 0.005361614606245468,
+      "lumaMeanSRGB": 0.7480442673282265,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 63,
+      "centerPixels": [
+        510,
+        860
+      ],
+      "depthM": 94.44036252055379,
+      "crossSampleMPerImagePixel": 0.0733094214861679,
+      "rangeSampleMPerImagePixel": 0.5853773386068429,
+      "apparentMedianWavelengthM": 1.3333333333333333,
+      "directionalConcentration": 0.8009594836922835,
+      "dominantLuminanceGradientAxisDegFromCameraCross": 7.482701532461654,
+      "highPassLumaStdSRGB": 0.020215635239528868,
+      "lumaMeanSRGB": 0.7427306012376126,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 63,
+      "centerPixels": [
+        650,
+        900
+      ],
+      "depthM": 73.7791770732264,
+      "crossSampleMPerImagePixel": 0.05846382160119918,
+      "rangeSampleMPerImagePixel": 0.3622184415185602,
+      "apparentMedianWavelengthM": 1.5689290811054724,
+      "directionalConcentration": 0.6691613982585942,
+      "dominantLuminanceGradientAxisDegFromCameraCross": 17.139764579220124,
+      "highPassLumaStdSRGB": 0.024557957669839533,
+      "lumaMeanSRGB": 0.7448566856781104,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 65,
+      "centerPixels": [
+        170,
+        850
+      ],
+      "depthM": 111.76284550535098,
+      "crossSampleMPerImagePixel": 0.07834724454031139,
+      "rangeSampleMPerImagePixel": 0.7427810849953709,
+      "apparentMedianWavelengthM": 1.5689290811054724,
+      "directionalConcentration": 0.9164343205442189,
+      "dominantLuminanceGradientAxisDegFromCameraCross": 1.3537014461302674,
+      "highPassLumaStdSRGB": 0.006031087402719323,
+      "lumaMeanSRGB": 0.7473112073754623,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 65,
+      "centerPixels": [
+        500,
+        850
+      ],
+      "depthM": 101.0148041589571,
+      "crossSampleMPerImagePixel": 0.07834724454033622,
+      "rangeSampleMPerImagePixel": 0.6693675913550042,
+      "apparentMedianWavelengthM": 1.2683959505611337,
+      "directionalConcentration": 0.8164409655357325,
+      "dominantLuminanceGradientAxisDegFromCameraCross": -1.1811385536163221,
+      "highPassLumaStdSRGB": 0.020060593622345503,
+      "lumaMeanSRGB": 0.7228270739427758,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 65,
+      "centerPixels": [
+        610,
+        890
+      ],
+      "depthM": 78.16282755526659,
+      "crossSampleMPerImagePixel": 0.0616353924040486,
+      "rangeSampleMPerImagePixel": 0.4049790401814451,
+      "apparentMedianWavelengthM": 1.6,
+      "directionalConcentration": 0.5504673191582024,
+      "dominantLuminanceGradientAxisDegFromCameraCross": 18.310186519788594,
+      "highPassLumaStdSRGB": 0.023417295106422084,
+      "lumaMeanSRGB": 0.7397152649341732,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 67,
+      "centerPixels": [
+        170,
+        965
+      ],
+      "depthM": 66.5871001748294,
+      "crossSampleMPerImagePixel": 0.045886572009051545,
+      "rangeSampleMPerImagePixel": 0.24518869398011753,
+      "apparentMedianWavelengthM": 1.5689290811054724,
+      "directionalConcentration": 0.4713655280865037,
+      "dominantLuminanceGradientAxisDegFromCameraCross": 15.431839381455786,
+      "highPassLumaStdSRGB": 0.030625425719232654,
+      "lumaMeanSRGB": 0.7259351166599466,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 67,
+      "centerPixels": [
+        470,
+        985
+      ],
+      "depthM": 56.77584713364274,
+      "crossSampleMPerImagePixel": 0.04263825240338367,
+      "rangeSampleMPerImagePixel": 0.19229889284436494,
+      "apparentMedianWavelengthM": 1.3719886811400706,
+      "directionalConcentration": 0.4048710882113064,
+      "dominantLuminanceGradientAxisDegFromCameraCross": 56.77949912766306,
+      "highPassLumaStdSRGB": 0.04454224220500949,
+      "lumaMeanSRGB": 0.7129106094263574,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 67,
+      "centerPixels": [
+        655,
+        1010
+      ],
+      "depthM": 50.595476310664296,
+      "crossSampleMPerImagePixel": 0.03917200943033246,
+      "rangeSampleMPerImagePixel": 0.1560375838887375,
+      "apparentMedianWavelengthM": 1.1094003924504583,
+      "directionalConcentration": 0.3023660754921529,
+      "dominantLuminanceGradientAxisDegFromCameraCross": 32.57025682022285,
+      "highPassLumaStdSRGB": 0.055114272297362245,
+      "lumaMeanSRGB": 0.7144185841223863,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 69,
+      "centerPixels": [
+        160,
+        970
+      ],
+      "depthM": 68.95087107671164,
+      "crossSampleMPerImagePixel": 0.047309587311295045,
+      "rangeSampleMPerImagePixel": 0.2490026414824733,
+      "apparentMedianWavelengthM": 1.5689290811054724,
+      "directionalConcentration": 0.5507731176367788,
+      "dominantLuminanceGradientAxisDegFromCameraCross": 9.687472609928932,
+      "highPassLumaStdSRGB": 0.03164168783421677,
+      "lumaMeanSRGB": 0.7239276377252177,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 69,
+      "centerPixels": [
+        470,
+        990
+      ],
+      "depthM": 58.678203005234444,
+      "crossSampleMPerImagePixel": 0.044018771544395804,
+      "rangeSampleMPerImagePixel": 0.1950847021619706,
+      "apparentMedianWavelengthM": 1.3333333333333333,
+      "directionalConcentration": 0.28610645560661274,
+      "dominantLuminanceGradientAxisDegFromCameraCross": -11.417056370920239,
+      "highPassLumaStdSRGB": 0.03619446744477888,
+      "lumaMeanSRGB": 0.7072695085325116,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    },
+    {
+      "camera": 69,
+      "centerPixels": [
+        650,
+        1010
+      ],
+      "depthM": 53.197374798617425,
+      "crossSampleMPerImagePixel": 0.041155994597492314,
+      "rangeSampleMPerImagePixel": 0.16407457534485165,
+      "apparentMedianWavelengthM": 1.1764307605881201,
+      "directionalConcentration": 0.2505086175267318,
+      "dominantLuminanceGradientAxisDegFromCameraCross": -14.781482702219746,
+      "highPassLumaStdSRGB": 0.033841964619801115,
+      "lumaMeanSRGB": 0.709989712205874,
+      "note": "Apparent luma texture, specular/reflection/geometry mixed; approximate plane and perspective sampling."
+    }
+  ],
+  "medianApparentWavelengthM": 1.3526610072367018,
+  "medianLocalHighPassContrast": 0.027591691694536093,
+  "limits": "Cannot separate actual waves from view-dependent reflected light. No amplitude, wind, fluid simulation or exact wave phase estimated. Use as qualitative spatial-scale and contrast check for newly authored procedural wave field."
+}

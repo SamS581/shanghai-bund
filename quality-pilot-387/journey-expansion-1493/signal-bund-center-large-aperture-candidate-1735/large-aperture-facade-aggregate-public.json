@@ -1,0 +1,733 @@
+{
+  "mesh": "large-aperture-facade.obj",
+  "coordinateSystem": "Blender world meters, Z-up, assumes CP1719 affine already applied to 16 scoped 873 objects",
+  "preserveExistingCore": true,
+  "disableExistingReliefObjects": [
+    "873 main tower pane and masonry relief",
+    "873 corner wing 3 pane and masonry relief",
+    "873 corner wing 2 pane and masonry relief",
+    "873 corner wing 1 pane and masonry relief",
+    "873 corner wing 0 pane and masonry relief",
+    "873 central upper shaft pane and masonry relief"
+  ],
+  "preserveCrownAndOriginalTerminalPiers": true,
+  "candidateVertices": 89056,
+  "candidateFaces": 22264,
+  "candidateGlassQuads": 2204,
+  "maxDepthM": 0.42,
+  "faces": [
+    {
+      "core": "873 main tower solid core",
+      "side": 0,
+      "faceWidthM": 33.26587677001953,
+      "stories": 43,
+      "storyPitchM": 3.6372093045434286,
+      "openingCount": 246,
+      "openingFaceAreaFraction": 0.4821672737598419,
+      "bayCenterFractions": [
+        [
+          0.09999999999999998,
+          0.065,
+          "regular"
+        ],
+        [
+          0.25,
+          0.105,
+          "tall"
+        ],
+        [
+          0.4,
+          0.085,
+          "slot"
+        ],
+        [
+          0.56,
+          0.155,
+          "central"
+        ],
+        [
+          0.6799999999999999,
+          0.027,
+          "slot"
+        ],
+        [
+          0.77,
+          0.09,
+          "tall"
+        ],
+        [
+          0.9299999999999999,
+          0.085,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.385,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 main tower solid core",
+      "side": 1,
+      "faceWidthM": 33.26587677001953,
+      "stories": 43,
+      "storyPitchM": 3.6372093045434286,
+      "openingCount": 246,
+      "openingFaceAreaFraction": 0.4818558692932129,
+      "bayCenterFractions": [
+        [
+          0.07,
+          0.085,
+          "regular"
+        ],
+        [
+          0.23,
+          0.09,
+          "tall"
+        ],
+        [
+          0.32,
+          0.027,
+          "slot"
+        ],
+        [
+          0.44,
+          0.155,
+          "central"
+        ],
+        [
+          0.6,
+          0.085,
+          "slot"
+        ],
+        [
+          0.75,
+          0.105,
+          "tall"
+        ],
+        [
+          0.9,
+          0.065,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.385,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 main tower solid core",
+      "side": 2,
+      "faceWidthM": 33.26585006713867,
+      "stories": 43,
+      "storyPitchM": 3.6372093045434286,
+      "openingCount": 246,
+      "openingFaceAreaFraction": 0.48216715455055237,
+      "bayCenterFractions": [
+        [
+          0.09999999999999998,
+          0.065,
+          "regular"
+        ],
+        [
+          0.25,
+          0.105,
+          "tall"
+        ],
+        [
+          0.4,
+          0.085,
+          "slot"
+        ],
+        [
+          0.56,
+          0.155,
+          "central"
+        ],
+        [
+          0.6799999999999999,
+          0.027,
+          "slot"
+        ],
+        [
+          0.77,
+          0.09,
+          "tall"
+        ],
+        [
+          0.9299999999999999,
+          0.085,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.385,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 main tower solid core",
+      "side": 3,
+      "faceWidthM": 33.26586151123047,
+      "stories": 43,
+      "storyPitchM": 3.6372093045434286,
+      "openingCount": 246,
+      "openingFaceAreaFraction": 0.48185601830482483,
+      "bayCenterFractions": [
+        [
+          0.07,
+          0.085,
+          "regular"
+        ],
+        [
+          0.23,
+          0.09,
+          "tall"
+        ],
+        [
+          0.32,
+          0.027,
+          "slot"
+        ],
+        [
+          0.44,
+          0.155,
+          "central"
+        ],
+        [
+          0.6,
+          0.085,
+          "slot"
+        ],
+        [
+          0.75,
+          0.105,
+          "tall"
+        ],
+        [
+          0.9,
+          0.065,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.385,
+      "evidence": "source-constrained front pattern"
+    },
+    {
+      "core": "873 corner wing 3 solid core",
+      "side": 0,
+      "faceWidthM": 7.207584381103516,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188584506511688,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 3 solid core",
+      "side": 1,
+      "faceWidthM": 7.207578182220459,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188584506511688,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 3 solid core",
+      "side": 2,
+      "faceWidthM": 7.207584381103516,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188584506511688,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 3 solid core",
+      "side": 3,
+      "faceWidthM": 7.207578182220459,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188584506511688,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 2 solid core",
+      "side": 0,
+      "faceWidthM": 7.20763635635376,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.2218855917453766,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 2 solid core",
+      "side": 1,
+      "faceWidthM": 7.207610607147217,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188593447208405,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 2 solid core",
+      "side": 2,
+      "faceWidthM": 7.20763635635376,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.2218855917453766,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 2 solid core",
+      "side": 3,
+      "faceWidthM": 7.207610607147217,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188593447208405,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 1 solid core",
+      "side": 0,
+      "faceWidthM": 7.20763635635376,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.2218855917453766,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 1 solid core",
+      "side": 1,
+      "faceWidthM": 7.207610607147217,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188593447208405,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 1 solid core",
+      "side": 2,
+      "faceWidthM": 7.20763635635376,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.2218855917453766,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 1 solid core",
+      "side": 3,
+      "faceWidthM": 7.207610607147217,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188593447208405,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 0 solid core",
+      "side": 0,
+      "faceWidthM": 7.20763635635376,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.2218855917453766,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 0 solid core",
+      "side": 1,
+      "faceWidthM": 7.207610607147217,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188593447208405,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 0 solid core",
+      "side": 2,
+      "faceWidthM": 7.20763635635376,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.2218855917453766,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 corner wing 0 solid core",
+      "side": 3,
+      "faceWidthM": 7.207610607147217,
+      "stories": 36,
+      "storyPitchM": 3.5972222222222223,
+      "openingCount": 72,
+      "openingFaceAreaFraction": 0.22188593447208405,
+      "bayCenterFractions": [
+        [
+          0.27,
+          0.185,
+          "regular"
+        ],
+        [
+          0.73,
+          0.185,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.225,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 central upper shaft solid core",
+      "side": 0,
+      "faceWidthM": 25.087989807128906,
+      "stories": 5,
+      "storyPitchM": 3.4607879638671877,
+      "openingCount": 17,
+      "openingFaceAreaFraction": 0.45306020975112915,
+      "bayCenterFractions": [
+        [
+          0.18000000000000005,
+          0.12,
+          "regular"
+        ],
+        [
+          0.36,
+          0.075,
+          "long"
+        ],
+        [
+          0.54,
+          0.18,
+          "central"
+        ],
+        [
+          0.72,
+          0.075,
+          "long"
+        ],
+        [
+          0.89,
+          0.115,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.345,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 central upper shaft solid core",
+      "side": 1,
+      "faceWidthM": 25.781057357788086,
+      "stories": 5,
+      "storyPitchM": 3.4607879638671877,
+      "openingCount": 17,
+      "openingFaceAreaFraction": 0.45306017994880676,
+      "bayCenterFractions": [
+        [
+          0.11,
+          0.115,
+          "regular"
+        ],
+        [
+          0.28,
+          0.075,
+          "long"
+        ],
+        [
+          0.46,
+          0.18,
+          "central"
+        ],
+        [
+          0.64,
+          0.075,
+          "long"
+        ],
+        [
+          0.82,
+          0.12,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.345,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 central upper shaft solid core",
+      "side": 2,
+      "faceWidthM": 25.087989807128906,
+      "stories": 5,
+      "storyPitchM": 3.4607879638671877,
+      "openingCount": 17,
+      "openingFaceAreaFraction": 0.45306020975112915,
+      "bayCenterFractions": [
+        [
+          0.18000000000000005,
+          0.12,
+          "regular"
+        ],
+        [
+          0.36,
+          0.075,
+          "long"
+        ],
+        [
+          0.54,
+          0.18,
+          "central"
+        ],
+        [
+          0.72,
+          0.075,
+          "long"
+        ],
+        [
+          0.89,
+          0.115,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.345,
+      "evidence": "approximate grouped physical context"
+    },
+    {
+      "core": "873 central upper shaft solid core",
+      "side": 3,
+      "faceWidthM": 25.781057357788086,
+      "stories": 5,
+      "storyPitchM": 3.4607879638671877,
+      "openingCount": 17,
+      "openingFaceAreaFraction": 0.45306017994880676,
+      "bayCenterFractions": [
+        [
+          0.11,
+          0.115,
+          "regular"
+        ],
+        [
+          0.28,
+          0.075,
+          "long"
+        ],
+        [
+          0.46,
+          0.18,
+          "central"
+        ],
+        [
+          0.64,
+          0.075,
+          "long"
+        ],
+        [
+          0.82,
+          0.12,
+          "regular"
+        ]
+      ],
+      "revealDepthM": 0.345,
+      "evidence": "approximate grouped physical context"
+    }
+  ],
+  "limits": "Main visible front source-informed dark aperture spacing and width, grouped alternating tall slots; all opaque structural geometry remains attached to exact affine core, no cut into original core. Width/depth/group placement approximate rather than surveyed. Unseen faces inferred. No crown or collar altitude correction. Do not use along with prior pane/collar candidates. Check reserve projection/actual render before selection."
+}

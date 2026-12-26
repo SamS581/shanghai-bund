@@ -1,0 +1,109 @@
+{
+  "method": "manual dark surface edge intervals on 4cm exact scene mesh orthorectifications; no reserve colors fitted, reserve geometry only. Topdowns near stair partly distort and source center disagreement cannot justify centimeter accuracy.",
+  "stripeRows": [
+    {
+      "bandIndex": 0,
+      "centerStationM_atCrossOffsetMinus6": -9.090967741935485,
+      "widthMedianM": 1.48,
+      "widthRangeM": [
+        1.48,
+        1.48
+      ],
+      "orientationRelativeToTransverseDeg": -0.7392593554078317,
+      "trainViews": 1,
+      "edgeMarks": 2,
+      "centerScatterM": 0.0
+    },
+    {
+      "bandIndex": 1,
+      "centerStationM_atCrossOffsetMinus6": -3.8999999999999995,
+      "widthMedianM": 0.62,
+      "widthRangeM": [
+        0.6,
+        0.64
+      ],
+      "orientationRelativeToTransverseDeg": 0.0,
+      "trainViews": 3,
+      "edgeMarks": 6,
+      "centerScatterM": 0.08000000000000096
+    },
+    {
+      "bandIndex": 2,
+      "centerStationM_atCrossOffsetMinus6": 1.7596810207336522,
+      "widthMedianM": 1.52,
+      "widthRangeM": [
+        1.44,
+        1.56
+      ],
+      "orientationRelativeToTransverseDeg": 0.0018276165707704624,
+      "trainViews": 5,
+      "edgeMarks": 9,
+      "centerScatterM": 0.2003419457735256
+    },
+    {
+      "bandIndex": 3,
+      "centerStationM_atCrossOffsetMinus6": 6.940000000000001,
+      "widthMedianM": 0.64,
+      "widthRangeM": [
+        0.6,
+        0.64
+      ],
+      "orientationRelativeToTransverseDeg": null,
+      "trainViews": 4,
+      "edgeMarks": 4,
+      "centerScatterM": 0.06999999999999851
+    },
+    {
+      "bandIndex": 4,
+      "centerStationM_atCrossOffsetMinus6": 12.26,
+      "widthMedianM": 0.64,
+      "widthRangeM": [
+        0.6,
+        0.68
+      ],
+      "orientationRelativeToTransverseDeg": null,
+      "trainViews": 2,
+      "edgeMarks": 2,
+      "centerScatterM": 0.08000000000000007
+    },
+    {
+      "bandIndex": 5,
+      "centerStationM_atCrossOffsetMinus6": 17.270000000000003,
+      "widthMedianM": 0.6,
+      "widthRangeM": [
+        0.56,
+        0.64
+      ],
+      "orientationRelativeToTransverseDeg": null,
+      "trainViews": 4,
+      "edgeMarks": 4,
+      "centerScatterM": 0.040000000000000924,
+      "heldOut69CenterErrorM": 1.1499999999999986
+    },
+    {
+      "bandIndex": 6,
+      "centerStationM_atCrossOffsetMinus6": 23.119999999999997,
+      "widthMedianM": 1.04,
+      "widthRangeM": [
+        0.56,
+        1.04
+      ],
+      "orientationRelativeToTransverseDeg": null,
+      "trainViews": 3,
+      "edgeMarks": 3,
+      "centerScatterM": 0.04000000000000625,
+      "heldOut69CenterErrorM": 0.05999999999999517
+    }
+  ],
+  "centerIntervalsM": [
+    5.190967741935485,
+    5.659681020733652,
+    5.1803189792663495,
+    5.3199999999999985,
+    5.010000000000003,
+    5.849999999999994
+  ],
+  "medianSpacingM": 5.255483870967742,
+  "scope": "local 32m strip; not exact pattern on entire promenade",
+  "orientation": "near transverse; local drift and curvature must not be extrapolated"
+}

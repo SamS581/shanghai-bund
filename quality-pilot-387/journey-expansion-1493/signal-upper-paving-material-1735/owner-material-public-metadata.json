@@ -1,0 +1,308 @@
+{
+  "purpose": "Owner-only polygon-material interior texture derivatives, no persons or source photos embedded. Nine stone variants, native samples retain actual stone optical texture; exposure correction 1.18 linear guessed, no calibrated albedo/roughness/height claim. Use dark joint shader separately.",
+  "materials": [
+    {
+      "id": "light01",
+      "class": "light",
+      "nativeSampleMPerPixel": 0.0035,
+      "sourceInteriorSizeM": [
+        0.49,
+        1.043
+      ],
+      "candidateUV": "Map once per individual approx .60x1.20m slab interior, do not repeat at arbitrary scale; or sample periodic tile detail with mirror/rotation not across joints.",
+      "observedSrgbMedian": [
+        0.5215686274509804,
+        0.5098039215686274,
+        0.5333333333333333
+      ],
+      "observedLinearMedian": [
+        0.23455058216100522,
+        0.2232279573168085,
+        0.24620132670783548
+      ],
+      "normalizedCandidateLinearMedian": [
+        0.2763437337102341,
+        0.262847743323535,
+        0.29084323134374535
+      ],
+      "highpassSrgbRMS": 0.031146810862973582,
+      "files": {
+        "baseColor": "light01-basecolor-private.png",
+        "roughness": "light01-roughness-private.png",
+        "height": "light01-height-private.png"
+      },
+      "heightRangeInterpretation": "1.25mm black-to-white full height scale, actual content spans approximately 0.5mm; inferred, start bump strength low."
+    },
+    {
+      "id": "light02",
+      "class": "light",
+      "nativeSampleMPerPixel": 0.0035,
+      "sourceInteriorSizeM": [
+        0.4935,
+        1.057
+      ],
+      "candidateUV": "Map once per individual approx .60x1.20m slab interior, do not repeat at arbitrary scale; or sample periodic tile detail with mirror/rotation not across joints.",
+      "observedSrgbMedian": [
+        0.5019607843137255,
+        0.5019607843137255,
+        0.5254901960784314
+      ],
+      "observedLinearMedian": [
+        0.21586050011389926,
+        0.21586050011389926,
+        0.238397573812271
+      ],
+      "normalizedCandidateLinearMedian": [
+        0.25530147321732194,
+        0.2550747059357152,
+        0.2824426059035822
+      ],
+      "highpassSrgbRMS": 0.042227329540003036,
+      "files": {
+        "baseColor": "light02-basecolor-private.png",
+        "roughness": "light02-roughness-private.png",
+        "height": "light02-height-private.png"
+      },
+      "heightRangeInterpretation": "1.25mm black-to-white full height scale, actual content spans approximately 0.5mm; inferred, start bump strength low."
+    },
+    {
+      "id": "light03",
+      "class": "light-green",
+      "nativeSampleMPerPixel": 0.0035,
+      "sourceInteriorSizeM": [
+        0.4865,
+        1.0395
+      ],
+      "candidateUV": "Map once per individual approx .60x1.20m slab interior, do not repeat at arbitrary scale; or sample periodic tile detail with mirror/rotation not across joints.",
+      "observedSrgbMedian": [
+        0.4470588235294118,
+        0.4745098039215686,
+        0.47843137254901963
+      ],
+      "observedLinearMedian": [
+        0.16826940018969075,
+        0.19120168274079138,
+        0.1946178304415758
+      ],
+      "normalizedCandidateLinearMedian": [
+        0.19808525067850313,
+        0.22589052920096878,
+        0.22885950285660622
+      ],
+      "highpassSrgbRMS": 0.05214867281690612,
+      "files": {
+        "baseColor": "light03-basecolor-private.png",
+        "roughness": "light03-roughness-private.png",
+        "height": "light03-height-private.png"
+      },
+      "heightRangeInterpretation": "1.25mm black-to-white full height scale, actual content spans approximately 0.5mm; inferred, start bump strength low."
+    },
+    {
+      "id": "light04",
+      "class": "light-green",
+      "nativeSampleMPerPixel": 0.0035,
+      "sourceInteriorSizeM": [
+        0.46900000000000003,
+        1.05
+      ],
+      "candidateUV": "Map once per individual approx .60x1.20m slab interior, do not repeat at arbitrary scale; or sample periodic tile detail with mirror/rotation not across joints.",
+      "observedSrgbMedian": [
+        0.49411764705882355,
+        0.5098039215686274,
+        0.5176470588235295
+      ],
+      "observedLinearMedian": [
+        0.20863687014525575,
+        0.2232279573168085,
+        0.23074004852434915
+      ],
+      "normalizedCandidateLinearMedian": [
+        0.24702169828178328,
+        0.2638025025985565,
+        0.2736246927229983
+      ],
+      "highpassSrgbRMS": 0.03410136217233236,
+      "files": {
+        "baseColor": "light04-basecolor-private.png",
+        "roughness": "light04-roughness-private.png",
+        "height": "light04-height-private.png"
+      },
+      "heightRangeInterpretation": "1.25mm black-to-white full height scale, actual content spans approximately 0.5mm; inferred, start bump strength low."
+    },
+    {
+      "id": "light05",
+      "class": "light",
+      "nativeSampleMPerPixel": 0.0035,
+      "sourceInteriorSizeM": [
+        0.4865,
+        1.022
+      ],
+      "candidateUV": "Map once per individual approx .60x1.20m slab interior, do not repeat at arbitrary scale; or sample periodic tile detail with mirror/rotation not across joints.",
+      "observedSrgbMedian": [
+        0.5137254901960784,
+        0.5411764705882353,
+        0.5529411764705883
+      ],
+      "observedLinearMedian": [
+        0.22696587351009836,
+        0.25415209433082675,
+        0.26635560480286247
+      ],
+      "normalizedCandidateLinearMedian": [
+        0.26685792682509796,
+        0.2988993238435632,
+        0.3136497599496576
+      ],
+      "highpassSrgbRMS": 0.03840693120712939,
+      "files": {
+        "baseColor": "light05-basecolor-private.png",
+        "roughness": "light05-roughness-private.png",
+        "height": "light05-height-private.png"
+      },
+      "heightRangeInterpretation": "1.25mm black-to-white full height scale, actual content spans approximately 0.5mm; inferred, start bump strength low."
+    },
+    {
+      "id": "light06",
+      "class": "light",
+      "nativeSampleMPerPixel": 0.0035,
+      "sourceInteriorSizeM": [
+        0.47600000000000003,
+        1.0150000000000001
+      ],
+      "candidateUV": "Map once per individual approx .60x1.20m slab interior, do not repeat at arbitrary scale; or sample periodic tile detail with mirror/rotation not across joints.",
+      "observedSrgbMedian": [
+        0.5215686274509804,
+        0.5215686274509804,
+        0.5450980392156862
+      ],
+      "observedLinearMedian": [
+        0.23455058216100522,
+        0.23455058216100522,
+        0.25818285292159576
+      ],
+      "normalizedCandidateLinearMedian": [
+        0.2762310332367556,
+        0.2769787827936643,
+        0.30358672909805473
+      ],
+      "highpassSrgbRMS": 0.03312857847325008,
+      "files": {
+        "baseColor": "light06-basecolor-private.png",
+        "roughness": "light06-roughness-private.png",
+        "height": "light06-height-private.png"
+      },
+      "heightRangeInterpretation": "1.25mm black-to-white full height scale, actual content spans approximately 0.5mm; inferred, start bump strength low."
+    },
+    {
+      "id": "dark01",
+      "class": "dark",
+      "nativeSampleMPerPixel": 0.003,
+      "sourceInteriorSizeM": [
+        0.549,
+        0.807
+      ],
+      "candidateUV": "Map once per individual approx .60x1.20m slab interior, do not repeat at arbitrary scale; or sample periodic tile detail with mirror/rotation not across joints.",
+      "observedSrgbMedian": [
+        0.4117647058823529,
+        0.43529411764705883,
+        0.47058823529411764
+      ],
+      "observedLinearMedian": [
+        0.14126329114027164,
+        0.1589608350608804,
+        0.18782077230067787
+      ],
+      "normalizedCandidateLinearMedian": [
+        0.16675201786905827,
+        0.18720784905173232,
+        0.2219489358165166
+      ],
+      "highpassSrgbRMS": 0.016252129855311694,
+      "files": {
+        "baseColor": "dark01-basecolor-private.png",
+        "roughness": "dark01-roughness-private.png",
+        "height": "dark01-height-private.png"
+      },
+      "heightRangeInterpretation": "1.25mm black-to-white full height scale, actual content spans approximately 0.5mm; inferred, start bump strength low."
+    },
+    {
+      "id": "dark02",
+      "class": "dark",
+      "nativeSampleMPerPixel": 0.0035,
+      "sourceInteriorSizeM": [
+        0.5985,
+        1.036
+      ],
+      "candidateUV": "Map once per individual approx .60x1.20m slab interior, do not repeat at arbitrary scale; or sample periodic tile detail with mirror/rotation not across joints.",
+      "observedSrgbMedian": [
+        0.45098039215686275,
+        0.4666666666666667,
+        0.5058823529411764
+      ],
+      "observedLinearMedian": [
+        0.1714411007328226,
+        0.184474994500441,
+        0.2195261997292692
+      ],
+      "normalizedCandidateLinearMedian": [
+        0.20195374652547654,
+        0.2182711476722632,
+        0.25880083916918206
+      ],
+      "highpassSrgbRMS": 0.020810505138565798,
+      "files": {
+        "baseColor": "dark02-basecolor-private.png",
+        "roughness": "dark02-roughness-private.png",
+        "height": "dark02-height-private.png"
+      },
+      "heightRangeInterpretation": "1.25mm black-to-white full height scale, actual content spans approximately 0.5mm; inferred, start bump strength low."
+    }
+  ],
+  "recommendedSlabGrout": {
+    "alongM": 0.6,
+    "acrossM": 1.2,
+    "gapM": 0.009,
+    "gapColorLinear": [
+      0.07,
+      0.075,
+      0.07
+    ],
+    "gapRoughness": 0.9,
+    "bevelM": 0.0015,
+    "recessM": 0.002,
+    "limits": "Slab spacings and optical grout supported; bevel/recess/color physically plausible estimates, not measured."
+  },
+  "rejected": "dark03 was visibly too blurred and close in value to the light slab; excluded from selected material variants.",
+  "worldFrame": {
+    "originXZ": [
+      205.17313072867114,
+      526.7780403948572
+    ],
+    "alongSouthAxisXZ": [
+      0.5424092834143291,
+      0.8401143786806378
+    ],
+    "crossRiverAxisXZ": [
+      0.8401143786806378,
+      -0.5424092834143291
+    ],
+    "slabPhaseLocalM": [
+      -2.48,
+      -1.96
+    ],
+    "phaseScope": "near C62 patch, not guaranteed exact over entire path; use continuity with local stripe measurements"
+  },
+  "optionalExactOwnerPatch": {
+    "file": "close-light-62-private.png",
+    "sBoundsM": [
+      -2.85,
+      -0.15
+    ],
+    "tBoundsM": [
+      -2.2,
+      2.0
+    ],
+    "sampleM": 0.0035,
+    "limit": "native rectified appearance from near-nadir source62, source63 corroborates slab geometry/color relationships but sharper detail is from one training view. This is a source-private directly mapped color candidate, not measured PBR albedo."
+  }
+}
