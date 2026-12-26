@@ -1,0 +1,5 @@
+# CP721 — independently validated dusk paving palette
+
+All ten actual corrected dusk comparison frames completed and were denoised, using four frozen whole-photo source appearance reserves and one translated walking-height location. Across 514,768 predefined static ground-mask pixels, weighted RGB error decreased from 0.09421 to 0.06386 (32.22%); each of the four independent views improved by 14.95–48.95%. Relative high-pass grain error also decreased in all four. Unlike the rejected day-derived palette at dusk, the new source-informed physical palette preserves warmer concrete tone and the measured stripe placement. The stone remains visibly too smooth; visitors are intentionally disabled in the static source comparisons, and the synthetic scene is not lifelike yet.
+
+The new dusk-only selection wrapper is prepared for the integrated physical WIP, with original frozen benchmark composition untouched. Actual cross-mode and crowd-inclusive integrated tests remain pending. The separate material-spectrum grain and individual lamp candidates are being evaluated independently before composition.

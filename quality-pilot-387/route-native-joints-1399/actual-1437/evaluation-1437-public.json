@@ -1,0 +1,146 @@
+{
+  "rows": [
+    {
+      "case": "reserve-00",
+      "actual": true,
+      "walkingEye": false,
+      "variants": [
+        "calibrated"
+      ],
+      "fixedStaticGroundPixels": 96187,
+      "actualSourceRelativeHighpassRMS": 0.05399838541565944,
+      "scores": {
+        "off": {
+          "staticMAE": 0.08227350562810898,
+          "sourceRelativeHighpassRMS": 0.016595895052811244,
+          "sourceGrainError": 0.03740249036284819,
+          "meanRGB": [
+            0.47648268938064575,
+            0.4821203052997589,
+            0.5226601958274841
+          ]
+        },
+        "calibrated": {
+          "staticMAE": 0.06986448913812637,
+          "sourceRelativeHighpassRMS": 0.02420757836391375,
+          "sourceGrainError": 0.02979080705174569,
+          "meanRGB": [
+            0.4685503840446472,
+            0.4470612406730652,
+            0.4562264084815979
+          ]
+        }
+      },
+      "bestCandidateRGBReductionPct": 15.082639782086826
+    },
+    {
+      "case": "reserve-02",
+      "actual": true,
+      "walkingEye": false,
+      "variants": [
+        "calibrated"
+      ],
+      "fixedStaticGroundPixels": 153898,
+      "actualSourceRelativeHighpassRMS": 0.10436806218284207,
+      "scores": {
+        "off": {
+          "staticMAE": 0.08041899651288986,
+          "sourceRelativeHighpassRMS": 0.015767828952450835,
+          "sourceGrainError": 0.08860023323039123,
+          "meanRGB": [
+            0.5353201031684875,
+            0.5370744466781616,
+            0.5765140056610107
+          ]
+        },
+        "calibrated": {
+          "staticMAE": 0.06839951872825623,
+          "sourceRelativeHighpassRMS": 0.025733583250956038,
+          "sourceGrainError": 0.07863447893188603,
+          "meanRGB": [
+            0.4996393620967865,
+            0.4739028513431549,
+            0.4813670814037323
+          ]
+        }
+      },
+      "bestCandidateRGBReductionPct": 14.946067851900025
+    },
+    {
+      "case": "reserve-04",
+      "actual": true,
+      "walkingEye": false,
+      "variants": [
+        "calibrated"
+      ],
+      "fixedStaticGroundPixels": 104861,
+      "actualSourceRelativeHighpassRMS": 0.12649489231068936,
+      "scores": {
+        "off": {
+          "staticMAE": 0.10098851472139359,
+          "sourceRelativeHighpassRMS": 0.016874310074649193,
+          "sourceGrainError": 0.10962058223604017,
+          "meanRGB": [
+            0.6081268191337585,
+            0.5934728384017944,
+            0.627959668636322
+          ]
+        },
+        "calibrated": {
+          "staticMAE": 0.06324999779462814,
+          "sourceRelativeHighpassRMS": 0.022731046582820155,
+          "sourceGrainError": 0.1037638457278692,
+          "meanRGB": [
+            0.5426149964332581,
+            0.5153839588165283,
+            0.5272961854934692
+          ]
+        }
+      },
+      "bestCandidateRGBReductionPct": 37.36911769707496
+    },
+    {
+      "case": "reserve-06",
+      "actual": true,
+      "walkingEye": false,
+      "variants": [
+        "calibrated"
+      ],
+      "fixedStaticGroundPixels": 159822,
+      "actualSourceRelativeHighpassRMS": 0.12950921716855215,
+      "scores": {
+        "off": {
+          "staticMAE": 0.11023732274770737,
+          "sourceRelativeHighpassRMS": 0.017036445332866242,
+          "sourceGrainError": 0.11247277183568591,
+          "meanRGB": [
+            0.5400378108024597,
+            0.545746922492981,
+            0.5710846185684204
+          ]
+        },
+        "calibrated": {
+          "staticMAE": 0.05628059804439545,
+          "sourceRelativeHighpassRMS": 0.024279290005437177,
+          "sourceGrainError": 0.10522992716311498,
+          "meanRGB": [
+            0.5009962916374207,
+            0.47565168142318726,
+            0.4803016781806946
+          ]
+        }
+      },
+      "bestCandidateRGBReductionPct": 48.94596798835453
+    },
+    {
+      "case": "walk-central-dusk",
+      "actual": true,
+      "walkingEye": true,
+      "variants": [
+        "calibrated"
+      ],
+      "meanAbsChange": 0.03917175158858299
+    }
+  ],
+  "limits": "Actual physical rendered fixed whole source appearance reserves and translated walking-eyes. Variant independent static mask, texture grain and pixel RGB scores; scene realism not established by either metric alone."
+}
