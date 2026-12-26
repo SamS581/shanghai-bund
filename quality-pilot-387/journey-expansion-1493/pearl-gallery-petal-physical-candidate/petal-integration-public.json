@@ -1,0 +1,147 @@
+{
+  "coordinateFrame": "[x east,y up,z south] absolute, already shifted to 1546; convert to Blender [x,-z,y]. Do not apply old 1499 delta again.",
+  "preserveRetainedMesh": "1537 candidate complete physical Pearl tower (contains 1546 data through render_pearl_ring_refined_1551.py substitution); no cuts.",
+  "hideOnlyInNewCandidate": [
+    "1499 gallery",
+    "1537 stainless paired clamps"
+  ],
+  "oldBaseAlreadyHiddenBy1537": [
+    "measured pearlLandmark",
+    "Pearl support pier*"
+  ],
+  "groupCounts": {
+    "0": 7200,
+    "1": 16992,
+    "2": 7200,
+    "3": 7200,
+    "4": 50112,
+    "5": 9504,
+    "6": 8928,
+    "7": 1344
+  },
+  "selection": "Core groups 0,1,2,3,4. Optional 5 soffit and 6 dated inner screen. Always exclude 7 while retaining 1546 radial structural geometry.",
+  "faceIndex": "triangles array indexes vertices; material_ids maps exact materials array. material0 laminate effective transmission1 IOR1.49; material3 wall glass transmission1 IOR1.48; set actual BSDF Transmission Weight not alpha. All component normals outward and edge incidences two with opposite orientation.",
+  "renderCases": [
+    {
+      "case": "old-1551-camera-matched",
+      "worldCameraXYZ": [
+        847.9416540351156,
+        257.21999999999997,
+        -250.84762117693327
+      ],
+      "worldForward": [
+        0.35305725243424235,
+        -0.9356017189507423,
+        0.0
+      ],
+      "horizontalFovDeg": 78,
+      "groups": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "thetaDeg": 180.0,
+      "radialOffsetM": 22.7982414637843,
+      "note": "Exact 1551 old camera radius and forward, same nominal elevation and new 1546 axis; both prior and new geometry candidate no invented fixture layers."
+    },
+    {
+      "case": "glass-eye-west-outward",
+      "worldCameraXYZ": [
+        848.1835484485204,
+        257.21999999999997,
+        -250.84762117693327
+      ],
+      "worldForward": [
+        -0.9766444667050899,
+        -0.21486178267511977,
+        0.0
+      ],
+      "horizontalFovDeg": 78,
+      "groups": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "thetaDeg": 180.0,
+      "radialOffsetM": 22.556347050379465,
+      "note": "1.65m above narrower petal boundary. Optional soffit on, inspect skyline and rail."
+    },
+    {
+      "case": "opaque-inner-tangent",
+      "worldCameraXYZ": [
+        849.7835484485204,
+        257.21999999999997,
+        -250.84762117693327
+      ],
+      "worldForward": [
+        -0.26754170319931386,
+        -0.12421579077111,
+        -0.9555060828546923
+      ],
+      "horizontalFovDeg": 78,
+      "groups": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "thetaDeg": 180.0,
+      "radialOffsetM": 20.95634705037947,
+      "note": "1.65m above inner stone strip; optional inner screens included only for archival appearance trial, no known portal."
+    },
+    {
+      "case": "glass-neighbor-petal",
+      "worldCameraXYZ": [
+        848.1782321521621,
+        257.21999999999997,
+        -253.8179205062573
+      ],
+      "worldForward": [
+        -0.9682891379039268,
+        -0.21486178267511977,
+        -0.12747768339179832
+      ],
+      "horizontalFovDeg": 78,
+      "groups": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "thetaDeg": 187.5,
+      "radialOffsetM": 22.756347050379468,
+      "note": "Neighbor petal midpoint, about 3m along shore-facing arc; actual translated geometry test."
+    }
+  ],
+  "oldToNew": {
+    "oldOuterRadiusM": 23.8732414637843,
+    "oldInnerGlassRadiusM": 21.7232414637843,
+    "oldUniformWidthM": 2.15,
+    "newGlassInnerM": 21.68134705037947,
+    "newGlassOuterRangeM": [
+      23.43134705037947,
+      23.831347050379467
+    ],
+    "newOpacityStripM": 1.45,
+    "oldWallHeightEstimatedM": 2.48,
+    "newWallHeightInterpretationM": 1.9,
+    "oldUniformFloorCameraRadiusM": 22.7982414637843,
+    "sameOldCameraInsideNewGlassBand": true,
+    "oldActualSceneRayClearReported": 70,
+    "oldActualSceneRayTotalReported": 72,
+    "newAnalyticRayClearAgainst1546": 216,
+    "newAnalyticRayTotal": 216,
+    "comparisonWarning": "Old full-scene Blender raycast vs new analytical 1546-only checks are not directly equivalent. Hidden old objects may still interfere in actual render, rerun full ray audit."
+  },
+  "auditProcedure": "From each of 72 pane midpoint angles and .25/.5/.75 radial widths, world([x,Y-.075,z]) ray down for 1m; skip hide_render old objects but retain any actual hit. Check 721 nav floor rays at +1.65m and both glass/opaque strip. Actual camera outputs first, do not infer visual quality from analytics."
+}

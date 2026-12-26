@@ -1,0 +1,298 @@
+{
+  "inputCrossSupportedSamples": 85417,
+  "vegetationEligibleSamples": 14270,
+  "distinctReferenceVegetationVoxels": 1575,
+  "vegetationNearCorridorVoxels": 43,
+  "candidatePhysicalLeafTriangles": 45612,
+  "mapWallObservations": [
+    {
+      "osmWay": "178408816",
+      "name": "Union Building",
+      "edge": 2,
+      "wallLengthM": 27.350079547202323,
+      "rawNearPoints": 372,
+      "robustPoints": 351,
+      "referenceCameras": 6,
+      "signedMappedPlaneOffsetMedianM": 2.9234091616197944,
+      "offsetMedianAbsDeviationM": 0.853281258453765,
+      "observedY10_90": [
+        21.00005340576172,
+        23.879220962524414
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "178410323",
+      "name": "Asia Building",
+      "edge": 2,
+      "wallLengthM": 40.380257838060224,
+      "rawNearPoints": 6629,
+      "robustPoints": 5835,
+      "referenceCameras": 13,
+      "signedMappedPlaneOffsetMedianM": 2.046642757763977,
+      "offsetMedianAbsDeviationM": 1.2341801745539631,
+      "observedY10_90": [
+        8.960906219482421,
+        24.632411956787124
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "178410325",
+      "name": "Shanghai Club Building",
+      "edge": 4,
+      "wallLengthM": 36.855766685316595,
+      "rawNearPoints": 221,
+      "robustPoints": 148,
+      "referenceCameras": 12,
+      "signedMappedPlaneOffsetMedianM": 1.2572484064314124,
+      "offsetMedianAbsDeviationM": 1.534919658081274,
+      "observedY10_90": [
+        16.907458305358887,
+        22.241021347045898
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "439877626",
+      "name": "\u51ef\u77f3\u5927\u53a6",
+      "edge": 0,
+      "wallLengthM": 23.30823530964887,
+      "rawNearPoints": 94,
+      "robustPoints": 64,
+      "referenceCameras": 13,
+      "signedMappedPlaneOffsetMedianM": 0.8364943880892703,
+      "offsetMedianAbsDeviationM": 1.9039945041341007,
+      "observedY10_90": [
+        1.8396234154701239,
+        16.971465492248534
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "439877626",
+      "name": "\u51ef\u77f3\u5927\u53a6",
+      "edge": 1,
+      "wallLengthM": 20.661110104592336,
+      "rawNearPoints": 1163,
+      "robustPoints": 1025,
+      "referenceCameras": 20,
+      "signedMappedPlaneOffsetMedianM": -1.6554588961366274,
+      "offsetMedianAbsDeviationM": 1.1598605366750236,
+      "observedY10_90": [
+        1.5024121761322022,
+        14.444658851623535
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "440730276",
+      "name": "Gutzlaff Signal Tower",
+      "edge": 0,
+      "wallLengthM": 7.363672975109619,
+      "rawNearPoints": 1095,
+      "robustPoints": 782,
+      "referenceCameras": 25,
+      "signedMappedPlaneOffsetMedianM": -0.9146177562945886,
+      "offsetMedianAbsDeviationM": 1.4162661866528121,
+      "observedY10_90": [
+        3.854252934455872,
+        17.77341327667235
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "440730276",
+      "name": "Gutzlaff Signal Tower",
+      "edge": 1,
+      "wallLengthM": 20.119233722308326,
+      "rawNearPoints": 4858,
+      "robustPoints": 3841,
+      "referenceCameras": 26,
+      "signedMappedPlaneOffsetMedianM": -0.6377227815088304,
+      "offsetMedianAbsDeviationM": 0.6897202725418606,
+      "observedY10_90": [
+        -0.4916269779205322,
+        4.0918660163879395
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "440730276",
+      "name": "Gutzlaff Signal Tower",
+      "edge": 2,
+      "wallLengthM": 7.363672976434418,
+      "rawNearPoints": 74,
+      "robustPoints": 61,
+      "referenceCameras": 5,
+      "signedMappedPlaneOffsetMedianM": 4.223989227038752,
+      "offsetMedianAbsDeviationM": 0.2164375129148648,
+      "observedY10_90": [
+        -1.4663236141204834,
+        3.935424327850342
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "440730276",
+      "name": "Gutzlaff Signal Tower",
+      "edge": 3,
+      "wallLengthM": 20.11923372182815,
+      "rawNearPoints": 482,
+      "robustPoints": 460,
+      "referenceCameras": 17,
+      "signedMappedPlaneOffsetMedianM": 3.1439878264356884,
+      "offsetMedianAbsDeviationM": 0.7942696670447889,
+      "observedY10_90": [
+        -0.9802773952484131,
+        17.41826496124269
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "446933545",
+      "name": "\u4e1c\u65b9\u996d\u5e97",
+      "edge": 9,
+      "wallLengthM": 13.740405266964572,
+      "rawNearPoints": 958,
+      "robustPoints": 873,
+      "referenceCameras": 9,
+      "signedMappedPlaneOffsetMedianM": -1.1141991527791406,
+      "offsetMedianAbsDeviationM": 0.8650423200213615,
+      "observedY10_90": [
+        1.5705096960067748,
+        47.086487579345714
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "446933545",
+      "name": "\u4e1c\u65b9\u996d\u5e97",
+      "edge": 10,
+      "wallLengthM": 8.008952755261584,
+      "rawNearPoints": 1480,
+      "robustPoints": 1230,
+      "referenceCameras": 11,
+      "signedMappedPlaneOffsetMedianM": -0.3054161328073983,
+      "offsetMedianAbsDeviationM": 1.2363813686261125,
+      "observedY10_90": [
+        2.24759228229523,
+        51.34704627990723
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "446933545",
+      "name": "\u4e1c\u65b9\u996d\u5e97",
+      "edge": 11,
+      "wallLengthM": 34.93279344807951,
+      "rawNearPoints": 4500,
+      "robustPoints": 3919,
+      "referenceCameras": 11,
+      "signedMappedPlaneOffsetMedianM": 0.43271072791404064,
+      "offsetMedianAbsDeviationM": 1.1021428872084336,
+      "observedY10_90": [
+        9.654299926757812,
+        55.23477401733399
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "1156865542",
+      "name": "\u91d1\u5ef6\u5927\u697c",
+      "edge": 5,
+      "wallLengthM": 12.988295303104588,
+      "rawNearPoints": 398,
+      "robustPoints": 369,
+      "referenceCameras": 17,
+      "signedMappedPlaneOffsetMedianM": 2.857197584991676,
+      "offsetMedianAbsDeviationM": 0.9939626608130896,
+      "observedY10_90": [
+        -0.4763036489486692,
+        19.68909454345703
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "1156865543",
+      "name": "\u5149\u660e\u91d1\u878d\u5927\u53a6",
+      "edge": 1,
+      "wallLengthM": 32.481619911830165,
+      "rawNearPoints": 3340,
+      "robustPoints": 3068,
+      "referenceCameras": 17,
+      "signedMappedPlaneOffsetMedianM": -1.3036240049301762,
+      "offsetMedianAbsDeviationM": 0.9173499446874158,
+      "observedY10_90": [
+        18.161843872070314,
+        48.49653968811035
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "1156865543",
+      "name": "\u5149\u660e\u91d1\u878d\u5927\u53a6",
+      "edge": 2,
+      "wallLengthM": 55.661206676472034,
+      "rawNearPoints": 4205,
+      "robustPoints": 3201,
+      "referenceCameras": 18,
+      "signedMappedPlaneOffsetMedianM": 2.5436418599296635,
+      "offsetMedianAbsDeviationM": 1.325131139354287,
+      "observedY10_90": [
+        13.162334442138672,
+        47.189910888671875
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "1156865544",
+      "name": "",
+      "edge": 1,
+      "wallLengthM": 24.365741234946285,
+      "rawNearPoints": 197,
+      "robustPoints": 131,
+      "referenceCameras": 10,
+      "signedMappedPlaneOffsetMedianM": 3.4661935664655976,
+      "offsetMedianAbsDeviationM": 0.8486767407888216,
+      "observedY10_90": [
+        30.6843318939209,
+        52.20589828491211
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "1156865544",
+      "name": "",
+      "edge": 2,
+      "wallLengthM": 26.780633851934983,
+      "rawNearPoints": 3196,
+      "robustPoints": 2814,
+      "referenceCameras": 22,
+      "signedMappedPlaneOffsetMedianM": 2.060187935905487,
+      "offsetMedianAbsDeviationM": 1.180914016926187,
+      "observedY10_90": [
+        22.711753273010256,
+        33.1044864654541
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    },
+    {
+      "osmWay": "1156865544",
+      "name": "",
+      "edge": 3,
+      "wallLengthM": 29.68308470470931,
+      "rawNearPoints": 330,
+      "robustPoints": 267,
+      "referenceCameras": 10,
+      "signedMappedPlaneOffsetMedianM": 3.4287847975162853,
+      "offsetMedianAbsDeviationM": 0.7351904427663898,
+      "observedY10_90": [
+        11.26374855041504,
+        29.65325584411621
+      ],
+      "limits": "Candidate point support only; not roof/height or verified offset."
+    }
+  ],
+  "limits": "Cross-validated training stereo is uncertain. Candidate leaves are authored around corroborated centers, not leaf scans. Wall point summaries require independent camera/visual tests; no modifications selected."
+}

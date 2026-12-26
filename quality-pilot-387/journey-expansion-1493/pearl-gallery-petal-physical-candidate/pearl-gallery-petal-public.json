@@ -1,0 +1,1822 @@
+{
+  "status": "source-informed geometry candidate only, no actual physical render or route confirmation",
+  "axisXZ": [
+    870.7398954988998,
+    -250.84762117693327
+  ],
+  "nominalHeightAboveGradeM": 259,
+  "baseGradeY": -3.43,
+  "worldFloorY": 255.57,
+  "coordinateFrame": "1546 world x east/y up/z south",
+  "published": {
+    "moduleCount": 24,
+    "nominalCircumferenceM": 150,
+    "nominalMaxGlassWidthM": 2.15,
+    "otherReportedHeightM": 1.9,
+    "glassPlyCount": 3,
+    "secondaryWidthRangeM": [
+      1.75,
+      2.15
+    ],
+    "secondaryWholeCorridorWidthRangeM": [
+      3.2,
+      3.6
+    ]
+  },
+  "inferred": {
+    "profile": "r(theta)=R-0.20*cos(24 theta); phase=0 chosen, not measured; circumference interpreted outer glass edge",
+    "meanOuterRadiusM": 23.631347050379468,
+    "outerRadiusMinMaxM": [
+      23.43134705037947,
+      23.831347050379467
+    ],
+    "innerGlassRadiusM": 21.68134705037947,
+    "innerOpaqueRadiusM": 20.23134705037947,
+    "constantOpaqueBandWidthM": 1.45,
+    "subpanesPerModule": 3,
+    "glassPanes": 72,
+    "outerWallPanes": 72,
+    "wallTopInterpretationM": 1.9,
+    "estimatedWallPaneThicknessM": 0.02,
+    "estimatedSoffitM": 2.48,
+    "estimatedRailHeightM": 1.055,
+    "edgeDetails": "Seams, sill, clamps and vents modeled but exact profile/spacing inferred."
+  },
+  "laminate": {
+    "effectiveTotalAssumedThicknessM": 0.05500000000000001,
+    "plyCountSourceConfirmed": 3,
+    "interlayerCountSourceConfirmed": 2,
+    "schematicLayerThicknessM": [
+      0.017,
+      0.002,
+      0.017,
+      0.002,
+      0.017
+    ],
+    "fromTop": [
+      "glass",
+      "clear adhesive",
+      "glass",
+      "clear adhesive",
+      "glass"
+    ],
+    "film": "Thin sacrificial surface film confirmed by 2021 designer interview; thickness unknown, approximate via roughness only.",
+    "opticalChoice": "Main mesh uses single closed transmission slab, not stacked air gaps; actual material dispersion/index/thickness ungauged."
+  },
+  "counts": {
+    "vertices": 59136,
+    "triangles": 108480,
+    "minimumTriangleDoubleAreaM2": 3.366992314113304e-05,
+    "closedUndirectedEdges": 162720,
+    "allEdgesHaveTwoOppositeOrientedIncidences": true,
+    "perGroupTriangles": {
+      "0": 7200,
+      "1": 16992,
+      "2": 7200,
+      "3": 7200,
+      "4": 50112,
+      "5": 9504,
+      "6": 8928,
+      "7": 1344
+    }
+  },
+  "analyticWidthAudit": {
+    "sampleCount": 24001,
+    "outerArcLengthM": 149.99999999999994,
+    "glassWidthMinMaxM": [
+      1.75,
+      2.1499999999999986
+    ],
+    "overallWidthMinMaxM": [
+      3.1999999999999993,
+      3.599999999999998
+    ],
+    "exactModeledPlanAreaM2": 468.57847153531355,
+    "dimensionsAreEnvelope": "Edge trims/sills may cover small portions; not surveyed clear width. Secondary approximately 415m\u00b2 area statement differs from derived whole envelope: could refer to added area, another centerline or layout. Not simultaneously assumed exact."
+  },
+  "navigationCandidate": {
+    "sampleCount": 721,
+    "glassOnlyInsetWidthMinM": 1.370000000000001,
+    "closedLoopResidualM": 0.0,
+    "limits": "Numerical centerline and widths only; actual route access/guards and collision remain unverified."
+  },
+  "geometryRayAudit": {
+    "modeledPaneInteriorSamples": 216,
+    "newGlassTopHitsAnalytic": 216,
+    "oldConcreteAndOther1546Within1M": {
+      "None": 216
+    },
+    "perSample": [
+      {
+        "module": 0,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 0,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 0,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 0,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 0,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 0,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 0,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 0,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 0,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 1,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 1,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 1,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 1,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 1,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 1,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 1,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 1,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 1,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 2,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 2,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 2,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 2,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 2,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 2,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 2,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 2,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 2,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 3,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 3,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 3,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 3,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 3,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 3,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 3,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 3,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 3,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 4,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 4,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 4,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 4,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 4,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 4,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 4,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 4,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 4,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 5,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 5,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 5,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 5,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 5,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 5,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 5,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 5,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 5,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 6,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 6,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 6,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 6,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 6,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 6,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 6,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 6,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 6,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 7,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 7,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 7,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 7,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 7,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 7,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 7,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 7,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 7,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 8,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 8,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 8,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 8,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 8,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 8,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 8,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 8,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 8,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 9,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 9,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 9,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 9,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 9,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 9,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 9,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 9,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 9,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 10,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 10,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 10,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 10,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 10,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 10,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 10,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 10,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 10,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 11,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 11,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 11,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 11,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 11,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 11,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 11,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 11,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 11,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 12,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 12,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 12,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 12,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 12,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 12,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 12,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 12,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 12,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 13,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 13,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 13,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 13,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 13,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 13,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 13,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 13,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 13,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 14,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 14,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 14,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 14,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 14,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 14,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 14,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 14,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 14,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 15,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 15,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 15,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 15,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 15,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 15,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 15,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 15,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 15,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 16,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 16,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 16,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 16,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 16,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 16,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 16,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 16,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 16,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 17,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 17,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 17,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 17,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 17,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 17,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 17,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 17,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 17,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 18,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 18,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 18,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 18,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 18,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 18,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 18,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 18,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 18,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 19,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 19,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 19,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 19,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 19,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 19,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 19,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 19,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 19,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 20,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 20,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 20,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 20,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 20,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 20,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 20,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 20,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 20,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 21,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 21,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 21,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 21,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 21,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 21,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 21,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 21,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 21,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 22,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 22,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 22,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 22,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 22,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 22,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 22,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 22,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 22,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 23,
+        "subpane": 0,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 23,
+        "subpane": 0,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 23,
+        "subpane": 0,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 23,
+        "subpane": 1,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 23,
+        "subpane": 1,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 23,
+        "subpane": 1,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 23,
+        "subpane": 2,
+        "fraction": 0.25,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 23,
+        "subpane": 2,
+        "fraction": 0.5,
+        "hitMaterialId": null,
+        "belowM": null
+      },
+      {
+        "module": 23,
+        "subpane": 2,
+        "fraction": 0.75,
+        "hitMaterialId": null,
+        "belowM": null
+      }
+    ],
+    "limits": "Vertical ray-style barycentric analytic test against retained tower mesh only, not full Blender visibility, not transparent compositing nor other legacy objects."
+  },
+  "groups": {
+    "0": "closed effective laminated glass floor panes",
+    "1": "floor divider, sill and threshold",
+    "2": "continuous opaque inner walkway",
+    "3": "closed outer wall panes with ventilation gaps",
+    "4": "clamps, vertical jambs, outer rail",
+    "5": "estimated soffit and inset lights (optional)",
+    "6": "dated inner framed glazing (optional, no surveyed portal)",
+    "7": "optional underframe only; disable when retaining 1546 radial support geometry to prevent duplicates"
+  },
+  "materials": [
+    {
+      "name": "effective laminated floor glass (render approximation)",
+      "rgb": [
+        0.92,
+        0.98,
+        0.955
+      ],
+      "roughness": 0.032,
+      "metallic": 0.0,
+      "transmission": 1.0,
+      "ior": 1.49
+    },
+    {
+      "name": "blue-gray wide metal outer sill and seams",
+      "rgb": [
+        0.26,
+        0.31,
+        0.34
+      ],
+      "roughness": 0.33,
+      "metallic": 0.68
+    },
+    {
+      "name": "gray speckled stone inner walkway (procedural)",
+      "rgb": [
+        0.4,
+        0.41,
+        0.41
+      ],
+      "roughness": 0.53,
+      "metallic": 0.0
+    },
+    {
+      "name": "slight green transparent outer wall glazing",
+      "rgb": [
+        0.92,
+        0.98,
+        0.965
+      ],
+      "roughness": 0.042,
+      "metallic": 0.0,
+      "transmission": 1.0,
+      "ior": 1.48
+    },
+    {
+      "name": "stainless wall brackets/clamps and bolt heads",
+      "rgb": [
+        0.57,
+        0.6,
+        0.59
+      ],
+      "roughness": 0.27,
+      "metallic": 0.77
+    },
+    {
+      "name": "dark narrow continuous outer handrail",
+      "rgb": [
+        0.07,
+        0.075,
+        0.075
+      ],
+      "roughness": 0.38,
+      "metallic": 0.45
+    },
+    {
+      "name": "light gray metallic segmented soffit",
+      "rgb": [
+        0.61,
+        0.62,
+        0.61
+      ],
+      "roughness": 0.45,
+      "metallic": 0.4
+    },
+    {
+      "name": "black window frame rubber seams",
+      "rgb": [
+        0.045,
+        0.05,
+        0.052
+      ],
+      "roughness": 0.59,
+      "metallic": 0.0
+    },
+    {
+      "name": "thin brushed gray jamb and inner screen frame",
+      "rgb": [
+        0.42,
+        0.45,
+        0.46
+      ],
+      "roughness": 0.3,
+      "metallic": 0.65
+    },
+    {
+      "name": "underside radial tube supports, optional only",
+      "rgb": [
+        0.38,
+        0.39,
+        0.4
+      ],
+      "roughness": 0.47,
+      "metallic": 0.3
+    },
+    {
+      "name": "inferred inset downlight",
+      "rgb": [
+        0.88,
+        0.88,
+        0.83
+      ],
+      "roughness": 0.4,
+      "metallic": 0.0,
+      "emission": [
+        2.2,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "name": "edge low-reflectance sacrificial outer joint",
+      "rgb": [
+        0.14,
+        0.17,
+        0.18
+      ],
+      "roughness": 0.38,
+      "metallic": 0.1
+    }
+  ],
+  "sources": [
+    {
+      "type": "engineer interview",
+      "url": "https://www.archina.com/index.php?a=show&g=portal&id=2645&m=index",
+      "claim": "Designer Du Gang: 24 fan-shaped transparent modules integrated in 259m gallery."
+    },
+    {
+      "type": "designer interview through national broadcaster, 2021",
+      "url": "https://travel.cnr.cn/list/20210604/t20210604_525504793.shtml",
+      "claim": "Engineer Jiang Huancheng: petal plan, three laminated tempered sheets and sacrificial film."
+    },
+    {
+      "type": "historical public description, 2018",
+      "url": "https://m.thepaper.cn/newsDetail_forward_2275979",
+      "claim": "259m level, 150m circumference, 2.15m width, 1.9m height reported. Interpretation of exact circumference and height axes uncertain."
+    },
+    {
+      "type": "secondary 2017 report; not primary design drawing",
+      "url": "https://m.sohu.com/n/494883903/",
+      "claim": "Whole corridor width 3.2\u20133.6m, transparent portion 1.75\u20132.15m; total approximate 415m\u00b2. Width-range used as design target, exact variable profile still inferred."
+    },
+    {
+      "type": "tower operator via press, 2025",
+      "url": "https://www.thepaper.cn/newsDetail_forward_31047451",
+      "claim": "Three layers of tempered glass retained at 259m."
+    },
+    {
+      "type": "licensed reference, actual 2023 photograph visually inspected",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E6%96%B9%E6%98%8E%E7%8F%A0%E7%8E%BB%E7%92%83%E6%A0%88%E9%81%93.jpg",
+      "license": "CC BY-SA4.0",
+      "credit": "Lt2818, Sep17 2023, 9504x6336",
+      "sha256": "278596f5919c961d4cc5ce988123815fe6fe004b72005c899fc32eace0599732",
+      "claim": "Broad pale blue-gray outer sill, transparent panes, slender rail and clamps, dark floor divider; no source pixels copied."
+    },
+    {
+      "type": "licensed reference, actual 2009 photograph visually inspected",
+      "url": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower_Observation_Deck.jpg",
+      "license": "CC BY-SA3.0",
+      "credit": "Louisa Salazar, May22 2009, 2336x3504",
+      "sha256": "fe7a55d67c244119e6abc1db1fd78771f4f0e27de78ec3313615e89d57e721d3",
+      "claim": "Floor seams, metal sill, glass and ventilation slats, curved slender handrail. Historical, not current dimensions."
+    },
+    {
+      "type": "additional licensed archive photo visually inspected via Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:At_the_Oriental_Pearl_Tower_(3569039014).jpg",
+      "license": "CC BY2.0",
+      "credit": "Nancy Pelosi, May24 2009, 2784x1848",
+      "claim": "Adjacent gray speckled solid inner walkway, tall steel frames and curved ceiling panels, dark glass floor warning edge and circular clamps. People excluded; no source bytes saved."
+    }
+  ],
+  "integration": [
+    "Hide old 1499 gallery and prior separately-added paired clamps in candidate render; keep 1546 tower exterior unchanged. Omit group7 if retaining existing 24 radial tower supports.",
+    "If old tower shell/slab blocks new glass, retain failed evidence and design a localized source-justified aperture; do not blanket hide exterior or declare clear from analytics alone.",
+    "Select optional group6 only for local archival-style comparison; exact inner public transition not surveyed. The complete ring still has no verified access portal.",
+    "No source photo pixels/people/exhibit art embedded. No walking or photorealism claim."
+  ]
+}
