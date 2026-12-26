@@ -1,0 +1,61 @@
+{
+  "fitCameraCandidates": [
+    60,
+    65,
+    73
+  ],
+  "candidateReserveCamera": 62,
+  "cameraDirectionXYZ": [
+    -25.0,
+    -2.0,
+    5.0
+  ],
+  "cameraBasisBlender": [
+    [
+      -0.19611613513818404,
+      -0.0766874773592239,
+      -0.9775773587572189
+    ],
+    [
+      0.9805806756909202,
+      -0.01533749547184478,
+      -0.19551547175144376
+    ],
+    [
+      0.0,
+      0.9969372056699107,
+      -0.07820618870057751
+    ]
+  ],
+  "cropWidth": 1800,
+  "cropHeight": 1200,
+  "focalPixels": 1200,
+  "rows": [
+    {
+      "camera": 65,
+      "architectureMaskPixels": 608558,
+      "photoPixels": 2160000
+    },
+    {
+      "camera": 62,
+      "architectureMaskPixels": 643943,
+      "photoPixels": 2160000
+    },
+    {
+      "camera": 60,
+      "architectureMaskPixels": 584595,
+      "photoPixels": 2160000
+    },
+    {
+      "camera": 73,
+      "architectureMaskPixels": 583524,
+      "photoPixels": 2160000
+    },
+    {
+      "camera": 70,
+      "architectureMaskPixels": 566822,
+      "photoPixels": 2160000
+    }
+  ],
+  "limits": "Conservative resampled 1024x512 panorama semantic architecture class, imperfect boundaries. No dynamic classes or low-confidence labels retained. Native original photo not published."
+}
