@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "case": "west-00",
+      "fixedSkyPixels": 38188,
+      "referenceMedianRGB": [
+        0.19607843458652496,
+        0.20392157137393951,
+        0.21176470816135406
+      ],
+      "priorMedianRGB": [
+        0.019607843831181526,
+        0.06666667014360428,
+        0.09803921729326248
+      ],
+      "candidateMedianRGB": [
+        0.2862745225429535,
+        0.2823529541492462,
+        0.2823529541492462
+      ],
+      "priorMAE": 0.14978495240211487,
+      "candidateMAE": 0.07239967584609985,
+      "relativeImprovementPct": 51.664252860504554,
+      "outsideSkyROIChangeMeanAbs": 0.06703644245862961
+    },
+    {
+      "case": "west-01",
+      "fixedSkyPixels": 29791,
+      "referenceMedianRGB": [
+        0.1921568661928177,
+        0.1764705926179886,
+        0.1568627506494522
+      ],
+      "priorMedianRGB": [
+        0.027450980618596077,
+        0.054901961237192154,
+        0.08235294371843338
+      ],
+      "candidateMedianRGB": [
+        0.18039216101169586,
+        0.18039216101169586,
+        0.1764705926179886
+      ],
+      "priorMAE": 0.12030795961618423,
+      "candidateMAE": 0.015428048558533192,
+      "relativeImprovementPct": 87.17620296466423,
+      "outsideSkyROIChangeMeanAbs": 0.054392021149396896
+    }
+  ],
+  "limits": "Independent reference sky appearance on fixed unobstructed rectangles. Original diffuse and reflective world retained. No absolute radiance or contemporaneous exposure match claim."
+}

@@ -1,0 +1,2161 @@
+{
+  "trials": [
+    {
+      "id": 25,
+      "object": "solid north context 1323407615",
+      "originalStereoPoints": 5,
+      "trials": [
+        {
+          "parameters": [
+            0,
+            0,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 5,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 10546,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 10871,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 0
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2601,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5688,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 0
+          },
+          "objective": 0.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -12,
+            -12,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 0,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 11664,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 11545,
+            "falseSkyRemoved": -1118,
+            "buildingOverlapLost": -674
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2746,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 7486,
+            "falseSkyRemoved": -145,
+            "buildingOverlapLost": -1798
+          },
+          "objective": -1166.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -12,
+            0,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 0,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 11929,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 11788,
+            "falseSkyRemoved": -1383,
+            "buildingOverlapLost": -917
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2872,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 7490,
+            "falseSkyRemoved": -271,
+            "buildingOverlapLost": -1802
+          },
+          "objective": -1407.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -12,
+            12,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 3,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 12248,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 11926,
+            "falseSkyRemoved": -1702,
+            "buildingOverlapLost": -1055
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2973,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 6877,
+            "falseSkyRemoved": -372,
+            "buildingOverlapLost": -1189
+          },
+          "objective": -1750.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            -12,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 28,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 10701,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 11130,
+            "falseSkyRemoved": -155,
+            "buildingOverlapLost": -259
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2697,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 6133,
+            "falseSkyRemoved": -96,
+            "buildingOverlapLost": -445
+          },
+          "objective": -179.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            12,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 4,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 10169,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 10419,
+            "falseSkyRemoved": 377,
+            "buildingOverlapLost": 452
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2449,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5206,
+            "falseSkyRemoved": 152,
+            "buildingOverlapLost": 482
+          },
+          "objective": -1003.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 221,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 8690,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 9532,
+            "falseSkyRemoved": 1856,
+            "buildingOverlapLost": 1339
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2148,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4509,
+            "falseSkyRemoved": 453,
+            "buildingOverlapLost": 1179
+          },
+          "objective": -2209.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            0,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 224,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 8459,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 8731,
+            "falseSkyRemoved": 2087,
+            "buildingOverlapLost": 2140
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2017,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4011,
+            "falseSkyRemoved": 584,
+            "buildingOverlapLost": 1677
+          },
+          "objective": -4357.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            12,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 52,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 8072,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 7999,
+            "falseSkyRemoved": 2474,
+            "buildingOverlapLost": 2872
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1839,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 3526,
+            "falseSkyRemoved": 762,
+            "buildingOverlapLost": 2162
+          },
+          "objective": -6190.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -6,
+            0,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 2,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 11514,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 11538,
+            "falseSkyRemoved": -968,
+            "buildingOverlapLost": -667
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2832,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 6504,
+            "falseSkyRemoved": -231,
+            "buildingOverlapLost": -816
+          },
+          "objective": -980.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            6,
+            0,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 52,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 9372,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 9939,
+            "falseSkyRemoved": 1174,
+            "buildingOverlapLost": 932
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2292,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4851,
+            "falseSkyRemoved": 309,
+            "buildingOverlapLost": 837
+          },
+          "objective": -1634.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            -6,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 12,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 10660,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 10929,
+            "falseSkyRemoved": -114,
+            "buildingOverlapLost": -58
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2672,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5912,
+            "falseSkyRemoved": -71,
+            "buildingOverlapLost": -224
+          },
+          "objective": -126.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            6,
+            1.0,
+            163.6
+          ],
+          "stereoInside": 3,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 10377,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 10785,
+            "falseSkyRemoved": 169,
+            "buildingOverlapLost": 86
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2525,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5448,
+            "falseSkyRemoved": 76,
+            "buildingOverlapLost": 240
+          },
+          "objective": -101.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            0.92,
+            163.6
+          ],
+          "stereoInside": 2,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 9925,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 10127,
+            "falseSkyRemoved": 621,
+            "buildingOverlapLost": 744
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2453,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5275,
+            "falseSkyRemoved": 148,
+            "buildingOverlapLost": 413
+          },
+          "objective": -1612.6,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            1.08,
+            163.6
+          ],
+          "stereoInside": 16,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 11053,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 11557,
+            "falseSkyRemoved": -507,
+            "buildingOverlapLost": -686
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2750,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 6054,
+            "falseSkyRemoved": -149,
+            "buildingOverlapLost": -366
+          },
+          "objective": -508.6,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            1.0,
+            151.6
+          ],
+          "stereoInside": 5,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 7015,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 9849,
+            "falseSkyRemoved": 3531,
+            "buildingOverlapLost": 1022
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1688,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4860,
+            "falseSkyRemoved": 913,
+            "buildingOverlapLost": 828
+          },
+          "objective": 465.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            1.0,
+            158.6
+          ],
+          "stereoInside": 5,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 8970,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 10419,
+            "falseSkyRemoved": 1576,
+            "buildingOverlapLost": 452
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 2220,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5320,
+            "falseSkyRemoved": 381,
+            "buildingOverlapLost": 368
+          },
+          "objective": 220.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -6,
+            0,
+            1.0,
+            151.6
+          ],
+          "stereoInside": 2,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 7657,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 10577,
+            "falseSkyRemoved": 2889,
+            "buildingOverlapLost": 294
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1836,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5618,
+            "falseSkyRemoved": 765,
+            "buildingOverlapLost": 70
+          },
+          "objective": 1995.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            6,
+            0,
+            1.0,
+            151.6
+          ],
+          "stereoInside": 41,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 6135,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 8914,
+            "falseSkyRemoved": 4411,
+            "buildingOverlapLost": 1957
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1483,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4084,
+            "falseSkyRemoved": 1118,
+            "buildingOverlapLost": 1604
+          },
+          "objective": -1472.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            -6,
+            1.0,
+            151.6
+          ],
+          "stereoInside": 9,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 7044,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 9943,
+            "falseSkyRemoved": 3502,
+            "buildingOverlapLost": 928
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1718,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5095,
+            "falseSkyRemoved": 883,
+            "buildingOverlapLost": 593
+          },
+          "objective": 706.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            6,
+            1.0,
+            151.6
+          ],
+          "stereoInside": 3,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 6891,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 9724,
+            "falseSkyRemoved": 3655,
+            "buildingOverlapLost": 1147
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1652,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4607,
+            "falseSkyRemoved": 949,
+            "buildingOverlapLost": 1081
+          },
+          "objective": 202.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            0.92,
+            151.6
+          ],
+          "stereoInside": 2,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 6559,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 9140,
+            "falseSkyRemoved": 3987,
+            "buildingOverlapLost": 1731
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1587,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 4484,
+            "falseSkyRemoved": 1014,
+            "buildingOverlapLost": 1204
+          },
+          "objective": -1207.6,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            1.08,
+            151.6
+          ],
+          "stereoInside": 13,
+          "stereoPrior": 5,
+          "fit": {
+            "priorFalseSky": 10546,
+            "newFalseSky": 7343,
+            "priorBuildingOverlap": 10871,
+            "newBuildingOverlap": 10501,
+            "falseSkyRemoved": 3203,
+            "buildingOverlapLost": 370
+          },
+          "check": {
+            "priorFalseSky": 2601,
+            "newFalseSky": 1789,
+            "priorBuildingOverlap": 5688,
+            "newBuildingOverlap": 5177,
+            "falseSkyRemoved": 812,
+            "buildingOverlapLost": 511
+          },
+          "objective": 2091.4,
+          "qualified": false
+        }
+      ],
+      "selected": null
+    },
+    {
+      "id": 101,
+      "object": "solid north context 446939476",
+      "originalStereoPoints": 254,
+      "trials": [
+        {
+          "parameters": [
+            0,
+            0,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 252,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 2070,
+            "priorBuildingOverlap": 33823,
+            "newBuildingOverlap": 33823,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 0
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 68,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 14583,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 0
+          },
+          "objective": 0.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -12,
+            -12,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 124,
+          "stereoPrior": 252,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            -12,
+            0,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 266,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 126,
+            "priorBuildingOverlap": 34772,
+            "newBuildingOverlap": 28731,
+            "falseSkyRemoved": 1944,
+            "buildingOverlapLost": 6041
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 14844,
+            "newBuildingOverlap": 12428,
+            "falseSkyRemoved": 68,
+            "buildingOverlapLost": 2416
+          },
+          "objective": -16203.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -12,
+            12,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 363,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 525,
+            "priorBuildingOverlap": 34689,
+            "newBuildingOverlap": 32901,
+            "falseSkyRemoved": 1545,
+            "buildingOverlapLost": 1788
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 21,
+            "priorBuildingOverlap": 14844,
+            "newBuildingOverlap": 14046,
+            "falseSkyRemoved": 47,
+            "buildingOverlapLost": 798
+          },
+          "objective": -3867.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            -12,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 142,
+          "stereoPrior": 252,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            0,
+            12,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 331,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2133,
+            "newFalseSky": 4003,
+            "priorBuildingOverlap": 34499,
+            "newBuildingOverlap": 35924,
+            "falseSkyRemoved": -1870,
+            "buildingOverlapLost": -1425
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 595,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 15973,
+            "falseSkyRemoved": -527,
+            "buildingOverlapLost": -1390
+          },
+          "objective": -1894.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 156,
+          "stereoPrior": 252,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            12,
+            0,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 236,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2766,
+            "newFalseSky": 6547,
+            "priorBuildingOverlap": 35095,
+            "newBuildingOverlap": 35525,
+            "falseSkyRemoved": -3781,
+            "buildingOverlapLost": -430
+          },
+          "check": {
+            "priorFalseSky": 274,
+            "newFalseSky": 1563,
+            "priorBuildingOverlap": 14713,
+            "newBuildingOverlap": 15773,
+            "falseSkyRemoved": -1289,
+            "buildingOverlapLost": -1060
+          },
+          "objective": -3805.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            12,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 241,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 3766,
+            "newFalseSky": 10482,
+            "priorBuildingOverlap": 35174,
+            "newBuildingOverlap": 37004,
+            "falseSkyRemoved": -6716,
+            "buildingOverlapLost": -1830
+          },
+          "check": {
+            "priorFalseSky": 610,
+            "newFalseSky": 2485,
+            "priorBuildingOverlap": 14926,
+            "newBuildingOverlap": 17058,
+            "falseSkyRemoved": -1875,
+            "buildingOverlapLost": -2132
+          },
+          "objective": -6764.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -6,
+            0,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 251,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 455,
+            "priorBuildingOverlap": 34484,
+            "newBuildingOverlap": 32504,
+            "falseSkyRemoved": 1615,
+            "buildingOverlapLost": 1980
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 6,
+            "priorBuildingOverlap": 14663,
+            "newBuildingOverlap": 13488,
+            "falseSkyRemoved": 62,
+            "buildingOverlapLost": 1175
+          },
+          "objective": -4337.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            6,
+            0,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 254,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2165,
+            "newFalseSky": 3958,
+            "priorBuildingOverlap": 34577,
+            "newBuildingOverlap": 34208,
+            "falseSkyRemoved": -1793,
+            "buildingOverlapLost": 369
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 628,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 15354,
+            "falseSkyRemoved": -560,
+            "buildingOverlapLost": -771
+          },
+          "objective": -2912.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            -6,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 201,
+          "stereoPrior": 252,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            0,
+            6,
+            1.0,
+            141.2
+          ],
+          "stereoInside": 301,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 2895,
+            "priorBuildingOverlap": 34129,
+            "newBuildingOverlap": 34985,
+            "falseSkyRemoved": -825,
+            "buildingOverlapLost": -856
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 318,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 15325,
+            "falseSkyRemoved": -250,
+            "buildingOverlapLost": -742
+          },
+          "objective": -837.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            0.92,
+            141.2
+          ],
+          "stereoInside": 230,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 984,
+            "priorBuildingOverlap": 33823,
+            "newBuildingOverlap": 29843,
+            "falseSkyRemoved": 1086,
+            "buildingOverlapLost": 3980
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 9,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 13082,
+            "falseSkyRemoved": 59,
+            "buildingOverlapLost": 1501
+          },
+          "objective": -10855.6,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            1.08,
+            141.2
+          ],
+          "stereoInside": 273,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 3160,
+            "priorBuildingOverlap": 34657,
+            "newBuildingOverlap": 37592,
+            "falseSkyRemoved": -1090,
+            "buildingOverlapLost": -2935
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 400,
+            "priorBuildingOverlap": 14633,
+            "newBuildingOverlap": 16040,
+            "falseSkyRemoved": -332,
+            "buildingOverlapLost": -1407
+          },
+          "objective": -1091.6,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            1.0,
+            129.2
+          ],
+          "stereoInside": 242,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 1213,
+            "priorBuildingOverlap": 33823,
+            "newBuildingOverlap": 29270,
+            "falseSkyRemoved": 857,
+            "buildingOverlapLost": 4553
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 34,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 12153,
+            "falseSkyRemoved": 34,
+            "buildingOverlapLost": 2430
+          },
+          "objective": -12802.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            1.0,
+            136.2
+          ],
+          "stereoInside": 242,
+          "stereoPrior": 252,
+          "fit": {
+            "priorFalseSky": 2070,
+            "newFalseSky": 1652,
+            "priorBuildingOverlap": 33823,
+            "newBuildingOverlap": 31398,
+            "falseSkyRemoved": 418,
+            "buildingOverlapLost": 2425
+          },
+          "check": {
+            "priorFalseSky": 68,
+            "newFalseSky": 46,
+            "priorBuildingOverlap": 14583,
+            "newBuildingOverlap": 13259,
+            "falseSkyRemoved": 22,
+            "buildingOverlapLost": 1324
+          },
+          "objective": -6857.0,
+          "qualified": false
+        }
+      ],
+      "selected": null
+    },
+    {
+      "id": 110,
+      "object": "solid north context 446939503",
+      "originalStereoPoints": 31,
+      "trials": [
+        {
+          "parameters": [
+            0,
+            0,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 31,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 2159,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 51399,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 0
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21858,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 0
+          },
+          "objective": 0.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -12,
+            -12,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 40,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 3825,
+            "newFalseSky": 4458,
+            "priorBuildingOverlap": 58149,
+            "newBuildingOverlap": 55119,
+            "falseSkyRemoved": -633,
+            "buildingOverlapLost": 3030
+          },
+          "check": {
+            "priorFalseSky": 511,
+            "newFalseSky": 511,
+            "priorBuildingOverlap": 25188,
+            "newBuildingOverlap": 23891,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 1297
+          },
+          "objective": -9771.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -12,
+            0,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 49,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 3228,
+            "newFalseSky": 3802,
+            "priorBuildingOverlap": 56598,
+            "newBuildingOverlap": 53575,
+            "falseSkyRemoved": -574,
+            "buildingOverlapLost": 3023
+          },
+          "check": {
+            "priorFalseSky": 236,
+            "newFalseSky": 236,
+            "priorBuildingOverlap": 24524,
+            "newBuildingOverlap": 23293,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 1231
+          },
+          "objective": -9667.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -12,
+            12,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 6,
+          "stereoPrior": 31,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            0,
+            -12,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 56,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2649,
+            "newFalseSky": 2556,
+            "priorBuildingOverlap": 53614,
+            "newBuildingOverlap": 50143,
+            "falseSkyRemoved": 93,
+            "buildingOverlapLost": 3471
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 23093,
+            "newBuildingOverlap": 21830,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 1263
+          },
+          "objective": -10344.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            12,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 7,
+          "stereoPrior": 31,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 54,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 2099,
+            "priorBuildingOverlap": 51517,
+            "newBuildingOverlap": 53250,
+            "falseSkyRemoved": 60,
+            "buildingOverlapLost": -1733
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 22282,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -424
+          },
+          "objective": 12.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            0,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 9,
+          "stereoPrior": 31,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            12,
+            12,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 6,
+          "stereoPrior": 31,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            6,
+            -12,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 61,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 2076,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 50813,
+            "falseSkyRemoved": 83,
+            "buildingOverlapLost": 586
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21696,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 162
+          },
+          "objective": -1711.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            18,
+            -12,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 45,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 2122,
+            "priorBuildingOverlap": 51588,
+            "newBuildingOverlap": 53857,
+            "falseSkyRemoved": 37,
+            "buildingOverlapLost": -2269
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 22311,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -453
+          },
+          "objective": -23.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -18,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 52,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 2050,
+            "priorBuildingOverlap": 51400,
+            "newBuildingOverlap": 51798,
+            "falseSkyRemoved": 109,
+            "buildingOverlapLost": -398
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 22219,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -361
+          },
+          "objective": 49.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -6,
+            1.0,
+            119.2
+          ],
+          "stereoInside": 35,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 2150,
+            "priorBuildingOverlap": 51588,
+            "newBuildingOverlap": 53952,
+            "falseSkyRemoved": 9,
+            "buildingOverlapLost": -2364
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 22344,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -486
+          },
+          "objective": -27.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            0.92,
+            119.2
+          ],
+          "stereoInside": 51,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 2093,
+            "priorBuildingOverlap": 51425,
+            "newBuildingOverlap": 52247,
+            "falseSkyRemoved": 66,
+            "buildingOverlapLost": -822
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 22274,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -416
+          },
+          "objective": 16.400000000000002,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            1.08,
+            119.2
+          ],
+          "stereoInside": 56,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 2105,
+            "priorBuildingOverlap": 51588,
+            "newBuildingOverlap": 53790,
+            "falseSkyRemoved": 54,
+            "buildingOverlapLost": -2202
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 22288,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -430
+          },
+          "objective": 4.399999999999999,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            1.0,
+            107.2
+          ],
+          "stereoInside": 54,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51517,
+            "newBuildingOverlap": 52281,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": -764
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21965,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -107
+          },
+          "objective": 124.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            1.0,
+            114.2
+          ],
+          "stereoInside": 54,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51517,
+            "newBuildingOverlap": 52701,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": -1184
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 22090,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -232
+          },
+          "objective": 124.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            6,
+            -12,
+            1.0,
+            107.2
+          ],
+          "stereoInside": 61,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51399,
+            "newBuildingOverlap": 50235,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 1164
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21475,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 383
+          },
+          "objective": -3356.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            18,
+            -12,
+            1.0,
+            107.2
+          ],
+          "stereoInside": 45,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51588,
+            "newBuildingOverlap": 52765,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": -1177
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21970,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -112
+          },
+          "objective": 112.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -18,
+            1.0,
+            107.2
+          ],
+          "stereoInside": 52,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51400,
+            "newBuildingOverlap": 51138,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": 262
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21949,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -91
+          },
+          "objective": -674.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -6,
+            1.0,
+            107.2
+          ],
+          "stereoInside": 35,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51588,
+            "newBuildingOverlap": 52797,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": -1209
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21979,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -121
+          },
+          "objective": 136.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            0.92,
+            107.2
+          ],
+          "stereoInside": 51,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51425,
+            "newBuildingOverlap": 51430,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": -5
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21962,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -104
+          },
+          "objective": 122.4,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            1.08,
+            107.2
+          ],
+          "stereoInside": 56,
+          "stereoPrior": 31,
+          "fit": {
+            "priorFalseSky": 2159,
+            "newFalseSky": 1987,
+            "priorBuildingOverlap": 51588,
+            "newBuildingOverlap": 52744,
+            "falseSkyRemoved": 172,
+            "buildingOverlapLost": -1156
+          },
+          "check": {
+            "priorFalseSky": 0,
+            "newFalseSky": 0,
+            "priorBuildingOverlap": 21858,
+            "newBuildingOverlap": 21966,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": -108
+          },
+          "objective": 122.4,
+          "qualified": false
+        }
+      ],
+      "selected": null
+    },
+    {
+      "id": 90,
+      "object": "solid north context 446933531",
+      "originalStereoPoints": 363,
+      "trials": [
+        {
+          "parameters": [
+            0,
+            0,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 249,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 2217,
+            "newFalseSky": 2217,
+            "priorBuildingOverlap": 69702,
+            "newBuildingOverlap": 69702,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 0
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 754,
+            "priorBuildingOverlap": 28672,
+            "newBuildingOverlap": 28672,
+            "falseSkyRemoved": 0,
+            "buildingOverlapLost": 0
+          },
+          "objective": 0.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -12,
+            -12,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 157,
+          "stereoPrior": 249,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            -12,
+            0,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 202,
+          "stereoPrior": 249,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            -12,
+            12,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 304,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 4003,
+            "newFalseSky": 6124,
+            "priorBuildingOverlap": 76545,
+            "newBuildingOverlap": 85262,
+            "falseSkyRemoved": -2121,
+            "buildingOverlapLost": -8717
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 935,
+            "priorBuildingOverlap": 31901,
+            "newBuildingOverlap": 35328,
+            "falseSkyRemoved": -181,
+            "buildingOverlapLost": -3427
+          },
+          "objective": -2169.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            -12,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 117,
+          "stereoPrior": 249,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            0,
+            12,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 497,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 2225,
+            "newFalseSky": 2767,
+            "priorBuildingOverlap": 75873,
+            "newBuildingOverlap": 76841,
+            "falseSkyRemoved": -542,
+            "buildingOverlapLost": -968
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 904,
+            "priorBuildingOverlap": 30482,
+            "newBuildingOverlap": 31091,
+            "falseSkyRemoved": -150,
+            "buildingOverlapLost": -609
+          },
+          "objective": -566.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            12,
+            -12,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 88,
+          "stereoPrior": 249,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            12,
+            0,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 194,
+          "stereoPrior": 249,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            12,
+            12,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 328,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 2223,
+            "newFalseSky": 2389,
+            "priorBuildingOverlap": 98838,
+            "newBuildingOverlap": 100591,
+            "falseSkyRemoved": -166,
+            "buildingOverlapLost": -1753
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 725,
+            "priorBuildingOverlap": 38570,
+            "newBuildingOverlap": 39406,
+            "falseSkyRemoved": 29,
+            "buildingOverlapLost": -836
+          },
+          "objective": -214.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            -6,
+            0,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 225,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 3818,
+            "newFalseSky": 3941,
+            "priorBuildingOverlap": 75629,
+            "newBuildingOverlap": 76928,
+            "falseSkyRemoved": -123,
+            "buildingOverlapLost": -1299
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 770,
+            "priorBuildingOverlap": 31397,
+            "newBuildingOverlap": 31488,
+            "falseSkyRemoved": -16,
+            "buildingOverlapLost": -91
+          },
+          "objective": -135.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            6,
+            0,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 268,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 2217,
+            "newFalseSky": 2144,
+            "priorBuildingOverlap": 80840,
+            "newBuildingOverlap": 82023,
+            "falseSkyRemoved": 73,
+            "buildingOverlapLost": -1183
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 675,
+            "priorBuildingOverlap": 32416,
+            "newBuildingOverlap": 33012,
+            "falseSkyRemoved": 79,
+            "buildingOverlapLost": -596
+          },
+          "objective": 61.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            -6,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 163,
+          "stereoPrior": 249,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            0,
+            6,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 412,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 2226,
+            "newFalseSky": 2482,
+            "priorBuildingOverlap": 72752,
+            "newBuildingOverlap": 73268,
+            "falseSkyRemoved": -256,
+            "buildingOverlapLost": -516
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 830,
+            "priorBuildingOverlap": 29583,
+            "newBuildingOverlap": 29854,
+            "falseSkyRemoved": -76,
+            "buildingOverlapLost": -271
+          },
+          "objective": -268.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            0.92,
+            106.9
+          ],
+          "stereoInside": 183,
+          "stereoPrior": 249,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            0,
+            0,
+            1.08,
+            106.9
+          ],
+          "stereoInside": 356,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 3287,
+            "newFalseSky": 3436,
+            "priorBuildingOverlap": 81829,
+            "newBuildingOverlap": 83498,
+            "falseSkyRemoved": -149,
+            "buildingOverlapLost": -1669
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 788,
+            "priorBuildingOverlap": 33092,
+            "newBuildingOverlap": 34361,
+            "falseSkyRemoved": -34,
+            "buildingOverlapLost": -1269
+          },
+          "objective": -150.6,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            6,
+            -6,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 188,
+          "stereoPrior": 249,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            6,
+            6,
+            1.0,
+            106.9
+          ],
+          "stereoInside": 387,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 2217,
+            "newFalseSky": 2356,
+            "priorBuildingOverlap": 84002,
+            "newBuildingOverlap": 85636,
+            "falseSkyRemoved": -139,
+            "buildingOverlapLost": -1634
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 743,
+            "priorBuildingOverlap": 33491,
+            "newBuildingOverlap": 34217,
+            "falseSkyRemoved": 11,
+            "buildingOverlapLost": -726
+          },
+          "objective": -163.0,
+          "qualified": false
+        },
+        {
+          "parameters": [
+            6,
+            0,
+            0.92,
+            106.9
+          ],
+          "stereoInside": 195,
+          "stereoPrior": 249,
+          "objective": -1000000000.0,
+          "qualified": false,
+          "rejected": "stereo support loss"
+        },
+        {
+          "parameters": [
+            6,
+            0,
+            1.08,
+            106.9
+          ],
+          "stereoInside": 313,
+          "stereoPrior": 249,
+          "fit": {
+            "priorFalseSky": 2217,
+            "newFalseSky": 2247,
+            "priorBuildingOverlap": 88811,
+            "newBuildingOverlap": 90306,
+            "falseSkyRemoved": -30,
+            "buildingOverlapLost": -1495
+          },
+          "check": {
+            "priorFalseSky": 754,
+            "newFalseSky": 700,
+            "priorBuildingOverlap": 35275,
+            "newBuildingOverlap": 35949,
+            "falseSkyRemoved": 54,
+            "buildingOverlapLost": -674
+          },
+          "objective": -43.6,
+          "qualified": false
+        }
+      ],
+      "selected": null
+    }
+  ],
+  "independentGeometryComparison": [
+    {
+      "case": "train--189",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 197662,
+      "candidateTotalBuildingOverlap": 197662
+    },
+    {
+      "case": "train--142",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 183261,
+      "candidateTotalBuildingOverlap": 183261
+    },
+    {
+      "case": "train--91",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 167385,
+      "candidateTotalBuildingOverlap": 167385
+    },
+    {
+      "case": "train--21",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 114831,
+      "candidateTotalBuildingOverlap": 114831
+    },
+    {
+      "case": "train-59",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 128588,
+      "candidateTotalBuildingOverlap": 128588
+    },
+    {
+      "case": "train-150",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 100029,
+      "candidateTotalBuildingOverlap": 100029
+    },
+    {
+      "case": "train-250",
+      "role": "train",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 77093,
+      "candidateTotalBuildingOverlap": 77093
+    },
+    {
+      "case": "holdout--160",
+      "role": "holdout",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 200382,
+      "candidateTotalBuildingOverlap": 200382
+    },
+    {
+      "case": "holdout--83",
+      "role": "holdout",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 174967,
+      "candidateTotalBuildingOverlap": 174967
+    },
+    {
+      "case": "holdout-121",
+      "role": "holdout",
+      "priorFalseSkyTarget": 0,
+      "candidateFalseSkyTarget": 0,
+      "priorTotalBuildingOverlap": 116187,
+      "candidateTotalBuildingOverlap": 116187
+    }
+  ],
+  "selectedObjects": [],
+  "limits": "Approximate bounded corrections, training semantic silhouette and stereo support. Whole-photo diagnostic metrics computed after selection, not fitted. No survey or actual rendering claim."
+}

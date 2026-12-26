@@ -1,0 +1,31 @@
+{
+  "rows": [
+    {
+      "key": "HSBC",
+      "sourceMaskPixels": 30753,
+      "uniqueVisibilityPixels": 30083,
+      "strongInteriorPixels": 16922,
+      "uniqueVisibleMeshCount": 24,
+      "strongInteriorCoverage": 0.5502552596494651
+    },
+    {
+      "key": "Customs",
+      "sourceMaskPixels": 156533,
+      "uniqueVisibilityPixels": 148759,
+      "strongInteriorPixels": 85550,
+      "uniqueVisibleMeshCount": 138,
+      "strongInteriorCoverage": 0.5465301246382552
+    },
+    {
+      "key": "nearNorth",
+      "sourceMaskPixels": 114548,
+      "uniqueVisibilityPixels": 39517,
+      "strongInteriorPixels": 24500,
+      "uniqueVisibleMeshCount": 38,
+      "strongInteriorCoverage": 0.21388413590809094
+    }
+  ],
+  "assignedUniqueMeshUIDs": 575,
+  "distinctLegacyPassIDs": 5,
+  "limits": "Exact authored geometry, individual mesh identity and interior boundary confidence. Source camera calibration and true architectural mesh accuracy remain limited."
+}
