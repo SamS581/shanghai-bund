@@ -1,0 +1,116 @@
+{
+  "evaluation": "Actual 900x600 same 10 sample setting, raw images gaussian 1.2px filtered equally; fixed bounding boxes chosen from reference imagery, whole frame separately. This combined trial evaluates physically modeled inferred trees and previously measured landmark geometry, not source image alignment alone.",
+  "rows": [
+    {
+      "camera": 65,
+      "candidateReserve": false,
+      "canopy": {
+        "box": [
+          0,
+          80,
+          160,
+          275
+        ],
+        "priorMAE": 0.22672010958194733,
+        "candidateMAE": 0.06111423671245575,
+        "relativeImprovementPct": 73.04419231926748
+      },
+      "landmarkSkyline": {
+        "box": [
+          490,
+          0,
+          850,
+          195
+        ],
+        "priorMAE": 0.2951890230178833,
+        "candidateMAE": 0.17759644985198975,
+        "relativeImprovementPct": 39.83636381992751
+      },
+      "wholeFrame": {
+        "box": [
+          0,
+          0,
+          900,
+          600
+        ],
+        "priorMAE": 0.1380842626094818,
+        "candidateMAE": 0.11249540001153946,
+        "relativeImprovementPct": 18.531338846564
+      }
+    },
+    {
+      "camera": 70,
+      "candidateReserve": true,
+      "canopy": {
+        "box": [
+          0,
+          35,
+          350,
+          348
+        ],
+        "priorMAE": 0.29189759492874146,
+        "candidateMAE": 0.13500306010246277,
+        "relativeImprovementPct": 53.74985527529956
+      },
+      "landmarkSkyline": {
+        "box": [
+          505,
+          0,
+          890,
+          200
+        ],
+        "priorMAE": 0.2420750856399536,
+        "candidateMAE": 0.15232343971729279,
+        "relativeImprovementPct": 37.07595339082167
+      },
+      "wholeFrame": {
+        "box": [
+          0,
+          0,
+          900,
+          600
+        ],
+        "priorMAE": 0.19747859239578247,
+        "candidateMAE": 0.15325704216957092,
+        "relativeImprovementPct": 22.393085594606447
+      }
+    },
+    {
+      "camera": 62,
+      "candidateReserve": true,
+      "canopy": {
+        "box": [
+          0,
+          60,
+          130,
+          270
+        ],
+        "priorMAE": 0.101418137550354,
+        "candidateMAE": 0.10607977211475372,
+        "relativeImprovementPct": -4.596450572842774
+      },
+      "landmarkSkyline": {
+        "box": [
+          455,
+          0,
+          850,
+          200
+        ],
+        "priorMAE": 0.31108200550079346,
+        "candidateMAE": 0.16041836142539978,
+        "relativeImprovementPct": 48.43213088871815
+      },
+      "wholeFrame": {
+        "box": [
+          0,
+          0,
+          900,
+          600
+        ],
+        "priorMAE": 0.15819548070430756,
+        "candidateMAE": 0.13320989906787872,
+        "relativeImprovementPct": 15.794118469876423
+      }
+    }
+  ]
+}

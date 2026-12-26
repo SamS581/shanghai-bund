@@ -1,0 +1,79 @@
+{
+  "trainMaskCameras": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    71,
+    72,
+    73
+  ],
+  "reserveMaskCamera": 70,
+  "rawCrossSupportedVegetationPoints": 3006,
+  "canopyVoxels": 41151,
+  "medianMaskSupport": 8.0,
+  "medianDistanceToMeasuredVegetationM": 1.3985979954224714,
+  "inferenceLimits": "Existing static stereo data plus corroborating vegetation masks. Existing stereo source network is not re-fitted; reserve70 withheld from new mask fitting only. Unseen leaf orientation, individual trunks and crown volume inferred; no photo billboard.",
+  "bounds": [
+    [
+      149.64999389648438,
+      1.75,
+      567.5499877929688
+    ],
+    [
+      197.5,
+      22.649999618530273,
+      618.1500244140625
+    ]
+  ],
+  "selectedVoxelCount": 17662,
+  "selectedMaxStereoDistanceM": 1.25,
+  "foliageTriangles": 725924,
+  "modeledLeafCount": 141296,
+  "inferredGroundedTrunks": 3,
+  "trunkGroundContacts": [
+    {
+      "groundXYZ": [
+        195.0,
+        -591.0,
+        -5.570000152587891
+      ],
+      "topZ": 5.900000095367432,
+      "groundMaterial": "1651 lower stone and city land, inferred grade"
+    },
+    {
+      "groundXYZ": [
+        183.0,
+        -594.0,
+        -5.570000152587891
+      ],
+      "topZ": 4.800000190734863,
+      "groundMaterial": "1651 lower stone and city land, inferred grade"
+    },
+    {
+      "groundXYZ": [
+        180.0,
+        -609.0,
+        -5.5066432762146
+      ],
+      "topZ": 5.900000095367432,
+      "groundMaterial": "1651 lower stone and city land, inferred grade"
+    }
+  ],
+  "renderLimits": "Physical foliage cells constrained to source support and stereo; exact branches and individual trees not measured. No new accessible geometry.",
+  "views": [
+    {
+      "view": "source65-preview",
+      "seconds": 30.77363896369934
+    },
+    {
+      "view": "source70-preview",
+      "seconds": 21.2789089679718
+    },
+    {
+      "view": "walk-preview",
+      "seconds": 16.686929941177368
+    }
+  ]
+}

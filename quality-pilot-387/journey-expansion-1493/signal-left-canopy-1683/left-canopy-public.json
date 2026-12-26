@@ -1,0 +1,30 @@
+{
+  "trainMaskCameras": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    71,
+    72,
+    73
+  ],
+  "reserveMaskCamera": 70,
+  "rawCrossSupportedVegetationPoints": 3006,
+  "canopyVoxels": 41151,
+  "medianMaskSupport": 8.0,
+  "medianDistanceToMeasuredVegetationM": 1.3985979954224714,
+  "inferenceLimits": "Existing static stereo data plus corroborating vegetation masks. Existing stereo source network is not re-fitted; reserve70 withheld from new mask fitting only. Unseen leaf orientation, individual trunks and crown volume inferred; no photo billboard.",
+  "bounds": [
+    [
+      149.64999389648438,
+      1.75,
+      567.5499877929688
+    ],
+    [
+      197.5,
+      22.649999618530273,
+      618.1500244140625
+    ]
+  ]
+}
