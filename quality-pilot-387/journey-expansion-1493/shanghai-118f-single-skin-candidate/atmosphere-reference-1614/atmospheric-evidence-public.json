@@ -1,0 +1,127 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:View_from_Shanghai_Tower_Observation_Deck.jpg",
+  "license": "CC BY-SA 4.0",
+  "referencePreviewWidth": 950,
+  "assumedCameraWorldM": [
+    1423.313856088276,
+    544.22,
+    442.11480069241946
+  ],
+  "trainingSpherePicksPx": [
+    [
+      824.0,
+      312.0
+    ],
+    [
+      819.0,
+      375.5
+    ],
+    [
+      811.0,
+      534.0
+    ]
+  ],
+  "sphereWorldXYZ": [
+    [
+      870.7398954988998,
+      338.57,
+      -250.84762117693327
+    ],
+    [
+      870.7398954988998,
+      269.07,
+      -250.84762117693327
+    ],
+    [
+      870.7398954988998,
+      89.57,
+      -250.84762117693327
+    ]
+  ],
+  "fitYawTiltRollDeg": [
+    297.8648454030627,
+    -15.81117417906724,
+    -3.525681021994982
+  ],
+  "fitFocalPixels": 828.6937390165932,
+  "approximateReprojectionErrorsPx": [
+    0.9202129686775666,
+    1.5047649075601717,
+    0.5785420469449853
+  ],
+  "distanceBands": [
+    {
+      "distanceRangeM": [
+        1800,
+        2500
+      ],
+      "n": 30,
+      "medianEstimatedDistanceM": 2377.6143874347927,
+      "medianLocalContrastLinear": 0.05968946983788047,
+      "medianLuminanceLinear": 0.25023237029271683
+    },
+    {
+      "distanceRangeM": [
+        2500,
+        3500
+      ],
+      "n": 72,
+      "medianEstimatedDistanceM": 2897.7381688454125,
+      "medianLocalContrastLinear": 0.03898746061495026,
+      "medianLuminanceLinear": 0.24871468581724862
+    },
+    {
+      "distanceRangeM": [
+        3500,
+        5000
+      ],
+      "n": 59,
+      "medianEstimatedDistanceM": 4100.826751748572,
+      "medianLocalContrastLinear": 0.0367760894206289,
+      "medianLuminanceLinear": 0.3134143550874345
+    },
+    {
+      "distanceRangeM": [
+        5000,
+        7500
+      ],
+      "n": 44,
+      "medianEstimatedDistanceM": 5998.763405888528,
+      "medianLocalContrastLinear": 0.027522614674719875,
+      "medianLuminanceLinear": 0.3802692283451188
+    },
+    {
+      "distanceRangeM": [
+        7500,
+        11000
+      ],
+      "n": 20,
+      "medianEstimatedDistanceM": 8574.008453655784,
+      "medianLocalContrastLinear": 0.015260948807713955,
+      "medianLuminanceLinear": 0.4467175015179891
+    },
+    {
+      "distanceRangeM": [
+        11000,
+        16000
+      ],
+      "n": 5,
+      "medianEstimatedDistanceM": 12174.966300966558,
+      "medianLocalContrastLinear": 0.00948043202707019,
+      "medianLuminanceLinear": 0.49506705513565724
+    }
+  ],
+  "fittedContrastBetaPerM": 0.00017620329235666784,
+  "boundedTestBetaPerM": 0.00017620329235666784,
+  "airlightSRGB": [
+    0.7294117647058823,
+    0.8117647058823529,
+    0.8941176470588236
+  ],
+  "airlightLinearRGB": [
+    0.4910208498478356,
+    0.6239603916750761,
+    0.7758222183174236
+  ],
+  "limits": "Three collinear features and approximate interior camera location; relative distance estimate via a 20m city-surface plane, not measured atmospheric extinction. Contrast changes include texture resolution and building mix. Airlight median from single licensed reference; no image embedded. Use for candidate render with same geometry, not claimed independent accurate photometry."
+}
