@@ -1,0 +1,530 @@
+{
+  "towers": [
+    {
+      "mapWay": "164968674",
+      "knownHeightM": 249.9,
+      "footprintXZ": [
+        [
+          1017.2531807990413,
+          149.18136274979722
+        ],
+        [
+          995.6465943994873,
+          142.36829111007097
+        ],
+        [
+          994.3711395194612,
+          109.17126557011748
+        ],
+        [
+          1002.0333871190528,
+          99.4637517297889
+        ],
+        [
+          1021.4317232798536,
+          98.9405256400025
+        ],
+        [
+          1039.4879763191734,
+          112.96743783978788
+        ],
+        [
+          1040.0685938398717,
+          131.63659003003428
+        ],
+        [
+          1033.6913194397412,
+          148.1905729200839
+        ]
+      ]
+    },
+    {
+      "mapWay": "423304682",
+      "knownHeightM": 259.9,
+      "footprintXZ": [
+        [
+          1080.6261553597328,
+          75.70706074981025
+        ],
+        [
+          1084.4715566400337,
+          61.836003129868686
+        ],
+        [
+          1093.9422850391172,
+          43.86819654990819
+        ],
+        [
+          1104.9359446397661,
+          37.288906779749894
+        ],
+        [
+          1121.393119919336,
+          44.31349534997043
+        ],
+        [
+          1140.6581995999322,
+          62.16997722981649
+        ],
+        [
+          1128.6460797602315,
+          91.1811940498968
+        ],
+        [
+          1113.7879822390591,
+          96.51364718011811
+        ],
+        [
+          1092.1909141589401,
+          85.6260915198421
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "https://pcparch.com/work/shanghai-ifc",
+    "https://www.skyscrapercenter.com/building/shanghai-ifc/763",
+    "https://www.skyscrapercenter.com/building/shanghai-ifc-south-tower/867",
+    "https://www.openstreetmap.org/way/164968674",
+    "https://www.openstreetmap.org/way/423304682"
+  ],
+  "trainCameraPool": 104,
+  "wholeReserveCameraPool": 26,
+  "supportedTexels": 383641,
+  "supportedFacadeAreaM2": 34314.15832707175,
+  "texelPitchApproxM": 0.3,
+  "faces": [
+    {
+      "tower": 0,
+      "mapWay": "164968674",
+      "edgeIndex": 0,
+      "startXZ": [
+        1017.2531807990413,
+        149.18136274979722
+      ],
+      "endXZ": [
+        995.6465943994873,
+        142.36829111007097
+      ],
+      "bottomY": -3.43,
+      "topY": 246.47,
+      "atlasWidth": 76,
+      "atlasHeight": 833,
+      "sourceViews": 0,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "textureFile": "tower-0-face-00-private.png"
+    },
+    {
+      "tower": 0,
+      "mapWay": "164968674",
+      "edgeIndex": 1,
+      "startXZ": [
+        995.6465943994873,
+        142.36829111007097
+      ],
+      "endXZ": [
+        994.3711395194612,
+        109.17126557011748
+      ],
+      "bottomY": -3.43,
+      "topY": 246.47,
+      "atlasWidth": 111,
+      "atlasHeight": 833,
+      "sourceViews": 8,
+      "supportedTexels": 72010,
+      "supportedAreaM2": 6465.625798532069,
+      "textureFile": "tower-0-face-01-private.png"
+    },
+    {
+      "tower": 0,
+      "mapWay": "164968674",
+      "edgeIndex": 2,
+      "startXZ": [
+        994.3711395194612,
+        109.17126557011748
+      ],
+      "endXZ": [
+        1002.0333871190528,
+        99.4637517297889
+      ],
+      "bottomY": -3.43,
+      "topY": 246.47,
+      "atlasWidth": 42,
+      "atlasHeight": 833,
+      "sourceViews": 8,
+      "supportedTexels": 27523,
+      "supportedAreaM2": 2431.289093896975,
+      "textureFile": "tower-0-face-02-private.png"
+    },
+    {
+      "tower": 0,
+      "mapWay": "164968674",
+      "edgeIndex": 3,
+      "startXZ": [
+        1002.0333871190528,
+        99.4637517297889
+      ],
+      "endXZ": [
+        1021.4317232798536,
+        98.9405256400025
+      ],
+      "bottomY": -3.43,
+      "topY": 246.47,
+      "atlasWidth": 65,
+      "atlasHeight": 833,
+      "sourceViews": 8,
+      "supportedTexels": 40772,
+      "supportedAreaM2": 3651.676679621459,
+      "textureFile": "tower-0-face-03-private.png"
+    },
+    {
+      "tower": 0,
+      "mapWay": "164968674",
+      "edgeIndex": 4,
+      "startXZ": [
+        1021.4317232798536,
+        98.9405256400025
+      ],
+      "endXZ": [
+        1039.4879763191734,
+        112.96743783978788
+      ],
+      "bottomY": -3.43,
+      "topY": 246.47,
+      "atlasWidth": 77,
+      "atlasHeight": 833,
+      "sourceViews": 8,
+      "supportedTexels": 47491,
+      "supportedAreaM2": 4230.604052907023,
+      "textureFile": "tower-0-face-04-private.png"
+    },
+    {
+      "tower": 0,
+      "mapWay": "164968674",
+      "edgeIndex": 5,
+      "startXZ": [
+        1039.4879763191734,
+        112.96743783978788
+      ],
+      "endXZ": [
+        1040.0685938398717,
+        131.63659003003428
+      ],
+      "bottomY": -3.43,
+      "topY": 246.47,
+      "atlasWidth": 63,
+      "atlasHeight": 833,
+      "sourceViews": 0,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "textureFile": "tower-0-face-05-private.png"
+    },
+    {
+      "tower": 0,
+      "mapWay": "164968674",
+      "edgeIndex": 6,
+      "startXZ": [
+        1040.0685938398717,
+        131.63659003003428
+      ],
+      "endXZ": [
+        1033.6913194397412,
+        148.1905729200839
+      ],
+      "bottomY": -3.43,
+      "topY": 246.47,
+      "atlasWidth": 60,
+      "atlasHeight": 833,
+      "sourceViews": 0,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "textureFile": "tower-0-face-06-private.png"
+    },
+    {
+      "tower": 0,
+      "mapWay": "164968674",
+      "edgeIndex": 7,
+      "startXZ": [
+        1033.6913194397412,
+        148.1905729200839
+      ],
+      "endXZ": [
+        1017.2531807990413,
+        149.18136274979722
+      ],
+      "bottomY": -3.43,
+      "topY": 246.47,
+      "atlasWidth": 55,
+      "atlasHeight": 833,
+      "sourceViews": 0,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "textureFile": "tower-0-face-07-private.png"
+    },
+    {
+      "tower": 1,
+      "mapWay": "423304682",
+      "edgeIndex": 0,
+      "startXZ": [
+        1080.6261553597328,
+        75.70706074981025
+      ],
+      "endXZ": [
+        1084.4715566400337,
+        61.836003129868686
+      ],
+      "bottomY": -3.43,
+      "topY": 256.46999999999997,
+      "atlasWidth": 48,
+      "atlasHeight": 867,
+      "sourceViews": 8,
+      "supportedTexels": 32635,
+      "supportedAreaM2": 2933.711939866271,
+      "textureFile": "tower-1-face-00-private.png"
+    },
+    {
+      "tower": 1,
+      "mapWay": "423304682",
+      "edgeIndex": 1,
+      "startXZ": [
+        1084.4715566400337,
+        61.836003129868686
+      ],
+      "endXZ": [
+        1093.9422850391172,
+        43.86819654990819
+      ],
+      "bottomY": -3.43,
+      "topY": 256.46999999999997,
+      "atlasWidth": 68,
+      "atlasHeight": 867,
+      "sourceViews": 8,
+      "supportedTexels": 51667,
+      "supportedAreaM2": 4626.183405865623,
+      "textureFile": "tower-1-face-01-private.png"
+    },
+    {
+      "tower": 1,
+      "mapWay": "423304682",
+      "edgeIndex": 2,
+      "startXZ": [
+        1093.9422850391172,
+        43.86819654990819
+      ],
+      "endXZ": [
+        1104.9359446397661,
+        37.288906779749894
+      ],
+      "bottomY": -3.43,
+      "topY": 256.46999999999997,
+      "atlasWidth": 43,
+      "atlasHeight": 867,
+      "sourceViews": 8,
+      "supportedTexels": 29473,
+      "supportedAreaM2": 2632.451303981433,
+      "textureFile": "tower-1-face-02-private.png"
+    },
+    {
+      "tower": 1,
+      "mapWay": "423304682",
+      "edgeIndex": 3,
+      "startXZ": [
+        1104.9359446397661,
+        37.288906779749894
+      ],
+      "endXZ": [
+        1121.393119919336,
+        44.31349534997043
+      ],
+      "bottomY": -3.43,
+      "topY": 256.46999999999997,
+      "atlasWidth": 60,
+      "atlasHeight": 867,
+      "sourceViews": 8,
+      "supportedTexels": 45771,
+      "supportedAreaM2": 4091.9072504547385,
+      "textureFile": "tower-1-face-03-private.png"
+    },
+    {
+      "tower": 1,
+      "mapWay": "423304682",
+      "edgeIndex": 4,
+      "startXZ": [
+        1121.393119919336,
+        44.31349534997043
+      ],
+      "endXZ": [
+        1140.6581995999322,
+        62.16997722981649
+      ],
+      "bottomY": -3.43,
+      "topY": 256.46999999999997,
+      "atlasWidth": 88,
+      "atlasHeight": 867,
+      "sourceViews": 0,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "textureFile": "tower-1-face-04-private.png"
+    },
+    {
+      "tower": 1,
+      "mapWay": "423304682",
+      "edgeIndex": 5,
+      "startXZ": [
+        1140.6581995999322,
+        62.16997722981649
+      ],
+      "endXZ": [
+        1128.6460797602315,
+        91.1811940498968
+      ],
+      "bottomY": -3.43,
+      "topY": 256.46999999999997,
+      "atlasWidth": 105,
+      "atlasHeight": 867,
+      "sourceViews": 0,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "textureFile": "tower-1-face-05-private.png"
+    },
+    {
+      "tower": 1,
+      "mapWay": "423304682",
+      "edgeIndex": 6,
+      "startXZ": [
+        1128.6460797602315,
+        91.1811940498968
+      ],
+      "endXZ": [
+        1113.7879822390591,
+        96.51364718011811
+      ],
+      "bottomY": -3.43,
+      "topY": 256.46999999999997,
+      "atlasWidth": 53,
+      "atlasHeight": 867,
+      "sourceViews": 0,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "textureFile": "tower-1-face-06-private.png"
+    },
+    {
+      "tower": 1,
+      "mapWay": "423304682",
+      "edgeIndex": 7,
+      "startXZ": [
+        1113.7879822390591,
+        96.51364718011811
+      ],
+      "endXZ": [
+        1092.1909141589401,
+        85.6260915198421
+      ],
+      "bottomY": -3.43,
+      "topY": 256.46999999999997,
+      "atlasWidth": 81,
+      "atlasHeight": 867,
+      "sourceViews": 0,
+      "supportedTexels": 0,
+      "supportedAreaM2": 0.0,
+      "textureFile": "tower-1-face-07-private.png"
+    },
+    {
+      "tower": 1,
+      "mapWay": "423304682",
+      "edgeIndex": 8,
+      "startXZ": [
+        1092.1909141589401,
+        85.6260915198421
+      ],
+      "endXZ": [
+        1080.6261553597328,
+        75.70706074981025
+      ],
+      "bottomY": -3.43,
+      "topY": 256.46999999999997,
+      "atlasWidth": 51,
+      "atlasHeight": 867,
+      "sourceViews": 7,
+      "supportedTexels": 36299,
+      "supportedAreaM2": 3250.708801946165,
+      "textureFile": "tower-1-face-08-private.png"
+    }
+  ],
+  "reservedRows": [
+    {
+      "holdoutIndex": 0,
+      "supportedPixels": 17527,
+      "atlasMAE": 0.16286656260490417,
+      "nearestMAE": 0.17935606837272644,
+      "allProjectedTowerPixels": 38045
+    },
+    {
+      "holdoutIndex": 2,
+      "supportedPixels": 14330,
+      "atlasMAE": 0.17127539217472076,
+      "nearestMAE": 0.18835826218128204,
+      "allProjectedTowerPixels": 31779
+    },
+    {
+      "holdoutIndex": 5,
+      "supportedPixels": 12246,
+      "atlasMAE": 0.1390286684036255,
+      "nearestMAE": 0.16378551721572876,
+      "allProjectedTowerPixels": 28276
+    },
+    {
+      "holdoutIndex": 8,
+      "supportedPixels": 26803,
+      "atlasMAE": 0.16929151117801666,
+      "nearestMAE": 0.19220754504203796,
+      "allProjectedTowerPixels": 59098
+    },
+    {
+      "holdoutIndex": 11,
+      "supportedPixels": 22536,
+      "atlasMAE": 0.14896637201309204,
+      "nearestMAE": 0.1699972152709961,
+      "allProjectedTowerPixels": 47052
+    },
+    {
+      "holdoutIndex": 13,
+      "supportedPixels": 13453,
+      "atlasMAE": 0.1814938485622406,
+      "nearestMAE": 0.19792966544628143,
+      "allProjectedTowerPixels": 29881
+    },
+    {
+      "holdoutIndex": 16,
+      "supportedPixels": 13016,
+      "atlasMAE": 0.14358487725257874,
+      "nearestMAE": 0.17367111146450043,
+      "allProjectedTowerPixels": 29950
+    },
+    {
+      "holdoutIndex": 19,
+      "supportedPixels": 16969,
+      "atlasMAE": 0.13607558608055115,
+      "nearestMAE": 0.17044945061206818,
+      "allProjectedTowerPixels": 38489
+    },
+    {
+      "holdoutIndex": 22,
+      "supportedPixels": 35252,
+      "atlasMAE": 0.10751437395811081,
+      "nearestMAE": 0.12283921986818314,
+      "allProjectedTowerPixels": 76269
+    },
+    {
+      "holdoutIndex": 25,
+      "supportedPixels": 23385,
+      "atlasMAE": 0.18624429404735565,
+      "nearestMAE": 0.19995315372943878,
+      "allProjectedTowerPixels": 49644
+    }
+  ],
+  "meanAtlasMAE": 0.15463414862751962,
+  "meanNearestMAE": 0.17585472092032434,
+  "limits": "Fixed mapped vertical surfaces, actual roof bevel/taper not recovered; source nighttime radiance RGB not physical albedo; road/plaza reflections, dynamic displays, angle-dependent glass not separately modeled. Visibility gate conservative. Compare on supported geometry, not full scene or photoreal guarantee."
+}

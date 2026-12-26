@@ -1,0 +1,168 @@
+{
+  "referenceCameras": 24,
+  "wholeReservedPhotosExcluded": true,
+  "cropResolution": [
+    640,
+    400
+  ],
+  "depthStepM": 0.7,
+  "rawCandidates": 438006,
+  "crossSupportedSamples": 125125,
+  "aboveGround1mSamples": 71140,
+  "fusedVoxelsMultipleRef": 8250,
+  "fusedAboveGround1m": 4943,
+  "heightPercentilesM": [
+    -0.0922103158181363,
+    0.5629285265726336,
+    1.3038646507263185,
+    2.7086345640818283,
+    7.567845746676127
+  ],
+  "views": [
+    {
+      "reference": 0,
+      "raw": 12474,
+      "crossSupported": 3313,
+      "aboveGround1m": 1967
+    },
+    {
+      "reference": 1,
+      "raw": 18086,
+      "crossSupported": 7222,
+      "aboveGround1m": 4205
+    },
+    {
+      "reference": 2,
+      "raw": 21876,
+      "crossSupported": 8309,
+      "aboveGround1m": 4687
+    },
+    {
+      "reference": 3,
+      "raw": 31779,
+      "crossSupported": 15605,
+      "aboveGround1m": 7970
+    },
+    {
+      "reference": 4,
+      "raw": 36001,
+      "crossSupported": 14722,
+      "aboveGround1m": 8288
+    },
+    {
+      "reference": 5,
+      "raw": 38622,
+      "crossSupported": 16231,
+      "aboveGround1m": 9205
+    },
+    {
+      "reference": 6,
+      "raw": 40343,
+      "crossSupported": 15081,
+      "aboveGround1m": 8616
+    },
+    {
+      "reference": 7,
+      "raw": 34576,
+      "crossSupported": 8485,
+      "aboveGround1m": 4637
+    },
+    {
+      "reference": 8,
+      "raw": 36025,
+      "crossSupported": 11531,
+      "aboveGround1m": 6001
+    },
+    {
+      "reference": 9,
+      "raw": 29576,
+      "crossSupported": 7102,
+      "aboveGround1m": 3782
+    },
+    {
+      "reference": 10,
+      "raw": 26981,
+      "crossSupported": 4832,
+      "aboveGround1m": 2690
+    },
+    {
+      "reference": 11,
+      "raw": 10869,
+      "crossSupported": 580,
+      "aboveGround1m": 404
+    },
+    {
+      "reference": 12,
+      "raw": 9830,
+      "crossSupported": 735,
+      "aboveGround1m": 537
+    },
+    {
+      "reference": 13,
+      "raw": 7399,
+      "crossSupported": 221,
+      "aboveGround1m": 181
+    },
+    {
+      "reference": 14,
+      "raw": 9654,
+      "crossSupported": 670,
+      "aboveGround1m": 594
+    },
+    {
+      "reference": 15,
+      "raw": 9131,
+      "crossSupported": 1279,
+      "aboveGround1m": 1186
+    },
+    {
+      "reference": 16,
+      "raw": 7199,
+      "crossSupported": 1088,
+      "aboveGround1m": 965
+    },
+    {
+      "reference": 17,
+      "raw": 7877,
+      "crossSupported": 892,
+      "aboveGround1m": 729
+    },
+    {
+      "reference": 18,
+      "raw": 6788,
+      "crossSupported": 595,
+      "aboveGround1m": 469
+    },
+    {
+      "reference": 19,
+      "raw": 5999,
+      "crossSupported": 611,
+      "aboveGround1m": 431
+    },
+    {
+      "reference": 20,
+      "raw": 8204,
+      "crossSupported": 946,
+      "aboveGround1m": 590
+    },
+    {
+      "reference": 21,
+      "raw": 8750,
+      "crossSupported": 1852,
+      "aboveGround1m": 1168
+    },
+    {
+      "reference": 22,
+      "raw": 9650,
+      "crossSupported": 1783,
+      "aboveGround1m": 1076
+    },
+    {
+      "reference": 23,
+      "raw": 10317,
+      "crossSupported": 1440,
+      "aboveGround1m": 762
+    }
+  ],
+  "limits": "2026 night photographs, assumed grade and ring camera height, non-Lambertian illumination, traffic outside island removed by mapped footprint, no survey. Candidate cross-supported color/depth; separate heldout geometry and visual tests required."
+}

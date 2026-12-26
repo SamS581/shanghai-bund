@@ -1,0 +1,106 @@
+{
+  "rows": [
+    {
+      "holdoutIndex": 0,
+      "lineChecks": 255,
+      "candidatePositiveContrastFraction": 0.4745098039215686,
+      "uniformPositiveContrastFraction": 0.45098039215686275,
+      "candidateMedianContrast": 0.0065094828605651855,
+      "uniformMedianContrast": 0.004269063472747803
+    },
+    {
+      "holdoutIndex": 2,
+      "lineChecks": 255,
+      "candidatePositiveContrastFraction": 0.48627450980392156,
+      "uniformPositiveContrastFraction": 0.3686274509803922,
+      "candidateMedianContrast": 0.011639326810836792,
+      "uniformMedianContrast": -0.004199184477329254
+    },
+    {
+      "holdoutIndex": 4,
+      "lineChecks": 211,
+      "candidatePositiveContrastFraction": 0.5165876777251185,
+      "uniformPositiveContrastFraction": 0.3744075829383886,
+      "candidateMedianContrast": 0.017932385206222534,
+      "uniformMedianContrast": -0.001427486538887024
+    },
+    {
+      "holdoutIndex": 6,
+      "lineChecks": 255,
+      "candidatePositiveContrastFraction": 0.5490196078431373,
+      "uniformPositiveContrastFraction": 0.3607843137254902,
+      "candidateMedianContrast": 0.03036154806613922,
+      "uniformMedianContrast": -0.005782797932624817
+    },
+    {
+      "holdoutIndex": 9,
+      "lineChecks": 211,
+      "candidatePositiveContrastFraction": 0.5402843601895735,
+      "uniformPositiveContrastFraction": 0.33175355450236965,
+      "candidateMedianContrast": 0.031727761030197144,
+      "uniformMedianContrast": -0.0012944191694259644
+    },
+    {
+      "holdoutIndex": 11,
+      "lineChecks": 255,
+      "candidatePositiveContrastFraction": 0.33725490196078434,
+      "uniformPositiveContrastFraction": 0.3607843137254902,
+      "candidateMedianContrast": -0.019921869039535522,
+      "uniformMedianContrast": -0.008767038583755493
+    },
+    {
+      "holdoutIndex": 13,
+      "lineChecks": 255,
+      "candidatePositiveContrastFraction": 0.5058823529411764,
+      "uniformPositiveContrastFraction": 0.39215686274509803,
+      "candidateMedianContrast": 0.016322970390319824,
+      "uniformMedianContrast": -0.0060020312666893005
+    },
+    {
+      "holdoutIndex": 15,
+      "lineChecks": 211,
+      "candidatePositiveContrastFraction": 0.5781990521327014,
+      "uniformPositiveContrastFraction": 0.32701421800947866,
+      "candidateMedianContrast": 0.028201580047607422,
+      "uniformMedianContrast": -0.015212327241897583
+    },
+    {
+      "holdoutIndex": 18,
+      "lineChecks": 255,
+      "candidatePositiveContrastFraction": 0.4627450980392157,
+      "uniformPositiveContrastFraction": 0.3843137254901961,
+      "candidateMedianContrast": 0.0068436115980148315,
+      "uniformMedianContrast": -0.0037808269262313843
+    },
+    {
+      "holdoutIndex": 20,
+      "lineChecks": 211,
+      "candidatePositiveContrastFraction": 0.5213270142180095,
+      "uniformPositiveContrastFraction": 0.3222748815165877,
+      "candidateMedianContrast": 0.019715070724487305,
+      "uniformMedianContrast": -0.010290294885635376
+    },
+    {
+      "holdoutIndex": 22,
+      "lineChecks": 255,
+      "candidatePositiveContrastFraction": 0.47843137254901963,
+      "uniformPositiveContrastFraction": 0.3607843137254902,
+      "candidateMedianContrast": 0.005166143178939819,
+      "uniformMedianContrast": -0.0059360116720199585
+    },
+    {
+      "holdoutIndex": 25,
+      "lineChecks": 255,
+      "candidatePositiveContrastFraction": 0.3254901960784314,
+      "uniformPositiveContrastFraction": 0.34901960784313724,
+      "candidateMedianContrast": -0.008417576551437378,
+      "uniformMedianContrast": -0.006718158721923828
+    }
+  ],
+  "whollyReservedFrames": 12,
+  "candidateMeanPositiveFraction": 0.4813338289502214,
+  "uniformMeanPositiveFraction": 0.36524176811324843,
+  "candidateMeanMedianContrast": 0.012173369526863098,
+  "uniformMeanMedianContrast": -0.005428459495306015,
+  "limits": "Fixed 1557 candidate lines compared with same number evenly spaced across measured vertical bounds, both on same physical approximate envelope. Positive contrast is evaluated on entirely withheld source photos; no independent brightness calibration or full visual fidelity claim."
+}
