@@ -1,0 +1,72 @@
+[
+  {
+    "case": "source65-bench",
+    "trainingCameraIndex": 65,
+    "sourcePerspectiveFocalPixelsAt1080": 850.0,
+    "cameraWorldM": [
+      206.21428981567811,
+      1.0758535105904907,
+      539.7555569419028
+    ],
+    "targetWorldM": [
+      191.0,
+      -5.5,
+      546.8
+    ],
+    "candidateObjectTargetRays": [
+      {
+        "targetWorld": [
+          191.22304445927548,
+          -5.865389509556713,
+          544.9279568783442
+        ],
+        "distanceM": 17.311037320250463,
+        "firstHit": "actual west land underlying existing promenade",
+        "actualHitDistanceM": 13.53173460764359
+      }
+    ],
+    "limits": "Exact training-camera crop geometry including source elevated camera; not walking eye-height or independent validation.",
+    "actualRender": true,
+    "seconds": 84.62564635276794
+  },
+  {
+    "case": "source62-stair",
+    "trainingCameraIndex": 62,
+    "sourcePerspectiveFocalPixelsAt1080": 720.0,
+    "cameraWorldM": [
+      205.17313072867114,
+      1.0779559148351465,
+      526.7780403948572
+    ],
+    "targetWorldM": [
+      191.5,
+      -4.1,
+      518.0
+    ],
+    "candidateObjectTargetRays": [
+      {
+        "targetWorld": [
+          189.0926497920425,
+          -2.835863175337948,
+          512.5743350552802
+        ],
+        "distanceM": 21.809289130950745,
+        "firstHit": "1622 eleven observed upper stair nosings",
+        "actualHitDistanceM": 21.80931548998555
+      },
+      {
+        "targetWorld": [
+          190.41386927465717,
+          -4.403362467021986,
+          514.4306454629369
+        ],
+        "distanceM": 20.00846849401615,
+        "firstHit": "actual west land underlying existing promenade",
+        "actualHitDistanceM": 19.81366545802281
+      }
+    ],
+    "limits": "Exact training-camera crop geometry including source elevated camera; not walking eye-height or independent validation.",
+    "actualRender": true,
+    "seconds": 78.57167625427246
+  }
+]
