@@ -1,0 +1,949 @@
+{
+  "originWGS84": {
+    "lat": 31.239699856274573,
+    "lon": 121.48613468143118,
+    "metersPerDegLon": 95183.2,
+    "metersPerDegLat": 111324.7
+  },
+  "osmAttribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0; API v0.6 map Dec26 2026",
+  "osmNodeCount": 17505,
+  "osmWayCount": 2180,
+  "osmRelationCount": 376,
+  "pedestrianGraphNodes": 4712,
+  "pedestrianGraphEdges": 5090,
+  "anchors": {
+    "bund_existing_south": {
+      "kind": "existingVerifiedWalk",
+      "localXZ": [
+        82.13731372563349,
+        294.00381324513575
+      ],
+      "latLon": [
+        31.237058898668174,
+        121.48699762062346
+      ],
+      "source": "physical-walk-envelope-500.json",
+      "limits": "Existing walk endpoint, not yet attached to added routes."
+    },
+    "bund_existing_north": {
+      "kind": "existingVerifiedWalk",
+      "localXZ": [
+        6.160003856784753,
+        -201.24618675486425
+      ],
+      "latLon": [
+        31.241507596935495,
+        121.48619939877476
+      ],
+      "source": "physical-walk-envelope-500.json",
+      "limits": "Existing walk endpoint."
+    },
+    "jinling_ferry_stop": {
+      "kind": "mappedFerryStop",
+      "localXZ": [
+        269.0561188789678,
+        560.9714280499093
+      ],
+      "latLon": [
+        31.2346608,
+        121.4889614
+      ],
+      "source": "https://www.openstreetmap.org/node/530696825",
+      "limits": "Mapped service stop; exact ticket hall, pontoon and gangway geometry requires surveyed evidence."
+    },
+    "dongchang_ferry_stop": {
+      "kind": "mappedFerryStop",
+      "localXZ": [
+        1186.9933813590033,
+        867.1254855199192
+      ],
+      "latLon": [
+        31.2319107,
+        121.4986053
+      ],
+      "source": "https://www.openstreetmap.org/node/530695728",
+      "limits": "Mapped service stop; exact ticket hall, pontoon and gangway geometry requires surveyed evidence."
+    },
+    "dongchang_night_ferry_stop": {
+      "kind": "mappedFerryStop",
+      "localXZ": [
+        1209.627946319749,
+        888.7113448498416
+      ],
+      "latLon": [
+        31.2317168,
+        121.4988431
+      ],
+      "source": "https://www.openstreetmap.org/node/8496653324",
+      "limits": "Mapped service stop; exact ticket hall, pontoon and gangway geometry requires surveyed evidence."
+    },
+    "fuxing_ferry_stop": {
+      "kind": "mappedFerryStop",
+      "localXZ": [
+        1294.4932874400126,
+        1616.5633659198652
+      ],
+      "latLon": [
+        31.2251787,
+        121.4997347
+      ],
+      "source": "https://www.openstreetmap.org/node/1168464095",
+      "limits": "Mapped service stop; exact ticket hall, pontoon and gangway geometry requires surveyed evidence."
+    },
+    "dongchang_pier_building": {
+      "kind": "mappedBuilding",
+      "localXZ": [
+        1224.3390386751348,
+        846.247156505427
+      ],
+      "latLon": [
+        31.232098244444444,
+        121.49899765555556
+      ],
+      "source": "https://www.openstreetmap.org/way/10639412",
+      "limits": "Mapped building centroid, not verified exit."
+    },
+    "pearl_ring_viewpoint": {
+      "kind": "mappedPedestrianBridge",
+      "localXZ": [
+        942.5248504788844,
+        8.889975810101241
+      ],
+      "latLon": [
+        31.23962,
+        121.4960369
+      ],
+      "source": "https://www.openstreetmap.org/node/4463371991",
+      "limits": "Mingzhu Ring pedestrian bridge landmark, layer/elevation to be verified against source."
+    },
+    "pearl_plaza_gate_west": {
+      "kind": "mappedBarrierGate",
+      "localXZ": [
+        873.7359518391519,
+        -124.72192913024311
+      ],
+      "latLon": [
+        31.2408202,
+        121.4953142
+      ],
+      "source": "https://www.openstreetmap.org/node/7113864540",
+      "limits": "Mapped gate; visitor gate number and actual current route availability unverified."
+    },
+    "pearl_plaza_gate_east": {
+      "kind": "mappedBarrierGate",
+      "localXZ": [
+        955.6982053599818,
+        -125.30081756988896
+      ],
+      "latLon": [
+        31.2408254,
+        121.4961753
+      ],
+      "source": "https://www.openstreetmap.org/node/1776086135",
+      "limits": "Mapped gate; visitor gate number and actual current route availability unverified."
+    },
+    "pearl_tower_center": {
+      "kind": "mappedBuilding",
+      "localXZ": [
+        869.056476808485,
+        -244.62012087734334
+      ],
+      "latLon": [
+        31.2418972133829,
+        121.49526503717472
+      ],
+      "source": "https://www.openstreetmap.org/way/40778038",
+      "limits": "Mapped base polygon centroid, not the exact axis; reconcile existing measured tower model."
+    },
+    "shanghai_tower_center": {
+      "kind": "mappedBuilding",
+      "localXZ": [
+        1444.2683512356164,
+        463.2297778977016
+      ],
+      "latLon": [
+        31.235538787096775,
+        121.50130824516128
+      ],
+      "source": "https://www.openstreetmap.org/way/165792123",
+      "limits": "Building footprint centroid; not visitor entrance."
+    },
+    "shanghai_tower_observatory_poi": {
+      "kind": "mappedPOI",
+      "localXZ": [
+        1440.085510159803,
+        458.16306760002436
+      ],
+      "latLon": [
+        31.2355843,
+        121.5012643
+      ],
+      "source": "https://www.openstreetmap.org/node/4339617605",
+      "limits": "Mapped point of interest; do not treat as street entrance or deck geometry."
+    },
+    "shanghai_tower_mapped_entrance": {
+      "kind": "mappedEntrance",
+      "localXZ": [
+        1430.5481535192646,
+        409.1690671297711
+      ],
+      "latLon": [
+        31.2360244,
+        121.5011641
+      ],
+      "source": "https://www.openstreetmap.org/node/8948895828",
+      "limits": "Entrance tag only; official ticket lobby is near Yincheng Middle Road \u00d7 Huayuan Shiqiao Road, entrance identity must be checked."
+    }
+  },
+  "ferryServices": [
+    {
+      "relationId": "18785740",
+      "source": "https://www.openstreetmap.org/relation/18785740",
+      "name": "\u4e1c\u91d1\u7ebf\uff1a\u91d1\u9675\u4e1c\u8def\u6e21\u53e3 -> \u4e1c\u660c\u8def\u6e21\u53e3",
+      "openingHoursMap": "Mo-Su 07:00-18:30",
+      "from": "jinling_ferry_stop",
+      "to": "dongchang_ferry_stop",
+      "mappedWays": [
+        {
+          "wayId": "44780674",
+          "polylineXZ": [
+            [
+              269.0561188789678,
+              560.9714280499093
+            ],
+            [
+              283.99036295967727,
+              555.3829281098599
+            ],
+            [
+              311.9647054399269,
+              551.4642986699449
+            ],
+            [
+              344.7362811994268,
+              550.4735088398361
+            ],
+            [
+              347.32526423992397,
+              550.6070984798152
+            ],
+            [
+              374.10029839968473,
+              551.9875247601268
+            ],
+            [
+              404.24481783959516,
+              554.2808135800321
+            ],
+            [
+              438.6820995989475,
+              560.9714280499093
+            ],
+            [
+              478.2021642395344,
+              574.4305842797834
+            ],
+            [
+              522.7479018393359,
+              590.739652830135
+            ],
+            [
+              573.4900657591835,
+              617.8806146901121
+            ],
+            [
+              771.5948599192212,
+              781.2830093497557
+            ],
+            [
+              945.456493039328,
+              919.6596114500146
+            ],
+            [
+              967.891173279767,
+              937.2266491100378
+            ],
+            [
+              994.6566891200929,
+              952.7564447599838
+            ],
+            [
+              1020.6036294389686,
+              961.7403480497663
+            ],
+            [
+              1050.8433320799913,
+              963.376821139906
+            ],
+            [
+              1073.7158550401366,
+              957.6658640300076
+            ],
+            [
+              1102.1280402400923,
+              939.6201301599274
+            ],
+            [
+              1135.6134899991425,
+              910.5087211098628
+            ],
+            [
+              1186.9933813590033,
+              867.1254855199192
+            ]
+          ],
+          "mappedLengthM": 1083.4635835794795
+        }
+      ],
+      "straightLineStopDistanceM": 967.6461774608999,
+      "limits": "Mapped service way, not measured GPS vessel track; approach maneuvers, pontoons and actual sailing path need source, operational timetable verify separately."
+    },
+    {
+      "relationId": "18785739",
+      "source": "https://www.openstreetmap.org/relation/18785739",
+      "name": "\u4e1c\u590d\u7ebf\uff1a\u590d\u5174\u4e1c\u8def\u6e21\u53e3 -> \u4e1c\u660c\u8def\u6e21\u53e3",
+      "openingHoursMap": "Mo-Su 07:00-21:00",
+      "from": "fuxing_ferry_stop",
+      "to": "dongchang_night_ferry_stop",
+      "mappedWays": [
+        {
+          "wayId": "442995524",
+          "polylineXZ": [
+            [
+              1294.4932874400126,
+              1616.5633659198652
+            ],
+            [
+              1309.1990918394051,
+              1604.6070931397562
+            ],
+            [
+              1327.5123395196993,
+              1572.211605440073
+            ],
+            [
+              1347.9386542389868,
+              1529.4072582897754
+            ],
+            [
+              1363.4630341598295,
+              1484.9775705198635
+            ],
+            [
+              1377.3883363195696,
+              1427.6230850799939
+            ],
+            [
+              1386.402185360077,
+              1367.81945623998
+            ],
+            [
+              1387.4967921600187,
+              1336.41475837001
+            ],
+            [
+              1385.3266151990051,
+              1311.5670853299382
+            ],
+            [
+              1376.0652898396636,
+              1271.6683128499774
+            ],
+            [
+              1364.091243279055,
+              1232.7937276101202
+            ],
+            [
+              1349.966056399008,
+              1199.207065619964
+            ],
+            [
+              1323.1053573589227,
+              1155.5900481600568
+            ],
+            [
+              1291.3427235190395,
+              1104.6144680299815
+            ],
+            [
+              1262.245219279191,
+              1049.0857076700904
+            ],
+            [
+              1229.8829312797398,
+              972.2827971399644
+            ],
+            [
+              1222.1826103997032,
+              948.4593113399961
+            ],
+            [
+              1216.119440559862,
+              924.635825540028
+            ],
+            [
+              1209.627946319749,
+              888.7113448498416
+            ]
+          ],
+          "mappedLengthM": 788.0423118722651
+        }
+      ],
+      "straightLineStopDistanceM": 732.7828400687183,
+      "limits": "Mapped service way, not measured GPS vessel track; approach maneuvers, pontoons and actual sailing path need source, operational timetable verify separately."
+    }
+  ],
+  "limits": "Mapped candidate route only; gaps explicit; no new walkable or photorealistic geometry, no verified accessibility/entrance or current operations from map alone. Use source licensing and current official facts for simulation.",
+  "pedestrianPaths": [
+    {
+      "from": "bund_existing_south",
+      "to": "jinling_ferry_stop",
+      "status": "mapped candidate only, survey required",
+      "strict": true,
+      "mappedLengthM": 388.1905306788543,
+      "startUnmappedGapM": 14.456607636048172,
+      "endUnmappedGapM": 0.0,
+      "uncorroboratedRoadLinkM": 0,
+      "mappedStepLengthM": 0,
+      "mappedBridgeLengthM": 0,
+      "edgeCount": 9
+    },
+    {
+      "from": "bund_existing_south",
+      "to": "fuxing_ferry_stop",
+      "status": "mapped candidate only, survey required",
+      "strict": false,
+      "mappedLengthM": 2676.426163777818,
+      "startUnmappedGapM": 14.456607636048172,
+      "endUnmappedGapM": 0.0,
+      "uncorroboratedRoadLinkM": 655.6884789564573,
+      "mappedStepLengthM": 39.83189419365848,
+      "mappedBridgeLengthM": 38.29718045481873,
+      "edgeCount": 87
+    },
+    {
+      "from": "dongchang_ferry_stop",
+      "to": "pearl_ring_viewpoint",
+      "status": "mapped candidate only, survey required",
+      "strict": false,
+      "mappedLengthM": 1579.7634499399971,
+      "startUnmappedGapM": 0.0,
+      "endUnmappedGapM": 1.085214676641495,
+      "uncorroboratedRoadLinkM": 224.26352815975818,
+      "mappedStepLengthM": 66.6744946107164,
+      "mappedBridgeLengthM": 78.38139433196426,
+      "edgeCount": 84
+    },
+    {
+      "from": "pearl_ring_viewpoint",
+      "to": "pearl_plaza_gate_west",
+      "status": "mapped candidate only, survey required",
+      "strict": true,
+      "mappedLengthM": 161.9138227371841,
+      "startUnmappedGapM": 1.085214676641495,
+      "endUnmappedGapM": 21.721283056325703,
+      "uncorroboratedRoadLinkM": 0,
+      "mappedStepLengthM": 20.470073500000474,
+      "mappedBridgeLengthM": 158.39388766929522,
+      "edgeCount": 19
+    },
+    {
+      "from": "pearl_ring_viewpoint",
+      "to": "pearl_plaza_gate_east",
+      "status": "mapped candidate only, survey required",
+      "strict": true,
+      "mappedLengthM": 181.02147253484074,
+      "startUnmappedGapM": 1.085214676641495,
+      "endUnmappedGapM": 17.02426179616057,
+      "uncorroboratedRoadLinkM": 0,
+      "mappedStepLengthM": 0,
+      "mappedBridgeLengthM": 181.02147253484074,
+      "edgeCount": 18
+    },
+    {
+      "from": "pearl_plaza_gate_west",
+      "to": "shanghai_tower_mapped_entrance",
+      "status": "mapped candidate only, survey required",
+      "strict": true,
+      "mappedLengthM": 1063.4328453250962,
+      "startUnmappedGapM": 21.721283056325703,
+      "endUnmappedGapM": 57.28794333119411,
+      "uncorroboratedRoadLinkM": 0,
+      "mappedStepLengthM": 43.33819000510342,
+      "mappedBridgeLengthM": 513.1187928303258,
+      "edgeCount": 58
+    },
+    {
+      "from": "dongchang_night_ferry_stop",
+      "to": "pearl_ring_viewpoint",
+      "status": "mapped candidate only, survey required",
+      "strict": false,
+      "mappedLengthM": 1577.6131209294138,
+      "startUnmappedGapM": 0.0,
+      "endUnmappedGapM": 1.085214676641495,
+      "uncorroboratedRoadLinkM": 224.26352815975818,
+      "mappedStepLengthM": 66.6744946107164,
+      "mappedBridgeLengthM": 78.38139433196426,
+      "edgeCount": 84
+    }
+  ],
+  "sourceOSMURLs": [
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.4855,31.2298,121.5025,31.2412",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.4935,31.2390,121.4980,31.2435",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=121.4880,31.2225,121.5015,31.2350"
+  ],
+  "ODbLLicense": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "captureInventory": {
+    "regions": [
+      {
+        "region": "west-extension-upper",
+        "count": 58,
+        "panoCount": 47,
+        "postNov12_2026": 51,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "west-extension-middle",
+        "count": 71,
+        "panoCount": 46,
+        "postNov12_2026": 46,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "west-jinling-terminal",
+        "count": 38,
+        "panoCount": 38,
+        "postNov12_2026": 38,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "west-fuxing-terminal",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "east-dongchang-terminal",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "east-waterfront-south",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "east-waterfront-1",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "east-waterfront-2",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "east-waterfront-3",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "east-waterfront-4",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "east-waterfront-museum",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "pearl-ring",
+        "count": 55,
+        "panoCount": 55,
+        "postNov12_2026": 55,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "pearl-plaza",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "lujiazui-footbridge-mid",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "lujiazui-footbridge-jinmao",
+        "count": 3,
+        "panoCount": 0,
+        "postNov12_2026": 3,
+        "more": false,
+        "error": null
+      },
+      {
+        "region": "shanghai-tower-entrance",
+        "count": 0,
+        "panoCount": 0,
+        "postNov12_2026": 0,
+        "more": false,
+        "error": null
+      }
+    ],
+    "uniqueMetadata": 209,
+    "sequences": [
+      {
+        "sequence": "IQpKGHf2E0LPNCTrkDoi48",
+        "count": 60,
+        "localTime": "2026-11-20 16:59",
+        "inferredLighting": "day",
+        "panoCount": 60,
+        "maxWidth": 7680,
+        "bounds": [
+          121.48706735594,
+          31.23552905788,
+          121.48791007933,
+          31.23688957852
+        ],
+        "regions": [
+          "west-extension-upper",
+          "west-extension-middle"
+        ]
+      },
+      {
+        "sequence": "y8tgVQZH7P5xe9XYdcmiGR",
+        "count": 55,
+        "localTime": "2026-11-20 16:55",
+        "inferredLighting": "day",
+        "panoCount": 55,
+        "maxWidth": 7680,
+        "bounds": [
+          121.48790589556,
+          31.23420874829,
+          121.48890188767,
+          31.235496116068
+        ],
+        "regions": [
+          "west-extension-middle",
+          "west-jinling-terminal"
+        ]
+      },
+      {
+        "sequence": "r2KyS04ZVvRltxAJsOonIe",
+        "count": 55,
+        "localTime": "2026-11-21 18:39",
+        "inferredLighting": "twilight",
+        "panoCount": 55,
+        "maxWidth": 7680,
+        "bounds": [
+          121.49554534884,
+          31.239662464292,
+          121.49655536356,
+          31.240650768719
+        ],
+        "regions": [
+          "pearl-ring"
+        ]
+      },
+      {
+        "sequence": "ATml5aovDLeF3Yfk9zQ6hO",
+        "count": 25,
+        "localTime": "2025-11-15 21:32",
+        "inferredLighting": "night",
+        "panoCount": 0,
+        "maxWidth": 4032,
+        "bounds": [
+          121.48804682746,
+          31.235197229966,
+          121.48807275741,
+          31.235222822726
+        ],
+        "regions": [
+          "west-extension-middle"
+        ]
+      },
+      {
+        "sequence": "lH2tZPg83o0RcSBv5kTrjf",
+        "count": 5,
+        "localTime": "2025-04-24 10:26",
+        "inferredLighting": "day",
+        "panoCount": 0,
+        "maxWidth": 4032,
+        "bounds": [
+          121.48696207153,
+          31.235862629035,
+          121.48708837579,
+          31.236102670659
+        ],
+        "regions": [
+          "west-extension-upper"
+        ]
+      },
+      {
+        "sequence": "BFekPZSqLA0GmTNhfnj782",
+        "count": 4,
+        "localTime": "2026-11-20 09:03",
+        "inferredLighting": "day",
+        "panoCount": 0,
+        "maxWidth": 4032,
+        "bounds": [
+          121.48679536233,
+          31.235905985995,
+          121.48704074486,
+          31.236073373782
+        ],
+        "regions": [
+          "west-extension-upper"
+        ]
+      },
+      {
+        "sequence": "UFK0toBxurZ6nmSCMkj78T",
+        "count": 3,
+        "localTime": "2026-11-30 09:17",
+        "inferredLighting": "day",
+        "panoCount": 0,
+        "maxWidth": 4032,
+        "bounds": [
+          121.49946421735,
+          31.236513050554,
+          121.49948187662,
+          31.236642615131
+        ],
+        "regions": [
+          "lujiazui-footbridge-jinmao"
+        ]
+      },
+      {
+        "sequence": "NBjo5qmOc3UJ1fQiMrVYPR",
+        "count": 2,
+        "localTime": "2025-04-24 10:26",
+        "inferredLighting": "day",
+        "panoCount": 0,
+        "maxWidth": 4032,
+        "bounds": [
+          121.4868715226,
+          31.236305206645,
+          121.48687947162,
+          31.236320164632
+        ],
+        "regions": [
+          "west-extension-upper"
+        ]
+      }
+    ],
+    "license": "Mapillary user imagery CC BY-SA 4.0 per service terms; verify usage and attribution at acquisition; no images downloaded in this inventory.",
+    "limits": "Targeted metadata cells, time-of-day heuristic not actual lighting. Nonzero counts do not certify usable images or route coverage. Captures pre/post maintenance need separate review; no indoor or ferry source claim."
+  },
+  "licensedReferences": {
+    "sources": [
+      {
+        "key": "pearl_glass_down",
+        "title": "Oriental Pearl Tower - Glass Floor View.JPG",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower_-_Glass_Floor_View.JPG",
+        "license": "CC0",
+        "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "creatorCredit": "Eloquence",
+        "date": "2014-12-29 00:25:36",
+        "role": "259m downward structural visibility; historic 2014",
+        "file": "pearl_glass_down.jpg",
+        "width": 4000,
+        "height": 3000,
+        "bytes": 2840909,
+        "sha256": "a94cf27f696b698811814ef7957e65b61c07179989c2e1ef5da2118f8a332911",
+        "status": "original validated"
+      },
+      {
+        "key": "pearl_glass_annulus",
+        "title": "Oriental Pearl Tower Observation Deck.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower_Observation_Deck.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "creatorCredit": "Louisa Salazar",
+        "date": "2009-05-22",
+        "role": "259m floor panels/barriers; historic 2009",
+        "file": "pearl_glass_annulus.jpg",
+        "width": 2336,
+        "height": 3504,
+        "bytes": 6030500,
+        "sha256": "fe7a55d67c244119e6abc1db1fd78771f4f0e27de78ec3313615e89d57e721d3",
+        "status": "original validated"
+      },
+      {
+        "key": "pearl_day_skyline",
+        "title": "Lujiazui financial district from Oriental Pearl Tower (October 1st 2022).jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lujiazui_financial_district_from_Oriental_Pearl_Tower_(October_1st_2022).jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "creatorCredit": "Bechology",
+        "date": "2022-10-01",
+        "role": "2022 aerial landmark reference",
+        "file": "pearl_day_skyline.jpg",
+        "width": 4032,
+        "height": 2268,
+        "bytes": 2268648,
+        "sha256": "37ed29f47dd5287ae99967a8dff24a6a0459e4d3f411a0654f6aa5e5ccc9dd88",
+        "status": "original validated"
+      },
+      {
+        "key": "pearl_sightseeing_floor",
+        "title": "Oriental pearl tower, Shanghai. Sightseeing Floor.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Oriental_pearl_tower,_Shanghai._Sightseeing_Floor.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "creatorCredit": "Giuss DL",
+        "date": "2019-06-15 17:06:23",
+        "role": "2019 observation floor, not verified current",
+        "file": "pearl_sightseeing_floor.jpg",
+        "width": 4480,
+        "height": 2520,
+        "bytes": 4466176,
+        "sha256": "826c25b0c3926305cfdab79e33d16af3ff8bade6125aebcd915be014557ab6dd",
+        "status": "original validated"
+      },
+      {
+        "key": "pearl_lobby",
+        "title": "Lobby of Oriental Pearl Tower, Shanghai.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lobby_of_Oriental_Pearl_Tower,_Shanghai.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "creatorCredit": "Daniel Case",
+        "date": "2013-08-02",
+        "role": "historic elevator shaft reference, not verified current layout",
+        "file": "pearl_lobby.jpg",
+        "width": 3216,
+        "height": 4288,
+        "bytes": 2904877,
+        "sha256": "6dee303e80e77d8101f44c93c48758851d40384dbab24b58ffa4aeec90b0b385",
+        "status": "original validated"
+      },
+      {
+        "key": "pearl_pedestrian_ring",
+        "title": "Lujiazui Roundabout and Oriental Pearl Tower 20251126.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lujiazui_Roundabout_and_Oriental_Pearl_Tower_20251126.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "creatorCredit": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e43\u0e0a\u0e49\u0e20\u0e32\u0e1e\u0e44\u0e14\u0e49\u0e2d\u0e34\u0e2a\u0e23\u0e30 \u0e41\u0e15\u0e48\u0e01\u0e23\u0e38\u0e13\u0e32\u0e43\u0e2a\u0e48\u0e40\u0e04\u0e23\u0e14\u0e34\u0e15\u0e1c\u0e39\u0e49\u0e16\u0e48\u0e32\u0e22\u0e41\u0e25\u0e30\u0e2d\u0e32\u0e08\u0e2a\u0e48\u0e07\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e1a\u0e2d\u0e01\u0e01\u0e25\u0e48\u0e32\u0e27\u0e14\u0e49\u0e27\u0e22) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+        "date": "2025-11-26 15:31:45",
+        "role": "2025 exterior/elevated bridge",
+        "file": "pearl_pedestrian_ring.jpg",
+        "width": 4910,
+        "height": 4910,
+        "bytes": 11223574,
+        "sha256": "9a049b85daf7ba34fca134f8ccb2e420af29f1862bb7e757e8783b49ed3f2a13",
+        "status": "original validated"
+      },
+      {
+        "key": "shanghai_118f_interior",
+        "title": "Shanghai Tower Aussichtsplattform.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower_Aussichtsplattform.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "creatorCredit": "O.S.",
+        "date": "2016-08-20",
+        "role": "118F interior reference, verify current furnishings",
+        "file": "shanghai_118f_interior.jpg",
+        "width": 4592,
+        "height": 3448,
+        "bytes": 1952359,
+        "sha256": "65243dba003f66aa42701457bb648adf520782c109ac3c79cb58b4642fbec5c2",
+        "status": "original validated"
+      },
+      {
+        "key": "shanghai_118f_view",
+        "title": "View on the observatory level of Shanghai Tower.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:View_on_the_observatory_level_of_Shanghai_Tower.jpg",
+        "license": "CC0",
+        "status": "download failed",
+        "error": "AssertionError",
+        "role": "118F south-facing city reference"
+      },
+      {
+        "key": "ferry_west_entry",
+        "title": "\u4e0a\u6d77\u5916\u6ee9\u91d1\u9675\u4e1c\u8def\u6e21\u53e3.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%87%91%E9%99%B5%E4%B8%9C%E8%B7%AF%E6%B8%A1%E5%8F%A3.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "creatorCredit": "\u9489\u9489",
+        "date": "26 June 2022\u00a0(according to Exif data)",
+        "role": "2022 shore entry; pre-2026 pontoon replacement",
+        "file": "ferry_west_entry.jpg",
+        "width": 4000,
+        "height": 3000,
+        "bytes": 4355169,
+        "sha256": "ac96c86605cc5976ca652a2ff60e11c958c88c0c35fdfbc582b655ce1749821e",
+        "status": "original validated"
+      },
+      {
+        "key": "ferry_east_entry",
+        "title": "\u9646\u5bb6\u5634\u4e1c\u660c\u8def\u6e21\u53e3.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%99%86%E5%AE%B6%E5%98%B4%E4%B8%9C%E6%98%8C%E8%B7%AF%E6%B8%A1%E5%8F%A3.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "creatorCredit": "\u9489\u9489",
+        "date": "26 June 2022\u00a0(according to Exif data)",
+        "role": "2022 shore entry; pre-2026 pontoon replacement",
+        "file": "ferry_east_entry.jpg",
+        "width": 4000,
+        "height": 3000,
+        "bytes": 3520922,
+        "sha256": "0e87139e411aec25825d2a8c8c673fa511298397127d100e7c52bea5ccbe871b",
+        "status": "original validated"
+      },
+      {
+        "key": "ferry_legacy_ext",
+        "title": "\u4e0a\u6d77\u5916\u6ee9\u9ec4\u6d66\u6c5f\u6e21\u8f6e.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BB%84%E6%B5%A6%E6%B1%9F%E6%B8%A1%E8%BD%AE.jpg",
+        "license": "CC BY-SA 4.0",
+        "status": "download failed",
+        "error": "HTTPError",
+        "role": "2022 legacy boat; do not mislabel as current new electric ferry"
+      },
+      {
+        "key": "ferry_legacy_interior",
+        "title": "\u4e0a\u6d77\u5916\u6ee9\u9ec4\u6d66\u6c5f\u6e21\u8f6e\u5185\u90e8.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BB%84%E6%B5%A6%E6%B1%9F%E6%B8%A1%E8%BD%AE%E5%86%85%E9%83%A8.jpg",
+        "license": "CC BY-SA 4.0",
+        "status": "download failed",
+        "error": "HTTPError",
+        "role": "2022 legacy interior; not current electric ferry"
+      }
+    ],
+    "metadataErrors": [],
+    "limits": "Approved-license originals; date differences matter, no current dimension or model accuracy claim. Share-alike derivatives must retain applicable license/credit; no raw public repository upload."
+  },
+  "decision": "New journey planning, not a playable extension. Main new source opportunity is 115 west-side 2026 panoramas and 55 Pearl-ring panoramas. East waterfront and tower interiors remain significant coverage gaps. Capture originals and calibrate, build actual route transitions and physical structures in same metric frame."
+}
