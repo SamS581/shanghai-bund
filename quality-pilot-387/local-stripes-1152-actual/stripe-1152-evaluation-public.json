@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "case": "held-0",
+      "fixedGroundPixels": 132043,
+      "baselineActualMAE": 0.05743974447250366,
+      "candidateActualMAE": 0.05737048760056496,
+      "fixedGroundReduction": 0.001205742359161377
+    },
+    {
+      "case": "held-3",
+      "fixedGroundPixels": 48976,
+      "baselineActualMAE": 0.043749503791332245,
+      "candidateActualMAE": 0.04250413551926613,
+      "fixedGroundReduction": 0.028465867042541504
+    },
+    {
+      "case": "south-offset-day",
+      "noMatchedReference": true,
+      "meanFrameRGBChange": 0.0013950224965810776
+    },
+    {
+      "case": "south-offset-dusk",
+      "noMatchedReference": true,
+      "meanFrameRGBChange": 0.001800983096472919
+    }
+  ],
+  "limits": "Actual physical renders at same preregistered reference cameras and eye-height day/dusk. Fixed lower pavement mask, baseline up-normal, measured local spatial bounds. No reference colors in fit. No matched source for translated eye views."
+}

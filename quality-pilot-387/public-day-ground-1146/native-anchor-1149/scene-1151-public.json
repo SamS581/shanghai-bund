@@ -1,0 +1,48 @@
+{
+  "material": "physically tiled paving tile-08",
+  "originalStripeMix": "Mix (Legacy)",
+  "darkIsFirst": false,
+  "localBoundsXZ": [
+    7.5,
+    103.35,
+    26.5,
+    123.0
+  ],
+  "slope": -0.185625,
+  "bands": [
+    {
+      "centerPhaseZMinusSlopeXM": 106.0125,
+      "widthM": 1.575,
+      "reservedDarkSamples": 4809,
+      "reservedContrast": 0.20449831129826967,
+      "qualified": true
+    },
+    {
+      "centerPhaseZMinusSlopeXM": 111.4875,
+      "widthM": 0.6749999999999943,
+      "reservedDarkSamples": 2202,
+      "reservedContrast": 0.17284280102932514,
+      "qualified": true
+    },
+    {
+      "centerPhaseZMinusSlopeXM": 116.5125,
+      "widthM": 1.575,
+      "reservedDarkSamples": 5604,
+      "reservedContrast": 0.17395339890381795,
+      "qualified": true
+    },
+    {
+      "centerPhaseZMinusSlopeXM": 122.92500000000001,
+      "widthM": 0.7499999999999971,
+      "reservedDarkSamples": 2731,
+      "reservedContrast": 0.15945359090238775,
+      "qualified": true
+    }
+  ],
+  "appliedModes": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "limits": "Measured native training band fit; extension to 21-25m x validated on separate spatial strips, fades outside. Existing palette and PBR retained. No actual appearance quality claim without matched and translated render comparison."
+}

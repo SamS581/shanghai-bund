@@ -1,0 +1,147 @@
+{
+  "hotelSources": [
+    "https://newsroom.hyatt.com/2008-02-01-Hyatt-Hotels-Resorts-Celebrates-China-s-New-Year-With-Hotel-Openings-In-Shanghai-Beijing-And-Beyond",
+    "https://www.hyatt.com/grand-hyatt/en-US/shang-hyatt-on-the-bund-shanghai",
+    "https://commons.wikimedia.org/wiki/File:Hyattonthebund20071220161043.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyatt_on_the_Bund_hotel,_Shanghai.jpg"
+  ],
+  "floors": 33,
+  "towerIds": [
+    98,
+    99
+  ],
+  "podiumId": 80,
+  "candidateTopsM": [
+    127.00644234017295,
+    125.1302866002325
+  ],
+  "candidatePodiumTopM": 17.5,
+  "samples": {
+    "stone": {
+      "sourceIndex": 1,
+      "sourceNormalizedRect": [
+        0.60875,
+        0.2849462365591398,
+        0.64875,
+        0.5268817204301075
+      ],
+      "medianRGB": [
+        0.5411764979362488,
+        0.46666666865348816,
+        0.3490196168422699
+      ],
+      "darkRGB": [
+        0.5098039507865906,
+        0.43921568989753723,
+        0.3294117748737335
+      ],
+      "lightRGB": [
+        0.5647059082984924,
+        0.4941176474094391,
+        0.37254902720451355
+      ],
+      "samples": 115712
+    },
+    "glass": {
+      "sourceIndex": 1,
+      "sourceNormalizedRect": [
+        0.43875,
+        0.1870967741935484,
+        0.59,
+        0.21827956989247313
+      ],
+      "medianRGB": [
+        0.6980392336845398,
+        0.729411780834198,
+        0.6901960968971252
+      ],
+      "darkRGB": [
+        0.6392157077789307,
+        0.6745098233222961,
+        0.6313725709915161
+      ],
+      "lightRGB": [
+        0.7882353067398071,
+        0.8078431487083435,
+        0.7803921699523926
+      ],
+      "samples": 56862
+    },
+    "window": {
+      "sourceIndex": 1,
+      "sourceNormalizedRect": [
+        0.55625,
+        0.289247311827957,
+        0.585,
+        0.43010752688172044
+      ],
+      "medianRGB": [
+        0.5921568870544434,
+        0.5137255191802979,
+        0.37254902720451355
+      ],
+      "darkRGB": [
+        0.29411765933036804,
+        0.2549019753932953,
+        0.19607843458652496
+      ],
+      "lightRGB": [
+        0.8784313797950745,
+        0.7764706015586853,
+        0.6039215922355652
+      ],
+      "samples": 48484
+    },
+    "blue_hour_glass": {
+      "sourceIndex": 0,
+      "sourceNormalizedRect": [
+        0.21478382147838215,
+        0.202,
+        0.30404463040446306,
+        0.365
+      ],
+      "medianRGB": [
+        0.2862745225429535,
+        0.501960813999176,
+        0.7803921699523926
+      ],
+      "darkRGB": [
+        0.15294118225574493,
+        0.2666666805744171,
+        0.4313725531101227
+      ],
+      "lightRGB": [
+        0.4156862795352936,
+        0.6117647290229797,
+        0.9176470637321472
+      ],
+      "samples": 63674
+    },
+    "blue_hour_rooms": {
+      "sourceIndex": 0,
+      "sourceNormalizedRect": [
+        0.15620641562064155,
+        0.204,
+        0.3207810320781032,
+        0.35
+      ],
+      "medianRGB": [
+        0.29411765933036804,
+        0.5058823823928833,
+        0.7803921699523926
+      ],
+      "darkRGB": [
+        0.14901961386203766,
+        0.26274511218070984,
+        0.4274509847164154
+      ],
+      "lightRGB": [
+        0.48627451062202454,
+        0.6274510025978088,
+        0.9019607901573181
+      ],
+      "samples": 104760
+    }
+  },
+  "limits": "Photo appearance palette and observable facade morphology from historic licensed photographs; photometric albedo and exact side orientation/lighting are inferred. Shape from existing 1084 held-out roof fit, podium from 1091. No recent night occupancy claim."
+}
