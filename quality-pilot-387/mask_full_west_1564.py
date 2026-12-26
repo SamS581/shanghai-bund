@@ -5,7 +5,11 @@ import cv2,numpy as np,json,hashlib,time
 from pathlib import Path
 import onnxruntime as ort
 P=Path('quality-pilot-387/journey-expansion-1493');D=P/'west-full-masks-1564';D.mkdir(exist_ok=True);S=P/'west-full-feature-refine-1559'
-cam=json.load(open(S/'camera-list-1559-private.json'));prior=json.load(open(P/'west-join-feature-refine-1513/camera-list-1513-private.json'));oldidx={q['id']:i for i,q in enumerate(prior)};files={f.stem:f for folder in(P/'original-panoramas-1497',P/'original-panoramas-1504')for f in folder.glob('*.jpg')}
+prior=json.load(open(P/'west-join-feature-refine-1513/camera-list-1513-private.json'));oldidx={q['id']:i for i,q in enumerate(prior)}
+if (S/'camera-list-1559-private.json').exists():cam=json.load(open(S/'camera-list-1559-private.json'))
+else:
+ N=json.load(open(P/'camera-registration-1505/journey-registered-poses-1505-private.json'));fixed={q['id']for q in prior if not q['old']};old=sorted([q for q in N if q['id']in fixed],key=lambda q:q['candidateCameraLocalM'][2])[-8:];new=sorted([q for q in N if q['role']=='train-candidate'and q['sequence']!='r2KyS04ZVvRltxAJsOonIe'and q['id']not in fixed],key=lambda q:q['candidateCameraLocalM'][2]);cam=[{'id':q['id'],'old':i<len(old)}for i,q in enumerate(old+new)]
+(D/'camera-order-1564-private.json').write_text(json.dumps([q['id']for q in cam]));files={f.stem:f for folder in(P/'original-panoramas-1497',P/'original-panoramas-1504')for f in folder.glob('*.jpg')}
 W,H=1024,512
 # Four overlapping rectilinear headings with pitched views avoid much of
 # the distortion of equirectangular people. Model predictions stitched
