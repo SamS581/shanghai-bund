@@ -1,0 +1,326 @@
+{
+  "triangulatedOutlineXYZ": {
+    "gable_left_eave": [
+      146.22813801629133,
+      20.787417582345142,
+      562.0031874454573
+    ],
+    "gable_ridge": [
+      142.87213426019915,
+      22.54425520068969,
+      556.1775160330101
+    ],
+    "gable_right_eave": [
+      138.10593567218737,
+      20.85262669111819,
+      551.345355995763
+    ],
+    "lower_wing_roof_right": [
+      134.97163955441016,
+      17.80622549201277,
+      543.4420915587575
+    ]
+  },
+  "rows": [
+    {
+      "feature": "gable_left_eave",
+      "camera": 60,
+      "role": "fit",
+      "markedXY": [
+        175,
+        65
+      ],
+      "projectedXY": [
+        174.95030304781426,
+        65.8450927962021
+      ],
+      "pixelError": 0.8465527870423842
+    },
+    {
+      "feature": "gable_left_eave",
+      "camera": 62,
+      "role": "candidate-reserve",
+      "markedXY": [
+        230,
+        65
+      ],
+      "projectedXY": [
+        230.5250817282171,
+        64.05344320760824
+      ],
+      "pixelError": 1.0824419534231027
+    },
+    {
+      "feature": "gable_left_eave",
+      "camera": 65,
+      "role": "fit",
+      "markedXY": [
+        351,
+        61
+      ],
+      "projectedXY": [
+        351.357186068009,
+        59.37420076299867
+      ],
+      "pixelError": 1.664573532834717
+    },
+    {
+      "feature": "gable_left_eave",
+      "camera": 73,
+      "role": "fit",
+      "markedXY": [
+        565,
+        106
+      ],
+      "projectedXY": [
+        564.7335120815989,
+        106.58897417275725
+      ],
+      "pixelError": 0.6464567942475785
+    },
+    {
+      "feature": "gable_ridge",
+      "camera": 60,
+      "role": "fit",
+      "markedXY": [
+        241,
+        55
+      ],
+      "projectedXY": [
+        241.76338596585535,
+        55.403740417323036
+      ],
+      "pixelError": 0.8635765498466729
+    },
+    {
+      "feature": "gable_ridge",
+      "camera": 62,
+      "role": "candidate-reserve",
+      "markedXY": [
+        286,
+        53
+      ],
+      "projectedXY": [
+        296.1108930809738,
+        53.5912316307552
+      ],
+      "pixelError": 10.12816438137187
+    },
+    {
+      "feature": "gable_ridge",
+      "camera": 65,
+      "role": "fit",
+      "markedXY": [
+        416,
+        49
+      ],
+      "projectedXY": [
+        414.69691982064353,
+        48.809234958665826
+      ],
+      "pixelError": 1.3169697243395235
+    },
+    {
+      "feature": "gable_ridge",
+      "camera": 73,
+      "role": "fit",
+      "markedXY": [
+        610,
+        97
+      ],
+      "projectedXY": [
+        610.5551472184901,
+        96.82845221762983
+      ],
+      "pixelError": 0.5810482560282099
+    },
+    {
+      "feature": "gable_right_eave",
+      "camera": 60,
+      "role": "fit",
+      "markedXY": [
+        302,
+        80
+      ],
+      "projectedXY": [
+        302.4175752503478,
+        81.0342290077026
+      ],
+      "pixelError": 1.1153469101927622
+    },
+    {
+      "feature": "gable_right_eave",
+      "camera": 62,
+      "role": "candidate-reserve",
+      "markedXY": [
+        354,
+        79
+      ],
+      "projectedXY": [
+        354.14472184852576,
+        79.49946443477123
+      ],
+      "pixelError": 0.5200087836200987
+    },
+    {
+      "feature": "gable_right_eave",
+      "camera": 65,
+      "role": "fit",
+      "markedXY": [
+        468,
+        76
+      ],
+      "projectedXY": [
+        467.2628464717944,
+        75.57581623039823
+      ],
+      "pixelError": 0.8504864458294242
+    },
+    {
+      "feature": "gable_right_eave",
+      "camera": 73,
+      "role": "fit",
+      "markedXY": [
+        644,
+        117
+      ],
+      "projectedXY": [
+        644.416418092454,
+        116.48990804279774
+      ],
+      "pixelError": 0.6584814595153633
+    },
+    {
+      "feature": "lower_wing_roof_right",
+      "camera": 60,
+      "role": "fit",
+      "markedXY": [
+        372,
+        112
+      ],
+      "projectedXY": [
+        376.68986646360395,
+        111.07762382384556
+      ],
+      "pixelError": 4.7797097460802265
+    },
+    {
+      "feature": "lower_wing_roof_right",
+      "camera": 62,
+      "role": "candidate-reserve",
+      "markedXY": [
+        424,
+        112
+      ],
+      "projectedXY": [
+        427.6277728912396,
+        109.7827259140658
+      ],
+      "pixelError": 4.251710305579192
+    },
+    {
+      "feature": "lower_wing_roof_right",
+      "camera": 65,
+      "role": "fit",
+      "markedXY": [
+        550,
+        107
+      ],
+      "projectedXY": [
+        539.4848383058527,
+        106.62531108401669
+      ],
+      "pixelError": 10.521835259964094
+    },
+    {
+      "feature": "lower_wing_roof_right",
+      "camera": 73,
+      "role": "fit",
+      "markedXY": [
+        695,
+        140
+      ],
+      "projectedXY": [
+        700.0968288714472,
+        141.1653170927457
+      ],
+      "pixelError": 5.228348541505535
+    }
+  ],
+  "fitCameras": [
+    60,
+    65,
+    73
+  ],
+  "candidateReserveCamera": 62,
+  "frontEaveWidthM": 13.400141579719508,
+  "limits": "Corresponding front visible eaves, ridge and lower roof were manually marked. Reserve eaves agree subpixel-to-1px; ridge and lower right less certain; roof and side depth not surveyed. Provisional connected wing does not create an interior or new accessible area.",
+  "estimatedRearDepthM": 12.0,
+  "physicalWingTriangles": 2192,
+  "physicalWingVertices": 2204,
+  "measuredGableFront": true,
+  "estimatedSideRearRoof": true,
+  "underlyingExistingSceneUnchanged": true,
+  "views": [
+    {
+      "view": "source65",
+      "seconds": 40.936734676361084
+    },
+    {
+      "view": "source62",
+      "seconds": 44.19172215461731
+    },
+    {
+      "view": "source70",
+      "seconds": 47.25611448287964
+    },
+    {
+      "view": "walk",
+      "seconds": 41.882301568984985
+    }
+  ],
+  "actualRawFixedMetrics": [
+    {
+      "camera": 65,
+      "roi": "facade-and-roof",
+      "previousError": 0.199747421423892,
+      "candidateError": 0.16666890625714156,
+      "relativeReduction": 0.1656017130581786
+    },
+    {
+      "camera": 65,
+      "roi": "whole-frame",
+      "previousError": 0.18858413217138706,
+      "candidateError": 0.17806080852093925,
+      "relativeReduction": 0.0558017449786502
+    },
+    {
+      "camera": 62,
+      "roi": "facade-and-roof",
+      "previousError": 0.2093628517452047,
+      "candidateError": 0.1750335176805765,
+      "relativeReduction": 0.1639705123352403
+    },
+    {
+      "camera": 62,
+      "roi": "whole-frame",
+      "previousError": 0.19944526748971195,
+      "candidateError": 0.1884070588235294,
+      "relativeReduction": 0.05534455043788855
+    },
+    {
+      "camera": 70,
+      "roi": "facade-and-roof",
+      "previousError": 0.21918688392217803,
+      "candidateError": 0.20498081112786995,
+      "relativeReduction": 0.06481260438627301
+    },
+    {
+      "camera": 70,
+      "roi": "whole-frame",
+      "previousError": 0.22245394335511984,
+      "candidateError": 0.21763591624304043,
+      "relativeReduction": 0.021658537670370848
+    }
+  ]
+}
