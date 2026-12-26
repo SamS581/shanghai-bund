@@ -1,0 +1,40 @@
+{
+  "trainingCameras": [
+    58,
+    60,
+    61,
+    63,
+    64,
+    65,
+    66,
+    67,
+    69,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80
+  ],
+  "reservedSkyFitCameras": [
+    62,
+    68
+  ],
+  "actualSupportedSkyDirections": 14363,
+  "totalUpperHemisphereDirections": 36096,
+  "checks": [
+    {
+      "cameraIndex": 62,
+      "eligibleSkyDirections": 13067,
+      "previousFlatRGBMAE": 0.2853768634157219,
+      "newDirectionSkyRGBMAE": 0.015801218558755
+    },
+    {
+      "cameraIndex": 68,
+      "eligibleSkyDirections": 12516,
+      "previousFlatRGBMAE": 0.2982665523422342,
+      "newDirectionSkyRGBMAE": 0.006375816869620168
+    }
+  ],
+  "limits": "Sky-only captured directional appearance and smooth polynomial fill, not calibrated physical radiance or exact weather; reserve cameras excluded from sky fit, not globally withheld."
+}

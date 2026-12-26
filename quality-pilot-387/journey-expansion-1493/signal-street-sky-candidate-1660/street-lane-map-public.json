@@ -1,0 +1,130 @@
+{
+  "roads": [
+    {
+      "overtureSegmentID": "7d13af33-a703-4f6b-8de9-6fdd4cde12b8",
+      "osmWay": "177925123",
+      "actualMappedCenterlineXZ": [
+        [
+          345.56437503895927,
+          741.0279978299825
+        ],
+        [
+          336.32208631984,
+          730.441018860055
+        ],
+        [
+          256.5204914392361,
+          637.5850865898011
+        ],
+        [
+          244.48933495931283,
+          623.9812082498179
+        ]
+      ],
+      "osmLanes": 3,
+      "osmOneWay": true,
+      "mapName": "East Zhongshan No. 2 Road"
+    },
+    {
+      "overtureSegmentID": "af954dc4-f0be-481d-a007-5732d754a311",
+      "osmWay": "1323097582",
+      "actualMappedCenterlineXZ": [
+        [
+          229.51701759951106,
+          636.0042758499163
+        ],
+        [
+          241.4053992797948,
+          648.9847358701289
+        ],
+        [
+          277.94622976005826,
+          689.5514565499853
+        ],
+        [
+          295.06016911986353,
+          709.7568895999917
+        ],
+        [
+          316.48590743933306,
+          735.5285576497872
+        ],
+        [
+          321.920868159949,
+          742.0744500099507
+        ],
+        [
+          330.54446607927764,
+          752.4610445199096
+        ]
+      ],
+      "osmLanes": 3,
+      "osmOneWay": true,
+      "mapName": "East Zhongshan No. 2 Road"
+    },
+    {
+      "overtureSegmentID": "b94b4b71-0ac0-465a-8482-d5a01130fe40",
+      "osmWay": "1298335699",
+      "actualMappedCenterlineXZ": [
+        [
+          124.08258695896787,
+          516.8757143799453
+        ],
+        [
+          140.03529128008176,
+          537.8604203299616
+        ],
+        [
+          163.9738660791586,
+          564.9679847799439
+        ],
+        [
+          215.3061658391394,
+          619.6061475401061
+        ],
+        [
+          229.51701759951106,
+          636.0042758499163
+        ]
+      ],
+      "osmLanes": 3,
+      "osmOneWay": true,
+      "mapName": "East Zhongshan No. 2 Road"
+    },
+    {
+      "overtureSegmentID": "f5ce8028-5366-4070-9f32-57779b21ae70",
+      "osmWay": "1255099061",
+      "actualMappedCenterlineXZ": [
+        [
+          244.48933495931283,
+          623.9812082498179
+        ],
+        [
+          228.54614895898646,
+          608.4402801301372
+        ],
+        [
+          182.0872290391458,
+          564.1998443500639
+        ],
+        [
+          155.84522080020352,
+          536.724908390139
+        ],
+        [
+          149.44890975985052,
+          529.6335249999289
+        ],
+        [
+          133.28680239899475,
+          511.9662951099215
+        ]
+      ],
+      "osmLanes": 3,
+      "osmOneWay": true,
+      "mapName": "East Zhongshan No. 2 Road"
+    }
+  ],
+  "inferredLaneWidthM": 3.25,
+  "limits": "Actual mapped road centerlines and OSM one-way/three-lane tags. Width, paint, traffic and positions are illustrative; actual geometry support check required before render."
+}
