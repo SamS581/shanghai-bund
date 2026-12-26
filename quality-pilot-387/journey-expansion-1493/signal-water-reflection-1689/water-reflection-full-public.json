@@ -1,0 +1,45 @@
+{
+  "fitCamera": 65,
+  "reserveCameras": [
+    62,
+    70
+  ],
+  "suppressedWestMeshesForEastRender": 157,
+  "sameSettingsSamples": 10,
+  "textureLimit": 2048,
+  "rendered": [
+    {
+      "view": "source62-base",
+      "seconds": 46.64079141616821
+    },
+    {
+      "view": "source62-satin",
+      "seconds": 43.65595006942749
+    },
+    {
+      "view": "source70-base",
+      "seconds": 39.34017038345337
+    },
+    {
+      "view": "source70-satin",
+      "seconds": 50.59482979774475
+    },
+    {
+      "view": "source65-base",
+      "seconds": 39.458054304122925
+    },
+    {
+      "view": "source65-satin",
+      "seconds": 38.310163259506226
+    },
+    {
+      "view": "walk-satin",
+      "seconds": 40.686699628829956
+    },
+    {
+      "view": "walk-translated-satin",
+      "seconds": 38.17018961906433
+    }
+  ],
+  "limits": "Same modeled 3D skyline and unchanged physical water geometry. Water shader variant only; west-behind-camera meshes suppressed during all east-facing tests and restored before candidate save. Inferred wave normals, not exact moving water survey."
+}

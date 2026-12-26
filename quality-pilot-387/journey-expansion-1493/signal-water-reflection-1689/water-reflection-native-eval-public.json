@@ -1,0 +1,134 @@
+{
+  "rows": [
+    {
+      "camera": 65,
+      "reserve": false,
+      "waterBoxes": [
+        [
+          20,
+          376,
+          345,
+          451
+        ],
+        [
+          435,
+          376,
+          590,
+          447
+        ]
+      ],
+      "pixelCount": 35380,
+      "waterMultiScaleMAE": {
+        "1.2": {
+          "base": 0.037900105118751526,
+          "satin": 0.04303298145532608,
+          "improvementPct": -13.54317176823608
+        },
+        "5": {
+          "base": 0.032916389405727386,
+          "satin": 0.03412951901555061,
+          "improvementPct": -3.6854880857988173
+        },
+        "10": {
+          "base": 0.03235038369894028,
+          "satin": 0.02561013028025627,
+          "improvementPct": 20.83515757157712
+        },
+        "16": {
+          "base": 0.0346425324678421,
+          "satin": 0.02136802114546299,
+          "improvementPct": 38.318536136760635
+        }
+      },
+      "wholeMAE": [
+        0.1014435663819313,
+        0.09682490676641464
+      ]
+    },
+    {
+      "camera": 62,
+      "reserve": true,
+      "waterBoxes": [
+        [
+          25,
+          375,
+          400,
+          503
+        ],
+        [
+          475,
+          376,
+          700,
+          494
+        ]
+      ],
+      "pixelCount": 74550,
+      "waterMultiScaleMAE": {
+        "1.2": {
+          "base": 0.04929816350340843,
+          "satin": 0.04454374685883522,
+          "improvementPct": 9.64420640992944
+        },
+        "5": {
+          "base": 0.046772297471761703,
+          "satin": 0.03780192509293556,
+          "improvementPct": 19.178814947548624
+        },
+        "10": {
+          "base": 0.048105910420417786,
+          "satin": 0.03448750451207161,
+          "improvementPct": 28.30921562304756
+        },
+        "16": {
+          "base": 0.04988611489534378,
+          "satin": 0.03346468508243561,
+          "improvementPct": 32.91783665125804
+        }
+      },
+      "wholeMAE": [
+        0.07811783999204636,
+        0.07378924638032913
+      ]
+    },
+    {
+      "camera": 70,
+      "reserve": true,
+      "waterBoxes": [
+        [
+          20,
+          375,
+          335,
+          510
+        ]
+      ],
+      "pixelCount": 42525,
+      "waterMultiScaleMAE": {
+        "1.2": {
+          "base": 0.0375596322119236,
+          "satin": 0.038238026201725006,
+          "improvementPct": -1.8061784683451862
+        },
+        "5": {
+          "base": 0.03835359960794449,
+          "satin": 0.03403381258249283,
+          "improvementPct": 11.263055018587794
+        },
+        "10": {
+          "base": 0.04090481996536255,
+          "satin": 0.03163210302591324,
+          "improvementPct": 22.669008071179086
+        },
+        "16": {
+          "base": 0.04266009107232094,
+          "satin": 0.03071903996169567,
+          "improvementPct": 27.991152410766784
+        }
+      },
+      "wholeMAE": [
+        0.09944512695074081,
+        0.09437692910432816
+      ]
+    }
+  ],
+  "limits": "Actual 900x600 10 sample tests. Fine-scale error includes stochastic water wave patterns and image noise; broader filters assess approximate authentic reflected color and distribution. No geometry or water datum change. Candidate only selected if visual realism and multiple independent reserve views support it."
+}
