@@ -1,0 +1,163 @@
+{
+  "checkpoint": 681,
+  "scope": "Validate physically corrected roof from street-side source in actual renderer",
+  "actual": {
+    "rows": [
+      {
+        "case": "holdout--160",
+        "regions": {
+          "targetUnion": {
+            "pixels": 5930,
+            "priorMAE": 0.1118665486574173,
+            "candidateMAE": 0.014946267940104008,
+            "relativeImprovementPct": 86.63919811643085
+          },
+          "nativeSky": {
+            "pixels": 4726,
+            "priorMAE": 0.12467563152313232,
+            "candidateMAE": 0.009197901003062725,
+            "relativeImprovementPct": 92.62253506102662
+          },
+          "conservativeNonSky": {
+            "pixels": 983,
+            "priorMAE": 0.049679845571517944,
+            "candidateMAE": 0.042409852147102356,
+            "relativeImprovementPct": 14.633687646934968
+          },
+          "whole": {
+            "pixels": 576000,
+            "priorMAE": 0.09702006727457047,
+            "candidateMAE": 0.09589902311563492,
+            "relativeImprovementPct": 1.1554765837905934
+          }
+        }
+      },
+      {
+        "case": "holdout--83",
+        "regions": {
+          "targetUnion": {
+            "pixels": 5534,
+            "priorMAE": 0.1701125204563141,
+            "candidateMAE": 0.016757722944021225,
+            "relativeImprovementPct": 90.14903612087465
+          },
+          "nativeSky": {
+            "pixels": 4086,
+            "priorMAE": 0.14622384309768677,
+            "candidateMAE": 0.014246957376599312,
+            "relativeImprovementPct": 90.25674809608071
+          },
+          "conservativeNonSky": {
+            "pixels": 1047,
+            "priorMAE": 0.2830421030521393,
+            "candidateMAE": 0.025867868214845657,
+            "relativeImprovementPct": 90.8607702048905
+          },
+          "whole": {
+            "pixels": 576000,
+            "priorMAE": 0.10113050043582916,
+            "candidateMAE": 0.09954232722520828,
+            "relativeImprovementPct": 1.570419610084528
+          }
+        }
+      },
+      {
+        "case": "holdout-121",
+        "regions": {
+          "targetUnion": {
+            "pixels": 4223,
+            "priorMAE": 0.1858874261379242,
+            "candidateMAE": 0.13161911070346832,
+            "relativeImprovementPct": 29.194183039680176
+          },
+          "nativeSky": {
+            "pixels": 1662,
+            "priorMAE": 0.21498629450798035,
+            "candidateMAE": 0.035704679787158966,
+            "relativeImprovementPct": 83.39211349780551
+          },
+          "conservativeNonSky": {
+            "pixels": 2457,
+            "priorMAE": 0.1644127368927002,
+            "candidateMAE": 0.199941486120224,
+            "relativeImprovementPct": -21.609487135239846
+          },
+          "whole": {
+            "pixels": 576000,
+            "priorMAE": 0.10584668070077896,
+            "candidateMAE": 0.1051730215549469,
+            "relativeImprovementPct": 0.6364480599410083
+          }
+        }
+      }
+    ],
+    "limits": "Frozen source-fit street roof and fixed geometric target, actual renderer. Native sky diagnostic is color-consistency rather than exact semantic truth. No walking-height source matching or photoreal claim."
+  },
+  "selected": "Provisional dusk geometry 1223 selected for continued translated walking tests because all 3 whole photo targetUnion and whole-frame metrics improve. Third conservative non-sky region worsens; adjacent lower structures remain incomplete. Day/night not changed, no final claim.",
+  "lot91SiteConstraint": {
+    "source": "OSM construction way 442978942 (ODbL 1.0); Hongkou District official Lot 91 project https://www.shhk.gov.cn/English/006002/006002001/20251229/196cb8dd-6cb2-49ec-a1e2-f11de299d414.html; 2026 Mapillary street photos and calibrated promenade source photos CC BY-SA 4.0.",
+    "centerXZ": [
+      1167.3452229263976,
+      -1708.7573633771844
+    ],
+    "constructionSiteClearanceM": 2.9347258994253522,
+    "siteContained": true,
+    "upperJacketY": 253.41403280824804,
+    "wideBandTopY": 152.23210736704291,
+    "wideBandBottomY": 108.45161157546927,
+    "profileRadiiM": [
+      30.481025316022567,
+      38.091562821413575,
+      40.04321093150598
+    ],
+    "estimatedCoreTopY": 292.85378950543065,
+    "fitMedianPx": 2.774010567742664,
+    "checkMedianPx": null,
+    "checkMaxPx": null,
+    "views": [
+      {
+        "case": "train--189",
+        "role": "fit",
+        "medianAbsPx": 0.4676024955045932,
+        "maxAbsPx": 4.0289321118912085
+      },
+      {
+        "case": "train--145",
+        "role": "fit",
+        "medianAbsPx": 3.289981231126262,
+        "maxAbsPx": 5.770963040697438
+      },
+      {
+        "case": "train--91",
+        "role": "fit",
+        "medianAbsPx": 1.4830565805561378,
+        "maxAbsPx": 3.179500171120594
+      },
+      {
+        "case": "train--21",
+        "role": "fit",
+        "medianAbsPx": 0.9441196346333527,
+        "maxAbsPx": 4.706206767203184
+      },
+      {
+        "case": "train-59",
+        "role": "fit",
+        "medianAbsPx": 2.9116820805775205,
+        "maxAbsPx": 7.810921444127132
+      },
+      {
+        "case": "train-150",
+        "role": "fit",
+        "medianAbsPx": 11.152527822486945,
+        "maxAbsPx": 17.737295097502965
+      },
+      {
+        "case": "train-250",
+        "role": "fit",
+        "medianAbsPx": 19.023338697501856,
+        "maxAbsPx": 21.57895188414483
+      }
+    ],
+    "limits": "Approximate circular/rounded envelope of observed construction stage; manual scanline estimates, no final 480 m tower, cranes omitted. All seven training views used; fit constrained to actual mapped construction landuse with radius clearance after 1228 exposed baseline-related offset; whole-photo reserves are frozen and untouched for validation."
+  }
+}
