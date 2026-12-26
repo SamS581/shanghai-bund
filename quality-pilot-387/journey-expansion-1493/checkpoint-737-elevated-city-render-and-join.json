@@ -1,0 +1,82 @@
+{
+  "checkpoint": 737,
+  "actualCityRenders": [
+    {
+      "case": "glass-down-west-day",
+      "actual": true,
+      "cameraWorldM": [
+        860.690666895589,
+        263.20768446246257,
+        -251.6992518569958
+      ],
+      "samePriorGalleryCamera": true,
+      "newMappedBuildingCount": 105529,
+      "seconds": 94.5794792175293,
+      "limits": "Physical actual broad mapped city context, heights and materials partly inferred; source RGB 10m broad ground; gallery detail approximate. Shanghai Tower view is open elevated context, not an interior model."
+    },
+    {
+      "case": "gallery-west-day",
+      "actual": true,
+      "cameraWorldM": [
+        860.690666895589,
+        263.20768446246257,
+        -251.6992518569958
+      ],
+      "samePriorGalleryCamera": true,
+      "newMappedBuildingCount": 105529,
+      "seconds": 102.72048616409302,
+      "limits": "Physical actual broad mapped city context, heights and materials partly inferred; source RGB 10m broad ground; gallery detail approximate. Shanghai Tower view is open elevated context, not an interior model."
+    },
+    {
+      "case": "shanghai-tower-open-context-day",
+      "actual": true,
+      "cameraWorldM": [
+        1404.2683512356164,
+        550.2099999999999,
+        451.2297778977016
+      ],
+      "samePriorGalleryCamera": false,
+      "newMappedBuildingCount": 105529,
+      "seconds": 68.36759066581726,
+      "limits": "Physical actual broad mapped city context, heights and materials partly inferred; source RGB 10m broad ground; gallery detail approximate. Shanghai Tower view is open elevated context, not an interior model."
+    }
+  ],
+  "visualReview": "Expanded city removes much of the empty west horizon. Ground beneath glass still dark and sparsely resolved; tower support has warped source-texture appearance. Open tower-height context is not interior and not lifelike. Retain previous Bund build, diagnose terrain overlap.",
+  "cameraJoin": {
+    "fixedOldTrainPoses": 8,
+    "newTrainCameraCandidates": 16,
+    "matchedPairs": 48,
+    "crossJoinPairs": 6,
+    "acceptedMatchObservations": 7056,
+    "trainBefore": {
+      "medianDeg": 0.07216572170450171,
+      "p90Deg": 0.23548885073745543,
+      "samples": 5662
+    },
+    "trainAfter": {
+      "medianDeg": 0.030634732386037172,
+      "p90Deg": 0.12284268896474844,
+      "samples": 5662
+    },
+    "featureReserveBefore": {
+      "medianDeg": 0.07556615444013397,
+      "p90Deg": 0.2408687648834234,
+      "samples": 1394
+    },
+    "featureReserveAfter": {
+      "medianDeg": 0.032424391635629574,
+      "p90Deg": 0.12635521981723888,
+      "samples": 1394
+    },
+    "featureReserveMedianReductionPct": 57.09138320474246,
+    "fitMaxRotationDeg": 0.2892714125037986,
+    "fitVerticalOffsetRangeM": [
+      -0.05739915960673416,
+      -0.021223660001829948,
+      0.02495041721848514
+    ],
+    "solverSuccess": true,
+    "limits": "Actual train-only matched features, reserve match observations not held-out photographs. Pairwise epipolar fit with regularization, not unique static tracks or true altitude. Dense geometry and independent whole-photo render still needed."
+  },
+  "next": "Audit first hit terrain layers beneath Pearl, correct building and ground context, then validate actual views; prepare corrected new source stereo."
+}
