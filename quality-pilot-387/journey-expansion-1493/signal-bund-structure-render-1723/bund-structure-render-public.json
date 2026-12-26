@@ -1,0 +1,179 @@
+{
+  "limits": "Two-dimensional silhouette supported body affine; hidden depth/footprint not surveyed. Native old projection disabled for physical corrected variant to avoid stale texture on moved surfaces. Crown and other objects unchanged.",
+  "changedObjects": [
+    "873 terminal stone pier 3",
+    "873 terminal stone pier 2",
+    "873 terminal stone pier 1",
+    "873 terminal stone pier 0",
+    "873 main tower solid core",
+    "873 main tower pane and masonry relief",
+    "873 corner wing 3 solid core",
+    "873 corner wing 3 pane and masonry relief",
+    "873 corner wing 2 solid core",
+    "873 corner wing 2 pane and masonry relief",
+    "873 corner wing 1 solid core",
+    "873 corner wing 1 pane and masonry relief",
+    "873 corner wing 0 solid core",
+    "873 corner wing 0 pane and masonry relief",
+    "873 central upper shaft solid core",
+    "873 central upper shaft pane and masonry relief"
+  ],
+  "preservedCrownObjects": 127,
+  "materialFallbacks": [
+    {
+      "old": "1688 landmark 873 silver limestone vertical piers",
+      "fallback": "1723 physical body-only fallback 1688 landmark 873 silver limes",
+      "imageNodes": [
+        "transparent missing historical source body-175-884-rgba.png",
+        "transparent missing historical source body-245-884-rgba.png",
+        "transparent missing historical source body-199-884-rgba.png"
+      ],
+      "chosenPrincipledBaseLinked": false
+    },
+    {
+      "old": "1688 landmark 873 dark concrete spandrels",
+      "fallback": "1723 physical body-only fallback 1688 landmark 873 dark concret",
+      "imageNodes": [
+        "transparent missing historical source body-175-884-rgba.png",
+        "transparent missing historical source body-245-884-rgba.png",
+        "transparent missing historical source body-199-884-rgba.png"
+      ],
+      "chosenPrincipledBaseLinked": false
+    },
+    {
+      "old": "1688 landmark 873 blue grey glazed offices",
+      "fallback": "1723 physical body-only fallback 1688 landmark 873 blue grey gl",
+      "imageNodes": [
+        "transparent missing historical source body-175-884-rgba.png",
+        "transparent missing historical source body-245-884-rgba.png",
+        "transparent missing historical source body-199-884-rgba.png"
+      ],
+      "chosenPrincipledBaseLinked": false
+    },
+    {
+      "old": "1688 landmark 873 occupied window subtle warm light",
+      "fallback": "1723 physical body-only fallback 1688 landmark 873 occupied win",
+      "imageNodes": [
+        "transparent missing historical source body-175-884-rgba.png",
+        "transparent missing historical source body-245-884-rgba.png",
+        "transparent missing historical source body-199-884-rgba.png"
+      ],
+      "chosenPrincipledBaseLinked": false
+    }
+  ],
+  "sourceInformedContrast": [
+    {
+      "old": "1723 physical body-only fallback 1688 landmark 873 silver limes",
+      "classification": "unknown, preserve existing physical"
+    },
+    {
+      "old": "1723 physical body-only fallback 1688 landmark 873 dark concret",
+      "classification": "unknown, preserve existing physical"
+    },
+    {
+      "old": "1723 physical body-only fallback 1688 landmark 873 blue grey gl",
+      "new": "1723 source contrast 1723 physical body-only fallback 1688 land",
+      "kind": "cool dark glazing",
+      "nominalRGB": [
+        0.085,
+        0.1,
+        0.13
+      ],
+      "roughness": 0.28
+    },
+    {
+      "old": "1723 physical body-only fallback 1688 landmark 873 occupied win",
+      "classification": "unknown, preserve existing physical"
+    }
+  ],
+  "actualViews": [
+    {
+      "label": "reserve2",
+      "mode": "old-native",
+      "cropXYXY": [
+        160,
+        265,
+        290,
+        435
+      ],
+      "seconds": 21.463019609451294
+    },
+    {
+      "label": "reserve2",
+      "mode": "old-physical",
+      "cropXYXY": [
+        160,
+        265,
+        290,
+        435
+      ],
+      "seconds": 14.394182205200195
+    },
+    {
+      "label": "reserve2",
+      "mode": "new-physical",
+      "cropXYXY": [
+        160,
+        265,
+        290,
+        435
+      ],
+      "seconds": 14.351476430892944
+    },
+    {
+      "label": "reserve2",
+      "mode": "new-source",
+      "cropXYXY": [
+        160,
+        265,
+        290,
+        435
+      ],
+      "seconds": 12.598335981369019
+    },
+    {
+      "label": "reserve3",
+      "mode": "old-native",
+      "cropXYXY": [
+        70,
+        235,
+        195,
+        385
+      ],
+      "seconds": 12.633859872817993
+    },
+    {
+      "label": "reserve3",
+      "mode": "old-physical",
+      "cropXYXY": [
+        70,
+        235,
+        195,
+        385
+      ],
+      "seconds": 11.262777090072632
+    },
+    {
+      "label": "reserve3",
+      "mode": "new-physical",
+      "cropXYXY": [
+        70,
+        235,
+        195,
+        385
+      ],
+      "seconds": 11.9328773021698
+    },
+    {
+      "label": "reserve3",
+      "mode": "new-source",
+      "cropXYXY": [
+        70,
+        235,
+        195,
+        385
+      ],
+      "seconds": 12.388978242874146
+    }
+  ]
+}

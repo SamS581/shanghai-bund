@@ -1,0 +1,89 @@
+{
+  "limits": "Raw crop and predetermined independent clear-body row region descriptive, not photometric calibration. Reference silhouette fit validated separately. Old-native includes existing photo texture, new body material lacks dense verified atlas.",
+  "rows": [
+    {
+      "reserve": 2,
+      "pixels": 3034,
+      "variants": {
+        "old-native": {
+          "cropMAE": 0.16216177209948834,
+          "clearBodyMAE": 0.1599389920767252,
+          "medianBodyRGB": [
+            0.40784313725490196,
+            0.4235294117647059,
+            0.4392156862745098
+          ]
+        },
+        "old-physical": {
+          "cropMAE": 0.16207565137668942,
+          "clearBodyMAE": 0.15959086776877307,
+          "medianBodyRGB": [
+            0.3803921568627451,
+            0.40784313725490196,
+            0.4235294117647059
+          ]
+        },
+        "new-physical": {
+          "cropMAE": 0.1454876526779641,
+          "clearBodyMAE": 0.16389330506977565,
+          "medianBodyRGB": [
+            0.38823529411764707,
+            0.41568627450980394,
+            0.42745098039215684
+          ]
+        },
+        "new-source": {
+          "cropMAE": 0.14614071510957322,
+          "clearBodyMAE": 0.1683917777174592,
+          "medianBodyRGB": [
+            0.3843137254901961,
+            0.396078431372549,
+            0.40784313725490196
+          ]
+        }
+      }
+    },
+    {
+      "reserve": 3,
+      "pixels": 1222,
+      "variants": {
+        "old-native": {
+          "cropMAE": 0.16643367320261437,
+          "clearBodyMAE": 0.14698073446508989,
+          "medianBodyRGB": [
+            0.5058823529411764,
+            0.5098039215686274,
+            0.5137254901960784
+          ]
+        },
+        "old-physical": {
+          "cropMAE": 0.16791926797385617,
+          "clearBodyMAE": 0.16053934940042575,
+          "medianBodyRGB": [
+            0.39215686274509803,
+            0.41568627450980394,
+            0.43137254901960786
+          ]
+        },
+        "new-physical": {
+          "cropMAE": 0.1316406100217865,
+          "clearBodyMAE": 0.16394103740787094,
+          "medianBodyRGB": [
+            0.39215686274509803,
+            0.4196078431372549,
+            0.43529411764705883
+          ]
+        },
+        "new-source": {
+          "cropMAE": 0.13264515904139432,
+          "clearBodyMAE": 0.16870126119187448,
+          "medianBodyRGB": [
+            0.39215686274509803,
+            0.403921568627451,
+            0.41568627450980394
+          ]
+        }
+      }
+    }
+  ]
+}

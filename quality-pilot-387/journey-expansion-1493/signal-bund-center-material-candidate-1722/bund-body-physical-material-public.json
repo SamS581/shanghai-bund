@@ -1,0 +1,68 @@
+{
+  "sourceViews": [
+    63,
+    64,
+    66,
+    67,
+    68,
+    69
+  ],
+  "method": "Class-neutral manual conservative body silhouette, 2px erosion, saturation<0.22, brightness quartiles per view; equal-camera median. Dark quartile includes recessed glazing and shade; pale includes sunlit pale stone and highlight, are NOT semantic material masks or calibrated albedos.",
+  "aggregate": {
+    "darkQuartile": {
+      "medianSRGB": [
+        88.75,
+        88.5,
+        93.0
+      ],
+      "medianLinear": [
+        0.09936828761028371,
+        0.09883772346889583,
+        0.10947776540758661
+      ],
+      "n": 4505
+    },
+    "middleHalf": {
+      "medianSRGB": [
+        141.5,
+        141.0,
+        145.0
+      ],
+      "medianLinear": [
+        0.2684639847950404,
+        0.26635560480286247,
+        0.28316755060186394
+      ],
+      "n": 8977
+    },
+    "paleQuartile": {
+      "medianSRGB": [
+        170.0,
+        169.0,
+        172.5
+      ],
+      "medianLinear": [
+        0.4019977213136818,
+        0.39675523072562685,
+        0.41521384216602064
+      ],
+      "n": 4502
+    }
+  },
+  "darkToPaleLuminance": 0.2497948621059258,
+  "candidatePhysicalMaterialTrial": {
+    "limestoneDiffuseLinear": [
+      0.43,
+      0.43,
+      0.45
+    ],
+    "limestoneRoughness": 0.62,
+    "glazingTintLinear": [
+      0.085,
+      0.1,
+      0.13
+    ],
+    "glazingRoughness": 0.28,
+    "notes": "Approximate physically shaded contrasting materials only, not absolute albedo. Preserve body window opening proportions and masonry depth; moderate cool glazing rather than black. Adjust lighting and evaluate actual held-out renders. No atlas selection due weak reserve color."
+  }
+}

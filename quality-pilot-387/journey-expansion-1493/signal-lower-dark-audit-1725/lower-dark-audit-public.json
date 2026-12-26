@@ -1,0 +1,558 @@
+{
+  "cameraXYZ": [
+    117.7193,
+    -3.9393917083740235,
+    532.7007
+  ],
+  "lightObjects": [
+    {
+      "name": "soft physical daylight",
+      "type": "SUN",
+      "energy": 0.15000000596046448,
+      "xyz": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "direction": [
+        0.6008085608482361,
+        -0.7902166247367859,
+        -0.12077531218528748
+      ],
+      "visibleShadow": true
+    },
+    {
+      "name": "1661 warm city street pool",
+      "type": "POINT",
+      "energy": 95.0,
+      "xyz": [
+        133.8760528564453,
+        1.0199998617172241,
+        521.9921875
+      ],
+      "direction": null,
+      "visibleShadow": true
+    },
+    {
+      "name": "1661 warm city street pool.001",
+      "type": "POINT",
+      "energy": 95.0,
+      "xyz": [
+        126.39286804199219,
+        1.0199998617172241,
+        527.680908203125
+      ],
+      "direction": null,
+      "visibleShadow": true
+    },
+    {
+      "name": "1661 warm city street pool.002",
+      "type": "POINT",
+      "energy": 95.0,
+      "xyz": [
+        140.9076385498047,
+        1.0199998617172241,
+        545.9486694335938
+      ],
+      "direction": null,
+      "visibleShadow": true
+    },
+    {
+      "name": "1661 warm city street pool.003",
+      "type": "POINT",
+      "energy": 95.0,
+      "xyz": [
+        187.57791137695312,
+        1.0199998617172241,
+        596.956298828125
+      ],
+      "direction": null,
+      "visibleShadow": true
+    },
+    {
+      "name": "1661 warm city street pool.004",
+      "type": "POINT",
+      "energy": 95.0,
+      "xyz": [
+        224.01275634765625,
+        1.1029103994369507,
+        597.63330078125
+      ],
+      "direction": null,
+      "visibleShadow": true
+    },
+    {
+      "name": "1661 warm city street pool.005",
+      "type": "POINT",
+      "energy": 95.0,
+      "xyz": [
+        200.8741912841797,
+        1.0199998617172241,
+        588.5797729492188
+      ],
+      "direction": null,
+      "visibleShadow": true
+    },
+    {
+      "name": "1661 warm city street pool.006",
+      "type": "POINT",
+      "energy": 95.0,
+      "xyz": [
+        207.35647583007812,
+        1.0199998617172241,
+        581.7723999023438
+      ],
+      "direction": null,
+      "visibleShadow": true
+    }
+  ],
+  "world": [
+    {
+      "name": "World illumination",
+      "type": "BACKGROUND",
+      "inputs": {
+        "Color": {
+          "links": [
+            "Hue/Saturation/Value:Color"
+          ]
+        },
+        "Strength": 1.399999976158142,
+        "Weight": 0.0
+      }
+    },
+    {
+      "name": "World Output",
+      "type": "OUTPUT_WORLD",
+      "inputs": {
+        "Surface": {
+          "links": [
+            "Mix Shader.002:Shader"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Environment Texture",
+      "type": "TEX_ENVIRONMENT",
+      "inputs": {
+        "Vector": {
+          "links": [
+            "Mapping:Vector"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Texture Coordinate",
+      "type": "TEX_COORD",
+      "inputs": {}
+    },
+    {
+      "name": "Mapping",
+      "type": "MAPPING",
+      "inputs": {
+        "Vector": {
+          "links": [
+            "Texture Coordinate:Generated"
+          ]
+        },
+        "Location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Rotation": [
+          0.0,
+          0.0,
+          1.5707963705062866
+        ],
+        "Scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Camera sky radiance",
+      "type": "BACKGROUND",
+      "inputs": {
+        "Color": {
+          "links": [
+            "Environment Texture:Color"
+          ]
+        },
+        "Strength": 1.0,
+        "Weight": 0.0
+      }
+    },
+    {
+      "name": "Light Path",
+      "type": "LIGHT_PATH",
+      "inputs": {}
+    },
+    {
+      "name": "Mix Shader",
+      "type": "MIX_SHADER",
+      "inputs": {
+        "Fac": {
+          "links": [
+            "Light Path:Is Camera Ray"
+          ]
+        },
+        "Shader": {
+          "links": [
+            "Camera sky radiance:Background"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Hue/Saturation/Value",
+      "type": "HUE_SAT",
+      "inputs": {
+        "Hue": 0.5,
+        "Saturation": 0.2800000011920929,
+        "Value": 1.0,
+        "Fac": 1.0,
+        "Color": {
+          "links": [
+            "Environment Texture:Color"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Glossy physical sky",
+      "type": "BACKGROUND",
+      "inputs": {
+        "Color": {
+          "links": [
+            "Environment Texture:Color"
+          ]
+        },
+        "Strength": 1.0,
+        "Weight": 0.0
+      }
+    },
+    {
+      "name": "Mix Shader.001",
+      "type": "MIX_SHADER",
+      "inputs": {
+        "Fac": {
+          "links": [
+            "Light Path:Is Glossy Ray"
+          ]
+        },
+        "Shader": {
+          "links": [
+            "Glossy physical sky:Background"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Mix Shader.002",
+      "type": "MIX_SHADER",
+      "inputs": {
+        "Fac": {
+          "links": [
+            "Light Path:Is Camera Ray"
+          ]
+        },
+        "Shader": {
+          "links": [
+            "Camera sky radiance:Background"
+          ]
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "label": "black-left",
+      "pixel": [
+        125,
+        355
+      ],
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "distance": 18.189350211033506,
+        "position": [
+          127.67364501953125,
+          -5.590000152587891,
+          517.566650390625
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "face": 27944,
+        "material": "1651 mapped carriageway micro-asphalt",
+        "visibleCamera": true,
+        "visibleShadow": true
+      },
+      "upClear": 18,
+      "upTotal": 25,
+      "sun": [
+        {
+          "light": "soft physical daylight",
+          "occluder": null
+        }
+      ],
+      "occluderHistogram": {
+        "clear": 18,
+        "1651 Kaishi source-consistent physical facade": 3,
+        "1675 observed mature roadside canopy hull foliage": 1,
+        "1651 Signal Tower source-constrained": 1,
+        "1651 Asia and Club licensed reference geometry": 1,
+        "1676 inferred bounded lower mature canopy": 1
+      }
+    },
+    {
+      "label": "black-middle",
+      "pixel": [
+        350,
+        380
+      ],
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "distance": 12.310826618708589,
+        "position": [
+          127.25425720214844,
+          -5.590000152587891,
+          525.0903930664062
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "face": 6820,
+        "material": "1651 lower stone and city land, inferred grade",
+        "visibleCamera": true,
+        "visibleShadow": true
+      },
+      "upClear": 18,
+      "upTotal": 25,
+      "sun": [
+        {
+          "light": "soft physical daylight",
+          "occluder": null
+        }
+      ],
+      "occluderHistogram": {
+        "clear": 18,
+        "1651 Kaishi source-consistent physical facade": 4,
+        "1675 observed mature roadside canopy hull foliage": 1,
+        "1651 Signal Tower source-constrained": 1,
+        "1651 Asia and Club licensed reference geometry": 1
+      }
+    },
+    {
+      "label": "black-right",
+      "pixel": [
+        610,
+        354
+      ],
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "distance": 17.906163406828433,
+        "position": [
+          134.7786102294922,
+          -5.590000152587891,
+          527.5155029296875
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "face": 28296,
+        "material": "1651 mapped carriageway micro-asphalt",
+        "visibleCamera": true,
+        "visibleShadow": true
+      },
+      "upClear": 18,
+      "upTotal": 25,
+      "sun": [
+        {
+          "light": "soft physical daylight",
+          "occluder": null
+        }
+      ],
+      "occluderHistogram": {
+        "clear": 18,
+        "1651 Kaishi source-consistent physical facade": 2,
+        "1679 source constrained adjoining gable wing": 2,
+        "1676 inferred bounded lower mature canopy": 1,
+        "1651 Signal Tower source-constrained": 1,
+        "1651 Asia and Club licensed reference geometry": 1
+      }
+    },
+    {
+      "label": "lit-paving-left",
+      "pixel": [
+        160,
+        500
+      ],
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "distance": 5.8402044994985,
+        "position": [
+          121.01820373535156,
+          -5.590000152587891,
+          528.1729125976562
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "face": 6508,
+        "material": "1651 lower stone and city land, inferred grade",
+        "visibleCamera": true,
+        "visibleShadow": true
+      },
+      "upClear": 16,
+      "upTotal": 25,
+      "sun": [
+        {
+          "light": "soft physical daylight",
+          "occluder": null
+        }
+      ],
+      "occluderHistogram": {
+        "clear": 16,
+        "1651 Signal Tower source-constrained": 2,
+        "1651 Kaishi source-consistent physical facade": 4,
+        "1675 observed mature roadside canopy hull foliage": 1,
+        "1651 Asia and Club licensed reference geometry": 1,
+        "1683 observed mature roadside canopy hull foliage": 1
+      }
+    },
+    {
+      "label": "lit-paving-middle",
+      "pixel": [
+        500,
+        500
+      ],
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "distance": 5.584877052217444,
+        "position": [
+          122.51917266845703,
+          -5.590000629425049,
+          530.3709716796875
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "face": 6512,
+        "material": "1651 lower stone and city land, inferred grade",
+        "visibleCamera": true,
+        "visibleShadow": true
+      },
+      "upClear": 17,
+      "upTotal": 25,
+      "sun": [
+        {
+          "light": "soft physical daylight",
+          "occluder": null
+        }
+      ],
+      "occluderHistogram": {
+        "clear": 17,
+        "1651 Kaishi source-consistent physical facade": 5,
+        "1675 observed mature roadside canopy hull foliage": 1,
+        "1651 Asia and Club licensed reference geometry": 1,
+        "1683 observed mature roadside canopy hull foliage": 1
+      }
+    },
+    {
+      "label": "transition-left",
+      "pixel": [
+        60,
+        440
+      ],
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "distance": 8.403855120914795,
+        "position": [
+          121.69406127929688,
+          -5.590000152587891,
+          525.4825439453125
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "face": 16834,
+        "material": "1651 mapped carriageway micro-asphalt",
+        "visibleCamera": true,
+        "visibleShadow": true
+      },
+      "upClear": 17,
+      "upTotal": 25,
+      "sun": [
+        {
+          "light": "soft physical daylight",
+          "occluder": null
+        }
+      ],
+      "occluderHistogram": {
+        "clear": 17,
+        "1651 Kaishi source-consistent physical facade": 4,
+        "1675 observed mature roadside canopy hull foliage": 1,
+        "1651 Signal Tower source-constrained": 1,
+        "1651 Asia and Club licensed reference geometry": 1,
+        "1683 observed mature roadside canopy hull foliage": 1
+      }
+    },
+    {
+      "label": "transition-middle",
+      "pixel": [
+        360,
+        425
+      ],
+      "firstHit": {
+        "object": "1656 continuous graded mapped terrain",
+        "distance": 8.337435286583894,
+        "position": [
+          124.18236541748047,
+          -5.590000152587891,
+          527.698974609375
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "face": 28277,
+        "material": "1651 mapped carriageway micro-asphalt",
+        "visibleCamera": true,
+        "visibleShadow": true
+      },
+      "upClear": 16,
+      "upTotal": 25,
+      "sun": [
+        {
+          "light": "soft physical daylight",
+          "occluder": null
+        }
+      ],
+      "occluderHistogram": {
+        "clear": 16,
+        "1651 Kaishi source-consistent physical facade": 5,
+        "1675 observed mature roadside canopy hull foliage": 1,
+        "1651 Signal Tower source-constrained": 1,
+        "1651 Asia and Club licensed reference geometry": 1,
+        "1683 observed mature roadside canopy hull foliage": 1
+      }
+    }
+  ]
+}
