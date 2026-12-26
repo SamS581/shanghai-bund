@@ -1,0 +1,160 @@
+{
+  "gallery": {
+    "vertices": 11712,
+    "triangles": 20958,
+    "materials": {
+      "0": 288,
+      "1": 288,
+      "2": 10368,
+      "3": 6912,
+      "4": 144,
+      "5": 1728,
+      "6": 648,
+      "7": 576,
+      "8": 6
+    },
+    "groups": {
+      "floor": 288,
+      "ceiling": 288,
+      "ceiling-recess": 17280,
+      "binocular": 2988,
+      "touch-console": 114
+    }
+  },
+  "separateLocalModules": {
+    "b2": {
+      "vertices": 1256,
+      "triangles": 2288,
+      "materials": {
+        "2": 960,
+        "3": 960,
+        "5": 156,
+        "11": 24,
+        "12": 12,
+        "14": 116,
+        "15": 48,
+        "16": 12
+      },
+      "groups": {
+        "hall-floor": 12,
+        "hall-ceiling": 12,
+        "hall-side": 24,
+        "elevator-wall": 84,
+        "portal": 108,
+        "doors": 48,
+        "bounded-cabin": 60,
+        "cabin-ceiling-display": 12,
+        "wall-finish": 8,
+        "ceiling-recess": 1920
+      }
+    },
+    "119f": {
+      "vertices": 1224,
+      "triangles": 2240,
+      "materials": {
+        "2": 960,
+        "3": 960,
+        "5": 180,
+        "10": 12,
+        "12": 12,
+        "13": 116
+      },
+      "groups": {
+        "hall-floor": 12,
+        "hall-ceiling": 12,
+        "hall-side": 24,
+        "elevator-wall": 84,
+        "portal": 108,
+        "doors": 72,
+        "wall-finish": 8,
+        "ceiling-recess": 1920
+      }
+    }
+  },
+  "stations": [
+    {
+      "kind": "binocular",
+      "panel": 42,
+      "centerWorld": [
+        1447.9344550660921,
+        542.57,
+        436.41914175489984
+      ],
+      "offsetFromGlassM": 1.27,
+      "depthM": 0.45
+    },
+    {
+      "kind": "binocular",
+      "panel": 83,
+      "centerWorld": [
+        1465.590099959578,
+        542.57,
+        475.90745110991924
+      ],
+      "offsetFromGlassM": 1.27,
+      "depthM": 0.45
+    },
+    {
+      "kind": "binocular",
+      "panel": 123,
+      "centerWorld": [
+        1420.5137685757393,
+        542.57,
+        483.2097016082109
+      ],
+      "offsetFromGlassM": 1.27,
+      "depthM": 0.45
+    },
+    {
+      "kind": "touch-console",
+      "panel": 15,
+      "centerWorld": [
+        1427.4544643567926,
+        542.57,
+        445.1700878011089
+      ],
+      "offsetFromGlassM": 5.97,
+      "depthM": 0.56
+    },
+    {
+      "kind": "touch-console",
+      "panel": 74,
+      "centerWorld": [
+        1464.9837644680526,
+        542.57,
+        466.8209173001775
+      ],
+      "offsetFromGlassM": 5.97,
+      "depthM": 0.56
+    },
+    {
+      "kind": "touch-console",
+      "panel": 115,
+      "centerWorld": [
+        1429.2332690668736,
+        542.57,
+        481.26786436048553
+      ],
+      "offsetFromGlassM": 5.97,
+      "depthM": 0.56
+    }
+  ],
+  "floorY": 542.57,
+  "ceilingY": 546.82,
+  "coordinates": "world x east y up z south; Blender x,-z,y. Hall local metres only, unregistered.",
+  "keepExistingGalleryMaterials": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "hideOldMaterials": [
+    7,
+    8,
+    9
+  ],
+  "sourceLimits": "Ceiling type and fixture shape visible historically. Exact station counts/locations, repetitions and hall dimensions are estimates; no certified 118F public floor plan or exact B2/119F connection. Do not insert modules into 118F core."
+}

@@ -1,0 +1,469 @@
+{
+  "format": "V=(X,Y,Z) local, Blender=(X,-Z,Y); F triangles, M material indices, UV corners. All physical materials, no third-party texture atlas.",
+  "materials": [
+    {
+      "name": "cool ivory molded white planter, authored physical estimate",
+      "rgb": [
+        0.73,
+        0.75,
+        0.77
+      ],
+      "roughness": 0.84,
+      "sourceObservedMedianSRGB": [
+        0.6352941176470588,
+        0.6470588235294118,
+        0.6941176470588235
+      ]
+    },
+    {
+      "name": "molded recess shaded ivory",
+      "rgb": [
+        0.55,
+        0.57,
+        0.59
+      ],
+      "roughness": 0.84
+    },
+    {
+      "name": "matte white rim",
+      "rgb": [
+        0.79,
+        0.81,
+        0.82
+      ],
+      "roughness": 0.83
+    },
+    {
+      "name": "dark source-visible foot/plinth inferred",
+      "rgb": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "roughness": 0.84
+    },
+    {
+      "name": "dark planting mix",
+      "rgb": [
+        0.045,
+        0.035,
+        0.023
+      ],
+      "roughness": 0.96
+    },
+    {
+      "name": "bedding leaf 0",
+      "rgb": [
+        0.032,
+        0.075,
+        0.024
+      ],
+      "roughness": 0.76
+    },
+    {
+      "name": "bedding leaf 1",
+      "rgb": [
+        0.045,
+        0.105,
+        0.033
+      ],
+      "roughness": 0.76
+    },
+    {
+      "name": "bedding leaf 2",
+      "rgb": [
+        0.06,
+        0.14,
+        0.04
+      ],
+      "roughness": 0.76
+    },
+    {
+      "name": "bedding leaf 3",
+      "rgb": [
+        0.025,
+        0.052,
+        0.02
+      ],
+      "roughness": 0.76
+    },
+    {
+      "name": "bedding leaf 4",
+      "rgb": [
+        0.055,
+        0.09,
+        0.029
+      ],
+      "roughness": 0.76
+    },
+    {
+      "name": "crimson flower petals 0",
+      "rgb": [
+        0.26,
+        0.018,
+        0.042
+      ],
+      "roughness": 0.67,
+      "sourceObservedMedianSRGB": [
+        0.24705882352941178,
+        0.08627450980392157,
+        0.12941176470588237
+      ]
+    },
+    {
+      "name": "crimson flower petals 1",
+      "rgb": [
+        0.42,
+        0.023,
+        0.052
+      ],
+      "roughness": 0.67,
+      "sourceObservedMedianSRGB": [
+        0.24705882352941178,
+        0.08627450980392157,
+        0.12941176470588237
+      ]
+    },
+    {
+      "name": "crimson flower petals 2",
+      "rgb": [
+        0.32,
+        0.012,
+        0.03
+      ],
+      "roughness": 0.67,
+      "sourceObservedMedianSRGB": [
+        0.24705882352941178,
+        0.08627450980392157,
+        0.12941176470588237
+      ]
+    },
+    {
+      "name": "crimson flower petals 3",
+      "rgb": [
+        0.5,
+        0.041,
+        0.084
+      ],
+      "roughness": 0.67,
+      "sourceObservedMedianSRGB": [
+        0.24705882352941178,
+        0.08627450980392157,
+        0.12941176470588237
+      ]
+    },
+    {
+      "name": "crimson flower petals 4",
+      "rgb": [
+        0.18,
+        0.009,
+        0.027
+      ],
+      "roughness": 0.67,
+      "sourceObservedMedianSRGB": [
+        0.24705882352941178,
+        0.08627450980392157,
+        0.12941176470588237
+      ]
+    },
+    {
+      "name": "crimson flower petals 5",
+      "rgb": [
+        0.38,
+        0.02,
+        0.055
+      ],
+      "roughness": 0.67,
+      "sourceObservedMedianSRGB": [
+        0.24705882352941178,
+        0.08627450980392157,
+        0.12941176470588237
+      ]
+    },
+    {
+      "name": "crimson flower petals 6",
+      "rgb": [
+        0.3,
+        0.025,
+        0.067
+      ],
+      "roughness": 0.67,
+      "sourceObservedMedianSRGB": [
+        0.24705882352941178,
+        0.08627450980392157,
+        0.12941176470588237
+      ]
+    },
+    {
+      "name": "red flower core dark burgundy",
+      "rgb": [
+        0.12,
+        0.012,
+        0.032
+      ],
+      "roughness": 0.81
+    }
+  ],
+  "triangleCount": 165268,
+  "minTriangleAreaM2": 6.9460970735235605e-06,
+  "selectedObservedModules": 8,
+  "bodyDimensionSilhouetteFit": {
+    "parametersLengthWidthHeightAlongLat": [
+      1.2536369918348802,
+      0.7041944506703609,
+      0.5774186245003785,
+      -0.036675848687382696,
+      -0.23960004974960275
+    ],
+    "medianAbsBBoxEdgePx": 1.410455938040144,
+    "holdoutMedianAbsBBoxPx": 4.345236562874845,
+    "limits": "Terminal white shell silhouette fit with tapered base prior .83; exact corners partly occluded by neighboring identical planter. Bounds may be weakly identified; near/far color edges approximate."
+  },
+  "rowSpanCenterToCenterM": 9.70468835662811,
+  "adjacentVesselFootprintSeparationM": [
+    0.10169166662819862,
+    0.10169166662819862,
+    0.10169166662825546,
+    0.10169166662814177,
+    0.22729416114100331,
+    0.025562292797133068,
+    0.22291916576801896
+  ],
+  "individualFlowerHeads": 1441,
+  "individualGreenLeaves": 896,
+  "moduleRows": [
+    {
+      "i": 0,
+      "flowerCenterXYZObservedFit": [
+        174.34800541545496,
+        -4.774880485421218,
+        516.5101664212364
+      ],
+      "shellCenterXZ": [
+        174.55650701115184,
+        516.6337802809318
+      ],
+      "shellBottomYFit": -5.65055819593622,
+      "groundFootYInferred": -5.78555819593622,
+      "rimY": -5.028139571435842,
+      "moundCrownYInferred": -4.694880485421218,
+      "capClampedToBound": false,
+      "boxLengthM": 1.2536369918348802,
+      "boxWidthM": 0.7041944506703609
+    },
+    {
+      "i": 1,
+      "flowerCenterXYZObservedFit": [
+        173.47568967681818,
+        -4.684939231287659,
+        517.5734604402718
+      ],
+      "shellCenterXZ": [
+        173.68419127251505,
+        517.6970742999672
+      ],
+      "shellBottomYFit": -5.602223483392645,
+      "groundFootYInferred": -5.737223483392645,
+      "rimY": -4.979804858892267,
+      "moundCrownYInferred": -4.604939231287659,
+      "capClampedToBound": false,
+      "boxLengthM": 1.2536369918348802,
+      "boxWidthM": 0.7041944506703609
+    },
+    {
+      "i": 2,
+      "flowerCenterXYZObservedFit": [
+        172.60337393818142,
+        -4.5949979771541,
+        518.6367544593072
+      ],
+      "shellCenterXZ": [
+        172.8118755338783,
+        518.7603683190026
+      ],
+      "shellBottomYFit": -5.55388877084907,
+      "groundFootYInferred": -5.688888770849069,
+      "rimY": -4.931470146348691,
+      "moundCrownYInferred": -4.5149979771541,
+      "capClampedToBound": false,
+      "boxLengthM": 1.2536369918348802,
+      "boxWidthM": 0.7041944506703609
+    },
+    {
+      "i": 3,
+      "flowerCenterXYZObservedFit": [
+        171.73105819954463,
+        -4.505056723020541,
+        519.7000484783426
+      ],
+      "shellCenterXZ": [
+        171.9395597952415,
+        519.823662338038
+      ],
+      "shellBottomYFit": -5.505554058305495,
+      "groundFootYInferred": -5.6405540583054945,
+      "rimY": -4.8831354338051165,
+      "moundCrownYInferred": -4.425056723020541,
+      "capClampedToBound": false,
+      "boxLengthM": 1.2536369918348802,
+      "boxWidthM": 0.7041944506703609
+    },
+    {
+      "i": 4,
+      "flowerCenterXYZObservedFit": [
+        170.85874246090788,
+        -4.415115468886982,
+        520.763342497378
+      ],
+      "shellCenterXZ": [
+        171.06724405660475,
+        520.8869563570734
+      ],
+      "shellBottomYFit": -5.45721934576192,
+      "groundFootYInferred": -5.59221934576192,
+      "rimY": -4.834800721261542,
+      "moundCrownYInferred": -4.354800721261542,
+      "capClampedToBound": true,
+      "boxLengthM": 1.2536369918348802,
+      "boxWidthM": 0.7041944506703609
+    },
+    {
+      "i": 5,
+      "flowerCenterXYZObservedFit": [
+        169.8288121899159,
+        -4.6823344107473375,
+        521.8294543252488
+      ],
+      "shellCenterXZ": [
+        170.03731378561278,
+        521.9530681849442
+      ],
+      "shellBottomYFit": -5.521444610494882,
+      "groundFootYInferred": -5.656444610494882,
+      "rimY": -4.899025985994504,
+      "moundCrownYInferred": -4.602334410747337,
+      "capClampedToBound": false,
+      "boxLengthM": 1.20672614825336,
+      "boxWidthM": 0.7041944506703609
+    },
+    {
+      "i": 6,
+      "flowerCenterXYZObservedFit": [
+        169.15362282976832,
+        -4.630144539215832,
+        522.89532120302
+      ],
+      "shellCenterXZ": [
+        169.3621244254652,
+        523.0189350627154
+      ],
+      "shellBottomYFit": -5.469828091146743,
+      "groundFootYInferred": -5.604828091146743,
+      "rimY": -4.847409466646365,
+      "moundCrownYInferred": -4.5501445392158315,
+      "capClampedToBound": false,
+      "boxLengthM": 1.20672614825336,
+      "boxWidthM": 0.7041944506703609
+    },
+    {
+      "i": 7,
+      "flowerCenterXYZObservedFit": [
+        168.11620473571585,
+        -4.668601224081392,
+        523.9496312129587
+      ],
+      "shellCenterXZ": [
+        168.32470633141273,
+        524.0732450726541
+      ],
+      "shellBottomYFit": -5.4182115717986035,
+      "groundFootYInferred": -5.553211571798603,
+      "rimY": -4.795792947298225,
+      "moundCrownYInferred": -4.5757929472982255,
+      "capClampedToBound": true,
+      "boxLengthM": 1.2536369918348802,
+      "boxWidthM": 0.7041944506703609
+    }
+  ],
+  "minMappedCandidateWalkCenterlineClearanceFromVesselM": 17.68688671903114,
+  "wholePhotoValidation": {
+    "checks": [
+      {
+        "reserveIndex": 87,
+        "manualVisibleCenters": 4,
+        "rawMedianPx": 6.216435431578448,
+        "translationRemovedDiagnosticPx": 0.7284068272660298,
+        "medianImageOffsetXY": [
+          0.48285047957273264,
+          6.174511428349376
+        ]
+      },
+      {
+        "reserveIndex": 92,
+        "manualVisibleCenters": 4,
+        "rawMedianPx": 5.710423672018287,
+        "translationRemovedDiagnosticPx": 2.169721438077232,
+        "medianImageOffsetXY": [
+          3.2909117797898375,
+          -2.840973687329523
+        ]
+      },
+      {
+        "reserveIndex": 97,
+        "manualVisibleCenters": 8,
+        "rawMedianPx": 12.1507665644207,
+        "translationRemovedDiagnosticPx": 5.152211316712019,
+        "medianImageOffsetXY": [
+          -2.3125437910276503,
+          -9.645176756297616
+        ]
+      }
+    ],
+    "focalPx": 1100,
+    "cropSizePx": [
+      1080,
+      720
+    ],
+    "limits": "Whole photo appearance reserves excluded from fitting. Registered but unrefined provider pose; raw errors include pose. Translation-removed residual diagnostic not placement proof. Red mound center is approximate manual appearance feature, not exact rigid survey point. Other reserve views occluded by foreground foliage."
+  },
+  "sourceObservedPalette": {
+    "redSRGB10_50_90": [
+      [
+        0.1568627450980392,
+        0.023529411764705882,
+        0.054901960784313725
+      ],
+      [
+        0.24705882352941178,
+        0.08627450980392157,
+        0.12941176470588237
+      ],
+      [
+        0.42745098039215684,
+        0.30196078431372547,
+        0.34509803921568627
+      ]
+    ],
+    "whiteSRGB10_50_90": [
+      [
+        0.47058823529411764,
+        0.4823529411764706,
+        0.5235294117647059
+      ],
+      [
+        0.6352941176470588,
+        0.6470588235294118,
+        0.6941176470588235
+      ],
+      [
+        0.7294117647058823,
+        0.7411764705882353,
+        0.8
+      ]
+    ],
+    "redSamples": 947,
+    "whiteSamples": 2176,
+    "limits": "Observed dusk source appearance; ranges from manually bounded blossom and vessel areas with color gates. Not calibrated optical material albedo or precise floral species."
+  },
+  "limits": "Eight source-visible red mound centers; initial five fit shared pitch, next three independently localized; no extrapolation to obscured modules or through visible end gap. Terminal white body silhouette dimensions fit; tapered shell relief, black foot depth and bloom geometry authored approximations. No surveyed ground elevations under pots, feet inferred; verify terrain contact. Source dusk RGB not optical albedo; neutral physical materials approximate. Mapped main route distance is geometrical only, not collision or lower access certification."
+}

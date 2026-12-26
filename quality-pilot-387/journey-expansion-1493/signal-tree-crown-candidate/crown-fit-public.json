@@ -1,0 +1,31 @@
+{
+  "trainingCameras": [
+    64,
+    65,
+    66,
+    68,
+    69,
+    70
+  ],
+  "independentRefinedCameras": [
+    62,
+    60
+  ],
+  "voxelPitchM": 0.08,
+  "supportRule": "\u22652 color-silhouette cameras from each of views64\u201366 and 68\u201370; bounded radius 2.25m around measured trunk. Manual polygon, olive channel thresholds and 3px dilation; not direct depth.",
+  "samples": 53725,
+  "boundMinXYZ": [
+    188.86,
+    -4.65,
+    546.2600000000004
+  ],
+  "boundMaxXYZ": [
+    193.1800000000007,
+    0.6300000000000043,
+    549.300000000002
+  ],
+  "independentSupportFraction": [
+    0.7568729641693811,
+    0.772805956258725
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "name": "Signal Tower lower plaza; one source-constrained young autumn tree crown; branches and individual leaves inferred",
+  "pitCenterXYZ": [
+    190.91815894251783,
+    -6.292774264255591,
+    547.7862969910078
+  ],
+  "trunkTieXYZ": [
+    191.08342432206416,
+    -4.083811583995214,
+    547.9391036466676
+  ],
+  "stemOverlapWithExistingM": 0.1,
+  "highConfidenceVoxelCount": 51638,
+  "leafCount": 5914,
+  "twigClusters": 340,
+  "mainBranchGroups": 48,
+  "leafLengthRangeM": [
+    0.065,
+    0.115
+  ],
+  "crownAABBMinXYZ": [
+    188.78440856933594,
+    -4.458008289337158,
+    546.4302368164062
+  ],
+  "crownAABBMaxXYZ": [
+    193.2669219970703,
+    0.6362501382827759,
+    549.28076171875
+  ],
+  "heightAbovePitM": 6.9290242195129395,
+  "format": "V=(X,Y,Z) local, Blender=(X,-Z,Y); F triangles, per-triangle M; UV corners. Leaf materials should be two-sided, not emissive.",
+  "triangleCount": 40138,
+  "vertexCount": 120414,
+  "minTriangleAreaM2": 1.0972181371471379e-05,
+  "materials": [
+    {
+      "name": "inferred young-tree rough gray brown bark",
+      "rgb": [
+        0.2,
+        0.17,
+        0.12
+      ],
+      "roughness": 0.91
+    },
+    {
+      "name": "young autumn leaf olive palette 0",
+      "rgb": [
+        0.29,
+        0.29,
+        0.084
+      ],
+      "roughness": 0.71,
+      "observedDuskMedianSRGB": [
+        0.3588235294117647,
+        0.3254901960784314,
+        0.13725490196078433
+      ],
+      "twoSided": true
+    },
+    {
+      "name": "young autumn leaf olive palette 1",
+      "rgb": [
+        0.38,
+        0.34,
+        0.084
+      ],
+      "roughness": 0.71,
+      "observedDuskMedianSRGB": [
+        0.3588235294117647,
+        0.3254901960784314,
+        0.13725490196078433
+      ],
+      "twoSided": true
+    },
+    {
+      "name": "young autumn leaf olive palette 2",
+      "rgb": [
+        0.46,
+        0.39,
+        0.099
+      ],
+      "roughness": 0.71,
+      "observedDuskMedianSRGB": [
+        0.3588235294117647,
+        0.3254901960784314,
+        0.13725490196078433
+      ],
+      "twoSided": true
+    },
+    {
+      "name": "young autumn leaf olive palette 3",
+      "rgb": [
+        0.34,
+        0.37,
+        0.114
+      ],
+      "roughness": 0.71,
+      "observedDuskMedianSRGB": [
+        0.3588235294117647,
+        0.3254901960784314,
+        0.13725490196078433
+      ],
+      "twoSided": true
+    },
+    {
+      "name": "young autumn leaf olive palette 4",
+      "rgb": [
+        0.22,
+        0.27,
+        0.077
+      ],
+      "roughness": 0.71,
+      "observedDuskMedianSRGB": [
+        0.3588235294117647,
+        0.3254901960784314,
+        0.13725490196078433
+      ],
+      "twoSided": true
+    },
+    {
+      "name": "young autumn leaf olive palette 5",
+      "rgb": [
+        0.52,
+        0.45,
+        0.13
+      ],
+      "roughness": 0.71,
+      "observedDuskMedianSRGB": [
+        0.3588235294117647,
+        0.3254901960784314,
+        0.13725490196078433
+      ],
+      "twoSided": true
+    },
+    {
+      "name": "young autumn leaf olive palette 6",
+      "rgb": [
+        0.37,
+        0.37,
+        0.12
+      ],
+      "roughness": 0.71,
+      "observedDuskMedianSRGB": [
+        0.3588235294117647,
+        0.3254901960784314,
+        0.13725490196078433
+      ],
+      "twoSided": true
+    }
+  ],
+  "limits": "Silhouette/color support constrains crown volume but not actual leaf depth; branch architecture and inferred leaf shapes/sizes/colors are physical proxies. No broad opaque canopy. Tree species unconfirmed. Use existing separately measured trunk and tripod. Render test required."
+}

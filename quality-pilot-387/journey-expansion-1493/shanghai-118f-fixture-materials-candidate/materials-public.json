@@ -1,0 +1,143 @@
+{
+  "textureColorSpace": "Albedo sRGB, all scalar/normal maps non-color. Normal maps OpenGL +Y. Source photo pixels never used.",
+  "0": {
+    "name": "original polished dark stone",
+    "albedo": "floor-albedo.png",
+    "rough": "floor-rough.png",
+    "normal": "floor-normal.png",
+    "metallic": 0,
+    "repeatM": 2.4
+  },
+  "1": {
+    "name": "original perforated acoustic metal",
+    "albedo": "ceiling-albedo.png",
+    "rough": "ceiling-rough.png",
+    "metal": "ceiling-metal.png",
+    "normal": "ceiling-normal.png",
+    "repeatM": 1.2
+  },
+  "2": {
+    "name": "recess housing satin dark metal",
+    "baseColorLinear": [
+      0.075,
+      0.078,
+      0.08
+    ],
+    "metallic": 0.7,
+    "roughness": 0.36
+  },
+  "3": {
+    "name": "recess dark lens/speaker; not uniformly emissive",
+    "baseColorLinear": [
+      0.035,
+      0.037,
+      0.04
+    ],
+    "metallic": 0.15,
+    "roughness": 0.34
+  },
+  "4": {
+    "name": "charcoal pedestal",
+    "baseColorLinear": [
+      0.07,
+      0.075,
+      0.078
+    ],
+    "metallic": 0.5,
+    "roughness": 0.31
+  },
+  "5": {
+    "name": "brushed stainless",
+    "baseColorLinear": [
+      0.42,
+      0.44,
+      0.46
+    ],
+    "metallic": 0.9,
+    "roughness": 0.28
+  },
+  "6": {
+    "name": "black polymer or screen surround",
+    "baseColorLinear": [
+      0.018,
+      0.02,
+      0.022
+    ],
+    "roughness": 0.29
+  },
+  "7": {
+    "name": "dark inset optical lens",
+    "baseColorLinear": [
+      0.025,
+      0.055,
+      0.063
+    ],
+    "metallic": 0.2,
+    "roughness": 0.1,
+    "ior": 1.49
+  },
+  "8": {
+    "name": "illustrative direction display NOT exact UI",
+    "albedo": "direction-ui-original.png",
+    "roughness": 0.22,
+    "emissionStrength": 0.35
+  },
+  "10": {
+    "name": "119F dark polished stone",
+    "baseColorLinear": [
+      0.095,
+      0.09,
+      0.085
+    ],
+    "roughness": 0.23
+  },
+  "11": {
+    "name": "B2 polished cream stone",
+    "baseColorLinear": [
+      0.55,
+      0.51,
+      0.43
+    ],
+    "roughness": 0.22
+  },
+  "12": {
+    "name": "hall perforated metallic ceiling",
+    "albedo": "ceiling-albedo.png",
+    "roughness": 0.42,
+    "metallic": 0.6
+  },
+  "13": {
+    "name": "119F original dark dimple metal finish",
+    "albedo": "119f-wall-albedo.png",
+    "normal": "119f-wall-normal.png",
+    "metallic": 0.7,
+    "roughness": 0.34
+  },
+  "14": {
+    "name": "B2 original turquoise dot wall",
+    "albedo": "b2-wall-albedo.png",
+    "emission": "b2-wall-emission.png",
+    "emissionStrength": 0.6,
+    "roughness": 0.25
+  },
+  "15": {
+    "name": "bounded blue cabin wall",
+    "baseColorLinear": [
+      0.018,
+      0.028,
+      0.055
+    ],
+    "metallic": 0.55,
+    "roughness": 0.32
+  },
+  "16": {
+    "name": "illustrative opaque blue ceiling display",
+    "baseColorLinear": [
+      0.06,
+      0.15,
+      0.3
+    ],
+    "emissionStrength": 1.1,
+    "roughness": 0.34
+  }
+}

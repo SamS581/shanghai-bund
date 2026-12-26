@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "reserveIndex": 87,
+      "manualVisibleCenters": 4,
+      "rawMedianPx": 6.216435431578448,
+      "translationRemovedDiagnosticPx": 0.7284068272660298,
+      "medianImageOffsetXY": [
+        0.48285047957273264,
+        6.174511428349376
+      ]
+    },
+    {
+      "reserveIndex": 92,
+      "manualVisibleCenters": 4,
+      "rawMedianPx": 5.710423672018287,
+      "translationRemovedDiagnosticPx": 2.169721438077232,
+      "medianImageOffsetXY": [
+        3.2909117797898375,
+        -2.840973687329523
+      ]
+    },
+    {
+      "reserveIndex": 97,
+      "manualVisibleCenters": 8,
+      "rawMedianPx": 12.1507665644207,
+      "translationRemovedDiagnosticPx": 5.152211316712019,
+      "medianImageOffsetXY": [
+        -2.3125437910276503,
+        -9.645176756297616
+      ]
+    }
+  ],
+  "focalPx": 1100,
+  "cropSizePx": [
+    1080,
+    720
+  ],
+  "limits": "Whole photo appearance reserves excluded from fitting. Registered but unrefined provider pose; raw errors include pose. Translation-removed residual diagnostic not placement proof. Red mound center is approximate manual appearance feature, not exact rigid survey point. Other reserve views occluded by foreground foliage."
+}
