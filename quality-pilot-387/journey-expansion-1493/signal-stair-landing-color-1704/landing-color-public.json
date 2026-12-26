@@ -1,0 +1,82 @@
+{
+  "W": 976,
+  "H": 447,
+  "lengthM": 6.1022973856833795,
+  "widthM": 2.7942276589425785,
+  "trainSourcePolygons": {
+    "66": [
+      [
+        475,
+        732
+      ],
+      [
+        895,
+        712
+      ],
+      [
+        895,
+        726
+      ],
+      [
+        500,
+        744
+      ]
+    ],
+    "67": [
+      [
+        40,
+        784
+      ],
+      [
+        400,
+        768
+      ],
+      [
+        400,
+        798
+      ],
+      [
+        40,
+        814
+      ]
+    ],
+    "68": [
+      [
+        9,
+        819
+      ],
+      [
+        245,
+        808
+      ],
+      [
+        245,
+        854
+      ],
+      [
+        9,
+        869
+      ]
+    ]
+  },
+  "sourceCounts": [
+    {
+      "source": 66,
+      "observedTexels": 46266
+    },
+    {
+      "source": 67,
+      "observedTexels": 102467
+    },
+    {
+      "source": 68,
+      "observedTexels": 83020
+    }
+  ],
+  "singleTexels": 108303,
+  "multipleTexels": 59614,
+  "corroboratedTexels": 55624,
+  "alphaSupportedTexels": 161432,
+  "source65Excluded": true,
+  "limits": "Visual texture candidate on provisional physical floor, manual visible pavement masks, no assumed missing source coverage, no reflectance calibration. Single-source lower weight, disagreement suppressed."
+}

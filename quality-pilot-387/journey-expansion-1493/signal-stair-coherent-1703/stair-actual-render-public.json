@@ -1,0 +1,878 @@
+{
+  "candidateTriangles": 558,
+  "sourceFit": {
+    "referenceProjection": {
+      "size": [
+        900,
+        900
+      ],
+      "focalPx": 600,
+      "train": [
+        64,
+        66,
+        67,
+        68
+      ],
+      "reserveWholePhoto": 65
+    },
+    "topWarningStripe": {
+      "pointXYZ": [
+        216.3509008652153,
+        -2.679531700070632,
+        538.6455943691424
+      ],
+      "axisSideways": [
+        0.826877857159074,
+        0.0,
+        -0.5623815513866169
+      ],
+      "Y": -2.679531700070632,
+      "farObservedXYZ": [
+        217.3236,
+        -2.679531700070632,
+        537.984
+      ],
+      "nearObservedXYZ": [
+        215.0131,
+        -2.679531700070632,
+        539.5554
+      ],
+      "widthM": 2.7942276589425785,
+      "trainMedianPx": 0.31316579700481534,
+      "reserve65MedianPx": 3.1056196935408047
+    },
+    "lowerNosings": {
+      "steps": 3,
+      "runM": 0.34656277333643093,
+      "riserM": 0.14387215883937604,
+      "totalRiseM": 0.4316164765181281,
+      "totalRunM": 1.0396883200092928,
+      "trainMedianWeightedPx": 0.7367262940076805,
+      "reserve65MedianPx": 4.890259915225176,
+      "limits": "Manually marked lower noses partly occluded, 66 lower measurements downweighted. 3 risers count from actual visual evidence, final lower deck grade extrapolated by one riser."
+    },
+    "connectedGuardFit": {
+      "axis": [
+        0.49544154129005846,
+        0.0,
+        0.8686412833639277
+      ],
+      "farAnchorXYZ": [
+        217.06300761499082,
+        -2.679531700070632,
+        538.132632462387
+      ],
+      "nearAnchorXYZ": [
+        214.75250761499083,
+        -2.679531700070632,
+        539.704032462387
+      ],
+      "farTopY": -1.7669415232235277,
+      "farLowestMetalY": -2.2504916653553693,
+      "farCurbFootY": -2.550860413376659,
+      "nearTopY": -1.8074198166231792,
+      "trainMedianPx": 3.1390658562489078,
+      "reserveMedianPx": 8.05891090076447,
+      "farSupportedStations": {
+        "65": [
+          0.1308930685881575,
+          3.8775490086980615
+        ],
+        "66": [
+          0.2551343528702554,
+          5.726565866026476
+        ],
+        "67": [
+          0.24075919142887492,
+          5.693515887131578
+        ],
+        "68": [
+          2.8102503716665796,
+          6.1022973856833795
+        ]
+      },
+      "nearSupportedStations": {
+        "65": [
+          0.041075489114024546,
+          1.868463758543801
+        ],
+        "66": [
+          0.02020421453737349,
+          4.62892145563345
+        ],
+        "67": [
+          1.4508900847833435,
+          6.643968820682846
+        ],
+        "68": [
+          4.38095522062408,
+          8.116248186830386
+        ]
+      },
+      "commonEndM": 6.1022973856833795,
+      "limits": "Joint anchored to actual stripe endpoints with <=0.30m lateral shifts, less source line accuracy than unconstrained rail; physically coherent hypothesis, not a measured terrace floor. No navigation or accessibility claim."
+    }
+  },
+  "limits": "Source stripe and three nosings plus constrained terrace rails, width and tread spacing inferred visually. Supporting side walls to existing low terrain inferred and no route/nav changes. Selected CP835 remains untouched until testing.",
+  "views": [
+    {
+      "view": "source65",
+      "variant": "baseline",
+      "seconds": 16.464250564575195,
+      "roi": [
+        0.5788492918014526,
+        0.7093596816062927,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "view": "source68",
+      "variant": "baseline",
+      "seconds": 10.070866346359253,
+      "roi": [
+        0.0,
+        0.8031538188457489,
+        0.3105738401412964,
+        1.0
+      ]
+    },
+    {
+      "view": "source65",
+      "variant": "candidate",
+      "seconds": 9.723915576934814,
+      "roi": [
+        0.5788492918014526,
+        0.7093596816062927,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "view": "source68",
+      "variant": "candidate",
+      "seconds": 13.568926334381104,
+      "roi": [
+        0.0,
+        0.8031538188457489,
+        0.3105738401412964,
+        1.0
+      ]
+    },
+    {
+      "view": "walk",
+      "variant": "candidate",
+      "seconds": 13.185933828353882,
+      "roi": [
+        0.6316057205200195,
+        0.5613322615623474,
+        1.0,
+        0.9032794401049614
+      ]
+    }
+  ],
+  "oldUpperDeckRemovedFaces": 77,
+  "oldGuardRemovedFaces": 536,
+  "supportAudit": [
+    {
+      "station": 0.03,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6765317916870117,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 0.03,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6765317916870117,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 0.03,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6765317916870117,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 0.03,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6765317916870117,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 0.03,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6765317916870117,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 1.5405743464208448,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 1.5405743464208448,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 1.5405743464208448,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 1.5405743464208448,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 1.5405743464208448,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 3.0511486928416893,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 3.0511486928416893,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 3.0511486928416893,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 3.0511486928416893,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 3.0511486928416893,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 4.561723039262534,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 4.561723039262534,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 4.561723039262534,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 4.561723039262534,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 4.561723039262534,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 6.072297385683379,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 6.072297385683379,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 6.072297385683379,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 6.072297385683379,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": 6.072297385683379,
+      "expectedY": -2.679531700070632,
+      "actualY": -2.6795318126678467,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.3165627733364309,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.3165627733364309,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.3165627733364309,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.3165627733364309,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.3165627733364309,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.24492208000232318,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.24492208000232318,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.24492208000232318,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.24492208000232318,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.24492208000232318,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.17328138666821546,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.17328138666821546,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.17328138666821546,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.17328138666821546,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.17328138666821546,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.10164069333410775,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.10164069333410775,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.10164069333410775,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.10164069333410775,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.10164069333410775,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.03,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.03,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.03,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.03,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.03,
+      "expectedY": -2.823403858910008,
+      "actualY": -2.823403835296631,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.6631255466728618,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.6631255466728618,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.6631255466728618,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.6631255466728618,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.6631255466728618,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5914848533387541,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5914848533387541,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5914848533387541,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5914848533387541,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5914848533387541,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5198441600046464,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5198441600046464,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5198441600046464,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5198441600046464,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.5198441600046464,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.4482034666705387,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.4482034666705387,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.4482034666705387,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.4482034666705387,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.4482034666705387,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.37656277333643096,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.37656277333643096,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.37656277333643096,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.37656277333643096,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.37656277333643096,
+      "expectedY": -2.967276017749384,
+      "actualY": -2.967276096343994,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.4596883200092927,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.4596883200092927,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.4596883200092927,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.4596883200092927,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.4596883200092927,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.275547626675185,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.275547626675185,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.275547626675185,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.275547626675185,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.275547626675185,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.0914069333410774,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.0914069333410774,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.0914069333410774,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.0914069333410774,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -1.0914069333410774,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.9072662400069695,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.9072662400069695,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.9072662400069695,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.9072662400069695,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.9072662400069695,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.7231255466728619,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.7231255466728619,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.7231255466728619,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.7231255466728619,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "station": -0.7231255466728619,
+      "expectedY": -3.11114817658876,
+      "actualY": -3.1111481189727783,
+      "candidateHit": true,
+      "object": "1703 source-bounded stair and connected landing"
+    }
+  ]
+}

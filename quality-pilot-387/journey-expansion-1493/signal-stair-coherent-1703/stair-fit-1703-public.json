@@ -1,0 +1,113 @@
+{
+  "referenceProjection": {
+    "size": [
+      900,
+      900
+    ],
+    "focalPx": 600,
+    "train": [
+      64,
+      66,
+      67,
+      68
+    ],
+    "reserveWholePhoto": 65
+  },
+  "topWarningStripe": {
+    "pointXYZ": [
+      216.3509008652153,
+      -2.679531700070632,
+      538.6455943691424
+    ],
+    "axisSideways": [
+      0.826877857159074,
+      0.0,
+      -0.5623815513866169
+    ],
+    "Y": -2.679531700070632,
+    "farObservedXYZ": [
+      217.3236,
+      -2.679531700070632,
+      537.984
+    ],
+    "nearObservedXYZ": [
+      215.0131,
+      -2.679531700070632,
+      539.5554
+    ],
+    "widthM": 2.7942276589425785,
+    "trainMedianPx": 0.31316579700481534,
+    "reserve65MedianPx": 3.1056196935408047
+  },
+  "lowerNosings": {
+    "steps": 3,
+    "runM": 0.34656277333643093,
+    "riserM": 0.14387215883937604,
+    "totalRiseM": 0.4316164765181281,
+    "totalRunM": 1.0396883200092928,
+    "trainMedianWeightedPx": 0.7367262940076805,
+    "reserve65MedianPx": 4.890259915225176,
+    "limits": "Manually marked lower noses partly occluded, 66 lower measurements downweighted. 3 risers count from actual visual evidence, final lower deck grade extrapolated by one riser."
+  },
+  "connectedGuardFit": {
+    "axis": [
+      0.49544154129005846,
+      0.0,
+      0.8686412833639277
+    ],
+    "farAnchorXYZ": [
+      217.06300761499082,
+      -2.679531700070632,
+      538.132632462387
+    ],
+    "nearAnchorXYZ": [
+      214.75250761499083,
+      -2.679531700070632,
+      539.704032462387
+    ],
+    "farTopY": -1.7669415232235277,
+    "farLowestMetalY": -2.2504916653553693,
+    "farCurbFootY": -2.550860413376659,
+    "nearTopY": -1.8074198166231792,
+    "trainMedianPx": 3.1390658562489078,
+    "reserveMedianPx": 8.05891090076447,
+    "farSupportedStations": {
+      "65": [
+        0.1308930685881575,
+        3.8775490086980615
+      ],
+      "66": [
+        0.2551343528702554,
+        5.726565866026476
+      ],
+      "67": [
+        0.24075919142887492,
+        5.693515887131578
+      ],
+      "68": [
+        2.8102503716665796,
+        6.1022973856833795
+      ]
+    },
+    "nearSupportedStations": {
+      "65": [
+        0.041075489114024546,
+        1.868463758543801
+      ],
+      "66": [
+        0.02020421453737349,
+        4.62892145563345
+      ],
+      "67": [
+        1.4508900847833435,
+        6.643968820682846
+      ],
+      "68": [
+        4.38095522062408,
+        8.116248186830386
+      ]
+    },
+    "commonEndM": 6.1022973856833795,
+    "limits": "Joint anchored to actual stripe endpoints with <=0.30m lateral shifts, less source line accuracy than unconstrained rail; physically coherent hypothesis, not a measured terrace floor. No navigation or accessibility claim."
+  }
+}
