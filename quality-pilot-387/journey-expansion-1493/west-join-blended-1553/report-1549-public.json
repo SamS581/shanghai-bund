@@ -1,0 +1,32 @@
+[
+  {
+    "case": "join-walk-dusk",
+    "actual": true,
+    "stationM": 44.0,
+    "cameraWorldM": [
+      88.36592280710879,
+      -0.5326342380544613,
+      309.9434922217669
+    ],
+    "seconds": 64.3452455997467,
+    "candidateGroundAtlasAreaM2": 1190.6624000000002,
+    "inferredColorFallback": true,
+    "vegetationAnchorVoxels": 3973,
+    "limits": "Normal eye-height candidate in shared coordinate scene; near rail/planter exact position rejected, visual candidate only. Source appearance dusk surface, unobserved cells physically shaded. No safe navigation or final route claim."
+  },
+  {
+    "case": "extended-walk-dusk",
+    "actual": true,
+    "stationM": 80.0,
+    "cameraWorldM": [
+      102.97952510390206,
+      -0.6271075981394185,
+      342.66789157766254
+    ],
+    "seconds": 54.89043736457825,
+    "candidateGroundAtlasAreaM2": 1190.6624000000002,
+    "inferredColorFallback": true,
+    "vegetationAnchorVoxels": 3973,
+    "limits": "Normal eye-height candidate in shared coordinate scene; near rail/planter exact position rejected, visual candidate only. Source appearance dusk surface, unobserved cells physically shaded. No safe navigation or final route claim."
+  }
+]
