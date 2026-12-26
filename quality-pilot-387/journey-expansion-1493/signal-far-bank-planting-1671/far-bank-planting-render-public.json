@@ -1,0 +1,91 @@
+{
+  "realMappedBankLineLengthM": 6034.71346377536,
+  "crownCandidates": 395,
+  "unsupportedCandidates": 410,
+  "twoCamera": 69,
+  "threeCamera": 326,
+  "candidateHeightRangeM": [
+    3.5,
+    8.0
+  ],
+  "limits": "Source-informed dark green band in three training crops, independent-photo validation not yet performed. Individual tree shapes and crown positions are estimates along mapped waterfront, not a survey. No walkable Pudong extension.",
+  "actualGroundedCrownCount": 387,
+  "excludedBySceneGroundRay": 8,
+  "canopyTriangles": 376164,
+  "groundRejectedSample": [
+    {
+      "station": 0.0,
+      "firstSurface": "none",
+      "surfaceZ": null
+    },
+    {
+      "station": 1147.5,
+      "firstSurface": "solid east context 965030443",
+      "surfaceZ": 8.599998474121094
+    },
+    {
+      "station": 1155.0,
+      "firstSurface": "solid east context 965030443",
+      "surfaceZ": 8.599998474121094
+    },
+    {
+      "station": 1162.5,
+      "firstSurface": "solid east context 965030443",
+      "surfaceZ": 8.599998474121094
+    },
+    {
+      "station": 2152.5,
+      "firstSurface": "solid east context 1467947086",
+      "surfaceZ": 8.60000228881836
+    },
+    {
+      "station": 2160.0,
+      "firstSurface": "solid east context 1467947086",
+      "surfaceZ": 8.60000228881836
+    },
+    {
+      "station": 2167.5,
+      "firstSurface": "solid east context 1467947086",
+      "surfaceZ": 8.600000381469727
+    },
+    {
+      "station": 3172.5,
+      "firstSurface": "1651 mapped city proxy context",
+      "surfaceZ": 17.306747436523438
+    }
+  ],
+  "views": [
+    {
+      "view": "source65",
+      "seconds": 42.753684282302856
+    },
+    {
+      "view": "source62",
+      "seconds": 25.03476095199585
+    },
+    {
+      "view": "walk-eye",
+      "seconds": 24.956137895584106
+    },
+    {
+      "view": "walk-translated",
+      "seconds": 31.405522346496582
+    }
+  ],
+  "fixedBankBandTrainingMetrics": [
+    {
+      "camera": 65,
+      "bandPixels": 15740,
+      "baselineMeanAbsoluteRGB": 0.23922224713688944,
+      "candidateMeanAbsoluteRGB": 0.23111534660454608,
+      "relativeReduction": 0.03388857277853585
+    },
+    {
+      "camera": 62,
+      "bandPixels": 15740,
+      "baselineMeanAbsoluteRGB": 0.2525922880799927,
+      "candidateMeanAbsoluteRGB": 0.2445543181270814,
+      "relativeReduction": 0.03182191354300479
+    }
+  ]
+}
