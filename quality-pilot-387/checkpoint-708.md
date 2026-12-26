@@ -1,0 +1,9 @@
+# Checkpoint 708: three-view sky validation and calibrated physical material tests
+
+The extended source-native camera sky has three complete actual denoised independent appearance-reserve renders: 60.98%, 2.18%, and 1.32% reduction of fixed sky-region RGB error, respectively. All three are geometry-registered source cameras whose appearance colors are excluded from fitting. The two translated physical walking pairs are completing; the prepared selection guard requires the complete benchmark and restores the original image in dusk/night while auditing other image bindings and world lighting strength. This does not alter physical reflected sky or illumination.
+
+Prepared an isolated actual Cycles stone swatch calibration with the actual configured day world and sun, existing BRDF, neutral ramp and independently reserved colored swatches. If the independent swatches validate, the next actual physical ground test includes a separate source-native radiance-calibrated palette variant in addition to the measured rectangular joints and measured dark rows. That is a physical candidate, not a measured absolute albedo. It must pass real appearance holdouts and walking-eye review.
+
+The attempt to bake actual local source-specific spatial stone variation from conservative corrected near-camera poses had only 0.099 m² of cross-station corroboration, insufficient to qualify. No texture was added. Continue with measured PBR geometry/material rather than blurry projection.
+
+The next integrated review combines independently validated day skyline, sky, fixture and local temporary-object choices (avoids duplicate finance geometry). Six ordinary walking eye views, including optional existing anonymous scanned crowd, are queued after the material and canopy experiments. No new playable delivery or lifelike claim.

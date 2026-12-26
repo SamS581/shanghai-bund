@@ -1,0 +1,276 @@
+{
+  "checkpoint": 708,
+  "actualDenoisedSkyReserves": [
+    {
+      "case": "held-00",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.0014672637917101383,
+      "fixedSkyPixels": 114449,
+      "baseSkyMAE": 0.0174483060836792,
+      "extendedSkyMAE": 0.0170682854950428,
+      "reductionPct": 2.1779798383515403
+    },
+    {
+      "case": "held-03",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.0017118565738201141,
+      "fixedSkyPixels": 125149,
+      "baseSkyMAE": 0.027875132858753204,
+      "extendedSkyMAE": 0.02750725857913494,
+      "reductionPct": 1.319722067271678
+    },
+    {
+      "case": "held-south",
+      "actual": true,
+      "walkingEye": false,
+      "meanAbsChange": 0.007961939089000225,
+      "fixedSkyPixels": 173555,
+      "baseSkyMAE": 0.034665193408727646,
+      "extendedSkyMAE": 0.013525680638849735,
+      "reductionPct": 60.98195535974025
+    }
+  ],
+  "stoneSpatialVariationRejected": {
+    "qualified": false,
+    "crossStationSupportedM2": 0.09922500000000002,
+    "pairs": [
+      {
+        "a": "wp/new-01.jpg",
+        "b": "wp/old-04.jpg",
+        "overlapPixels": 0,
+        "compatiblePixels": 0
+      },
+      {
+        "a": "wp/new-06.jpg",
+        "b": "wp/old-04.jpg",
+        "overlapPixels": 84,
+        "compatiblePixels": 44
+      },
+      {
+        "a": "wp/old-00.jpg",
+        "b": "wp/old-04.jpg",
+        "overlapPixels": 101,
+        "compatiblePixels": 35
+      },
+      {
+        "a": "wp/old-02.jpg",
+        "b": "wp/old-04.jpg",
+        "overlapPixels": 126,
+        "compatiblePixels": 2
+      }
+    ],
+    "sourceRows": [
+      {
+        "name": "wp/new-01.jpg",
+        "role": "fit",
+        "group": 0,
+        "classStats": {
+          "False": {
+            "samples": 10390,
+            "sourceMedianSRGB": [
+              0.545098066329956,
+              0.5333333611488342,
+              0.5176470875740051
+            ]
+          },
+          "True": {
+            "samples": 3622,
+            "sourceMedianSRGB": [
+              0.4901960790157318,
+              0.48235294222831726,
+              0.4745098054409027
+            ]
+          }
+        }
+      },
+      {
+        "name": "wp/new-06.jpg",
+        "role": "fit",
+        "group": 0,
+        "classStats": {
+          "False": {
+            "samples": 8730,
+            "sourceMedianSRGB": [
+              0.5254902243614197,
+              0.5137255191802979,
+              0.5058823823928833
+            ]
+          },
+          "True": {
+            "samples": 2084,
+            "sourceMedianSRGB": [
+              0.46666666865348816,
+              0.45490196347236633,
+              0.45098039507865906
+            ]
+          }
+        }
+      },
+      {
+        "name": "wp/new-13.jpg",
+        "role": "geometry-reserve",
+        "group": 1,
+        "classStats": {
+          "False": {
+            "samples": 4184,
+            "sourceMedianSRGB": [
+              0.6313725709915161,
+              0.615686297416687,
+              0.5921568870544434
+            ]
+          },
+          "True": {
+            "samples": 1545,
+            "sourceMedianSRGB": [
+              0.4470588266849518,
+              0.4470588266849518,
+              0.4470588266849518
+            ]
+          }
+        }
+      },
+      {
+        "name": "wp/old-00.jpg",
+        "role": "fit",
+        "group": 0,
+        "classStats": {
+          "False": {
+            "samples": 11039,
+            "sourceMedianSRGB": [
+              0.5411764979362488,
+              0.5254902243614197,
+              0.5098039507865906
+            ]
+          },
+          "True": {
+            "samples": 2137,
+            "sourceMedianSRGB": [
+              0.4588235318660736,
+              0.45490196347236633,
+              0.45098039507865906
+            ]
+          }
+        }
+      },
+      {
+        "name": "wp/old-01.jpg",
+        "role": "geometry-reserve",
+        "group": 0,
+        "classStats": {
+          "False": {
+            "samples": 11965,
+            "sourceMedianSRGB": [
+              0.5372549295425415,
+              0.5254902243614197,
+              0.5137255191802979
+            ]
+          },
+          "True": {
+            "samples": 1807,
+            "sourceMedianSRGB": [
+              0.43921568989753723,
+              0.43529412150382996,
+              0.4313725531101227
+            ]
+          }
+        }
+      },
+      {
+        "name": "wp/old-02.jpg",
+        "role": "fit",
+        "group": 0,
+        "classStats": {
+          "False": {
+            "samples": 10663,
+            "sourceMedianSRGB": [
+              0.5490196347236633,
+              0.5372549295425415,
+              0.5215686559677124
+            ]
+          },
+          "True": {
+            "samples": 2766,
+            "sourceMedianSRGB": [
+              0.4274509847164154,
+              0.4274509847164154,
+              0.42352941632270813
+            ]
+          }
+        }
+      },
+      {
+        "name": "wp/old-03.jpg",
+        "role": "geometry-reserve",
+        "group": 1,
+        "classStats": {
+          "False": {
+            "samples": 6738,
+            "sourceMedianSRGB": [
+              0.4901960790157318,
+              0.47843137383461,
+              0.46666666865348816
+            ]
+          },
+          "True": {
+            "samples": 1799,
+            "sourceMedianSRGB": [
+              0.3843137323856354,
+              0.3803921639919281,
+              0.3803921639919281
+            ]
+          }
+        }
+      },
+      {
+        "name": "wp/old-04.jpg",
+        "role": "fit",
+        "group": 1,
+        "classStats": {
+          "False": {
+            "samples": 5060,
+            "sourceMedianSRGB": [
+              0.47843137383461,
+              0.4627451002597809,
+              0.45490196347236633
+            ]
+          },
+          "True": {
+            "samples": 1966,
+            "sourceMedianSRGB": [
+              0.4000000059604645,
+              0.4000000059604645,
+              0.4000000059604645
+            ]
+          }
+        }
+      },
+      {
+        "name": "wp/old-05.jpg",
+        "role": "geometry-reserve",
+        "group": 1,
+        "classStats": {
+          "False": {
+            "samples": 3930,
+            "sourceMedianSRGB": [
+              0.4901960790157318,
+              0.47843137383461,
+              0.47058823704719543
+            ]
+          },
+          "True": {
+            "samples": 2324,
+            "sourceMedianSRGB": [
+              0.4000000059604645,
+              0.4000000059604645,
+              0.4000000059604645
+            ]
+          }
+        }
+      }
+    ],
+    "limits": "Strict cross-station source interior color consistency insufficient. No candidate texture created or selected."
+  },
+  "limits": "Matched actual physical sky results complete; walking comparison and mode audit pending. PBR palette and integrated tests prepared, not yet measured."
+}
