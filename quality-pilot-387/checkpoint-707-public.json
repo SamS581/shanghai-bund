@@ -1,0 +1,366 @@
+{
+  "checkpoint": 707,
+  "actualSkySouth": {
+    "case": "held-south",
+    "actual": true,
+    "walkingEye": false,
+    "meanAbsChange": 0.007961939089000225,
+    "fixedSkyPixels": 173555,
+    "baseSkyMAE": 0.034665193408727646,
+    "extendedSkyMAE": 0.013525680638849735,
+    "reductionPct": 60.98195535974025
+  },
+  "physicalSlabRows": [
+    {
+      "index": 193,
+      "startVM": 108.77653498661682,
+      "endVM": 109.33818742449455,
+      "trainDarkFraction": 0.16832386363636365,
+      "cameraVotes": 2,
+      "selectedDark": false
+    },
+    {
+      "index": 194,
+      "startVM": 109.33818742449455,
+      "endVM": 109.89983986237227,
+      "trainDarkFraction": 0.0026014568158168575,
+      "cameraVotes": 2,
+      "selectedDark": false
+    },
+    {
+      "index": 195,
+      "startVM": 109.89983986237227,
+      "endVM": 110.46149230025,
+      "trainDarkFraction": 0.23972602739726026,
+      "cameraVotes": 2,
+      "selectedDark": false
+    },
+    {
+      "index": 196,
+      "startVM": 110.46149230025,
+      "endVM": 111.02314473812774,
+      "trainDarkFraction": 0.12952276282599026,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 197,
+      "startVM": 111.02314473812774,
+      "endVM": 111.58479717600547,
+      "trainDarkFraction": 0.03779465976879979,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 198,
+      "startVM": 111.58479717600547,
+      "endVM": 112.14644961388319,
+      "trainDarkFraction": 0.059597764182361374,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 199,
+      "startVM": 112.14644961388319,
+      "endVM": 112.70810205176092,
+      "trainDarkFraction": 0.06525543821502747,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 200,
+      "startVM": 112.70810205176092,
+      "endVM": 113.26975448963864,
+      "trainDarkFraction": 0.2434128133816426,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 201,
+      "startVM": 113.26975448963864,
+      "endVM": 113.83140692751637,
+      "trainDarkFraction": 0.5622326521413408,
+      "cameraVotes": 4,
+      "selectedDark": true
+    },
+    {
+      "index": 202,
+      "startVM": 113.83140692751637,
+      "endVM": 114.3930593653941,
+      "trainDarkFraction": 0.8896779813930069,
+      "cameraVotes": 4,
+      "selectedDark": true
+    },
+    {
+      "index": 203,
+      "startVM": 114.3930593653941,
+      "endVM": 114.95471180327182,
+      "trainDarkFraction": 0.5417198608545412,
+      "cameraVotes": 4,
+      "selectedDark": true
+    },
+    {
+      "index": 204,
+      "startVM": 114.95471180327182,
+      "endVM": 115.51636424114955,
+      "trainDarkFraction": 0.2452978044272191,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 205,
+      "startVM": 115.51636424114955,
+      "endVM": 116.07801667902729,
+      "trainDarkFraction": 0.1208649761199185,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 206,
+      "startVM": 116.07801667902729,
+      "endVM": 116.63966911690501,
+      "trainDarkFraction": 0.14574614030857708,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 207,
+      "startVM": 116.63966911690501,
+      "endVM": 117.20132155478274,
+      "trainDarkFraction": 0.1863899096048365,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 208,
+      "startVM": 117.20132155478274,
+      "endVM": 117.76297399266046,
+      "trainDarkFraction": 0.24906440533694568,
+      "cameraVotes": 5,
+      "selectedDark": false
+    },
+    {
+      "index": 209,
+      "startVM": 117.76297399266046,
+      "endVM": 118.32462643053819,
+      "trainDarkFraction": 0.17244023323589971,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 210,
+      "startVM": 118.32462643053819,
+      "endVM": 118.88627886841591,
+      "trainDarkFraction": 0.21382823070564086,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 211,
+      "startVM": 118.88627886841591,
+      "endVM": 119.44793130629364,
+      "trainDarkFraction": 0.2601891089996046,
+      "cameraVotes": 4,
+      "selectedDark": false
+    },
+    {
+      "index": 212,
+      "startVM": 119.44793130629364,
+      "endVM": 120.00958374417137,
+      "trainDarkFraction": 0.507669049038885,
+      "cameraVotes": 3,
+      "selectedDark": true
+    },
+    {
+      "index": 213,
+      "startVM": 120.00958374417137,
+      "endVM": 120.57123618204909,
+      "trainDarkFraction": 0.39276453108128234,
+      "cameraVotes": 3,
+      "selectedDark": false
+    },
+    {
+      "index": 214,
+      "startVM": 120.57123618204909,
+      "endVM": 121.13288861992682,
+      "trainDarkFraction": 0.5758170853541202,
+      "cameraVotes": 2,
+      "selectedDark": true
+    },
+    {
+      "index": 215,
+      "startVM": 121.13288861992682,
+      "endVM": 121.69454105780456,
+      "trainDarkFraction": 0.33998040212174685,
+      "cameraVotes": 2,
+      "selectedDark": false
+    },
+    {
+      "index": 216,
+      "startVM": 121.69454105780456,
+      "endVM": 122.25619349568228,
+      "trainDarkFraction": 0.3383904871992465,
+      "cameraVotes": 2,
+      "selectedDark": false
+    },
+    {
+      "index": 218,
+      "startVM": 122.81784593356001,
+      "endVM": 123.37949837143773,
+      "trainDarkFraction": 0.41614326557258957,
+      "cameraVotes": 2,
+      "selectedDark": false
+    },
+    {
+      "index": 219,
+      "startVM": 123.37949837143773,
+      "endVM": 123.94115080931546,
+      "trainDarkFraction": 0.5327884966439184,
+      "cameraVotes": 2,
+      "selectedDark": true
+    }
+  ],
+  "cameraReserveMetrics": [
+    {
+      "name": "wp/new-13.jpg",
+      "priorPeriodic": {
+        "predictedDarkPixels": 7086,
+        "predictedLightPixels": 15930,
+        "observedLumaContrast": 0.05766627724604867,
+        "darkClassificationScore": 0.645238280247799,
+        "darkIoU": 0.3148308759757155,
+        "darkF1": 0.4788918205804749
+      },
+      "prior2026Nonperiodic": {
+        "predictedDarkPixels": 8979,
+        "predictedLightPixels": 14037,
+        "observedLumaContrast": 0.09983762412506275,
+        "darkClassificationScore": 0.748048288911345,
+        "darkIoU": 0.5024669603524229,
+        "darkF1": 0.668855919779511
+      },
+      "newDirectNative": {
+        "predictedDarkPixels": 3893,
+        "predictedLightPixels": 19123,
+        "observedLumaContrast": 0.1398156523810875,
+        "darkClassificationScore": 0.8313237345687738,
+        "darkIoU": 0.4491402276580286,
+        "darkF1": 0.6198713127768029
+      },
+      "physicalSlabRows": {
+        "predictedDarkPixels": 6992,
+        "predictedLightPixels": 16024,
+        "observedLumaContrast": 0.12939553167265178,
+        "darkClassificationScore": 0.815123831606872,
+        "darkIoU": 0.6240163846070929,
+        "darkF1": 0.7684853312093456
+      }
+    },
+    {
+      "name": "wp/old-01.jpg",
+      "priorPeriodic": {
+        "predictedDarkPixels": 4554,
+        "predictedLightPixels": 42132,
+        "observedLumaContrast": 0.0044595423979656434,
+        "darkClassificationScore": 0.5471245961484139,
+        "darkIoU": 0.11293394777265744,
+        "darkF1": 0.20294815878098604
+      },
+      "prior2026Nonperiodic": {
+        "predictedDarkPixels": 5456,
+        "predictedLightPixels": 41230,
+        "observedLumaContrast": 0.04544567805539779,
+        "darkClassificationScore": 0.6873435482410968,
+        "darkIoU": 0.24811289793239252,
+        "darkF1": 0.3975808572179858
+      },
+      "newDirectNative": {
+        "predictedDarkPixels": 3060,
+        "predictedLightPixels": 43626,
+        "observedLumaContrast": 0.08087540719967751,
+        "darkClassificationScore": 0.7919588947286794,
+        "darkIoU": 0.2044499202783012,
+        "darkF1": 0.33949094410012637
+      },
+      "physicalSlabRows": {
+        "predictedDarkPixels": 7137,
+        "predictedLightPixels": 39549,
+        "observedLumaContrast": 0.07176294523253718,
+        "darkClassificationScore": 0.7475557072680719,
+        "darkIoU": 0.37250480801114133,
+        "darkF1": 0.5428102048705064
+      }
+    },
+    {
+      "name": "wp/old-03.jpg",
+      "priorPeriodic": {
+        "predictedDarkPixels": 4645,
+        "predictedLightPixels": 27571,
+        "observedLumaContrast": 0.059985432718557996,
+        "darkClassificationScore": 0.6785511251137875,
+        "darkIoU": 0.25926524020993136,
+        "darkF1": 0.411772249294691
+      },
+      "prior2026Nonperiodic": {
+        "predictedDarkPixels": 8350,
+        "predictedLightPixels": 23866,
+        "observedLumaContrast": 0.04944682655962357,
+        "darkClassificationScore": 0.6403531861864371,
+        "darkIoU": 0.3340475532209013,
+        "darkF1": 0.5008030671985908
+      },
+      "newDirectNative": {
+        "predictedDarkPixels": 3726,
+        "predictedLightPixels": 28490,
+        "observedLumaContrast": 0.09451176057388483,
+        "darkClassificationScore": 0.7892557365445023,
+        "darkIoU": 0.3175044883303411,
+        "darkF1": 0.4819786059821489
+      },
+      "physicalSlabRows": {
+        "predictedDarkPixels": 6758,
+        "predictedLightPixels": 25458,
+        "observedLumaContrast": 0.08475681525132117,
+        "darkClassificationScore": 0.7583384314963355,
+        "darkIoU": 0.45717106887188347,
+        "darkF1": 0.6274775537862104
+      }
+    },
+    {
+      "name": "wp/old-05.jpg",
+      "priorPeriodic": {
+        "predictedDarkPixels": 5809,
+        "predictedLightPixels": 22979,
+        "observedLumaContrast": -0.0006011971515836323,
+        "darkClassificationScore": 0.47980688283736883,
+        "darkIoU": 0.1311881188118812,
+        "darkF1": 0.23194748358862144
+      },
+      "prior2026Nonperiodic": {
+        "predictedDarkPixels": 10326,
+        "predictedLightPixels": 18462,
+        "observedLumaContrast": 0.02229367006325428,
+        "darkClassificationScore": 0.5496145828849224,
+        "darkIoU": 0.2768846669102424,
+        "darkF1": 0.4336878248843531
+      },
+      "newDirectNative": {
+        "predictedDarkPixels": 5127,
+        "predictedLightPixels": 23661,
+        "observedLumaContrast": 0.08147756182954469,
+        "darkClassificationScore": 0.712368521395983,
+        "darkIoU": 0.3572596609002496,
+        "darkF1": 0.5264426125554851
+      },
+      "physicalSlabRows": {
+        "predictedDarkPixels": 9682,
+        "predictedLightPixels": 19106,
+        "observedLumaContrast": 0.07639813246624272,
+        "darkClassificationScore": 0.6917338015774337,
+        "darkIoU": 0.4787195343761368,
+        "darkF1": 0.6474784747847478
+      }
+    }
+  ],
+  "limits": "Actual south sky comparison complete, other actual validation ongoing. Stripe rows: direct source geometry reserve metrics, no physical render yet."
+}
