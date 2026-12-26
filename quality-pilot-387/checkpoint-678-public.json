@@ -1,0 +1,398 @@
+{
+  "checkpoint": 678,
+  "streetCapture": {
+    "downloadedWithProviderPosesAndIntrinsics": 32,
+    "source": "Mapillary CC BY-SA 4.0; public 2026 street capture by provider-listed deleted_user; source IDs retained in private provenance, no image pixels committed.",
+    "usedTrainingCount": 3,
+    "streetWholePhotoReserveCount": 1,
+    "roofFit": {
+      "object": "solid north context 1323407615",
+      "source": "Mapillary CC BY-SA 4.0 2026 capture, provider angle-axis georeferenced pose; OSM ODbL 1.0 footprint; manual roof corners estimated at 1024 resolution.",
+      "trainingCameraCount": 3,
+      "independentWholeImageCount": 1,
+      "fitRoofYAboveLocalDatumM": 81.7192641996765,
+      "fitFootprintOffsetXZ_M": [
+        -31.28255415746624,
+        11.90168795357109
+      ],
+      "fitFootprintScale": 0.9193121746929468,
+      "baselineRoofYAboveDatumM": 163.6,
+      "trainingMedianErrorPx": 3.365560274450581,
+      "independentMedianErrorPx": 4.966347199277798,
+      "priorIndependentMedianErrorPx": 84.09706139167861,
+      "sourceOrderErrorsBeforeAfterPx": [
+        [
+          [
+            113.14677156419548,
+            114.60009581080764,
+            89.91013297277499
+          ],
+          [
+            0.954664117061983,
+            1.2173862748648114,
+            6.95999449358616
+          ]
+        ],
+        [
+          [
+            99.5760904201708,
+            104.57835201987847,
+            90.0564445391291
+          ],
+          [
+            1.9412855414628793,
+            3.365560274450581,
+            5.672153842857088
+          ]
+        ],
+        [
+          [
+            143.34584044625961,
+            143.78977830457194,
+            104.6995300435747
+          ],
+          [
+            1.4751029904762312,
+            5.232041972164083,
+            10.67267861002282
+          ]
+        ],
+        [
+          [
+            84.20748855773446,
+            84.09706139167861,
+            81.2369897782468
+          ],
+          [
+            4.966347199277798,
+            2.121615054073885,
+            9.917124342354287
+          ]
+        ]
+      ],
+      "limitations": "Single driving sequence and provider poses not fully independent survey. Manual correspondence approximate, heldout photo position separated by 55m or more. Model footprint uncertainty and 2020 height-source bias retained; requires actual promenade views for integration."
+    },
+    "walkwayCrossCheck": {
+      "geometryCandidate": 25,
+      "source": "Frozen independent 2026 street-derived roof candidate, 1217; no walkway-photo fit.",
+      "comparisons": [
+        {
+          "case": "train--189",
+          "role": "train",
+          "priorFalseSky": 2431,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 2671,
+          "newBuildingOverlap": 0,
+          "falseSkyRemoved": 2431,
+          "buildingOverlapLost": 2671
+        },
+        {
+          "case": "train--142",
+          "role": "train",
+          "priorFalseSky": 3920,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 1481,
+          "newBuildingOverlap": 0,
+          "falseSkyRemoved": 3920,
+          "buildingOverlapLost": 1481
+        },
+        {
+          "case": "train--91",
+          "role": "train",
+          "priorFalseSky": 2601,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 2632,
+          "newBuildingOverlap": 0,
+          "falseSkyRemoved": 2601,
+          "buildingOverlapLost": 2632
+        },
+        {
+          "case": "train--21",
+          "role": "train",
+          "priorFalseSky": 2580,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 2484,
+          "newBuildingOverlap": 425,
+          "falseSkyRemoved": 2580,
+          "buildingOverlapLost": 2059
+        },
+        {
+          "case": "train-59",
+          "role": "train",
+          "priorFalseSky": 582,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 4008,
+          "newBuildingOverlap": 1002,
+          "falseSkyRemoved": 582,
+          "buildingOverlapLost": 3006
+        },
+        {
+          "case": "train-150",
+          "role": "train",
+          "priorFalseSky": 0,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 3056,
+          "newBuildingOverlap": 1271,
+          "falseSkyRemoved": 0,
+          "buildingOverlapLost": 1785
+        },
+        {
+          "case": "train-250",
+          "role": "train",
+          "priorFalseSky": 1033,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 227,
+          "newBuildingOverlap": 882,
+          "falseSkyRemoved": 1033,
+          "buildingOverlapLost": -655
+        },
+        {
+          "case": "holdout--160",
+          "role": "holdout",
+          "priorFalseSky": 860,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 4782,
+          "newBuildingOverlap": 0,
+          "falseSkyRemoved": 860,
+          "buildingOverlapLost": 4782
+        },
+        {
+          "case": "holdout--83",
+          "role": "holdout",
+          "priorFalseSky": 2967,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 2351,
+          "newBuildingOverlap": 0,
+          "falseSkyRemoved": 2967,
+          "buildingOverlapLost": 2351
+        },
+        {
+          "case": "holdout-121",
+          "role": "holdout",
+          "priorFalseSky": 0,
+          "newFalseSky": 0,
+          "priorBuildingOverlap": 3644,
+          "newBuildingOverlap": 1318,
+          "falseSkyRemoved": 0,
+          "buildingOverlapLost": 2326
+        }
+      ],
+      "limits": "Raster occupancy geometry only; red false sky, cyan uncovered building, actual render and accuracy not yet established."
+    },
+    "decision": "Street evidence corrects the roof in the street view. Promenade occupancy loses genuine adjacent-building coverage, despite eliminating false sky, so do not promote crude replacement without reconstructing missing structure."
+  },
+  "modernWest": {
+    "allThreeCustomsFrontTest": {
+      "rows": [
+        {
+          "case": "west-00",
+          "registrationHeldoutMedianPx1200": 3.7301153796644853,
+          "regions": {
+            "HSBC-dome": {
+              "pixels": 3124,
+              "baseMAE": 0.29702872037887573,
+              "projectedMAE": 0.3334534168243408,
+              "relativeImprovementPct": -12.263023376464844
+            },
+            "HSBC-main": {
+              "pixels": 23714,
+              "baseMAE": 0.340554803609848,
+              "projectedMAE": 0.3281640112400055,
+              "relativeImprovementPct": 3.6384165287017822
+            },
+            "Customs-clock": {
+              "pixels": 713,
+              "baseMAE": 0.21160335838794708,
+              "projectedMAE": 0.2141095995903015,
+              "relativeImprovementPct": -1.184403896331787
+            },
+            "Customs-shaft": {
+              "pixels": 1381,
+              "baseMAE": 0.21627125144004822,
+              "projectedMAE": 0.20289361476898193,
+              "relativeImprovementPct": 6.185585021972656
+            },
+            "Customs-front": {
+              "pixels": 7781,
+              "baseMAE": 0.21599353849887848,
+              "projectedMAE": 0.1503583788871765,
+              "relativeImprovementPct": 30.387556076049805
+            }
+          }
+        },
+        {
+          "case": "west-01",
+          "registrationHeldoutMedianPx1200": 3.0326457933662976,
+          "regions": {
+            "HSBC-dome": {
+              "pixels": 2804,
+              "baseMAE": 0.3803679645061493,
+              "projectedMAE": 0.27058500051498413,
+              "relativeImprovementPct": 28.862302780151367
+            },
+            "HSBC-main": {
+              "pixels": 11123,
+              "baseMAE": 0.37201422452926636,
+              "projectedMAE": 0.3636537194252014,
+              "relativeImprovementPct": 2.247363328933716
+            },
+            "Customs-clock": {
+              "pixels": 935,
+              "baseMAE": 0.18609625101089478,
+              "projectedMAE": 0.16439411044120789,
+              "relativeImprovementPct": 11.661779403686523
+            },
+            "Customs-shaft": {
+              "pixels": 2047,
+              "baseMAE": 0.20517192780971527,
+              "projectedMAE": 0.18022038042545319,
+              "relativeImprovementPct": 12.161284446716309
+            },
+            "Customs-front": {
+              "pixels": 12362,
+              "baseMAE": 0.2627301812171936,
+              "projectedMAE": 0.18318705260753632,
+              "relativeImprovementPct": 30.27559471130371
+            }
+          }
+        },
+        {
+          "case": "west-02",
+          "registrationHeldoutMedianPx1200": 5.328226840491774,
+          "regions": {
+            "HSBC-dome": {
+              "pixels": 614,
+              "baseMAE": 0.2986225485801697,
+              "projectedMAE": 0.3363224267959595,
+              "relativeImprovementPct": -12.624597549438477
+            },
+            "HSBC-main": {
+              "pixels": 3750,
+              "baseMAE": 0.2764754593372345,
+              "projectedMAE": 0.2653835415840149,
+              "relativeImprovementPct": 4.011898994445801
+            },
+            "Customs-clock": {
+              "pixels": 118,
+              "baseMAE": 0.14445553719997406,
+              "projectedMAE": 0.13222555816173553,
+              "relativeImprovementPct": 8.466255187988281
+            },
+            "Customs-shaft": {
+              "pixels": 351,
+              "baseMAE": 0.20569056272506714,
+              "projectedMAE": 0.18396736681461334,
+              "relativeImprovementPct": 10.561102867126465
+            },
+            "Customs-front": {
+              "pixels": 1526,
+              "baseMAE": 0.18627794086933136,
+              "projectedMAE": 0.14578761160373688,
+              "relativeImprovementPct": 21.736515045166016
+            },
+            "Peace-roof": {
+              "pixels": 233,
+              "baseMAE": 0.17957867681980133,
+              "projectedMAE": 0.17947207391262054,
+              "relativeImprovementPct": 0.05936026573181152
+            },
+            "BankChina-front": {
+              "pixels": 2080,
+              "baseMAE": 0.18614253401756287,
+              "projectedMAE": 0.18618841469287872,
+              "relativeImprovementPct": -0.024652481079101562
+            }
+          }
+        }
+      ],
+      "limits": "Actual offshore camera comparison of fixed regions; both complete 2026 reference images withheld from material fitting. Geometry-only camera fit has independent reserved controls. Exposure, seasonal and lighting state differences not corrected. Not a walkable offshore pose."
+    },
+    "twoActualPhysicalFacadeTests": {
+      "rows": [
+        {
+          "case": "west-00",
+          "regions": {
+            "Customs-shaft": {
+              "baseMAE": 0.21627125144004822,
+              "projectedMAE": 0.20289361476898193,
+              "physicalMAE": 0.20296840369701385,
+              "improvementVsProjectedPct": -0.03686115411620783,
+              "physicalNearClippedFraction": 0.0
+            },
+            "HSBC-main": {
+              "baseMAE": 0.340554803609848,
+              "projectedMAE": 0.3281640112400055,
+              "physicalMAE": 0.23068462312221527,
+              "improvementVsProjectedPct": 29.70447239154993,
+              "physicalNearClippedFraction": 0.3164375474403306
+            },
+            "Customs-front": {
+              "baseMAE": 0.21599355340003967,
+              "projectedMAE": 0.1503583788871765,
+              "physicalMAE": 0.14931444823741913,
+              "improvementVsProjectedPct": 0.694294962132247,
+              "physicalNearClippedFraction": 0.0011566636679090092
+            },
+            "HSBC-dome": {
+              "baseMAE": 0.29702869057655334,
+              "projectedMAE": 0.3334534168243408,
+              "physicalMAE": 0.29069194197654724,
+              "improvementVsProjectedPct": 12.823822666156637,
+              "physicalNearClippedFraction": 0.006081946222791294
+            },
+            "Customs-clock": {
+              "baseMAE": 0.21160335838794708,
+              "projectedMAE": 0.21410958468914032,
+              "physicalMAE": 0.21414440870285034,
+              "improvementVsProjectedPct": -0.01626457487204913,
+              "physicalNearClippedFraction": 0.011220196353436185
+            }
+          }
+        },
+        {
+          "case": "west-01",
+          "regions": {
+            "HSBC-main": {
+              "baseMAE": 0.37201419472694397,
+              "projectedMAE": 0.3636537194252014,
+              "physicalMAE": 0.24968615174293518,
+              "improvementVsProjectedPct": 31.339585323754072,
+              "physicalNearClippedFraction": 0.09026341814258743
+            },
+            "Customs-front": {
+              "baseMAE": 0.2627301812171936,
+              "projectedMAE": 0.18318705260753632,
+              "physicalMAE": 0.1831626147031784,
+              "improvementVsProjectedPct": 0.013340410258289026,
+              "physicalNearClippedFraction": 0.0
+            },
+            "Customs-clock": {
+              "baseMAE": 0.18609625101089478,
+              "projectedMAE": 0.16439411044120789,
+              "physicalMAE": 0.1643829345703125,
+              "improvementVsProjectedPct": 0.006798218540426948,
+              "physicalNearClippedFraction": 0.014973262032085561
+            },
+            "Customs-shaft": {
+              "baseMAE": 0.20517192780971527,
+              "projectedMAE": 0.18022038042545319,
+              "physicalMAE": 0.18021143972873688,
+              "improvementVsProjectedPct": 0.004960979826584833,
+              "physicalNearClippedFraction": 0.0
+            },
+            "HSBC-dome": {
+              "baseMAE": 0.3803679347038269,
+              "projectedMAE": 0.27058497071266174,
+              "physicalMAE": 0.3760184049606323,
+              "improvementVsProjectedPct": -38.96500015144297,
+              "physicalNearClippedFraction": 0.009985734664764621
+            }
+          }
+        }
+      ],
+      "limits": "Independent modern photo appearance, approximated physical color and power from training sources; no absolute photometry or actual fixture placement."
+    },
+    "decision": "Keep Customs source-projection candidate with 21.7\u201330.4% front improvements over base across three independent photos. Main HSBC physical lighting materially improves both regional errors 29.7\u201331.3% relative to projected version and removes roof smear, but hot spots and unlit dome remain; test raised unobstructed fixtures and translated walking before promotion."
+  },
+  "noNewLifelikeClaim": true
+}
