@@ -1,0 +1,25 @@
+{
+  "scope": "Exact intersection with four candidate lower masks in two individually identified obstructing land layers; preserve exterior triangles, affine height and UV. Not surveyed grade or access.",
+  "cuts": [
+    {
+      "legacyObject": "actual far east bank walk strip",
+      "oldTriangleCount": 2582,
+      "cutFaces": 137,
+      "removedAreaM2": 1337.9382895493957,
+      "newTriangleCount": 3453,
+      "preservedUVLayers": [
+        "UVMap"
+      ]
+    },
+    {
+      "legacyObject": "Southern land from actual map",
+      "oldTriangleCount": 920,
+      "cutFaces": 18,
+      "removedAreaM2": 235.98504752244412,
+      "newTriangleCount": 1164,
+      "preservedUVLayers": [
+        "UVMap"
+      ]
+    }
+  ]
+}
