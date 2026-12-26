@@ -1,0 +1,59 @@
+{
+  "normalsAuditAndCorrection": {
+    "1656 continuous graded mapped terrain": {
+      "facesFlipped": 49778,
+      "before": {
+        "up": 0,
+        "down": 49778,
+        "walls": 0
+      },
+      "after": {
+        "up": 49778,
+        "down": 0,
+        "walls": 0
+      }
+    },
+    "1656 upper path scoped to fitted landward edge": {
+      "facesFlipped": 19314,
+      "before": {
+        "up": 200,
+        "down": 19314,
+        "walls": 2
+      },
+      "after": {
+        "up": 19514,
+        "down": 0,
+        "walls": 2
+      }
+    },
+    "1651 mapped city proxy context": {
+      "facesFlipped": 32866,
+      "before": {
+        "up": 7902,
+        "down": 375,
+        "walls": 32491
+      },
+      "after": {
+        "up": 8277,
+        "down": 0,
+        "walls": 32491
+      }
+    }
+  },
+  "physicalFacadeTrianglesByMapBuilding": {
+    "439877627": 6574,
+    "1156865542": 11319,
+    "1156865544": 5409
+  },
+  "limits": "Normals corrected by known source terrain/wall winding conventions. Facade windows, masonry and construction fabric are physically authored source-informed approximate patterns, not surveyed or verified exact count. Sparse misregistered photographic fragments are suppressed for coherent candidate. Existing street/people/trees unchanged.",
+  "views": [
+    {
+      "id": "source65-life",
+      "seconds": 74.08338904380798
+    },
+    {
+      "id": "upper-eye-245",
+      "seconds": 70.16671395301819
+    }
+  ]
+}
