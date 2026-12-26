@@ -1,0 +1,192 @@
+{
+  "primaryBranchLayout": "stratified 3D vertical distribution, eight varied primary branches",
+  "rows": [
+    {
+      "style": "sparse",
+      "variant": 0,
+      "file": "sparse-0.npz",
+      "leafCount": 24,
+      "triangles": 560,
+      "vertexCount": 584,
+      "leafSurfaceAreaM2": 0.07046143710613251,
+      "referenceDiscMedianCoverage": 0.18038876266724369,
+      "referenceDiscMinCoverage": 0.1349129070648058,
+      "referenceDiscMaxCoverage": 0.21327851707598544,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.28678423166275024
+    },
+    {
+      "style": "sparse",
+      "variant": 1,
+      "file": "sparse-1.npz",
+      "leafCount": 24,
+      "triangles": 560,
+      "vertexCount": 584,
+      "leafSurfaceAreaM2": 0.07932021468877792,
+      "referenceDiscMedianCoverage": 0.20799523964080927,
+      "referenceDiscMinCoverage": 0.1574885498936132,
+      "referenceDiscMaxCoverage": 0.2223664755310325,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.2611071467399597
+    },
+    {
+      "style": "sparse",
+      "variant": 2,
+      "file": "sparse-2.npz",
+      "leafCount": 24,
+      "triangles": 560,
+      "vertexCount": 584,
+      "leafSurfaceAreaM2": 0.0678972452878952,
+      "referenceDiscMedianCoverage": 0.16681091997547692,
+      "referenceDiscMinCoverage": 0.13051318114609253,
+      "referenceDiscMaxCoverage": 0.19943019943019943,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.2828066349029541
+    },
+    {
+      "style": "sparse",
+      "variant": 3,
+      "file": "sparse-3.npz",
+      "leafCount": 24,
+      "triangles": 560,
+      "vertexCount": 584,
+      "leafSurfaceAreaM2": 0.0852792039513588,
+      "referenceDiscMedianCoverage": 0.20575931335425007,
+      "referenceDiscMinCoverage": 0.1665043816942551,
+      "referenceDiscMaxCoverage": 0.2376573262649212,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.3100000023841858
+    },
+    {
+      "style": "medium",
+      "variant": 0,
+      "file": "medium-0.npz",
+      "leafCount": 96,
+      "triangles": 2000,
+      "vertexCount": 2096,
+      "leafSurfaceAreaM2": 0.29486554861068726,
+      "referenceDiscMedianCoverage": 0.4222835298784666,
+      "referenceDiscMinCoverage": 0.3883299073172491,
+      "referenceDiscMaxCoverage": 0.44812290381910636,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.262938529253006
+    },
+    {
+      "style": "medium",
+      "variant": 1,
+      "file": "medium-1.npz",
+      "leafCount": 96,
+      "triangles": 2000,
+      "vertexCount": 2096,
+      "leafSurfaceAreaM2": 0.3305230140686035,
+      "referenceDiscMedianCoverage": 0.4733492011973025,
+      "referenceDiscMinCoverage": 0.40246673158065566,
+      "referenceDiscMaxCoverage": 0.5130368927837282,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.2883244752883911
+    },
+    {
+      "style": "medium",
+      "variant": 2,
+      "file": "medium-2.npz",
+      "leafCount": 96,
+      "triangles": 2000,
+      "vertexCount": 2096,
+      "leafSurfaceAreaM2": 0.32126545906066895,
+      "referenceDiscMedianCoverage": 0.44489523603447656,
+      "referenceDiscMinCoverage": 0.39348696310721626,
+      "referenceDiscMaxCoverage": 0.4837895344224458,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.28148865699768066
+    },
+    {
+      "style": "medium",
+      "variant": 3,
+      "file": "medium-3.npz",
+      "leafCount": 96,
+      "triangles": 2000,
+      "vertexCount": 2096,
+      "leafSurfaceAreaM2": 0.29728174209594727,
+      "referenceDiscMedianCoverage": 0.4461574524865664,
+      "referenceDiscMinCoverage": 0.4162429225720365,
+      "referenceDiscMaxCoverage": 0.4781997187060478,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.27844658493995667
+    },
+    {
+      "style": "dense",
+      "variant": 0,
+      "file": "dense-0.npz",
+      "leafCount": 192,
+      "triangles": 3920,
+      "vertexCount": 4112,
+      "leafSurfaceAreaM2": 0.6291381120681763,
+      "referenceDiscMedianCoverage": 0.584929135562047,
+      "referenceDiscMinCoverage": 0.5273179703559451,
+      "referenceDiscMaxCoverage": 0.6450647336723286,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.30535465478897095
+    },
+    {
+      "style": "dense",
+      "variant": 1,
+      "file": "dense-1.npz",
+      "leafCount": 192,
+      "triangles": 3920,
+      "vertexCount": 4112,
+      "leafSurfaceAreaM2": 0.6066014766693115,
+      "referenceDiscMedianCoverage": 0.544592304085975,
+      "referenceDiscMinCoverage": 0.5199249882794187,
+      "referenceDiscMaxCoverage": 0.5823506076670634,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.2737582325935364
+    },
+    {
+      "style": "dense",
+      "variant": 2,
+      "file": "dense-2.npz",
+      "leafCount": 192,
+      "triangles": 3920,
+      "vertexCount": 4112,
+      "leafSurfaceAreaM2": 0.6133735179901123,
+      "referenceDiscMedianCoverage": 0.4986836885571063,
+      "referenceDiscMinCoverage": 0.4373399689855386,
+      "referenceDiscMaxCoverage": 0.5730823325760035,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.3100000023841858
+    },
+    {
+      "style": "dense",
+      "variant": 3,
+      "file": "dense-3.npz",
+      "leafCount": 192,
+      "triangles": 3920,
+      "vertexCount": 4112,
+      "leafSurfaceAreaM2": 0.6491377353668213,
+      "referenceDiscMedianCoverage": 0.6155649320206282,
+      "referenceDiscMinCoverage": 0.585127483861661,
+      "referenceDiscMaxCoverage": 0.6607883443326481,
+      "viewCount": 24,
+      "maxVertexRadiusM": 0.2995060086250305
+    }
+  ],
+  "styles": {
+    "sparse": {
+      "leafCount": 24,
+      "medianProjectedCoverage": 0.19307403801074688,
+      "medianLeafAreaM2": 0.07489082589745522
+    },
+    "medium": {
+      "leafCount": 96,
+      "medianProjectedCoverage": 0.4455263442605215,
+      "medianLeafAreaM2": 0.3092736005783081
+    },
+    "dense": {
+      "leafCount": 192,
+      "medianProjectedCoverage": 0.564760719824011,
+      "medianLeafAreaM2": 0.6212558150291443
+    }
+  },
+  "uniqueMeshTriangleCount": 25920,
+  "limits": "Synthetic reusable actual 3D branch-linked leaf triangle templates, projected from 24 headings per variation. Disc is approximate reference support, not actual photographed canopy or material appearance. Actual route geometry placement and render checks required."
+}

@@ -1,0 +1,41 @@
+{
+  "fixedMasks": [
+    {
+      "case": "canopy-reserve-0",
+      "foreground": 154581,
+      "brightBackdrop": 23348,
+      "vegetationEdge": 10177,
+      "allVegetation": 285498
+    },
+    {
+      "case": "canopy-reserve-1",
+      "foreground": 88540,
+      "brightBackdrop": 7970,
+      "vegetationEdge": 7289,
+      "allVegetation": 183286
+    },
+    {
+      "case": "canopy-reserve-2",
+      "foreground": 73508,
+      "brightBackdrop": 8657,
+      "vegetationEdge": 11379,
+      "allVegetation": 162792
+    },
+    {
+      "case": "canopy-reserve-3",
+      "foreground": 57258,
+      "brightBackdrop": 4717,
+      "vegetationEdge": 5620,
+      "allVegetation": 90571
+    },
+    {
+      "case": "canopy-reserve-4",
+      "foreground": 7719,
+      "brightBackdrop": 5038,
+      "vegetationEdge": 5416,
+      "allVegetation": 33957
+    }
+  ],
+  "rows": [],
+  "limits": "Fixed source-only whole-photo appearance evaluation, foreground dark/colored interior excludes obvious bright neutral backdrop; not exact leaf segmentation or true depth. All vegetation and sky metrics still required. Actual render pairs only, no fitting to reserve."
+}
