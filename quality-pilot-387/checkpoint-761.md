@@ -1,0 +1,2 @@
+# Checkpoint 761
+Actual physical daytime Ferry11 candidate rendered from passenger upper perimeter at mapped motion time 148s /543.9m and 217s /813.7m, both at normal eye height on the moving deck. The ship and river share physical scene; shore textures still distorted and broad anonymous buildings, water noisy, crowd absent. The service path is an approximate mapped line, practical real docking and exact vessel assignment unverified; no night service claim. First East Greenway candidate render integration prepared and underway. No private images published.
