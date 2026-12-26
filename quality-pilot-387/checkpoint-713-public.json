@@ -1,0 +1,427 @@
+{
+  "checkpoint": 713,
+  "actualSwatchCalibration": {
+    "qualifiedIndependentColoredSwatches": true,
+    "reserveMeanRGBError": 0.0010130718350410406,
+    "reserveMaxRGBError": 0.003921568393707275,
+    "candidateColors": {
+      "light": {
+        "sourceMedianSRGB": [
+          0.4627451002597809,
+          0.4490196108818054,
+          0.44117647409439087
+        ],
+        "candidateLinearAlbedo": [
+          0.1379999931603692,
+          0.1244999982900923,
+          0.11624999999999999
+        ],
+        "predictedSRGB": [
+          0.4627451002597809,
+          0.4490196108818054,
+          0.44117647409439087
+        ]
+      },
+      "dark": {
+        "sourceMedianSRGB": [
+          0.3294117748737335,
+          0.3294117748737335,
+          0.32156863808631897
+        ],
+        "candidateLinearAlbedo": [
+          0.05692307692307692,
+          0.055,
+          0.04833333333333333
+        ],
+        "predictedSRGB": [
+          0.3294117748737335,
+          0.3294117748737335,
+          0.32156863808631897
+        ]
+      }
+    },
+    "fitChannelSamples": [
+      10,
+      10,
+      10
+    ],
+    "rows": [
+      {
+        "index": 0,
+        "linearBaseColor": [
+          0.035,
+          0.035,
+          0.035
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          80,
+          60
+        ],
+        "renderedSRGB": [
+          0.2823529541492462,
+          0.2862745225429535,
+          0.29019609093666077
+        ]
+      },
+      {
+        "index": 1,
+        "linearBaseColor": [
+          0.055,
+          0.055,
+          0.055
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          240,
+          60
+        ],
+        "renderedSRGB": [
+          0.32549020648002625,
+          0.3294117748737335,
+          0.33725491166114807
+        ]
+      },
+      {
+        "index": 2,
+        "linearBaseColor": [
+          0.08,
+          0.08,
+          0.08
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          400,
+          60
+        ],
+        "renderedSRGB": [
+          0.3764705955982208,
+          0.3803921639919281,
+          0.3843137323856354
+        ]
+      },
+      {
+        "index": 3,
+        "linearBaseColor": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          560,
+          60
+        ],
+        "renderedSRGB": [
+          0.43921568989753723,
+          0.4431372582912445,
+          0.4470588266849518
+        ]
+      },
+      {
+        "index": 4,
+        "linearBaseColor": [
+          0.18,
+          0.18,
+          0.18
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          720,
+          60
+        ],
+        "renderedSRGB": [
+          0.5176470875740051,
+          0.5215686559677124,
+          0.5254902243614197
+        ]
+      },
+      {
+        "index": 5,
+        "linearBaseColor": [
+          0.24,
+          0.24,
+          0.24
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          80,
+          220
+        ],
+        "renderedSRGB": [
+          0.5803921818733215,
+          0.5843137502670288,
+          0.5921568870544434
+        ]
+      },
+      {
+        "index": 6,
+        "linearBaseColor": [
+          0.32,
+          0.32,
+          0.32
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          240,
+          220
+        ],
+        "renderedSRGB": [
+          0.6549019813537598,
+          0.658823549747467,
+          0.6666666865348816
+        ]
+      },
+      {
+        "index": 7,
+        "linearBaseColor": [
+          0.42,
+          0.42,
+          0.42
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          400,
+          220
+        ],
+        "renderedSRGB": [
+          0.7372549176216125,
+          0.7411764860153198,
+          0.7490196228027344
+        ]
+      },
+      {
+        "index": 8,
+        "linearBaseColor": [
+          0.56,
+          0.56,
+          0.56
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          560,
+          220
+        ],
+        "renderedSRGB": [
+          0.8313725590705872,
+          0.8352941274642944,
+          0.8470588326454163
+        ]
+      },
+      {
+        "index": 9,
+        "linearBaseColor": [
+          0.7,
+          0.7,
+          0.7
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          720,
+          220
+        ],
+        "renderedSRGB": [
+          0.9137254953384399,
+          0.9215686321258545,
+          0.929411768913269
+        ]
+      },
+      {
+        "index": 10,
+        "linearBaseColor": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          80,
+          380
+        ],
+        "renderedSRGB": [
+          0.9960784316062927,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "index": 11,
+        "linearBaseColor": [
+          0.98,
+          0.98,
+          0.98
+        ],
+        "role": "fit",
+        "pixelCenterXY": [
+          240,
+          380
+        ],
+        "renderedSRGB": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "index": 12,
+        "linearBaseColor": [
+          0.12,
+          0.18,
+          0.24
+        ],
+        "role": "reserve",
+        "pixelCenterXY": [
+          400,
+          380
+        ],
+        "renderedSRGB": [
+          0.4431372582912445,
+          0.5215686559677124,
+          0.5921568870544434
+        ]
+      },
+      {
+        "index": 13,
+        "linearBaseColor": [
+          0.24,
+          0.18,
+          0.12
+        ],
+        "role": "reserve",
+        "pixelCenterXY": [
+          560,
+          380
+        ],
+        "renderedSRGB": [
+          0.5803921818733215,
+          0.5215686559677124,
+          0.45098039507865906
+        ]
+      },
+      {
+        "index": 14,
+        "linearBaseColor": [
+          0.18,
+          0.12,
+          0.24
+        ],
+        "role": "reserve",
+        "pixelCenterXY": [
+          720,
+          380
+        ],
+        "renderedSRGB": [
+          0.5176470875740051,
+          0.4431372582912445,
+          0.5921568870544434
+        ]
+      },
+      {
+        "index": 15,
+        "linearBaseColor": [
+          0.16,
+          0.21,
+          0.17
+        ],
+        "role": "reserve",
+        "pixelCenterXY": [
+          80,
+          540
+        ],
+        "renderedSRGB": [
+          0.4941176474094391,
+          0.5529412031173706,
+          0.5137255191802979
+        ]
+      },
+      {
+        "index": 16,
+        "linearBaseColor": [
+          0.28,
+          0.24,
+          0.21
+        ],
+        "role": "reserve",
+        "pixelCenterXY": [
+          240,
+          540
+        ],
+        "renderedSRGB": [
+          0.6196078658103943,
+          0.5843137502670288,
+          0.5607843399047852
+        ]
+      },
+      {
+        "index": 17,
+        "linearBaseColor": [
+          0.08,
+          0.11,
+          0.09
+        ],
+        "role": "reserve",
+        "pixelCenterXY": [
+          400,
+          540
+        ],
+        "renderedSRGB": [
+          0.3764705955982208,
+          0.4274509847164154,
+          0.4000000059604645
+        ]
+      },
+      {
+        "index": 18,
+        "linearBaseColor": [
+          0.35,
+          0.32,
+          0.28
+        ],
+        "role": "reserve",
+        "pixelCenterXY": [
+          560,
+          540
+        ],
+        "renderedSRGB": [
+          0.6823529601097107,
+          0.658823549747467,
+          0.6313725709915161
+        ]
+      },
+      {
+        "index": 19,
+        "linearBaseColor": [
+          0.1,
+          0.1,
+          0.15
+        ],
+        "role": "reserve",
+        "pixelCenterXY": [
+          720,
+          540
+        ],
+        "renderedSRGB": [
+          0.4117647111415863,
+          0.4117647111415863,
+          0.48627451062202454
+        ]
+      }
+    ],
+    "limits": "Actual isolated world+sun PBR render, source training native stone median radiance. Local occlusion and indirect light excluded; no holdout color used. Candidate albedo only, actual independent route appearance comparisons required."
+  },
+  "actualUncalibratedWalkingPairs": [
+    {
+      "case": "walk-north",
+      "actual": true,
+      "walkingEye": true,
+      "meanAbsChange": 0.0017016804777085781
+    },
+    {
+      "case": "walk-side",
+      "actual": true,
+      "walkingEye": true,
+      "meanAbsChange": 0.011554267257452011
+    }
+  ],
+  "limits": "Isolated actual physical swatch response; actual scene calibrated appearance tests running. No material selection yet."
+}

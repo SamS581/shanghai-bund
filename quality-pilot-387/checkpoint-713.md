@@ -1,0 +1,5 @@
+# Checkpoint 713: physical color calibration succeeds
+
+Corrected isolated actual Cycles DAY stone swatches render completed at 80 samples with no built-in denoiser. Twelve neutral physical PBR samples calibrate display response; eight independently rendered off-neutral swatches validate it with mean RGB prediction error 0.001013 and maximum 0.003922. Inverting the actual source-training native granite medians gives linear light albedo [0.1380, 0.1245, 0.11625] and dark [0.05692, 0.0550, 0.04833]. This is calibrated physical response under the isolated actual configured world and sun, not measured absolute material reflectance in the route's local geometry. The actual four calibrated route frames are rendering against the previously verified ten-frame baseline/uncalibrated test.
+
+All ten uncalibrated local material renders finished denoising: six actual fixed native source crop comparisons and two translated walking pairs. As reported at checkpoint 711, sharper coherent joints improve high-frequency detail but the old palette is too pale. The uncalibrated candidate is not selected. Full route physical grid/relative detail and canopy tests remain queued.
