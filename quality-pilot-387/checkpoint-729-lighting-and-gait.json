@@ -1,0 +1,191 @@
+{
+  "actualLighting1465": {
+    "rows": [
+      {
+        "case": "reserve-00",
+        "actual": true,
+        "walkingEye": false,
+        "meanAbsChange": 0.011636557057499886,
+        "fixedWholeGround": {
+          "pixels": 96187,
+          "priorMAE": 0.06986448913812637,
+          "candidateMAE": 0.07051942497491837,
+          "relativeRGBReductionPct": -0.9374373803795244
+        },
+        "materialSeparatedLighting": {
+          "light": {
+            "pixels": 50963,
+            "priorMedianCenteredLogLumaError": 0.23944410058847554,
+            "candidateMedianCenteredLogLumaError": 0.24820113909268793,
+            "relativeReductionPct": -3.657237109910172
+          },
+          "dark": {
+            "pixels": 14684,
+            "priorMedianCenteredLogLumaError": 0.30516966532871814,
+            "candidateMedianCenteredLogLumaError": 0.29253076909755593,
+            "relativeReductionPct": 4.1415965173170255
+          }
+        }
+      },
+      {
+        "case": "reserve-02",
+        "actual": true,
+        "walkingEye": false,
+        "meanAbsChange": 0.013081060722470284,
+        "fixedWholeGround": {
+          "pixels": 153898,
+          "priorMAE": 0.06839951872825623,
+          "candidateMAE": 0.07019397616386414,
+          "relativeRGBReductionPct": -2.623494242316382
+        },
+        "materialSeparatedLighting": {
+          "light": {
+            "pixels": 108395,
+            "priorMedianCenteredLogLumaError": 0.14352455259321362,
+            "candidateMedianCenteredLogLumaError": 0.14408841875315304,
+            "relativeReductionPct": -0.39287087104711294
+          },
+          "dark": {
+            "pixels": 14932,
+            "priorMedianCenteredLogLumaError": 0.1764330562886932,
+            "candidateMedianCenteredLogLumaError": 0.18311718953649758,
+            "relativeReductionPct": -3.7884812451852934
+          }
+        }
+      },
+      {
+        "case": "reserve-04",
+        "actual": true,
+        "walkingEye": false,
+        "meanAbsChange": 0.013688473030924797,
+        "fixedWholeGround": {
+          "pixels": 104861,
+          "priorMAE": 0.06324999779462814,
+          "candidateMAE": 0.06085319072008133,
+          "relativeRGBReductionPct": 3.789418431806457
+        },
+        "materialSeparatedLighting": {
+          "light": {
+            "pixels": 94443,
+            "priorMedianCenteredLogLumaError": 0.16446525645841903,
+            "candidateMedianCenteredLogLumaError": 0.15423604068126728,
+            "relativeReductionPct": 6.219681893566342
+          }
+        }
+      },
+      {
+        "case": "reserve-06",
+        "actual": true,
+        "walkingEye": false,
+        "meanAbsChange": 0.016500424593687057,
+        "fixedWholeGround": {
+          "pixels": 159822,
+          "priorMAE": 0.05628059804439545,
+          "candidateMAE": 0.05894017964601517,
+          "relativeRGBReductionPct": -4.725574521297338
+        },
+        "materialSeparatedLighting": {
+          "light": {
+            "pixels": 99183,
+            "priorMedianCenteredLogLumaError": 0.09865075689084257,
+            "candidateMedianCenteredLogLumaError": 0.0911276777593375,
+            "relativeReductionPct": 7.62597203367571
+          },
+          "dark": {
+            "pixels": 14404,
+            "priorMedianCenteredLogLumaError": 0.29693803446557165,
+            "candidateMedianCenteredLogLumaError": 0.2621474435611135,
+            "relativeReductionPct": 11.716448169758431
+          }
+        }
+      },
+      {
+        "case": "walk-central-dusk",
+        "actual": true,
+        "walkingEye": true,
+        "meanAbsChange": 0.010921663604676723
+      }
+    ],
+    "limits": "Actual physical source reserve renders and translated walking eye. Fixed material-separated mask allows relative spatial irradiance evaluation; source lighting and occlusions remain approximate. No whole-photo reserve used for fit.",
+    "qualifiedSelection": false,
+    "weightedFixedGroundRGBReductionPct": -1.560165224800536,
+    "weightedMaterialCenteredLogLumaReductionPct": 2.779187888689183,
+    "decision": "Retain previously selected dusk palette; normalized stronger source-calibrated lamps visually improve some localized pools and reduce spatial lighting error but regress weighted RGB and three of four whole-photo ground comparisons. Store as experiment only."
+  },
+  "inferredGaitCandidates": [
+    {
+      "poseId": "HSR0112-Body-062",
+      "inferredStrideM": 0.44,
+      "cycleSeconds": 1.2,
+      "inferredRootVelocityMPerS": 0.6010928961748634,
+      "stanceFraction": 0.61,
+      "sourceLOD1Vertices": 49970,
+      "phaseCount": 13,
+      "loopClosureRMSErrorM": 0.0,
+      "maxComputedWorldStanceFootDriftM": 0.018233205586493773,
+      "qualifiedPrimitiveGaitGeometry": false,
+      "limits": "Inferred IK promenade gait on licensed static scan geometry, no actual captured person motion, real walking speed or animation quality claim. Contact and edge checks are numerical only; actual physical renders and gait visual quality required. If failed, reject before integration.",
+      "candidate": 1475,
+      "worstP01Stretch": 0.6447201550006867,
+      "worstP99Stretch": 1.7979935467243229,
+      "maxEdgeFractionStretchOver1p4": 0.02955881764729411,
+      "minVertexZ": -0.027443518862128258
+    },
+    {
+      "poseId": "HSR0112-Body-062",
+      "inferredStrideM": 0.24,
+      "cycleSeconds": 1.2,
+      "inferredRootVelocityMPerS": 0.32786885245901637,
+      "stanceFraction": 0.61,
+      "sourceLOD1Vertices": 49970,
+      "phaseCount": 13,
+      "loopClosureRMSErrorM": 0.0,
+      "maxComputedWorldStanceFootDriftM": 0.010614815415327938,
+      "qualifiedPrimitiveGaitGeometry": false,
+      "limits": "Inferred IK promenade gait on licensed static scan geometry, no actual captured person motion, real walking speed or animation quality claim. Contact and edge checks are numerical only; actual physical renders and gait visual quality required. If failed, reject before integration.",
+      "candidate": 1476,
+      "worstP01Stretch": 0.6914998561143875,
+      "worstP99Stretch": 1.5503600776195574,
+      "maxEdgeFractionStretchOver1p4": 0.01779928802847886,
+      "minVertexZ": -0.012023665010929108
+    },
+    {
+      "poseId": "HSR0112-Body-062",
+      "inferredStrideM": 0.24,
+      "cycleSeconds": 1.2,
+      "inferredRootVelocityMPerS": 0.32786885245901637,
+      "stanceFraction": 0.61,
+      "sourceLOD1Vertices": 49970,
+      "phaseCount": 13,
+      "loopClosureRMSErrorM": 0.0,
+      "maxComputedWorldStanceFootDriftM": 0.012688198811130452,
+      "qualifiedPrimitiveGaitGeometry": false,
+      "limits": "Inferred IK promenade gait on licensed static scan geometry, no actual captured person motion, real walking speed or animation quality claim. Contact and edge checks are numerical only; actual physical renders and gait visual quality required. If failed, reject before integration.",
+      "candidate": 1477,
+      "worstP01Stretch": 0.7480439662933349,
+      "worstP99Stretch": 1.4347235798835791,
+      "maxEdgeFractionStretchOver1p4": 0.011819527218911243,
+      "minVertexZ": -0.013506470248103142
+    },
+    {
+      "poseId": "HSR0112-Body-062",
+      "inferredStrideM": 0.24,
+      "cycleSeconds": 1.2,
+      "inferredRootVelocityMPerS": 0.32786885245901637,
+      "stanceFraction": 0.61,
+      "highDetailAdjacencySkinSmoothingIterations": 24,
+      "sourceLOD1Vertices": 49970,
+      "phaseCount": 13,
+      "loopClosureRMSErrorM": 0.0,
+      "maxComputedWorldStanceFootDriftM": 0.01258363977117219,
+      "qualifiedPrimitiveGaitGeometry": true,
+      "limits": "Inferred IK promenade gait on licensed static scan geometry, no actual captured person motion, real walking speed or animation quality claim. Contact and edge checks are numerical only; actual physical renders and gait visual quality required. If failed, reject before integration.",
+      "candidate": 1478,
+      "worstP01Stretch": 0.77424176633358,
+      "worstP99Stretch": 1.3440260350704212,
+      "maxEdgeFractionStretchOver1p4": 0.0072663760116262015,
+      "minVertexZ": -0.014367775991559029
+    }
+  ],
+  "decision": "1478 qualifies only numerical contact/stretch gate; actual texture-preserving studio views queued. No natural gait or integrated walking realism claim."
+}
