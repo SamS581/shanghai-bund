@@ -1,0 +1,1453 @@
+{
+  "limits": "Collection world bounds, not anatomical foot positions; only deck intersects will be eligible correction. Surfaces are generated models, not survey.",
+  "surfaces": [
+    "1650 measured upper stair nosings",
+    "1650 four seating groups",
+    "1651 source-constrained stair guard",
+    "1703 source-bounded stair and connected landing",
+    "1732 OPTIONAL inferred small ground patch under main stem",
+    "1742 source-constrained long recessed stair and guard",
+    "1743 C grounded pier",
+    "1743 C grounded pole-shade",
+    "1743 D grounded pier",
+    "1743 D grounded pole-shade",
+    "1792 connected graded photographic-pattern stone deck"
+  ],
+  "rows": [
+    {
+      "name": "1664 anonymous seated visitor 000",
+      "asset": "771 seated Male_Adult_04 relaxed_01",
+      "rootXYZ": [
+        186.91476440429688,
+        -6.336396217346191,
+        540.5010375976562
+      ],
+      "lowestWorldY": -6.336396217346191,
+      "height": 1.3430747985839844,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [
+        [
+          "1650 four seating groups",
+          -5.927975654602051
+        ]
+      ],
+      "standing": false
+    },
+    {
+      "name": "1664 anonymous seated visitor 001",
+      "asset": "771 seated Male_Adult_04 neutral_01",
+      "rootXYZ": [
+        185.6063995361328,
+        -6.337698936462402,
+        541.26025390625
+      ],
+      "lowestWorldY": -6.337698936462402,
+      "height": 1.3083996772766113,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [
+        [
+          "1650 four seating groups",
+          -5.927976608276367
+        ]
+      ],
+      "standing": false
+    },
+    {
+      "name": "1664 anonymous seated visitor 002",
+      "asset": "771 seated Female_Adult_04 neutral_01",
+      "rootXYZ": [
+        183.79010009765625,
+        -6.323154449462891,
+        535.5923461914062
+      ],
+      "lowestWorldY": -6.323154449462891,
+      "height": 1.6666107177734375,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [
+        [
+          "1650 four seating groups",
+          -5.741039276123047
+        ]
+      ],
+      "standing": false
+    },
+    {
+      "name": "1664 anonymous seated visitor 003",
+      "asset": "771 seated Female_Adult_04 neutral_01",
+      "rootXYZ": [
+        182.35696411132812,
+        -6.324437141418457,
+        536.364501953125
+      ],
+      "lowestWorldY": -6.324437141418457,
+      "height": 1.6704440116882324,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [
+        [
+          "1650 four seating groups",
+          -5.741040229797363
+        ]
+      ],
+      "standing": false
+    },
+    {
+      "name": "1664 anonymous seated visitor 004",
+      "asset": "771 seated Male_Adult_07 neutral_01",
+      "rootXYZ": [
+        180.6542205810547,
+        -6.31021785736084,
+        530.7666015625
+      ],
+      "lowestWorldY": -6.31021785736084,
+      "height": 1.6241073608398438,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [
+        [
+          "1650 four seating groups",
+          -5.775453567504883
+        ]
+      ],
+      "standing": false
+    },
+    {
+      "name": "1664 anonymous seated visitor 005",
+      "asset": "771 seated Female_Adult_04 relaxed_01",
+      "rootXYZ": [
+        179.3775177001953,
+        -6.312029838562012,
+        531.7300415039062
+      ],
+      "lowestWorldY": -6.312029838562012,
+      "height": 1.5493512153625488,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [
+        [
+          "1650 four seating groups",
+          -5.775453567504883
+        ]
+      ],
+      "standing": false
+    },
+    {
+      "name": "1664 anonymous standing visitor 006",
+      "asset": "HSRD LOD1 visitor HSR0015-Body-015",
+      "rootXYZ": [
+        175.69845581054688,
+        -6.430000305175781,
+        536.1643676757812
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.6125593185424805,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 007",
+      "asset": "HSRD scanned visitor HSR0040-Body-012",
+      "rootXYZ": [
+        180.91140747070312,
+        -6.430000305175781,
+        541.4576416015625
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.881941318511963,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 008",
+      "asset": "HSRD scanned visitor HSR0040-Body-012",
+      "rootXYZ": [
+        177.7451171875,
+        -6.429999351501465,
+        531.8597412109375
+      ],
+      "lowestWorldY": -6.429999351501465,
+      "height": 1.8028430938720703,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 009",
+      "asset": "HSRD scanned visitor HSR0042-Body-018",
+      "rootXYZ": [
+        184.29698181152344,
+        -6.430000305175781,
+        549.52197265625
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.7546167373657227,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 010",
+      "asset": "HSRD scanned visitor HSR0102-Body-019",
+      "rootXYZ": [
+        176.413330078125,
+        -6.430000305175781,
+        536.8430786132812
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.6805567741394043,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 011",
+      "asset": "776 HSRD visitor HSR0040-Body-023",
+      "rootXYZ": [
+        182.20388793945312,
+        -6.430000305175781,
+        546.1832885742188
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.9235963821411133,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 012",
+      "asset": "HSRD scanned visitor HSR0102-Body-019",
+      "rootXYZ": [
+        175.40328979492188,
+        -6.429999351501465,
+        532.2975463867188
+      ],
+      "lowestWorldY": -6.429999351501465,
+      "height": 1.7656440734863281,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 013",
+      "asset": "HSRD scanned visitor HSR0042-Body-018",
+      "rootXYZ": [
+        183.1913299560547,
+        -6.429999351501465,
+        540.0215454101562
+      ],
+      "lowestWorldY": -6.429999351501465,
+      "height": 1.9184370040893555,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 014",
+      "asset": "HSRD LOD1 visitor HSR0161-Body-006",
+      "rootXYZ": [
+        178.17930603027344,
+        -6.430001258850098,
+        543.4579467773438
+      ],
+      "lowestWorldY": -6.430001258850098,
+      "height": 1.7998552322387695,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 015",
+      "asset": "HSRD LOD1 visitor HSR0081-Body-004",
+      "rootXYZ": [
+        187.62564086914062,
+        -6.430000305175781,
+        549.3983154296875
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.7991504669189453,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 016",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        194.0339813232422,
+        -6.32205867767334,
+        548.832275390625
+      ],
+      "lowestWorldY": -6.32205867767334,
+      "height": 1.673194408416748,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 017",
+      "asset": "776 HSRD visitor HSR0040-Body-023",
+      "rootXYZ": [
+        191.02392578125,
+        -6.429999351501465,
+        550.93408203125
+      ],
+      "lowestWorldY": -6.429999351501465,
+      "height": 1.8982982635498047,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 018",
+      "asset": "HSRD LOD1 visitor HSR0112-Body-044",
+      "rootXYZ": [
+        178.35653686523438,
+        -6.430000305175781,
+        537.9231567382812
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.7124290466308594,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 019",
+      "asset": "HSRD scanned visitor HSR0028-Body-052",
+      "rootXYZ": [
+        189.59759521484375,
+        -6.430001258850098,
+        552.65673828125
+      ],
+      "lowestWorldY": -6.430001258850098,
+      "height": 1.6648101806640625,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 020",
+      "asset": "HSRD LOD1 visitor HSR0161-Body-006",
+      "rootXYZ": [
+        171.58482360839844,
+        -6.430000305175781,
+        534.5582275390625
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.7295465469360352,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 021",
+      "asset": "776 HSRD visitor HSR0042-Body-007",
+      "rootXYZ": [
+        188.83079528808594,
+        -6.304737091064453,
+        541.8116455078125
+      ],
+      "lowestWorldY": -6.304737091064453,
+      "height": 1.8347735404968262,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 022",
+      "asset": "776 HSRD visitor HSR0161-Body-012",
+      "rootXYZ": [
+        170.17233276367188,
+        -6.430000305175781,
+        533.8953247070312
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.7998485565185547,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 023",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        172.84559631347656,
+        -6.429999351501465,
+        532.17333984375
+      ],
+      "lowestWorldY": -6.429999351501465,
+      "height": 1.5887761116027832,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 024",
+      "asset": "HSRD scanned visitor HSR0027-Body-006",
+      "rootXYZ": [
+        179.0883026123047,
+        -6.430000305175781,
+        542.6799926757812
+      ],
+      "lowestWorldY": -6.430000305175781,
+      "height": 1.6125292778015137,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 025",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        206.2989959716797,
+        -2.962329864501953,
+        520.7207641601562
+      ],
+      "lowestWorldY": -2.962329864501953,
+      "height": 1.5890977382659912,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 026",
+      "asset": "HSRD LOD1 visitor HSR0161-Body-006",
+      "rootXYZ": [
+        208.7659149169922,
+        -2.800957202911377,
+        540.0888061523438
+      ],
+      "lowestWorldY": -2.800957202911377,
+      "height": 1.82696533203125,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 027",
+      "asset": "HSRD LOD1 visitor HSR0015-Body-015",
+      "rootXYZ": [
+        196.15457153320312,
+        -2.9158129692077637,
+        511.4886474609375
+      ],
+      "lowestWorldY": -2.9158129692077637,
+      "height": 1.7619448900222778,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 028",
+      "asset": "HSRD scanned visitor HSR0040-Body-012",
+      "rootXYZ": [
+        208.88990783691406,
+        -2.972019672393799,
+        522.5498046875
+      ],
+      "lowestWorldY": -2.972019672393799,
+      "height": 1.887054443359375,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 029",
+      "asset": "HSRD scanned visitor HSR0023-Body-054",
+      "rootXYZ": [
+        197.3529510498047,
+        -2.9233450889587402,
+        514.0382690429688
+      ],
+      "lowestWorldY": -2.9233450889587402,
+      "height": 1.7268147468566895,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 030",
+      "asset": "HSRD scanned visitor HSR0040-Body-012",
+      "rootXYZ": [
+        192.35328674316406,
+        -2.8808884620666504,
+        505.3853454589844
+      ],
+      "lowestWorldY": -2.8808884620666504,
+      "height": 1.7766379117965698,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 031",
+      "asset": "HSRD LOD1 visitor HSR0015-Body-015",
+      "rootXYZ": [
+        173.79969787597656,
+        -2.688509941101074,
+        467.8319091796875
+      ],
+      "lowestWorldY": -2.688509941101074,
+      "height": 1.6680150032043457,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 032",
+      "asset": "776 HSRD visitor HSR0112-Body-007",
+      "rootXYZ": [
+        206.45806884765625,
+        -2.9399189949035645,
+        535.4706420898438
+      ],
+      "lowestWorldY": -2.9399189949035645,
+      "height": 1.5727455615997314,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 033",
+      "asset": "HSRD LOD1 visitor HSR0015-Body-015",
+      "rootXYZ": [
+        223.5680694580078,
+        -1.7754111289978027,
+        561.9925537109375
+      ],
+      "lowestWorldY": -1.7754111289978027,
+      "height": 1.6947365999221802,
+      "deckY": -1.7292041778564453,
+      "deckFootGapM": -0.04620695114135742,
+      "supportHits": [
+        [
+          "1792 connected graded photographic-pattern stone deck",
+          -1.7292041778564453
+        ]
+      ],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 034",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        205.23846435546875,
+        -2.9440174102783203,
+        516.4362182617188
+      ],
+      "lowestWorldY": -2.9440174102783203,
+      "height": 1.7087129354476929,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 035",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        194.5388641357422,
+        -2.8686203956604004,
+        501.5532531738281
+      ],
+      "lowestWorldY": -2.8686203956604004,
+      "height": 1.6259205341339111,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 036",
+      "asset": "776 HSRD visitor HSR0015-Body-009",
+      "rootXYZ": [
+        203.0896759033203,
+        -2.9967756271362305,
+        527.8942260742188
+      ],
+      "lowestWorldY": -2.9967756271362305,
+      "height": 1.7598040103912354,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 037",
+      "asset": "776 HSRD visitor HSR0040-Body-023",
+      "rootXYZ": [
+        200.2664031982422,
+        -2.9083633422851562,
+        506.47003173828125
+      ],
+      "lowestWorldY": -2.9083633422851562,
+      "height": 1.8254616260528564,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 038",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        195.13658142089844,
+        -2.9098334312438965,
+        509.6310729980469
+      ],
+      "lowestWorldY": -2.9098334312438965,
+      "height": 1.6051262617111206,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 040",
+      "asset": "776 HSRD visitor HSR0040-Body-023",
+      "rootXYZ": [
+        198.6894989013672,
+        -2.9102940559387207,
+        508.0480041503906
+      ],
+      "lowestWorldY": -2.9102940559387207,
+      "height": 1.868165373802185,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 041",
+      "asset": "776 HSRD visitor HSR0112-Body-007",
+      "rootXYZ": [
+        227.72964477539062,
+        -1.7700796127319336,
+        556.8139038085938
+      ],
+      "lowestWorldY": -1.7700796127319336,
+      "height": 1.7519166469573975,
+      "deckY": -1.7571344375610352,
+      "deckFootGapM": -0.012945175170898438,
+      "supportHits": [
+        [
+          "1792 connected graded photographic-pattern stone deck",
+          -1.7571344375610352
+        ]
+      ],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 042",
+      "asset": "HSRD scanned visitor HSR0027-Body-006",
+      "rootXYZ": [
+        200.89105224609375,
+        -2.9247069358825684,
+        511.97314453125
+      ],
+      "lowestWorldY": -2.9247069358825684,
+      "height": 1.7392430305480957,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 043",
+      "asset": "HSRD LOD1 visitor HSR0161-Body-006",
+      "rootXYZ": [
+        186.7639923095703,
+        -2.8172473907470703,
+        497.3736267089844
+      ],
+      "lowestWorldY": -2.8172473907470703,
+      "height": 1.6841310262680054,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 044",
+      "asset": "HSRD scanned visitor HSR0027-Body-006",
+      "rootXYZ": [
+        188.3008270263672,
+        -2.8342432975769043,
+        499.3619384765625
+      ],
+      "lowestWorldY": -2.8342432975769043,
+      "height": 1.6917083263397217,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 045",
+      "asset": "HSRD scanned visitor HSR0042-Body-018",
+      "rootXYZ": [
+        190.51675415039062,
+        -2.795012950897217,
+        491.4935607910156
+      ],
+      "lowestWorldY": -2.795012950897217,
+      "height": 1.8510583639144897,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 046",
+      "asset": "HSRD LOD1 visitor HSR0112-Body-044",
+      "rootXYZ": [
+        204.84695434570312,
+        -2.9350781440734863,
+        512.8218994140625
+      ],
+      "lowestWorldY": -2.9350781440734863,
+      "height": 1.719382405281067,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 047",
+      "asset": "776 HSRD visitor HSR0112-Body-007",
+      "rootXYZ": [
+        216.802734375,
+        -2.027663230895996,
+        550.5407104492188
+      ],
+      "lowestWorldY": -2.027663230895996,
+      "height": 1.7486255168914795,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 048",
+      "asset": "HSRD scanned visitor HSR0023-Body-054",
+      "rootXYZ": [
+        200.88758850097656,
+        -2.9370484352111816,
+        517.39306640625
+      ],
+      "lowestWorldY": -2.9370484352111816,
+      "height": 1.7319891452789307,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 049",
+      "asset": "HSRD LOD1 visitor HSR0161-Body-006",
+      "rootXYZ": [
+        191.7020263671875,
+        -2.8751511573791504,
+        504.7262268066406
+      ],
+      "lowestWorldY": -2.8751511573791504,
+      "height": 1.8477051258087158,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 050",
+      "asset": "HSRD scanned visitor HSR0042-Body-018",
+      "rootXYZ": [
+        190.5032501220703,
+        -2.860682964324951,
+        502.7808837890625
+      ],
+      "lowestWorldY": -2.860682964324951,
+      "height": 1.760972023010254,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 051",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        194.8490447998047,
+        -2.849850654602051,
+        498.0702209472656
+      ],
+      "lowestWorldY": -2.849850654602051,
+      "height": 1.7237507104873657,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 052",
+      "asset": "HSRD LOD1 visitor HSR0112-Body-044",
+      "rootXYZ": [
+        187.91004943847656,
+        -2.780834197998047,
+        490.7680969238281
+      ],
+      "lowestWorldY": -2.780834197998047,
+      "height": 1.616046667098999,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 053",
+      "asset": "776 HSRD visitor HSR0042-Body-007",
+      "rootXYZ": [
+        209.33839416503906,
+        -2.9931793212890625,
+        527.4768676757812
+      ],
+      "lowestWorldY": -2.9931793212890625,
+      "height": 1.8420085906982422,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 054",
+      "asset": "776 HSRD visitor HSR0112-Body-007",
+      "rootXYZ": [
+        221.3734588623047,
+        -1.8573088645935059,
+        552.7549438476562
+      ],
+      "lowestWorldY": -1.8573088645935059,
+      "height": 1.6593495607376099,
+      "deckY": -1.847752571105957,
+      "deckFootGapM": -0.009556293487548828,
+      "supportHits": [
+        [
+          "1792 connected graded photographic-pattern stone deck",
+          -1.847752571105957
+        ]
+      ],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 055",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        198.08880615234375,
+        -2.9259872436523438,
+        514.71484375
+      ],
+      "lowestWorldY": -2.9259872436523438,
+      "height": 1.6091232299804688,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 056",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        186.69752502441406,
+        -2.7632699012756348,
+        488.63720703125
+      ],
+      "lowestWorldY": -2.7632699012756348,
+      "height": 1.655733585357666,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 058",
+      "asset": "HSRD scanned visitor HSR0027-Body-006",
+      "rootXYZ": [
+        192.36618041992188,
+        -2.821868419647217,
+        494.6589050292969
+      ],
+      "lowestWorldY": -2.821868419647217,
+      "height": 1.5972342491149902,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 059",
+      "asset": "HSRD scanned visitor HSR0102-Body-019",
+      "rootXYZ": [
+        196.99302673339844,
+        -2.920888900756836,
+        513.168212890625
+      ],
+      "lowestWorldY": -2.920888900756836,
+      "height": 1.6202993392944336,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 060",
+      "asset": "HSRD LOD1 visitor HSR0081-Body-004",
+      "rootXYZ": [
+        237.41123962402344,
+        -2.1790976524353027,
+        579.1559448242188
+      ],
+      "lowestWorldY": -2.1790976524353027,
+      "height": 1.7698819637298584,
+      "deckY": -1.7805891036987305,
+      "deckFootGapM": -0.39850854873657227,
+      "supportHits": [
+        [
+          "1792 connected graded photographic-pattern stone deck",
+          -1.7805891036987305
+        ]
+      ],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 062",
+      "asset": "HSRD scanned visitor HSR0027-Body-006",
+      "rootXYZ": [
+        200.8934326171875,
+        -2.911168098449707,
+        507.2733154296875
+      ],
+      "lowestWorldY": -2.911168098449707,
+      "height": 1.6255834102630615,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 063",
+      "asset": "776 HSRD visitor HSR0040-Body-023",
+      "rootXYZ": [
+        208.62010192871094,
+        -2.429288864135742,
+        547.1729736328125
+      ],
+      "lowestWorldY": -2.429288864135742,
+      "height": 1.8981422185897827,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 064",
+      "asset": "HSRD LOD1 visitor HSR0161-Body-006",
+      "rootXYZ": [
+        220.3346710205078,
+        -1.810053825378418,
+        556.8729248046875
+      ],
+      "lowestWorldY": -1.810053825378418,
+      "height": 1.7786153554916382,
+      "deckY": -1.7998695373535156,
+      "deckFootGapM": -0.010184288024902344,
+      "supportHits": [
+        [
+          "1792 connected graded photographic-pattern stone deck",
+          -1.7998695373535156
+        ]
+      ],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 065",
+      "asset": "776 HSRD visitor HSR0161-Body-012",
+      "rootXYZ": [
+        202.77879333496094,
+        -2.9330716133117676,
+        513.8253784179688
+      ],
+      "lowestWorldY": -2.9330716133117676,
+      "height": 1.7989236116409302,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 066",
+      "asset": "776 HSRD visitor HSR0028-Body-010",
+      "rootXYZ": [
+        201.43841552734375,
+        -2.928025722503662,
+        512.8321533203125
+      ],
+      "lowestWorldY": -2.928025722503662,
+      "height": 1.7681448459625244,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 067",
+      "asset": "HSRD scanned visitor HSR0102-Body-019",
+      "rootXYZ": [
+        211.10472106933594,
+        -2.1972227096557617,
+        550.3351440429688
+      ],
+      "lowestWorldY": -2.1972227096557617,
+      "height": 1.6552484035491943,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1664 anonymous standing visitor 068",
+      "asset": "776 HSRD visitor HSR0112-Body-007",
+      "rootXYZ": [
+        202.7980194091797,
+        -2.9755916595458984,
+        524.016357421875
+      ],
+      "lowestWorldY": -2.9755916595458984,
+      "height": 1.6784214973449707,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 000",
+      "asset": "776 HSRD visitor HSR0042-Body-007",
+      "rootXYZ": [
+        184.0150604248047,
+        -2.7743730545043945,
+        491.897705078125
+      ],
+      "lowestWorldY": -2.7743730545043945,
+      "height": 1.8013184070587158,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 001",
+      "asset": "HSRD LOD1 visitor HSR0081-Body-004",
+      "rootXYZ": [
+        202.4962921142578,
+        -2.985386371612549,
+        525.90185546875
+      ],
+      "lowestWorldY": -2.985386371612549,
+      "height": 1.8226490020751953,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 002",
+      "asset": "HSRD scanned visitor HSR0028-Body-052",
+      "rootXYZ": [
+        201.8233184814453,
+        -2.9846115112304688,
+        529.8032836914062
+      ],
+      "lowestWorldY": -2.9846115112304688,
+      "height": 1.5786911249160767,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 003",
+      "asset": "HSRD scanned visitor HSR0102-Body-019",
+      "rootXYZ": [
+        195.8084716796875,
+        -2.8810768127441406,
+        502.8401184082031
+      ],
+      "lowestWorldY": -2.8810768127441406,
+      "height": 1.7272182703018188,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 004",
+      "asset": "HSRD LOD1 visitor HSR0081-Body-004",
+      "rootXYZ": [
+        183.09425354003906,
+        -2.7726879119873047,
+        492.1278076171875
+      ],
+      "lowestWorldY": -2.7726879119873047,
+      "height": 1.7939072847366333,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 005",
+      "asset": "HSRD LOD1 visitor HSR0112-Body-044",
+      "rootXYZ": [
+        201.22608947753906,
+        -2.9755120277404785,
+        524.188720703125
+      ],
+      "lowestWorldY": -2.9755120277404785,
+      "height": 1.5891085863113403,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 006",
+      "asset": "776 HSRD visitor HSR0015-Body-009",
+      "rootXYZ": [
+        202.48646545410156,
+        -2.958561658859253,
+        520.8217163085938
+      ],
+      "lowestWorldY": -2.958561658859253,
+      "height": 1.6966677904129028,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 007",
+      "asset": "HSRD scanned visitor HSR0040-Body-012",
+      "rootXYZ": [
+        202.18408203125,
+        -2.990030288696289,
+        526.69482421875
+      ],
+      "lowestWorldY": -2.990030288696289,
+      "height": 1.7768970727920532,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 008",
+      "asset": "HSRD LOD1 visitor HSR0015-Body-015",
+      "rootXYZ": [
+        188.46800231933594,
+        -2.7905783653259277,
+        491.9875793457031
+      ],
+      "lowestWorldY": -2.7905783653259277,
+      "height": 1.7682832479476929,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 009",
+      "asset": "776 HSRD visitor HSR0040-Body-023",
+      "rootXYZ": [
+        193.785400390625,
+        -2.86124324798584,
+        500.74029541015625
+      ],
+      "lowestWorldY": -2.86124324798584,
+      "height": 1.8734240531921387,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 010",
+      "asset": "776 HSRD visitor HSR0161-Body-012",
+      "rootXYZ": [
+        207.28302001953125,
+        -2.9885644912719727,
+        526.3507080078125
+      ],
+      "lowestWorldY": -2.9885644912719727,
+      "height": 1.7686407566070557,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 011",
+      "asset": "776 HSRD visitor HSR0042-Body-007",
+      "rootXYZ": [
+        192.03550720214844,
+        -2.833571434020996,
+        496.9016418457031
+      ],
+      "lowestWorldY": -2.833571434020996,
+      "height": 1.9104351997375488,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 012",
+      "asset": "776 HSRD visitor HSR0112-Body-007",
+      "rootXYZ": [
+        206.23956298828125,
+        -2.996603488922119,
+        528.8474731445312
+      ],
+      "lowestWorldY": -2.996603488922119,
+      "height": 1.6915613412857056,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 013",
+      "asset": "HSRD scanned visitor HSR0028-Body-052",
+      "rootXYZ": [
+        196.91482543945312,
+        -2.9253902435302734,
+        515.3536987304688
+      ],
+      "lowestWorldY": -2.9253902435302734,
+      "height": 1.5533527135849,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 014",
+      "asset": "HSRD scanned visitor HSR0042-Body-018",
+      "rootXYZ": [
+        191.4111328125,
+        -2.898077964782715,
+        509.232177734375
+      ],
+      "lowestWorldY": -2.898077964782715,
+      "height": 1.7871049642562866,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 015",
+      "asset": "HSRD scanned visitor HSR0042-Body-018",
+      "rootXYZ": [
+        201.19216918945312,
+        -2.967942237854004,
+        522.7433471679688
+      ],
+      "lowestWorldY": -2.967942237854004,
+      "height": 1.8751018047332764,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 016",
+      "asset": "776 HSRD visitor HSR0161-Body-012",
+      "rootXYZ": [
+        194.77801513671875,
+        -2.914982318878174,
+        511.90216064453125
+      ],
+      "lowestWorldY": -2.914982318878174,
+      "height": 1.7696906328201294,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 017",
+      "asset": "776 HSRD visitor HSR0112-Body-007",
+      "rootXYZ": [
+        188.30831909179688,
+        -2.849012851715088,
+        502.0164489746094
+      ],
+      "lowestWorldY": -2.849012851715088,
+      "height": 1.7376577854156494,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 018",
+      "asset": "HSRD scanned visitor HSR0023-Body-054",
+      "rootXYZ": [
+        203.8665008544922,
+        -2.9900131225585938,
+        526.6876831054688
+      ],
+      "lowestWorldY": -2.9900131225585938,
+      "height": 1.6089304685592651,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 019",
+      "asset": "776 HSRD visitor HSR0015-Body-009",
+      "rootXYZ": [
+        187.87313842773438,
+        -2.8607118129730225,
+        504.5008850097656
+      ],
+      "lowestWorldY": -2.8607118129730225,
+      "height": 1.7698917388916016,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 020",
+      "asset": "HSRD scanned visitor HSR0040-Body-012",
+      "rootXYZ": [
+        199.4395751953125,
+        -2.9320454597473145,
+        516.4768676757812
+      ],
+      "lowestWorldY": -2.9320454597473145,
+      "height": 1.9273909330368042,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 021",
+      "asset": "HSRD LOD1 visitor HSR0112-Body-044",
+      "rootXYZ": [
+        191.03759765625,
+        -2.8790879249572754,
+        506.0007629394531
+      ],
+      "lowestWorldY": -2.8790879249572754,
+      "height": 1.5725682973861694,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 022",
+      "asset": "HSRD scanned visitor HSR0028-Body-052",
+      "rootXYZ": [
+        184.87216186523438,
+        -2.793020248413086,
+        494.477783203125
+      ],
+      "lowestWorldY": -2.793020248413086,
+      "height": 1.5815250873565674,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 023",
+      "asset": "HSRD LOD1 visitor HSR0161-Body-006",
+      "rootXYZ": [
+        182.1575469970703,
+        -2.7732419967651367,
+        492.7323913574219
+      ],
+      "lowestWorldY": -2.7732419967651367,
+      "height": 1.8778077363967896,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 024",
+      "asset": "HSRD scanned visitor HSR0102-Body-019",
+      "rootXYZ": [
+        206.97332763671875,
+        -2.979804515838623,
+        524.3798828125
+      ],
+      "lowestWorldY": -2.979804515838623,
+      "height": 1.6903905868530273,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    },
+    {
+      "name": "1733 anonymous source-density visitor 025",
+      "asset": "776 HSRD visitor HSR0042-Body-007",
+      "rootXYZ": [
+        196.74510192871094,
+        -2.8927016258239746,
+        504.3027648925781
+      ],
+      "lowestWorldY": -2.8927016258239746,
+      "height": 1.8606384992599487,
+      "deckY": null,
+      "deckFootGapM": null,
+      "supportHits": [],
+      "standing": true
+    }
+  ]
+}
