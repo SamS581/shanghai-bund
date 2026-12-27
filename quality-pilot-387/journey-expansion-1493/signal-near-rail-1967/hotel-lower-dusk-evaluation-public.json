@@ -1,0 +1,51 @@
+{
+  "limits": "Two independent held-out panorama crops. Lower projection includes occluders; fixed neutral source mask excludes green and dark foreground but does not establish semantics. Limited visible lower architecture. Historical prior is inferred, not current dusk evidence.",
+  "views": [
+    {
+      "wholePhotoReserve": 64,
+      "wholeCropPixels": 41230,
+      "lowerProjectedPixels": 8245,
+      "sourceNeutralPixels": 3975,
+      "results": {
+        "prior": {
+          "wholeCropMAE": 0.12154177347226384,
+          "lowerProjectedMAE": 0.16814024740682607,
+          "sourceNeutralMAE": 0.15169942861840754
+        },
+        "observed": {
+          "wholeCropMAE": 0.12053346522536576,
+          "lowerProjectedMAE": 0.16310538769783234,
+          "sourceNeutralMAE": 0.1363186582809224
+        },
+        "combined": {
+          "wholeCropMAE": 0.1240445516067208,
+          "lowerProjectedMAE": 0.1806287034724947,
+          "sourceNeutralMAE": 0.14258527561968182
+        }
+      }
+    },
+    {
+      "wholePhotoReserve": 85,
+      "wholeCropPixels": 87472,
+      "lowerProjectedPixels": 19696,
+      "sourceNeutralPixels": 8306,
+      "results": {
+        "prior": {
+          "wholeCropMAE": 0.1824185457366899,
+          "lowerProjectedMAE": 0.18394060304869309,
+          "sourceNeutralMAE": 0.32764408436141135
+        },
+        "observed": {
+          "wholeCropMAE": 0.1818581572620512,
+          "lowerProjectedMAE": 0.18145451383911268,
+          "sourceNeutralMAE": 0.32116652423871866
+        },
+        "combined": {
+          "wholeCropMAE": 0.18210911338500402,
+          "lowerProjectedMAE": 0.18261031734654326,
+          "sourceNeutralMAE": 0.3189419728080653
+        }
+      }
+    }
+  ]
+}

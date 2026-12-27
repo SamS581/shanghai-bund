@@ -1,0 +1,24 @@
+{
+  "limits": "Identical fixed lower geometry, observed current dusk texture plus separate inferred historic photo colors. Fallback toggle is testable; unsupported both remains transparent to physical model.",
+  "mode": "dusk",
+  "faces": {
+    "9-10": {
+      "vertices": 4,
+      "worldGeometrySHA256": "3d6ed7449b866deaaf9e87f4514074979044baf507fbc9b266f9680c8badbafa",
+      "historicalFallbackIndependentImage": true,
+      "actualSourceIndependentImage": true
+    },
+    "10-11": {
+      "vertices": 4,
+      "worldGeometrySHA256": "8421428be59899fb46e9154f694b43eb2c865f3bfafbc13733fb6faf65e58dbd",
+      "historicalFallbackIndependentImage": true,
+      "actualSourceIndependentImage": true
+    },
+    "11-0": {
+      "vertices": 4,
+      "worldGeometrySHA256": "7edd4e0c123cedb28b89f6aec15a3d1cb82c4d6067310211c223f6f1672e5824",
+      "historicalFallbackIndependentImage": true,
+      "actualSourceIndependentImage": true
+    }
+  }
+}

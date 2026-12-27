@@ -1,0 +1,51 @@
+{
+  "limits": "An inferred unobserved-region appearance using a rectified 2013 historical daylight texture and current dusk training aggregate encoded stone color ratios, not physical radiometric calibration or current-day measured texture. Actual current dusk source colors remain separate, with conservative foliage removal; held-out images excluded.",
+  "historicSource": "Daniel Case CC BY-SA 3.0 https://commons.wikimedia.org/wiki/File:Hotel_Les_Suites_Orient,_Bund_Shanghai.jpg",
+  "faces": {
+    "9-10": {
+      "matchedStoneSamples": 15940,
+      "encodedBGRGain": [
+        1.3603603603603605,
+        1.4,
+        1.481818181818182
+      ],
+      "nativeAlphaBefore": 27232,
+      "nativeAlphaAfter": 25473,
+      "historicalSupportedPixels": 207302,
+      "inferredAtlasDimensions": [
+        417,
+        513
+      ]
+    },
+    "10-11": {
+      "matchedStoneSamples": 5490,
+      "encodedBGRGain": [
+        1.3653846153846154,
+        1.3333333333333333,
+        1.3729486144740382
+      ],
+      "nativeAlphaBefore": 8469,
+      "nativeAlphaAfter": 7393,
+      "historicalSupportedPixels": 102824,
+      "inferredAtlasDimensions": [
+        202,
+        513
+      ]
+    },
+    "11-0": {
+      "matchedStoneSamples": 8848,
+      "encodedBGRGain": [
+        1.3440860215053763,
+        1.3106796116504855,
+        1.368
+      ],
+      "nativeAlphaBefore": 19155,
+      "nativeAlphaAfter": 12843,
+      "historicalSupportedPixels": 456237,
+      "inferredAtlasDimensions": [
+        1042,
+        513
+      ]
+    }
+  }
+}
