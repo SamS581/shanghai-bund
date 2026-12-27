@@ -1,0 +1,63 @@
+{
+  "limits": "All three wholly withheld source crops; static shaft fixed mask from observed silhouette at y310\u2013430 before candidate selection. Whole crop includes crown/adjacent building. No claim visual realism from numeric metric alone.",
+  "rows": [
+    {
+      "reserve": 62,
+      "maskPixels": 16983,
+      "variants": {
+        "baseline": {
+          "wholeRawMAE": 0.14225782092772382,
+          "shaftRawMAE": 0.11556346812017707,
+          "shaftBroadMAE": 0.05433697452027941
+        },
+        "physical": {
+          "wholeRawMAE": 0.11869627673075703,
+          "shaftRawMAE": 0.11738389677643811,
+          "shaftBroadMAE": 0.0580881767341544
+        },
+        "atlas": {
+          "wholeRawMAE": 0.11177103559870548,
+          "shaftRawMAE": 0.09962303710861957,
+          "shaftBroadMAE": 0.04807310825818916
+        }
+      }
+    },
+    {
+      "reserve": 69,
+      "maskPixels": 20677,
+      "variants": {
+        "baseline": {
+          "wholeRawMAE": 0.1457634288343169,
+          "shaftRawMAE": 0.1280688561475113,
+          "shaftBroadMAE": 0.06637678522096388
+        },
+        "physical": {
+          "wholeRawMAE": 0.11411352243162635,
+          "shaftRawMAE": 0.11984640190973457,
+          "shaftBroadMAE": 0.061460122890161374
+        },
+        "atlas": {
+          "wholeRawMAE": 0.10757562345326481,
+          "shaftRawMAE": 0.10968645974293056,
+          "shaftBroadMAE": 0.05382159239810719
+        }
+      }
+    },
+    {
+      "reserve": 70,
+      "maskPixels": 20893,
+      "variants": {
+        "baseline": {
+          "wholeRawMAE": 0.15128507519512657,
+          "shaftRawMAE": 0.14066493171400246,
+          "shaftBroadMAE": 0.07023924941541848
+        },
+        "physical": {
+          "wholeRawMAE": 0.11415126277048035,
+          "shaftRawMAE": 0.11602003235283168,
+          "shaftBroadMAE": 0.04903554083543613
+        }
+      }
+    }
+  ]
+}

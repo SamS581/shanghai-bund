@@ -1,0 +1,67 @@
+{
+  "limits": "Training-only conditional dark stripe ridge positions on candidate graded floor; no source RGB baked into render. Width is visual estimate; all source reserve images excluded. Sparse/ambiguous observations rejected.",
+  "trainingRows": [
+    71,
+    73,
+    74,
+    75,
+    76,
+    77,
+    81,
+    83,
+    84,
+    86
+  ],
+  "candidateBands": [
+    {
+      "zAtWall": 567.9259877577393,
+      "dzPerAcrossM": 0.10172720866822346,
+      "supportRows": 20,
+      "estimatedWidthM": 0.82
+    },
+    {
+      "zAtWall": 570.6350133038667,
+      "dzPerAcrossM": 0.06718428533468832,
+      "supportRows": 28,
+      "estimatedWidthM": 0.82
+    },
+    {
+      "zAtWall": 573.4388732318072,
+      "dzPerAcrossM": 0.072327670166669,
+      "supportRows": 30,
+      "estimatedWidthM": 0.82
+    },
+    {
+      "zAtWall": 577.249302573879,
+      "dzPerAcrossM": 0.013007497702334612,
+      "supportRows": 16,
+      "estimatedWidthM": 0.82
+    },
+    {
+      "zAtWall": 581.6133959936443,
+      "dzPerAcrossM": 0.02997175936509331,
+      "supportRows": 29,
+      "estimatedWidthM": 0.82
+    },
+    {
+      "zAtWall": 585.6584544355551,
+      "dzPerAcrossM": -0.07783101680650412,
+      "supportRows": 31,
+      "estimatedWidthM": 0.82
+    },
+    {
+      "zAtWall": 598.9867987039248,
+      "dzPerAcrossM": 0.25931106470426313,
+      "supportRows": 9,
+      "estimatedWidthM": 0.82
+    },
+    {
+      "zAtWall": 602.7796337630324,
+      "dzPerAcrossM": -0.07176552176600301,
+      "supportRows": 18,
+      "estimatedWidthM": 0.82
+    }
+  ],
+  "supportSamples": 10087,
+  "totalSamples": 20160
+}

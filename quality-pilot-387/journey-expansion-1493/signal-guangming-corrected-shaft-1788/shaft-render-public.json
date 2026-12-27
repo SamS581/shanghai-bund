@@ -1,0 +1,57 @@
+{
+  "limits": "Corrected silhouette and measured facade planes; six-sided solid shaft, actual dark-window row/column peaks, physically shaded stone/glass. Rear footprint approximate. Existing podium preserved; crown body smoothly adjusted to align lower shaft while leaving upper spire unchanged. Sparse texture alternative tested independently. Actual local reserves 62/69/70.",
+  "localReserves": [
+    62,
+    69,
+    70
+  ],
+  "cropXYXY": [
+    390,
+    180,
+    710,
+    695
+  ],
+  "actualViews": [
+    {
+      "label": "62-baseline",
+      "seconds": 23.103222370147705
+    },
+    {
+      "label": "69-baseline",
+      "seconds": 24.1069552898407
+    },
+    {
+      "label": "70-baseline",
+      "seconds": 16.689385890960693
+    },
+    {
+      "label": "62-physical",
+      "seconds": 29.361708164215088
+    },
+    {
+      "label": "69-physical",
+      "seconds": 20.871190071105957
+    },
+    {
+      "label": "70-physical",
+      "seconds": 25.36836862564087
+    },
+    {
+      "label": "62-atlas",
+      "seconds": 21.422973155975342
+    },
+    {
+      "label": "69-atlas",
+      "seconds": 20.732215881347656
+    },
+    {
+      "label": "actual-translated73",
+      "seconds": 60.3574640750885
+    }
+  ],
+  "removedShaftFaces": 29875,
+  "crownVerticesAdjusted": 32112,
+  "physicalWindows": 768,
+  "newFaces": 27798,
+  "atlasSupport": 294435
+}

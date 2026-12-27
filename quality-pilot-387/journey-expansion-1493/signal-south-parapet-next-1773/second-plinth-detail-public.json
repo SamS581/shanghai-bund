@@ -1,0 +1,42 @@
+{
+  "limits": "Visual stone plinth width and rectangular mast foot estimated from four training views and checked on three local reserves. Mast height itself not independently measured; do not claim exact fixture dimensions.",
+  "features": {
+    "leftFrontCap": {
+      "worldXYZ": [
+        250.3912915577994,
+        -1.379764836684932,
+        607.672666745823
+      ],
+      "trainResidualPx": [
+        5.908844515306537,
+        27.024641584827464,
+        1.1731191041426041,
+        5.6795888288104805
+      ],
+      "reserveResidualPx": [
+        15.064428002766693,
+        4.714299037419058,
+        10.73820403113023
+      ]
+    },
+    "mastBase": {
+      "worldXYZ": [
+        249.3126478369376,
+        -1.2819191343500782,
+        606.739857393403
+      ],
+      "trainResidualPx": [
+        1.6997867417221106,
+        2.255348825333729,
+        1.4112459668023987,
+        5.442533024064103
+      ],
+      "reserveResidualPx": [
+        2.4437909134387334,
+        3.6635388538126876,
+        10.913765792543707
+      ]
+    }
+  },
+  "widthM": 2.235569474644297
+}
