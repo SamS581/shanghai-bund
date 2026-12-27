@@ -1,0 +1,63 @@
+{
+  "limitations": "Illustrative optical light transport correction to existing inferred lamp, not measured electrical power or exact luminaire photometry. Moves the existing approximate light toward the inland side of the lower shade rim and uses an area source, tests a reduced local pool after 920 visual W overexposed the walkway; geometry and all other lights unchanged.",
+  "lights": [
+    {
+      "name": "C",
+      "old": [
+        202.3333282470703,
+        -508.1326904296875,
+        1.0
+      ],
+      "new": [
+        202.20428466796875,
+        -508.227294921875,
+        0.5793395638465881
+      ],
+      "visualEnergy": 180.0
+    },
+    {
+      "name": "D",
+      "old": [
+        207.27212524414062,
+        -514.8693237304688,
+        0.9859466552734375
+      ],
+      "new": [
+        207.14309692382812,
+        -514.9639282226562,
+        0.6086781024932861
+      ],
+      "visualEnergy": 180.0
+    }
+  ],
+  "actualViews": [
+    {
+      "label": "walk-1-candidate",
+      "seconds": 78.22338676452637,
+      "C": [
+        199.09700558953818,
+        -1.2601095199584962,
+        507.7774357705416
+      ],
+      "T": [
+        203.51583826310645,
+        -1.2601095199584962,
+        509.7456628415388
+      ]
+    },
+    {
+      "label": "walk-2-candidate",
+      "seconds": 69.80628156661987,
+      "C": [
+        204.03580826648246,
+        -1.2868968009948731,
+        514.514081005221
+      ],
+      "T": [
+        208.45464094005072,
+        -1.2868968009948731,
+        516.4823080762181
+      ]
+    }
+  ]
+}

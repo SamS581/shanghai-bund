@@ -1,0 +1,125 @@
+{
+  "limits": "Paired identical calibrated model cameras, with original and two added fixture approaches. Fixed foreground rectangle is not a segmentation mask; includes rail and visitors. Not a registered reference-photo comparison. Linearized values are only display relative.",
+  "walks": [
+    {
+      "walk": 1,
+      "variants": {
+        "original": {
+          "encodedMeanLuma": 0.040968038584825235,
+          "encodedMedianLuma": 0.03332313725490196,
+          "linearizedMeanLuma": 0.003677612231838653,
+          "linearizedP10P50P90": [
+            0.0012360225824075762,
+            0.0025791901900078917,
+            0.005710508707236396
+          ],
+          "overexposedFraction": 0.0
+        },
+        "inside shade": {
+          "encodedMeanLuma": 0.04496297455527138,
+          "encodedMedianLuma": 0.035265882352941175,
+          "linearizedMeanLuma": 0.004614990255093614,
+          "linearizedP10P50P90": [
+            0.001192193285983124,
+            0.0027305287440053416,
+            0.00710248019384265
+          ],
+          "overexposedFraction": 0.0
+        },
+        "below rim": {
+          "encodedMeanLuma": 0.04423862279624893,
+          "encodedMedianLuma": 0.03525803921568627,
+          "linearizedMeanLuma": 0.004159440231875246,
+          "linearizedP10P50P90": [
+            0.001192193285983124,
+            0.0027305287440053416,
+            0.00710248019384265
+          ],
+          "overexposedFraction": 0.0
+        },
+        "920 area (rejected)": {
+          "encodedMeanLuma": 0.5153620339698778,
+          "encodedMedianLuma": 0.5559301960784314,
+          "linearizedMeanLuma": 0.40876985847288694,
+          "linearizedP10P50P90": [
+            0.0018637770897832818,
+            0.2698434609941594,
+            1.0
+          ],
+          "overexposedFraction": 0.27894927536231884
+        },
+        "180 area": {
+          "encodedMeanLuma": 0.35019800699062237,
+          "encodedMedianLuma": 0.3666094117647059,
+          "linearizedMeanLuma": 0.15759805552941944,
+          "linearizedP10P50P90": [
+            0.00279627268864202,
+            0.11097257564218388,
+            0.388793843153986
+          ],
+          "overexposedFraction": 0.005543478260869565
+        }
+      }
+    },
+    {
+      "walk": 2,
+      "variants": {
+        "original": {
+          "encodedMeanLuma": 0.05106980820687695,
+          "encodedMedianLuma": 0.04563843137254902,
+          "linearizedMeanLuma": 0.0047064244151394765,
+          "linearizedP10P50P90": [
+            0.0013224670673222848,
+            0.003568682837647627,
+            0.007216030247946693
+          ],
+          "overexposedFraction": 0.0
+        },
+        "inside shade": {
+          "encodedMeanLuma": 0.05795797942028985,
+          "encodedMedianLuma": 0.05182980392156863,
+          "linearizedMeanLuma": 0.005806487411043114,
+          "linearizedP10P50P90": [
+            0.0012786377708978328,
+            0.00412916030388301,
+            0.009267504044875145
+          ],
+          "overexposedFraction": 0.0
+        },
+        "below rim": {
+          "encodedMeanLuma": 0.05751977216822961,
+          "encodedMedianLuma": 0.05182980392156863,
+          "linearizedMeanLuma": 0.005530213692266563,
+          "linearizedP10P50P90": [
+            0.0012786377708978328,
+            0.00412916030388301,
+            0.009258888624411214
+          ],
+          "overexposedFraction": 0.0
+        },
+        "920 area (rejected)": {
+          "encodedMeanLuma": 0.40544164059676047,
+          "encodedMedianLuma": 0.17082980392156863,
+          "linearizedMeanLuma": 0.3181624552401546,
+          "linearizedP10P50P90": [
+            0.0015176349177441874,
+            0.024785748978500766,
+            1.0
+          ],
+          "overexposedFraction": 0.23168115942028986
+        },
+        "180 area": {
+          "encodedMeanLuma": 0.3054620971582836,
+          "encodedMedianLuma": 0.25962588235294115,
+          "linearizedMeanLuma": 0.14218902261660638,
+          "linearizedP10P50P90": [
+            0.002976957423705523,
+            0.05493704532591297,
+            0.3998926944422025
+          ],
+          "overexposedFraction": 0.015478260869565217
+        }
+      }
+    }
+  ]
+}
