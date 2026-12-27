@@ -1,0 +1,103 @@
+{
+  "limits": "Vertical-plane robust fit to three-view triangulated training features. Planes approximate outer shaft walls; no full wall model or independent silhouette validation yet. Repetitive windows may produce outliers.",
+  "eligibleTracks": 567,
+  "planes": [
+    {
+      "normalXZ": [
+        0.9934180881174022,
+        0.1145447606884113
+      ],
+      "offset": 256.2063471560785,
+      "count": 208,
+      "medianResidualM": 0.43700702266517055,
+      "heightPercentilesM": [
+        33.16846209591077,
+        60.23222544431226,
+        99.03887247739601
+      ],
+      "alongPercentilesM": [
+        -612.9615969123203,
+        -589.4953384677101,
+        -585.8575657653327
+      ],
+      "pointMeanXYZ": [
+        186.09624249692246,
+        61.31632315109381,
+        622.5872508887248
+      ]
+    },
+    {
+      "normalXZ": [
+        0.30096733123628205,
+        0.9536344506824983
+      ],
+      "offset": 636.927070786564,
+      "count": 155,
+      "medianResidualM": 0.2586906764086052,
+      "heightPercentilesM": [
+        30.932414808641088,
+        67.14997405313032,
+        105.95852981313482
+      ],
+      "alongPercentilesM": [
+        -32.29222913494614,
+        -23.295535319159345,
+        -12.909642524113158
+      ],
+      "pointMeanXYZ": [
+        169.5379864012713,
+        70.64820806615677,
+        614.3820149962814
+      ]
+    },
+    {
+      "normalXZ": [
+        -0.972858891090298,
+        -0.23139917464536403
+      ],
+      "offset": -326.34566668316046,
+      "count": 101,
+      "medianResidualM": 0.2553508855750124,
+      "heightPercentilesM": [
+        34.116769521583116,
+        66.11698688877375,
+        92.38920476638184
+      ],
+      "alongPercentilesM": [
+        554.0033841166147,
+        561.1323057264749,
+        578.3530475581161
+      ],
+      "pointMeanXYZ": [
+        187.0326049941045,
+        64.60598194261324,
+        623.9472499330008
+      ]
+    },
+    {
+      "normalXZ": [
+        0.9974033056330871,
+        -0.07201837204624129
+      ],
+      "offset": 139.76529886650732,
+      "count": 44,
+      "medianResidualM": 0.3663193665035607,
+      "heightPercentilesM": [
+        34.31923258537842,
+        72.49338303214513,
+        98.19350074997068
+      ],
+      "alongPercentilesM": [
+        -646.579693108184,
+        -623.2345544114326,
+        -622.5697856358703
+      ],
+      "pointMeanXYZ": [
+        184.738025079653,
+        72.31333904764568,
+        617.8009410640211
+      ]
+    }
+  ],
+  "unassignedTracks": 59
+}
