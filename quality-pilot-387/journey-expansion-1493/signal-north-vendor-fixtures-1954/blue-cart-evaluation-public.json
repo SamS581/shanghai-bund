@@ -1,0 +1,27 @@
+{
+  "limits": "Two local source photographs, source-defined cart region or context, actual raw physical render. Dynamic people may affect metrics; separate real walking view.",
+  "tests": [
+    {
+      "row": 57,
+      "region": "source cart interior",
+      "priorMAE": 0.25014358633501205,
+      "candidateMAE": 0.2012020917305065,
+      "improvementPct": 19.565360568133553
+    },
+    {
+      "row": 57,
+      "region": "wider source cart context",
+      "priorMAE": 0.23249653096076184,
+      "candidateMAE": 0.21957741877024708,
+      "improvementPct": 5.556690302916863
+    },
+    {
+      "row": 60,
+      "region": "source cart context crop",
+      "priorMAE": 0.24622254698981044,
+      "candidateMAE": 0.2335899899412261,
+      "improvementPct": 5.1305443806927755
+    }
+  ],
+  "selected": true
+}

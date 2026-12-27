@@ -1,0 +1,101 @@
+{
+  "limits": "Five training views, manually observed peak/eaves, bounded octagonal visual canopy. Ground height approximate existing deck, exact support and river rail clearance to verify. Stand separate from trolley; hidden lower structure inferred. No reserve fit.",
+  "observations": {
+    "56": {
+      "apex": [
+        381,
+        350
+      ],
+      "left": [
+        340,
+        363
+      ],
+      "right": [
+        423,
+        362
+      ]
+    },
+    "59": {
+      "apex": [
+        332,
+        332
+      ],
+      "left": [
+        311,
+        338
+      ],
+      "right": [
+        355,
+        338
+      ]
+    },
+    "62": {
+      "apex": [
+        365,
+        325.5
+      ],
+      "left": [
+        347,
+        331
+      ],
+      "right": [
+        382,
+        330
+      ]
+    },
+    "65": {
+      "apex": [
+        400,
+        322.5
+      ],
+      "left": [
+        388,
+        327
+      ],
+      "right": [
+        412,
+        327
+      ]
+    },
+    "68": {
+      "apex": [
+        375,
+        326.5
+      ],
+      "left": [
+        363,
+        330
+      ],
+      "right": [
+        385,
+        330
+      ]
+    }
+  },
+  "centerXZ": [
+    190.21144837626326,
+    491.76872850865624
+  ],
+  "groundYApprox": -2.77,
+  "peakY": -0.33110761944203304,
+  "heightM": 2.438892380557967,
+  "dropM": 0.4063931179531731,
+  "radiusM": 1.5878696230451042,
+  "yawRad": -0.0021109393354309014,
+  "trainApexMedianPx": 1.2612831328870455,
+  "leaveOneTrainingStationOutMedianPx": 1.8064199937585907,
+  "trainApexPx": [
+    1.0676743015812613,
+    0.7964424040512793,
+    2.3603757069011393,
+    1.3935129445705672,
+    1.2612831328870455
+  ],
+  "crossValidationPx": [
+    3.908746065230158,
+    0.990353637534645,
+    2.6388682026657295,
+    1.8064199937585907,
+    1.4435987215483417
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "limits": "Manually observed training rear-panel corners; ground Y approximately from existing modeled upper deck, verify exact body and wheel ray support. Width, visible height and yaw visual fit, depth/body details inferred. No held-out fit, no source identities or branding.",
+  "rows": {
+    "56": [
+      [
+        135,
+        356
+      ],
+      [
+        175,
+        355
+      ],
+      [
+        155,
+        390
+      ]
+    ],
+    "59": [
+      [
+        191,
+        340
+      ],
+      [
+        216,
+        339
+      ],
+      [
+        204,
+        363
+      ]
+    ],
+    "62": [
+      [
+        248,
+        330
+      ],
+      [
+        268,
+        329
+      ],
+      [
+        257.5,
+        348
+      ]
+    ],
+    "65": [
+      [
+        307,
+        326
+      ],
+      [
+        321,
+        326
+      ],
+      [
+        314,
+        339
+      ]
+    ],
+    "68": [
+      [
+        298,
+        330
+      ],
+      [
+        311,
+        330
+      ],
+      [
+        304,
+        340
+      ]
+    ]
+  },
+  "rearAnchorXZ": [
+    178.79628777443105,
+    490.98753430596093
+  ],
+  "groundYApprox": -2.74,
+  "visibleRearWidthM": 1.7152967358012083,
+  "heightM": 1.7838135151861858,
+  "yawRad": -0.12273416476300127,
+  "acrossLeftXZ": [
+    -0.8848099104438256,
+    0.46595216748603097
+  ],
+  "southAlongXZ": [
+    0.46595216748603097,
+    0.8848099104438256
+  ],
+  "pointsXYZ": [
+    [
+      178.0374319988366,
+      -0.9561864848138144,
+      491.38715742192505
+    ],
+    [
+      179.5551435500255,
+      -0.9561864848138144,
+      490.5879111899968
+    ],
+    [
+      178.79628777443105,
+      -2.62,
+      490.98753430596093
+    ]
+  ],
+  "trainMedianPx": 2.487458494164195,
+  "leaveOneStationOutMedianPx": 4.477269607115294,
+  "maxTrainPx": 6.543393841762071,
+  "inferredLengthM": 2.2
+}
