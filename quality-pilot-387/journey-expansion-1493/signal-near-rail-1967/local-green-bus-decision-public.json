@@ -1,0 +1,28 @@
+{
+  "limits": "Representative static scene asset, not time synchronized traffic; crop includes traffic, trees, asphalt. Candidate green coach visually boxy; not selected for default lifelike view. Crop source resampled at most one pixel for border rounding.",
+  "rows": [
+    {
+      "wholePhotoReserve": 64,
+      "MAE255": [
+        50.77174599415897,
+        50.57111847817507
+      ]
+    },
+    {
+      "wholePhotoReserve": 66,
+      "MAE255": [
+        48.352852033703094,
+        47.75634963932836
+      ]
+    }
+  ],
+  "roadSupportRays": 4,
+  "roadHeightSpanM": 0.20644235610961914,
+  "candidateDimensionsM": [
+    8.059513710099832,
+    2.48,
+    3.039390959330795
+  ],
+  "newMeshes": 32,
+  "selected": false
+}

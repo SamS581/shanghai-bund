@@ -1,0 +1,61 @@
+{
+  "limits": "Actual exact copied dusk structure; modeled lights and inferred lighting-neutral albedo. No independent day or night foreground reference; translated actual walking views only.",
+  "mode": "night",
+  "objects": 25,
+  "geometryHashes": {
+    "1980 small recessed service sill": "3d29a8ca5c080c0b7863bfd7feb296dbd3110f94dd5d361e3b891fb01e5ce49e",
+    "1980 real inset dark top casing": "430b96c9a54d890661550efaf0688340f1593fad7449f29058da0c684e9f5afc",
+    "1980 physically inferred narrow service mullion.002": "c1fe24d957fc0d868ec1570ff5d735645e4c6cb4cca2a499426f286aadfefe95",
+    "1980 physically inferred narrow service mullion.001": "a34b657fb21dfb28b6fb5a15105733d3bb034d1486229dad0c7f2994075f0b23",
+    "1980 physically inferred narrow service mullion": "408ce134bc7569bdc77cd6bf78a6dd0254a38926059a9344f606dad1b15afa95",
+    "1980 physically inferred horizontal service frame.002": "0d13ebdd04f6d052d15cb5b51802ee5015fbb6c7a05572f5e86248491f1813b3",
+    "1980 physically inferred horizontal service frame.001": "ac695d675e788c3dbc140fc009c7120de318e5dbb3596ded884146bbf1e17903",
+    "1980 physically inferred horizontal service frame": "bdad24d64098dc78bf5607b15c839be295a95d3b42c44827f069abfc4350b3cd",
+    "1980 physical logo panel housing": "76d1006f9e2c6a8230ecbd78b716967a79c4a18edd0787db620a0810b35eda32",
+    "1980 physical display panel housing": "1684cbb2ac8b6f3a3183f87045793b30d07ac276d02fc3e6a62bca3052ad18c6",
+    "1980 narrow central frame": "cbb8eef716e2b9857a7d276f0b1abf7920694103eabb18c5f44cb1e5e88f8636",
+    "1980 measured roadside display wall right": "0a850f02fff103c1d5c5beaacfa71969b16025037897c030d771a07f3a6b95c5",
+    "1980 measured roadside display wall left": "8c0fc3af91ed8b78e8ef1609d70c2b8d22b1905e1bb49702d56c8810798cae27",
+    "1980 measured roadside display lintel": "2ed506171c2cdb57a577c2d66c2d731529592c45d35bfd6dfc4b7cc29ad17e48",
+    "1980 inferred lower inset sill": "08c0b91f13583a9affa864969fdf4717d0d87a761ca32b4ebf2d9c5b19c8a55e",
+    "1980 inferred illuminated cabinet lower panel": "5fe31f02358c10c906a81bf3136d9fa09344e7e954c1bf5197f58e1c41473f2c",
+    "1980 inferred blue glass cabinet panel.001": "a04ecde3161134310af7bfef58c8a2155e1892b7724a807c192b72c30f8a3dcc",
+    "1980 inferred blue glass cabinet panel": "cdb5c190dc4eb77e7c04e1bb1319f3c5048bac58fe355067771f52c67cfef538",
+    "1980 grounded continuous physical display wall foundation": "237611747012e19be65037b783fc2143bbc8d5f21b7faf1d8276f398f76661da",
+    "1980 dark bottom casing": "4e7212fdb7c31b147d98fb2eee4dd46dc75aa59a6ffee386945ccda0527c6614",
+    "1980 continuous measured-slope stone cap": "49cf5ad7cc65134136ee40d7b21393a6e9ca76662e9117ac64fb2798a71e02e7",
+    "1980 actual separate blue upper service fascia": "d6b31a9b21d125e27dfeddf7dfc4986db82c03f945618fb095fab41182c3a3e0",
+    "1980 actual rectified logo": "0fe75d63bedc44a1a0f66e2bc3c4888fc2ab12652d940cbbf4d0ea04be30d57f",
+    "1980 actual rectified display": "f254f24b573a521d01dffa01c80b6fd62af3ec132bfdbb59a66e26b061f99663",
+    "1980 actual inset approximate back wall": "2a0112e47e47befc4eab272dce67a7593ec6040f5679956d20667eeb350b4972"
+  },
+  "foundationHits": 8,
+  "panelHits": 2,
+  "observedTexels": 286217,
+  "sourceLinearMedian": 0.34366667598485945,
+  "targetLinearReflectance": 0.26,
+  "inferredLocalAreaLightWatts": 21,
+  "views": [
+    {
+      "walkingStation": 65,
+      "variant": "prior",
+      "eyeHeightM": 1.65,
+      "support": "1656 upper path scoped to fitted landward edge",
+      "seconds": 23.739994287490845
+    },
+    {
+      "walkingStation": 65,
+      "variant": "candidate",
+      "eyeHeightM": 1.65,
+      "support": "1656 upper path scoped to fitted landward edge",
+      "seconds": 21.981687307357788
+    },
+    {
+      "walkingStation": 67,
+      "variant": "candidate",
+      "eyeHeightM": 1.65,
+      "support": "1656 upper path scoped to fitted landward edge",
+      "seconds": 25.92879557609558
+    }
+  ]
+}
