@@ -1,0 +1,50 @@
+{
+  "limits": "Five owner original source photo matches from old masked training views. Manual front roof and portal control annotation from original full-color photos; locally registered UV lookup only, no reserve image used and exact CP959 geometry unchanged. Occluded bottom corners approximate, cross-control validation not whole-photo validation.",
+  "rows": [
+    {
+      "source": "owner-night-00",
+      "mode": "affine",
+      "independentControlMedianPx": 1.5887233811598616,
+      "trainingControlMedianPx": 0.8489830408702849,
+      "priorNativeControlMedianPx": 13.59525025721696,
+      "controls": 6,
+      "occludedLowerCornersApproximate": true
+    },
+    {
+      "source": "owner-night-02",
+      "mode": "affine",
+      "independentControlMedianPx": 3.0580552399013703,
+      "trainingControlMedianPx": 1.4857319834487028,
+      "priorNativeControlMedianPx": 22.71566433916999,
+      "controls": 6,
+      "occludedLowerCornersApproximate": true
+    },
+    {
+      "source": "owner-night-04",
+      "mode": "affine",
+      "independentControlMedianPx": 3.4346435426879487,
+      "trainingControlMedianPx": 1.4221625561656563,
+      "priorNativeControlMedianPx": 14.231203050980472,
+      "controls": 6,
+      "occludedLowerCornersApproximate": true
+    },
+    {
+      "source": "owner-night-05",
+      "mode": "affine",
+      "independentControlMedianPx": 5.636963515607267,
+      "trainingControlMedianPx": 3.0823262683177015,
+      "priorNativeControlMedianPx": 27.497707583463345,
+      "controls": 6,
+      "occludedLowerCornersApproximate": true
+    },
+    {
+      "source": "owner-night-06",
+      "mode": "affine",
+      "independentControlMedianPx": 3.7107512661064135,
+      "trainingControlMedianPx": 2.0227346778763686,
+      "priorNativeControlMedianPx": 22.90243944663229,
+      "controls": 6,
+      "occludedLowerCornersApproximate": true
+    }
+  ]
+}

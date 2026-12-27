@@ -1,0 +1,113 @@
+{
+  "limits": "Whole previously held-out legacy mode sources with source alpha (available reference color only). Region extents from selected geometry, fixed. Legacy registration can be imperfect. No final source appearance used for new native atlases.",
+  "rows": [
+    {
+      "mode": "day",
+      "reserve": "day-north-color",
+      "nativeCrop": [
+        1285,
+        289,
+        1609,
+        772
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "availableReferencePixels": 71921,
+          "MAE": [
+            32.09371393612436,
+            37.12363565578899
+          ]
+        },
+        {
+          "region": "1971 refined Shanghai Tower physical shell",
+          "availableReferencePixels": 30659,
+          "MAE": [
+            25.86329190993401,
+            36.43286908683693
+          ]
+        },
+        {
+          "region": "1972 refined physical World Financial Center true aperture",
+          "availableReferencePixels": 15152,
+          "MAE": [
+            20.700897571277718,
+            21.88918954593453
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "night",
+      "reserve": "owner-night-01",
+      "nativeCrop": [
+        798,
+        439,
+        971,
+        660
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "availableReferencePixels": 18996,
+          "MAE": [
+            36.71671229030673,
+            43.50264968063452
+          ]
+        },
+        {
+          "region": "1971 refined Shanghai Tower physical shell",
+          "availableReferencePixels": 5840,
+          "MAE": [
+            31.74868721461187,
+            47.59206621004566
+          ]
+        },
+        {
+          "region": "1972 refined physical World Financial Center true aperture",
+          "availableReferencePixels": 2743,
+          "MAE": [
+            35.42167942641876,
+            46.579292745169525
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "night",
+      "reserve": "owner-night-03",
+      "nativeCrop": [
+        644,
+        510,
+        835,
+        765
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "availableReferencePixels": 25833,
+          "MAE": [
+            30.863482109446576,
+            35.97208996245113
+          ]
+        },
+        {
+          "region": "1971 refined Shanghai Tower physical shell",
+          "availableReferencePixels": 8707,
+          "MAE": [
+            32.92121281727346,
+            43.13468090808162
+          ]
+        },
+        {
+          "region": "1972 refined physical World Financial Center true aperture",
+          "availableReferencePixels": 3512,
+          "MAE": [
+            27.145216400911163,
+            37.80647304479878
+          ]
+        }
+      ]
+    }
+  ]
+}

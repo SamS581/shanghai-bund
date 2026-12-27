@@ -1,0 +1,1591 @@
+{
+  "limits": "Actual 3D translated eye-height views and local support tests; camera follows rendered floor for each candidate. Outer constraints and actual navigation integration not yet guaranteed.",
+  "walks": [
+    {
+      "index": 0,
+      "variant": "prior",
+      "ground": -2.679532051086426,
+      "groundObject": "1703 source-bounded stair and connected landing",
+      "eyeHeight": 1.65,
+      "seconds": 59.63307857513428
+    },
+    {
+      "index": 1,
+      "variant": "prior",
+      "ground": -2.6795318126678467,
+      "groundObject": "1703 source-bounded stair and connected landing",
+      "eyeHeight": 1.65,
+      "seconds": 61.894757986068726
+    },
+    {
+      "index": 2,
+      "variant": "prior",
+      "ground": -6.141656875610352,
+      "groundObject": "1742 source-constrained long recessed stair and guard",
+      "eyeHeight": 1.65,
+      "seconds": 27.789117574691772
+    },
+    {
+      "index": 0,
+      "variant": "current",
+      "ground": -2.9651825428009033,
+      "groundObject": "1703 source-bounded stair and connected landing",
+      "eyeHeight": 1.65,
+      "seconds": 62.97382855415344
+    },
+    {
+      "index": 1,
+      "variant": "current",
+      "ground": -2.9197230339050293,
+      "groundObject": "1703 source-bounded stair and connected landing",
+      "eyeHeight": 1.65,
+      "seconds": 59.22521471977234
+    },
+    {
+      "index": 2,
+      "variant": "current",
+      "ground": -6.141656875610352,
+      "groundObject": "1742 source-constrained long recessed stair and guard",
+      "eyeHeight": 1.65,
+      "seconds": 26.98964762687683
+    }
+  ],
+  "support": [
+    {
+      "variant": "prior",
+      "u": -2.7,
+      "v": 0.32,
+      "height": -2.6126484870910645,
+      "expected": -2.944665198486413,
+      "object": "1656 upper path scoped to fitted landward edge"
+    },
+    {
+      "variant": "prior",
+      "u": -2.4521739130434783,
+      "v": 0.32,
+      "height": -2.5988616943359375,
+      "expected": -2.9399658901302614,
+      "object": "1656 upper path scoped to fitted landward edge"
+    },
+    {
+      "variant": "prior",
+      "u": -2.2043478260869565,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.9352665817741093,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -1.956521739130435,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.930567273417957,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -1.7086956521739132,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.925867965061805,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -1.4608695652173913,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.9211686567056527,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -1.2130434782608697,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.916469348349501,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -0.965217391304348,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.911770039993349,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -0.7173913043478262,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.9070707316371966,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -0.4695652173913043,
+      "v": 0.32,
+      "height": -2.679532051086426,
+      "expected": -2.9023714232810445,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -0.22173913043478244,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.8976721149248927,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.02608695652173898,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.8929728065687406,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.27391304347826084,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.8882734982125884,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.5217391304347827,
+      "v": 0.32,
+      "height": -2.6795315742492676,
+      "expected": -2.883574189856436,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.7695652173913041,
+      "v": 0.32,
+      "height": -2.679532051086426,
+      "expected": -2.8788748815002845,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.017391304347826,
+      "v": 0.32,
+      "height": -2.679532051086426,
+      "expected": -2.8741755731441323,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.2652173913043478,
+      "v": 0.32,
+      "height": -2.6795315742492676,
+      "expected": -2.86947626478798,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.5130434782608697,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.864776956431828,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.7608695652173916,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.860077648075676,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.0086956521739134,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.855378339719524,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.2565217391304353,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.850679031363372,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.5043478260869563,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.8459797230072197,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.752173913043478,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.841280414651068,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 3.0,
+      "v": 0.32,
+      "height": -2.6795318126678467,
+      "expected": -2.8365811062949158,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -2.7,
+      "v": 1.1,
+      "height": -2.679532051086426,
+      "expected": -2.975832985496157,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -2.4521739130434783,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.9711336771400054,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -2.2043478260869565,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.9664343687838532,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.956521739130435,
+      "v": 1.1,
+      "height": -2.679532051086426,
+      "expected": -2.961735060427701,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.7086956521739132,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.957035752071549,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.4608695652173913,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.9523364437153967,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.2130434782608697,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.947637135359245,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -0.965217391304348,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.942937827003093,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -0.7173913043478262,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.9382385186469406,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -0.4695652173913043,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.9335392102907885,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -0.22173913043478244,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.9288399019346367,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.02608695652173898,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.9241405935784845,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.27391304347826084,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.9194412852223324,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.5217391304347827,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.91474197686618,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.7695652173913041,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.9100426685100285,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.017391304347826,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.9053433601538763,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.2652173913043478,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.900644051797724,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.5130434782608697,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.895944743441572,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.7608695652173916,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.89124543508542,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.0086956521739134,
+      "v": 1.1,
+      "height": -2.6795318126678467,
+      "expected": -2.886546126729268,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.2565217391304353,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.881846818373116,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.5043478260869563,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.8771475100169637,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.752173913043478,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.872448201660812,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 3.0,
+      "v": 1.1,
+      "height": -2.6795315742492676,
+      "expected": -2.8677488933046598,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -2.7,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -3.023783427049609,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -2.4521739130434783,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -3.019084118693457,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -2.2043478260869565,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -3.014384810337305,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.956521739130435,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -3.009685501981153,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.7086956521739132,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -3.0049861936250006,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.4608695652173913,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -3.0002868852688485,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.2130434782608697,
+      "v": 2.3,
+      "height": -2.679532051086426,
+      "expected": -2.9955875769126967,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -0.965217391304348,
+      "v": 2.3,
+      "height": -2.6795315742492676,
+      "expected": -2.9908882685565445,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -0.7173913043478262,
+      "v": 2.3,
+      "height": -2.679532051086426,
+      "expected": -2.9861889602003924,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -0.4695652173913043,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.98148965184424,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -0.22173913043478244,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.9767903434880885,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.02608695652173898,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.9720910351319363,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.27391304347826084,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.967391726775784,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.5217391304347827,
+      "v": 2.3,
+      "height": -2.6795315742492676,
+      "expected": -2.962692418419632,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 0.7695652173913041,
+      "v": 2.3,
+      "height": -2.6795315742492676,
+      "expected": -2.95799311006348,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.017391304347826,
+      "v": 2.3,
+      "height": -2.679532051086426,
+      "expected": -2.953293801707328,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.2652173913043478,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.948594493351176,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.5130434782608697,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.9438951849950237,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 1.7608695652173916,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.939195876638872,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.0086956521739134,
+      "v": 2.3,
+      "height": -2.6795315742492676,
+      "expected": -2.9344965682827198,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.2565217391304353,
+      "v": 2.3,
+      "height": -2.6795315742492676,
+      "expected": -2.9297972599265676,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.5043478260869563,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.9250979515704154,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 2.752173913043478,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.9203986432142637,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": 3.0,
+      "v": 2.3,
+      "height": -2.6795318126678467,
+      "expected": -2.9156993348581115,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -2.7,
+      "v": 3.15,
+      "height": -2.6795318126678467,
+      "expected": -3.0577483231499705,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -2.4521739130434783,
+      "v": 3.15,
+      "height": -2.679532051086426,
+      "expected": -3.0530490147938187,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -2.2043478260869565,
+      "v": 3.15,
+      "height": -2.6795318126678467,
+      "expected": -3.0483497064376666,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.956521739130435,
+      "v": 3.15,
+      "height": -2.6795318126678467,
+      "expected": -3.0436503980815144,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.7086956521739132,
+      "v": 3.15,
+      "height": -2.6795318126678467,
+      "expected": -3.038951089725362,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.4608695652173913,
+      "v": 3.15,
+      "height": -2.6795318126678467,
+      "expected": -3.03425178136921,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "prior",
+      "u": -1.2130434782608697,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.0295524730130583,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -0.965217391304348,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.024853164656906,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -0.7173913043478262,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.020153856300754,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -0.4695652173913043,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.0154545479446018,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": -0.22173913043478244,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.01075523958845,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 0.02608695652173898,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.006055931232298,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 0.27391304347826084,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.0013566228761457,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 0.5217391304347827,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9966573145199935,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 0.7695652173913041,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9919580061638418,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 1.017391304347826,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9872586978076896,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 1.2652173913043478,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9825593894515374,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 1.5130434782608697,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9778600810953852,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 1.7608695652173916,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9731607727392335,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 2.0086956521739134,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9684614643830813,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 2.2565217391304353,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.963762156026929,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 2.5043478260869563,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.959062847670777,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 2.752173913043478,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9543635393146253,
+      "object": null
+    },
+    {
+      "variant": "prior",
+      "u": 3.0,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.949664230958473,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -2.7,
+      "v": 0.32,
+      "height": -2.9444961547851562,
+      "expected": -2.944665198486413,
+      "object": "1656 upper path scoped to fitted landward edge"
+    },
+    {
+      "variant": "current",
+      "u": -2.4521739130434783,
+      "v": 0.32,
+      "height": -2.9399654865264893,
+      "expected": -2.9399658901302614,
+      "object": "1656 upper path scoped to fitted landward edge"
+    },
+    {
+      "variant": "current",
+      "u": -2.2043478260869565,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.9352665817741093,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -1.956521739130435,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.930567273417957,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -1.7086956521739132,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.925867965061805,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -1.4608695652173913,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.9211686567056527,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -1.2130434782608697,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.916469348349501,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -0.965217391304348,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.911770039993349,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -0.7173913043478262,
+      "v": 0.32,
+      "height": null,
+      "expected": -2.9070707316371966,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -0.4695652173913043,
+      "v": 0.32,
+      "height": -2.9018330574035645,
+      "expected": -2.9023714232810445,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -0.22173913043478244,
+      "v": 0.32,
+      "height": -2.8971340656280518,
+      "expected": -2.8976721149248927,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.02608695652173898,
+      "v": 0.32,
+      "height": -2.892434597015381,
+      "expected": -2.8929728065687406,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.27391304347826084,
+      "v": 0.32,
+      "height": -2.887735605239868,
+      "expected": -2.8882734982125884,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.5217391304347827,
+      "v": 0.32,
+      "height": -2.8830363750457764,
+      "expected": -2.883574189856436,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.7695652173913041,
+      "v": 0.32,
+      "height": -2.8783373832702637,
+      "expected": -2.8788748815002845,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.017391304347826,
+      "v": 0.32,
+      "height": -2.873638153076172,
+      "expected": -2.8741755731441323,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.2652173913043478,
+      "v": 0.32,
+      "height": -2.868941068649292,
+      "expected": -2.86947626478798,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.5130434782608697,
+      "v": 0.32,
+      "height": -2.8642418384552,
+      "expected": -2.864776956431828,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.7608695652173916,
+      "v": 0.32,
+      "height": -2.8595428466796875,
+      "expected": -2.860077648075676,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.0086956521739134,
+      "v": 0.32,
+      "height": -2.8548436164855957,
+      "expected": -2.855378339719524,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.2565217391304353,
+      "v": 0.32,
+      "height": -2.850144386291504,
+      "expected": -2.850679031363372,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.5043478260869563,
+      "v": 0.32,
+      "height": -2.845445394515991,
+      "expected": -2.8459797230072197,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.752173913043478,
+      "v": 0.32,
+      "height": -2.840768337249756,
+      "expected": -2.841280414651068,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 3.0,
+      "v": 0.32,
+      "height": -2.836104393005371,
+      "expected": -2.8365811062949158,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -2.7,
+      "v": 1.1,
+      "height": -2.97507905960083,
+      "expected": -2.975832985496157,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -2.4521739130434783,
+      "v": 1.1,
+      "height": -2.970379590988159,
+      "expected": -2.9711336771400054,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -2.2043478260869565,
+      "v": 1.1,
+      "height": -2.9656829833984375,
+      "expected": -2.9664343687838532,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.956521739130435,
+      "v": 1.1,
+      "height": -2.9609837532043457,
+      "expected": -2.961735060427701,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.7086956521739132,
+      "v": 1.1,
+      "height": -2.956284761428833,
+      "expected": -2.957035752071549,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.4608695652173913,
+      "v": 1.1,
+      "height": -2.9515857696533203,
+      "expected": -2.9523364437153967,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.2130434782608697,
+      "v": 1.1,
+      "height": -2.9468865394592285,
+      "expected": -2.947637135359245,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -0.965217391304348,
+      "v": 1.1,
+      "height": -2.9421873092651367,
+      "expected": -2.942937827003093,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -0.7173913043478262,
+      "v": 1.1,
+      "height": -2.937488079071045,
+      "expected": -2.9382385186469406,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -0.4695652173913043,
+      "v": 1.1,
+      "height": -2.932788848876953,
+      "expected": -2.9335392102907885,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -0.22173913043478244,
+      "v": 1.1,
+      "height": -2.9280898571014404,
+      "expected": -2.9288399019346367,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.02608695652173898,
+      "v": 1.1,
+      "height": -2.9233906269073486,
+      "expected": -2.9241405935784845,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.27391304347826084,
+      "v": 1.1,
+      "height": -2.918694019317627,
+      "expected": -2.9194412852223324,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.5217391304347827,
+      "v": 1.1,
+      "height": -2.913994550704956,
+      "expected": -2.91474197686618,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.7695652173913041,
+      "v": 1.1,
+      "height": -2.9092953205108643,
+      "expected": -2.9100426685100285,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.017391304347826,
+      "v": 1.1,
+      "height": -2.9045958518981934,
+      "expected": -2.9053433601538763,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.2652173913043478,
+      "v": 1.1,
+      "height": -2.89992094039917,
+      "expected": -2.900644051797724,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.5130434782608697,
+      "v": 1.1,
+      "height": -2.895256757736206,
+      "expected": -2.895944743441572,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.7608695652173916,
+      "v": 1.1,
+      "height": -2.8905930519104004,
+      "expected": -2.89124543508542,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.0086956521739134,
+      "v": 1.1,
+      "height": -2.8859291076660156,
+      "expected": -2.886546126729268,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.2565217391304353,
+      "v": 1.1,
+      "height": -2.8812646865844727,
+      "expected": -2.881846818373116,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.5043478260869563,
+      "v": 1.1,
+      "height": -2.876600742340088,
+      "expected": -2.8771475100169637,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.752173913043478,
+      "v": 1.1,
+      "height": -2.871938943862915,
+      "expected": -2.872448201660812,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 3.0,
+      "v": 1.1,
+      "height": -2.8672749996185303,
+      "expected": -2.8677488933046598,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -2.7,
+      "v": 2.3,
+      "height": -3.0227062702178955,
+      "expected": -3.023783427049609,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -2.4521739130434783,
+      "v": 2.3,
+      "height": -3.018007516860962,
+      "expected": -3.019084118693457,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -2.2043478260869565,
+      "v": 2.3,
+      "height": -3.013308525085449,
+      "expected": -3.014384810337305,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.956521739130435,
+      "v": 2.3,
+      "height": -3.0086090564727783,
+      "expected": -3.009685501981153,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.7086956521739132,
+      "v": 2.3,
+      "height": -3.0039100646972656,
+      "expected": -3.0049861936250006,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.4608695652173913,
+      "v": 2.3,
+      "height": -2.999210834503174,
+      "expected": -3.0002868852688485,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.2130434782608697,
+      "v": 2.3,
+      "height": -2.994511604309082,
+      "expected": -2.9955875769126967,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -0.965217391304348,
+      "v": 2.3,
+      "height": -2.989847183227539,
+      "expected": -2.9908882685565445,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -0.7173913043478262,
+      "v": 2.3,
+      "height": -2.9851837158203125,
+      "expected": -2.9861889602003924,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -0.4695652173913043,
+      "v": 2.3,
+      "height": -2.9805192947387695,
+      "expected": -2.98148965184424,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -0.22173913043478244,
+      "v": 2.3,
+      "height": -2.9758553504943848,
+      "expected": -2.9767903434880885,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.02608695652173898,
+      "v": 2.3,
+      "height": -2.971193313598633,
+      "expected": -2.9720910351319363,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.27391304347826084,
+      "v": 2.3,
+      "height": -2.966529607772827,
+      "expected": -2.967391726775784,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.5217391304347827,
+      "v": 2.3,
+      "height": -2.9618654251098633,
+      "expected": -2.962692418419632,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 0.7695652173913041,
+      "v": 2.3,
+      "height": -2.9572014808654785,
+      "expected": -2.95799311006348,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.017391304347826,
+      "v": 2.3,
+      "height": -2.9525375366210938,
+      "expected": -2.953293801707328,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.2652173913043478,
+      "v": 2.3,
+      "height": -2.947873592376709,
+      "expected": -2.948594493351176,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.5130434782608697,
+      "v": 2.3,
+      "height": -2.943209171295166,
+      "expected": -2.9438951849950237,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 1.7608695652173916,
+      "v": 2.3,
+      "height": -2.9385454654693604,
+      "expected": -2.939195876638872,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.0086956521739134,
+      "v": 2.3,
+      "height": -2.9338812828063965,
+      "expected": -2.9344965682827198,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.2565217391304353,
+      "v": 2.3,
+      "height": -2.9292173385620117,
+      "expected": -2.9297972599265676,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.5043478260869563,
+      "v": 2.3,
+      "height": -2.924555540084839,
+      "expected": -2.9250979515704154,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 2.752173913043478,
+      "v": 2.3,
+      "height": -2.919891595840454,
+      "expected": -2.9203986432142637,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": 3.0,
+      "v": 2.3,
+      "height": -2.9152274131774902,
+      "expected": -2.9156993348581115,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -2.7,
+      "v": 3.15,
+      "height": -3.0564606189727783,
+      "expected": -3.0577483231499705,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -2.4521739130434783,
+      "v": 3.15,
+      "height": -3.0517966747283936,
+      "expected": -3.0530490147938187,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -2.2043478260869565,
+      "v": 3.15,
+      "height": -3.0471324920654297,
+      "expected": -3.0483497064376666,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.956521739130435,
+      "v": 3.15,
+      "height": -3.042470932006836,
+      "expected": -3.0436503980815144,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.7086956521739132,
+      "v": 3.15,
+      "height": -3.037806749343872,
+      "expected": -3.038951089725362,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.4608695652173913,
+      "v": 3.15,
+      "height": -3.0331430435180664,
+      "expected": -3.03425178136921,
+      "object": "1703 source-bounded stair and connected landing"
+    },
+    {
+      "variant": "current",
+      "u": -1.2130434782608697,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.0295524730130583,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -0.965217391304348,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.024853164656906,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -0.7173913043478262,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.020153856300754,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -0.4695652173913043,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.0154545479446018,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": -0.22173913043478244,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.01075523958845,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 0.02608695652173898,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.006055931232298,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 0.27391304347826084,
+      "v": 3.15,
+      "height": null,
+      "expected": -3.0013566228761457,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 0.5217391304347827,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9966573145199935,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 0.7695652173913041,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9919580061638418,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 1.017391304347826,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9872586978076896,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 1.2652173913043478,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9825593894515374,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 1.5130434782608697,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9778600810953852,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 1.7608695652173916,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9731607727392335,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 2.0086956521739134,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9684614643830813,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 2.2565217391304353,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.963762156026929,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 2.5043478260869563,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.959062847670777,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 2.752173913043478,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.9543635393146253,
+      "object": null
+    },
+    {
+      "variant": "current",
+      "u": 3.0,
+      "v": 3.15,
+      "height": null,
+      "expected": -2.949664230958473,
+      "object": null
+    }
+  ]
+}

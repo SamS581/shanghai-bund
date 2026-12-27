@@ -1,0 +1,113 @@
+{
+  "limits": "Actual mode-specific source photo RGB, fixed CP959 geometry UV. Local training roof-anchor and alpha silhouette scanline lookup correction, conservative visible source region, residual occlusion and unobserved appearance explicitly inferred. Separate day/night whole-photo reserves excluded.",
+  "atlases": [
+    {
+      "mode": "day",
+      "landmark": "tower",
+      "observedTexels": 341665,
+      "twoSourceColorSupported": 281414,
+      "atlas": [
+        1024,
+        1024
+      ],
+      "coherentPrimary": "day-2-color",
+      "sourceStats": [
+        {
+          "source": "day-2-color",
+          "sourceNativeTexels": 315026
+        },
+        {
+          "source": "commons165",
+          "sourceNativeTexels": 309382
+        }
+      ]
+    },
+    {
+      "mode": "night",
+      "landmark": "tower",
+      "observedTexels": 370874,
+      "twoSourceColorSupported": 332794,
+      "atlas": [
+        1024,
+        1024
+      ],
+      "coherentPrimary": "owner-night-06",
+      "sourceStats": [
+        {
+          "source": "owner-night-00",
+          "sourceNativeTexels": 355389
+        },
+        {
+          "source": "owner-night-02",
+          "sourceNativeTexels": 317150
+        },
+        {
+          "source": "owner-night-04",
+          "sourceNativeTexels": 296989
+        },
+        {
+          "source": "owner-night-05",
+          "sourceNativeTexels": 313592
+        },
+        {
+          "source": "owner-night-06",
+          "sourceNativeTexels": 316036
+        }
+      ]
+    },
+    {
+      "mode": "day",
+      "landmark": "swfc",
+      "observedTexels": 358416,
+      "twoSourceColorSupported": 121634,
+      "atlas": [
+        1536,
+        1024
+      ],
+      "coherentPrimary": "day-2-color",
+      "sourceStats": [
+        {
+          "source": "day-2-color",
+          "sourceNativeTexels": 349354
+        },
+        {
+          "source": "commons165",
+          "sourceNativeTexels": 130696
+        }
+      ]
+    },
+    {
+      "mode": "night",
+      "landmark": "swfc",
+      "observedTexels": 6818,
+      "twoSourceColorSupported": 4691,
+      "atlas": [
+        1536,
+        1024
+      ],
+      "coherentPrimary": "owner-night-06",
+      "sourceStats": [
+        {
+          "source": "owner-night-00",
+          "sourceNativeTexels": 810
+        },
+        {
+          "source": "owner-night-02",
+          "sourceNativeTexels": 1346
+        },
+        {
+          "source": "owner-night-04",
+          "sourceNativeTexels": 3327
+        },
+        {
+          "source": "owner-night-05",
+          "sourceNativeTexels": 4185
+        },
+        {
+          "source": "owner-night-06",
+          "sourceNativeTexels": 4607
+        }
+      ]
+    }
+  ]
+}

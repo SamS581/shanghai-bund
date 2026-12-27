@@ -1,0 +1,93 @@
+{
+  "limits": "Continuous physical local height correction of existing perimeter and upper path, actual measured core near-guard positions; existing lower wall signs and bottom remain fixed, transitions inferred at boundaries. Three independent reserves.",
+  "newObjects": 8,
+  "connectedGuardInterval": [
+    -4.5,
+    5.74
+  ],
+  "matchedOldMaterials": [
+    [
+      "1703 source-bounded stair and connected landing",
+      "1974 local platform structural gate 1703 charcoal observed powd",
+      "guard"
+    ],
+    [
+      "1703 source-bounded stair and connected landing",
+      "1974 local platform structural gate 1703 slender dark metal inf",
+      "guard"
+    ],
+    [
+      "1742 source-constrained long recessed stair and guard",
+      "1974 local platform structural gate 1742 dark iron upper guards",
+      "guard"
+    ]
+  ],
+  "views": [
+    {
+      "row": 64,
+      "variant": "prior",
+      "crop": [
+        305,
+        153,
+        573,
+        407
+      ],
+      "seconds": 17.719508171081543
+    },
+    {
+      "row": 64,
+      "variant": "cell",
+      "crop": [
+        305,
+        153,
+        573,
+        407
+      ],
+      "seconds": 16.38746452331543
+    },
+    {
+      "row": 66,
+      "variant": "prior",
+      "crop": [
+        167,
+        102,
+        713,
+        415
+      ],
+      "seconds": 23.67960476875305
+    },
+    {
+      "row": 66,
+      "variant": "cell",
+      "crop": [
+        167,
+        102,
+        713,
+        415
+      ],
+      "seconds": 26.17783498764038
+    },
+    {
+      "row": 70,
+      "variant": "prior",
+      "crop": [
+        392,
+        155,
+        602,
+        485
+      ],
+      "seconds": 18.387674570083618
+    },
+    {
+      "row": 70,
+      "variant": "cell",
+      "crop": [
+        392,
+        155,
+        602,
+        485
+      ],
+      "seconds": 17.448230981826782
+    }
+  ]
+}

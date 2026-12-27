@@ -1,0 +1,23 @@
+{
+  "limits": "Two existing original-color daytime training images, prior masks not used for local alignment. Manual front roof and portal control annotation from original full-color photos; locally registered UV lookup only, no reserve image used and exact CP959 geometry unchanged. Occluded bottom corners approximate, cross-control validation not whole-photo validation.",
+  "rows": [
+    {
+      "source": "day-2-color",
+      "mode": "affine",
+      "independentControlMedianPx": 5.8034637668416345,
+      "trainingControlMedianPx": 3.2033906920265833,
+      "priorNativeControlMedianPx": 20.954969518295535,
+      "controls": 6,
+      "occludedLowerCornersApproximate": true
+    },
+    {
+      "source": "commons165",
+      "mode": "affine",
+      "independentControlMedianPx": 10.414513444247307,
+      "trainingControlMedianPx": 5.985716127496072,
+      "priorNativeControlMedianPx": 46.74635031884637,
+      "controls": 6,
+      "occludedLowerCornersApproximate": true
+    }
+  ]
+}

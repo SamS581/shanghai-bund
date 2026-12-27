@@ -1,0 +1,10 @@
+# Checkpoint 962 — original night photos and actual local support proof
+
+Selected dusk is still CP959; selected day/night CP945.
+
+* The continuous physical crest and guard candidate renders improved two of three same-camera source comparisons (44.66→43.23, 38.97→36.90, 52.24→52.25). Actual eye-height translation exposed an important remaining issue: the old upper path and landing still have unsupported areas. The 96 physical ray sample audit found 71 valid floor positions, 25 gaps in both original and corrected geometry. Median error on 71 supported samples fell from 25.9 cm to 0.075 cm at the independently measured local ground plane, while lower ground remained exactly unchanged. No selected scene change until the gap, adjoining rail, and floor are physically connected.
+* Recovered five original full-resolution, previously used separate owner-authorized night training images (up to 5712×4284), matched against existing private mode data by actual image pixels. The previous geometry-derived mask had excluded most visible World Financial Center surfaces. Local physical roof/portal UV registration on five training images lowers median six-control errors substantially; leave-one-control-out median residuals 1.6–5.6 preview pixels. Original full-resolution source sampling recovers 284,138 WFC texels, 206,914 supported by at least two source colors (against only 6,818 and 4,691 from old restrictive masked candidate).
+* Actual mode comparisons of the shared two-tower geometry with this stronger WFC texture still regress versus the selected original modes (day 32.09→37.12, two nights 36.72→43.50 and 30.86→35.97), though night improves modestly relative to the first transfer. Retain CP945 and pursue independent external-landmark camera alignment rather than promote distorted color. New local source pose/texture diagnostic explicitly excludes the two target towers.
+* A continuous source-supported core platform and separate far guard are prepared; lower wall preserved, inferred stone completion labeled. Actual reserve and eye-level validation pending.
+
+Private raw photo derivatives and renders remain out of public repository.
