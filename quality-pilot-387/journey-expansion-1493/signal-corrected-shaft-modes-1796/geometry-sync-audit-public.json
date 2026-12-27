@@ -1,0 +1,666 @@
+{
+  "limits": "Read-only exact world-coordinate mesh and face hash after view-layer update of saved file. Excludes material and lighting equivalence; dusk photo surfaces intentionally not transferred.",
+  "modes": {
+    "dusk": {
+      "worldGeometry": {
+        "1651 Bright source-consistent physical crown": {
+          "sha256": "fc7e8ff1cfff8911c6552f7c487bbef7d284bf9137e65b11b3438ba5cb281578",
+          "vertices": 125466,
+          "faces": 138,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1772 Guangming physical visible podium relief": {
+          "sha256": "4b7e6209640b723815c1294ee4eb0882adb20cba8f68bdbc60c45e7b32f8c532",
+          "vertices": 2405,
+          "faces": 3503,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1788 measured bevelled physical shaft": {
+          "sha256": "6f7dc424ef389d10dd4db99d262fbfcbe4324368b7d5dc879c1b5981a42a8e18",
+          "vertices": 111192,
+          "faces": 27798,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1791 connected crown and podium cap": {
+          "sha256": "10dbc293b7736413dfc13164649a60026ddfa849f1c02cdea40a29eec480d5f0",
+          "vertices": 484,
+          "faces": 12,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1794 measured six-sided crown and architectural spire": {
+          "sha256": "d27fda42747f26a8e9154edf0dbb479f8794201460aeee06cabf0d7108fa5a0b",
+          "vertices": 1156,
+          "faces": 289,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1651 retaining edges and inferred non-notch guard": {
+          "sha256": "de05560f7cf5a1ffbb670ac907f4a4da2a43ada818bb2d06edec0dd2a03a9b15",
+          "vertices": 16546,
+          "faces": 10902,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1792 connected graded photographic-pattern stone deck": {
+          "sha256": "2d9a422449f6d1973f19fe4778a4d075073850978b0659af0923e140230eeb5b",
+          "vertices": 3075,
+          "faces": 2928,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1792 continuous stone parapet and solid retaining wall": {
+          "sha256": "bd3fcc9c61881e47f47acf99d3b3369093d6c65966f981ff4b06c7dd1e8b6d69",
+          "vertices": 4264,
+          "faces": 3198,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation": {
+          "sha256": "38d3d878045dba2722d00092f428722f058d529c753deea664f2f91308a26024",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            222.6101837158203,
+            -573.8775634765625,
+            0.8171248435974121
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.001": {
+          "sha256": "0dd180a2047e5988debec0674f0f36470fc4f4df101303ad1ef4a2e9ed9339c9",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            222.6101837158203,
+            -573.8775634765625,
+            2.2761991024017334
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.002": {
+          "sha256": "e71d348f9ae9f0ae8a417f0d7f42dc9060f333d0dee1c878806db063be2c2498",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            222.6101837158203,
+            -573.8775634765625,
+            2.700063705444336
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.003": {
+          "sha256": "d07cacdb3e8a8c6265aefeea5c4bed978e6750fa0aedbd2448d406af89929ab3",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            249.31265258789062,
+            -606.7398681640625,
+            0.002155063673853874
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.004": {
+          "sha256": "96119aa7b0c0bfcecbdd39465eb170aa444ec81359a80de8fa28722b0bfb1338",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            249.31265258789062,
+            -606.7398681640625,
+            1.4612292051315308
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.005": {
+          "sha256": "dc4aed8bab10a50a02ee0046eb040f2a823b320cc4cb218ca58705179c495f5d",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            249.31265258789062,
+            -606.7398681640625,
+            1.8850939273834229
+          ]
+        },
+        "1803 intermediate measured visual mast": {
+          "sha256": "01d7820045101fd33700af02d1cfa776b5f2ab64c6ae1f1e6e5756bae7a6c834",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            235.19139099121094,
+            -590.8983154296875,
+            0.37123364210128784
+          ]
+        },
+        "1803 intermediate measured visual mast.001": {
+          "sha256": "52d18b69fe9b0bbd812181f1d5dfe7130574feda741236b79206890622ad9bbd",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            235.19139099121094,
+            -590.8983154296875,
+            1.8162336349487305
+          ]
+        },
+        "1803 intermediate measured visual mast.002": {
+          "sha256": "8300415c2d2ec829a5e84ca9e0c568c440669d3a8a4593833e70e9182f0f6164",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            235.19139099121094,
+            -590.8983154296875,
+            2.2462337017059326
+          ]
+        },
+        "1803 intermediate photographed plinth body": {
+          "sha256": "02f63fa81acb08fefd29245cb0d46b02aaa28815867510cf20eeb87973060256",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1803 intermediate photographed plinth cap": {
+          "sha256": "9f949a581a4993c2445a4d0acf531c90a369d233955d3747e02264a1304eedcb",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "duskPhotoSurfaceObjects": [
+        "1788 fixed corroborated shaft appearance 1",
+        "1788 fixed corroborated shaft appearance 2",
+        "1788 fixed corroborated shaft appearance 3",
+        "1795 fixed photo crown 1-1",
+        "1795 fixed photo crown 1-2",
+        "1795 fixed photo crown 1-3",
+        "1795 fixed photo crown 2-1",
+        "1795 fixed photo crown 2-2",
+        "1795 fixed photo crown 2-3",
+        "1795 fixed photo crown 4-3",
+        "1795 fixed photo crown 6-1",
+        "1795 fixed photo crown 6-2"
+      ],
+      "matchToDusk": {
+        "1651 Bright source-consistent physical crown": true,
+        "1772 Guangming physical visible podium relief": true,
+        "1788 measured bevelled physical shaft": true,
+        "1791 connected crown and podium cap": true,
+        "1794 measured six-sided crown and architectural spire": true,
+        "1651 retaining edges and inferred non-notch guard": true,
+        "1792 connected graded photographic-pattern stone deck": true,
+        "1792 continuous stone parapet and solid retaining wall": true,
+        "1792 photographed plinth lamp visual approximation": true,
+        "1792 photographed plinth lamp visual approximation.001": true,
+        "1792 photographed plinth lamp visual approximation.002": true,
+        "1792 photographed plinth lamp visual approximation.003": true,
+        "1792 photographed plinth lamp visual approximation.004": true,
+        "1792 photographed plinth lamp visual approximation.005": true,
+        "1803 intermediate measured visual mast": true,
+        "1803 intermediate measured visual mast.001": true,
+        "1803 intermediate measured visual mast.002": true,
+        "1803 intermediate photographed plinth body": true,
+        "1803 intermediate photographed plinth cap": true
+      }
+    },
+    "day": {
+      "worldGeometry": {
+        "1651 Bright source-consistent physical crown": {
+          "sha256": "fc7e8ff1cfff8911c6552f7c487bbef7d284bf9137e65b11b3438ba5cb281578",
+          "vertices": 125466,
+          "faces": 138,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1772 Guangming physical visible podium relief": {
+          "sha256": "4b7e6209640b723815c1294ee4eb0882adb20cba8f68bdbc60c45e7b32f8c532",
+          "vertices": 2405,
+          "faces": 3503,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1788 measured bevelled physical shaft": {
+          "sha256": "6f7dc424ef389d10dd4db99d262fbfcbe4324368b7d5dc879c1b5981a42a8e18",
+          "vertices": 111192,
+          "faces": 27798,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1791 connected crown and podium cap": {
+          "sha256": "10dbc293b7736413dfc13164649a60026ddfa849f1c02cdea40a29eec480d5f0",
+          "vertices": 484,
+          "faces": 12,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1794 measured six-sided crown and architectural spire": {
+          "sha256": "d27fda42747f26a8e9154edf0dbb479f8794201460aeee06cabf0d7108fa5a0b",
+          "vertices": 1156,
+          "faces": 289,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1651 retaining edges and inferred non-notch guard": {
+          "sha256": "de05560f7cf5a1ffbb670ac907f4a4da2a43ada818bb2d06edec0dd2a03a9b15",
+          "vertices": 16546,
+          "faces": 10902,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1792 connected graded photographic-pattern stone deck": {
+          "sha256": "2d9a422449f6d1973f19fe4778a4d075073850978b0659af0923e140230eeb5b",
+          "vertices": 3075,
+          "faces": 2928,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1792 continuous stone parapet and solid retaining wall": {
+          "sha256": "bd3fcc9c61881e47f47acf99d3b3369093d6c65966f981ff4b06c7dd1e8b6d69",
+          "vertices": 4264,
+          "faces": 3198,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation": {
+          "sha256": "38d3d878045dba2722d00092f428722f058d529c753deea664f2f91308a26024",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            222.6101837158203,
+            -573.8775634765625,
+            0.8171248435974121
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.001": {
+          "sha256": "0dd180a2047e5988debec0674f0f36470fc4f4df101303ad1ef4a2e9ed9339c9",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            222.6101837158203,
+            -573.8775634765625,
+            2.2761991024017334
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.002": {
+          "sha256": "e71d348f9ae9f0ae8a417f0d7f42dc9060f333d0dee1c878806db063be2c2498",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            222.6101837158203,
+            -573.8775634765625,
+            2.700063705444336
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.003": {
+          "sha256": "d07cacdb3e8a8c6265aefeea5c4bed978e6750fa0aedbd2448d406af89929ab3",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            249.31265258789062,
+            -606.7398681640625,
+            0.002155063673853874
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.004": {
+          "sha256": "96119aa7b0c0bfcecbdd39465eb170aa444ec81359a80de8fa28722b0bfb1338",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            249.31265258789062,
+            -606.7398681640625,
+            1.4612292051315308
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.005": {
+          "sha256": "dc4aed8bab10a50a02ee0046eb040f2a823b320cc4cb218ca58705179c495f5d",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            249.31265258789062,
+            -606.7398681640625,
+            1.8850939273834229
+          ]
+        },
+        "1803 intermediate measured visual mast": {
+          "sha256": "01d7820045101fd33700af02d1cfa776b5f2ab64c6ae1f1e6e5756bae7a6c834",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            235.19139099121094,
+            -590.8983154296875,
+            0.37123364210128784
+          ]
+        },
+        "1803 intermediate measured visual mast.001": {
+          "sha256": "52d18b69fe9b0bbd812181f1d5dfe7130574feda741236b79206890622ad9bbd",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            235.19139099121094,
+            -590.8983154296875,
+            1.8162336349487305
+          ]
+        },
+        "1803 intermediate measured visual mast.002": {
+          "sha256": "8300415c2d2ec829a5e84ca9e0c568c440669d3a8a4593833e70e9182f0f6164",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            235.19139099121094,
+            -590.8983154296875,
+            2.2462337017059326
+          ]
+        },
+        "1803 intermediate photographed plinth body": {
+          "sha256": "02f63fa81acb08fefd29245cb0d46b02aaa28815867510cf20eeb87973060256",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1803 intermediate photographed plinth cap": {
+          "sha256": "9f949a581a4993c2445a4d0acf531c90a369d233955d3747e02264a1304eedcb",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "duskPhotoSurfaceObjects": [],
+      "matchToDusk": {
+        "1651 Bright source-consistent physical crown": true,
+        "1772 Guangming physical visible podium relief": true,
+        "1788 measured bevelled physical shaft": true,
+        "1791 connected crown and podium cap": true,
+        "1794 measured six-sided crown and architectural spire": true,
+        "1651 retaining edges and inferred non-notch guard": true,
+        "1792 connected graded photographic-pattern stone deck": true,
+        "1792 continuous stone parapet and solid retaining wall": true,
+        "1792 photographed plinth lamp visual approximation": true,
+        "1792 photographed plinth lamp visual approximation.001": true,
+        "1792 photographed plinth lamp visual approximation.002": true,
+        "1792 photographed plinth lamp visual approximation.003": true,
+        "1792 photographed plinth lamp visual approximation.004": true,
+        "1792 photographed plinth lamp visual approximation.005": true,
+        "1803 intermediate measured visual mast": true,
+        "1803 intermediate measured visual mast.001": true,
+        "1803 intermediate measured visual mast.002": true,
+        "1803 intermediate photographed plinth body": true,
+        "1803 intermediate photographed plinth cap": true
+      }
+    },
+    "night": {
+      "worldGeometry": {
+        "1651 Bright source-consistent physical crown": {
+          "sha256": "fc7e8ff1cfff8911c6552f7c487bbef7d284bf9137e65b11b3438ba5cb281578",
+          "vertices": 125466,
+          "faces": 138,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1772 Guangming physical visible podium relief": {
+          "sha256": "4b7e6209640b723815c1294ee4eb0882adb20cba8f68bdbc60c45e7b32f8c532",
+          "vertices": 2405,
+          "faces": 3503,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1788 measured bevelled physical shaft": {
+          "sha256": "6f7dc424ef389d10dd4db99d262fbfcbe4324368b7d5dc879c1b5981a42a8e18",
+          "vertices": 111192,
+          "faces": 27798,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1791 connected crown and podium cap": {
+          "sha256": "10dbc293b7736413dfc13164649a60026ddfa849f1c02cdea40a29eec480d5f0",
+          "vertices": 484,
+          "faces": 12,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1794 measured six-sided crown and architectural spire": {
+          "sha256": "d27fda42747f26a8e9154edf0dbb479f8794201460aeee06cabf0d7108fa5a0b",
+          "vertices": 1156,
+          "faces": 289,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1651 retaining edges and inferred non-notch guard": {
+          "sha256": "de05560f7cf5a1ffbb670ac907f4a4da2a43ada818bb2d06edec0dd2a03a9b15",
+          "vertices": 16546,
+          "faces": 10902,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1792 connected graded photographic-pattern stone deck": {
+          "sha256": "2d9a422449f6d1973f19fe4778a4d075073850978b0659af0923e140230eeb5b",
+          "vertices": 3075,
+          "faces": 2928,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1792 continuous stone parapet and solid retaining wall": {
+          "sha256": "bd3fcc9c61881e47f47acf99d3b3369093d6c65966f981ff4b06c7dd1e8b6d69",
+          "vertices": 4264,
+          "faces": 3198,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation": {
+          "sha256": "38d3d878045dba2722d00092f428722f058d529c753deea664f2f91308a26024",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            222.6101837158203,
+            -573.8775634765625,
+            0.8171248435974121
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.001": {
+          "sha256": "0dd180a2047e5988debec0674f0f36470fc4f4df101303ad1ef4a2e9ed9339c9",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            222.6101837158203,
+            -573.8775634765625,
+            2.2761991024017334
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.002": {
+          "sha256": "e71d348f9ae9f0ae8a417f0d7f42dc9060f333d0dee1c878806db063be2c2498",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            222.6101837158203,
+            -573.8775634765625,
+            2.700063705444336
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.003": {
+          "sha256": "d07cacdb3e8a8c6265aefeea5c4bed978e6750fa0aedbd2448d406af89929ab3",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            249.31265258789062,
+            -606.7398681640625,
+            0.002155063673853874
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.004": {
+          "sha256": "96119aa7b0c0bfcecbdd39465eb170aa444ec81359a80de8fa28722b0bfb1338",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            249.31265258789062,
+            -606.7398681640625,
+            1.4612292051315308
+          ]
+        },
+        "1792 photographed plinth lamp visual approximation.005": {
+          "sha256": "dc4aed8bab10a50a02ee0046eb040f2a823b320cc4cb218ca58705179c495f5d",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            249.31265258789062,
+            -606.7398681640625,
+            1.8850939273834229
+          ]
+        },
+        "1803 intermediate measured visual mast": {
+          "sha256": "01d7820045101fd33700af02d1cfa776b5f2ab64c6ae1f1e6e5756bae7a6c834",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            235.19139099121094,
+            -590.8983154296875,
+            0.37123364210128784
+          ]
+        },
+        "1803 intermediate measured visual mast.001": {
+          "sha256": "52d18b69fe9b0bbd812181f1d5dfe7130574feda741236b79206890622ad9bbd",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            235.19139099121094,
+            -590.8983154296875,
+            1.8162336349487305
+          ]
+        },
+        "1803 intermediate measured visual mast.002": {
+          "sha256": "8300415c2d2ec829a5e84ca9e0c568c440669d3a8a4593833e70e9182f0f6164",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            235.19139099121094,
+            -590.8983154296875,
+            2.2462337017059326
+          ]
+        },
+        "1803 intermediate photographed plinth body": {
+          "sha256": "02f63fa81acb08fefd29245cb0d46b02aaa28815867510cf20eeb87973060256",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1803 intermediate photographed plinth cap": {
+          "sha256": "9f949a581a4993c2445a4d0acf531c90a369d233955d3747e02264a1304eedcb",
+          "vertices": 8,
+          "faces": 6,
+          "worldTranslation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "duskPhotoSurfaceObjects": [],
+      "matchToDusk": {
+        "1651 Bright source-consistent physical crown": true,
+        "1772 Guangming physical visible podium relief": true,
+        "1788 measured bevelled physical shaft": true,
+        "1791 connected crown and podium cap": true,
+        "1794 measured six-sided crown and architectural spire": true,
+        "1651 retaining edges and inferred non-notch guard": true,
+        "1792 connected graded photographic-pattern stone deck": true,
+        "1792 continuous stone parapet and solid retaining wall": true,
+        "1792 photographed plinth lamp visual approximation": true,
+        "1792 photographed plinth lamp visual approximation.001": true,
+        "1792 photographed plinth lamp visual approximation.002": true,
+        "1792 photographed plinth lamp visual approximation.003": true,
+        "1792 photographed plinth lamp visual approximation.004": true,
+        "1792 photographed plinth lamp visual approximation.005": true,
+        "1803 intermediate measured visual mast": true,
+        "1803 intermediate measured visual mast.001": true,
+        "1803 intermediate measured visual mast.002": true,
+        "1803 intermediate photographed plinth body": true,
+        "1803 intermediate photographed plinth cap": true
+      }
+    }
+  }
+}
