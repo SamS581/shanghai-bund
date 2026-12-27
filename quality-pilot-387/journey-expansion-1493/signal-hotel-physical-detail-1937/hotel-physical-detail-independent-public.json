@@ -1,0 +1,62 @@
+{
+  "limits": "Unseen original full photos; masks define conservative masonry evaluation, no fitting or optimization against them. Actual raw renders compare fixed source camera; heldout source may have exposure differences. Relative color and structural-gradient error are not sole photorealism standards.",
+  "views": [
+    {
+      "row": 66,
+      "masonryPixels": 45417,
+      "baseline": {
+        "wholeRGBMAE": 0.10442433862433863,
+        "masonryRGBMAE": 0.08040869208946982,
+        "masonryGradientMAE": 0.17105106576533682
+      },
+      "candidate": {
+        "wholeRGBMAE": 0.1517126050420168,
+        "masonryRGBMAE": 0.169352928656325,
+        "masonryGradientMAE": 0.20372282099127725
+      },
+      "improvementPct": {
+        "wholeRGBMAE": -45.28471718436769,
+        "masonryRGBMAE": -110.61520123706023,
+        "masonryGradientMAE": -19.100585593990086
+      }
+    },
+    {
+      "row": 68,
+      "masonryPixels": 37346,
+      "baseline": {
+        "wholeRGBMAE": 0.10241763149704326,
+        "masonryRGBMAE": 0.08908955609948865,
+        "masonryGradientMAE": 0.19756220510164968
+      },
+      "candidate": {
+        "wholeRGBMAE": 0.1398822906940554,
+        "masonryRGBMAE": 0.17320229935991605,
+        "masonryGradientMAE": 0.23907892375718628
+      },
+      "improvementPct": {
+        "wholeRGBMAE": -36.58028275931543,
+        "masonryRGBMAE": -94.41369667000752,
+        "masonryGradientMAE": -21.01450458815006
+      }
+    },
+    {
+      "row": 69,
+      "masonryPixels": 36158,
+      "baseline": {
+        "wholeRGBMAE": 0.10069727668845314,
+        "masonryRGBMAE": 0.09448737512594506,
+        "masonryGradientMAE": 0.20025651373088962
+      },
+      "candidate": {
+        "wholeRGBMAE": 0.13436444133208836,
+        "masonryRGBMAE": 0.17025100801240164,
+        "masonryGradientMAE": 0.23040623162527768
+      },
+      "improvementPct": {
+        "wholeRGBMAE": -33.434036898334305,
+        "masonryRGBMAE": -80.18386878190759,
+        "masonryGradientMAE": -15.055549171750837
+      }
+    }
+  ]
+}

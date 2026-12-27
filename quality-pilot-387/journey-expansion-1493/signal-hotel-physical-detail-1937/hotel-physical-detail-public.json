@@ -1,0 +1,98 @@
+{
+  "limits": "Original silhouette/geometry stays unchanged; no whole building fit. Disable three blurry flat photo cladding panels only, expose existing actual physical window/trim geometry; training photo masonry color approximates diffuse color, not calibrated reflectance. Independent local material reserves rows 66/68/69, no fitting.",
+  "crop": [
+    820,
+    0,
+    1100,
+    300
+  ],
+  "views": [
+    {
+      "name": "66-baseline",
+      "seconds": 45.5338191986084
+    },
+    {
+      "name": "68-baseline",
+      "seconds": 37.305058002471924
+    },
+    {
+      "name": "69-baseline",
+      "seconds": 72.34433627128601
+    },
+    {
+      "name": "eye-baseline",
+      "seconds": 204.53588128089905
+    },
+    {
+      "name": "66-candidate",
+      "seconds": 38.77042078971863
+    },
+    {
+      "name": "68-candidate",
+      "seconds": 29.75282883644104
+    },
+    {
+      "name": "69-candidate",
+      "seconds": 41.13722109794617
+    },
+    {
+      "name": "eye-candidate",
+      "seconds": 186.26815271377563
+    }
+  ],
+  "hiddenCladding": [
+    "1760 fixed supported hotel wall [9, 10]",
+    "1760 fixed supported hotel wall [10, 11]",
+    "1760 fixed supported hotel wall [11, 0]"
+  ],
+  "materials": [
+    {
+      "name": "1759 Oriental Hotel pale stone",
+      "oldColor": [
+        0.5099999904632568,
+        0.4399999976158142,
+        0.36000001430511475,
+        1.0
+      ],
+      "newTrainingDerivedAlbedoCenter": [
+        0.44520119451622786,
+        0.3712376804741491,
+        0.3277780980565422
+      ],
+      "roughness": 0.73,
+      "physicalGrainApproxM": 0.045454545454545456
+    },
+    {
+      "name": "1759 Oriental Hotel carved stone trim",
+      "oldColor": [
+        0.6000000238418579,
+        0.5299999713897705,
+        0.44999998807907104,
+        1.0
+      ],
+      "newTrainingDerivedAlbedoCenter": [
+        0.4808172900775261,
+        0.40093669491208106,
+        0.35400034590106555
+      ],
+      "roughness": 0.73,
+      "physicalGrainApproxM": 0.045454545454545456
+    },
+    {
+      "name": "1759 Oriental Hotel warm gray glass",
+      "oldBaseColor": [
+        0.10999999940395355,
+        0.125,
+        0.12999999523162842,
+        1.0
+      ],
+      "newApproxGlassBase": [
+        0.125,
+        0.145,
+        0.16
+      ],
+      "roughness": 0.28,
+      "IOR": 1.46
+    }
+  ]
+}
