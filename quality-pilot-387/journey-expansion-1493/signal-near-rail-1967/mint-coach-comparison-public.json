@@ -1,0 +1,33 @@
+{
+  "limits": "Diagnostic source color mask, not geometric ground truth or exact traffic timing. Selection based on representative scenic appearance and support, not dynamic per-pixel agreement.",
+  "views": [
+    {
+      "wholePhotoReserve": 64,
+      "sourceLimePixels": 1527,
+      "views": {
+        "prior": {
+          "cropMAE": 0.1985624153704269,
+          "sourceLimeRegionMAE": 0.25702411067024494
+        },
+        "candidate": {
+          "cropMAE": 0.19551158673316738,
+          "sourceLimeRegionMAE": 0.21697719908744983
+        }
+      }
+    },
+    {
+      "wholePhotoReserve": 66,
+      "sourceLimePixels": 2566,
+      "views": {
+        "prior": {
+          "cropMAE": 0.18879546726855864,
+          "sourceLimeRegionMAE": 0.2553283511378051
+        },
+        "candidate": {
+          "cropMAE": 0.1820648911804523,
+          "sourceLimeRegionMAE": 0.2031737298712678
+        }
+      }
+    }
+  ]
+}
