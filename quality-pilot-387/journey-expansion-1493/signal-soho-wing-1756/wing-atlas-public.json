@@ -1,0 +1,147 @@
+{
+  "limits": "Native training source masks and fixed mapped front plane. At least two corroborating colors within 28 encoded RGB RMS, weak regions fall back to physical materials. No global or local holdout colors. Partial visible upper wall only.",
+  "rows": [
+    {
+      "trainRow": 62,
+      "validTexels": 9940,
+      "nativeSize": [
+        7680,
+        3840
+      ],
+      "maskPolygonLocal": [
+        [
+          129,
+          216
+        ],
+        [
+          208,
+          216
+        ],
+        [
+          202,
+          226
+        ],
+        [
+          190,
+          235
+        ],
+        [
+          175,
+          241
+        ],
+        [
+          165,
+          259
+        ],
+        [
+          133,
+          261
+        ]
+      ]
+    },
+    {
+      "trainRow": 64,
+      "validTexels": 8566,
+      "nativeSize": [
+        7680,
+        3840
+      ],
+      "maskPolygonLocal": [
+        [
+          120,
+          212
+        ],
+        [
+          202,
+          212
+        ],
+        [
+          185,
+          222
+        ],
+        [
+          167,
+          229
+        ],
+        [
+          157,
+          242
+        ],
+        [
+          148,
+          257
+        ],
+        [
+          121,
+          260
+        ]
+      ]
+    },
+    {
+      "trainRow": 68,
+      "validTexels": 7909,
+      "nativeSize": [
+        7680,
+        3840
+      ],
+      "maskPolygonLocal": [
+        [
+          120,
+          207
+        ],
+        [
+          187,
+          207
+        ],
+        [
+          187,
+          218
+        ],
+        [
+          174,
+          227
+        ],
+        [
+          161,
+          239
+        ],
+        [
+          153,
+          248
+        ],
+        [
+          120,
+          250
+        ]
+      ]
+    }
+  ],
+  "supportedTexels": 8086,
+  "totalTexels": 25200,
+  "worldQuadXYZ": [
+    [
+      346.80544816848345,
+      38.946406929527384,
+      792.9891986461381
+    ],
+    [
+      292.8622636338983,
+      38.946406929527384,
+      820.809916168423
+    ],
+    [
+      292.8622636338983,
+      64.54640692952738,
+      820.809916168423
+    ],
+    [
+      346.80544816848345,
+      64.54640692952738,
+      792.9891986461381
+    ]
+  ],
+  "frontEdgeIndices": [
+    3,
+    0
+  ]
+}

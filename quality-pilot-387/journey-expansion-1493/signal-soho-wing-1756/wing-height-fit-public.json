@@ -1,0 +1,131 @@
+{
+  "limits": "Only visible camera-facing horizontal roof-edge height (vertices 3 and 0) assuming mapped footprint and grade. No lateral fit/verified floor count. Training marks from calibrated source 62/64/68; separate local reserves 63/65/67/70, not newly global holdouts. Use mapped adjacent wing only if unique exact proxy isolation. External architect drawings visual references, not textures.",
+  "OSM_way": "1287050298",
+  "OSM_license": "ODbL",
+  "OSM_source": "https://api.openstreetmap.org/api/0.6/way/1287050298/full",
+  "osm_version": "1",
+  "conditional_fit": {
+    "original_polygon_xz": [
+      [
+        292.69010743989577,
+        821.348768880086
+      ],
+      [
+        307.0627706401294,
+        849.2244737599482
+      ],
+      [
+        361.71696407902743,
+        821.0259272498728
+      ],
+      [
+        347.3443008801464,
+        793.1613548401406
+      ]
+    ],
+    "fitted_polygon_xz": [
+      [
+        292.69010743989577,
+        821.348768880086
+      ],
+      [
+        307.0627706401294,
+        849.2244737599482
+      ],
+      [
+        361.71696407902743,
+        821.0259272498728
+      ],
+      [
+        347.3443008801464,
+        793.1613548401406
+      ]
+    ],
+    "baseY": -3.43,
+    "heightM": 68.37640692952739,
+    "roofY": 64.94640692952738,
+    "trainRows": [
+      62,
+      64,
+      68
+    ],
+    "reserveRows": [
+      63,
+      65,
+      67,
+      70
+    ]
+  },
+  "rows": [
+    {
+      "i": 62,
+      "role": "train",
+      "markLocalXY": [
+        200,
+        214
+      ],
+      "predictedY": 213.96988673144514,
+      "errorPx": 0.03011326855485663
+    },
+    {
+      "i": 64,
+      "role": "train",
+      "markLocalXY": [
+        200,
+        210
+      ],
+      "predictedY": 210.20187350554104,
+      "errorPx": 0.20187350554104455
+    },
+    {
+      "i": 68,
+      "role": "train",
+      "markLocalXY": [
+        200,
+        205
+      ],
+      "predictedY": 204.83637117547403,
+      "errorPx": 0.16362882452597205
+    },
+    {
+      "i": 63,
+      "role": "local reserve",
+      "markLocalXY": [
+        200,
+        211
+      ],
+      "predictedY": 211.71258422599075,
+      "errorPx": 0.7125842259907529
+    },
+    {
+      "i": 65,
+      "role": "local reserve",
+      "markLocalXY": [
+        200,
+        209
+      ],
+      "predictedY": 208.90729017703416,
+      "errorPx": 0.09270982296584407
+    },
+    {
+      "i": 67,
+      "role": "local reserve",
+      "markLocalXY": [
+        200,
+        207
+      ],
+      "predictedY": 205.4793191039232,
+      "errorPx": 1.5206808960768115
+    },
+    {
+      "i": 70,
+      "role": "local reserve",
+      "markLocalXY": [
+        205,
+        204
+      ],
+      "predictedY": 202.8005093053396,
+      "errorPx": 1.1994906946603976
+    }
+  ]
+}
