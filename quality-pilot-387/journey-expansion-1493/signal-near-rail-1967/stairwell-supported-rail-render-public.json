@@ -1,0 +1,89 @@
+{
+  "limits": "Isolated actual rail design on existing wall crest, current inaccurate elevation preserved rather than destabilize neighboring platform. Existing geometry other than near guard unchanged. Three whole-photo reserves no training.",
+  "newObjects": 6,
+  "matchedOldMaterials": [
+    [
+      "1703 source-bounded stair and connected landing",
+      "1974 local platform structural gate 1703 charcoal observed powd",
+      "guard"
+    ],
+    [
+      "1703 source-bounded stair and connected landing",
+      "1974 local platform structural gate 1703 slender dark metal inf",
+      "guard"
+    ],
+    [
+      "1742 source-constrained long recessed stair and guard",
+      "1974 local platform structural gate 1742 dark iron upper guards",
+      "guard"
+    ]
+  ],
+  "views": [
+    {
+      "row": 64,
+      "variant": "prior",
+      "crop": [
+        337,
+        127,
+        567,
+        407
+      ],
+      "seconds": 18.275468349456787
+    },
+    {
+      "row": 64,
+      "variant": "cell",
+      "crop": [
+        337,
+        127,
+        567,
+        407
+      ],
+      "seconds": 15.970065355300903
+    },
+    {
+      "row": 66,
+      "variant": "prior",
+      "crop": [
+        236,
+        60,
+        707,
+        415
+      ],
+      "seconds": 26.20774269104004
+    },
+    {
+      "row": 66,
+      "variant": "cell",
+      "crop": [
+        236,
+        60,
+        707,
+        415
+      ],
+      "seconds": 28.837623596191406
+    },
+    {
+      "row": 70,
+      "variant": "prior",
+      "crop": [
+        398,
+        156,
+        586,
+        485
+      ],
+      "seconds": 17.259810209274292
+    },
+    {
+      "row": 70,
+      "variant": "cell",
+      "crop": [
+        398,
+        156,
+        586,
+        485
+      ],
+      "seconds": 19.50596022605896
+    }
+  ]
+}

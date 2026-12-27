@@ -1,0 +1,99 @@
+{
+  "geometry": [
+    {
+      "object": "1971 refined Shanghai Tower physical shell",
+      "vertices": 16641,
+      "polygons": 16384,
+      "worldVertexSHA256": "ed8ce812af1cb6a8793ef1e325c8101851d0a7051a90e3f943e0a80f595e5d0b"
+    },
+    {
+      "object": "1971 refined inferred crown inward closure",
+      "vertices": 129,
+      "polygons": 128,
+      "worldVertexSHA256": "02d8b6224763f9528b4485f2ec605974de627e052d49e8dec8a80be339cfcf9e"
+    },
+    {
+      "object": "1972 refined physical World Financial Center true aperture",
+      "vertices": 21591,
+      "polygons": 5402,
+      "worldVertexSHA256": "7988b76c1a38b35c445713a9ddc127ed8e9d7868d52f611979139d9ef2738514"
+    }
+  ],
+  "views": [
+    {
+      "name": "owner-night-01",
+      "crop": [
+        798,
+        439,
+        971,
+        660
+      ],
+      "nativeSize": [
+        1536,
+        1152
+      ],
+      "geometryRegions": {
+        "1971 refined Shanghai Tower physical shell": [
+          902,
+          464,
+          946,
+          635
+        ],
+        "1972 refined physical World Financial Center true aperture": [
+          823,
+          534,
+          862,
+          621
+        ]
+      },
+      "renders": [
+        {
+          "variant": "prior",
+          "seconds": 11.258292436599731
+        },
+        {
+          "variant": "native",
+          "seconds": 9.792752265930176
+        }
+      ]
+    },
+    {
+      "name": "owner-night-03",
+      "crop": [
+        644,
+        510,
+        835,
+        765
+      ],
+      "nativeSize": [
+        1152,
+        1536
+      ],
+      "geometryRegions": {
+        "1971 refined Shanghai Tower physical shell": [
+          758,
+          535,
+          810,
+          740
+        ],
+        "1972 refined physical World Financial Center true aperture": [
+          669,
+          623,
+          712,
+          725
+        ]
+      },
+      "renders": [
+        {
+          "variant": "prior",
+          "seconds": 10.890340805053711
+        },
+        {
+          "variant": "native",
+          "seconds": 10.505615711212158
+        }
+      ]
+    }
+  ],
+  "limits": "Exact dusk physical meshes with independent mode-specific native source atlas; existing mode lower sections retained, unmeasured crown and aperture reveal explicitly inferred. Fixed whole reserved source camera, geometry region and no reserved color used in training."
+}

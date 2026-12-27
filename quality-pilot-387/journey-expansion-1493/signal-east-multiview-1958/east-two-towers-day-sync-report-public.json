@@ -1,0 +1,62 @@
+{
+  "geometry": [
+    {
+      "object": "1971 refined Shanghai Tower physical shell",
+      "vertices": 16641,
+      "polygons": 16384,
+      "worldVertexSHA256": "ed8ce812af1cb6a8793ef1e325c8101851d0a7051a90e3f943e0a80f595e5d0b"
+    },
+    {
+      "object": "1971 refined inferred crown inward closure",
+      "vertices": 129,
+      "polygons": 128,
+      "worldVertexSHA256": "02d8b6224763f9528b4485f2ec605974de627e052d49e8dec8a80be339cfcf9e"
+    },
+    {
+      "object": "1972 refined physical World Financial Center true aperture",
+      "vertices": 21591,
+      "polygons": 5402,
+      "worldVertexSHA256": "7988b76c1a38b35c445713a9ddc127ed8e9d7868d52f611979139d9ef2738514"
+    }
+  ],
+  "views": [
+    {
+      "name": "day-north-color",
+      "crop": [
+        1285,
+        289,
+        1609,
+        772
+      ],
+      "nativeSize": [
+        2400,
+        1068
+      ],
+      "geometryRegions": {
+        "1971 refined Shanghai Tower physical shell": [
+          1477,
+          314,
+          1584,
+          747
+        ],
+        "1972 refined physical World Financial Center true aperture": [
+          1310,
+          491,
+          1387,
+          706
+        ]
+      },
+      "renders": [
+        {
+          "variant": "prior",
+          "seconds": 24.70736837387085
+        },
+        {
+          "variant": "native",
+          "seconds": 17.789698362350464
+        }
+      ]
+    }
+  ],
+  "limits": "Exact dusk physical meshes with independent mode-specific native source atlas; existing mode lower sections retained, unmeasured crown and aperture reveal explicitly inferred. Fixed whole reserved source camera, geometry region and no reserved color used in training."
+}
