@@ -1,0 +1,60 @@
+{
+  "limits": "Measured four shade centers and source boat landmarks. Rail profiles, pavement fill, hulls, moorings and further visual tree locations inferred, not surveyed. No new navigation or ferry functionality. Reserved 74/76/78 source colors excluded.",
+  "cropXYXY": [
+    0,
+    400,
+    1100,
+    850
+  ],
+  "reserves": [
+    74,
+    76,
+    78
+  ],
+  "views": [
+    {
+      "label": "74-candidate",
+      "seconds": 30.76003408432007
+    },
+    {
+      "label": "76-candidate",
+      "seconds": 29.40716004371643
+    },
+    {
+      "label": "78-candidate",
+      "seconds": 28.891387224197388
+    },
+    {
+      "label": "eye-forward",
+      "seconds": 40.820066928863525
+    }
+  ],
+  "deckFillCells": 421,
+  "inferredDeckAreaM2": 236.8125,
+  "measuredShadeCenters": [
+    [
+      249.12580946056977,
+      1.758535914316489,
+      578.8188553397281
+    ],
+    [
+      256.09199327703806,
+      1.5679657286396798,
+      586.8547713916607
+    ],
+    [
+      262.93943071469096,
+      1.2839332521738394,
+      594.8985388507773
+    ],
+    [
+      269.80590727465767,
+      1.157993235123552,
+      602.9177853607738
+    ]
+  ],
+  "railLongitudinalM": 36.75570616061783,
+  "visualBoatCount": 2,
+  "visualFloatingUnitCount": 4,
+  "newFaces": 5288
+}

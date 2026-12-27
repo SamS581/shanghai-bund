@@ -17,7 +17,8 @@ def look(i):
  q=cams[i];c.location=w(q['C']);c.rotation_euler=(w(q['target'])-c.location).to_track_quat('-Z','Y').to_euler();W,H=q['W'],q['H'];c.data.lens=36*q['F']/W;s.render.resolution_x=W;s.render.resolution_y=H;s.render.use_border=True;s.render.use_crop_to_border=True;x0,y0,x1,y1=crop;s.render.border_min_x=x0/W;s.render.border_max_x=x1/W;s.render.border_min_y=(H-y1)/H;s.render.border_max_y=(H-y0)/H
 def render(name):
  s.render.filepath=str(O/(name+'.png'));t=time.time();bpy.ops.render.render(write_still=True);rep['views'].append({'label':name,'seconds':time.time()-t});(O/'forward-context-render-public.json').write_text(json.dumps(rep,indent=2))
-for i in res:look(i);render(f'{i}-baseline')
+for i in res:
+ if not (O/f'{i}-baseline.png').exists():look(i);render(f'{i}-baseline')
 def mat(n,col,rough=.65,metal=0,emit=0):
  m=bpy.data.materials.new('1876 '+n);m.use_nodes=True;b=m.node_tree.nodes.get('Principled BSDF');b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal
  if emit:b.inputs['Emission Color'].default_value=(*col,1);b.inputs['Emission Strength'].default_value=emit
@@ -99,7 +100,7 @@ vessel(B['outerBoatBowTip'][[0,2]]+ws*1.3,16.,4.8,True);vessel(B['outerBoatBowTi
 # Low white floating scenery with dark sloped front windows and green top, based on the inner observed platform.
 def floatUnit(P,l,wid,top):
  box(loc(P,0,-wid/2,water-.20),xyz(wt*l,0),xyz(ws*wid,0),[0,1.32,0],8)
- box(loc(P,1.0,-wid/2,water+1.0),xyz(wt*(l-1),0),xyz(ws*wid,0),[0,top-water-1],7)
+ box(loc(P,1.0,-wid/2,water+1.0),xyz(wt*(l-1),0),xyz(ws*wid,0),[0,top-water-1,0],7)
  # front slope and dark glazing framed in white
  face([loc(P,0,-wid/2,water+1.15),loc(P,0,wid/2,water+1.15),loc(P,1.0,wid/2,top),loc(P,1.0,-wid/2,top)],7)
  face([loc(P,.13,-wid*.31,water+1.40),loc(P,.13,wid*.31,water+1.40),loc(P,.89,wid*.31,top-.28),loc(P,.89,-wid*.31,top-.28)],9)
