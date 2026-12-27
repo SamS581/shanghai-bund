@@ -1,0 +1,49 @@
+{
+  "limits": "Source-bounded canopy; modeled branch topology, lobed leaf appearance, bark and individual leaf orientation are inferred. No reserve used in fitting. Only two prior tree crowns and branches are replaced; ground, navigation and architecture unchanged.",
+  "actualViews": [
+    {
+      "label": "69-baseline",
+      "seconds": 10.963858604431152
+    },
+    {
+      "label": "70-baseline",
+      "seconds": 11.350358486175537
+    },
+    {
+      "label": "69-candidate",
+      "seconds": 12.921291589736938
+    },
+    {
+      "label": "70-candidate",
+      "seconds": 13.60250449180603
+    },
+    {
+      "label": "eye-candidate",
+      "seconds": 40.23097610473633
+    }
+  ],
+  "trees": [
+    {
+      "name": "B",
+      "branchNodes": 1729,
+      "connectedClusters": 725,
+      "modeledLeaves": 48119,
+      "leafTriangles": 577428,
+      "hiddenPriorObjects": 2
+    },
+    {
+      "name": "A",
+      "branchNodes": 1677,
+      "connectedClusters": 722,
+      "modeledLeaves": 46197,
+      "leafTriangles": 554364,
+      "hiddenPriorObjects": 2
+    }
+  ],
+  "eyeCameraXYZ": [
+    242.58,
+    -0.31612262725830087,
+    581.85
+  ],
+  "eyeBaseline": "Reuse exact CP901 eye-candidate.png"
+}
