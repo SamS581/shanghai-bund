@@ -1,0 +1,65 @@
+{
+  "limits": "Isolated actual geometry alpha only, independent source-only mask. Coverage is not texture accuracy or photorealism.",
+  "views": [
+    {
+      "row": 45,
+      "variants": [
+        {
+          "variant": "tri",
+          "fixedSkylineMaskAlphaCoverage": 0.5882602934926627,
+          "outsideMaskMeanAlpha": 0.02488893006196548
+        },
+        {
+          "variant": "cells",
+          "fixedSkylineMaskAlphaCoverage": 0.7200353324500219,
+          "outsideMaskMeanAlpha": 0.03380265076718239
+        }
+      ]
+    },
+    {
+      "row": 60,
+      "variants": [
+        {
+          "variant": "tri",
+          "fixedSkylineMaskAlphaCoverage": 0.6720702272985317,
+          "outsideMaskMeanAlpha": 0.018842055004275517
+        },
+        {
+          "variant": "cells",
+          "fixedSkylineMaskAlphaCoverage": 0.8798131043416656,
+          "outsideMaskMeanAlpha": 0.029020068315579167
+        }
+      ]
+    },
+    {
+      "row": 73,
+      "variants": [
+        {
+          "variant": "tri",
+          "fixedSkylineMaskAlphaCoverage": 0.5721813373439004,
+          "outsideMaskMeanAlpha": 0.02555736256809589
+        },
+        {
+          "variant": "cells",
+          "fixedSkylineMaskAlphaCoverage": 0.7097268927680236,
+          "outsideMaskMeanAlpha": 0.03512044469154462
+        }
+      ]
+    },
+    {
+      "row": 85,
+      "variants": [
+        {
+          "variant": "tri",
+          "fixedSkylineMaskAlphaCoverage": 0.540056085266031,
+          "outsideMaskMeanAlpha": 0.028985810044701295
+        },
+        {
+          "variant": "cells",
+          "fixedSkylineMaskAlphaCoverage": 0.6638709100215746,
+          "outsideMaskMeanAlpha": 0.03926820802024675
+        }
+      ]
+    }
+  ]
+}

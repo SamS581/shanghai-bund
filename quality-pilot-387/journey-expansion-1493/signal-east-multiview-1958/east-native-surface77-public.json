@@ -1,0 +1,22 @@
+{
+  "primaryTrainingRow": 77,
+  "references": [
+    53,
+    59,
+    68,
+    77
+  ],
+  "rawMapSamples": {
+    "53": 38510,
+    "59": 36305,
+    "68": 26952,
+    "77": 30285
+  },
+  "observedPixels": 40094,
+  "independentDepthMapAgreement": 27414,
+  "boundedInferredPixels": 49997,
+  "vertices": 90091,
+  "triangles": 118979,
+  "completionMaxPixels": 15,
+  "limits": "Surface geometry assembled in fixed world frame from registered training depths, texture is native original training row 59 only. Bounded depth completion is separately tagged. The reconstruction has visible holes and is not validated until independent renders."
+}

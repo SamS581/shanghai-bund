@@ -1,0 +1,39 @@
+{
+  "anchors": [
+    {
+      "anchorTrainingRow": 53,
+      "candidateCells": 119060,
+      "retainedCells": 115952,
+      "retainedObserved": 43960,
+      "retainedSupported": 28387,
+      "duplicateCandidates": 0,
+      "skyConflictCandidates": 3208,
+      "foregroundConflictCandidates": 0,
+      "observedDisocclusionsRetained": 0
+    },
+    {
+      "anchorTrainingRow": 59,
+      "candidateCells": 119229,
+      "retainedCells": 14730,
+      "retainedObserved": 9847,
+      "retainedSupported": 4390,
+      "duplicateCandidates": 65250,
+      "skyConflictCandidates": 4280,
+      "foregroundConflictCandidates": 17886,
+      "observedDisocclusionsRetained": 8558
+    },
+    {
+      "anchorTrainingRow": 77,
+      "candidateCells": 106665,
+      "retainedCells": 10788,
+      "retainedObserved": 9781,
+      "retainedSupported": 3671,
+      "duplicateCandidates": 57284,
+      "skyConflictCandidates": 2009,
+      "foregroundConflictCandidates": 18273,
+      "observedDisocclusionsRetained": 9720
+    }
+  ],
+  "retainedCells": 141470,
+  "limits": "Three training-only fixed cell sets; duplicates/foreground conflicts/known-sky contradictions excluded, farther disocclusions require observed stereo. Mask depth is 16-bit forward distance/2200; no selection against reserved photos yet."
+}

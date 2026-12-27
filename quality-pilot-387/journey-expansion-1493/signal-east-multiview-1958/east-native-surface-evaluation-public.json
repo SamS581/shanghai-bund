@@ -1,0 +1,161 @@
+{
+  "limits": "Same reserved image views, actual offline Cycles, crop and source-only skyline mask. Near fixtures may remain in source mask. Numerical improvements are not a claim of realism.",
+  "rows": [
+    {
+      "reservedPhotoRow": 45,
+      "fixedSkylineMaskPixels": 63956,
+      "variants": [
+        {
+          "name": "current",
+          "wholeCropRGB255MAE": 15.65042465633482,
+          "fixedBuildingMaskRGB255MAE": 47.2060062126045,
+          "baselineChangedPixelFraction": 0.0
+        },
+        {
+          "name": "overlay",
+          "wholeCropRGB255MAE": 14.047867962525174,
+          "fixedBuildingMaskRGB255MAE": 39.16437863531178,
+          "baselineChangedPixelFraction": 0.16538481744155503
+        },
+        {
+          "name": "piecewise-overlay",
+          "wholeCropRGB255MAE": 13.896048507135978,
+          "fixedBuildingMaskRGB255MAE": 38.25288218983885,
+          "baselineChangedPixelFraction": 0.15567638560546362
+        },
+        {
+          "name": "piecewise-isolated",
+          "wholeCropRGB255MAE": 11.853928727782154,
+          "fixedBuildingMaskRGB255MAE": 38.279515083286434,
+          "baselineChangedPixelFraction": 0.24878644602048858
+        },
+        {
+          "name": "cells-isolated",
+          "wholeCropRGB255MAE": 10.859176954732511,
+          "fixedBuildingMaskRGB255MAE": 32.836783622073504,
+          "baselineChangedPixelFraction": 0.2520514841082217
+        }
+      ]
+    },
+    {
+      "reservedPhotoRow": 60,
+      "fixedSkylineMaskPixels": 66982,
+      "variants": [
+        {
+          "name": "current",
+          "wholeCropRGB255MAE": 8.501287978285614,
+          "fixedBuildingMaskRGB255MAE": 14.215376270241755,
+          "baselineChangedPixelFraction": 0.0
+        },
+        {
+          "name": "overlay",
+          "wholeCropRGB255MAE": 7.9878241835215835,
+          "fixedBuildingMaskRGB255MAE": 12.320922038756681,
+          "baselineChangedPixelFraction": 0.1279511426319937
+        },
+        {
+          "name": "isolated",
+          "wholeCropRGB255MAE": 10.888925663251904,
+          "fixedBuildingMaskRGB255MAE": 37.57073044499518,
+          "baselineChangedPixelFraction": 0.25260572629366956
+        },
+        {
+          "name": "piecewise-overlay",
+          "wholeCropRGB255MAE": 8.017809298660362,
+          "fixedBuildingMaskRGB255MAE": 12.391149861156729,
+          "baselineChangedPixelFraction": 0.12792224848962438
+        },
+        {
+          "name": "piecewise-isolated",
+          "wholeCropRGB255MAE": 9.315577445057352,
+          "fixedBuildingMaskRGB255MAE": 29.158983010360988,
+          "baselineChangedPixelFraction": 0.25372471762542687
+        },
+        {
+          "name": "cells-isolated",
+          "wholeCropRGB255MAE": 7.437514228176166,
+          "fixedBuildingMaskRGB255MAE": 19.760751644720468,
+          "baselineChangedPixelFraction": 0.2561859732072498
+        }
+      ]
+    },
+    {
+      "reservedPhotoRow": 73,
+      "fixedSkylineMaskPixels": 63103,
+      "variants": [
+        {
+          "name": "current",
+          "wholeCropRGB255MAE": 8.553087295333157,
+          "fixedBuildingMaskRGB255MAE": 14.815703426672792,
+          "baselineChangedPixelFraction": 0.0
+        },
+        {
+          "name": "overlay",
+          "wholeCropRGB255MAE": 8.61006304176517,
+          "fixedBuildingMaskRGB255MAE": 15.780829226291408,
+          "baselineChangedPixelFraction": 0.12448121880745994
+        },
+        {
+          "name": "isolated",
+          "wholeCropRGB255MAE": 11.704374398038702,
+          "fixedBuildingMaskRGB255MAE": 45.777052332430046,
+          "baselineChangedPixelFraction": 0.2465878644602049
+        },
+        {
+          "name": "piecewise-overlay",
+          "wholeCropRGB255MAE": 8.860385255231591,
+          "fixedBuildingMaskRGB255MAE": 17.056024806004995,
+          "baselineChangedPixelFraction": 0.12249014972419228
+        },
+        {
+          "name": "piecewise-isolated",
+          "wholeCropRGB255MAE": 10.874579283775502,
+          "fixedBuildingMaskRGB255MAE": 40.18728111183304,
+          "baselineChangedPixelFraction": 0.24724717625426845
+        },
+        {
+          "name": "cells-isolated",
+          "wholeCropRGB255MAE": 10.001675860257421,
+          "fixedBuildingMaskRGB255MAE": 34.97929839574452,
+          "baselineChangedPixelFraction": 0.25049120042027845
+        }
+      ]
+    },
+    {
+      "reservedPhotoRow": 85,
+      "fixedSkylineMaskPixels": 60578,
+      "variants": [
+        {
+          "name": "current",
+          "wholeCropRGB255MAE": 17.322536555468,
+          "fixedBuildingMaskRGB255MAE": 46.927503934321585,
+          "baselineChangedPixelFraction": 0.0
+        },
+        {
+          "name": "overlay",
+          "wholeCropRGB255MAE": 16.17180632168812,
+          "fixedBuildingMaskRGB255MAE": 40.3157471909494,
+          "baselineChangedPixelFraction": 0.16871289729445757
+        },
+        {
+          "name": "piecewise-overlay",
+          "wholeCropRGB255MAE": 15.90501619823133,
+          "fixedBuildingMaskRGB255MAE": 38.70980113792685,
+          "baselineChangedPixelFraction": 0.15869713685316522
+        },
+        {
+          "name": "piecewise-isolated",
+          "wholeCropRGB255MAE": 13.491440329218108,
+          "fixedBuildingMaskRGB255MAE": 40.49153708166882,
+          "baselineChangedPixelFraction": 0.25263987391646964
+        },
+        {
+          "name": "cells-isolated",
+          "wholeCropRGB255MAE": 12.780513089922074,
+          "fixedBuildingMaskRGB255MAE": 35.36184203286122,
+          "baselineChangedPixelFraction": 0.2564092461255582
+        }
+      ]
+    }
+  ]
+}
