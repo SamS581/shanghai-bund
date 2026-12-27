@@ -1,0 +1,50 @@
+{
+  "limits": "Pairwise triangulation of rectified training features, reserved whole photographs excluded. Held-out spatial cells, not independent complete cameras; only bounded robust fit accepted. Repetitive windows can produce ambiguities.",
+  "faces": {
+    "10-11": {
+      "triangulatedMatches": 36,
+      "spatialUniqueCells": 28,
+      "heldoutCells": 7,
+      "medianRayGapM": 0.0837981690749276,
+      "previousMedianPlaneResidualM": 5.416015704295554,
+      "proposedMedianPlaneResidualM": 1.5009223081410896,
+      "planeCornerOffsetsM": [
+        8.85090489029292,
+        8.455847144316934,
+        0.12067170724011093,
+        0.5157294532160972
+      ],
+      "fitAccepted": false
+    },
+    "11-0": {
+      "triangulatedMatches": 59,
+      "spatialUniqueCells": 35,
+      "heldoutCells": 9,
+      "medianRayGapM": 0.11662358460141675,
+      "previousMedianPlaneResidualM": 2.1106045025739277,
+      "proposedMedianPlaneResidualM": 2.168332422358067,
+      "planeCornerOffsetsM": [
+        8.494184913145931,
+        0.9395632008678174,
+        2.8682524421033744,
+        10.422874154381487
+      ],
+      "fitAccepted": false
+    },
+    "9-10": {
+      "triangulatedMatches": 517,
+      "spatialUniqueCells": 117,
+      "heldoutCells": 30,
+      "medianRayGapM": 0.11513757227128052,
+      "previousMedianPlaneResidualM": 3.8328965480688213,
+      "proposedMedianPlaneResidualM": 0.603198609416645,
+      "planeCornerOffsetsM": [
+        0.5061538665611056,
+        4.7134440539955555,
+        5.02868356806885,
+        0.8213933806343994
+      ],
+      "fitAccepted": false
+    }
+  }
+}

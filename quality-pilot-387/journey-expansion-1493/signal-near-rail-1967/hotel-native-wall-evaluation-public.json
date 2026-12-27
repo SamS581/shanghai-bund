@@ -1,0 +1,52 @@
+{
+  "limits": "Actual unchanged reserved-photo camera pose and fixed projected physical wall mask. Border rounding resampled conservatively. No new geometry.",
+  "variants": [
+    "prior",
+    "multi",
+    "coherent"
+  ],
+  "rows": [
+    {
+      "reserveRow": 64,
+      "wholeCropMAE255": [
+        29.10715333588468,
+        30.953259344304122,
+        31.25888825105243
+      ],
+      "fixedPhysicalQuadMaskMAE255": [
+        25.033350519893443,
+        27.520189911489215,
+        27.931941221964422
+      ],
+      "maskPixels": 77580
+    },
+    {
+      "reserveRow": 66,
+      "wholeCropMAE255": [
+        25.258555633555634,
+        26.729188604188604,
+        26.986901836901836
+      ],
+      "fixedPhysicalQuadMaskMAE255": [
+        22.579936102736163,
+        24.544569710194235,
+        24.889411589884368
+      ],
+      "maskPixels": 85241
+    },
+    {
+      "reserveRow": 85,
+      "wholeCropMAE255": [
+        67.77874547877403,
+        66.20764959705565,
+        66.89336728218795
+      ],
+      "fixedPhysicalQuadMaskMAE255": [
+        70.1763978441882,
+        67.23279021858362,
+        68.51779912186045
+      ],
+      "maskPixels": 112131
+    }
+  ]
+}

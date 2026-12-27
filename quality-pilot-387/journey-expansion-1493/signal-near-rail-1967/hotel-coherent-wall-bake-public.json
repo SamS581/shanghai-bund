@@ -1,0 +1,230 @@
+{
+  "limits": "Native source colors mapped onto existing physical wall, ray visibility, conservative source agreement, single coherent source per physical face; training-only cross-view agreement, prior atlas fallback. Independent whole-photo checks required, no new geometry claim.",
+  "faces": {
+    "10-11": {
+      "priorDimensions": [
+        51,
+        176
+      ],
+      "newDimensions": [
+        119,
+        410
+      ],
+      "trainingRows": [
+        65,
+        67,
+        73,
+        77,
+        79,
+        81,
+        84,
+        87
+      ],
+      "anchorRow": 81,
+      "smallTrainingAlignmentPx": [
+        [
+          0,
+          0,
+          -0.0068520510638201675
+        ],
+        [
+          0,
+          0,
+          0.004308361330150086
+        ],
+        [
+          0,
+          0,
+          0.12411394053035313
+        ],
+        [
+          0,
+          0,
+          0.14508767547430815
+        ],
+        [
+          0,
+          0,
+          -0.0017760281209592466
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0.058027361351766706
+        ],
+        [
+          0.43592513997212734,
+          3.90583944884699,
+          0.11194409588236867
+        ]
+      ],
+      "corroboratedTexels": 34206,
+      "targetTexels": 48790,
+      "priorAlphaTexels": 39738,
+      "newAlphaTexels": 45811,
+      "reserveRows": [
+        64,
+        66,
+        70,
+        80,
+        85,
+        88
+      ]
+    },
+    "11-0": {
+      "priorDimensions": [
+        204,
+        176
+      ],
+      "newDimensions": [
+        476,
+        410
+      ],
+      "trainingRows": [
+        65,
+        67,
+        73,
+        77,
+        79,
+        81,
+        84,
+        87
+      ],
+      "anchorRow": 79,
+      "smallTrainingAlignmentPx": [
+        [
+          0,
+          0,
+          0.01561845770496645
+        ],
+        [
+          0,
+          0,
+          0.006737522504947803
+        ],
+        [
+          0,
+          0,
+          0.08020600845784316
+        ],
+        [
+          0,
+          0,
+          0.2307244344258014
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          10.333636957190379,
+          -5.750142274340192,
+          0.2878483972799631
+        ],
+        [
+          0,
+          0,
+          0.003382283964274842
+        ],
+        [
+          0,
+          0,
+          -0.02548588396590433
+        ]
+      ],
+      "corroboratedTexels": 142772,
+      "targetTexels": 195160,
+      "priorAlphaTexels": 133598,
+      "newAlphaTexels": 173098,
+      "reserveRows": [
+        64,
+        66,
+        70,
+        80,
+        85,
+        88
+      ]
+    },
+    "9-10": {
+      "priorDimensions": [
+        88,
+        176
+      ],
+      "newDimensions": [
+        206,
+        410
+      ],
+      "trainingRows": [
+        65,
+        67,
+        73,
+        77,
+        79,
+        81,
+        84,
+        87
+      ],
+      "anchorRow": 81,
+      "smallTrainingAlignmentPx": [
+        [
+          0.19111715284977038,
+          -5.289394144773354,
+          0.08301085442181969
+        ],
+        [
+          -0.3823400572503175,
+          -6.920331257465591,
+          0.1444900454071814
+        ],
+        [
+          0,
+          0,
+          0.22885824893237142
+        ],
+        [
+          0,
+          0,
+          0.037334722583022464
+        ],
+        [
+          0,
+          0,
+          -0.031698254073761784
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0.07423635818503685
+        ],
+        [
+          0,
+          0,
+          0.32703595842517125
+        ]
+      ],
+      "corroboratedTexels": 39267,
+      "targetTexels": 84460,
+      "priorAlphaTexels": 39466,
+      "newAlphaTexels": 53334,
+      "reserveRows": [
+        64,
+        66,
+        70,
+        80,
+        85,
+        88
+      ]
+    }
+  }
+}

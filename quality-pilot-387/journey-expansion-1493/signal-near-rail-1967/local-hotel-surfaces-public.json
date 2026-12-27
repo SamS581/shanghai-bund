@@ -1,0 +1,96 @@
+{
+  "limits": "Physical hotel wall surface export. Existing material dimensions and packed status only. No visual color validation.",
+  "objects": {
+    "1759 Oriental Hotel native geometry constrained exterior": {
+      "vertices": 84792,
+      "polygons": 42376,
+      "materials": [
+        {
+          "name": "1759 Oriental Hotel pale stone",
+          "images": []
+        },
+        {
+          "name": "1759 Oriental Hotel carved stone trim",
+          "images": []
+        },
+        {
+          "name": "1759 Oriental Hotel fine dark joint",
+          "images": []
+        },
+        {
+          "name": "1759 Oriental Hotel warm gray glass",
+          "images": []
+        },
+        {
+          "name": "1759 Oriental Hotel roof slab",
+          "images": []
+        },
+        {
+          "name": "1759 Oriental Hotel stone recess",
+          "images": []
+        },
+        {
+          "name": "1759 Oriental Hotel muted room lamps",
+          "images": []
+        }
+      ]
+    },
+    "1760 fixed supported hotel wall [9, 10]": {
+      "vertices": 4,
+      "polygons": 1,
+      "materials": [
+        {
+          "name": "1760 fixed supported hotel wall [9, 10]",
+          "images": [
+            {
+              "name": "orient-wall-9-10-private.png",
+              "size": [
+                88,
+                176
+              ],
+              "packed": true
+            }
+          ]
+        }
+      ]
+    },
+    "1760 fixed supported hotel wall [10, 11]": {
+      "vertices": 4,
+      "polygons": 1,
+      "materials": [
+        {
+          "name": "1760 fixed supported hotel wall [10, 11]",
+          "images": [
+            {
+              "name": "orient-wall-10-11-private.png",
+              "size": [
+                51,
+                176
+              ],
+              "packed": true
+            }
+          ]
+        }
+      ]
+    },
+    "1760 fixed supported hotel wall [11, 0]": {
+      "vertices": 4,
+      "polygons": 1,
+      "materials": [
+        {
+          "name": "1760 fixed supported hotel wall [11, 0]",
+          "images": [
+            {
+              "name": "orient-wall-11-0-private.png",
+              "size": [
+                204,
+                176
+              ],
+              "packed": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "limits": "Existing physical quads and true target-world source visibility. Prior atlas retained wherever new source agreement fails. All six reserve panoramas excluded from new color fit.",
+  "faces": {
+    "9-10": {
+      "name": "1760 fixed supported hotel wall [9, 10]",
+      "priorDimensions": [
+        88,
+        176
+      ],
+      "newDimensions": [
+        206,
+        410
+      ],
+      "trainingViews": [
+        65,
+        67,
+        73,
+        77,
+        79,
+        81,
+        84,
+        87
+      ],
+      "reservedViews": [
+        64,
+        66,
+        70,
+        80,
+        85,
+        88
+      ],
+      "visibleCoarseSamples": {
+        "65": 2738,
+        "67": 2738,
+        "73": 2735,
+        "77": 2738,
+        "79": 2738,
+        "81": 2738,
+        "84": 1808,
+        "87": 1939
+      },
+      "faceAreaM2": 429.7460341711789
+    },
+    "10-11": {
+      "name": "1760 fixed supported hotel wall [10, 11]",
+      "priorDimensions": [
+        51,
+        176
+      ],
+      "newDimensions": [
+        119,
+        410
+      ],
+      "trainingViews": [
+        65,
+        67,
+        73,
+        77,
+        79,
+        81,
+        84,
+        87
+      ],
+      "reservedViews": [
+        64,
+        66,
+        70,
+        80,
+        85,
+        88
+      ],
+      "visibleCoarseSamples": {
+        "65": 1628,
+        "67": 1628,
+        "73": 1615,
+        "77": 1628,
+        "79": 1628,
+        "81": 1628,
+        "84": 1436,
+        "87": 638
+      },
+      "faceAreaM2": 247.5865159951306
+    },
+    "11-0": {
+      "name": "1760 fixed supported hotel wall [11, 0]",
+      "priorDimensions": [
+        204,
+        176
+      ],
+      "newDimensions": [
+        476,
+        410
+      ],
+      "trainingViews": [
+        65,
+        67,
+        73,
+        77,
+        79,
+        81,
+        84,
+        87
+      ],
+      "reservedViews": [
+        64,
+        66,
+        70,
+        80,
+        85,
+        88
+      ],
+      "visibleCoarseSamples": {
+        "65": 6290,
+        "67": 6172,
+        "73": 5839,
+        "77": 5222,
+        "79": 6119,
+        "81": 6030,
+        "84": 3074,
+        "87": 139
+      },
+      "faceAreaM2": 994.282421771512
+    }
+  }
+}
