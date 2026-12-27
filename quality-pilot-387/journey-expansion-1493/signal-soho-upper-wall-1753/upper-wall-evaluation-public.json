@@ -1,0 +1,59 @@
+{
+  "limits": "Frozen upper building crops from two global whole-photo appearance reserves never used in texture baking, RGB error not photometric calibration. No adjustment of holdout alignment.",
+  "rows": [
+    {
+      "reserve": "1778329123243485",
+      "cropXYXY": [
+        422,
+        112,
+        525,
+        249
+      ],
+      "variants": {
+        "prior proxy": {
+          "rawMAE": 0.1657388687173544,
+          "broad2pxMAE": 0.15360388710230022
+        },
+        "initial replacement": {
+          "rawMAE": 0.20357214484782882,
+          "broad2pxMAE": 0.18796718376029015
+        },
+        "physical correction": {
+          "rawMAE": 0.14881034264744095,
+          "broad2pxMAE": 0.125107265658963
+        },
+        "fixed photo wall": {
+          "rawMAE": 0.14002620678347164,
+          "broad2pxMAE": 0.10609745982286911
+        }
+      }
+    },
+    {
+      "reserve": "4152828981687626",
+      "cropXYXY": [
+        417,
+        103,
+        524,
+        241
+      ],
+      "variants": {
+        "prior proxy": {
+          "rawMAE": 0.17353875136220906,
+          "broad2pxMAE": 0.1653491471468459
+        },
+        "initial replacement": {
+          "rawMAE": 0.19689270263164185,
+          "broad2pxMAE": 0.18206169389561358
+        },
+        "physical correction": {
+          "rawMAE": 0.14127022067122932,
+          "broad2pxMAE": 0.11739634102816322
+        },
+        "fixed photo wall": {
+          "rawMAE": 0.13625091736093958,
+          "broad2pxMAE": 0.09661510438027555
+        }
+      }
+    }
+  ]
+}

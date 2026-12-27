@@ -1,0 +1,128 @@
+{
+  "limits": "One bounded upper front wall only, three source training photographs sampled at native resolution on fixed physical plane. Per-training-roof similarity correction compensates residual registration, not exact facade depth. All three source colors must agree within 27 encoded RGB RMS levels; weak texels fall back to physical material. Not a complete tower texture, observed upper fa\u00e7ade only. No global held-out colors used.",
+  "rows": [
+    {
+      "trainRow": 62,
+      "scale": 1.005332007148164,
+      "angleDeg": -1.7247700006473217,
+      "sourceNativeSize": [
+        7680,
+        3840
+      ],
+      "roofOffsetsPx": [
+        [
+          -0.05659427402002848,
+          -0.5955949524044968
+        ],
+        [
+          0.31969456483375325,
+          -3.0378956804963195
+        ]
+      ],
+      "sourceQuadBoundsPx": [
+        [
+          490.14600924570493,
+          131.14969467080783
+        ],
+        [
+          571.1985248663957,
+          204.1004079644988
+        ]
+      ]
+    },
+    {
+      "trainRow": 64,
+      "scale": 0.9924177656366853,
+      "angleDeg": -1.688502300080415,
+      "sourceNativeSize": [
+        7680,
+        3840
+      ],
+      "roofOffsetsPx": [
+        [
+          -0.24461103143806895,
+          1.674188341813334
+        ],
+        [
+          -0.9242998286086959,
+          -0.7388478268993026
+        ]
+      ],
+      "sourceQuadBoundsPx": [
+        [
+          480.1589923663375,
+          128.16356014035628
+        ],
+        [
+          562.148496874302,
+          201.98991900673968
+        ]
+      ]
+    },
+    {
+      "trainRow": 68,
+      "scale": 1.0049443901863848,
+      "angleDeg": -1.5515999908364515,
+      "sourceNativeSize": [
+        7680,
+        3840
+      ],
+      "roofOffsetsPx": [
+        [
+          -0.7312019102432146,
+          3.1770941824142085
+        ],
+        [
+          -0.3522463303056611,
+          0.8171116943231596
+        ]
+      ],
+      "sourceQuadBoundsPx": [
+        [
+          481.2267135506451,
+          121.23156199905702
+        ],
+        [
+          568.0489335666861,
+          199.35376315781835
+        ]
+      ]
+    }
+  ],
+  "quadWorldXYZ": [
+    [
+      335.62720036338624,
+      80.4852522202376,
+      849.9121678089806
+    ],
+    [
+      377.623686926502,
+      80.4852522202376,
+      827.8939470277863
+    ],
+    [
+      377.623686926502,
+      122.9352522202376,
+      827.8939470277863
+    ],
+    [
+      335.62720036338624,
+      122.9352522202376,
+      849.9121678089806
+    ]
+  ],
+  "roofY": 123.4852522202376,
+  "bottomY": 80.4852522202376,
+  "size": [
+    200,
+    180
+  ],
+  "supportedTexels": 26831,
+  "totalTexels": 36000,
+  "medianCrossSourceRMS": 4.152571678161621,
+  "medianRGB": [
+    177.53028869628906,
+    170.53689575195312,
+    167.4947509765625
+  ]
+}
