@@ -1,0 +1,113 @@
+{
+  "limits": "Whole previously held-out legacy mode sources with source alpha (available reference color only). Region extents from selected geometry, fixed. Legacy registration can be imperfect. No final source appearance used for new native atlases.",
+  "rows": [
+    {
+      "mode": "day",
+      "reserve": "day-north-color",
+      "nativeCrop": [
+        1250,
+        547,
+        1897,
+        971
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "availableReferencePixels": 205413,
+          "MAE": [
+            31.108285908551718,
+            31.819130240052967
+          ]
+        },
+        {
+          "region": "1965 gold tower physical cylindrical facade",
+          "availableReferencePixels": 27771,
+          "MAE": [
+            28.051060458751934,
+            34.39175158738732
+          ]
+        },
+        {
+          "region": "1965 selected green upper landmark physical planes",
+          "availableReferencePixels": 20383,
+          "MAE": [
+            44.04541366171156,
+            37.33879540139659
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "night",
+      "reserve": "owner-night-01",
+      "nativeCrop": [
+        826,
+        532,
+        1154,
+        739
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "availableReferencePixels": 34152,
+          "MAE": [
+            34.48740922932771,
+            36.28604474115718
+          ]
+        },
+        {
+          "region": "1965 gold tower physical cylindrical facade",
+          "availableReferencePixels": 4560,
+          "MAE": [
+            30.79203216374269,
+            34.471564327485375
+          ]
+        },
+        {
+          "region": "1965 selected green upper landmark physical planes",
+          "availableReferencePixels": 5050,
+          "MAE": [
+            33.32910891089109,
+            40.19452145214521
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "night",
+      "reserve": "owner-night-03",
+      "nativeCrop": [
+        663,
+        626,
+        1032,
+        856
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "availableReferencePixels": 47703,
+          "MAE": [
+            30.386516571284826,
+            33.014960624419146
+          ]
+        },
+        {
+          "region": "1965 gold tower physical cylindrical facade",
+          "availableReferencePixels": 6025,
+          "MAE": [
+            29.240055325034575,
+            39.823125864453665
+          ]
+        },
+        {
+          "region": "1965 selected green upper landmark physical planes",
+          "availableReferencePixels": 6837,
+          "MAE": [
+            22.74911023353323,
+            28.368972746331234
+          ]
+        }
+      ]
+    }
+  ]
+}

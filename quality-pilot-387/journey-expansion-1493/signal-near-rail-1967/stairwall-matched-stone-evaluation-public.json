@@ -1,0 +1,34 @@
+{
+  "variants": [
+    "prior",
+    "texture patch + fixtures",
+    "matched height-colour continuation + fixtures"
+  ],
+  "rows": [
+    {
+      "row": 64,
+      "wholeCropMAE": [
+        47.44329061522878,
+        45.231157792751134,
+        42.006359272471045
+      ]
+    },
+    {
+      "row": 66,
+      "wholeCropMAE": [
+        44.98562422604976,
+        40.38564674096589,
+        35.8425081616571
+      ]
+    },
+    {
+      "row": 70,
+      "wholeCropMAE": [
+        51.4385775862069,
+        50.305392720306514,
+        49.07546455938697
+      ]
+    }
+  ],
+  "limits": "All same source reserve crops; continuation inferred outside observed stone patch."
+}
