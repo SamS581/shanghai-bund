@@ -1,0 +1,119 @@
+{
+  "additionalCorroboratedLowerTexels": 11884,
+  "trainingRows": [
+    44,
+    47,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68,
+    74,
+    77,
+    80,
+    86,
+    88
+  ],
+  "joinHeightM": 198.5806427001953,
+  "nativeAtlas": [
+    1024,
+    1024
+  ],
+  "observedTexels": 400523,
+  "twoSourceSupportedTexels": 392466,
+  "sourceSamples": [
+    {
+      "row": 44,
+      "sourceObservedTexels": 279399,
+      "additionalLowerDepthTexels": 0
+    },
+    {
+      "row": 47,
+      "sourceObservedTexels": 294649,
+      "additionalLowerDepthTexels": 0
+    },
+    {
+      "row": 53,
+      "sourceObservedTexels": 301254,
+      "additionalLowerDepthTexels": 14931
+    },
+    {
+      "row": 56,
+      "sourceObservedTexels": 278828,
+      "additionalLowerDepthTexels": 0
+    },
+    {
+      "row": 59,
+      "sourceObservedTexels": 311026,
+      "additionalLowerDepthTexels": 16304
+    },
+    {
+      "row": 62,
+      "sourceObservedTexels": 277595,
+      "additionalLowerDepthTexels": 0
+    },
+    {
+      "row": 65,
+      "sourceObservedTexels": 279950,
+      "additionalLowerDepthTexels": 0
+    },
+    {
+      "row": 68,
+      "sourceObservedTexels": 294940,
+      "additionalLowerDepthTexels": 7676
+    },
+    {
+      "row": 74,
+      "sourceObservedTexels": 305425,
+      "additionalLowerDepthTexels": 0
+    },
+    {
+      "row": 77,
+      "sourceObservedTexels": 305707,
+      "additionalLowerDepthTexels": 15787
+    },
+    {
+      "row": 80,
+      "sourceObservedTexels": 305781,
+      "additionalLowerDepthTexels": 0
+    },
+    {
+      "row": 86,
+      "sourceObservedTexels": 297694,
+      "additionalLowerDepthTexels": 0
+    },
+    {
+      "row": 88,
+      "sourceObservedTexels": 297586,
+      "additionalLowerDepthTexels": 0
+    }
+  ],
+  "groups": [
+    {
+      "anchorMapLateral": -79.34539562110969,
+      "observed": 400523,
+      "twoSourceSupported": 392466,
+      "boundedFill": 157561
+    },
+    {
+      "anchorMapLateral": -22.855257753329887,
+      "observed": 400523,
+      "twoSourceSupported": 392466,
+      "boundedFill": 157561
+    },
+    {
+      "anchorMapLateral": 33.63488011444991,
+      "observed": 400523,
+      "twoSourceSupported": 392466,
+      "boundedFill": 157561
+    },
+    {
+      "anchorMapLateral": 90.12501798222974,
+      "observed": 400523,
+      "twoSourceSupported": 392466,
+      "boundedFill": 157561
+    }
+  ],
+  "limits": "Mode-specific captured dusk radiance, native whole training pixels and conservative silhouettes. Unobserved back and lower transition inferred from same-height observed color, with feathered actual native detail. Earlier lower ring joined at approximately 200m and blended over 100m; full roof-contour fit used. Fixed shape, no reserve colors. Four independently measured stereo maps permit additional lower colors only with >=2-source agreement. Full actual rendering pending."
+}

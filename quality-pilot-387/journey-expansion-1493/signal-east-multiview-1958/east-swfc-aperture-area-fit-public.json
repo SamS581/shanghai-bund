@@ -1,0 +1,37 @@
+{
+  "outerFit": [
+    1684.7189797535843,
+    347.811937015184,
+    2.237629782129092,
+    41.934428141084474,
+    2.8213253454520713,
+    4.893027188227503,
+    0.4303512926689181
+  ],
+  "apertureFit": [
+    438.0939510193358,
+    472.1744096766653,
+    45.39923904819137,
+    56.8569041272826,
+    -0.8814639841487387
+  ],
+  "upperThicknessFactor": 0.4303512926689181,
+  "sideTrainingMAE": 1.812866657713511,
+  "sideValidationMAE": 2.177553665081755,
+  "roofValidationMAE": 2.682192786351899,
+  "portalValidationRegionMAE": 3.13685474747699,
+  "portalTrainingAreaMAE": 5.785679743840144,
+  "portalValidationAreaMAE": 13.037928263346354,
+  "earlierPortalValidationAreaMAE": 70.7202377319336,
+  "portalValidationPredictedAreas": [
+    184.73382568359375,
+    166.28257751464844,
+    155.56503295898438
+  ],
+  "actualValidationAreas": [
+    217.0,
+    162.0,
+    153.0
+  ],
+  "limits": "Training-source contour area and physically clear portal fitted with adjusted upper taper, not surveyed structural dimensions. Original prior outer design retained below 382m. Three source-camera validation and untouched whole-photo reserves."
+}

@@ -1,0 +1,95 @@
+{
+  "joinHeightM": 260.0,
+  "matchedOldLowerRing": true,
+  "meshFaces": 5402,
+  "truePortalInteriorFaces": 42,
+  "sourceRows": [
+    44,
+    47,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68,
+    74,
+    77,
+    80,
+    86,
+    88
+  ],
+  "observedTexels": 270925,
+  "twoSourceSupportedTexels": 262197,
+  "atlas": [
+    1536,
+    1024
+  ],
+  "sourceSamples": [
+    {
+      "row": 44,
+      "sourceTexels": 160605,
+      "lowerDepthTexels": 0
+    },
+    {
+      "row": 47,
+      "sourceTexels": 149154,
+      "lowerDepthTexels": 0
+    },
+    {
+      "row": 53,
+      "sourceTexels": 171733,
+      "lowerDepthTexels": 12575
+    },
+    {
+      "row": 56,
+      "sourceTexels": 152865,
+      "lowerDepthTexels": 0
+    },
+    {
+      "row": 59,
+      "sourceTexels": 191958,
+      "lowerDepthTexels": 2949
+    },
+    {
+      "row": 62,
+      "sourceTexels": 155354,
+      "lowerDepthTexels": 0
+    },
+    {
+      "row": 65,
+      "sourceTexels": 146427,
+      "lowerDepthTexels": 0
+    },
+    {
+      "row": 68,
+      "sourceTexels": 148882,
+      "lowerDepthTexels": 1362
+    },
+    {
+      "row": 74,
+      "sourceTexels": 175206,
+      "lowerDepthTexels": 0
+    },
+    {
+      "row": 77,
+      "sourceTexels": 198159,
+      "lowerDepthTexels": 7573
+    },
+    {
+      "row": 80,
+      "sourceTexels": 176114,
+      "lowerDepthTexels": 0
+    },
+    {
+      "row": 86,
+      "sourceTexels": 167403,
+      "lowerDepthTexels": 0
+    },
+    {
+      "row": 88,
+      "sourceTexels": 161728,
+      "lowerDepthTexels": 0
+    }
+  ],
+  "limits": "Original architect-informed physical six-sided shell and a real portal. Actual calibrated training dusk radiance, sky/foreground gates. Unobserved face color and lower transition inferred. Final whole reserves not used."
+}

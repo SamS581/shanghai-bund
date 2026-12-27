@@ -1,0 +1,57 @@
+{
+  "limits": "Texture-only same selected geometry, fixed lower shell world region <=325m, whole source crop, no reserve image fitting.",
+  "rows": [
+    {
+      "row": 52,
+      "wholeCropMAE": [
+        19.694167979178538,
+        19.689641209521575
+      ],
+      "fixedLowerShellMAE": [
+        29.103976927747414,
+        29.103976927747418
+      ],
+      "lowerShellPixels": 15372,
+      "changedFraction": 0.0026641198351261687
+    },
+    {
+      "row": 64,
+      "wholeCropMAE": [
+        16.34721056839595,
+        16.32979622048757
+      ],
+      "fixedLowerShellMAE": [
+        30.421901546744333,
+        30.304318086538245
+      ],
+      "lowerShellPixels": 15107,
+      "changedFraction": 0.005941332519684372
+    },
+    {
+      "row": 70,
+      "wholeCropMAE": [
+        20.265658127021936,
+        20.2483676692936
+      ],
+      "fixedLowerShellMAE": [
+        34.870752320896834,
+        34.69633473462953
+      ],
+      "lowerShellPixels": 15224,
+      "changedFraction": 0.006824958399851338
+    },
+    {
+      "row": 82,
+      "wholeCropMAE": [
+        22.260701459034788,
+        22.26442760942761
+      ],
+      "fixedLowerShellMAE": [
+        30.665973936009006,
+        30.67941724033424
+      ],
+      "lowerShellPixels": 15398,
+      "changedFraction": 0.0084006734006734
+    }
+  ]
+}

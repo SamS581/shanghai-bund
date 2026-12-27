@@ -1,0 +1,70 @@
+{
+  "objects": [
+    {
+      "name": "SWFC physical lower shell",
+      "boundsMap": [
+        [
+          1606.07568359375,
+          -4.0,
+          300.4971618652344
+        ],
+        [
+          1688.051025390625,
+          260.0,
+          382.4725341796875
+        ]
+      ],
+      "vertices": 8,
+      "materials": [
+        "1672 projected 407 east dusk context glass curtainwall"
+      ],
+      "rayHits": 0
+    },
+    {
+      "name": "solid east context 964405392",
+      "boundsMap": [
+        [
+          1036.6400146484375,
+          -3.4000000953674316,
+          460.80999755859375
+        ],
+        [
+          1075.1199951171875,
+          206.10000610351562,
+          500.57000732421875
+        ]
+      ],
+      "vertices": 155,
+      "materials": [
+        "1672 projected 407 east dusk context glass curtainwall"
+      ],
+      "rayHits": 1
+    },
+    {
+      "name": "measured upperLandmarks",
+      "boundsMap": [
+        [
+          1406.531982421875,
+          260.0,
+          252.69259643554688
+        ],
+        [
+          1672.6197509765625,
+          639.615234375,
+          493.0291748046875
+        ]
+      ],
+      "vertices": 104706,
+      "materials": [
+        "1971 selected tower old fragment gate measured upperLandmarks"
+      ],
+      "rayHits": 44
+    }
+  ],
+  "rayHits": {
+    "measured upperLandmarks": 44,
+    "missing": 11,
+    "solid east context 964405392": 1
+  },
+  "limits": "Actual selected mesh raycast; source center not a surveyed absolute landmark."
+}

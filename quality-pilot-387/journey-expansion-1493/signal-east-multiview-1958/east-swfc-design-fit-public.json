@@ -1,0 +1,47 @@
+{
+  "sources": [
+    "https://www.kpf.com/project/shanghai-world-financial-center",
+    "https://www.mori.co.jp/en/press/release/the_shanghai_world_financial_c/",
+    "https://www.skyscraper.org/ten-tops/featured-buildings/"
+  ],
+  "outerFit": [
+    1685.2121402926725,
+    347.8405723534475,
+    2.2396767854976836,
+    41.98467024618449,
+    1.000000003282571,
+    3.999951692547619
+  ],
+  "apertureFit": [
+    436.2844298590464,
+    472.23885690379825,
+    32.354351488569215,
+    63.88630520245525,
+    1.1475222207462639
+  ],
+  "outerSideTrainingMAE": 1.8091512659691154,
+  "outerSideValidationMAE": 2.186978783056497,
+  "roofTrainingMAE": 2.6920078677690604,
+  "roofValidationMAE": 2.6264029810668412,
+  "portalTrainingRegionMAE": 2.440414265259706,
+  "portalValidationRegionMAE": 3.1016067182325617,
+  "holeSourceRows": [
+    44,
+    47,
+    50,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68,
+    71,
+    74,
+    77,
+    80,
+    83,
+    86,
+    88
+  ],
+  "limits": "Original approximate physical architecture; upper edges/portal inferred from actual source masks and fixed known 492m height. Automatic aperture masks and perspective corner assignment require visual review. Final whole-photo reserves excluded."
+}
