@@ -1,0 +1,193 @@
+{
+  "limits": "Fixed candidate 3D silhouette and expanded crop, actual source-only upper tower mask evaluated after rendering, no whole reserve appearance used in fit. Source mask approximates visible building, not exact independent segmentation.",
+  "rows": [
+    {
+      "row": 52,
+      "nativeCrop": [
+        1683,
+        320,
+        1886,
+        908
+      ],
+      "regions": [
+        {
+          "region": "entireCrop",
+          "pixels": 119364,
+          "MAE": [
+            27.840540978296076,
+            20.925290148900288,
+            19.694167979178538
+          ]
+        },
+        {
+          "region": "candidateGeometryMask",
+          "pixels": 40318,
+          "MAE": [
+            31.200638259172912,
+            24.01474940886618,
+            22.73756138697356
+          ]
+        },
+        {
+          "region": "expandedGeometryMask",
+          "pixels": 46848,
+          "MAE": [
+            34.43380720628415,
+            26.51311333105647,
+            24.908391678051004
+          ]
+        },
+        {
+          "region": "referenceTowerSilhouette",
+          "pixels": 31168,
+          "MAE": [
+            30.53942077344285,
+            21.503497176591377,
+            19.885042351129364
+          ]
+        }
+      ]
+    },
+    {
+      "row": 64,
+      "nativeCrop": [
+        1628,
+        321,
+        1829,
+        908
+      ],
+      "regions": [
+        {
+          "region": "entireCrop",
+          "pixels": 117987,
+          "MAE": [
+            22.78563740073059,
+            17.488652704676504,
+            16.34721056839595
+          ]
+        },
+        {
+          "region": "candidateGeometryMask",
+          "pixels": 39607,
+          "MAE": [
+            24.711439896987905,
+            24.6303767852484,
+            23.288223462182607
+          ]
+        },
+        {
+          "region": "expandedGeometryMask",
+          "pixels": 46097,
+          "MAE": [
+            30.014433332610217,
+            26.980381948210653,
+            25.229978812793313
+          ]
+        },
+        {
+          "region": "referenceTowerSilhouette",
+          "pixels": 32196,
+          "MAE": [
+            18.767320992255765,
+            17.363047169420632,
+            15.75475214312337
+          ]
+        }
+      ]
+    },
+    {
+      "row": 70,
+      "nativeCrop": [
+        1606,
+        319,
+        1807,
+        908
+      ],
+      "regions": [
+        {
+          "region": "entireCrop",
+          "pixels": 118389,
+          "MAE": [
+            27.187503343497564,
+            21.428812361508815,
+            20.265658127021936
+          ]
+        },
+        {
+          "region": "candidateGeometryMask",
+          "pixels": 39840,
+          "MAE": [
+            29.211780455153953,
+            26.849255354752348,
+            25.175602409638554
+          ]
+        },
+        {
+          "region": "expandedGeometryMask",
+          "pixels": 46360,
+          "MAE": [
+            34.03971814782859,
+            29.101466781708368,
+            27.056995973540406
+          ]
+        },
+        {
+          "region": "referenceTowerSilhouette",
+          "pixels": 31516,
+          "MAE": [
+            23.171457883826207,
+            18.126993696323563,
+            15.773427253881627
+          ]
+        }
+      ]
+    },
+    {
+      "row": 82,
+      "nativeCrop": [
+        1558,
+        312,
+        1758,
+        905
+      ],
+      "regions": [
+        {
+          "region": "entireCrop",
+          "pixels": 118800,
+          "MAE": [
+            28.557180134680134,
+            23.61613355780023,
+            22.260701459034788
+          ]
+        },
+        {
+          "region": "candidateGeometryMask",
+          "pixels": 40139,
+          "MAE": [
+            29.09478728086566,
+            26.2345349909066,
+            23.3498924570451
+          ]
+        },
+        {
+          "region": "expandedGeometryMask",
+          "pixels": 46689,
+          "MAE": [
+            30.271527197698248,
+            27.387628777656406,
+            24.631354994395537
+          ]
+        },
+        {
+          "region": "referenceTowerSilhouette",
+          "pixels": 32108,
+          "MAE": [
+            26.11766537934471,
+            19.649132095843196,
+            16.134774303392717
+          ]
+        }
+      ]
+    }
+  ]
+}
