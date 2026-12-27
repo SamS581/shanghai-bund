@@ -1,0 +1,134 @@
+{
+  "limits": "Training source rectification on broad appearance-sweep plane; line orientation diagnostic, not independently measured joint spacing or physical reflectance.",
+  "rectifiedSampleM": 0.02,
+  "sourceStatistics": [
+    {
+      "trainingView": 62,
+      "sourceRectifiedPixels": 251438,
+      "lineSegments": 196,
+      "encodedRGBPercentiles": [
+        [
+          93.0,
+          95.0,
+          98.0
+        ],
+        [
+          160.0,
+          161.0,
+          157.0
+        ],
+        [
+          184.0,
+          176.0,
+          171.0
+        ]
+      ]
+    },
+    {
+      "trainingView": 63,
+      "sourceRectifiedPixels": 298653,
+      "lineSegments": 207,
+      "encodedRGBPercentiles": [
+        [
+          141.0,
+          138.0,
+          136.0
+        ],
+        [
+          169.0,
+          165.0,
+          162.0
+        ],
+        [
+          188.0,
+          179.0,
+          176.0
+        ]
+      ]
+    },
+    {
+      "trainingView": 65,
+      "sourceRectifiedPixels": 500402,
+      "lineSegments": 906,
+      "encodedRGBPercentiles": [
+        [
+          110.0,
+          104.0,
+          98.0
+        ],
+        [
+          145.0,
+          140.0,
+          139.0
+        ],
+        [
+          172.0,
+          161.0,
+          156.0
+        ]
+      ]
+    },
+    {
+      "trainingView": 67,
+      "sourceRectifiedPixels": 148734,
+      "lineSegments": 361,
+      "encodedRGBPercentiles": [
+        [
+          110.0,
+          110.0,
+          108.0
+        ],
+        [
+          138.0,
+          134.0,
+          132.0
+        ],
+        [
+          155.0,
+          151.0,
+          151.0
+        ]
+      ]
+    },
+    {
+      "trainingView": 68,
+      "sourceRectifiedPixels": 49798,
+      "lineSegments": 232,
+      "encodedRGBPercentiles": [
+        [
+          112.0,
+          110.0,
+          109.0
+        ],
+        [
+          133.0,
+          130.0,
+          130.0
+        ],
+        [
+          150.0,
+          147.0,
+          146.0
+        ]
+      ]
+    }
+  ],
+  "anglePeaks": [
+    {
+      "angleDeg": 139,
+      "lengthVotes": 7515.371003995915
+    },
+    {
+      "angleDeg": 117,
+      "lengthVotes": 4823.426019484293
+    },
+    {
+      "angleDeg": 94,
+      "lengthVotes": 4351.799156920159
+    },
+    {
+      "angleDeg": 59,
+      "lengthVotes": 2993.4304637296386
+    }
+  ]
+}

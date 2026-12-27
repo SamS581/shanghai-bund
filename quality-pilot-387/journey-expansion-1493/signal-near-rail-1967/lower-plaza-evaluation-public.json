@@ -1,0 +1,103 @@
+{
+  "limits": "Fixed source-only lower plaza polygons and neutral color subset; independently withheld whole photo. Pixel scores are diagnostic, visual and translated view assessment required.",
+  "views": [
+    {
+      "wholePhotoReserve": 64,
+      "sourcePlazaPixels": 59576,
+      "sourceNeutralPixels": 56808,
+      "variants": {
+        "prior": {
+          "wholeCropMAE": 0.16084278024935464,
+          "plazaMAE": 0.1680237074015856,
+          "neutralPlazaMAE": 0.15611979993612243,
+          "neutralDetailMAE": 0.030733710154891014
+        },
+        "actual": {
+          "wholeCropMAE": 0.15877121436810018,
+          "plazaMAE": 0.1636501648687764,
+          "neutralPlazaMAE": 0.15180343742435248,
+          "neutralDetailMAE": 0.029906636103987694
+        },
+        "alternate": {
+          "wholeCropMAE": 0.15998706541440105,
+          "plazaMAE": 0.16621605313715837,
+          "neutralPlazaMAE": 0.15449324545102275,
+          "neutralDetailMAE": 0.029661912471055984
+        },
+        "pbr": {
+          "wholeCropMAE": 0.1637308269713114,
+          "plazaMAE": 0.17086702457716446,
+          "neutralPlazaMAE": 0.15986250670760724,
+          "neutralDetailMAE": 0.031718093901872635
+        },
+        "scan": {
+          "wholeCropMAE": 0.1579730140422182,
+          "plazaMAE": 0.16334688882043127,
+          "neutralPlazaMAE": 0.15207535438716632,
+          "neutralDetailMAE": 0.02948710508644581
+        },
+        "hybrid": {
+          "wholeCropMAE": 0.15772081250800973,
+          "plazaMAE": 0.1611485214469835,
+          "neutralPlazaMAE": 0.14939088483349022,
+          "neutralDetailMAE": 0.028787149116396904
+        },
+        "soft": {
+          "wholeCropMAE": 0.1581826769923656,
+          "plazaMAE": 0.16213178794636784,
+          "neutralPlazaMAE": 0.15045694567551474,
+          "neutralDetailMAE": 0.029207568615674973
+        }
+      }
+    },
+    {
+      "wholePhotoReserve": 66,
+      "sourcePlazaPixels": 66855,
+      "sourceNeutralPixels": 65836,
+      "variants": {
+        "prior": {
+          "wholeCropMAE": 0.1556504360941701,
+          "plazaMAE": 0.1420045821534557,
+          "neutralPlazaMAE": 0.13775543269133403,
+          "neutralDetailMAE": 0.03011450357735157
+        },
+        "actual": {
+          "wholeCropMAE": 0.15268801232867732,
+          "plazaMAE": 0.13749710010397098,
+          "neutralPlazaMAE": 0.133487509267433,
+          "neutralDetailMAE": 0.02986651472747326
+        },
+        "alternate": {
+          "wholeCropMAE": 0.1525845738518373,
+          "plazaMAE": 0.13729893443179877,
+          "neutralPlazaMAE": 0.13334794678954676,
+          "neutralDetailMAE": 0.028815727680921555
+        },
+        "pbr": {
+          "wholeCropMAE": 0.15612699193389729,
+          "plazaMAE": 0.1436047088543492,
+          "neutralPlazaMAE": 0.1404399007714555,
+          "neutralDetailMAE": 0.029369553551077843
+        },
+        "scan": {
+          "wholeCropMAE": 0.14891507639845236,
+          "plazaMAE": 0.13236195981645968,
+          "neutralPlazaMAE": 0.12821471217646385,
+          "neutralDetailMAE": 0.02800484374165535
+        },
+        "hybrid": {
+          "wholeCropMAE": 0.14703970752180467,
+          "plazaMAE": 0.1294727883923993,
+          "neutralPlazaMAE": 0.12578214751886943,
+          "neutralDetailMAE": 0.027411725372076035
+        },
+        "soft": {
+          "wholeCropMAE": 0.14726450914814088,
+          "plazaMAE": 0.12979223888593155,
+          "neutralPlazaMAE": 0.1261300907344731,
+          "neutralDetailMAE": 0.027755027636885643
+        }
+      }
+    }
+  ]
+}
