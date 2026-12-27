@@ -1,0 +1,109 @@
+{
+  "limits": "Distinct approximate real recessed stair structure, source-fit mouth and lower levels; adapted upper approach grade and approximate 10+10 treads. Preserve landward bypass but no collision/navigation certification or new playable shortcut. Existing selected CP847 short outer stair untouched.",
+  "geometry": {
+    "upperClip": {
+      "object": "1656 upper path scoped to fitted landward edge",
+      "originalTriangles": 22177,
+      "newTriangles": 21582,
+      "oldAreaM2": 2374.8496090306508,
+      "newAreaM2": 2297.803767956831,
+      "removedAreaM2": 77.0458410738197,
+      "exactIdentityTriangles": 21177,
+      "newBoundaryVertices": 269,
+      "uvNames": [
+        "upper metric source UV"
+      ],
+      "customNormals": false
+    },
+    "terrainClip": {
+      "object": "1656 continuous graded mapped terrain",
+      "originalTriangles": 48739,
+      "newTriangles": 48763,
+      "oldAreaM2": 8834982.184698874,
+      "newAreaM2": 8834956.571425645,
+      "removedAreaM2": 25.613273229449987,
+      "exactIdentityTriangles": 48717,
+      "newBoundaryVertices": 36,
+      "uvNames": [
+        "1661 metric street UV",
+        "1664 local plaza aligned ST"
+      ],
+      "customNormals": false,
+      "exactAllowedGenericMaterials": [
+        "1651 lower stone and city land, inferred grade",
+        "1651 mapped footway stone backing",
+        "1656 inferred local pale plaza backing"
+      ],
+      "eligibleTriangles": 27,
+      "touchedTriangles": 22,
+      "areaConservationResidual": 2.818406841242904e-09,
+      "clipClearanceM": 0.005,
+      "otherTerrainMaterialTrianglesUntouched": 24864
+    },
+    "newStairTriangles": 16676,
+    "hiddenExactVisitorRootsInsideCavity": [
+      "1664 anonymous standing visitor 039",
+      "1664 anonymous standing visitor 057",
+      "1664 anonymous standing visitor 061",
+      "1664 anonymous standing visitor 069"
+    ]
+  },
+  "actualViews": [
+    {
+      "label": "reserve69-stair-candidate",
+      "seconds": 84.72155857086182,
+      "resolution": [
+        900,
+        650
+      ]
+    },
+    {
+      "label": "reserve70-stair-candidate",
+      "seconds": 72.71200799942017,
+      "resolution": [
+        900,
+        650
+      ]
+    },
+    {
+      "label": "walk-bypass-1",
+      "seconds": 58.119112730026245,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walk-bypass-2",
+      "seconds": 69.87331032752991,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ],
+  "floorAudit": {
+    "samples": 880,
+    "candidateFloorHits": 880,
+    "maxAbsHeightErrorM": 0.0020001800670206293,
+    "otherHits": []
+  },
+  "walkingPositions": [
+    {
+      "local": [
+        22.806917187306055,
+        -5.173744927872805
+      ],
+      "actualGround": -2.1857948303222656,
+      "eyeHeightM": 1.65
+    },
+    {
+      "local": [
+        10.523637930747375,
+        -5.273744927872805
+      ],
+      "actualGround": -2.910339832305908,
+      "eyeHeightM": 1.65
+    }
+  ]
+}

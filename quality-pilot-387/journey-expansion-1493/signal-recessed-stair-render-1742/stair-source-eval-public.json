@@ -1,0 +1,81 @@
+{
+  "limits": "Local source69/70 excluded from new stair geometry fit. Source-visible cavity mask manually marked on the real photos, not a calibrated photometric geometry benchmark; lighting, crowd, masonry and rail differences remain. Major structure visually present; source terminal coping remains inaccurate.",
+  "rows": [
+    {
+      "localReserve": 69,
+      "regionPolygon": [
+        [
+          470,
+          148
+        ],
+        [
+          610,
+          148
+        ],
+        [
+          760,
+          400
+        ],
+        [
+          840,
+          590
+        ],
+        [
+          625,
+          590
+        ],
+        [
+          520,
+          360
+        ]
+      ],
+      "pixels": 88619,
+      "variants": {
+        "prior-native-stone": {
+          "rawCavityMAE": 0.19793629289282524,
+          "broad5pxCavityMAE": 0.17356806607709666,
+          "wholeFrameMAE": 0.14085294452823865
+        },
+        "recessed-stair": {
+          "rawCavityMAE": 0.1505375991973276,
+          "broad5pxCavityMAE": 0.10270793875065694,
+          "wholeFrameMAE": 0.14279412099882688
+        }
+      }
+    },
+    {
+      "localReserve": 70,
+      "regionPolygon": [
+        [
+          515,
+          220
+        ],
+        [
+          650,
+          220
+        ],
+        [
+          730,
+          492
+        ],
+        [
+          480,
+          492
+        ]
+      ],
+      "pixels": 52825,
+      "variants": {
+        "prior-native-stone": {
+          "rawCavityMAE": 0.23145562020359495,
+          "broad5pxCavityMAE": 0.190194991438763,
+          "wholeFrameMAE": 0.17156763979665937
+        },
+        "recessed-stair": {
+          "rawCavityMAE": 0.19600614929675922,
+          "broad5pxCavityMAE": 0.12126484195890193,
+          "wholeFrameMAE": 0.17531785039941902
+        }
+      }
+    }
+  ]
+}
