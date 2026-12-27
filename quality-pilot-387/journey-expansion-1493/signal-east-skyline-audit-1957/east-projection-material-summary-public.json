@@ -1,0 +1,96 @@
+{
+  "limits": "Actual graph and material usage summary, no source texture bytes. Six shared projection materials with two observed appearance groups, over 1112 participating mesh objects; does not establish which layer causes distortion until actual ablation.",
+  "objectCount": 1112,
+  "materials": {
+    "1672 projected 407 east dusk context glass curtainwall": {
+      "users": 202,
+      "groups": [
+        "403 exact source visibility dusk",
+        "1673 three depth gated skyline sources"
+      ],
+      "outputLinks": [
+        {
+          "node": "Mix Shader.001",
+          "from": "Shader",
+          "to": "Material Output",
+          "socket": "Surface"
+        }
+      ]
+    },
+    "1672 projected 407 east dusk context masonry with modeled windo": {
+      "users": 904,
+      "groups": [
+        "403 exact source visibility dusk",
+        "1673 three depth gated skyline sources"
+      ],
+      "outputLinks": [
+        {
+          "node": "Mix Shader.001",
+          "from": "Shader",
+          "to": "Material Output",
+          "socket": "Surface"
+        }
+      ]
+    },
+    "1672 projected 407 east dusk measured eastFacadeLandmarks": {
+      "users": 1,
+      "groups": [
+        "403 exact source visibility dusk",
+        "1673 three depth gated skyline sources"
+      ],
+      "outputLinks": [
+        {
+          "node": "Mix Shader.001",
+          "from": "Shader",
+          "to": "Material Output",
+          "socket": "Surface"
+        }
+      ]
+    },
+    "1672 projected 407 east dusk measured pearlLandmark": {
+      "users": 1,
+      "groups": [
+        "403 exact source visibility dusk",
+        "1673 three depth gated skyline sources"
+      ],
+      "outputLinks": [
+        {
+          "node": "Mix Shader.001",
+          "from": "Shader",
+          "to": "Material Output",
+          "socket": "Surface"
+        }
+      ]
+    },
+    "1672 projected 407 east dusk measured upperLandmarks": {
+      "users": 1,
+      "groups": [
+        "403 exact source visibility dusk",
+        "1673 three depth gated skyline sources"
+      ],
+      "outputLinks": [
+        {
+          "node": "Mix Shader.001",
+          "from": "Shader",
+          "to": "Material Output",
+          "socket": "Surface"
+        }
+      ]
+    },
+    "1672 projected 407 east dusk Pearl structural concrete": {
+      "users": 3,
+      "groups": [
+        "403 exact source visibility dusk",
+        "1673 three depth gated skyline sources"
+      ],
+      "outputLinks": [
+        {
+          "node": "Mix Shader.001",
+          "from": "Shader",
+          "to": "Material Output",
+          "socket": "Surface"
+        }
+      ]
+    }
+  }
+}

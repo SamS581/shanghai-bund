@@ -1,0 +1,35 @@
+{
+  "limits": "Identical 89 mesh/transform/modifier hashes and 25 linked crowd instance matrices across modes. Actual walking default and optional views; no date-specific day/night appearance validation or crowd movement.",
+  "modes": {
+    "day": {
+      "fixturesExact": true,
+      "crowdExact": true,
+      "optionalHiddenDefault": true,
+      "actualViews": [
+        {
+          "name": "selected",
+          "seconds": 34.54885125160217
+        },
+        {
+          "name": "optional-density",
+          "seconds": 33.977227210998535
+        }
+      ]
+    },
+    "night": {
+      "fixturesExact": true,
+      "crowdExact": true,
+      "optionalHiddenDefault": true,
+      "actualViews": [
+        {
+          "name": "selected",
+          "seconds": 38.218934535980225
+        },
+        {
+          "name": "optional-density",
+          "seconds": 48.58891558647156
+        }
+      ]
+    }
+  }
+}
