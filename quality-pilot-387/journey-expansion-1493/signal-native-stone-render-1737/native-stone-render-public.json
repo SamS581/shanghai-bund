@@ -1,0 +1,119 @@
+{
+  "limits": "Local source-only approximate stone appearance under actual physical lighting. Individual source material interiors, no full photo projection; relief and albedo/roughness inferred. Band phase/width approximate, one reserved geometric band differs 1.15m. 9mm optical grout, inferred 1.5mm bevel/2mm recess simulated by bump, not collision geometry. Preserve old material outside measured local scope with smooth blend.",
+  "scopeLocalM": [
+    -10.7,
+    24.7,
+    -10.0,
+    5.0
+  ],
+  "oldMaterialNames": [
+    "1651 upper promenade observed atlas and fine stone"
+  ],
+  "newMaterialNames": [
+    "1737 native local stone on 1651 upper promenade observed atlas "
+  ],
+  "meshVertices": 61306,
+  "meshFaces": 20819,
+  "actualViews": [
+    {
+      "label": "reserve69-baseline",
+      "seconds": 61.55476450920105,
+      "resolution": [
+        900,
+        650
+      ]
+    },
+    {
+      "label": "reserve69-candidate",
+      "seconds": 96.9217038154602,
+      "resolution": [
+        900,
+        650
+      ]
+    },
+    {
+      "label": "reserve70-baseline",
+      "seconds": 63.655617237091064,
+      "resolution": [
+        900,
+        650
+      ]
+    },
+    {
+      "label": "reserve70-candidate",
+      "seconds": 78.10938096046448,
+      "resolution": [
+        900,
+        650
+      ]
+    },
+    {
+      "label": "walk1-baseline",
+      "seconds": 44.79605269432068,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walk1-candidate",
+      "seconds": 59.400553464889526,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walk2-baseline",
+      "seconds": 50.967854022979736,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walk2-candidate",
+      "seconds": 65.98835325241089,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ],
+  "walkingPositions": [
+    {
+      "local": [
+        5.0,
+        -4.6
+      ],
+      "C": [
+        204.02065100381185,
+        -1.307573413848877,
+        533.4736949919662
+      ],
+      "T": [
+        210.5295624047838,
+        -2.057573413848877,
+        543.5550675361338
+      ],
+      "ground": -2.957573413848877
+    },
+    {
+      "local": [
+        15.0,
+        -4.6
+      ],
+      "C": [
+        209.44474383795514,
+        -1.0372239112854005,
+        541.8748387787726
+      ],
+      "T": [
+        215.9536552389271,
+        -1.7872239112854005,
+        551.9562113229402
+      ],
+      "ground": -2.6872239112854004
+    }
+  ]
+}

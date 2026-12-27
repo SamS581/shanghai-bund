@@ -1,0 +1,33 @@
+{
+  "boundST": [
+    7.523637930747375,
+    24.806917187306055,
+    -3.573744927872805,
+    0.8739599335971368
+  ],
+  "rectangleAreaM2": 76.87092517153863,
+  "oldTriCount": 22177,
+  "unchangedTriCount": 21177,
+  "affectedOldTriCount": 1000,
+  "fullyRemovedTriCount": 742,
+  "replacementTriCount": 405,
+  "totalAfterTriCount": 21582,
+  "originalSurfaceAreaM2": 2374.849609030638,
+  "removedSurfaceAreaM2": 77.04584107381966,
+  "removedProjectedTriangleAreaM2": 76.91265590006174,
+  "uniqueRemovedProjectedAreaM2": 76.87092517153866,
+  "areaConservationResidual": 4.050093593832571e-12,
+  "leftBypassWidthMinMedianMaxM": [
+    4.912666468858979,
+    5.078374326627868,
+    5.271000446691796
+  ],
+  "rightBypassWidthMinMedianMaxM": [
+    0.10662886552793449,
+    1.0136787330103372,
+    3.252537241502214
+  ],
+  "sourceCenterlineIntersectsCut": false,
+  "sourceCenterlineDistanceToCutM": 1.7975841370122791,
+  "limits": "Current represented upper mesh only, exact source-supported rectangle. Existing scene may have other geometry filling below; no navigation certification. Barycentric recipe maps each kept/cut triangle vertices to exact original triangle and interpolates every per-corner UV. Actual Blender original mesh n-gons must use matching exported loop-triangle indices. Cut only object 1656 upper path scoped to fitted landward edge, preserve every other object unchanged."
+}

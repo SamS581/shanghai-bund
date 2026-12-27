@@ -1,0 +1,339 @@
+{
+  "description": "Source-constrained bounded related C/D pier and lamp physical candidates; no scene or navigation change. C retained older robust shade axis, D adjusted from closer native observations. Pier faces only partly observed; thickness, hidden edges, plinth detail use A/B construction prior.",
+  "materials": [
+    {
+      "id": 0,
+      "name": "weathered dark grey shaft",
+      "baseColor": [
+        0.11,
+        0.12,
+        0.12
+      ],
+      "roughness": 0.62,
+      "metallic": 0.55,
+      "emissionStrength": 0
+    },
+    {
+      "id": 1,
+      "name": "dark cast lower metal foot",
+      "baseColor": [
+        0.065,
+        0.075,
+        0.075
+      ],
+      "roughness": 0.56,
+      "metallic": 0.63,
+      "emissionStrength": 0
+    },
+    {
+      "id": 2,
+      "name": "grey domed cap",
+      "baseColor": [
+        0.2,
+        0.21,
+        0.2
+      ],
+      "roughness": 0.55,
+      "metallic": 0.55,
+      "emissionStrength": 0
+    },
+    {
+      "id": 3,
+      "name": "opal tapered shade (dusk/night enabled separately)",
+      "baseColor": [
+        0.73,
+        0.75,
+        0.62
+      ],
+      "roughness": 0.22,
+      "metallic": 0.0,
+      "transmissionWeightCandidate": 0.1,
+      "emissionColorCandidate": [
+        1.0,
+        0.94,
+        0.72
+      ],
+      "emissionStrength": 0,
+      "nightEmissionRelativeCandidate": 1.0
+    },
+    {
+      "id": 4,
+      "name": "thin dark taper connector and shade spars",
+      "baseColor": [
+        0.045,
+        0.055,
+        0.053
+      ],
+      "roughness": 0.55,
+      "metallic": 0.6,
+      "emissionStrength": 0
+    },
+    {
+      "id": 5,
+      "name": "light grey mounting plate",
+      "baseColor": [
+        0.42,
+        0.42,
+        0.38
+      ],
+      "roughness": 0.69,
+      "metallic": 0.22,
+      "emissionStrength": 0
+    },
+    {
+      "id": 6,
+      "name": "gray-green weathered stone pier body",
+      "baseColor": [
+        0.27,
+        0.3,
+        0.27
+      ],
+      "roughness": 0.82,
+      "metallic": 0
+    },
+    {
+      "id": 7,
+      "name": "lighter smooth stone coping",
+      "baseColor": [
+        0.34,
+        0.35,
+        0.32
+      ],
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "id": 8,
+      "name": "dark stone plinth / shadow joint",
+      "baseColor": [
+        0.19,
+        0.21,
+        0.19
+      ],
+      "roughness": 0.86,
+      "metallic": 0
+    }
+  ],
+  "candidates": {
+    "C": {
+      "axisXZ": [
+        202.3333295230557,
+        508.1326925753207
+      ],
+      "capTopY": 1.3206604811875369,
+      "lowerRimY": 0.6793395806690089,
+      "lensWidthM": 0.5650242647566808,
+      "pierTopY": -1.5837290661089913,
+      "pierBodyBottomY": -2.944898220334765,
+      "pierHeightM": 1.3611691542257736,
+      "pierLengthM": 1.4437414375875837,
+      "pierWidthM": 0.5399994008078064,
+      "capThicknessM": 0.0804668126271038,
+      "footprintCapXZ": [
+        [
+          202.39888924690476,
+          507.50177370791107
+        ],
+        [
+          203.20910846967294,
+          508.75668736765954
+        ],
+        [
+          202.71344148964133,
+          509.07670851986654
+        ],
+        [
+          201.90322226687314,
+          507.8217948601181
+        ]
+      ],
+      "pathSupportSamples": 45,
+      "groundYRangeM": [
+        -2.919898220334765,
+        -2.914245685322433
+      ],
+      "plateInsideCoping": true,
+      "trainPierMedianPx": 2.3185090978244056,
+      "trainPierMaxPx": 7.462279995449356,
+      "reservePierMedianPx": 6.086414306941735,
+      "reservePierMaxPx": 6.636784457869225,
+      "pierReserveIDs": [
+        64
+      ],
+      "pierMesh": {
+        "vertices": 24,
+        "triangles": 36,
+        "degenerateBelow1e-9M2": 0,
+        "boundsXYZ": [
+          [
+            201.90322875976562,
+            -2.9448981285095215,
+            507.50177001953125
+          ],
+          [
+            203.2091064453125,
+            -1.5837290287017822,
+            509.07672119140625
+          ]
+        ],
+        "materials": [
+          6,
+          7,
+          8
+        ]
+      },
+      "poleShadeMesh": {
+        "vertices": 1336,
+        "triangles": 2568,
+        "degenerateBelow1e-9M2": 0,
+        "boundsXYZ": [
+          [
+            202.03587341308594,
+            -1.6197290420532227,
+            507.8352355957031
+          ],
+          [
+            202.63079833984375,
+            1.3206604719161987,
+            508.43017578125
+          ]
+        ],
+        "materials": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "stoneColorEvidence": {
+        "sampleCount": 316,
+        "medianSRGB": [
+          110.0,
+          116.0,
+          108.0
+        ]
+      },
+      "lightTrialXYZ": [
+        202.3333295230557,
+        1.0000000309282728,
+        508.1326925753207
+      ],
+      "nightLightTrialBlenderW": 230,
+      "nightLightNote": "230 Blender W is prior selected visual-render parameter, not photometric measurement or actual wattage. Use same warm opal material and prior visual radius, only trial if local rail/ground remains coherent.",
+      "railOverlapNote": "Actual photos show guardrail ends joining the stone pier cap/body; current selected old rail mesh was not exported for collision check. Do not remove rail beyond exact candidate footprint; integrator must test actual geometry and scoped intersections. No new navigation/access claim."
+    },
+    "D": {
+      "axisXZ": [
+        207.2721322,
+        514.86933781
+      ],
+      "capTopY": 1.26321518,
+      "lowerRimY": 0.70867808,
+      "lensWidthM": 0.60842498453636,
+      "pierTopY": -1.7372031977815487,
+      "pierBodyBottomY": -2.970498336704243,
+      "pierHeightM": 1.233295138922694,
+      "pierLengthM": 1.5999992583657054,
+      "pierWidthM": 0.5400004628423886,
+      "capThicknessM": 0.15999999999999998,
+      "footprintCapXZ": [
+        [
+          207.1064314309191,
+          513.8832704425909
+        ],
+        [
+          208.00140634628343,
+          515.2694585443562
+        ],
+        [
+          207.5057384740213,
+          515.5894802726207
+        ],
+        [
+          206.61076355865697,
+          514.2032921708553
+        ]
+      ],
+      "pathSupportSamples": 45,
+      "groundYRangeM": [
+        -2.945498336704243,
+        -2.940183965006893
+      ],
+      "plateInsideCoping": true,
+      "trainPierMedianPx": 2.8865532071600115,
+      "trainPierMaxPx": 6.492636488374067,
+      "reservePierMedianPx": 7.584366475421271,
+      "reservePierMaxPx": 8.027691212059558,
+      "pierReserveIDs": [
+        67
+      ],
+      "pierMesh": {
+        "vertices": 24,
+        "triangles": 36,
+        "degenerateBelow1e-9M2": 0,
+        "boundsXYZ": [
+          [
+            206.6107635498047,
+            -2.9704983234405518,
+            513.88330078125
+          ],
+          [
+            208.00140380859375,
+            -1.7372032403945923,
+            515.5894775390625
+          ]
+        ],
+        "materials": [
+          6,
+          7,
+          8
+        ]
+      },
+      "poleShadeMesh": {
+        "vertices": 1336,
+        "triangles": 2568,
+        "degenerateBelow1e-9M2": 0,
+        "boundsXYZ": [
+          [
+            206.9518280029297,
+            -1.7732032537460327,
+            514.5490112304688
+          ],
+          [
+            207.59243774414062,
+            1.263215184211731,
+            515.189697265625
+          ]
+        ],
+        "materials": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "stoneColorEvidence": {
+        "sampleCount": 591,
+        "medianSRGB": [
+          110.0,
+          123.0,
+          113.0
+        ]
+      },
+      "lightTrialXYZ": [
+        207.2721322,
+        0.9859466299999999,
+        514.86933781
+      ],
+      "nightLightTrialBlenderW": 230,
+      "nightLightNote": "230 Blender W is prior selected visual-render parameter, not photometric measurement or actual wattage. Use same warm opal material and prior visual radius, only trial if local rail/ground remains coherent.",
+      "railOverlapNote": "Actual photos show guardrail ends joining the stone pier cap/body; current selected old rail mesh was not exported for collision check. Do not remove rail beyond exact candidate footprint; integrator must test actual geometry and scoped intersections. No new navigation/access claim."
+    }
+  },
+  "sourceObservations": "fit_piers.py; native 62\u201370 crops private; C pier train62/63/65 reserve64; D train62\u201366 reserve67; original longitudinal shade and new direct shade screen separately documented.",
+  "limits": "The model retains actual shadowed visual stone color and measured front/cap anchors, but shade profile and unseen pier details are inferred. Ground is exact selected CP864 representation, not a survey. Pole cap transforms are bounded; D close-view training improved substantially with slight heldout degradation, require actual render. No unsupported floating lights."
+}

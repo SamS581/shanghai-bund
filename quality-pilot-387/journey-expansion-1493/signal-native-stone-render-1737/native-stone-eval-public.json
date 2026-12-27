@@ -1,0 +1,121 @@
+{
+  "limits": "Local source-photo color checks exclude new material fitting; static rectangle only; not globally withheld photos, photometric calibration or geometry validation. Missing staircase and actual differing pedestrians are visible independently of paving. Raw noise may inflate high-pass metric.",
+  "rows": [
+    {
+      "view": 69,
+      "boxes": [
+        [
+          185,
+          305,
+          285,
+          375
+        ],
+        [
+          377,
+          313,
+          469,
+          438
+        ],
+        [
+          88,
+          522,
+          239,
+          624
+        ],
+        [
+          374,
+          514,
+          478,
+          615
+        ]
+      ],
+      "pixels": 44406,
+      "variants": {
+        "baseline": {
+          "fixedPixelMAE": 0.061285423656168465,
+          "broad5pxMAE": 0.051102460097765444,
+          "medianRGB": [
+            0.48627450980392156,
+            0.5058823529411764,
+            0.5333333333333333
+          ],
+          "highPassLumaStd": 0.016070215787238173
+        },
+        "candidate": {
+          "fixedPixelMAE": 0.058738279199743074,
+          "broad5pxMAE": 0.04307919692311716,
+          "medianRGB": [
+            0.5058823529411764,
+            0.5215686274509804,
+            0.5647058823529412
+          ],
+          "highPassLumaStd": 0.029661398440224328
+        }
+      },
+      "sourceMedianRGB": [
+        0.5294117647058824,
+        0.5372549019607843,
+        0.5686274509803921
+      ],
+      "sourceHighPassLumaStd": 0.030957252368105738
+    },
+    {
+      "view": 70,
+      "boxes": [
+        [
+          251,
+          287,
+          389,
+          351
+        ],
+        [
+          243,
+          358,
+          398,
+          414
+        ],
+        [
+          224,
+          440,
+          366,
+          478
+        ],
+        [
+          204,
+          509,
+          341,
+          600
+        ]
+      ],
+      "pixels": 35375,
+      "variants": {
+        "baseline": {
+          "fixedPixelMAE": 0.08084447215871038,
+          "broad5pxMAE": 0.06705248130067884,
+          "medianRGB": [
+            0.49019607843137253,
+            0.5098039215686274,
+            0.5411764705882353
+          ],
+          "highPassLumaStd": 0.020839925007403528
+        },
+        "candidate": {
+          "fixedPixelMAE": 0.07621914593870528,
+          "broad5pxMAE": 0.06065628483780509,
+          "medianRGB": [
+            0.49411764705882355,
+            0.5137254901960784,
+            0.5529411764705883
+          ],
+          "highPassLumaStd": 0.026817649516373953
+        }
+      },
+      "sourceMedianRGB": [
+        0.5725490196078431,
+        0.5725490196078431,
+        0.611764705882353
+      ],
+      "sourceHighPassLumaStd": 0.03882196143325182
+    }
+  ]
+}
