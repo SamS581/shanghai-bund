@@ -1,0 +1,48 @@
+{
+  "limits": "Local measured stone parapet anchored to one lamp plinth and independently recovered raised deck join. Only locally bounded existing matte iron/cable faces clipped. Temporary end returns and floor underlay inferred. No route navigation change. Training-only fixed floor color for supported pixels; no reserve color.",
+  "localReserves": [
+    70,
+    72
+  ],
+  "cropXYXY": [
+    200,
+    470,
+    1050,
+    800
+  ],
+  "actualViews": [
+    {
+      "label": "70-baseline",
+      "reusedExactCP885": true
+    },
+    {
+      "label": "72-baseline",
+      "reusedExactCP885": true
+    },
+    {
+      "label": "70-candidate",
+      "seconds": 47.30847144126892
+    },
+    {
+      "label": "72-candidate",
+      "seconds": 43.55460596084595
+    },
+    {
+      "label": "actual-translated73",
+      "seconds": 60.546684980392456
+    }
+  ],
+  "clippedRailFaces": 733,
+  "retainedEndFragments": 76,
+  "signedOffsetRangeM": [
+    2.6750000000000003,
+    7.140625
+  ],
+  "supportTexels": 10647,
+  "deckQuads": 24,
+  "wallLengthM": 12.961860172568676,
+  "physicalJoinHeightDifferenceRangeM": [
+    -0.2489293295696795,
+    0.158688659016744
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "limits": "Predeclared geometry-projected wall and additional deck regions, neutral gray source mask excludes most moving people/colored vehicles but not perfect. Independent source views 70 and 72; no reserve colors used in construction. Whole crop included.",
+  "rows": [
+    {
+      "reserve": 70,
+      "maskPixels": {
+        "wall": 22689,
+        "deck": 58171,
+        "combined": 80782
+      },
+      "variants": {
+        "prior narrow deck": {
+          "wholeCropMAE": 0.16991338529470015,
+          "wallRawMAE": 0.23210913583703713,
+          "wallBroadMAE": 0.22234642260332585,
+          "deckRawMAE": 0.14969849428600351,
+          "deckBroadMAE": 0.1418477610891723,
+          "combinedRawMAE": 0.1728026838309123,
+          "combinedBroadMAE": 0.16440960658825826
+        },
+        "corrected stone deck": {
+          "wholeCropMAE": 0.14589882679156035,
+          "wallRawMAE": 0.07209280821059527,
+          "wallBroadMAE": 0.052306720755622635,
+          "deckRawMAE": 0.09054479114595992,
+          "deckBroadMAE": 0.08462214745887259,
+          "combinedRawMAE": 0.08540291526148887,
+          "combinedBroadMAE": 0.07558590076901185
+        }
+      }
+    },
+    {
+      "reserve": 72,
+      "maskPixels": {
+        "wall": 32940,
+        "deck": 57179,
+        "combined": 90048
+      },
+      "variants": {
+        "prior narrow deck": {
+          "wholeCropMAE": 0.16745254622348046,
+          "wallRawMAE": 0.2392934668301646,
+          "wallBroadMAE": 0.23002226089590505,
+          "deckRawMAE": 0.1502901049073389,
+          "deckBroadMAE": 0.14142602115318126,
+          "combinedRawMAE": 0.18281181046216163,
+          "combinedBroadMAE": 0.17378852392381897
+        },
+        "corrected stone deck": {
+          "wholeCropMAE": 0.13791174023976793,
+          "wallRawMAE": 0.06646971518824084,
+          "wallBroadMAE": 0.04800294679610924,
+          "deckRawMAE": 0.09117849953368547,
+          "deckBroadMAE": 0.08799492904535765,
+          "combinedRawMAE": 0.0821804260676078,
+          "combinedBroadMAE": 0.07341127191029281
+        }
+      }
+    }
+  ]
+}

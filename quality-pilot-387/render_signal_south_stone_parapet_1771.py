@@ -17,8 +17,10 @@ def look(i,cropped=True):
   x0,y0,x1,y1=crop;s.render.border_min_x=x0/W;s.render.border_max_x=x1/W;s.render.border_min_y=(H-y1)/H;s.render.border_max_y=(H-y0)/H
 def render(lab):
  s.render.filepath=str(O/(lab+'.png'));tt=time.time();bpy.ops.render.render(write_still=True);rep['actualViews'].append({'label':lab,'seconds':time.time()-tt});(O/'parapet-render-public.json').write_text(json.dumps(rep,indent=2))
-for i in res:look(i);render(str(i)+'-baseline')
-anchor=np.array(fit['anchorXYZ']);sl=fit['slopeXperZ'];axis=np.array([sl,1.]);axis/=np.linalg.norm(axis);n=np.array([axis[1],-axis[0]])
+for i in res:
+ if not (O/(str(i)+'-baseline.png')).exists():look(i);render(str(i)+'-baseline')
+ else:rep['actualViews'].append({'label':str(i)+'-baseline','reusedExactCP885':True})
+anchor=np.array(fit['anchorXYZ']);sl=fit['slopeXperZ'];H=fit['heightM'];axis=np.array([sl,1.]);axis/=np.linalg.norm(axis);n=np.array([axis[1],-axis[0]])
 wall=np.array([q['wallTopXYZ']for q in join]);old=np.array([q['oldJoinXZ']for q in join]);ywall=np.array([q['wallBaseY']for q in join]);yold=np.array([q['oldDeckY']for q in join]);off=np.array([q['oldEdgeOffsetM']for q in join]);t=(wall[:,[0,2]]-anchor[[0,2]])@axis;tlo,thi=t.min(),t.max()
 # Clip only exact rail/cable material faces near measured former boundary. Preserve partial faces beyond endpoints.
 ob=bpy.data.objects['1651 retaining edges and inferred non-notch guard'];assert ob.type=='MESH'
