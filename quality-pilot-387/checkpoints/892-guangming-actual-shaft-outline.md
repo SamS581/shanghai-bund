@@ -1,0 +1,3 @@
+# Checkpoint 892 — Actual Guangming shaft geometry
+
+Corrected six-sided shaft outline fitted from 12 training silhouette views and two independently measured wall-plane directions. Three wholly withheld photographs have median silhouette edge errors of 0.91, 1.33, 1.09 pixels instead of 20.64, 23.83, 23.04 pixels. This is a geometric improvement, not a rendered realism claim yet. Training-only fixed appearance bakes 294,435 supported texels across three exposed shaft faces. Real observed dark-window peak positions provide 9/2/9 columns and 20/17/20 rows (plus one inferred narrow corner column). Actual physical and separate texture candidate WebGL-independent Blender tests underway. All photographs and derivatives remain private.

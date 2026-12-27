@@ -1,0 +1,123 @@
+{
+  "limits": "Fixed corrected 3D surfaces. Twelve training images, \u22653 agreeing genuinely separated cameras and sky/vegetation exclusion; no holdout RGB. Pick sharpest/most frontal corroborated source rather than blending all sources. Real appearance remains dusk, physical fallback when unsupported. Atlas not yet selected.",
+  "trainingRows": [
+    59,
+    63,
+    67,
+    71,
+    73,
+    74,
+    75,
+    77,
+    81,
+    83,
+    84,
+    86
+  ],
+  "reserveRows": [
+    62,
+    69,
+    70
+  ],
+  "walls": [
+    {
+      "edge": [
+        1,
+        2
+      ],
+      "widthM": 20.375175599603928,
+      "heightM": 74.7,
+      "supportedTexels": 103430,
+      "totalTexels": 121992,
+      "texturePrivateFile": "shaft-1-2-private.png",
+      "quadXYZ": [
+        [
+          160.82643371811764,
+          25.5,
+          617.2115264006376
+        ],
+        [
+          180.25624605053915,
+          25.5,
+          611.0771826344653
+        ],
+        [
+          180.25624605053915,
+          100.2,
+          611.0771826344653
+        ],
+        [
+          160.82643371811764,
+          100.2,
+          617.2115264006376
+        ]
+      ]
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "widthM": 9.263397882045817,
+      "heightM": 74.7,
+      "supportedTexels": 53434,
+      "totalTexels": 55614,
+      "texturePrivateFile": "shaft-2-3-private.png",
+      "quadXYZ": [
+        [
+          180.25624605053915,
+          25.5,
+          611.0771826344653
+        ],
+        [
+          188.83255571421043,
+          25.5,
+          614.5782471688476
+        ],
+        [
+          188.83255571421043,
+          100.2,
+          614.5782471688476
+        ],
+        [
+          180.25624605053915,
+          100.2,
+          611.0771826344653
+        ]
+      ]
+    },
+    {
+      "edge": [
+        3,
+        4
+      ],
+      "widthM": 24.813440580666374,
+      "heightM": 74.7,
+      "supportedTexels": 137571,
+      "totalTexels": 148304,
+      "texturePrivateFile": "shaft-3-4-private.png",
+      "quadXYZ": [
+        [
+          188.83255571421043,
+          25.5,
+          614.5782471688476
+        ],
+        [
+          183.80222913346122,
+          25.5,
+          638.8764497349073
+        ],
+        [
+          183.80222913346122,
+          100.2,
+          638.8764497349073
+        ],
+        [
+          188.83255571421043,
+          100.2,
+          614.5782471688476
+        ]
+      ]
+    }
+  ]
+}
