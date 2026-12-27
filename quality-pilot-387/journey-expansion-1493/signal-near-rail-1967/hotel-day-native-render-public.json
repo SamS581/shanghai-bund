@@ -1,0 +1,42 @@
+{
+  "limits": "Actual matched prior/updated render at two calibrated positions and two translated 1.65 m walking views. Historical photograph is source, not independent present-day holdout; no quantitative current day image error claimed. Walk 85 has less texture memory and much occlusion. Historic source plate only layers above 34m, lower facade remains physical approximation.",
+  "views": [
+    {
+      "station": 64,
+      "kind": "fixed calibrated",
+      "variant": "prior",
+      "textureLimit": 2048
+    },
+    {
+      "station": 64,
+      "kind": "fixed calibrated",
+      "variant": "historic",
+      "textureLimit": 2048
+    },
+    {
+      "station": 85,
+      "kind": "fixed calibrated",
+      "variant": "prior",
+      "textureLimit": 1024
+    },
+    {
+      "station": 85,
+      "kind": "fixed calibrated",
+      "variant": "historic",
+      "textureLimit": 1024
+    },
+    {
+      "station": 64,
+      "kind": "walking height 1.65m",
+      "variant": "historic",
+      "textureLimit": 1024
+    },
+    {
+      "station": 85,
+      "kind": "walking height 1.65m",
+      "variant": "historic",
+      "textureLimit": 512
+    }
+  ],
+  "selection": "Visibly clearer stone/window detail and accurate current branding. Geometry previously independently validated in dusk; seven exact meshes share day/dusk geometry. Earlier multi-view trial hit process memory limit; one-view-per-process with bounded texture resolution worked."
+}

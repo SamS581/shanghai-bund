@@ -1,0 +1,30 @@
+{
+  "historicalSource": "Daniel Case, Hotel Les Suites Orient, Bund Shanghai, 2013, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Hotel_Les_Suites_Orient,_Bund_Shanghai.jpg",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "modifications": "Perspective rectification and silhouette alpha clipping; separately stored CC BY-SA 3.0 derivative atlas. Current signage is a different privately provided source layer; not distributed publicly.",
+  "limits": "Historic stone/window appearance, not a measurement of present-day glazing or light output. Current sign extracted separately from the observed training source.",
+  "textures": {
+    "9-10": {
+      "width": 417,
+      "height": 884,
+      "validPixels": 366362,
+      "alphaCoverage": 0.9938528814957084
+    },
+    "currentSign": {
+      "visiblePixels": 11294,
+      "privateIndependentLayer": true
+    },
+    "10-11": {
+      "width": 202,
+      "height": 884,
+      "validPixels": 178568,
+      "alphaCoverage": 1.0
+    },
+    "11-0": {
+      "width": 1042,
+      "height": 884,
+      "validPixels": 903058,
+      "alphaCoverage": 0.9803827481088405
+    }
+  }
+}

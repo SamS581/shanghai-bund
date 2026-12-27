@@ -1,0 +1,42 @@
+{
+  "limits": "One historical 2013 daylight capture, physical windows matched to two current dusk training views; architectural texture only, not current signage/lighting. Whole-photo reserves remain separate. Reserved window marks are validation of mapping, not independent images.",
+  "source": "https://commons.wikimedia.org/wiki/File:Hotel_Les_Suites_Orient,_Bund_Shanghai.jpg",
+  "author": "Daniel Case",
+  "license": "CC BY-SA 3.0",
+  "sourceSHA1": "ab10db526a9f2660403cd5cc62c49730a06a7930",
+  "faces": {
+    "9-10": {
+      "trainingMatchCount": 12,
+      "reservedMatchCount": 4,
+      "medianFitErrorTrainingPx": 1.5259619085231375,
+      "medianReservedErrorTrainingPx": 1.706373466900268,
+      "nativeAtlasDimensions": [
+        417,
+        884
+      ],
+      "sourceQuadInside": true
+    },
+    "10-11": {
+      "trainingMatchCount": 8,
+      "reservedMatchCount": 2,
+      "medianFitErrorTrainingPx": 0.7438141335416727,
+      "medianReservedErrorTrainingPx": 1.2197354297049174,
+      "nativeAtlasDimensions": [
+        202,
+        884
+      ],
+      "sourceQuadInside": true
+    },
+    "11-0": {
+      "trainingMatchCount": 25,
+      "reservedMatchCount": 7,
+      "medianFitErrorTrainingPx": 1.302528383649099,
+      "medianReservedErrorTrainingPx": 2.250668161577403,
+      "nativeAtlasDimensions": [
+        1042,
+        884
+      ],
+      "sourceQuadInside": true
+    }
+  }
+}
