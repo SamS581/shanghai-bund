@@ -1,0 +1,68 @@
+{
+  "limits": "Actual physical matched calibrated views. Day station 64 prior used different texture cap; no numerical comparison. Historic 2013 daylight and 2019 nighttime sources, current lighting not validated. Three lower planes continue geometry already constrained to upper shaft with physical vertex proximity; no independent lower corner geometry measurement.",
+  "renders": [
+    {
+      "mode": "day",
+      "station": 64,
+      "variant": "historic",
+      "textureLimit": 2048
+    },
+    {
+      "mode": "day",
+      "station": 64,
+      "variant": "lower",
+      "textureLimit": 1024
+    },
+    {
+      "mode": "day",
+      "station": 85,
+      "variant": "historic",
+      "textureLimit": 1024
+    },
+    {
+      "mode": "day",
+      "station": 85,
+      "variant": "lower",
+      "textureLimit": 1024
+    },
+    {
+      "mode": "day",
+      "station": 64,
+      "kind": "walking eye height",
+      "variant": "lower",
+      "textureLimit": 512
+    },
+    {
+      "mode": "night",
+      "station": 64,
+      "variant": "historic",
+      "textureLimit": 1024
+    },
+    {
+      "mode": "night",
+      "station": 64,
+      "variant": "lower",
+      "textureLimit": 1024
+    },
+    {
+      "mode": "night",
+      "station": 85,
+      "variant": "historic",
+      "textureLimit": 1024
+    },
+    {
+      "mode": "night",
+      "station": 85,
+      "variant": "lower",
+      "textureLimit": 1024
+    },
+    {
+      "mode": "night",
+      "station": 64,
+      "kind": "walking eye height",
+      "variant": "lower",
+      "textureLimit": 512
+    }
+  ],
+  "visualSelection": "Lower geometry and photo layers continue through y18\u201334m; nighttime eliminates conspicuous mid-building dark cutoff and daylight presents continuous stone/window grid. Trees obscure bottom and some remaining unobserved details; scene still not lifelike."
+}
