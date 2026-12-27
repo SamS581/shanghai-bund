@@ -1,0 +1,33 @@
+{
+  "limits": "Three local light sources tied to visual mast-head positions. Power and distribution are estimated visual lighting, not measured nighttime photometry. No change to static mesh geometry or sky exposure.",
+  "lights": [
+    {
+      "worldXYZ": [
+        222.6101874759789,
+        2.261199051880929,
+        573.8775775209843
+      ],
+      "estimatedPowerW": 110,
+      "sourceRadiusM": 0.42
+    },
+    {
+      "worldXYZ": [
+        249.3126478369376,
+        1.4462292615807069,
+        606.739857393403
+      ],
+      "estimatedPowerW": 110,
+      "sourceRadiusM": 0.42
+    },
+    {
+      "worldXYZ": [
+        235.191385457245,
+        1.8293820520576296,
+        590.8983144179418
+      ],
+      "estimatedPowerW": 110,
+      "sourceRadiusM": 0.42
+    }
+  ],
+  "actualRenderSeconds": 47.94182634353638
+}
