@@ -1,0 +1,366 @@
+{
+  "limits": "Native photo high-pass paving texture agreement over fixed actual plan region; separate source cameras 68/69 not used for elevation selection. Whole source64/66/70 omitted. Dynamic people filtered conservatively, residual source pose errors may bias estimate. This is evidence, not survey-grade ground elevation.",
+  "trainingRows": [
+    62,
+    63,
+    65,
+    67
+  ],
+  "validationRows": [
+    68,
+    69
+  ],
+  "candidate": {
+    "height": -6.345000000000001,
+    "trainingError": 0.763947606086731,
+    "trainingNCC": 0.06346483781751612,
+    "trainingSamples": 19414,
+    "validationError": 0.7541703283786774,
+    "validationNCC": -0.02421283388576769,
+    "validationSamples": 29893
+  },
+  "priorExistingTerrain": {
+    "height": -6.390000000000001,
+    "trainingError": 0.7495316565036774,
+    "trainingNCC": 0.04468808848776276,
+    "trainingSamples": 19496,
+    "validationError": 0.7814372181892395,
+    "validationNCC": -0.01806478706075889,
+    "validationSamples": 30218
+  },
+  "singlePhotoGroundCandidate": {
+    "height": -5.8050000000000015,
+    "trainingError": 0.8112475275993347,
+    "trainingNCC": 0.0373669716744456,
+    "trainingSamples": 19323,
+    "validationError": 0.8299747407436371,
+    "validationNCC": 0.006016283755361061,
+    "validationSamples": 29765
+  },
+  "curve": [
+    {
+      "height": -6.75,
+      "trainingError": 0.8080813884735107,
+      "trainingNCC": 0.03478381345063239,
+      "trainingSamples": 21563,
+      "validationError": 0.8075771629810333,
+      "validationNCC": -0.011048974858073109,
+      "validationSamples": 31673
+    },
+    {
+      "height": -6.705,
+      "trainingError": 0.7963388860225677,
+      "trainingNCC": 0.02821414172053605,
+      "trainingSamples": 21172,
+      "validationError": 0.7751588523387909,
+      "validationNCC": -0.01124923528056079,
+      "validationSamples": 31561
+    },
+    {
+      "height": -6.66,
+      "trainingError": 0.8048446774482727,
+      "trainingNCC": 0.0342997282159518,
+      "trainingSamples": 21071,
+      "validationError": 0.7953064143657684,
+      "validationNCC": -0.016147048104942687,
+      "validationSamples": 31370
+    },
+    {
+      "height": -6.615,
+      "trainingError": 0.7994814813137054,
+      "trainingNCC": 0.029868094496190826,
+      "trainingSamples": 20688,
+      "validationError": 0.7832480072975159,
+      "validationNCC": -0.016069702396749652,
+      "validationSamples": 31195
+    },
+    {
+      "height": -6.57,
+      "trainingError": 0.7768076658248901,
+      "trainingNCC": 0.04190192034030707,
+      "trainingSamples": 20476,
+      "validationError": 0.7916824817657471,
+      "validationNCC": -0.027861523283671606,
+      "validationSamples": 31078
+    },
+    {
+      "height": -6.525,
+      "trainingError": 0.7755857408046722,
+      "trainingNCC": 0.05127185924975536,
+      "trainingSamples": 20314,
+      "validationError": 0.7907972633838654,
+      "validationNCC": -0.04125288420419139,
+      "validationSamples": 30848
+    },
+    {
+      "height": -6.48,
+      "trainingError": 0.7588315904140472,
+      "trainingNCC": 0.04294580201527846,
+      "trainingSamples": 19964,
+      "validationError": 0.7891862988471985,
+      "validationNCC": -0.03919902205211111,
+      "validationSamples": 30615
+    },
+    {
+      "height": -6.4350000000000005,
+      "trainingError": 0.7545449733734131,
+      "trainingNCC": 0.031003451968279118,
+      "trainingSamples": 19843,
+      "validationError": 0.7765742540359497,
+      "validationNCC": -0.020840633712550655,
+      "validationSamples": 30575
+    },
+    {
+      "height": -6.390000000000001,
+      "trainingError": 0.7495316565036774,
+      "trainingNCC": 0.04468808848776276,
+      "trainingSamples": 19496,
+      "validationError": 0.7814372181892395,
+      "validationNCC": -0.01806478706075889,
+      "validationSamples": 30218
+    },
+    {
+      "height": -6.345000000000001,
+      "trainingError": 0.763947606086731,
+      "trainingNCC": 0.06346483781751612,
+      "trainingSamples": 19414,
+      "validationError": 0.7541703283786774,
+      "validationNCC": -0.02421283388576769,
+      "validationSamples": 29893
+    },
+    {
+      "height": -6.300000000000001,
+      "trainingError": 0.769700288772583,
+      "trainingNCC": 0.051185869251972146,
+      "trainingSamples": 19320,
+      "validationError": 0.7413826286792755,
+      "validationNCC": 0.009498171869681655,
+      "validationSamples": 29839
+    },
+    {
+      "height": -6.255000000000001,
+      "trainingError": 0.7737139761447906,
+      "trainingNCC": 0.05153897322222612,
+      "trainingSamples": 19257,
+      "validationError": 0.7744057178497314,
+      "validationNCC": -0.028259622173688496,
+      "validationSamples": 29890
+    },
+    {
+      "height": -6.210000000000001,
+      "trainingError": 0.786476343870163,
+      "trainingNCC": 0.04228998365855109,
+      "trainingSamples": 19272,
+      "validationError": 0.7480676770210266,
+      "validationNCC": 0.018115535652119173,
+      "validationSamples": 29879
+    },
+    {
+      "height": -6.165000000000001,
+      "trainingError": 0.764629453420639,
+      "trainingNCC": 0.021490148398704476,
+      "trainingSamples": 19555,
+      "validationError": 0.7530679106712341,
+      "validationNCC": 0.006556013370250956,
+      "validationSamples": 29978
+    },
+    {
+      "height": -6.120000000000001,
+      "trainingError": 0.7835553586483002,
+      "trainingNCC": 0.019575215168945847,
+      "trainingSamples": 19494,
+      "validationError": 0.7245741486549377,
+      "validationNCC": 0.03325248809504079,
+      "validationSamples": 29960
+    },
+    {
+      "height": -6.075000000000001,
+      "trainingError": 0.7887888252735138,
+      "trainingNCC": 0.02119261220838324,
+      "trainingSamples": 19626,
+      "validationError": 0.7721194624900818,
+      "validationNCC": 0.017089641835070137,
+      "validationSamples": 30042
+    },
+    {
+      "height": -6.030000000000001,
+      "trainingError": 0.793148010969162,
+      "trainingNCC": -0.009218034502998287,
+      "trainingSamples": 19744,
+      "validationError": 0.7906314730644226,
+      "validationNCC": -0.024627022890527872,
+      "validationSamples": 30128
+    },
+    {
+      "height": -5.985000000000001,
+      "trainingError": 0.804902046918869,
+      "trainingNCC": 0.00237893602123386,
+      "trainingSamples": 19697,
+      "validationError": 0.8000651597976685,
+      "validationNCC": 0.004231684736545403,
+      "validationSamples": 30152
+    },
+    {
+      "height": -5.940000000000001,
+      "trainingError": 0.8068521618843079,
+      "trainingNCC": 0.03324431529001196,
+      "trainingSamples": 19677,
+      "validationError": 0.8424415290355682,
+      "validationNCC": -0.002524403706786615,
+      "validationSamples": 29994
+    },
+    {
+      "height": -5.895000000000001,
+      "trainingError": 0.8036862015724182,
+      "trainingNCC": 0.009429051417649121,
+      "trainingSamples": 19570,
+      "validationError": 0.8246772289276123,
+      "validationNCC": -0.02085788704692708,
+      "validationSamples": 29919
+    },
+    {
+      "height": -5.850000000000001,
+      "trainingError": 0.7977843284606934,
+      "trainingNCC": 0.004153890922535309,
+      "trainingSamples": 19369,
+      "validationError": 0.8432652652263641,
+      "validationNCC": -0.008618005822340784,
+      "validationSamples": 29826
+    },
+    {
+      "height": -5.8050000000000015,
+      "trainingError": 0.8112475275993347,
+      "trainingNCC": 0.0373669716744456,
+      "trainingSamples": 19323,
+      "validationError": 0.8299747407436371,
+      "validationNCC": 0.006016283755361061,
+      "validationSamples": 29765
+    },
+    {
+      "height": -5.760000000000002,
+      "trainingError": 0.8041075468063354,
+      "trainingNCC": 0.029605506814006997,
+      "trainingSamples": 19142,
+      "validationError": 0.8456672430038452,
+      "validationNCC": 0.009620276726702244,
+      "validationSamples": 29750
+    },
+    {
+      "height": -5.715000000000002,
+      "trainingError": 0.8179203867912292,
+      "trainingNCC": 0.019461292848234897,
+      "trainingSamples": 18951,
+      "validationError": 0.8508368134498596,
+      "validationNCC": 0.0014023666775878365,
+      "validationSamples": 29744
+    },
+    {
+      "height": -5.670000000000002,
+      "trainingError": 0.8263412415981293,
+      "trainingNCC": 0.02474987953321936,
+      "trainingSamples": 18571,
+      "validationError": 0.8487618267536163,
+      "validationNCC": -0.010591092235398513,
+      "validationSamples": 29567
+    },
+    {
+      "height": -5.625000000000002,
+      "trainingError": 0.8361819982528687,
+      "trainingNCC": 0.02212701007880633,
+      "trainingSamples": 18519,
+      "validationError": 0.8473609089851379,
+      "validationNCC": 0.004041157138456269,
+      "validationSamples": 29526
+    },
+    {
+      "height": -5.580000000000002,
+      "trainingError": 0.8457868695259094,
+      "trainingNCC": -0.023234855899299543,
+      "trainingSamples": 18465,
+      "validationError": 0.8632013201713562,
+      "validationNCC": 0.002475171233157904,
+      "validationSamples": 29559
+    },
+    {
+      "height": -5.535000000000002,
+      "trainingError": 0.8478082418441772,
+      "trainingNCC": -0.007837052541419668,
+      "trainingSamples": 18624,
+      "validationError": 0.8515423834323883,
+      "validationNCC": -0.00722745209564331,
+      "validationSamples": 29796
+    },
+    {
+      "height": -5.490000000000002,
+      "trainingError": 0.8351098001003265,
+      "trainingNCC": -0.004438018202216666,
+      "trainingSamples": 18835,
+      "validationError": 0.8560239672660828,
+      "validationNCC": -0.014830599215980442,
+      "validationSamples": 29943
+    },
+    {
+      "height": -5.445000000000002,
+      "trainingError": 0.8730872273445129,
+      "trainingNCC": 0.009472021684811814,
+      "trainingSamples": 18862,
+      "validationError": 0.8553399741649628,
+      "validationNCC": 0.005263516446067835,
+      "validationSamples": 29892
+    },
+    {
+      "height": -5.400000000000002,
+      "trainingError": 0.892126739025116,
+      "trainingNCC": 0.006268555681891519,
+      "trainingSamples": 18711,
+      "validationError": 0.8648709654808044,
+      "validationNCC": 0.004945033441182999,
+      "validationSamples": 29913
+    },
+    {
+      "height": -5.355000000000002,
+      "trainingError": 0.8575055003166199,
+      "trainingNCC": 0.00039504986759533983,
+      "trainingSamples": 18728,
+      "validationError": 0.8878139555454254,
+      "validationNCC": 0.006796175004291477,
+      "validationSamples": 29983
+    },
+    {
+      "height": -5.310000000000002,
+      "trainingError": 0.8188065588474274,
+      "trainingNCC": 0.00823515679436514,
+      "trainingSamples": 18722,
+      "validationError": 0.8662720620632172,
+      "validationNCC": -0.0034869199334837814,
+      "validationSamples": 30018
+    },
+    {
+      "height": -5.265000000000002,
+      "trainingError": 0.8388195037841797,
+      "trainingNCC": 0.016787254558366306,
+      "trainingSamples": 18618,
+      "validationError": 0.8915192782878876,
+      "validationNCC": 0.007178177690617261,
+      "validationSamples": 30041
+    },
+    {
+      "height": -5.220000000000002,
+      "trainingError": 0.8578396439552307,
+      "trainingNCC": 0.007195386970984692,
+      "trainingSamples": 18699,
+      "validationError": 0.8504459857940674,
+      "validationNCC": 0.0008110963023846372,
+      "validationSamples": 30002
+    },
+    {
+      "height": -5.1750000000000025,
+      "trainingError": 0.8705378174781799,
+      "trainingNCC": -0.011386141177067433,
+      "trainingSamples": 18634,
+      "validationError": 0.8529519438743591,
+      "validationNCC": -0.006440918684782906,
+      "validationSamples": 30019
+    }
+  ]
+}

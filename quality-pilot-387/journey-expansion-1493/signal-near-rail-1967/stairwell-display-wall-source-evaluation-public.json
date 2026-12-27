@@ -1,0 +1,31 @@
+{
+  "limits": "Same measured geometry crop from complete independent native panorama source versus selected prior full physical render and candidate crop. Dynamic visitors/traffic are not independently masked; metric conservative.",
+  "rows": [
+    {
+      "row": 64,
+      "crop": [
+        249,
+        254,
+        425,
+        464
+      ],
+      "MAE": [
+        39.14720418470419,
+        30.94825937950938
+      ]
+    },
+    {
+      "row": 66,
+      "crop": [
+        287,
+        263,
+        493,
+        536
+      ],
+      "MAE": [
+        44.700913972758634,
+        35.97886363905781
+      ]
+    }
+  ]
+}

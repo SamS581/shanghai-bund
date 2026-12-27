@@ -1,0 +1,37 @@
+{
+  "limits": "Actual measured front wall geometry, three native training sources, explicit visibility masks (including actual logo/display and real inset), >=2 color corroboration required. Bounded fill <0.10m, unobserved areas require physical material not direct photo.",
+  "atlasDimensions": [
+    944,
+    1096
+  ],
+  "observedTexels": 257193,
+  "observedAreaM2": 7.5147699050401755,
+  "boundedFillTexels": 73777,
+  "totalWallAreaM2": 24.309043097151203,
+  "horizontalSeamCandidatesMFromTop": [
+    0.17297297297297298,
+    0.654054054054054,
+    0.9459459459459459,
+    1.2216216216216216,
+    1.5027027027027027,
+    3.151351351351351,
+    3.8,
+    4.1891891891891895,
+    4.427027027027027,
+    5.210810810810811
+  ],
+  "sourceStats": [
+    {
+      "row": 62,
+      "visibleStoneTexels": 175270
+    },
+    {
+      "row": 65,
+      "visibleStoneTexels": 279251
+    },
+    {
+      "row": 67,
+      "visibleStoneTexels": 276212
+    }
+  ]
+}

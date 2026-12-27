@@ -1,0 +1,33 @@
+{
+  "limits": "Actual fixed whole reserve crop, baseline, first wall candidate, grounded revised candidate. Includes dynamic traffic/people and unobserved surfaces.",
+  "rows": [
+    {
+      "row": 64,
+      "crop": [
+        249,
+        254,
+        425,
+        464
+      ],
+      "MAE": [
+        39.14720418470419,
+        30.94825937950938,
+        31.279608585858586
+      ]
+    },
+    {
+      "row": 66,
+      "crop": [
+        287,
+        263,
+        493,
+        536
+      ],
+      "MAE": [
+        44.700913972758634,
+        35.97886363905781,
+        36.32533755349289
+      ]
+    }
+  ]
+}
