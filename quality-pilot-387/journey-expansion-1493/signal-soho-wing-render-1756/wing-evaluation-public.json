@@ -1,0 +1,107 @@
+{
+  "limits": "Two actual global whole-photo reserve crops and frozen static wing masks. No holdout fitting.",
+  "rows": [
+    {
+      "reserve": "1778329123243485",
+      "regionPolygon": [
+        [
+          461,
+          195
+        ],
+        [
+          528,
+          195
+        ],
+        [
+          525,
+          208
+        ],
+        [
+          514,
+          216
+        ],
+        [
+          501,
+          218
+        ],
+        [
+          497,
+          242
+        ],
+        [
+          464,
+          243
+        ]
+      ],
+      "pixels": 2350,
+      "variants": {
+        "prior proxy": {
+          "staticRawMAE": 0.20234849116951745,
+          "staticBroad2pxMAE": 0.18123740033736613,
+          "wholeCropMAE": 0.19707297130100324
+        },
+        "physical wing": {
+          "staticRawMAE": 0.19941315533305523,
+          "staticBroad2pxMAE": 0.17399261352152667,
+          "wholeCropMAE": 0.19468474138626643
+        },
+        "fixed photo wall": {
+          "staticRawMAE": 0.17445306633291613,
+          "staticBroad2pxMAE": 0.11714430124457541,
+          "wholeCropMAE": 0.1874415126818903
+        }
+      }
+    },
+    {
+      "reserve": "4152828981687626",
+      "regionPolygon": [
+        [
+          458,
+          192
+        ],
+        [
+          510,
+          192
+        ],
+        [
+          506,
+          207
+        ],
+        [
+          499,
+          214
+        ],
+        [
+          487,
+          217
+        ],
+        [
+          487,
+          237
+        ],
+        [
+          459,
+          237
+        ]
+      ],
+      "pixels": 1810,
+      "variants": {
+        "prior proxy": {
+          "staticRawMAE": 0.2018329541761456,
+          "staticBroad2pxMAE": 0.17593825207295913,
+          "wholeCropMAE": 0.22709647919524462
+        },
+        "physical wing": {
+          "staticRawMAE": 0.18781136027154877,
+          "staticBroad2pxMAE": 0.16853342128748103,
+          "wholeCropMAE": 0.2165165281476102
+        },
+        "fixed photo wall": {
+          "staticRawMAE": 0.13126349619037303,
+          "staticBroad2pxMAE": 0.060069866472223114,
+          "wholeCropMAE": 0.20531633448990022
+        }
+      }
+    }
+  ]
+}
