@@ -1,0 +1,81 @@
+{
+  "limits": "Unseen original full photos; masks define conservative masonry evaluation, no fitting or optimization against them. Actual raw renders compare fixed source camera; heldout source may have exposure differences. Relative color and structural-gradient error are not sole photorealism standards.",
+  "views": [
+    {
+      "row": 62,
+      "masonryPixels": 49772,
+      "baseline": {
+        "wholeRGBMAE": 0.1070150171179583,
+        "masonryRGBMAE": 0.09824706544194468,
+        "masonryGradientMAE": 0.22885772597739631
+      },
+      "candidate": {
+        "wholeRGBMAE": 0.13196788048552754,
+        "masonryRGBMAE": 0.14474600255596892,
+        "masonryGradientMAE": 0.2864935531455399
+      },
+      "improvementPct": {
+        "wholeRGBMAE": -23.317160562675724,
+        "masonryRGBMAE": -47.32857607996545,
+        "masonryGradientMAE": -25.184129975072878
+      }
+    },
+    {
+      "row": 64,
+      "masonryPixels": 52493,
+      "baseline": {
+        "wholeRGBMAE": 0.12452556800497977,
+        "masonryRGBMAE": 0.08779989214870729,
+        "masonryGradientMAE": 0.20893065571578165
+      },
+      "candidate": {
+        "wholeRGBMAE": 0.1572959539371304,
+        "masonryRGBMAE": 0.1509515180922349,
+        "masonryGradientMAE": 0.2939671887314141
+      },
+      "improvementPct": {
+        "wholeRGBMAE": -26.316190688517988,
+        "masonryRGBMAE": -71.92676938209361,
+        "masonryGradientMAE": -40.70084053692518
+      }
+    },
+    {
+      "row": 70,
+      "masonryPixels": 34640,
+      "baseline": {
+        "wholeRGBMAE": 0.11956946778711484,
+        "masonryRGBMAE": 0.1429203459674863,
+        "masonryGradientMAE": 0.2874769347976141
+      },
+      "candidate": {
+        "wholeRGBMAE": 0.1107439309056956,
+        "masonryRGBMAE": 0.1531643119141421,
+        "masonryGradientMAE": 0.2964513078637064
+      },
+      "improvementPct": {
+        "wholeRGBMAE": 7.381095730167918,
+        "masonryRGBMAE": -7.167605058125353,
+        "masonryGradientMAE": -3.1217715161775685
+      }
+    },
+    {
+      "row": 72,
+      "masonryPixels": 28917,
+      "baseline": {
+        "wholeRGBMAE": 0.12060566448801743,
+        "masonryRGBMAE": 0.19351052290520018,
+        "masonryGradientMAE": 0.3100262288897356
+      },
+      "candidate": {
+        "wholeRGBMAE": 0.10200357920946156,
+        "masonryRGBMAE": 0.17965504607394478,
+        "masonryGradientMAE": 0.29679935833166765
+      },
+      "improvementPct": {
+        "wholeRGBMAE": 15.42389021073223,
+        "masonryRGBMAE": 7.160063764616631,
+        "masonryGradientMAE": 4.266371463290681
+      }
+    }
+  ]
+}

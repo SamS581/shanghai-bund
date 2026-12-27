@@ -1,0 +1,89 @@
+{
+  "limits": "Near-location visual appearance measurement, not same building identification, absolute illuminance, source-camera registration, or inherent material reflectance. Warm-color subset only; not independent comparison. Use for plausible night shader lighting color while preserving original physical geometry.",
+  "sourceCount": 4,
+  "reservedAppearanceImagesExcluded": 2,
+  "sourceBands": [
+    {
+      "eligibleWarmPixels": 11879,
+      "RGBMedian": [
+        0.8705882352941177,
+        0.6,
+        0.24313725490196078
+      ],
+      "normalizedRGBMedian": [
+        1.0,
+        0.6958762886597939,
+        0.29515418502202645
+      ],
+      "luma10_50_90": [
+        0.4468519215686274,
+        0.6325121568627451,
+        0.7544439215686275
+      ]
+    },
+    {
+      "eligibleWarmPixels": 15811,
+      "RGBMedian": [
+        0.7725490196078432,
+        0.5568627450980392,
+        0.24313725490196078
+      ],
+      "normalizedRGBMedian": [
+        1.0,
+        0.726027397260274,
+        0.3165137614678899
+      ],
+      "luma10_50_90": [
+        0.4328603921568627,
+        0.5802870588235294,
+        0.7704917647058823
+      ]
+    },
+    {
+      "eligibleWarmPixels": 4093,
+      "RGBMedian": [
+        0.7607843137254902,
+        0.5254901960784314,
+        0.17647058823529413
+      ],
+      "normalizedRGBMedian": [
+        1.0,
+        0.6913580246913581,
+        0.2314410480349345
+      ],
+      "luma10_50_90": [
+        0.423025568627451,
+        0.5519349019607843,
+        0.7029850980392156
+      ]
+    },
+    {
+      "eligibleWarmPixels": 8289,
+      "RGBMedian": [
+        0.7764705882352941,
+        0.5450980392156862,
+        0.19607843137254902
+      ],
+      "normalizedRGBMedian": [
+        1.0,
+        0.7136363636363636,
+        0.2554347826086957
+      ],
+      "luma10_50_90": [
+        0.43000235294117645,
+        0.5679403921568627,
+        0.7768053333333332
+      ]
+    }
+  ],
+  "medianNormalizedDisplayRGB": [
+    1.0,
+    0.7047563261480787,
+    0.27529448381536104
+  ],
+  "approxLinearMultiplier": [
+    1.0,
+    0.4547916440518667,
+    0.06159667457722259
+  ]
+}

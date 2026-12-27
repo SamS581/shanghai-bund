@@ -1,0 +1,277 @@
+{
+  "limits": "Actual original existing hotel physical faces. Material classifications and surface extents; not survey. All geometry intact.",
+  "materials": [
+    {
+      "materialIndex": 0,
+      "name": "1759 Oriental Hotel pale stone",
+      "faceCount": 636,
+      "centreBoundsUVD": [
+        [
+          -19.946816899809807,
+          -0.32000096638997394,
+          -43.30991143418828
+        ],
+        [
+          12.058338209195922,
+          73.19161224365234,
+          3.5189773171621597
+        ]
+      ]
+    },
+    {
+      "materialIndex": 1,
+      "name": "1759 Oriental Hotel carved stone trim",
+      "faceCount": 26664,
+      "centreBoundsUVD": [
+        [
+          -20.67629443149743,
+          1.5133323669433594,
+          -45.3251473335186
+        ],
+        [
+          14.507813462731113,
+          65.73307037353516,
+          0.291737400954647
+        ]
+      ]
+    },
+    {
+      "materialIndex": 2,
+      "name": "1759 Oriental Hotel fine dark joint",
+      "faceCount": 8208,
+      "centreBoundsUVD": [
+        [
+          -20.241525903038543,
+          4.513332366943359,
+          -44.84572445666964
+        ],
+        [
+          14.124288494129914,
+          72.7516098022461,
+          0.12835617264484137
+        ]
+      ]
+    },
+    {
+      "materialIndex": 3,
+      "name": "1759 Oriental Hotel warm gray glass",
+      "faceCount": 6168,
+      "centreBoundsUVD": [
+        [
+          -19.923577749523556,
+          6.613332271575928,
+          -44.75473602189184
+        ],
+        [
+          13.677681939363671,
+          70.18209584554036,
+          -0.299965475637839
+        ]
+      ]
+    },
+    {
+      "materialIndex": 4,
+      "name": "1759 Oriental Hotel roof slab",
+      "faceCount": 40,
+      "centreBoundsUVD": [
+        [
+          -14.323451560929152,
+          6.013332366943359,
+          -39.05861243341496
+        ],
+        [
+          7.805925763920194,
+          73.44161224365234,
+          -4.319484914631214
+        ]
+      ]
+    },
+    {
+      "materialIndex": 6,
+      "name": "1759 Oriental Hotel muted room lamps",
+      "faceCount": 660,
+      "centreBoundsUVD": [
+        [
+          -19.923577749523556,
+          6.613332271575928,
+          -44.75473602189184
+        ],
+        [
+          13.677681939363671,
+          71.64160919189453,
+          -0.299965475637839
+        ]
+      ]
+    }
+  ],
+  "visibleFacets": [
+    {
+      "name": "1760 fixed supported hotel wall [9, 10]",
+      "lengthM": 14.685610450727065,
+      "groups": {
+        "1759 Oriental Hotel pale stone": {
+          "count": 1,
+          "medianAlongHeightDepthWidthHeight": [
+            4.895199156503847,
+            45.196492195129395,
+            -0.23999981853376776,
+            14.685578586851332,
+            58.84974002838135
+          ]
+        },
+        "1759 Oriental Hotel carved stone trim": {
+          "count": 1181,
+          "medianAlongHeightDepthWidthHeight": [
+            6.520022364463276,
+            44.049180348714195,
+            -0.14500466804404744,
+            0.11999411579025221,
+            0.14999771118164062
+          ]
+        },
+        "1759 Oriental Hotel warm gray glass": {
+          "count": 288,
+          "medianAlongHeightDepthWidthHeight": [
+            5.8314027531435855,
+            45.74945831298828,
+            -0.1866685997529327,
+            1.9091611616205082,
+            2.1199989318847656
+          ]
+        },
+        "1759 Oriental Hotel fine dark joint": {
+          "count": 350,
+          "medianAlongHeightDepthWidthHeight": [
+            5.831409579789346,
+            43.17357889811198,
+            -0.11667628778399969,
+            1.9458155393257535,
+            0.06999969482421875
+          ]
+        },
+        "1759 Oriental Hotel muted room lamps": {
+          "count": 36,
+          "medianAlongHeightDepthWidthHeight": [
+            9.178502964444494,
+            38.98223304748535,
+            -0.17750819048046304,
+            1.9458217124820916,
+            2.1199989318847656
+          ]
+        }
+      }
+    },
+    {
+      "name": "1760 fixed supported hotel wall [10, 11]",
+      "lengthM": 8.460715952317313,
+      "groups": {
+        "1759 Oriental Hotel pale stone": {
+          "count": 1,
+          "medianAlongHeightDepthWidthHeight": [
+            2.820240996218836,
+            45.196492195129395,
+            -0.24001853160890727,
+            8.460729978681185,
+            58.84974002838135
+          ]
+        },
+        "1759 Oriental Hotel carved stone trim": {
+          "count": 801,
+          "medianAlongHeightDepthWidthHeight": [
+            3.937903574802657,
+            44.095848083496094,
+            -0.11502748501943916,
+            0.12000346346415025,
+            0.14999771118164062
+          ]
+        },
+        "1759 Oriental Hotel fine dark joint": {
+          "count": 260,
+          "medianAlongHeightDepthWidthHeight": [
+            4.2303562511424095,
+            43.17357889811198,
+            -0.11667467449544831,
+            1.4947214484138902,
+            0.06999969482421875
+          ]
+        },
+        "1759 Oriental Hotel warm gray glass": {
+          "count": 192,
+          "medianAlongHeightDepthWidthHeight": [
+            3.981239497418612,
+            44.852651596069336,
+            -0.18000921235452244,
+            1.4947181896661288,
+            2.1199989318847656
+          ]
+        },
+        "1759 Oriental Hotel muted room lamps": {
+          "count": 24,
+          "medianAlongHeightDepthWidthHeight": [
+            5.640476865359174,
+            42.89584541320801,
+            -0.17750070462237977,
+            1.4947304256285538,
+            2.1199989318847656
+          ]
+        }
+      }
+    },
+    {
+      "name": "1760 fixed supported hotel wall [11, 0]",
+      "lengthM": 33.97738004098887,
+      "groups": {
+        "1759 Oriental Hotel pale stone": {
+          "count": 1,
+          "medianAlongHeightDepthWidthHeight": [
+            11.325802758437804,
+            45.196492195129395,
+            -0.2399886353496572,
+            33.97738004098886,
+            58.84974002838135
+          ]
+        },
+        "1759 Oriental Hotel carved stone trim": {
+          "count": 2660,
+          "medianAlongHeightDepthWidthHeight": [
+            17.727160512977957,
+            44.049180348714195,
+            -0.1333243289133458,
+            0.11999902339558943,
+            0.14999771118164062
+          ]
+        },
+        "1759 Oriental Hotel warm gray glass": {
+          "count": 670,
+          "medianAlongHeightDepthWidthHeight": [
+            17.80415683800983,
+            45.74945831298828,
+            -0.1866397895413079,
+            1.8007917044053947,
+            2.1199989318847656
+          ]
+        },
+        "1759 Oriental Hotel fine dark joint": {
+          "count": 690,
+          "medianAlongHeightDepthWidthHeight": [
+            17.7871570742049,
+            43.17357889811198,
+            -0.11665230949734291,
+            1.8007917044053974,
+            0.06999969482421875
+          ]
+        },
+        "1759 Oriental Hotel muted room lamps": {
+          "count": 62,
+          "medianAlongHeightDepthWidthHeight": [
+            12.192219150967286,
+            43.24917856852213,
+            -0.1866414774126825,
+            1.8007975812011034,
+            2.1199989318847656
+          ]
+        }
+      }
+    }
+  ]
+}

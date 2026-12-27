@@ -1,0 +1,173 @@
+{
+  "limits": "Approximate hand-matched cross-time landmarks in provided training images, distant depth and blurred night features uncertain. Camera x/z held at original computed GPS, camera height 1.65m above existing render-visible terrain (may be wrong for the true raised promenade); only four landmarks fit orientation/focal, one withheld clock face. Too few independent landmarks for qualified exact night comparisons. No source reserve color fitted to scene.",
+  "landmarkTriangulation": {
+    "near_heritage_turret_top": {
+      "XYZ": [
+        38.16632446550946,
+        38.93530109655508,
+        376.1742027519148
+      ],
+      "duskMedianPx": 2.5637910750017667,
+      "duskMaxPx": 3.5109344298156917,
+      "sourceViews": 5,
+      "positiveDepth": true
+    },
+    "historic_dome_spire": {
+      "XYZ": [
+        -67.78319037854706,
+        56.17268926532394,
+        164.46787050812398
+      ],
+      "duskMedianPx": 1.5979670618068145,
+      "duskMaxPx": 2.4567882979927678,
+      "sourceViews": 5,
+      "positiveDepth": true
+    },
+    "clock_tower_spire": {
+      "XYZ": [
+        -56.03632559226353,
+        75.67985431948952,
+        116.2538738547443
+      ],
+      "duskMedianPx": 1.370795849460403,
+      "duskMaxPx": 1.752387108477805,
+      "sourceViews": 5,
+      "positiveDepth": true
+    },
+    "clock_face_centre": {
+      "XYZ": [
+        -37.36056029360795,
+        49.16151372373296,
+        145.60711150867937
+      ],
+      "duskMedianPx": 1.016532452220247,
+      "duskMaxPx": 1.8206722081982776,
+      "sourceViews": 5,
+      "positiveDepth": true
+    },
+    "far_rectangular_tower_roof": {
+      "XYZ": [
+        678.1821479070267,
+        282.7738331097631,
+        -1103.3343670291313
+      ],
+      "duskMedianPx": 2.113119204738788,
+      "duskMaxPx": 2.5908404847663444,
+      "sourceViews": 5,
+      "positiveDepth": true
+    }
+  },
+  "poses": [
+    {
+      "file": "night-1103424258337184.jpg",
+      "role": "training appearance",
+      "cameraCentreXYZ": [
+        185.08354295656721,
+        -4.225312805175781,
+        499.2374897319209
+      ],
+      "focalAt1200": 483.4689854241154,
+      "worldToCamera": [
+        [
+          0.9389774324820052,
+          -0.0021738768882657786,
+          -0.34397188191591554
+        ],
+        [
+          -0.04727950639359294,
+          -0.9913047187025342,
+          -0.12279903482221752
+        ],
+        [
+          -0.3407139996605365,
+          0.13156834321889385,
+          -0.9309155394008394
+        ]
+      ],
+      "trainMedianPx": 3.6073509212139596,
+      "reservedClockFaceErrorPx": 1.6967898112952833,
+      "errorsByLandmark": {
+        "near_heritage_turret_top": 16.673839784738686,
+        "historic_dome_spire": 4.318282738740857,
+        "clock_tower_spire": 2.8964191036870623,
+        "clock_face_centre": 1.6967898112952833,
+        "far_rectangular_tower_roof": 1.1537005572347916
+      },
+      "status": "approximate manual candidate only"
+    },
+    {
+      "file": "night-812503328459109.jpg",
+      "role": "reserve appearance",
+      "cameraCentreXYZ": [
+        185.03382086708586,
+        -4.199117279052734,
+        498.8475465084231
+      ],
+      "focalAt1200": 484.75162920951516,
+      "worldToCamera": [
+        [
+          0.9053081670232396,
+          -0.027046710146455176,
+          -0.42389338068820503
+        ],
+        [
+          -0.07765952106777532,
+          -0.991688410518827,
+          -0.10258213894322014
+        ],
+        [
+          -0.4175956435459375,
+          0.1257878051040561,
+          -0.8998840517414218
+        ]
+      ],
+      "trainMedianPx": 3.446697460861766,
+      "reservedClockFaceErrorPx": 2.1008639260896196,
+      "errorsByLandmark": {
+        "near_heritage_turret_top": 17.110652464479923,
+        "historic_dome_spire": 2.484003945373001,
+        "clock_tower_spire": 4.409390976350531,
+        "clock_face_centre": 2.1008639260896196,
+        "far_rectangular_tower_roof": 1.202409379147824
+      },
+      "status": "approximate manual candidate only"
+    },
+    {
+      "file": "night-1356157619574529.jpg",
+      "role": "training appearance",
+      "cameraCentreXYZ": [
+        183.3023401420332,
+        -4.1034294128417965,
+        497.19504904018123
+      ],
+      "focalAt1200": 494.14647445454636,
+      "worldToCamera": [
+        [
+          0.9663694230920202,
+          -0.008499633035901231,
+          -0.25701730360240527
+        ],
+        [
+          -0.0380331677016237,
+          -0.9931861926023656,
+          -0.1101574553927083
+        ],
+        [
+          -0.2543297392507925,
+          0.11622797882726588,
+          -0.960108035936765
+        ]
+      ],
+      "trainMedianPx": 5.4393516866997,
+      "reservedClockFaceErrorPx": 7.339896612534331,
+      "errorsByLandmark": {
+        "near_heritage_turret_top": 11.122800375618313,
+        "historic_dome_spire": 4.883607080422423,
+        "clock_tower_spire": 5.995096292976978,
+        "clock_face_centre": 7.339896612534331,
+        "far_rectangular_tower_roof": 1.3871075468054181
+      },
+      "status": "approximate manual candidate only"
+    }
+  ]
+}

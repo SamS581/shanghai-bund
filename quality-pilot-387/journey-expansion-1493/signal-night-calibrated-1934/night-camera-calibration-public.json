@@ -1,0 +1,76 @@
+{
+  "limits": "Actual automated cross-time localization trial; low reliable multiview static features, no source photo qualified. All poses unselected. GPS mapping 44 dusk camera positions recovered exact x/z coordinate convention (not a new pose fit). No reserve color fit.",
+  "duskReferenceRows": [
+    47,
+    50,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68
+  ],
+  "gpsTrainingPositions": 44,
+  "results": [
+    {
+      "file": "night-1103424258337184.jpg",
+      "role": "training appearance",
+      "approxGPSXZ": [
+        185.08354295656721,
+        499.2374897319209
+      ],
+      "matchedStaticTriangulated": 0,
+      "status": "unqualified"
+    },
+    {
+      "file": "night-812503328459109.jpg",
+      "role": "reserve appearance",
+      "approxGPSXZ": [
+        185.03382086708586,
+        498.8475465084231
+      ],
+      "matchedStaticTriangulated": 0,
+      "status": "unqualified"
+    },
+    {
+      "file": "night-1195599919340007.jpg",
+      "role": "training appearance",
+      "approxGPSXZ": [
+        182.79649640334384,
+        496.8844772508751
+      ],
+      "matchedStaticTriangulated": 0,
+      "status": "unqualified"
+    },
+    {
+      "file": "night-1383524103208155.jpg",
+      "role": "reserve appearance",
+      "approxGPSXZ": [
+        182.7206095060854,
+        496.5634386880772
+      ],
+      "matchedStaticTriangulated": 1,
+      "status": "unqualified"
+    },
+    {
+      "file": "night-1356157619574529.jpg",
+      "role": "training appearance",
+      "approxGPSXZ": [
+        183.3023401420332,
+        497.19504904018123
+      ],
+      "matchedStaticTriangulated": 1,
+      "status": "unqualified"
+    },
+    {
+      "file": "night-1114101040567092.jpg",
+      "role": "training appearance",
+      "approxGPSXZ": [
+        184.75471847028848,
+        497.4772859339774
+      ],
+      "matchedStaticTriangulated": 3,
+      "status": "unqualified"
+    }
+  ]
+}
