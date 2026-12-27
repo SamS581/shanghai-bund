@@ -1,0 +1,23 @@
+{
+  "limits": "Branch paths, radii, fine clusters and leaves are inferred within the source-constrained volume; no botanical species or individual branch measurements claimed. Ten training views only. Source palette is not calibrated reflectance.",
+  "trees": [
+    {
+      "name": "B",
+      "branchNodes": 1602,
+      "crownClusters": 672,
+      "connectedClusters": 672,
+      "medianJoinDistanceBeforeTwigM": 0.3186394391755725,
+      "maxJoinDistanceBeforeTwigM": 0.8083785222000316,
+      "inferredLeafCountEstimate": 45113
+    },
+    {
+      "name": "A",
+      "branchNodes": 1466,
+      "crownClusters": 628,
+      "connectedClusters": 628,
+      "medianJoinDistanceBeforeTwigM": 0.33038633595360184,
+      "maxJoinDistanceBeforeTwigM": 0.880287576731043,
+      "inferredLeafCountEstimate": 40301
+    }
+  ]
+}

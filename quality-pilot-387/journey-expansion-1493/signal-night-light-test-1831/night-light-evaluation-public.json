@@ -1,0 +1,518 @@
+{
+  "limits": "Manual fixed ground/sky rectangles in rendered image, compared only to encoded luminance ranges from uncalibrated nearby photos. Separate training and reserve ranges do not imply camera-aligned photometric test. Rendered pavement includes physically shaded slab material, no emissive source photos.",
+  "sourceTraining": {
+    "litPaving": {
+      "range": [
+        53.056200000000004,
+        79.18860000000001
+      ],
+      "median": 72.23729999999999
+    },
+    "darkerPaving": {
+      "range": [
+        31.5524,
+        47.9238
+      ],
+      "median": 40.5582
+    },
+    "upperSky": {
+      "range": [
+        16.5736,
+        21.144399999999997
+      ],
+      "median": 19.0381
+    },
+    "lowerSky": {
+      "range": [
+        30.722,
+        40.721999999999994
+      ],
+      "median": 34.148399999999995
+    }
+  },
+  "sourceReserve": {
+    "litPaving": {
+      "range": [
+        40.629799999999996,
+        85.6872
+      ],
+      "median": 63.158500000000004
+    },
+    "darkerPaving": {
+      "range": [
+        39.0682,
+        40.1324
+      ],
+      "median": 39.6003
+    },
+    "upperSky": {
+      "range": [
+        16.1484,
+        19.5736
+      ],
+      "median": 17.860999999999997
+    },
+    "lowerSky": {
+      "range": [
+        38.148399999999995,
+        43.722
+      ],
+      "median": 40.935199999999995
+    }
+  },
+  "rows": [
+    {
+      "variant": "baseline",
+      "view": "west",
+      "fixedROIs": {
+        "litPaving": [
+          30,
+          285,
+          190,
+          345
+        ],
+        "darkerPaving": [
+          300,
+          325,
+          475,
+          380
+        ],
+        "upperSky": [
+          268,
+          4,
+          292,
+          23
+        ]
+      },
+      "stats": {
+        "litPaving": {
+          "medianY8": 32.493399999999994,
+          "p10p90Y8": [
+            24.352999999999998,
+            44.00282000000003
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            35.0,
+            32.0,
+            30.0
+          ]
+        },
+        "darkerPaving": {
+          "medianY8": 15.2126,
+          "p10p90Y8": [
+            12.0,
+            19.284799999999997
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            16.0,
+            15.0,
+            15.0
+          ]
+        },
+        "upperSky": {
+          "medianY8": 12.2126,
+          "p10p90Y8": [
+            5.212599999999999,
+            17.244699999999995
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            13.0,
+            12.0,
+            13.0
+          ]
+        }
+      },
+      "meanAbsoluteEncodedPavingTargetGap": 32.54474999999999
+    },
+    {
+      "variant": "baseline",
+      "view": "forward",
+      "fixedROIs": {
+        "litPaving": [
+          465,
+          290,
+          625,
+          365
+        ],
+        "darkerPaving": [
+          120,
+          320,
+          270,
+          380
+        ],
+        "upperSky": [
+          40,
+          20,
+          180,
+          65
+        ],
+        "lowerSky": [
+          35,
+          135,
+          125,
+          160
+        ]
+      },
+      "stats": {
+        "litPaving": {
+          "medianY8": 27.140399999999996,
+          "p10p90Y8": [
+            21.569599999999998,
+            34.4252
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            29.0,
+            27.0,
+            25.0
+          ]
+        },
+        "darkerPaving": {
+          "medianY8": 13.284799999999999,
+          "p10p90Y8": [
+            10.284799999999999,
+            17.425199999999997
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            14.0,
+            13.0,
+            14.0
+          ]
+        },
+        "upperSky": {
+          "medianY8": 18.5014,
+          "p10p90Y8": [
+            16.5014,
+            20.2888
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            19.0,
+            18.0,
+            22.0
+          ]
+        },
+        "lowerSky": {
+          "medianY8": 27.5736,
+          "p10p90Y8": [
+            27.2888,
+            28.360999999999997
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            28.0,
+            27.0,
+            32.0
+          ]
+        }
+      },
+      "meanAbsoluteEncodedPavingTargetGap": 36.18514999999999
+    },
+    {
+      "variant": "A",
+      "view": "west",
+      "fixedROIs": {
+        "litPaving": [
+          30,
+          285,
+          190,
+          345
+        ],
+        "darkerPaving": [
+          300,
+          325,
+          475,
+          380
+        ],
+        "upperSky": [
+          268,
+          4,
+          292,
+          23
+        ]
+      },
+      "stats": {
+        "litPaving": {
+          "medianY8": 66.6338,
+          "p10p90Y8": [
+            52.7778,
+            85.7702
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            70.0,
+            66.0,
+            62.0
+          ]
+        },
+        "darkerPaving": {
+          "medianY8": 34.352999999999994,
+          "p10p90Y8": [
+            29.212600000000002,
+            39.4974
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            36.0,
+            34.0,
+            34.0
+          ]
+        },
+        "upperSky": {
+          "medianY8": 13.353,
+          "p10p90Y8": [
+            10.320899999999998,
+            22.3169
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            14.0,
+            13.0,
+            16.0
+          ]
+        }
+      },
+      "meanAbsoluteEncodedPavingTargetGap": 5.904350000000001
+    },
+    {
+      "variant": "A",
+      "view": "forward",
+      "fixedROIs": {
+        "litPaving": [
+          465,
+          290,
+          625,
+          365
+        ],
+        "darkerPaving": [
+          120,
+          320,
+          270,
+          380
+        ],
+        "upperSky": [
+          40,
+          20,
+          180,
+          65
+        ],
+        "lowerSky": [
+          35,
+          135,
+          125,
+          160
+        ]
+      },
+      "stats": {
+        "litPaving": {
+          "medianY8": 55.7782,
+          "p10p90Y8": [
+            47.4934,
+            68.7742
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            59.0,
+            55.0,
+            53.0
+          ]
+        },
+        "darkerPaving": {
+          "medianY8": 30.355000000000004,
+          "p10p90Y8": [
+            25.6378,
+            35.14039999999999
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            32.0,
+            30.0,
+            30.0
+          ]
+        },
+        "upperSky": {
+          "medianY8": 18.5014,
+          "p10p90Y8": [
+            16.5014,
+            20.2888
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            19.0,
+            18.0,
+            22.0
+          ]
+        },
+        "lowerSky": {
+          "medianY8": 27.5736,
+          "p10p90Y8": [
+            27.2888,
+            28.360999999999997
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            28.0,
+            27.0,
+            32.0
+          ]
+        }
+      },
+      "meanAbsoluteEncodedPavingTargetGap": 13.331149999999994
+    },
+    {
+      "variant": "B",
+      "view": "west",
+      "fixedROIs": {
+        "litPaving": [
+          30,
+          285,
+          190,
+          345
+        ],
+        "darkerPaving": [
+          300,
+          325,
+          475,
+          380
+        ],
+        "upperSky": [
+          268,
+          4,
+          292,
+          23
+        ]
+      },
+      "stats": {
+        "litPaving": {
+          "medianY8": 92.6298,
+          "p10p90Y8": [
+            74.77420000000001,
+            118.19179999999999
+          ],
+          "fractionOver220": 0.00010416666666666667,
+          "medianRGB8": [
+            97.0,
+            92.0,
+            86.0
+          ]
+        },
+        "darkerPaving": {
+          "medianY8": 48.709999999999994,
+          "p10p90Y8": [
+            42.353,
+            55.4934
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            51.0,
+            48.0,
+            48.0
+          ]
+        },
+        "upperSky": {
+          "medianY8": 15.4974,
+          "p10p90Y8": [
+            11.5014,
+            27.0636
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            17.0,
+            15.0,
+            17.0
+          ]
+        }
+      },
+      "meanAbsoluteEncodedPavingTargetGap": 14.272150000000003
+    },
+    {
+      "variant": "B",
+      "view": "forward",
+      "fixedROIs": {
+        "litPaving": [
+          465,
+          290,
+          625,
+          365
+        ],
+        "darkerPaving": [
+          120,
+          320,
+          270,
+          380
+        ],
+        "upperSky": [
+          40,
+          20,
+          180,
+          65
+        ],
+        "lowerSky": [
+          35,
+          135,
+          125,
+          160
+        ]
+      },
+      "stats": {
+        "litPaving": {
+          "medianY8": 78.2656,
+          "p10p90Y8": [
+            66.7742,
+            95.62979999999999
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            82.0,
+            78.0,
+            73.0
+          ]
+        },
+        "darkerPaving": {
+          "medianY8": 43.1358,
+          "p10p90Y8": [
+            37.357,
+            49.42519999999999
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            45.0,
+            43.0,
+            42.0
+          ]
+        },
+        "upperSky": {
+          "medianY8": 18.5014,
+          "p10p90Y8": [
+            16.5014,
+            20.2888
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            19.0,
+            18.0,
+            22.0
+          ]
+        },
+        "lowerSky": {
+          "medianY8": 27.5736,
+          "p10p90Y8": [
+            27.2888,
+            28.360999999999997
+          ],
+          "fractionOver220": 0.0,
+          "medianRGB8": [
+            28.0,
+            27.0,
+            32.0
+          ]
+        }
+      },
+      "meanAbsoluteEncodedPavingTargetGap": 4.30295000000001
+    }
+  ]
+}

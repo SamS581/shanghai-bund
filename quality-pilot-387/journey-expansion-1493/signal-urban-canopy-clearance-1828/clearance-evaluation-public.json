@@ -1,0 +1,35 @@
+{
+  "limits": "Existing fresh tree evaluation photographs reused for physical clearance check, not independent new holdouts. Fixed upper left 30% width and 68% height ROI capturing foreground facade edge, may include unrelated objects.",
+  "rows": [
+    {
+      "row": 78,
+      "variants": {
+        "CP904": {
+          "wholeMAE": 0.14728038107898525,
+          "fixedLeftFacadeROI": 0.19056739656547328,
+          "broadFixedLeftROI": 0.15390273474305582
+        },
+        "clearance": {
+          "wholeMAE": 0.14696770183277327,
+          "fixedLeftFacadeROI": 0.1899530856953477,
+          "broadFixedLeftROI": 0.15343531879950337
+        }
+      }
+    },
+    {
+      "row": 80,
+      "variants": {
+        "CP904": {
+          "wholeMAE": 0.1448309300493581,
+          "fixedLeftFacadeROI": 0.2511483183834169,
+          "broadFixedLeftROI": 0.23831010300095948
+        },
+        "clearance": {
+          "wholeMAE": 0.14576753074111,
+          "fixedLeftFacadeROI": 0.2567880709748263,
+          "broadFixedLeftROI": 0.24437482263164256
+        }
+      }
+    }
+  ]
+}

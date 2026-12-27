@@ -1,0 +1,23 @@
+{
+  "limits": "Podium convex outer shell is a conservative clearance proxy, not exact solid mesh. Candidate also prunes high old foliage fringe where a visible clipping artifact overlaps facade, inferred not measured. Same eye views and source comparisons required. No other trees/geometry changed.",
+  "insideSolidOuterVertices": 3352,
+  "highFringeVertices": 18492,
+  "unionVertices": 21445,
+  "oldFaces": 725924,
+  "keptFaces": 706137,
+  "removedFaces": 19787,
+  "actualViews": [
+    {
+      "label": "78-candidate",
+      "seconds": 28.842352151870728
+    },
+    {
+      "label": "80-candidate",
+      "seconds": 28.51962661743164
+    },
+    {
+      "label": "eye-candidate",
+      "seconds": 38.8434271812439
+    }
+  ]
+}

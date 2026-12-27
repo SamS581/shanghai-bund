@@ -1,0 +1,108 @@
+{
+  "limits": "Nearby night photos are not geometrically/exposure registered. Effective scene powers are appearance estimates; diffuse-only urban bounce represents omitted offcamera lighting and does not change visible sky. No absolute lux or physically measured lamp output. Same eye geometry and exposure across tests.",
+  "masts": [
+    {
+      "name": "1807 bounded visual mast illumination 1",
+      "baseEnergy": 110.0,
+      "XYZ": [
+        222.92018127441406,
+        2.2811989784240723,
+        573.8775634765625
+      ]
+    },
+    {
+      "name": "1807 bounded visual mast illumination 2",
+      "baseEnergy": 110.0,
+      "XYZ": [
+        249.62265014648438,
+        1.4662293195724487,
+        606.7398681640625
+      ]
+    },
+    {
+      "name": "1807 bounded visual mast illumination 3",
+      "baseEnergy": 110.0,
+      "XYZ": [
+        235.5013885498047,
+        1.8493820428848267,
+        590.8983154296875
+      ]
+    }
+  ],
+  "views": [
+    {
+      "variant": "baseline",
+      "label": "west",
+      "cameraXYZ": [
+        242.58,
+        -0.31612262725830087,
+        581.85
+      ],
+      "seconds": 25.078333616256714
+    },
+    {
+      "variant": "baseline",
+      "label": "forward",
+      "cameraXYZ": [
+        240.0,
+        -0.16931400299072275,
+        582.3
+      ],
+      "seconds": 21.063843250274658
+    },
+    {
+      "variant": "A",
+      "label": "west",
+      "cameraXYZ": [
+        242.58,
+        -0.31612262725830087,
+        581.85
+      ],
+      "seconds": 25.898637771606445
+    },
+    {
+      "variant": "A",
+      "label": "forward",
+      "cameraXYZ": [
+        240.0,
+        -0.16931400299072275,
+        582.3
+      ],
+      "seconds": 19.854649543762207
+    },
+    {
+      "variant": "B",
+      "label": "west",
+      "cameraXYZ": [
+        242.58,
+        -0.31612262725830087,
+        581.85
+      ],
+      "seconds": 24.750054121017456
+    },
+    {
+      "variant": "B",
+      "label": "forward",
+      "cameraXYZ": [
+        240.0,
+        -0.16931400299072275,
+        582.3
+      ],
+      "seconds": 19.280266523361206
+    }
+  ],
+  "variants": [
+    {
+      "name": "A",
+      "mastEnergyMultiplier": 4.0,
+      "diffuseEnvironmentMultiplier": 3.0,
+      "cameraSkyStrengthUnchanged": 0.800000011920929
+    },
+    {
+      "name": "B",
+      "mastEnergyMultiplier": 8.0,
+      "diffuseEnvironmentMultiplier": 5.0,
+      "cameraSkyStrengthUnchanged": 0.800000011920929
+    }
+  ]
+}
