@@ -1,0 +1,57 @@
+{
+  "limits": "Two modeled trees, source-aligned stem axes, actual supported core and separately inferred bounded visual-hull canopy, terrain grade audited. Leaves and branching inferred. Independent local native reserve projections, static foliage color only. No change to navigation.",
+  "cropXYXY": [
+    350,
+    180,
+    680,
+    610
+  ],
+  "localReserves": [
+    69,
+    70
+  ],
+  "actualViews": [
+    {
+      "label": "69-candidate",
+      "seconds": 27.32495355606079
+    },
+    {
+      "label": "70-candidate",
+      "seconds": 31.865753889083862
+    },
+    {
+      "label": "actual-translated73",
+      "seconds": 80.85497903823853
+    }
+  ],
+  "treeGeometry": [
+    {
+      "name": "B",
+      "leafSurfaces": 104132,
+      "measuredCoreCells": 422,
+      "inferredCells": 3108,
+      "leafTriangles": 416528,
+      "branches": 8,
+      "groundY": -5.670000152587891,
+      "forkApproxXYZ": [
+        214.18148526722092,
+        -2.3410666197605665,
+        581.1400288931382
+      ]
+    },
+    {
+      "name": "A",
+      "leafSurfaces": 99494,
+      "measuredCoreCells": 257,
+      "inferredCells": 3396,
+      "leafTriangles": 397976,
+      "branches": 8,
+      "groundY": -5.670000152587891,
+      "forkApproxXYZ": [
+        218.84526606460975,
+        -1.5737277047129783,
+        585.5931974571747
+      ]
+    }
+  ]
+}

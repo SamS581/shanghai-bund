@@ -1,0 +1,37 @@
+{
+  "limits": "Independent local native photo crop, pre-existing green foliage semantic mask (not a precise individual tree annotation); no source withholding violation. Candidate appearance and physical scene inspection both needed.",
+  "rows": [
+    {
+      "reserve": 69,
+      "maskPixels": 59497,
+      "variants": {
+        "prior scene": {
+          "maskRawMAE": 0.32939906565289556,
+          "maskBroad2pxMAE": 0.32396200846461004,
+          "wholeCropMAE": 0.24559978259567863
+        },
+        "rooted trees": {
+          "maskRawMAE": 0.10688832446212204,
+          "maskBroad2pxMAE": 0.0847187592389676,
+          "wholeCropMAE": 0.14840838849046784
+        }
+      }
+    },
+    {
+      "reserve": 70,
+      "maskPixels": 46764,
+      "variants": {
+        "prior scene": {
+          "maskRawMAE": 0.33761255935100076,
+          "maskBroad2pxMAE": 0.3341346522866428,
+          "wholeCropMAE": 0.27250875374815187
+        },
+        "rooted trees": {
+          "maskRawMAE": 0.09336325412039763,
+          "maskBroad2pxMAE": 0.07615306849913475,
+          "wholeCropMAE": 0.1613745203977762
+        }
+      }
+    }
+  ]
+}
