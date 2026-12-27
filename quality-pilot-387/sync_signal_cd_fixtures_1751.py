@@ -23,9 +23,16 @@ for m in materials:
   p=next(n for n in m.node_tree.nodes if n.type=='BSDF_PRINCIPLED');p.inputs['Emission Strength'].default_value=.25 if mode=='dusk' else 0
 s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=False;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_denoising=False;s.cycles.samples=24;s.cycles.adaptive_threshold=.10;s.render.use_persistent_data=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.clip_end=5000;s.render.resolution_percentage=100;s.render.use_border=False;s.render.use_crop_to_border=False;c.data.shift_x=c.data.shift_y=0;c.data.lens=24;s.render.resolution_x=900;s.render.resolution_y=600
 r=json.load(open(P/'night-additional-lantern-render-public.json'))
+rp=O/(mode+'-shared-cd-public.json')
+if rp.exists():
+ old=json.load(open(rp));assert old['meshes']==rep['meshes'] and old['mode']==mode
+ for q in old['actualViews']:
+  fp=O/(mode+'-'+q['label']+'.png');b=bpy.data.images.load(str(fp),check_existing=False);assert tuple(b.size)==(900,600);bpy.data.images.remove(b);rep['actualViews'].append(q)
 def w(v):return Vector((float(v[0]),-float(v[2]),float(v[1])))
 def render(q,active):
  for ob in objs:ob.hide_render=not active
+ lab=q['label'].replace('candidate','selected'if active else'prior');
+ if any(x['label']==lab for x in rep['actualViews']):return
  c.location=w(q['C']);c.rotation_euler=(w(q['T'])-c.location).to_track_quat('-Z','Y').to_euler();lab=q['label'].replace('candidate','selected'if active else'prior');s.render.filepath=str(O/(mode+'-'+lab+'.png'));start=time.time();bpy.ops.render.render(write_still=True);rep['actualViews'].append({'label':lab,'seconds':time.time()-start});(O/(mode+'-shared-cd-public.json')).write_text(json.dumps(rep,indent=2))
 for q in r['actualViews']:
  if q['label'].endswith('candidate'):

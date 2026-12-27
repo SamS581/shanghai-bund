@@ -1,0 +1,3 @@
+# Checkpoint 872 — Synchronize daytime C/D fixtures
+
+Imported the exact selected night C/D pier and lantern meshes, preserving their world positions and geometry. All four hashes independently match the source mesh data (36 and 2568 triangles each). No new light objects imported; opal shade daytime emission disabled. Both two-camera paired walking-height comparisons completed, with source-grounded block and pole visibly present. Existing scene and route unchanged; pavement, foliage and city remain visibly synthetic. The exact packed daytime delta was verified bit-for-bit. Dusk synchronization is rendering separately.
