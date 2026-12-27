@@ -1,0 +1,49 @@
+{
+  "limits": "Optional static anonymous existing licensed scanned assets, conservative source-informed density, no person identification or tracking, no simulated gait or collision-certified navmesh.",
+  "upperCounts": [
+    5,
+    7,
+    7,
+    7
+  ],
+  "lowerCount": 8,
+  "total": 34,
+  "assetPool": 16,
+  "usedAssets": 16,
+  "minSameAssetDistanceM": 18.859697364846927,
+  "minimumUpperSpineDistanceM": 3.0538059474133994,
+  "supportAndObstacleRejected": {
+    "support_or_obstacle": 3
+  },
+  "defaultHidden": true,
+  "views": [
+    {
+      "walkingStation": 65,
+      "variant": "prior",
+      "eyeHeightM": 1.65,
+      "seconds": 41.92999315261841
+    },
+    {
+      "walkingStation": 65,
+      "variant": "candidate",
+      "eyeHeightM": 1.65,
+      "seconds": 41.75633525848389
+    },
+    {
+      "walkingStation": 67,
+      "variant": "candidate",
+      "eyeHeightM": 1.65,
+      "seconds": 41.43679428100586
+    },
+    {
+      "wholePhotoReserve": 66,
+      "variant": "prior",
+      "seconds": 59.49567174911499
+    },
+    {
+      "wholePhotoReserve": 66,
+      "variant": "candidate",
+      "seconds": 67.37232089042664
+    }
+  ]
+}

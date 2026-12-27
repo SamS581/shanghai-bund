@@ -1,0 +1,92 @@
+{
+  "limits": "Downward actual scene rays at bounded upper/lower plaza grid, not certified navigation mesh. Not yet deciding new visitor positions.",
+  "samples": 1267,
+  "surfaces": {
+    "1656 continuous graded mapped terrain": {
+      "total": 336,
+      "mats": {
+        "1651 lower stone and city land, inferred grade": 104,
+        "1656 inferred local pale plaza backing": 232
+      }
+    },
+    "1656 upper path scoped to fitted landward edge": {
+      "total": 205,
+      "mats": {
+        "1737 native local stone on 1651 upper promenade observed atlas ": 205
+      }
+    },
+    "1637 continuous paving bands candidate": {
+      "total": 24,
+      "mats": {
+        "1637 pale gray stone slabs": 13,
+        "1637 dark granite promenade setts": 11
+      }
+    },
+    "1742 source-constrained long recessed stair and guard": {
+      "total": 72,
+      "mats": {
+        "1742 medium textured weathered granite steps": 36,
+        "1742 lower mottled blue gray paving": 34,
+        "1974 local platform structural gate 1742 dark iron upper guards": 1,
+        "1742 darker lower wall band": 1
+      }
+    },
+    "1656 fitted landward rail, curb and retaining edge": {
+      "total": 10,
+      "mats": {
+        "1651 inferred retaining wall pale granite": 9,
+        "1651 inferred matte iron rail": 1
+      }
+    },
+    "1658 unchanged measured local grade, joined material classes": {
+      "total": 27,
+      "mats": {
+        "1637 dark granite promenade setts": 19,
+        "1637 pale gray stone slabs": 8
+      }
+    },
+    "1651 retaining edges and inferred non-notch guard": {
+      "total": 13,
+      "mats": {
+        "1651 inferred matte iron rail": 13
+      }
+    },
+    "1703 source-bounded stair and connected landing": {
+      "total": 10,
+      "mats": {
+        "1637 pale gray stone slabs": 4,
+        "1974 local platform structural gate 1703 charcoal observed powd": 6
+      }
+    },
+    "1978 complete measured side platform floor": {
+      "total": 17,
+      "mats": {
+        "1978 complete supported local photographic pavement": 17
+      }
+    },
+    "1980 continuous measured-slope stone cap": {
+      "total": 4,
+      "mats": {
+        "1980 stone coping inferred pale": 4
+      }
+    },
+    "1792 connected graded photographic-pattern stone deck": {
+      "total": 448,
+      "mats": {
+        "1811 native granite slab material": 448
+      }
+    },
+    "1982 bounded inferred rear stone platform under observed pole": {
+      "total": 2,
+      "mats": {
+        "1980 stone coping inferred pale": 2
+      }
+    },
+    "1691 separate physical trial water datum": {
+      "total": 99,
+      "mats": {
+        "1689 physical Huangpu satin-ripple": 99
+      }
+    }
+  }
+}
