@@ -1,0 +1,664 @@
+{
+  "limits": "Four manually marked cornice correspondences across 3\u20134 training camera poses each, approximate and occluded. East underside plane and height fit; other front insets estimated from actual cap and source appearance. No survey claim. Existing mapped wider rear body remains unverified. Manual window marks project to proposed support planes, not independently measured depths.",
+  "trainingMarks": {
+    "eastNearCorniceTop": {
+      "59": [
+        452,
+        344
+      ],
+      "63": [
+        443,
+        326
+      ],
+      "67": [
+        455,
+        304
+      ],
+      "73": [
+        494,
+        298
+      ]
+    },
+    "eastNearCorniceUnder": {
+      "59": [
+        455,
+        359
+      ],
+      "63": [
+        448,
+        343
+      ],
+      "67": [
+        458,
+        320
+      ],
+      "73": [
+        497,
+        314
+      ]
+    },
+    "eastFarCorniceTop": {
+      "73": [
+        390,
+        365
+      ],
+      "77": [
+        374,
+        361
+      ],
+      "81": [
+        366,
+        351
+      ]
+    },
+    "eastFarCorniceUnder": {
+      "73": [
+        394,
+        382
+      ],
+      "77": [
+        376,
+        375
+      ],
+      "81": [
+        368,
+        365
+      ]
+    }
+  },
+  "pointsXYZ": {
+    "eastNearCorniceTop": [
+      188.90485835965845,
+      24.751418603289373,
+      614.0819834667568
+    ],
+    "eastNearCorniceUnder": [
+      188.45748474676452,
+      23.29776796384005,
+      614.2718628516409
+    ],
+    "eastFarCorniceTop": [
+      184.1005307001283,
+      24.528696693275926,
+      638.8844237007977
+    ],
+    "eastFarCorniceUnder": [
+      183.55796192573305,
+      23.304075989082225,
+      639.0658601767852
+    ]
+  },
+  "reprojectionPx": {
+    "eastNearCorniceTop": {
+      "59": 1.4036984940461545,
+      "63": 1.1806690086378244,
+      "67": 3.725283989113683,
+      "73": 5.398223341900823
+    },
+    "eastNearCorniceUnder": {
+      "59": 1.7276430684894162,
+      "63": 0.4163417061631999,
+      "67": 4.37435333087181,
+      "73": 1.2718621694812084
+    },
+    "eastFarCorniceTop": {
+      "73": 5.035534826956008,
+      "77": 2.0385416194655592,
+      "81": 0.9551215741119378
+    },
+    "eastFarCorniceUnder": {
+      "73": 1.182340896624831,
+      "77": 1.324382764064086,
+      "81": 0.3546366471825979
+    }
+  },
+  "cornerTopYMedian": 24.64005764828265,
+  "undersideY": 23.30092197646114,
+  "eastMeasuredInwardM": -0.6385720350675946,
+  "edgeInsetsM": [
+    -0.5,
+    -0.48,
+    -0.18,
+    -0.6385720350675946,
+    -0.5,
+    -0.5
+  ],
+  "shaftCapXZ": [
+    [
+      154.55117797851562,
+      638.2635498046875
+    ],
+    [
+      160.5232696533203,
+      616.9553833007812
+    ],
+    [
+      180.43882751464844,
+      610.6676635742188
+    ],
+    [
+      189.22955322265625,
+      614.2562866210938
+    ],
+    [
+      184.07345581054688,
+      639.1619262695312
+    ],
+    [
+      168.90118408203125,
+      645.4385986328125
+    ]
+  ],
+  "candidateSupportXZ": [
+    [
+      155.14404017983438,
+      638.000965088891
+    ],
+    [
+      160.93817393098007,
+      617.3277448106116
+    ],
+    [
+      180.8655627351441,
+      611.0362898307776
+    ],
+    [
+      188.59114449753528,
+      614.1900909711975
+    ],
+    [
+      183.4827746970055,
+      638.8651906200433
+    ],
+    [
+      168.9207978487207,
+      644.8893878710448
+    ]
+  ],
+  "projectedWindowObservations": [
+    {
+      "row": 59,
+      "feature": "glassUpperLeft",
+      "pixel": [
+        465,
+        378
+      ],
+      "wallEdge": 2,
+      "alongM": 7.243359285039708,
+      "Y": 21.03236991952995
+    },
+    {
+      "row": 59,
+      "feature": "glassUpperRight",
+      "pixel": [
+        523,
+        380
+      ],
+      "wallEdge": 2,
+      "alongM": 0.7866241149563886,
+      "Y": 20.638962869362967
+    },
+    {
+      "row": 59,
+      "feature": "glassLowerLeft",
+      "pixel": [
+        465,
+        470
+      ],
+      "wallEdge": 2,
+      "alongM": 7.097027855580677,
+      "Y": 10.877526371745976
+    },
+    {
+      "row": 59,
+      "feature": "glassLowerRight",
+      "pixel": [
+        521,
+        473
+      ],
+      "wallEdge": 2,
+      "alongM": 0.9582819346072242,
+      "Y": 10.474576939456586
+    },
+    {
+      "row": 59,
+      "feature": "nextGlassUpperLeft",
+      "pixel": [
+        545,
+        386
+      ],
+      "wallEdge": 1,
+      "alongM": 18.98858783045604,
+      "Y": 20.1534855889866
+    },
+    {
+      "row": 59,
+      "feature": "nextGlassUpperRight",
+      "pixel": [
+        583,
+        390
+      ],
+      "wallEdge": 1,
+      "alongM": 13.929714252312017,
+      "Y": 20.224153052362823
+    },
+    {
+      "row": 59,
+      "feature": "trimUpper",
+      "pixel": [
+        458,
+        348
+      ],
+      "wallEdge": 2,
+      "alongM": 8.082946848306815,
+      "Y": 24.438300221997444
+    },
+    {
+      "row": 59,
+      "feature": "trimLower",
+      "pixel": [
+        462,
+        365
+      ],
+      "wallEdge": 2,
+      "alongM": 7.602140548073553,
+      "Y": 22.50295025372588
+    },
+    {
+      "row": 59,
+      "feature": "lowerArchedWindowTop",
+      "pixel": [
+        487,
+        527
+      ],
+      "wallEdge": 2,
+      "alongM": 4.6090154660291,
+      "Y": 4.731934706746276
+    },
+    {
+      "row": 63,
+      "feature": "glassUpperLeft",
+      "pixel": [
+        454,
+        365
+      ],
+      "wallEdge": 2,
+      "alongM": 7.611989081809871,
+      "Y": 21.090965696436292
+    },
+    {
+      "row": 63,
+      "feature": "glassUpperRight",
+      "pixel": [
+        527,
+        370
+      ],
+      "wallEdge": 2,
+      "alongM": 0.7600416137267054,
+      "Y": 20.484870880910613
+    },
+    {
+      "row": 63,
+      "feature": "glassLowerLeft",
+      "pixel": [
+        457,
+        473
+      ],
+      "wallEdge": 2,
+      "alongM": 7.1462154313110835,
+      "Y": 10.944635794417437
+    },
+    {
+      "row": 63,
+      "feature": "glassLowerRight",
+      "pixel": [
+        525,
+        477
+      ],
+      "wallEdge": 2,
+      "alongM": 0.8991018111146172,
+      "Y": 10.52093319284446
+    },
+    {
+      "row": 63,
+      "feature": "nextGlassUpperLeft",
+      "pixel": [
+        550,
+        374
+      ],
+      "wallEdge": 1,
+      "alongM": 19.213787162234084,
+      "Y": 20.318716450119332
+    },
+    {
+      "row": 63,
+      "feature": "nextGlassUpperRight",
+      "pixel": [
+        590,
+        380
+      ],
+      "wallEdge": 1,
+      "alongM": 14.476861370208173,
+      "Y": 20.36511518601443
+    },
+    {
+      "row": 63,
+      "feature": "trimUpper",
+      "pixel": [
+        446,
+        329
+      ],
+      "wallEdge": 2,
+      "alongM": 8.438287462521297,
+      "Y": 24.586970763098872
+    },
+    {
+      "row": 63,
+      "feature": "trimLower",
+      "pixel": [
+        449,
+        345
+      ],
+      "wallEdge": 2,
+      "alongM": 8.122153385559226,
+      "Y": 23.027443576120064
+    },
+    {
+      "row": 63,
+      "feature": "lowerArchedWindowTop",
+      "pixel": [
+        492,
+        539
+      ],
+      "wallEdge": 2,
+      "alongM": 3.855809914242971,
+      "Y": 4.943388452126865
+    },
+    {
+      "row": 67,
+      "feature": "glassUpperLeft",
+      "pixel": [
+        474,
+        350
+      ],
+      "wallEdge": 2,
+      "alongM": 6.726899456456066,
+      "Y": 21.083024167876395
+    },
+    {
+      "row": 67,
+      "feature": "trimUpper",
+      "pixel": [
+        456,
+        304
+      ],
+      "wallEdge": 2,
+      "alongM": 8.23735355329157,
+      "Y": 24.906338808431634
+    },
+    {
+      "row": 73,
+      "feature": "glassUpperRight",
+      "pixel": [
+        596,
+        385
+      ],
+      "wallEdge": 2,
+      "alongM": 0.5508556173786527,
+      "Y": 18.22607155267424
+    },
+    {
+      "row": 73,
+      "feature": "nextGlassUpperLeft",
+      "pixel": [
+        612,
+        369
+      ],
+      "wallEdge": 1,
+      "alongM": 19.463243733942825,
+      "Y": 19.82877182547847
+    },
+    {
+      "row": 73,
+      "feature": "nextGlassUpperRight",
+      "pixel": [
+        644,
+        378
+      ],
+      "wallEdge": 1,
+      "alongM": 14.19066511259359,
+      "Y": 20.184228380052687
+    },
+    {
+      "row": 73,
+      "feature": "nextGlassUpperLeft",
+      "pixel": [
+        657,
+        389
+      ],
+      "wallEdge": 1,
+      "alongM": 11.888677401014212,
+      "Y": 19.69460655612748
+    },
+    {
+      "row": 73,
+      "feature": "nextGlassUpperRight",
+      "pixel": [
+        675,
+        397
+      ],
+      "wallEdge": 1,
+      "alongM": 8.47502142996033,
+      "Y": 19.634141830795677
+    },
+    {
+      "row": 73,
+      "feature": "nextGlassUpperLeft",
+      "pixel": [
+        690,
+        403
+      ],
+      "wallEdge": 1,
+      "alongM": 5.43139940537397,
+      "Y": 19.64292359166048
+    },
+    {
+      "row": 77,
+      "feature": "glassUpperLeft",
+      "pixel": [
+        390,
+        400
+      ],
+      "wallEdge": 3,
+      "alongM": 22.536087230858314,
+      "Y": 20.31185528383146
+    },
+    {
+      "row": 77,
+      "feature": "glassUpperRight",
+      "pixel": [
+        405,
+        394
+      ],
+      "wallEdge": 3,
+      "alongM": 19.82981870606568,
+      "Y": 20.367087295200225
+    },
+    {
+      "row": 77,
+      "feature": "nextGlassUpperLeft",
+      "pixel": [
+        431,
+        385
+      ],
+      "wallEdge": 3,
+      "alongM": 15.444081546540463,
+      "Y": 20.333605715774375
+    },
+    {
+      "row": 77,
+      "feature": "nextGlassUpperRight",
+      "pixel": [
+        470,
+        373
+      ],
+      "wallEdge": 3,
+      "alongM": 9.517846098028945,
+      "Y": 20.164743886506223
+    },
+    {
+      "row": 77,
+      "feature": "glassLowerLeft",
+      "pixel": [
+        390,
+        485
+      ],
+      "wallEdge": 3,
+      "alongM": 21.975731175862258,
+      "Y": 12.516155425803621
+    },
+    {
+      "row": 77,
+      "feature": "glassLowerRight",
+      "pixel": [
+        405,
+        488
+      ],
+      "wallEdge": 3,
+      "alongM": 19.297506349374544,
+      "Y": 11.978813978087796
+    },
+    {
+      "row": 77,
+      "feature": "nextGlassLowerLeft",
+      "pixel": [
+        431,
+        482
+      ],
+      "wallEdge": 3,
+      "alongM": 15.03091532303322,
+      "Y": 12.043301427618397
+    },
+    {
+      "row": 77,
+      "feature": "nextGlassLowerRight",
+      "pixel": [
+        469,
+        478
+      ],
+      "wallEdge": 3,
+      "alongM": 9.392604994193059,
+      "Y": 11.754616809819096
+    },
+    {
+      "row": 81,
+      "feature": "glassUpperLeft",
+      "pixel": [
+        384,
+        407
+      ],
+      "wallEdge": 3,
+      "alongM": 23.1152500442553,
+      "Y": 19.098635920066894
+    },
+    {
+      "row": 81,
+      "feature": "glassUpperRight",
+      "pixel": [
+        403,
+        398
+      ],
+      "wallEdge": 3,
+      "alongM": 20.62972576820001,
+      "Y": 19.54258635630175
+    },
+    {
+      "row": 81,
+      "feature": "nextGlassUpperLeft",
+      "pixel": [
+        441,
+        395
+      ],
+      "wallEdge": 3,
+      "alongM": 15.878370766915152,
+      "Y": 19.087626207870546
+    },
+    {
+      "row": 81,
+      "feature": "nextGlassUpperRight",
+      "pixel": [
+        493,
+        383
+      ],
+      "wallEdge": 3,
+      "alongM": 9.960104592607308,
+      "Y": 19.164746185787358
+    },
+    {
+      "row": 81,
+      "feature": "glassLowerLeft",
+      "pixel": [
+        384,
+        543
+      ],
+      "wallEdge": 3,
+      "alongM": 22.4439876071816,
+      "Y": 7.130292793011384
+    },
+    {
+      "row": 81,
+      "feature": "glassLowerRight",
+      "pixel": [
+        403,
+        542
+      ],
+      "wallEdge": 3,
+      "alongM": 20.024353534784105,
+      "Y": 7.104350506098185
+    },
+    {
+      "row": 81,
+      "feature": "nextGlassLowerLeft",
+      "pixel": [
+        442,
+        492
+      ],
+      "wallEdge": 3,
+      "alongM": 15.478831040893366,
+      "Y": 10.933036332832284
+    },
+    {
+      "row": 81,
+      "feature": "nextGlassLowerRight",
+      "pixel": [
+        493,
+        486
+      ],
+      "wallEdge": 3,
+      "alongM": 9.818893592554295,
+      "Y": 10.940220255990146
+    }
+  ],
+  "heightRanges": {
+    "upper": [
+      19.01137948332763,
+      20.42597908805542,
+      21.083818320732384
+    ],
+    "lower": [
+      7.122510106937424,
+      10.699229782295218,
+      12.140016412402543
+    ],
+    "arch": [
+      4.753080081284335,
+      4.8376615794365705,
+      4.922243077588806
+    ],
+    "trim": [
+      22.712747582683555,
+      24.438300221997444,
+      24.77859159029853
+    ]
+  }
+}
