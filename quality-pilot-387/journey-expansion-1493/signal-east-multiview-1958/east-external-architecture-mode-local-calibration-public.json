@@ -1,0 +1,39 @@
+{
+  "limits": "Non-target external dusk feature tracks only, target centers excluded. Fixed camera center, fit rotation and shared focal factor, robust held-out external track split. Diagnostics of source pose, not independent target texture training.",
+  "rows": [
+    {
+      "source": "day-north-color",
+      "mode": "day",
+      "matches": 157,
+      "fitInliers": 12,
+      "reservedTrackCount": 39,
+      "reservedTrackPriorMedian": 61.14509026495549,
+      "reservedTrackCandidateMedian": 55.15549243927855,
+      "reservedTrackPriorUnder8": 0,
+      "reservedTrackCandidateUnder8": 1,
+      "focalScale": 0.9727271339444435,
+      "accepted": false
+    },
+    {
+      "source": "owner-night-01",
+      "mode": "night",
+      "matches": 119,
+      "fitInliers": 8,
+      "reservedTrackCount": 24,
+      "reservedTrackPriorMedian": 36.895141946609364,
+      "reservedTrackCandidateMedian": 35.68746446210805,
+      "reservedTrackPriorUnder8": 0,
+      "reservedTrackCandidateUnder8": 0,
+      "focalScale": 0.9873840173353181,
+      "accepted": false
+    },
+    {
+      "mode": "night",
+      "source": "owner-night-03",
+      "matches": 89,
+      "inliers": 7,
+      "accepted": false,
+      "reason": "too few robust external matches"
+    }
+  ]
+}

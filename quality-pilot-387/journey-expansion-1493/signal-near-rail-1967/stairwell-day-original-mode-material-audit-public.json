@@ -1,0 +1,513 @@
+{
+  "mode": "day",
+  "objects": [
+    {
+      "object": "1656 upper path scoped to fitted landward edge",
+      "vertexCount": 61575,
+      "loopCount": 64746,
+      "meshHashSHA256": "2eb848ce3691efac14343cfc8b0532fbc956285f1cdb0455b5245f722ef0ec36",
+      "slots": [
+        {
+          "index": 0,
+          "name": "1744 day native local stone on previous upper material",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.3799999952316284,
+                0.3700000047683716,
+                0.3499999940395355,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.7599999904632568,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "full-west-dusk-candidate-fill-private.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "broad-stone-color-inferred-private.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "licensed-granite-micrograin.png",
+              "packed": true
+            },
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.7200000286102295,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "object": "1703 source-bounded stair and connected landing",
+      "vertexCount": 744,
+      "loopCount": 2232,
+      "meshHashSHA256": "76d2077b4bdd9d8bb1d99b6527804bfd14d832775528700f2e8d82be991f37a4",
+      "slots": [
+        {
+          "index": 0,
+          "name": "1637 pale gray stone slabs",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.46000000834465027,
+                0.44999998807907104,
+                0.4300000071525574,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.8500000238418579,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "plaza-slabs-basecolor.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "plaza-slabs-height.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "plaza-slabs-roughness.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "plaza-observed-reused-old-private.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "material-2-lowfrequency-private.png",
+              "packed": true
+            },
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.7200000286102295,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "1651 inferred retaining wall pale granite",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.3799999952316284,
+                0.36000001430511475,
+                0.33000001311302185,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.8399999737739563,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "name": "1703 dark slightly weathered stair nosing",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.25999999046325684,
+                0.26499998569488525,
+                0.25999999046325684,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.8100000023841858,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "name": "1703 charcoal observed powder coated guard",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04500000178813934,
+                0.04899999871850014,
+                0.05700000002980232,
+                1.0
+              ],
+              "metallic": 0.5799999833106995,
+              "roughness": 0.4000000059604645,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "name": "1703 slender dark metal infill",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.10499999672174454,
+                0.10999999940395355,
+                0.1120000034570694,
+                1.0
+              ],
+              "metallic": 0.699999988079071,
+              "roughness": 0.4300000071525574,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "name": "1703 yellow tactile warning segments",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.7900000214576721,
+                0.6800000071525574,
+                0.11999999731779099,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.6399999856948853,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "name": "1703 charcoal warning segments",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.07500000298023224,
+                0.07699999958276749,
+                0.07400000095367432,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.7099999785423279,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "name": "1704 source-supported landing pavement",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.46000000834465027,
+                0.44999998807907104,
+                0.4300000071525574,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.8500000238418579,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "plaza-slabs-basecolor.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "plaza-slabs-height.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "plaza-slabs-roughness.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "plaza-observed-reused-old-private.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "material-2-lowfrequency-private.png",
+              "packed": true
+            },
+            {
+              "type": "TEX_IMAGE",
+              "name": "landing-source-color-private.png",
+              "packed": true
+            },
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.7200000286102295,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            },
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.7200000286102295,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "object": "1742 source-constrained long recessed stair and guard",
+      "vertexCount": 9632,
+      "loopCount": 50028,
+      "meshHashSHA256": "5e238b2fbeafea61526751486e4828bcf38a025663dc413192e62342e5ea43ee",
+      "slots": [
+        {
+          "index": 0,
+          "name": "1742 medium textured weathered granite steps",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.23000000417232513,
+                0.25,
+                0.25,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.8299999833106995,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "1742 dark recessed granite risers",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.12999999523162842,
+                0.15000000596046448,
+                0.15000000596046448,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.8799999952316284,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "name": "1742 lower mottled blue gray paving",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.1899999976158142,
+                0.2199999988079071,
+                0.23000000417232513,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.8500000238418579,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "name": "1742 pale weathered masonry top wall",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.4399999976158142,
+                0.4399999976158142,
+                0.4000000059604645,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.8299999833106995,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "name": "1742 darker lower wall band",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.23999999463558197,
+                0.25999999046325684,
+                0.25,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.8500000238418579,
+              "emissionStrength": 0.0,
+              "baseColorLinked": true
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "name": "1742 dark iron upper guards",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04600000008940697,
+                0.054999999701976776,
+                0.05700000002980232,
+                1.0
+              ],
+              "metallic": 0.6200000047683716,
+              "roughness": 0.6000000238418579,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "name": "1742 brushed steel stair center rail",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.4699999988079071,
+                0.5,
+                0.5,
+                1.0
+              ],
+              "metallic": 0.7599999904632568,
+              "roughness": 0.3199999928474426,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "name": "1742 yellow worn warning nosing",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.47999998927116394,
+                0.3499999940395355,
+                0.0949999988079071,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.7799999713897705,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "name": "1742 dark matte ventilator frames",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.07999999821186066,
+                0.09000000357627869,
+                0.09000000357627869,
+                1.0
+              ],
+              "metallic": 0.4000000059604645,
+              "roughness": 0.6499999761581421,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "name": "1742 unlettered dark sign panel",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03500000014901161,
+                0.03999999910593033,
+                0.04500000178813934,
+                1.0
+              ],
+              "metallic": 0.0,
+              "roughness": 0.5899999737739563,
+              "emissionStrength": 0.0,
+              "baseColorLinked": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": "Model mesh data and material node configuration only. No source photo derivatives."
+}

@@ -1,0 +1,9 @@
+# Checkpoint 964 — exact local deck across day, dusk and night
+
+The CP963 selected local physical structure is synchronized into the previously selected day and night modes without copying dusk radiance. Independent read-only audits verify identical world vertex and topology hashes for all 17 new models and for the three original warped supporting meshes, across the three lighting modes.
+
+Day and night each have all 96 physical deck ray supports, with maximum 1.2 cm deliberate anti-z-fighting offset. The original day/night lower ground remains unchanged. Two local inferred relightable albedo/grain maps preserve relative observed dusk stone patterns, normalized to existing physical stone reflectance; true day/night material colors are not measured. No dusk emission baked into the day/night deck. Actual source-derived material and original mode-specific lighting are deliberately separate.
+
+Twelve actual before/after 1.65 m eye-height renders show the black floor void filled. Reopen, exact packed geometry and image tests passed; actual same eye-height reprojection changes by only 0.000027 byte day and 0.000012 byte night mean absolute (not strictly identical). Night path remains too dark and geometry/materials still clearly synthetic. Do not claim overall visual completion. Exact deltas are verified from their corresponding CP945 original packed bases.
+
+Additional source tests prepared for the next quality pass: original native WFC daytime texture recovered 369,135 observed texels; two-sphere external Pearl pose diagnostics improve separate antenna-tip alignment in three mode source photos, with focal/origin preserved. The local actual roadside information panel and luminous sign have a source-only fit and promising separate overlays; the wall support and appearance still need physical verification. No selection of those skyline or fixture changes yet.

@@ -1,0 +1,142 @@
+{
+  "limits": "Previously selected physical Pearl geometry, two external observed sphere centers fit camera rotation, visible antenna separate diagnostic. Physical model height is not survey accuracy. Camera GPS origin and focal kept. Source towers being evaluated excluded from fit; not an entirely unseen camera pose benchmark.",
+  "physicalModelSphereCentersM": [
+    95.09365366597804,
+    275.0576834468772
+  ],
+  "physicalModelAntennaTopM": 451.1837158203125,
+  "rows": [
+    {
+      "source": "day-north-color",
+      "mode": "day",
+      "fittedSpherePriorErrorPx": [
+        16.602617251609505,
+        12.97853271724691
+      ],
+      "fittedSphereNewErrorPx": [
+        1.2009812562262483,
+        1.1475981794483217
+      ],
+      "reservedTipPriorErrorPx": 12.87025851466581,
+      "reservedTipNewErrorPx": 4.6655058637732045,
+      "orientationCorrectionDegrees": 1.0292306245289768,
+      "acceptedForDiagnostic": true,
+      "priorControlProjection": [
+        [
+          727.0374102051034,
+          758.568598538008
+        ],
+        [
+          740.9569457895008,
+          412.8167172468464
+        ],
+        [
+          753.9986225085088,
+          88.87025844095001
+        ]
+      ],
+      "candidateControlProjection": [
+        [
+          734.968842771979,
+          745.2005770299938
+        ],
+        [
+          743.1047265517395,
+          398.8571903348178
+        ],
+        [
+          750.7679385694287,
+          72.63537165887294
+        ]
+      ]
+    },
+    {
+      "source": "owner-night-01",
+      "mode": "night",
+      "fittedSpherePriorErrorPx": [
+        18.81491303747674,
+        20.77975083047029
+      ],
+      "fittedSphereNewErrorPx": [
+        2.037122252222319,
+        2.012270944005546
+      ],
+      "reservedTipPriorErrorPx": 21.406439050889936,
+      "reservedTipNewErrorPx": 6.61199316941492,
+      "orientationCorrectionDegrees": 1.7921205891605991,
+      "acceptedForDiagnostic": true,
+      "priorControlProjection": [
+        [
+          666.1882180241166,
+          639.0614664439728
+        ],
+        [
+          668.5539250778804,
+          499.56767289072855
+        ],
+        [
+          670.6525868195059,
+          375.8201922977097
+        ]
+      ],
+      "candidateControlProjection": [
+        [
+          684.0154629400291,
+          630.962936434967
+        ],
+        [
+          686.9328719826328,
+          492.0111509593696
+        ],
+        [
+          689.5343431551414,
+          368.1070089605614
+        ]
+      ]
+    },
+    {
+      "source": "owner-night-03",
+      "mode": "night",
+      "fittedSpherePriorErrorPx": [
+        19.737213234362695,
+        20.184690935289673
+      ],
+      "fittedSphereNewErrorPx": [
+        4.5595246938505385,
+        3.7880321205019176
+      ],
+      "reservedTipPriorErrorPx": 30.727117719575716,
+      "reservedTipNewErrorPx": 24.475421173545822,
+      "orientationCorrectionDegrees": 1.6916325865982373,
+      "acceptedForDiagnostic": true,
+      "priorControlProjection": [
+        [
+          463.3520743760637,
+          747.8378904400719
+        ],
+        [
+          462.8155189915493,
+          586.092057442168
+        ],
+        [
+          462.3119096333385,
+          434.27787851433004
+        ]
+      ],
+      "candidateControlProjection": [
+        [
+          480.9599672440758,
+          743.5593489460981
+        ],
+        [
+          483.10572508635664,
+          582.2134435760088
+        ],
+        [
+          485.12304871578385,
+          430.52488813843746
+        ]
+      ]
+    }
+  ]
+}

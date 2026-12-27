@@ -1,0 +1,72 @@
+{
+  "mode": "day",
+  "nearLights": [],
+  "world": [
+    {
+      "type": "BACKGROUND",
+      "strength": 1.0,
+      "color": [
+        0.6654000282287598,
+        0.6794999837875366,
+        0.6794999837875366,
+        1.0
+      ],
+      "linked": true
+    }
+  ],
+  "viewTransform": "Standard",
+  "look": "None",
+  "exposure": 0.0,
+  "gamma": 1.0,
+  "imageRefs": [
+    {
+      "name": "owner-west-day-00-depth.png",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 39488
+    },
+    {
+      "name": "owner-west-day-00-id.png",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 4115
+    },
+    {
+      "name": "owner-west-day-00.png",
+      "size": [
+        1400,
+        1050
+      ],
+      "bytes": 547458
+    },
+    {
+      "name": "owner-west-day-02-depth.png",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 41403
+    },
+    {
+      "name": "owner-west-day-02-id.png",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 3938
+    },
+    {
+      "name": "owner-west-day-02.png",
+      "size": [
+        1400,
+        1050
+      ],
+      "bytes": 203425
+    }
+  ],
+  "limits": "Existing mode reference data and model illumination settings; photo derivatives retained privately."
+}

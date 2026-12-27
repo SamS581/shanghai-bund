@@ -1,0 +1,66 @@
+{
+  "strongVerticalSeamsM": [
+    0.9496216305496807,
+    2.467198781763046,
+    3.9893195771417207
+  ],
+  "strongVerticalSpacingM": [
+    1.5175771512133653,
+    1.5221207953786748
+  ],
+  "strongVerticalMedianSpacingM": 1.51984897329602,
+  "upperCourseSpacingM": 0.5862938591249407,
+  "limits": "Actual observed rectified retaining-wall stone patch evidence, normalized to existing physical materials and quilted into an inferred lighting-neutral seamless grain. Courses measured approximately from visible atlas edges; unobserved adjoining walls still inferred.",
+  "observedVerticalSeamCandidatesM": [
+    0.23172585243078334,
+    0.9496216305496807,
+    1.762933936140077,
+    2.467198781763046,
+    3.1305708298982298,
+    3.9893195771417207,
+    5.329694605908016,
+    6.34292725477203
+  ],
+  "observedHorizontalSeamCandidatesM": [
+    0.6044735136714505,
+    1.1907673727963912,
+    2.15428906376141
+  ],
+  "verticalSeamSpacingM": [
+    0.7178957781188974,
+    0.8133123055903964,
+    0.704264845622969,
+    0.6633720481351837,
+    0.8587487472434912,
+    1.3403750287662957,
+    1.0132326488640133
+  ],
+  "horizontalSeamSpacingM": [
+    0.5862938591249407,
+    0.9635216909650188
+  ],
+  "materials": [
+    {
+      "material": "upper",
+      "observedPatchPixels": 49348,
+      "sourcePatchCount": 3,
+      "linearBaseColorRGB": [
+        0.44,
+        0.43,
+        0.4
+      ],
+      "grainP95P05": 0.01991596259176731
+    },
+    {
+      "material": "lower",
+      "observedPatchPixels": 69944,
+      "sourcePatchCount": 3,
+      "linearBaseColorRGB": [
+        0.255,
+        0.25,
+        0.23
+      ],
+      "grainP95P05": 0.029034610837697983
+    }
+  ]
+}

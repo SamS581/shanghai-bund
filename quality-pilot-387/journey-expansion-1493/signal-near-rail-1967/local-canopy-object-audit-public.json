@@ -1,0 +1,4369 @@
+Warning: truncated output (original token count: 31361)
+Total output lines: 4547
+
+{
+  "limits": "Selected dusk CP963 physical object bounds and material metadata near local geometry. Native actual camera source comparison separate.",
+  "objects": [
+    {
+      "name": "1650 five tree groups",
+      "worldBoundsBlender": [
+        [
+          173.9128875732422,
+          -544.4853515625,
+          -6.420786380767822
+        ],
+        [
+          189.44558715820312,
+          -522.6351318359375,
+          2.1511518955230713
+        ]
+      ],
+      "vertices": 269880,
+      "polygons": 89960,
+      "materials": [
+        {
+          "name": "1622 young-tree weathered warm-gray bark, physical estimate",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.20000000298023224,
+                0.17499999701976776,
+                0.12999999523162842,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.9100000262260437,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 slender weathered tripod support wood",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.25,
+                0.2199999988079071,
+                0.1899999976158142,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8899999856948853,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 dark ties around trunk and stake tops",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04699999839067459,
+                0.0430000014603138,
+                0.035999998450279236,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8600000143051147,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 dark soil pit; authored appearance",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.06300000101327896,
+                0.050999999046325684,
+                0.03400000184774399,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.949999988079071,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 gold-olive autumn broadleaf 0",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.28999999165534973,
+                0.2800000011920929,
+                0.07000000029802322,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7599999904632568,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 gold-olive autumn broadleaf 1",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.3700000047683716,
+                0.3199999928474426,
+                0.0689999982714653,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7599999904632568,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 gold-olive autumn broadleaf 2",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.46000000834465027,
+                0.36000001430511475,
+                0.07000000029802322,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7599999904632568,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 gold-olive autumn broadleaf 3",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.3499999940395355,
+                0.3400000035762787,
+                0.09300000220537186,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7599999904632568,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 gold-olive autumn broadleaf 4",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.23000000417232513,
+                0.2549999952316284,
+                0.07000000029802322,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7599999904632568,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 gold-olive autumn broadleaf 5",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.5199999809265137,
+                0.4399999976158142,
+                0.11999999731779099,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7599999904632568,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 gold-olive autumn broadleaf 6",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.4000000059604645,
+                0.38499999046325684,
+                0.11500000208616257,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7599999904632568,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 green-olive autumn broadleaf 0",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.1599999964237213,
+                0.24500000476837158,
+                0.05900000035762787,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7400000095367432,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 green-olive autumn broadleaf 1",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2199999988079071,
+                0.30000001192092896,
+                0.06800000369548798,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7400000095367432,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 green-olive autumn broadleaf 2",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2800000011920929,
+                0.3400000035762787,
+                0.07999999821186066,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7400000095367432,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 green-olive autumn broadleaf 3",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.20000000298023224,
+                0.29499998688697815,
+                0.08299999684095383,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7400000095367432,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 green-olive autumn broadleaf 4",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.12999999523162842,
+                0.2199999988079071,
+                0.05299999937415123,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7400000095367432,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 green-olive autumn broadleaf 5",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.3499999940395355,
+                0.3700000047683716,
+                0.10000000149011612,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7400000095367432,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 green-olive autumn broadleaf 6",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.25999999046325684,
+                0.3100000023841858,
+                0.09000000357627869,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7400000095367432,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1651 distinct previously located tree A",
+      "worldBoundsBlender": [
+        [
+          188.78440856933594,
+          -549.28076171875,
+          -4.458008289337158
+        ],
+        [
+          193.2669219970703,
+          -546.4302368164062,
+          0.6362501382827759
+        ]
+      ],
+      "vertices": 120414,
+      "polygons": 40138,
+      "materials": [
+        {
+          "name": "1622 inferred young-tree rough gray brown bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.20000000298023224,
+                0.17000000178813934,
+                0.11999999731779099,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.9100000262260437,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 young autumn leaf olive palette 0",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.28999999165534973,
+                0.28999999165534973,
+                0.08399999886751175,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7099999785423279,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 young autumn leaf olive palette 1",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.3799999952316284,
+                0.3400000035762787,
+                0.08399999886751175,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7099999785423279,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 young autumn leaf olive palette 2",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.46000000834465027,
+                0.38999998569488525,
+                0.0989999994635582,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7099999785423279,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 young autumn leaf olive palette 3",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.3400000035762787,
+                0.3700000047683716,
+                0.11400000005960464,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7099999785423279,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 young autumn leaf olive palette 4",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2199999988079071,
+                0.27000001072883606,
+                0.07699999958276749,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7099999785423279,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 young autumn leaf olive palette 5",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.5199999809265137,
+                0.44999998807907104,
+                0.12999999523162842,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7099999785423279,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 young autumn leaf olive palette 6",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.3700000047683716,
+                0.3700000047683716,
+                0.11999999731779099,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7099999785423279,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1651 tree A tripod",
+      "worldBoundsBlender": [
+        [
+          190.421875,
+          -548.2422485351562,
+          -6.659999847412109
+        ],
+        [
+          191.55429077148438,
+          -547.1377563476562,
+          -3.663811683654785
+        ]
+      ],
+      "vertices": 1104,
+      "polygons": 368,
+      "materials": [
+        {
+          "name": "1622 young tree bark inferred rough warm gray",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.20000000298023224,
+                0.17000000178813934,
+                0.11999999731779099,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.9100000262260437,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 thin support timber weathered",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.23999999463558197,
+                0.23000000417232513,
+                0.20000000298023224,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8899999856948853,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1622 support tie dark band",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.05000000074505806,
+                0.04500000178813934,
+                0.03799999877810478,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7699999809265137,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1661 physically inferred local streetlight fixtures",
+      "worldBoundsBlender": [
+        [
+          125.296142578125,
+          -597.9114379882812,
+          -5.590000152587891
+        ],
+        [
+          224.9710693359375,
+          -521.1404418945312,
+          1.2929103374481201
+        ]
+      ],
+      "vertices": 420,
+      "polygons": 420,
+      "materials": [
+        {
+          "name": "1661 street lamp dark powder-coated steel",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.054999999701976776,
+                0.06300000101327896,
+                0.06199999898672104,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.4699999988079071,
+              "metallic": 0.6499999761581421,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1661 warm luminaire diffuser",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.8500000238418579,
+                0.6800000071525574,
+                0.3799999952316284,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.4000000059604645,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 2.700000047683716
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 observed mature roadside canopy hull foliage",
+      "worldBoundsBlender": [
+        [
+          84.91918182373047,
+          -567.2179565429688,
+          1.8024938106536865
+        ],
+        [
+          160.8257293701172,
+          -508.9033203125,
+          16.7860107421875
+        ]
+      ],
+      "vertices": 472348,
+      "polygons": 421860,
+      "materials": [
+        {
+          "name": "1675 measured-color mature foliage 00",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.012509448453783989,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 01",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.014377692714333534,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 02",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.015332606621086597,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 03",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.016273124143481255,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 04",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012209191918373108,
+                0.016858307644724846,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 05",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012748354114592075,
+                0.017745541408658028,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 06",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.013458401896059513,
+                0.01852334663271904,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 07",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.014542215503752232,
+                0.019684497267007828,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 08",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.015724634751677513,
+                0.02071269229054451,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 09",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.016730066388845444,
+                0.022101249545812607,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 10",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.018414905294775963,
+                0.02385619468986988,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 11",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.020770708099007607,
+                0.025854475796222687,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 12",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.024554535746574402,
+                0.02885308489203453,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 13",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.029347900301218033,
+                0.03325483947992325,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 14",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03671663999557495,
+                0.03969878703355789,
+                0.014707840979099274,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 15",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04663144424557686,
+                0.04832426458597183,
+                0.019967040047049522,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 16",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.0609021820127964,
+                0.06095656380057335,
+                0.024747036397457123,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 17",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.07719065248966217,
+                0.07097440958023071,
+                0.031598493456840515,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 18",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.0997130274772644,
+                0.08715809136629105,
+                0.04424815997481346,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1675 measured-color mature foliage 19",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.12417639046907425,
+                0.109398752450943,
+                0.06133810430765152,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred tree trunk 0",
+      "worldBoundsBlender": [
+        [
+          146.7657470703125,
+          -552.2534790039062,
+          -4.457066535949707
+        ],
+        [
+          147.25999450683594,
+          -551.7465209960938,
+          10.300000190734863
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred branch",
+      "worldBoundsBlender": [
+        [
+          146.91278076171875,
+          -552.54931640625,
+          8.776660919189453
+        ],
+        [
+          147.870361328125,
+          -551.9112548828125,
+          12.417196273803711
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred branch.001",
+      "worldBoundsBlender": [
+        [
+          145.39993286132812,
+          -552.0846557617188,
+          8.74646282196045
+        ],
+        [
+          147.07749938964844,
+          -550.9271240234375,
+          11.278779029846191
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred branch.002",
+      "worldBoundsBlender": [
+        [
+          146.91831970214844,
+          -552.0772094726562,
+          8.759037017822266
+        ],
+        [
+          147.08998107910156,
+          -549.9461669921875,
+          12.660250663757324
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred tree trunk 2",
+      "worldBoundsBlender": [
+        [
+          155.7657470703125,
+          -561.2534790039062,
+          -4.952620983123779
+        ],
+        [
+          156.25999450683594,
+          -560.7465209960938,
+          8.90000057220459
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred branch.006",
+      "worldBoundsBlender": [
+        [
+          155.92198181152344,
+          -562.3798217773438,
+          7.349104404449463
+        ],
+        [
+          158.28399658203125,
+          -560.9141235351562,
+          11.120902061462402
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred branch.007",
+      "worldBoundsBlender": [
+        [
+          154.38735961914062,
+          -561.07666015625,
+          7.347956657409668
+        ],
+        [
+          156.07948303222656,
+          -559.1259765625,
+          10.72631549835205
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred branch.008",
+      "worldBoundsBlender": [
+        [
+          155.07260131835938,
+          -561.0835571289062,
+          7.375122547149658
+        ],
+        [
+          156.08248901367188,
+          -560.9089965820312,
+          10.468376159667969
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred tree trunk 4",
+      "worldBoundsBlender": [
+        [
+          149.7657470703125,
+          -564.2534790039062,
+          -5.61611795425415
+        ],
+        [
+          150.25999450683594,
+          -563.7465209960938,
+          10.300000190734863
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred branch.012",
+      "worldBoundsBlender": [
+        [
+          149.91172790527344,
+          -564.089599609375,
+          8.786673545837402
+        ],
+        [
+          150.5398712158203,
+          -563.91552734375,
+          12.174802780151367
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred branch.013",
+      "worldBoundsBlender": [
+        [
+          149.92601013183594,
+          -564.2760620117188,
+          8.761350631713867
+        ],
+        [
+          151.41806030273438,
+          -563.9140014648438,
+          11.699090003967285
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1675 inferred branch.014",
+      "worldBoundsBlender": [
+        [
+          148.28610229492188,
+          -564.088134765625,
+          8.760708808898926
+        ],
+        [
+          150.078125,
+          -563.3715209960938,
+          12.396024703979492
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1675 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1676 inferred bounded lower mature canopy",
+      "worldBoundsBlender": [
+        [
+          84.1646957397461,
+          -568.0347290039062,
+          0.39224493503570557
+        ],
+        [
+          162.18075561523438,
+          -508.87054443359375,
+          16.728797912597656
+        ]
+      ],
+      "vertices": 203180,
+      "polygons": 181316,
+      "materials": [
+        {
+          "name": "1676 measured-color mature foliage 00",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.012748354114592075,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 01",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.014098181389272213,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 02",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.015284007415175438,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 03",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.0160224512219429,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 04",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.01686687394976616,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 05",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.01782509870827198,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 06",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012459107674658298,
+                0.018360823392868042,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 07",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.01311536692082882,
+                0.019460145384073257,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 08",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.014098181389272213,
+                0.02050076238811016,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 09",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.015527897514402866,
+                0.022071152925491333,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 10",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.017560699954628944,
+                0.024554535746574402,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 11",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.02021382376551628,
+                0.027193697169423103,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 12",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.025854475796222687,
+                0.03244560584425926,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 13",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.043410368263721466,
+                0.04521709308028221,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 14",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.05541650578379631,
+                0.05627809837460518,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 15",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.06326662749052048,
+                0.06494741886854172,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 16",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.07681654393672943,
+                0.07598898559808731,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 17",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.0898631140589714,
+                0.0889560654759407,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 18",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.10116910934448242,
+                0.10031822323799133,
+                0.013375899754464626,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1676 measured-color mature foliage 19",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.1320629119873047,
+                0.12727473676204681,
+                0.021771548315882683,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1683 observed mature roadside canopy hull foliage",
+      "worldBoundsBlender": [
+        [
+          150.4512939453125,
+          -617.4382934570312,
+          1.3092056512832642
+        ],
+        [
+          197.98721313476562,
+          -567.069091796875,
+          23.062721252441406
+        ]
+      ],
+      "vertices": 802924,
+      "polygons": 725924,
+      "materials": [
+        {
+          "name": "1683 measured-color mature foliage 00",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.012000000104308128,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 01",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.012000000104308128,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 02",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.012000000104308128,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 03",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.013639426790177822,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 04",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.01652607135474682,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 05",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.012000000104308128,
+                0.017560699954628944,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 06",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.013639426790177822,
+                0.018632160499691963,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 07",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.015527897514402866,
+                0.02088702842593193,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 08",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.019740816205739975,
+                0.023293539881706238,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 09",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED…1361 tokens truncated…         "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        },
+        {
+          "name": "1683 measured-color mature foliage 19",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.1599999964237213,
+                0.1599999964237213,
+                0.1599999964237213,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8399999737739563,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.17000000178813934
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1683 inferred tree trunk 0",
+      "worldBoundsBlender": [
+        [
+          194.7657470703125,
+          -591.2534790039062,
+          -5.570000171661377
+        ],
+        [
+          195.25999450683594,
+          -590.7465209960938,
+          5.900000095367432
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1683 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1683 inferred branch",
+      "worldBoundsBlender": [
+        [
+          193.5078125,
+          -591.0701293945312,
+          4.342498779296875
+        ],
+        [
+          195.07632446289062,
+          -588.8331298828125,
+          7.4125447273254395
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1683 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1683 inferred branch.001",
+      "worldBoundsBlender": [
+        [
+          194.93121337890625,
+          -591.0772094726562,
+          4.344788074493408
+        ],
+        [
+          197.01763916015625,
+          -589.7794189453125,
+          7.2897233963012695
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1683 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1683 inferred branch.002",
+      "worldBoundsBlender": [
+        [
+          194.91961669921875,
+          -591.0733032226562,
+          4.337057113647461
+        ],
+        [
+          196.80514526367188,
+          -588.7379760742188,
+          7.200137615203857
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1683 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1683 inferred tree trunk 1",
+      "worldBoundsBlender": [
+        [
+          182.7657470703125,
+          -594.2534790039062,
+          -5.570000171661377
+        ],
+        [
+          183.25999450683594,
+          -593.7465209960938,
+          4.800000190734863
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1683 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1683 inferred branch.003",
+      "worldBoundsBlender": [
+        [
+          181.3824462890625,
+          -595.1737060546875,
+          3.24353289604187
+        ],
+        [
+          183.0716552734375,
+          -593.9229736328125,
+          5.6551947593688965
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1683 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1683 inferred branch.004",
+      "worldBoundsBlender": [
+        [
+          182.91546630859375,
+          -596.32275390625,
+          3.246382713317871
+        ],
+        [
+          183.86636352539062,
+          -593.9279174804688,
+          6.490471839904785
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1683 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1683 inferred branch.005",
+      "worldBoundsBlender": [
+        [
+          182.9161376953125,
+          -595.03857421875,
+          3.260237216949463
+        ],
+        [
+          183.9812774658203,
+          -593.9190063476562,
+          6.05500602722168
+        ]
+      ],
+      "vertices": 14,
+      "polygons": 7,
+      "materials": [
+        {
+          "name": "1683 approximate mature roadside tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04800000041723251,
+                0.03500000014901161,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1718 detailed source-fit six shrub crowns",
+      "worldBoundsBlender": [
+        [
+          168.96791076660156,
+          -502.77056884765625,
+          -2.014758825302124
+        ],
+        [
+          178.61988830566406,
+          -489.68438720703125,
+          -1.3920373916625977
+        ]
+      ],
+      "vertices": 69912,
+      "polygons": 65232,
+      "materials": [
+        {
+          "name": "1718 grass 0",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.05933317542076111,
+                0.14627481997013092,
+                0.005280000157654285,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8600000143051147,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 grass 1",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.0746159628033638,
+                0.18395166099071503,
+                0.006639999803155661,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8600000143051147,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 grass 2",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.08989875018596649,
+                0.22162851691246033,
+                0.00800000037997961,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8600000143051147,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 grass 3",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.10428255051374435,
+                0.2570890784263611,
+                0.009279999881982803,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8600000143051147,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 grass 4",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.12406027317047119,
+                0.3058473467826843,
+                0.01104000024497509,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8600000143051147,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 evergreen foliage 0",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.010579409077763557,
+                0.01700240932404995,
+                0.005043252371251583,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7799999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 evergreen foliage 1",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.013304408639669418,
+                0.021381817758083344,
+                0.006342272274196148,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7799999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 evergreen foliage 2",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.01602940820157528,
+                0.025761226192116737,
+                0.007641291711479425,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7799999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 evergreen foliage 3",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.018594112247228622,
+                0.029883021488785744,
+                0.008863898925483227,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7799999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 evergreen foliage 4",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.022120581939816475,
+                0.03555049002170563,
+                0.010544982738792896,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.7799999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.03999999910593033,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1718 twig and bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03999999910593033,
+                0.026000000536441803,
+                0.012000000104308128,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8999999761581421,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1820 connected tree B branches",
+      "worldBoundsBlender": [
+        [
+          209.8721466064453,
+          -585.753173828125,
+          -5.630072116851807
+        ],
+        [
+          218.64236450195312,
+          -576.6185302734375,
+          9.010340690612793
+        ]
+      ],
+      "vertices": 21680,
+      "polygons": 10840,
+      "materials": [
+        {
+          "name": "1820 pale mottled mature tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2800000011920929,
+                0.23999999463558197,
+                0.17000000178813934,
+                1.0
+              ],
+              "baseColorLinked": true,
+              "roughness": 0.8799999952316284,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1820 fine dark olive brown twigs",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.061000000685453415,
+                0.04500000178813934,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8299999833106995,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1820 irregular tree B lobed leaf sprays",
+      "worldBoundsBlender": [
+        [
+          209.28842163085938,
+          -586.2391967773438,
+          -0.11769632250070572
+        ],
+        [
+          219.14576721191406,
+          -576.2372436523438,
+          9.5160551071167
+        ]
+      ],
+      "vertices": 746928,
+      "polygons": 689472,
+      "materials": [
+        {
+          "name": "1820 broad foliage pigment 00",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.02500000037252903,
+                0.06499999761581421,
+                0.007000000216066837,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6899999976158142,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 01",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.027666667476296425,
+                0.0716666653752327,
+                0.008333333767950535,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6722221970558167,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 02",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03033333271741867,
+                0.07833333313465118,
+                0.009666666388511658,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6544444561004639,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 03",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.032999999821186066,
+                0.08500000089406967,
+                0.010999999940395355,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6366666555404663,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 04",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03566666692495346,
+                0.09166666865348816,
+                0.012333333492279053,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6188889145851135,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 05",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.038333334028720856,
+                0.09833333641290665,
+                0.01366666704416275,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.601111114025116,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 06",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04100000113248825,
+                0.10499999672174454,
+                0.014999999664723873,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5833333134651184,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 07",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.043666668236255646,
+                0.11166666448116302,
+                0.016333334147930145,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5655555725097656,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 08",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04633333161473274,
+                0.11833333224058151,
+                0.017666665837168694,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5477777719497681,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 09",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04899999871850014,
+                0.125,
+                0.01899999938905239,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5299999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1820 connected tree A branches",
+      "worldBoundsBlender": [
+        [
+          214.5357208251953,
+          -590.0813598632812,
+          -5.627660751342773
+        ],
+        [
+          223.3058319091797,
+          -581.2833251953125,
+          11.257566452026367
+        ]
+      ],
+      "vertices": 21016,
+      "polygons": 10508,
+      "materials": [
+        {
+          "name": "1820 pale mottled mature tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2800000011920929,
+                0.23999999463558197,
+                0.17000000178813934,
+                1.0
+              ],
+              "baseColorLinked": true,
+              "roughness": 0.8799999952316284,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1820 fine dark olive brown twigs.001",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.061000000685453415,
+                0.04500000178813934,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8299999833106995,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1820 irregular tree A lobed leaf sprays",
+      "worldBoundsBlender": [
+        [
+          213.96319580078125,
+          -590.4054565429688,
+          -0.1039462611079216
+        ],
+        [
+          223.96629333496094,
+          -580.6705322265625,
+          11.790685653686523
+        ]
+      ],
+      "vertices": 716807,
+      "polygons": 661668,
+      "materials": [
+        {
+          "name": "1820 broad foliage pigment 00",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.02500000037252903,
+                0.06499999761581421,
+                0.007000000216066837,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6899999976158142,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 01",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.027666667476296425,
+                0.0716666653752327,
+                0.008333333767950535,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6722221970558167,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 02",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03033333271741867,
+                0.07833333313465118,
+                0.009666666388511658,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6544444561004639,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 03",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.032999999821186066,
+                0.08500000089406967,
+                0.010999999940395355,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6366666555404663,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 04",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03566666692495346,
+                0.09166666865348816,
+                0.012333333492279053,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6188889145851135,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 05",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.038333334028720856,
+                0.09833333641290665,
+                0.01366666704416275,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.601111114025116,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 06",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04100000113248825,
+                0.10499999672174454,
+                0.014999999664723873,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5833333134651184,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 07",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.043666668236255646,
+                0.11166666448116302,
+                0.016333334147930145,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5655555725097656,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 08",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04633333161473274,
+                0.11833333224058151,
+                0.017666665837168694,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5477777719497681,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 09",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04899999871850014,
+                0.125,
+                0.01899999938905239,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5299999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1884 roadside 00 branches",
+      "worldBoundsBlender": [
+        [
+          241.64730834960938,
+          -614.6635131835938,
+          -4.776914596557617
+        ],
+        [
+          249.7479248046875,
+          -606.7503662109375,
+          10.218116760253906
+        ]
+      ],
+      "vertices": 21016,
+      "polygons": 10508,
+      "materials": [
+        {
+          "name": "1820 pale mottled mature tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2800000011920929,
+                0.23999999463558197,
+                0.17000000178813934,
+                1.0
+              ],
+              "baseColorLinked": true,
+              "roughness": 0.8799999952316284,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1820 fine dark olive brown twigs.001",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.061000000685453415,
+                0.04500000178813934,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8299999833106995,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1890 near roadside 00 branches",
+      "worldBoundsBlender": [
+        [
+          218.5997314453125,
+          -596.5455322265625,
+          -5.570636749267578
+        ],
+        [
+          230.86244201660156,
+          -584.919921875,
+          10.73670482635498
+        ]
+      ],
+      "vertices": 21680,
+      "polygons": 10840,
+      "materials": [
+        {
+          "name": "1820 pale mottled mature tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2800000011920929,
+                0.23999999463558197,
+                0.17000000178813934,
+                1.0
+              ],
+              "baseColorLinked": true,
+              "roughness": 0.8799999952316284,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1820 fine dark olive brown twigs",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.061000000685453415,
+                0.04500000178813934,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8299999833106995,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1890 near roadside 01 branches",
+      "worldBoundsBlender": [
+        [
+          227.29705810546875,
+          -600.0730590820312,
+          -5.440156936645508
+        ],
+        [
+          235.1300048828125,
+          -592.7855224609375,
+          9.601086616516113
+        ]
+      ],
+      "vertices": 21016,
+      "polygons": 10508,
+      "materials": [
+        {
+          "name": "1820 pale mottled mature tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2800000011920929,
+                0.23999999463558197,
+                0.17000000178813934,
+                1.0
+              ],
+              "baseColorLinked": true,
+              "roughness": 0.8799999952316284,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1820 fine dark olive brown twigs.001",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.061000000685453415,
+                0.04500000178813934,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8299999833106995,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1890 near roadside 02 branches",
+      "worldBoundsBlender": [
+        [
+          233.6882781982422,
+          -606.4166870117188,
+          -5.209796905517578
+        ],
+        [
+          243.73318481445312,
+          -596.0596313476562,
+          6.397110462188721
+        ]
+      ],
+      "vertices": 21680,
+      "polygons": 10840,
+      "materials": [
+        {
+          "name": "1820 pale mottled mature tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2800000011920929,
+                0.23999999463558197,
+                0.17000000178813934,
+                1.0
+              ],
+              "baseColorLinked": true,
+              "roughness": 0.8799999952316284,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1820 fine dark olive brown twigs",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.061000000685453415,
+                0.04500000178813934,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8299999833106995,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1947 inferred northern tree 03 leaves",
+      "worldBoundsBlender": [
+        [
+          159.42431640625,
+          -492.1385192871094,
+          -2.3932924270629883
+        ],
+        [
+          168.38031005859375,
+          -483.64434814453125,
+          4.5
+        ]
+      ],
+      "vertices": 716807,
+      "polygons": 661668,
+      "materials": [
+        {
+          "name": "1820 broad foliage pigment 00",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.02500000037252903,
+                0.06499999761581421,
+                0.007000000216066837,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6899999976158142,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 01",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.027666667476296425,
+                0.0716666653752327,
+                0.008333333767950535,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6722221970558167,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 02",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03033333271741867,
+                0.07833333313465118,
+                0.009666666388511658,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6544444561004639,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 03",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.032999999821186066,
+                0.08500000089406967,
+                0.010999999940395355,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6366666555404663,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 04",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03566666692495346,
+                0.09166666865348816,
+                0.012333333492279053,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6188889145851135,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 05",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.038333334028720856,
+                0.09833333641290665,
+                0.01366666704416275,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.601111114025116,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 06",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04100000113248825,
+                0.10499999672174454,
+                0.014999999664723873,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5833333134651184,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 07",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.043666668236255646,
+                0.11166666448116302,
+                0.016333334147930145,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5655555725097656,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 08",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04633333161473274,
+                0.11833333224058151,
+                0.017666665837168694,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5477777719497681,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 09",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04899999871850014,
+                0.125,
+                0.01899999938905239,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5299999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1947 inferred northern tree 04 branches",
+      "worldBoundsBlender": [
+        [
+          164.58424377441406,
+          -498.3853759765625,
+          -5.623294830322266
+        ],
+        [
+          174.42855834960938,
+          -488.6222839355469,
+          3.437034845352173
+        ]
+      ],
+      "vertices": 21680,
+      "polygons": 10840,
+      "materials": [
+        {
+          "name": "1820 pale mottled mature tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2800000011920929,
+                0.23999999463558197,
+                0.17000000178813934,
+                1.0
+              ],
+              "baseColorLinked": true,
+              "roughness": 0.8799999952316284,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1820 fine dark olive brown twigs",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.061000000685453415,
+                0.04500000178813934,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8299999833106995,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1947 inferred northern tree 04 leaves",
+      "worldBoundsBlender": [
+        [
+          164.11077880859375,
+          -498.930908203125,
+          -2.2119195461273193
+        ],
+        [
+          175.00567626953125,
+          -488.07952880859375,
+          3.749999761581421
+        ]
+      ],
+      "vertices": 746928,
+      "polygons": 689472,
+      "materials": [
+        {
+          "name": "1820 broad foliage pigment 00",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.02500000037252903,
+                0.06499999761581421,
+                0.007000000216066837,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6899999976158142,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 01",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.027666667476296425,
+                0.0716666653752327,
+                0.008333333767950535,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6722221970558167,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 02",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03033333271741867,
+                0.07833333313465118,
+                0.009666666388511658,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6544444561004639,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 03",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.032999999821186066,
+                0.08500000089406967,
+                0.010999999940395355,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6366666555404663,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 04",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03566666692495346,
+                0.09166666865348816,
+                0.012333333492279053,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6188889145851135,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 05",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.038333334028720856,
+                0.09833333641290665,
+                0.01366666704416275,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.601111114025116,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 06",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04100000113248825,
+                0.10499999672174454,
+                0.014999999664723873,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5833333134651184,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 07",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.043666668236255646,
+                0.11166666448116302,
+                0.016333334147930145,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5655555725097656,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 08",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04633333161473274,
+                0.11833333224058151,
+                0.017666665837168694,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5477777719497681,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 09",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04899999871850014,
+                0.125,
+                0.01899999938905239,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5299999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1947 inferred northern tree 05 branches",
+      "worldBoundsBlender": [
+        [
+          171.18148803710938,
+          -503.0885925292969,
+          -5.97985315322876
+        ],
+        [
+          177.50975036621094,
+          -497.3600158691406,
+          3.4522008895874023
+        ]
+      ],
+      "vertices": 21016,
+      "polygons": 10508,
+      "materials": [
+        {
+          "name": "1820 pale mottled mature tree bark",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.2800000011920929,
+                0.23999999463558197,
+                0.17000000178813934,
+                1.0
+              ],
+              "baseColorLinked": true,
+              "roughness": 0.8799999952316284,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        },
+        {
+          "name": "1820 fine dark olive brown twigs.001",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.061000000685453415,
+                0.04500000178813934,
+                0.023000000044703484,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.8299999833106995,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "1947 inferred northern tree 05 leaves",
+      "worldBoundsBlender": [
+        [
+          170.7677001953125,
+          -503.3043518066406,
+          -2.894317388534546
+        ],
+        [
+          177.9805450439453,
+          -496.9600524902344,
+          3.75
+        ]
+      ],
+      "vertices": 716807,
+      "polygons": 661668,
+      "materials": [
+        {
+          "name": "1820 broad foliage pigment 00",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.02500000037252903,
+                0.06499999761581421,
+                0.007000000216066837,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6899999976158142,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 01",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.027666667476296425,
+                0.0716666653752327,
+                0.008333333767950535,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6722221970558167,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 02",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03033333271741867,
+                0.07833333313465118,
+                0.009666666388511658,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6544444561004639,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 03",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.032999999821186066,
+                0.08500000089406967,
+                0.010999999940395355,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6366666555404663,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 04",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.03566666692495346,
+                0.09166666865348816,
+                0.012333333492279053,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.6188889145851135,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 05",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.038333334028720856,
+                0.09833333641290665,
+                0.01366666704416275,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.601111114025116,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 06",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04100000113248825,
+                0.10499999672174454,
+                0.014999999664723873,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5833333134651184,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 07",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.043666668236255646,
+                0.11166666448116302,
+                0.016333334147930145,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5655555725097656,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 08",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04633333161473274,
+                0.11833333224058151,
+                0.017666665837168694,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5477777719497681,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        },
+        {
+          "name": "1820 broad foliage pigment 09",
+          "nodes": [
+            {
+              "type": "BSDF_PRINCIPLED",
+              "baseColor": [
+                0.04899999871850014,
+                0.125,
+                0.01899999938905239,
+                1.0
+              ],
+              "baseColorLinked": false,
+              "roughness": 0.5299999713897705,
+              "metallic": 0.0,
+              "subsurfaceWeight": 0.0,
+              "emissionStrength": 0.0
+            },
+            {
+              "type": "BSDF_TRANSLUCENT"
+            }
+          ]
+        }
+      ],
+      "modifiers": []
+    }
+  ]
+}
