@@ -1,0 +1,40 @@
+{
+  "selectedLandmark": "green-high",
+  "vertices": 3350,
+  "triangles": 6434,
+  "sourceRect": [
+    584,
+    363,
+    653,
+    432
+  ],
+  "initialTestRows": [
+    {
+      "row": 45,
+      "before": 36.67397233586596,
+      "after": 32.432398207675824
+    },
+    {
+      "row": 60,
+      "before": 19.396652550917523,
+      "after": 16.937588223432144
+    },
+    {
+      "row": 73,
+      "before": 31.21551724137931,
+      "after": 28.252873563218394
+    },
+    {
+      "row": 85,
+      "before": 43.19848871860367,
+      "after": 34.00713069391231
+    }
+  ],
+  "newWholePhotoReserveRows": [
+    52,
+    64,
+    70,
+    82
+  ],
+  "limits": "Subset fixed before inspecting new reserve photos. Previously tested angular texture, same fixed geometry and source53 mask. Production not selected until novel views and translated walking test."
+}

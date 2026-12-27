@@ -1,0 +1,65 @@
+{
+  "limits": "Actual offline render, fixed geometric tower-region rectangle from training fit. Source-only skyline mask and full crop; no reserve source used in fitting.",
+  "rows": [
+    {
+      "row": 45,
+      "fixedTowerROI": [
+        577,
+        276,
+        629,
+        411
+      ],
+      "towerBefore": 53.5721747388414,
+      "towerAfter": 20.595299145299144,
+      "wholeSkylineBefore": 47.2060062126045,
+      "wholeSkylineAfter": 44.00629599516334,
+      "cropBefore": 15.65042465633482,
+      "cropAfter": 14.94130548988705
+    },
+    {
+      "row": 60,
+      "fixedTowerROI": [
+        532,
+        274,
+        584,
+        411
+      ],
+      "towerBefore": 7.723048848961258,
+      "towerAfter": 15.20115103874228,
+      "wholeSkylineBefore": 14.215376270241755,
+      "wholeSkylineAfter": 15.415902779851303,
+      "cropBefore": 8.501287978285614,
+      "cropAfter": 8.602100516592241
+    },
+    {
+      "row": 73,
+      "fixedTowerROI": [
+        497,
+        274,
+        549,
+        412
+      ],
+      "towerBefore": 12.920243403939054,
+      "towerAfter": 17.53999442586399,
+      "wholeSkylineBefore": 14.815703426672792,
+      "wholeSkylineAfter": 15.819210919713273,
+      "cropBefore": 8.553087295333157,
+      "cropAfter": 8.6130548988705
+    },
+    {
+      "row": 85,
+      "fixedTowerROI": [
+        460,
+        271,
+        512,
+        411
+      ],
+      "towerBefore": 53.53887362637363,
+      "towerAfter": 24.565979853479856,
+      "wholeSkylineBefore": 46.927503934321585,
+      "wholeSkylineAfter": 43.60082868368055,
+      "cropBefore": 17.322536555468,
+      "cropAfter": 16.67742842132913
+    }
+  ]
+}

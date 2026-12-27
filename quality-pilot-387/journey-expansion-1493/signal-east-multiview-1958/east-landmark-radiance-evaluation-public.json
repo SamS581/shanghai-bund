@@ -1,0 +1,179 @@
+{
+  "limits": "Actual Cycles fixed geometry and source-aligned angular native atlas; rectangles predeclared from training geometry. All prior reserves retained.",
+  "rows": [
+    {
+      "row": 45,
+      "variants": [
+        {
+          "variant": "current",
+          "wholeSkyline": 47.2060062126045,
+          "wholeCrop": 15.65042465633482,
+          "landmarks": {
+            "Shanghai-Tower": 39.01074016563147,
+            "green-high": 36.67397233586596,
+            "bright-green": 57.23560343721944,
+            "gold-building": 53.29226020892687
+          }
+        },
+        {
+          "variant": "direct-landmarks",
+          "wholeSkyline": 41.070522442512555,
+          "wholeCrop": 14.439746081779179,
+          "landmarks": {
+            "Shanghai-Tower": 25.582988267770872,
+            "green-high": 32.24595752970973,
+            "bright-green": 30.469924329870462,
+            "gold-building": 24.802469135802472
+          }
+        },
+        {
+          "variant": "radiance-angular",
+          "wholeSkyline": 41.02145746033731,
+          "wholeCrop": 14.42933280798529,
+          "landmarks": {
+            "Shanghai-Tower": 25.14781746031746,
+            "green-high": 32.432398207675824,
+            "bright-green": 30.763114018212136,
+            "gold-building": 24.420275403608738
+          }
+        },
+        {
+          "variant": "radiance-consensus",
+          "wholeSkyline": 41.417182646402736,
+          "wholeCrop": 14.508961562034848,
+          "landmarks": {
+            "Shanghai-Tower": 26.39798999309869,
+            "green-high": 32.3062536528346,
+            "bright-green": 31.389188149288188,
+            "gold-building": 26.94102564102564
+          }
+        }
+      ]
+    },
+    {
+      "row": 60,
+      "variants": [
+        {
+          "variant": "current",
+          "wholeSkyline": 14.215376270241755,
+          "wholeCrop": 8.501287978285614,
+          "landmarks": {
+            "Shanghai-Tower": 13.460295000428781,
+            "green-high": 19.396652550917523,
+            "bright-green": 18.98050682261209,
+            "gold-building": 9.665441522947884
+          }
+        },
+        {
+          "variant": "direct-landmarks",
+          "wholeSkyline": 16.98654862500373,
+          "wholeCrop": 8.997776026617633,
+          "landmarks": {
+            "Shanghai-Tower": 22.008404081982675,
+            "green-high": 17.417422867513615,
+            "bright-green": 28.241975308641976,
+            "gold-building": 21.255866553576478
+          }
+        },
+        {
+          "variant": "radiance-angular",
+          "wholeSkyline": 15.668418381057597,
+          "wholeCrop": 8.763616145696524,
+          "landmarks": {
+            "Shanghai-Tower": 19.23141240030872,
+            "green-high": 16.937588223432144,
+            "bright-green": 23.243599740090968,
+            "gold-building": 15.555272830081991
+          }
+        }
+      ]
+    },
+    {
+      "row": 73,
+      "variants": [
+        {
+          "variant": "current",
+          "wholeSkyline": 14.815703426672792,
+          "wholeCrop": 8.553087295333157,
+          "landmarks": {
+            "Shanghai-Tower": 19.989129958360728,
+            "green-high": 31.21551724137931,
+            "bright-green": 16.730305958132043,
+            "gold-building": 12.679005233088482
+          }
+        },
+        {
+          "variant": "direct-landmarks",
+          "wholeSkyline": 16.80055359227506,
+          "wholeCrop": 8.869640136590492,
+          "landmarks": {
+            "Shanghai-Tower": 20.354109138724525,
+            "green-high": 29.33641215106732,
+            "bright-green": 26.054235104669885,
+            "gold-building": 23.437563013106725
+          }
+        },
+        {
+          "variant": "radiance-angular",
+          "wholeSkyline": 16.23978257769044,
+          "wholeCrop": 8.769593730846687,
+          "landmarks": {
+            "Shanghai-Tower": 19.240061363138288,
+            "green-high": 28.252873563218394,
+            "bright-green": 23.996650563607083,
+            "gold-building": 21.21085985885064
+          }
+        },
+        {
+          "variant": "radiance-consensus",
+          "wholeSkyline": 16.32584293403906,
+          "wholeCrop": 8.789426495052972,
+          "landmarks": {
+            "Shanghai-Tower": 19.436028928336622,
+            "green-high": 28.877873563218394,
+            "bright-green": 24.976682769726246,
+            "gold-building": 21.061692832109078
+          }
+        }
+      ]
+    },
+    {
+      "row": 85,
+      "variants": [
+        {
+          "variant": "current",
+          "wholeSkyline": 46.927503934321585,
+          "wholeCrop": 17.322536555468,
+          "landmarks": {
+            "Shanghai-Tower": 24.45215507905566,
+            "green-high": 43.19848871860367,
+            "bright-green": 51.82298850574713,
+            "gold-building": 53.06140350877193
+          }
+        },
+        {
+          "variant": "direct-landmarks",
+          "wholeSkyline": 42.73042468662992,
+          "wholeCrop": 16.66037912617109,
+          "landmarks": {
+            "Shanghai-Tower": 30.682737708468697,
+            "green-high": 36.283737760749254,
+            "bright-green": 36.068326947637296,
+            "gold-building": 27.633574677434325
+          }
+        },
+        {
+          "variant": "radiance-angular",
+          "wholeSkyline": 40.71981577470369,
+          "wholeCrop": 16.33463269415988,
+          "landmarks": {
+            "Shanghai-Tower": 26.508512020792722,
+            "green-high": 34.00713069391231,
+            "bright-green": 30.184993614303956,
+            "gold-building": 20.080200501253135
+          }
+        }
+      ]
+    }
+  ]
+}

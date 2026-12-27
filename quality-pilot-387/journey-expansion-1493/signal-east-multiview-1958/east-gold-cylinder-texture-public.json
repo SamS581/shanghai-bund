@@ -1,0 +1,140 @@
+{
+  "textureDimensions": [
+    1280,
+    768
+  ],
+  "frontVisiblePotentialTexels": 478936,
+  "observedTexels": 478273,
+  "independentTwoViewTexels": 473588,
+  "boundedCompletionTexels": 54187,
+  "inferredUnseenTexels": 450580,
+  "sourceVisibility": [
+    {
+      "row": 44,
+      "frontFacingVisibleTexels": 420547
+    },
+    {
+      "row": 47,
+      "frontFacingVisibleTexels": 423355
+    },
+    {
+      "row": 50,
+      "frontFacingVisibleTexels": 380868
+    },
+    {
+      "row": 53,
+      "frontFacingVisibleTexels": 422496
+    },
+    {
+      "row": 56,
+      "frontFacingVisibleTexels": 421684
+    },
+    {
+      "row": 59,
+      "frontFacingVisibleTexels": 421221
+    },
+    {
+      "row": 62,
+      "frontFacingVisibleTexels": 379110
+    },
+    {
+      "row": 65,
+      "frontFacingVisibleTexels": 429131
+    },
+    {
+      "row": 68,
+      "frontFacingVisibleTexels": 422439
+    },
+    {
+      "row": 71,
+      "frontFacingVisibleTexels": 423462
+    },
+    {
+      "row": 74,
+      "frontFacingVisibleTexels": 440582
+    },
+    {
+      "row": 77,
+      "frontFacingVisibleTexels": 440323
+    },
+    {
+      "row": 80,
+      "frontFacingVisibleTexels": 438195
+    },
+    {
+      "row": 83,
+      "frontFacingVisibleTexels": 435766
+    },
+    {
+      "row": 86,
+      "frontFacingVisibleTexels": 432766
+    },
+    {
+      "row": 88,
+      "frontFacingVisibleTexels": 430536
+    }
+  ],
+  "angularGroups": [
+    {
+      "group": 0,
+      "rows": [
+        44,
+        47,
+        50,
+        53
+      ],
+      "twoViewTexels": 422921,
+      "centerPosition": [
+        179.39349327146394,
+        1.325741574814822,
+        481.8632159473068
+      ]
+    },
+    {
+      "group": 1,
+      "rows": [
+        56,
+        59,
+        62,
+        65
+      ],
+      "twoViewTexels": 420692,
+      "centerPosition": [
+        202.68003964910037,
+        1.1028543992390887,
+        522.7944377650277
+      ]
+    },
+    {
+      "group": 2,
+      "rows": [
+        68,
+        71,
+        74
+      ],
+      "twoViewTexels": 417495,
+      "centerPosition": [
+        221.07887042425716,
+        2.15022399867128,
+        556.4565683655346
+      ]
+    },
+    {
+      "group": 3,
+      "rows": [
+        77,
+        80,
+        83,
+        86,
+        88
+      ],
+      "twoViewTexels": 441306,
+      "centerPosition": [
+        250.72974757255278,
+        1.6338670014710455,
+        593.4399889333706
+      ]
+    }
+  ],
+  "limits": "Visible curved facade atlas from actual source photometry, fixed cylinder; unseen back is physically plausible inferred gold band material, no reserve images used. Group radiance varies only material appearance, not geometry."
+}

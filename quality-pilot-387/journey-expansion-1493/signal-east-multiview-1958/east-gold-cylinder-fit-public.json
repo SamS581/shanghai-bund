@@ -1,0 +1,182 @@
+{
+  "fitRows": [
+    44,
+    47,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68,
+    74,
+    77,
+    80,
+    86,
+    88
+  ],
+  "validationRows": [
+    50,
+    71,
+    83
+  ],
+  "worldCenterXZ": [
+    856.7920760290901,
+    370.48372615257045
+  ],
+  "radiusMeters": 27.076804883041262,
+  "estimatedVisibleFacadeHeightRange": [
+    5.3028429317224575,
+    163.81636918074042
+  ],
+  "initialTrainingMeanAbsolutePixelError": 5.583447003236511,
+  "fittedTrainingMeanAbsolutePixelError": 1.179249009169605,
+  "initialValidationMeanAbsolutePixelError": 4.67948258573377,
+  "fittedValidationMeanAbsolutePixelError": 0.6993338223990122,
+  "observations": [
+    {
+      "row": 44,
+      "left": 778.3,
+      "right": 835.7,
+      "verticalTop": 371,
+      "verticalBottom": 531,
+      "scanlineCount": 103,
+      "medianWidth": 56.0
+    },
+    {
+      "row": 47,
+      "left": 767.3,
+      "right": 823.7,
+      "verticalTop": 370,
+      "verticalBottom": 533,
+      "scanlineCount": 107,
+      "medianWidth": 55.0
+    },
+    {
+      "row": 50,
+      "left": 753.3,
+      "right": 809.7,
+      "verticalTop": 370,
+      "verticalBottom": 524,
+      "scanlineCount": 103,
+      "medianWidth": 55.0
+    },
+    {
+      "row": 53,
+      "left": 744.3,
+      "right": 801.7,
+      "verticalTop": 370,
+      "verticalBottom": 532,
+      "scanlineCount": 103,
+      "medianWidth": 56.0
+    },
+    {
+      "row": 56,
+      "left": 733.3,
+      "right": 791.7,
+      "verticalTop": 370,
+      "verticalBottom": 533,
+      "scanlineCount": 103,
+      "medianWidth": 57.0
+    },
+    {
+      "row": 59,
+      "left": 717.3,
+      "right": 775.7,
+      "verticalTop": 369,
+      "verticalBottom": 533,
+      "scanlineCount": 103,
+      "medianWidth": 57.0
+    },
+    {
+      "row": 62,
+      "left": 705.3,
+      "right": 760.7,
+      "verticalTop": 371,
+      "verticalBottom": 540,
+      "scanlineCount": 104,
+      "medianWidth": 54.0
+    },
+    {
+      "row": 65,
+      "left": 698.3,
+      "right": 753.7,
+      "verticalTop": 372,
+      "verticalBottom": 541,
+      "scanlineCount": 102,
+      "medianWidth": 54.0
+    },
+    {
+      "row": 68,
+      "left": 683.3,
+      "right": 737.7,
+      "verticalTop": 374,
+      "verticalBottom": 543,
+      "scanlineCount": 104,
+      "medianWidth": 53.0
+    },
+    {
+      "row": 71,
+      "left": 675.3,
+      "right": 729.7,
+      "verticalTop": 374,
+      "verticalBottom": 544,
+      "scanlineCount": 103,
+      "medianWidth": 53.0
+    },
+    {
+      "row": 74,
+      "left": 664.8,
+      "right": 722.7,
+      "verticalTop": 373,
+      "verticalBottom": 544,
+      "scanlineCount": 104,
+      "medianWidth": 56.5
+    },
+    {
+      "row": 77,
+      "left": 652.3,
+      "right": 709.7,
+      "verticalTop": 373,
+      "verticalBottom": 545,
+      "scanlineCount": 104,
+      "medianWidth": 56.0
+    },
+    {
+      "row": 80,
+      "left": 638.3,
+      "right": 694.7,
+      "verticalTop": 374,
+      "verticalBottom": 546,
+      "scanlineCount": 105,
+      "medianWidth": 55.0
+    },
+    {
+      "row": 83,
+      "left": 624.3,
+      "right": 680.7,
+      "verticalTop": 375,
+      "verticalBottom": 541,
+      "scanlineCount": 105,
+      "medianWidth": 55.0
+    },
+    {
+      "row": 86,
+      "left": 617.3,
+      "right": 673.7,
+      "verticalTop": 375,
+      "verticalBottom": 543,
+      "scanlineCount": 106,
+      "medianWidth": 55.0
+    },
+    {
+      "row": 88,
+      "left": 607.3,
+      "right": 665.7,
+      "verticalTop": 374,
+      "verticalBottom": 544,
+      "scanlineCount": 106,
+      "medianWidth": 57.0
+    }
+  ],
+  "limits": "Colour silhouette of exposed warm facade, not surveyed building geometry; cylinder is an inferred structural model. Validation rows are training-group holdouts, no whole reserve photos read."
+}

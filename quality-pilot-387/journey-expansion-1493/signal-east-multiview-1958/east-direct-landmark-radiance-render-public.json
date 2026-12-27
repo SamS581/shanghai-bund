@@ -1,0 +1,48 @@
+{
+  "limits": "Same fixed direct landmark geometry, native multi-view UV atlas radiance; angular interpolation chooses two consecutive training camera group textures without changing geometry. Fixed consensus diagnostic. Fixed common physical upper landmark skins, only five training-shape qualified surfaces. Old fallback compatible-depth mask static in source53 world frame; no runtime camera dependence. Production not saved.",
+  "triangles": 52973,
+  "views": [
+    {
+      "row": 45,
+      "variant": "angular",
+      "firstGroup": 0,
+      "mix": 0.0,
+      "seconds": 44.030386209487915
+    },
+    {
+      "row": 45,
+      "variant": "consensus",
+      "firstGroup": -1,
+      "mix": 0,
+      "seconds": 27.96226978302002
+    },
+    {
+      "row": 60,
+      "variant": "angular",
+      "firstGroup": 0,
+      "mix": 0.9992124891988289,
+      "seconds": 39.21634340286255
+    },
+    {
+      "row": 73,
+      "variant": "angular",
+      "firstGroup": 2,
+      "mix": 0.04965532431400987,
+      "seconds": 29.045599699020386
+    },
+    {
+      "row": 73,
+      "variant": "consensus",
+      "firstGroup": -1,
+      "mix": 0,
+      "seconds": 35.44901466369629
+    },
+    {
+      "row": 85,
+      "variant": "angular",
+      "firstGroup": 2,
+      "mix": 1.0,
+      "seconds": 38.462220668792725
+    }
+  ]
+}

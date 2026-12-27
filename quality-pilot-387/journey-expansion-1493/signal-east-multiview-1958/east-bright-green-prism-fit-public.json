@@ -1,0 +1,199 @@
+{
+  "fitRows": [
+    44,
+    47,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68,
+    74,
+    77,
+    80,
+    86,
+    88
+  ],
+  "validationRows": [
+    50,
+    71,
+    83
+  ],
+  "worldCenterXZ": [
+    913.2116407230586,
+    270.763038718014
+  ],
+  "halfDimensionsMeters": [
+    17.20624535524696,
+    47.99999999998955
+  ],
+  "rotationRelativeToEastAxesRadians": -0.06354495020460543,
+  "axesXZ": [
+    [
+      0.3644873380434976,
+      0.9312083442527591
+    ],
+    [
+      0.9312083442527591,
+      -0.3644873380434976
+    ]
+  ],
+  "cornersXZ": [
+    [
+      862.2421816316787,
+      272.2358316960318
+    ],
+    [
+      874.7850987661932,
+      304.28103019216434
+    ],
+    [
+      964.1810998144385,
+      269.2902457399962
+    ],
+    [
+      951.6381826799241,
+      237.24504724386367
+    ]
+  ],
+  "estimatedVisibleFacadeHeightRange": [
+    20.714826655024154,
+    159.50590232721078
+  ],
+  "initialTrainingMeanAbsolutePixelError": 4.189295119612701,
+  "fittedTrainingMeanAbsolutePixelError": 1.6061522450770684,
+  "initialValidationMeanAbsolutePixelError": 4.189484775356561,
+  "fittedValidationMeanAbsolutePixelError": 1.2115694240216992,
+  "independentDepthAnchors": 360,
+  "observations": [
+    {
+      "row": 44,
+      "left": 704.4,
+      "right": 741.6,
+      "verticalTop": 393,
+      "verticalBottom": 520,
+      "scanlineCount": 94
+    },
+    {
+      "row": 47,
+      "left": 693.4,
+      "right": 731.6,
+      "verticalTop": 392,
+      "verticalBottom": 544,
+      "scanlineCount": 94
+    },
+    {
+      "row": 50,
+      "left": 682.4,
+      "right": 718.6,
+      "verticalTop": 391,
+      "verticalBottom": 525,
+      "scanlineCount": 95
+    },
+    {
+      "row": 53,
+      "left": 673.4,
+      "right": 711.6,
+      "verticalTop": 392,
+      "verticalBottom": 543,
+      "scanlineCount": 95
+    },
+    {
+      "row": 56,
+      "left": 662.4,
+      "right": 699.6,
+      "verticalTop": 393,
+      "verticalBottom": 520,
+      "scanlineCount": 95
+    },
+    {
+      "row": 59,
+      "left": 649.4,
+      "right": 686.6,
+      "verticalTop": 391,
+      "verticalBottom": 520,
+      "scanlineCount": 96
+    },
+    {
+      "row": 62,
+      "left": 638.4,
+      "right": 676.6,
+      "verticalTop": 392,
+      "verticalBottom": 522,
+      "scanlineCount": 95
+    },
+    {
+      "row": 65,
+      "left": 632.4,
+      "right": 669.6,
+      "verticalTop": 393,
+      "verticalBottom": 522,
+      "scanlineCount": 94
+    },
+    {
+      "row": 68,
+      "left": 618.4,
+      "right": 657.6,
+      "verticalTop": 395,
+      "verticalBottom": 529,
+      "scanlineCount": 95
+    },
+    {
+      "row": 71,
+      "left": 609.4,
+      "right": 645.6,
+      "verticalTop": 396,
+      "verticalBottom": 524,
+      "scanlineCount": 96
+    },
+    {
+      "row": 74,
+      "left": 603.4,
+      "right": 639.6,
+      "verticalTop": 396,
+      "verticalBottom": 524,
+      "scanlineCount": 96
+    },
+    {
+      "row": 77,
+      "left": 590.4,
+      "right": 629.6,
+      "verticalTop": 395,
+      "verticalBottom": 532,
+      "scanlineCount": 96
+    },
+    {
+      "row": 80,
+      "left": 577.4,
+      "right": 615.6,
+      "verticalTop": 395,
+      "verticalBottom": 527,
+      "scanlineCount": 96
+    },
+    {
+      "row": 83,
+      "left": 564.4,
+      "right": 604.6,
+      "verticalTop": 396,
+      "verticalBottom": 535,
+      "scanlineCount": 97
+    },
+    {
+      "row": 86,
+      "left": 558.4,
+      "right": 596.6,
+      "verticalTop": 397,
+      "verticalBottom": 529,
+      "scanlineCount": 97
+    },
+    {
+      "row": 88,
+      "left": 550.4,
+      "right": 587.6,
+      "verticalTop": 396,
+      "verticalBottom": 537,
+      "scanlineCount": 97
+    }
+  ],
+  "limits": "Oriented vertical prism inferred from calibrated lit silhouette and supported stereo. Rectangle shape is a model, not surveyed cadastral geometry. Whole-photo reserve test outstanding."
+}
