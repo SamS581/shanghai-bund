@@ -1,0 +1,65 @@
+{
+  "limits": "Actual triangulated cornice/roof eaves bound inset upper facade planes. Inset distances explicitly inferred; underlying physical hotel surfaces within 1.7m required for source sample visibility. No actual color fit yet.",
+  "faces": {
+    "crown-0": {
+      "estimatedInsetM": [
+        1.0,
+        0.85
+      ],
+      "atlasDimensions": [
+        175,
+        131
+      ],
+      "coarseSupportedSamples": {
+        "65": 203,
+        "67": 216,
+        "73": 235,
+        "77": 246,
+        "79": 246,
+        "81": 246,
+        "84": 251,
+        "87": 250
+      }
+    },
+    "crown-1": {
+      "estimatedInsetM": [
+        1.0,
+        0.85
+      ],
+      "atlasDimensions": [
+        123,
+        131
+      ],
+      "coarseSupportedSamples": {
+        "65": 68,
+        "67": 84,
+        "73": 86,
+        "77": 87,
+        "79": 74,
+        "81": 73,
+        "84": 73,
+        "87": 63
+      }
+    },
+    "crown-2": {
+      "estimatedInsetM": [
+        1.0,
+        0.85
+      ],
+      "atlasDimensions": [
+        445,
+        133
+      ],
+      "coarseSupportedSamples": {
+        "65": 605,
+        "67": 643,
+        "73": 608,
+        "77": 548,
+        "79": 503,
+        "81": 463,
+        "84": 371,
+        "87": 71
+      }
+    }
+  }
+}

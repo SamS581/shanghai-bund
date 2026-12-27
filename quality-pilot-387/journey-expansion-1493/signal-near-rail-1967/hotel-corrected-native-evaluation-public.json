@@ -1,0 +1,26 @@
+{
+  "method": "Three entire reserved original photographs, exact same calibrated view and fixed crop (900x600 projection). RGB MAE evaluated over full crop, including sky and vegetation: not a realism score. Training source marks and atlas pixels exclude whole-photo holdouts.",
+  "views": [
+    {
+      "wholePhotoReserve": 64,
+      "cropRGBMeanAbsPrior": 32.12559624868623,
+      "cropRGBMeanAbsSelected": 30.988818821246664,
+      "reductionPercent": 3.5385411017423634
+    },
+    {
+      "wholePhotoReserve": 66,
+      "cropRGBMeanAbsPrior": 27.066349772232126,
+      "cropRGBMeanAbsSelected": 27.806781540899188,
+      "reductionPercent": -2.735617380614376
+    },
+    {
+      "wholePhotoReserve": 85,
+      "cropRGBMeanAbsPrior": 51.6677069995732,
+      "cropRGBMeanAbsSelected": 46.430324370465215,
+      "reductionPercent": 10.136665498144222
+    }
+  ],
+  "meanPrior": 36.953217673497186,
+  "meanSelected": 35.07530824420369,
+  "selection": "Corrected building geometry substantially improves closest held-out silhouette, two crops improve and one regresses slightly; closer tower shape and native details are visually more faithful. Visible tree size, roof openings and stone shadows remain wrong."
+}

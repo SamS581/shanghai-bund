@@ -1,0 +1,161 @@
+{
+  "limits": "Actual native reserve photo manual vertical edge marks; not used for source training. Candidate XZ fits straight vertical edge only, does not yet resolve roof heights or connect all physical architectural faces.",
+  "rows": [
+    {
+      "reserveRow": 64,
+      "marks": 8,
+      "priorMedianPx": 7.933835369037336,
+      "candidateMedianPx": 4.451782038452054,
+      "edges": [
+        {
+          "corner": 0,
+          "priorNativePx": [
+            14.09662495518426,
+            12.37793226378932
+          ],
+          "candidateNativePx": [
+            6.876187926734836,
+            5.284960636811541
+          ]
+        },
+        {
+          "corner": 1,
+          "priorNativePx": [
+            1.904869085647167,
+            0.6829116172625288
+          ],
+          "candidateNativePx": [
+            11.429879354046811,
+            8.678434360573593
+          ]
+        },
+        {
+          "corner": 2,
+          "priorNativePx": [
+            6.994907191026365,
+            4.451284481916148
+          ],
+          "candidateNativePx": [
+            3.618603440092566,
+            1.1342085514433202
+          ]
+        },
+        {
+          "corner": 3,
+          "priorNativePx": [
+            11.509774036031551,
+            8.872763547048306
+          ],
+          "candidateNativePx": [
+            3.332817425260582,
+            0.8031321694304517
+          ]
+        }
+      ]
+    },
+    {
+      "reserveRow": 66,
+      "marks": 8,
+      "priorMedianPx": 7.0024585397254615,
+      "candidateMedianPx": 5.39526883334868,
+      "edges": [
+        {
+          "corner": 0,
+          "priorNativePx": [
+            18.06148525859927,
+            15.846651335650677
+          ],
+          "candidateNativePx": [
+            9.36325886285301,
+            7.281869168344083
+          ]
+        },
+        {
+          "corner": 1,
+          "priorNativePx": [
+            0.36878037240675454,
+            3.988660098107115
+          ],
+          "candidateNativePx": [
+            11.643627501153045,
+            7.114407209526702
+          ]
+        },
+        {
+          "corner": 2,
+          "priorNativePx": [
+            4.169641155855473,
+            3.3538644423824437
+          ],
+          "candidateNativePx": [
+            2.1428011985813966,
+            1.358465384500987
+          ]
+        },
+        {
+          "corner": 3,
+          "priorNativePx": [
+            9.83527592359545,
+            11.039990738645157
+          ],
+          "candidateNativePx": [
+            2.3649957353326085,
+            3.676130457170657
+          ]
+        }
+      ]
+    },
+    {
+      "reserveRow": 85,
+      "marks": 8,
+      "priorMedianPx": 63.43898325505068,
+      "candidateMedianPx": 4.169813843122427,
+      "edges": [
+        {
+          "corner": 0,
+          "priorNativePx": [
+            68.0560746538316,
+            78.39198040886757
+          ],
+          "candidateNativePx": [
+            5.536128576136282,
+            5.035421078212476
+          ]
+        },
+        {
+          "corner": 1,
+          "priorNativePx": [
+            64.19462323939521,
+            71.13769188868439
+          ],
+          "candidateNativePx": [
+            2.795501328797992,
+            0.6767542967884473
+          ]
+        },
+        {
+          "corner": 2,
+          "priorNativePx": [
+            56.18501544638093,
+            62.683343270706146
+          ],
+          "candidateNativePx": [
+            9.832450226166333,
+            10.51717542119944
+          ]
+        },
+        {
+          "corner": 3,
+          "priorNativePx": [
+            18.15001509367244,
+            18.793925221273295
+          ],
+          "candidateNativePx": [
+            3.3042066080323784,
+            2.916376094317979
+          ]
+        }
+      ]
+    }
+  ]
+}

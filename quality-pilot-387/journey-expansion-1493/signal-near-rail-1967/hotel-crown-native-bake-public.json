@@ -1,0 +1,62 @@
+{
+  "limits": "Source-supported multi-view color on physically located estimated inset crown faces; alpha unobserved. Single coherent source where supported, no reserve photo fit.",
+  "faces": {
+    "crown-0": {
+      "targetSize": [
+        175,
+        131
+      ],
+      "anchorTrainingRow": 84,
+      "corroboratedColorTexels": 11923,
+      "coverage": 0.5200872410032715,
+      "perSourceVisibleCounts": [
+        9003,
+        9945,
+        10556,
+        10653,
+        10752,
+        10751,
+        11071,
+        10659
+      ]
+    },
+    "crown-1": {
+      "targetSize": [
+        123,
+        131
+      ],
+      "anchorTrainingRow": 77,
+      "corroboratedColorTexels": 4238,
+      "coverage": 0.2630174393346987,
+      "perSourceVisibleCounts": [
+        2634,
+        3991,
+        3966,
+        3895,
+        3466,
+        3326,
+        3367,
+        2883
+      ]
+    },
+    "crown-2": {
+      "targetSize": [
+        445,
+        133
+      ],
+      "anchorTrainingRow": 67,
+      "corroboratedColorTexels": 31506,
+      "coverage": 0.5323308270676692,
+      "perSourceVisibleCounts": [
+        29026,
+        32338,
+        29527,
+        24788,
+        21995,
+        19967,
+        15016,
+        2905
+      ]
+    }
+  }
+}

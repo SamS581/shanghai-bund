@@ -1,0 +1,34 @@
+{
+  "limits": "Actual roof eave corner point correspondences across eight training photographs. Manual approximate marks and leave-one-camera-out validation, no reserved camera fitted.",
+  "corners": [
+    {
+      "corner": 0,
+      "sourceViews": 8,
+      "reprojectionMedianPx": 3.6351071911631716,
+      "leaveOneCameraOutMedianPx": 4.774977994159565,
+      "estimatedHeightM": 69.60199901086997
+    },
+    {
+      "corner": 1,
+      "sourceViews": 8,
+      "reprojectionMedianPx": 3.3011016653749214,
+      "leaveOneCameraOutMedianPx": 4.34890102544953,
+      "estimatedHeightM": 70.714695134599
+    },
+    {
+      "corner": 2,
+      "sourceViews": 8,
+      "reprojectionMedianPx": 4.018537273161893,
+      "leaveOneCameraOutMedianPx": 5.347796769529369,
+      "estimatedHeightM": 70.97028761181684
+    },
+    {
+      "corner": 3,
+      "sourceViews": 8,
+      "reprojectionMedianPx": 2.5726772491327288,
+      "leaveOneCameraOutMedianPx": 3.032367887944827,
+      "estimatedHeightM": 71.17621480322708
+    }
+  ],
+  "estimatedRoofHeightMedianM": 70.84249137320792
+}

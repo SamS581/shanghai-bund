@@ -1,0 +1,200 @@
+{
+  "limits": "Manual actual vertical stone corner edges across training views only; leave-one-camera-out bearing check; actual complete reserve overlays must be inspected before geometry change.",
+  "edges": [
+    {
+      "edge": 0,
+      "sourceViews": 8,
+      "marks": 16,
+      "oldMedianBearingResidualM": 3.44724005476715,
+      "candidateMedianBearingResidualM": 0.34871472801985703,
+      "horizontalDisplacementM": 9.974294417389098,
+      "leaveOneCameraOut": [
+        {
+          "sourceRow": 65,
+          "priorMedianBearingResidualM": 1.1964519491312444,
+          "candidateMedianBearingResidualM": 0.21698034712132142
+        },
+        {
+          "sourceRow": 67,
+          "priorMedianBearingResidualM": 1.5485533164685492,
+          "candidateMedianBearingResidualM": 0.31021767784560694
+        },
+        {
+          "sourceRow": 73,
+          "priorMedianBearingResidualM": 2.7471901304379145,
+          "candidateMedianBearingResidualM": 0.3210837973161773
+        },
+        {
+          "sourceRow": 77,
+          "priorMedianBearingResidualM": 2.9852991529964754,
+          "candidateMedianBearingResidualM": 0.4204153500204484
+        },
+        {
+          "sourceRow": 79,
+          "priorMedianBearingResidualM": 3.8643663018104917,
+          "candidateMedianBearingResidualM": 0.2850847048605658
+        },
+        {
+          "sourceRow": 81,
+          "priorMedianBearingResidualM": 4.285175135129833,
+          "candidateMedianBearingResidualM": 0.3451692470628984
+        },
+        {
+          "sourceRow": 84,
+          "priorMedianBearingResidualM": 6.413052463058023,
+          "candidateMedianBearingResidualM": 0.7952709618962501
+        },
+        {
+          "sourceRow": 87,
+          "priorMedianBearingResidualM": 6.708162692999792,
+          "candidateMedianBearingResidualM": 0.35667773827955784
+        }
+      ]
+    },
+    {
+      "edge": 1,
+      "sourceViews": 8,
+      "marks": 16,
+      "oldMedianBearingResidualM": 3.921808851329274,
+      "candidateMedianBearingResidualM": 0.27576353422014677,
+      "horizontalDisplacementM": 8.156710287959394,
+      "leaveOneCameraOut": [
+        {
+          "sourceRow": 65,
+          "priorMedianBearingResidualM": 1.2254328088074544,
+          "candidateMedianBearingResidualM": 0.5190129454067929
+        },
+        {
+          "sourceRow": 67,
+          "priorMedianBearingResidualM": 1.4364870208789853,
+          "candidateMedianBearingResidualM": 0.5718740749526461
+        },
+        {
+          "sourceRow": 73,
+          "priorMedianBearingResidualM": 2.985414747375316,
+          "candidateMedianBearingResidualM": 0.3980974105778614
+        },
+        {
+          "sourceRow": 77,
+          "priorMedianBearingResidualM": 3.7356390506935497,
+          "candidateMedianBearingResidualM": 0.1653691221902136
+        },
+        {
+          "sourceRow": 79,
+          "priorMedianBearingResidualM": 4.09028661746342,
+          "candidateMedianBearingResidualM": 0.24009565490320028
+        },
+        {
+          "sourceRow": 81,
+          "priorMedianBearingResidualM": 4.71405969671423,
+          "candidateMedianBearingResidualM": 0.26725673491574753
+        },
+        {
+          "sourceRow": 84,
+          "priorMedianBearingResidualM": 5.9260793378062715,
+          "candidateMedianBearingResidualM": 0.13500318901245123
+        },
+        {
+          "sourceRow": 87,
+          "priorMedianBearingResidualM": 6.61113545621248,
+          "candidateMedianBearingResidualM": 0.19621036339395914
+        }
+      ]
+    },
+    {
+      "edge": 2,
+      "sourceViews": 8,
+      "marks": 16,
+      "oldMedianBearingResidualM": 2.007882884801603,
+      "candidateMedianBearingResidualM": 0.3562658684517146,
+      "horizontalDisplacementM": 7.973092290697329,
+      "leaveOneCameraOut": [
+        {
+          "sourceRow": 65,
+          "priorMedianBearingResidualM": 0.26678703603680276,
+          "candidateMedianBearingResidualM": 0.7638534942083481
+        },
+        {
+          "sourceRow": 67,
+          "priorMedianBearingResidualM": 0.38081254847948287,
+          "candidateMedianBearingResidualM": 0.7267936166143443
+        },
+        {
+          "sourceRow": 73,
+          "priorMedianBearingResidualM": 0.4991310565187632,
+          "candidateMedianBearingResidualM": 0.6222947647909791
+        },
+        {
+          "sourceRow": 77,
+          "priorMedianBearingResidualM": 1.721108841421369,
+          "candidateMedianBearingResidualM": 0.587788489359582
+        },
+        {
+          "sourceRow": 79,
+          "priorMedianBearingResidualM": 2.2506410419514395,
+          "candidateMedianBearingResidualM": 0.6486384920139869
+        },
+        {
+          "sourceRow": 81,
+          "priorMedianBearingResidualM": 2.6489091694083697,
+          "candidateMedianBearingResidualM": 0.6888118796713627
+        },
+        {
+          "sourceRow": 84,
+          "priorMedianBearingResidualM": 4.715257498689368,
+          "candidateMedianBearingResidualM": 0.2318828413389724
+        },
+        {
+          "sourceRow": 87,
+          "priorMedianBearingResidualM": 6.036309687645257,
+          "candidateMedianBearingResidualM": 0.9239152153387522
+        }
+      ]
+    },
+    {
+      "edge": 3,
+      "sourceViews": 7,
+      "marks": 14,
+      "oldMedianBearingResidualM": 0.9099838184263263,
+      "candidateMedianBearingResidualM": 0.24033750826856703,
+      "horizontalDisplacementM": 4.560719501176782,
+      "leaveOneCameraOut": [
+        {
+          "sourceRow": 65,
+          "priorMedianBearingResidualM": 0.8004325667298815,
+          "candidateMedianBearingResidualM": 0.3990272042311176
+        },
+        {
+          "sourceRow": 67,
+          "priorMedianBearingResidualM": 0.9285522581806731,
+          "candidateMedianBearingResidualM": 0.1776881772310901
+        },
+        {
+          "sourceRow": 73,
+          "priorMedianBearingResidualM": 0.22741148854740345,
+          "candidateMedianBearingResidualM": 0.16924615967135992
+        },
+        {
+          "sourceRow": 77,
+          "priorMedianBearingResidualM": 0.46837130843707087,
+          "candidateMedianBearingResidualM": 0.4483904254344111
+        },
+        {
+          "sourceRow": 79,
+          "priorMedianBearingResidualM": 1.0368477257159157,
+          "candidateMedianBearingResidualM": 0.15262635803344438
+        },
+        {
+          "sourceRow": 81,
+          "priorMedianBearingResidualM": 1.0353938458766834,
+          "candidateMedianBearingResidualM": 0.20424626870470775
+        },
+        {
+          "sourceRow": 84,
+          "priorMedianBearingResidualM": 1.9489160673491597,
+          "candidateMedianBearingResidualM": 0.24706758467920054
+        }
+      ]
+    }
+  ]
+}

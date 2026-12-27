@@ -1,0 +1,73 @@
+{
+  "limits": "Source-corrected connected whole hotel geometry; three actual original panorama shaft textures and three estimated inset upper crown faces with source corroborated color. No reserved photos used in fit; crown candidate tested separately.",
+  "shaftTextures": 3,
+  "sourceCrownFaces": 3,
+  "views": [
+    {
+      "wholePhotoReserve": 64,
+      "crop": [
+        352,
+        0,
+        569,
+        190
+      ],
+      "variant": "shaft-only",
+      "seconds": 12.949861526489258
+    },
+    {
+      "wholePhotoReserve": 64,
+      "crop": [
+        352,
+        0,
+        569,
+        190
+      ],
+      "variant": "shaft-crown",
+      "seconds": 10.49122428894043
+    },
+    {
+      "wholePhotoReserve": 66,
+      "crop": [
+        360,
+        0,
+        585,
+        187
+      ],
+      "variant": "shaft-only",
+      "seconds": 11.325728178024292
+    },
+    {
+      "wholePhotoReserve": 66,
+      "crop": [
+        360,
+        0,
+        585,
+        187
+      ],
+      "variant": "shaft-crown",
+      "seconds": 12.177816390991211
+    },
+    {
+      "wholePhotoReserve": 85,
+      "crop": [
+        244,
+        116,
+        528,
+        424
+      ],
+      "variant": "shaft-only",
+      "seconds": 17.29769468307495
+    },
+    {
+      "wholePhotoReserve": 85,
+      "crop": [
+        244,
+        116,
+        528,
+        424
+      ],
+      "variant": "shaft-crown",
+      "seconds": 16.74470806121826
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "limits": "Source-constrained shaft XZ, directly triangulated actual projecting cornice and roof eave heights/corners. Roof rear shape and within-story heights inferred, vertical base untouched.",
+  "oldHeightKnotsM": [
+    -3.4866676330566406,
+    60.69,
+    64.81,
+    73.441612
+  ],
+  "newHeightKnotsM": [
+    -3.4866676330566406,
+    59.09275340556987,
+    62.07375897469005,
+    70.84249137320792
+  ],
+  "roofAffineAreaRatios": [
+    1.151808299280775,
+    1.147764909730546,
+    1.0954152763058296,
+    1.0278441288694953
+  ],
+  "roofRearSimilarityScale": 1.0616127246010665,
+  "meshes": {
+    "10-11": {
+      "vertices": 4,
+      "newHeightRangeM": [
+        34.04213320705047,
+        61.678029872425164
+      ],
+      "maximumAdditionalUpperXZShiftM": 0.0
+    },
+    "11-0": {
+      "vertices": 4,
+      "newHeightRangeM": [
+        34.04213320705047,
+        61.678029872425164
+      ],
+      "maximumAdditionalUpperXZShiftM": 0.0
+    },
+    "9-10": {
+      "vertices": 4,
+      "newHeightRangeM": [
+        34.04213320705047,
+        61.678029872425164
+      ],
+      "maximumAdditionalUpperXZShiftM": 0.0
+    },
+    "hotel-physical": {
+      "vertices": 84792,
+      "newHeightRangeM": [
+        -3.4866676330566406,
+        70.84249137320792
+      ],
+      "maximumAdditionalUpperXZShiftM": 4.605713198454882
+    }
+  }
+}
