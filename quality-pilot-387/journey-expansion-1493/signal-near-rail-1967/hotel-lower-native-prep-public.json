@@ -1,0 +1,133 @@
+{
+  "limits": "Projected continuation of existing source-constrained physical wall planes; vertex proximity is geometric support, not independently triangulated new lower wall corners. Older actual day/night appearance sources, alpha clipped day. Night source 2019 David Zhang CC BY-SA 2.0; day 2013 Daniel Case CC BY-SA 3.0, not current light-state or photometry. Render and current independent dusk checks required.",
+  "daySource": "https://commons.wikimedia.org/wiki/File:Hotel_Les_Suites_Orient,_Bund_Shanghai.jpg",
+  "nightSource": "https://commons.wikimedia.org/wiki/File:Bund,_Shanghai_night_panorama.jpg",
+  "faces": {
+    "9-10": {
+      "areaM2": 209.12323306937142,
+      "bottomM": 18,
+      "topM": 34.04213333129883,
+      "atlasDimensions": [
+        417,
+        513
+      ],
+      "daySupportedPixels": 207302,
+      "dayCoverage": 0.9690586711917016,
+      "nightPixels": 213921,
+      "physicalSupportAudit": [
+        {
+          "heightM": 20,
+          "physicalVerticesWithin1M": 771,
+          "tenLongitudinalBinsSupported": 10,
+          "medianDistanceM": 0.10634456401855791,
+          "p90DistanceM": 0.1382796665134779
+        },
+        {
+          "heightM": 25,
+          "physicalVerticesWithin1M": 642,
+          "tenLongitudinalBinsSupported": 10,
+          "medianDistanceM": 0.09926212817264933,
+          "p90DistanceM": 0.13827377421926512
+        },
+        {
+          "heightM": 30,
+          "physicalVerticesWithin1M": 771,
+          "tenLongitudinalBinsSupported": 10,
+          "medianDistanceM": 0.10634456401855791,
+          "p90DistanceM": 0.1382796665134779
+        },
+        {
+          "heightM": 33,
+          "physicalVerticesWithin1M": 867,
+          "tenLongitudinalBinsSupported": 10,
+          "medianDistanceM": 0.09927264216910436,
+          "p90DistanceM": 0.1382796665134779
+        }
+      ]
+    },
+    "10-11": {
+      "areaM2": 101.23158571700856,
+      "bottomM": 18,
+      "topM": 34.04213333129883,
+      "atlasDimensions": [
+        202,
+        513
+      ],
+      "daySupportedPixels": 102824,
+      "dayCoverage": 0.9922606295717291,
+      "nightPixels": 103626,
+      "physicalSupportAudit": [
+        {
+          "heightM": 20,
+          "physicalVerticesWithin1M": 612,
+          "tenLongitudinalBinsSupported": 8,
+          "medianDistanceM": 0.12161188246641433,
+          "p90DistanceM": 0.1587527952905044
+        },
+        {
+          "heightM": 25,
+          "physicalVerticesWithin1M": 504,
+          "tenLongitudinalBinsSupported": 8,
+          "medianDistanceM": 0.11375808206519816,
+          "p90DistanceM": 0.15875120367336026
+        },
+        {
+          "heightM": 30,
+          "physicalVerticesWithin1M": 612,
+          "tenLongitudinalBinsSupported": 8,
+          "medianDistanceM": 0.12161188246641433,
+          "p90DistanceM": 0.1587527952905044
+        },
+        {
+          "heightM": 33,
+          "physicalVerticesWithin1M": 684,
+          "tenLongitudinalBinsSupported": 8,
+          "medianDistanceM": 0.11405591271900453,
+          "p90DistanceM": 0.15875142173806125
+        }
+      ]
+    },
+    "11-0": {
+      "areaM2": 522.467324459559,
+      "bottomM": 18,
+      "topM": 34.04213333129883,
+      "atlasDimensions": [
+        1042,
+        513
+      ],
+      "daySupportedPixels": 456237,
+      "dayCoverage": 0.8535037209145705,
+      "nightPixels": 534546,
+      "physicalSupportAudit": [
+        {
+          "heightM": 20,
+          "physicalVerticesWithin1M": 1836,
+          "tenLongitudinalBinsSupported": 10,
+          "medianDistanceM": 0.13681496193395568,
+          "p90DistanceM": 0.17790145697822699
+        },
+        {
+          "heightM": 25,
+          "physicalVerticesWithin1M": 1512,
+          "tenLongitudinalBinsSupported": 10,
+          "medianDistanceM": 0.12769898729477186,
+          "p90DistanceM": 0.17788815944574496
+        },
+        {
+          "heightM": 30,
+          "physicalVerticesWithin1M": 1836,
+          "tenLongitudinalBinsSupported": 10,
+          "medianDistanceM": 0.13681496193395568,
+          "p90DistanceM": 0.17790145697822699
+        },
+        {
+          "heightM": 33,
+          "physicalVerticesWithin1M": 2052,
+          "tenLongitudinalBinsSupported": 10,
+          "medianDistanceM": 0.12770295421013894,
+          "p90DistanceM": 0.17789223559723902
+        }
+      ]
+    }
+  }
+}

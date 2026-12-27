@@ -1,0 +1,39 @@
+{
+  "source": "David Zhang, Bund, Shanghai night panorama, 2019; CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/; https://commons.wikimedia.org/wiki/File:Bund,_Shanghai_night_panorama.jpg",
+  "method": "Piecewise affine window-anchored and manually bounded image rectification on real corrected 3D planes; no 3D warping or photometric measurement. Folded triangles masked. Historic actual light colors, not present-day validation.",
+  "faces": {
+    "9-10": {
+      "trainingWindowAnchors": 12,
+      "reservedInside": 4,
+      "medianReservedPxAtCrop": 1.3182858127151689,
+      "foldedTrianglesExcluded": 0,
+      "alphaCoverage": 1.0,
+      "atlasDimensions": [
+        417,
+        884
+      ]
+    },
+    "10-11": {
+      "trainingWindowAnchors": 4,
+      "reservedInside": 1,
+      "medianReservedPxAtCrop": 0.4996300426912418,
+      "foldedTrianglesExcluded": 0,
+      "alphaCoverage": 1.0,
+      "atlasDimensions": [
+        202,
+        884
+      ]
+    },
+    "11-0": {
+      "trainingWindowAnchors": 25,
+      "reservedInside": 7,
+      "medianReservedPxAtCrop": 1.5901494555940319,
+      "foldedTrianglesExcluded": 0,
+      "alphaCoverage": 1.0,
+      "atlasDimensions": [
+        1042,
+        884
+      ]
+    }
+  }
+}

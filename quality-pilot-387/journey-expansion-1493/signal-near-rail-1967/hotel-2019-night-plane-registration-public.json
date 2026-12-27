@@ -1,0 +1,42 @@
+{
+  "source": "David Zhang, Bund, Shanghai night panorama, 2019, https://commons.wikimedia.org/wiki/File:Bund,_Shanghai_night_panorama.jpg",
+  "license": "CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/",
+  "originalSHA1": "e77a1f394d07b647ee1a668d7940991440def249",
+  "limits": "A single stitched historical nighttime panorama; held-out window marks are alignment checks, not independent full photographs; actual 2019 lighting colors not current light-state or luminance measurements.",
+  "modifications": "Hotel crop, separate perspective-rectified appearance layers.",
+  "faces": {
+    "9-10": {
+      "fitCount": 12,
+      "reserveCount": 4,
+      "medianFitPxAtCrop": 0.8688489695789874,
+      "medianReservedPxAtCrop": 1.5156793405159386,
+      "sourceQuadInside": true,
+      "atlasDimensions": [
+        417,
+        884
+      ]
+    },
+    "10-11": {
+      "fitCount": 8,
+      "reserveCount": 2,
+      "medianFitPxAtCrop": 0.405180750483452,
+      "medianReservedPxAtCrop": 1.3347943068535142,
+      "sourceQuadInside": true,
+      "atlasDimensions": [
+        202,
+        884
+      ]
+    },
+    "11-0": {
+      "fitCount": 25,
+      "reserveCount": 7,
+      "medianFitPxAtCrop": 1.5755714487998866,
+      "medianReservedPxAtCrop": 4.413369957215876,
+      "sourceQuadInside": false,
+      "atlasDimensions": [
+        1042,
+        884
+      ]
+    }
+  }
+}

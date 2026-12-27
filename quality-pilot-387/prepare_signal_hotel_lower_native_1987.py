@@ -1,0 +1,21 @@
+"""Prepare continuous lower hotel shaft plates, y18–34.04 m.
+Same source-constrained wall plane in all modes, physical mesh support
+audited, historic day/night image textures separately clipped. No current
+dusk color estimate in this pass.
+"""
+from pathlib import Path
+import numpy as np,json,cv2
+R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967')
+day=cv2.imread(str(R/'hotel-commons-daniel-case-2013-source.jpg'));night=cv2.imread(str(R/'hotel-night-2019-hotel-crop-native.png'));cams=json.load(open(R/'hotel-architecture-training-cameras-private.json'));marks=json.load(open(R/'hotel-2013-day-window-matches-private.json'));P=np.load(R/'hotel-roof-anchored-hotel-physical-private.npz')['newVertices']
+mask=np.zeros(day.shape[:2],np.uint8);sil=np.array([[92,132],[178,104],[244,104],[437,166],[423,174],[429,211],[467,230],[453,239],[478,500],[470,530],[450,550],[433,573],[425,620],[100,620],[85,500],[88,222],[76,202],[109,193],[110,146]],np.float32)*5;cv2.fillPoly(mask,[sil.astype(np.int32)],255);b,g,r=cv2.split(day.astype(np.int16));hsv=cv2.cvtColor(day,cv2.COLOR_BGR2HSV);fol=(hsv[:,:,0]>30)&(hsv[:,:,0]<90)&(hsv[:,:,1]>42)&(g>r+8)&(g>b+8);mask[fol]=0;mask=cv2.erode(mask,np.ones((5,5),np.uint8))
+nightQ={'9-10':[[72,450],[153,450],[152,330],[69,330]],'10-11':[[153,450],[211,450],[210,330],[152,330]],'11-0':[[211,450],[404,450],[402,331],[210,330]]};ns=np.array([night.shape[1]/437,night.shape[0]/620]);out={}
+for f in nightQ:
+ q=np.load(R/f'hotel-corrected-wall-{f}-visibility-private.npz');V=q['vertices'].copy();V[:,1]=[18,18,V[0,1],V[1,1]];N=q['normal'];bl=V[:,[0,2,1]]*[1,-1,1];A=bl[0,:2];B=bl[1,:2];D=B-A;L=np.linalg.norm(D);u=(P[:,:2]-A)@D/L**2;dist=(D[0]*(P[:,1]-A[1])-D[1]*(P[:,0]-A[0]))/L
+ audit=[]
+ for z in [20,25,30,33]:
+  sel=(P[:,2]>=z-2.5)&(P[:,2]<z+2.5)&(u>=.05)&(u<=.95)&(np.abs(dist)<1.);n=int(sel.sum());bins=int(np.unique(np.minimum((u[sel]*10).astype(int),9)).size);audit.append({'heightM':z,'physicalVerticesWithin1M':n,'tenLongitudinalBinsSupported':bins,'medianDistanceM':float(np.median(np.abs(dist[sel]))),'p90DistanceM':float(np.percentile(np.abs(dist[sel]),90))});assert n>100 and bins>=7
+ W=int(round(L*32));Ht=int(round((V[3,1]-18)*32));dst=np.array([[0,Ht-1],[W-1,Ht-1],[W-1,0],[0,0]],np.float32)
+ c=cams[str(marks[f].get('trainingRow',87))];a=(V-np.array(c['centerMap']))@np.array(c['frame']).T;k=np.array(c['K']);uv=(a[:,:2]/a[:,2,None])*[k[0,0],k[1,1]]+k[:2,2];H=np.load(R/f'hotel-2013-day-{f}-registration-private.npz')['H'];sourceUV=cv2.perspectiveTransform(uv.reshape(-1,1,2).astype(np.float32),np.linalg.inv(H)).reshape(-1,2);M=cv2.getPerspectiveTransform(sourceUV.astype(np.float32),dst);cday=cv2.warpPerspective(day,M,(W,Ht),flags=cv2.INTER_CUBIC);alpha=cv2.warpPerspective(mask,M,(W,Ht),flags=cv2.INTER_LINEAR);cv2.imwrite(str(R/f'hotel-lower-day-{f}-private.png'),np.dstack([cday,alpha]))
+ nquad=np.array(nightQ[f],np.float32)*ns;nn=cv2.getPerspectiveTransform(nquad.astype(np.float32),dst);cnight=cv2.warpPerspective(night,nn,(W,Ht),flags=cv2.INTER_CUBIC);cv2.imwrite(str(R/f'hotel-lower-night-{f}-private.png'),cnight);np.savez_compressed(R/f'hotel-lower-plane-{f}-private.npz',vertices=V,normal=N,daySourceQuad=sourceUV,nightSourceQuad=nquad,physicalWorldVertices=bl)
+ out[f]={'areaM2':float(L*(V[3,1]-18)),'bottomM':18,'topM':float(V[3,1]),'atlasDimensions':[W,Ht],'daySupportedPixels':int((alpha>127).sum()),'dayCoverage':float((alpha>127).mean()),'nightPixels':int(W*Ht),'physicalSupportAudit':audit}
+(R/'hotel-lower-native-prep-public.json').write_text(json.dumps({'limits':'Projected continuation of existing source-constrained physical wall planes; vertex proximity is geometric support, not independently triangulated new lower wall corners. Older actual day/night appearance sources, alpha clipped day. Night source 2019 David Zhang CC BY-SA 2.0; day 2013 Daniel Case CC BY-SA 3.0, not current light-state or photometry. Render and current independent dusk checks required.','daySource':'https://commons.wikimedia.org/wiki/File:Hotel_Les_Suites_Orient,_Bund_Shanghai.jpg','nightSource':'https://commons.wikimedia.org/wiki/File:Bund,_Shanghai_night_panorama.jpg','faces':out},indent=2));print('lower area',sum(x['areaM2']for x in out.values()),'day pixels',sum(x['daySupportedPixels']for x in out.values()))

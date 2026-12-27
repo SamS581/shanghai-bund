@@ -1,0 +1,36 @@
+{
+  "limits": "Actual matched night renders at calibrated station 64 and 85, plus walking height 64. 2019 night photograph is source appearance, not independent present-day lighting or photometry; lower exposed shaft still synthetic and not source-colored.",
+  "views": [
+    {
+      "station": 64,
+      "kind": "fixed calibrated",
+      "variant": "prior",
+      "textureLimit": 1024
+    },
+    {
+      "station": 64,
+      "kind": "fixed calibrated",
+      "variant": "historic",
+      "textureLimit": 1024
+    },
+    {
+      "station": 85,
+      "kind": "fixed calibrated",
+      "variant": "prior",
+      "textureLimit": 1024
+    },
+    {
+      "station": 85,
+      "kind": "fixed calibrated",
+      "variant": "historic",
+      "textureLimit": 1024
+    },
+    {
+      "station": 64,
+      "kind": "walking height 1.65m",
+      "variant": "historic",
+      "textureLimit": 512
+    }
+  ],
+  "visualSelection": "Source-bounded direct single projective mapping keeps window rows straight and substantially improves the historically observed lit stone, warm crown and room pattern. Visible abrupt color cutoff at bottom of upper planes requires lower band extension. No present nighttime image error claimed."
+}

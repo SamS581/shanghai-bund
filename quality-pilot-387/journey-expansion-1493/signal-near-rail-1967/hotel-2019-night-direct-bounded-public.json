@@ -1,0 +1,50 @@
+{
+  "source": "David Zhang, Bund, Shanghai night panorama, 2019, https://commons.wikimedia.org/wiki/File:Bund,_Shanghai_night_panorama.jpg",
+  "license": "CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/",
+  "sourceOriginalSHA1": "e77a1f394d07b647ee1a668d7940991440def249",
+  "modifications": "Hotel crop and manually bounded per-plane projective rectification; historic lighting appearance only. Direct rectification avoids crooked window rows caused by local window-anchor warp but does not have independently validated internal alignment. No present light-state or photometry claimed.",
+  "faces": {
+    "9-10": {
+      "size": [
+        417,
+        884
+      ],
+      "sourceBounded": true
+    },
+    "10-11": {
+      "size": [
+        202,
+        884
+      ],
+      "sourceBounded": true
+    },
+    "11-0": {
+      "size": [
+        1042,
+        884
+      ],
+      "sourceBounded": true
+    },
+    "crown-0": {
+      "size": [
+        375,
+        275
+      ],
+      "sourceBounded": true
+    },
+    "crown-1": {
+      "size": [
+        262,
+        281
+      ],
+      "sourceBounded": true
+    },
+    "crown-2": {
+      "size": [
+        986,
+        276
+      ],
+      "sourceBounded": true
+    }
+  }
+}
