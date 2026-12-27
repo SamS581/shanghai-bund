@@ -1,0 +1,35 @@
+{
+  "limits": "Calibrated source appearance, ray visibility, color consistency and camera separation; photometric alternate height is not measured geometry. Moving/uncorroborated regions remain transparent.",
+  "modes": {
+    "actual": {
+      "supportedTexels": 21998,
+      "supportedAreaM2": 54.99500000000001,
+      "independentConsensusCounts": {
+        "2": 17269,
+        "3": 4713,
+        "4": 16,
+        "5": 0
+      },
+      "medianSeedPairRGBDifference": 0.0298326313495636,
+      "atlasWidthHeight": [
+        433,
+        345
+      ]
+    },
+    "alternate": {
+      "supportedTexels": 15225,
+      "supportedAreaM2": 38.06250000000001,
+      "independentConsensusCounts": {
+        "2": 12020,
+        "3": 3205,
+        "4": 0,
+        "5": 0
+      },
+      "medianSeedPairRGBDifference": 0.027946174144744873,
+      "atlasWidthHeight": [
+        433,
+        345
+      ]
+    }
+  }
+}

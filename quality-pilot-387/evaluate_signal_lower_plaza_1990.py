@@ -18,7 +18,7 @@ for i in [64,66]:
  # High-pass error records actual texture detail, not overall exposure alone.
  detail=g-cv2.GaussianBlur(g,(0,0),1.5)
  row={'wholePhotoReserve':i,'sourcePlazaPixels':int(mask.sum()),'sourceNeutralPixels':int(neutral.sum()),'variants':{}}
- for v in ['prior','actual','alternate','pbr','scan','hybrid','soft','activity','curbextension','curbtaper','curbplanters','curbtexture','curbflower','curbgrade','curbselected','selected']:
+ for v in ['prior','actual','alternate','pbr','scan','hybrid','soft','activity','curbextension','curbtaper','curbplanters','curbtexture','curbflower','busflower','curbgrade','curbselected','selected']:
   p=O/f'lower-plaza-reserve{i}-{v}-private.png'
   if not p.exists():continue
   im=np.asarray(Image.open(p).convert('RGB').resize((w,h),Image.Resampling.LANCZOS),dtype=float)/255;err=np.abs(im-src).mean(2);l=cv2.cvtColor((im*255).astype(np.uint8),cv2.COLOR_RGB2GRAY).astype(np.float32)/255;hp=l-cv2.GaussianBlur(l,(0,0),1.5)
