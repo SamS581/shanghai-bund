@@ -1,0 +1,47 @@
+{
+  "limits": "Fixed independently marked crown region; comparison is diagnostic and does not prove individual leaf geometry or species. Actual render assessment required.",
+  "views": [
+    {
+      "wholePhotoReserve": 64,
+      "fixedCrownPixels": 11334,
+      "candidateComparison": {
+        "prior": {
+          "wholeCropMAE": 0.1533205893399286,
+          "crownMAE": 0.14370273490256052,
+          "outsideCrownMAE": 0.16309715994020926
+        },
+        "candidate": {
+          "wholeCropMAE": 0.1884854647546025,
+          "crownMAE": 0.21722390032420238,
+          "outsideCrownMAE": 0.1592727805621501
+        },
+        "hybrid": {
+          "wholeCropMAE": 0.15303646572784366,
+          "crownMAE": 0.14513575326018885,
+          "outsideCrownMAE": 0.1610675576658167
+        }
+      }
+    },
+    {
+      "wholePhotoReserve": 66,
+      "fixedCrownPixels": 14341,
+      "candidateComparison": {
+        "prior": {
+          "wholeCropMAE": 0.15440527942443125,
+          "crownMAE": 0.15316814125413086,
+          "outsideCrownMAE": 0.15595356448423392
+        },
+        "candidate": {
+          "wholeCropMAE": 0.1951691239803415,
+          "crownMAE": 0.22599904383109265,
+          "outsideCrownMAE": 0.15658531382416538
+        },
+        "hybrid": {
+          "wholeCropMAE": 0.1581180017226529,
+          "crownMAE": 0.16301339958152797,
+          "outsideCrownMAE": 0.15199138502886392
+        }
+      }
+    }
+  ]
+}
