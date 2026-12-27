@@ -1,0 +1,47 @@
+{
+  "limits": "Exact shared selected CP968 geometry; white head emission and glow inferred. Physical leaf translucency and pigment shared. No direct day/night near-view ground truth.",
+  "mode": "day",
+  "totalSharedObjects": 19,
+  "meshHashes": {
+    "1983 new source bounded curved leaf volume": "8323f16c8959ab74a2bc27be7e7ae17ab3be0885c472936fdae3e24ff23a7a88",
+    "1983 new hull connected branch network": "78bdd4f44498b3bbdba9e09d645645d56e321d3de2774cdf4dbf2ae65feff5b3",
+    "1982 upper slim pale rectangular cap": "5660ded2e09152ebc0f3f6ffdff9c5b94b89ae29a46aaf6dabe2ad3f88f30d71",
+    "1982 upper opaque white head rectangular visible shape": "1b07c459ff0d877f2aad48c5368b4667148bd39751083442f282b4539579b1cc",
+    "1982 upper bright rim": "da90db8e2ce4a48c766970085eb9dbca050f18dfb62af4ae915e5a3a801e290e",
+    "1982 upper black recessed band": "13f0df0ab85fbab875fd7b879f6f7d25c12d6964d9a063a39959f007b4266490",
+    "1982 small static white side protrusion 1": "f9c9cb0ac7f3bc918fdcae400d67ea7ee843aad8e4a94fa0721e25ab47c7c3b7",
+    "1982 small static white side protrusion -1": "c2bd1aeb58209065aa0c115f4fde2432f86edc9434f4660944ec33b9a13bd31c",
+    "1982 second upper opaque pale vertical housing": "6d2b3e6c9dbb9d6e17b8989ecff3a2a56e2e63df1d5047e7862f8ff93d4c2e0a",
+    "1982 scene visible short silver stem": "4ddff7b142b678362252779ca41a10b672e5bc46b04d0c99994e809e5093bc37",
+    "1982 observed vertical gray pole": "03ec24bc4e487af5eb80361eb6194d03948222b060807582e62e4af98b727250",
+    "1982 observed shallow dark pole foot plate": "60b96cd77ab87ade6d7f3a1cc596f8a8d01031906cea632220633b89d4dff927",
+    "1982 lower white visible rounded lamp block": "bf08058969283bc041e5002f2af726d775e4d63163a7e6059161d34c5b2f7822",
+    "1982 inferred rear stone support under measured pole base": "6fa54ff6057d52e96cf294f1254a43eb28407d26f3d1c29de5eaf7ff397d5622",
+    "1982 dark upper pole support plate": "996ddeb85a4efad3ae78a60e7a77ce8af22f5ff896bc14fff81ab2be9715a5cf",
+    "1982 dark scenic contact plate 1": "d128974e73494d63f676865bec937a47a61c91bbf116232ce429682c5b8038fe",
+    "1982 dark scenic contact plate -1": "15f883e8bf0f3dfa6c52ac49e6521ed79100e39a6de7963724d1c88c23cb46ec",
+    "1982 bounded inferred rear stone platform under observed pole": "0d67b05cc4176a29d5e491f7edc8b572544f96469e14d219629c17bc6be3508c"
+  },
+  "fixtureSupport": "1982 observed shallow dark pole foot plate",
+  "leafTriangles": 390960,
+  "views": [
+    {
+      "walkingStation": 65,
+      "variant": "prior",
+      "eyeHeightM": 1.65,
+      "seconds": 28.692752361297607
+    },
+    {
+      "walkingStation": 65,
+      "variant": "candidate",
+      "eyeHeightM": 1.65,
+      "seconds": 27.230377674102783
+    },
+    {
+      "walkingStation": 67,
+      "variant": "candidate",
+      "eyeHeightM": 1.65,
+      "seconds": 27.151201486587524
+    }
+  ]
+}
