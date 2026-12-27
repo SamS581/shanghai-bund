@@ -64,5 +64,12 @@ atl=[o for o in bpy.data.objects if o.name.startswith('1788 fixed corroborated s
 for o in atl:o.hide_render=True
 for i in res:look(i);render(str(i)+'-physical')
 for o in atl:o.hide_render=False
+# Fixed corroborated crown appearance, separate from physical mesh materials.
+T=J/'signal-guangming-crown-atlas-1795';data=json.load(open(T/'crown-atlas-public.json'))
+for item in data['faces']:
+ z=np.array(item['quadXYZ'])+np.array(item['outwardNormalXYZ'])*.035
+ me=bpy.data.meshes.new('1795 fixed photo crown '+str(item['tier'])+'-'+str(item['edge']));me.from_pydata([tuple(w(x))for x in z],[],[(0,1,2,3)]);me.update();uv=me.uv_layers.new(name='fixed crown surface UV');uv.data.foreach_set('uv',np.array([(0,0),(1,0),(1,1),(0,1)],np.float32).ravel())
+ m=bpy.data.materials.new(me.name);m.use_nodes=True;nd=m.node_tree.nodes;nd.clear();lk=m.node_tree.links;tex=nd.new('ShaderNodeTexImage');tex.image=bpy.data.images.load(str(T/item['texturePrivateFile']));tex.image.pack();tex.interpolation='Linear';tex.extension='CLIP';tr=nd.new('ShaderNodeBsdfTransparent');pr=nd.new('ShaderNodeBsdfPrincipled');pr.inputs['Roughness'].default_value=.52;lk.new(tex.outputs['Color'],pr.inputs['Base Color']);lk.new(tex.outputs['Color'],pr.inputs['Emission Color']);pr.inputs['Emission Strength'].default_value=.18;mx=nd.new('ShaderNodeMixShader');lk.new(tex.outputs['Alpha'],mx.inputs[0]);lk.new(tr.outputs[0],mx.inputs[1]);lk.new(pr.outputs[0],mx.inputs[2]);out=nd.new('ShaderNodeOutputMaterial');lk.new(mx.outputs[0],out.inputs['Surface']);m.cycles.emission_sampling='NONE';me.materials.append(m);ob=bpy.data.objects.new(me.name,me);s.collection.objects.link(ob);ob.visible_shadow=False;ob.visible_diffuse=False;ob.visible_glossy=False
+rep['crownAtlasSupportedTexels']=sum(q['supportedTexels']for q in data['faces'])
 for i in res:look(i);render(str(i)+'-atlas')
 look(73,False);s.render.resolution_x=900;s.render.resolution_y=818;render('actual-translated73');bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=str(O/'signal-dusk-measured-crown-1794.blend'))

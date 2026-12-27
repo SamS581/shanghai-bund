@@ -1,0 +1,86 @@
+{
+  "limits": "Common-crop actual image comparisons on the same three withheld cameras; body/crown regions are fixed source coordinates. Original model crop smaller than new. Crown comparison uses provisional 1791 as baseline; visual shape plus image error, not a lifelike claim.",
+  "rows": [
+    {
+      "reserve": 62,
+      "variants": {
+        "old crown + correction": {
+          "commonRawMAE": 0.11322859953042705,
+          "commonBroadMAE": 0.09015746951658242,
+          "roofRawMAE": 0.05642399557862361,
+          "roofBroadMAE": 0.04379693721452855
+        },
+        "measured physical": {
+          "commonRawMAE": 0.1137580588869852,
+          "commonBroadMAE": 0.09097945559925248,
+          "roofRawMAE": 0.0579361063052672,
+          "roofBroadMAE": 0.0462300082165952
+        },
+        "measured photo surface": {
+          "commonRawMAE": 0.10490123104257885,
+          "commonBroadMAE": 0.0833400376634423,
+          "roofRawMAE": 0.049256103421760865,
+          "roofBroadMAE": 0.03625638044514923
+        },
+        "original generic": {
+          "commonRawMAE": 0.14225782092772382,
+          "commonBroadMAE": 0.11627491495314529
+        }
+      }
+    },
+    {
+      "reserve": 69,
+      "variants": {
+        "old crown + correction": {
+          "commonRawMAE": 0.10903871597182563,
+          "commonBroadMAE": 0.07954731516451653,
+          "roofRawMAE": 0.06313333813917724,
+          "roofBroadMAE": 0.0446113567645154
+        },
+        "measured physical": {
+          "commonRawMAE": 0.10861926518180087,
+          "commonBroadMAE": 0.07922396150270224,
+          "roofRawMAE": 0.06345273452518262,
+          "roofBroadMAE": 0.045568401578735575
+        },
+        "measured photo surface": {
+          "commonRawMAE": 0.10058451519766483,
+          "commonBroadMAE": 0.07159854562143647,
+          "roofRawMAE": 0.05429469434832757,
+          "roofBroadMAE": 0.035203422076675345
+        },
+        "original generic": {
+          "commonRawMAE": 0.1457634288343169,
+          "commonBroadMAE": 0.11228664795636957
+        }
+      }
+    },
+    {
+      "reserve": 70,
+      "variants": {
+        "old crown + correction": {
+          "commonRawMAE": 0.10980022526810077,
+          "commonBroadMAE": 0.0728491969171135,
+          "roofRawMAE": 0.06352530276816609,
+          "roofBroadMAE": 0.045006432878185405
+        },
+        "measured physical": {
+          "commonRawMAE": 0.10967059299447934,
+          "commonBroadMAE": 0.07285648557215668,
+          "roofRawMAE": 0.06426038062283736,
+          "roofBroadMAE": 0.04623611526049039
+        },
+        "measured photo surface": {
+          "commonRawMAE": 0.09924779491084461,
+          "commonBroadMAE": 0.06515394000661032,
+          "roofRawMAE": 0.053811707035755475,
+          "roofBroadMAE": 0.035632427093438855
+        },
+        "original generic": {
+          "commonRawMAE": 0.15128507519512657,
+          "commonBroadMAE": 0.11298673070185045
+        }
+      }
+    }
+  ]
+}

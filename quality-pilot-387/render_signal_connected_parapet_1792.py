@@ -89,6 +89,14 @@ me=bpy.data.meshes.new('1792 continuous stone parapet and solid retaining wall')
 for m in [stone,cap,seam,support]:me.materials.append(m)
 for p,i in zip(me.polygons,M):p.material_index=i
 o=bpy.data.objects.new(me.name,me);s.collection.objects.link(o)
+# Low-frequency training image color as physically lit stone variation; no source emission.
+color=json.load(open(R/'connected-stone-color-public.json'));zlo,zhi=color['longitudinalZRange'];uv=me.uv_layers.new(name='measured wall color UV');vals=[]
+for loop in me.loops:
+ p=np.asarray(V[loop.vertex_index]);z=p[2];bot=interp(z,H);tt=top(z)[1];vals.extend([(z-zlo)/(zhi-zlo),(p[1]-bot)/max(tt-bot,.01)])
+uv.data.foreach_set('uv',np.asarray(vals,np.float32));nd=stone.node_tree.nodes;lk=stone.node_tree.links;b=next(q for q in nd if q.type=='BSDF_PRINCIPLED')
+previous=b.inputs['Base Color'].links[0].from_socket;tex=nd.new('ShaderNodeTexImage');tex.image=bpy.data.images.load(str(R/color['texturePrivateFile']));tex.image.pack();tex.extension='CLIP';tex.interpolation='Linear';uvn=nd.new('ShaderNodeTexCoord');lk.new(uvn.outputs['UV'],tex.inputs['Vector'])
+lum=nd.new('ShaderNodeRGBToBW');lk.new(tex.outputs['Color'],lum.inputs[0]);remap=nd.new('ShaderNodeMapRange');remap.inputs['From Min'].default_value=.05;remap.inputs['From Max'].default_value=.30;remap.inputs['To Min'].default_value=.74;remap.inputs['To Max'].default_value=1.24;lk.new(lum.outputs[0],remap.inputs['Value'])
+alpha=nd.new('ShaderNodeMath');alpha.operation='MULTIPLY';alpha.inputs[1].default_value=.67;lk.new(tex.outputs['Alpha'],alpha.inputs[0]);mix=nd.new('ShaderNodeMixRGB');mix.blend_type='MULTIPLY';lk.new(alpha.outputs[0],mix.inputs[0]);lk.new(previous,mix.inputs[1]);lk.new(remap.outputs['Result'],mix.inputs[2]);lk.new(mix.outputs[0],b.inputs['Base Color']);rep['corroboratedWallColorTexels']=color['supportTexels']
 # Broad continuous grade. Existing deck stays below; new vertices ramp to far edge, maintaining visual river edge.
 V=[];F=[];UV=[];N=25
 for p,base,n,width,far,inf in rows:
