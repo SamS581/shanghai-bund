@@ -1,0 +1,77 @@
+{
+  "limits": "Fine native green/dark source evidence across ten existing training camera rays inside original bounded selected hull. Inferred cells are not individually measured; correlated vegetation/occlusion possible. Preserve all original supported cores; clear-background votes do not prove a cell is absent. Reserve RGB never used to fit.",
+  "trainingRows": [
+    63,
+    67,
+    73,
+    75,
+    76,
+    77,
+    81,
+    83,
+    84,
+    86
+  ],
+  "reserveRows": [
+    69,
+    70,
+    78,
+    79,
+    80,
+    85
+  ],
+  "treeRecords": [
+    {
+      "name": "B",
+      "candidateFineCells": 32039,
+      "keptFineCells": 31610,
+      "nearMeasuredCells": 2761,
+      "clearBackgroundMultiple": 28,
+      "medianGreenVotesKept": 9.0,
+      "boundsXYZ": [
+        [
+          209.8814852672209,
+          0.25,
+          576.8400288931382
+        ],
+        [
+          218.8814852672209,
+          9.25,
+          585.8400288931382
+        ]
+      ],
+      "rootApproxXYZ": [
+        214.18148526722092,
+        -2.3410666197605665,
+        581.1400288931382
+      ],
+      "groundY": -5.590000152587891
+    },
+    {
+      "name": "A",
+      "candidateFineCells": 33906,
+      "keptFineCells": 30658,
+      "nearMeasuredCells": 1661,
+      "clearBackgroundMultiple": 1216,
+      "medianGreenVotesKept": 8.0,
+      "boundsXYZ": [
+        [
+          214.54526606460973,
+          0.25,
+          581.2931974571748
+        ],
+        [
+          223.54526606460973,
+          11.25,
+          589.7931974571748
+        ]
+      ],
+      "rootApproxXYZ": [
+        218.84526606460975,
+        -1.5737277047129783,
+        585.5931974571747
+      ],
+      "groundY": -5.590000152587891
+    }
+  ]
+}
