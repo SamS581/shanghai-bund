@@ -1,0 +1,1147 @@
+{
+  "limits": "Training only; robust projected gray-value consistency for local vertical offset hypothesis. This is not surveyed elevation; camera pose, low texture and moving people may produce ambiguity. Reserve images not used. Bounded local correction is experimental, not selected.",
+  "trainRows": [
+    71,
+    73,
+    74,
+    75,
+    76,
+    77,
+    81,
+    83,
+    84,
+    86
+  ],
+  "reserveRows": [
+    72,
+    78,
+    79,
+    80,
+    82,
+    85,
+    87
+  ],
+  "gridShape": [
+    130,
+    304
+  ],
+  "hypotheses": [
+    -0.5,
+    -0.425,
+    -0.35,
+    -0.27499999999999997,
+    -0.19999999999999996,
+    -0.12499999999999994,
+    -0.04999999999999993,
+    0.025000000000000133,
+    0.10000000000000009,
+    0.17500000000000004,
+    0.2500000000000001,
+    0.3250000000000002,
+    0.40000000000000013,
+    0.4750000000000001,
+    0.5500000000000003,
+    0.6250000000000002
+  ],
+  "acceptedTiles": 73,
+  "tiles": [
+    {
+      "zM": 565.9799999999999,
+      "acrossM": 3.5700000000000003,
+      "offsetM": 0.3250000000000002,
+      "support": 84,
+      "baselineScore": 0.02280734394277845,
+      "bestScore": 0.015707024387897006,
+      "accepted": true
+    },
+    {
+      "zM": 565.9799999999999,
+      "acrossM": 5.8100000000000005,
+      "offsetM": 0.2500000000000001,
+      "support": 132,
+      "baselineScore": 0.02765787026579146,
+      "bestScore": 0.02628242728686092,
+      "accepted": false
+    },
+    {
+      "zM": 565.9799999999999,
+      "acrossM": 8.05,
+      "offsetM": 0.6250000000000002,
+      "support": 136,
+      "baselineScore": 0.026924594936754878,
+      "bestScore": 0.026092528420336106,
+      "accepted": false
+    },
+    {
+      "zM": 565.9799999999999,
+      "acrossM": 10.290000000000001,
+      "offsetM": 0.17500000000000004,
+      "support": 188,
+      "baselineScore": 0.02769997131911826,
+      "bestScore": 0.026405693051662852,
+      "accepted": false
+    },
+    {
+      "zM": 565.9799999999999,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.12499999999999994,
+      "support": 133,
+      "baselineScore": 0.030882028167595166,
+      "bestScore": 0.028997333949072317,
+      "accepted": false
+    },
+    {
+      "zM": 565.9799999999999,
+      "acrossM": 14.770000000000001,
+      "offsetM": 0.5500000000000003,
+      "support": 91,
+      "baselineScore": 0.02363127005564702,
+      "bestScore": 0.02173382142087915,
+      "accepted": false
+    },
+    {
+      "zM": 565.9799999999999,
+      "acrossM": 17.01,
+      "offsetM": 0.4750000000000001,
+      "support": 52,
+      "baselineScore": 0.034118373837735916,
+      "bestScore": 0.022398189665415347,
+      "accepted": false
+    },
+    {
+      "zM": 568.2199999999997,
+      "acrossM": 1.33,
+      "offsetM": 0.6250000000000002,
+      "support": 111,
+      "baselineScore": 0.01692393570081562,
+      "bestScore": 0.014147482745282285,
+      "accepted": false
+    },
+    {
+      "zM": 568.2199999999997,
+      "acrossM": 3.5700000000000003,
+      "offsetM": 0.17500000000000004,
+      "support": 227,
+      "baselineScore": 0.019169934491316477,
+      "bestScore": 0.013544097214543346,
+      "accepted": true
+    },
+    {
+      "zM": 568.2199999999997,
+      "acrossM": 5.8100000000000005,
+      "offsetM": 0.10000000000000009,
+      "support": 223,
+      "baselineScore": 0.02452392542711746,
+      "bestScore": 0.02368328306038818,
+      "accepted": false
+    },
+    {
+      "zM": 568.2199999999997,
+      "acrossM": 8.05,
+      "offsetM": 0.025000000000000133,
+      "support": 242,
+      "baselineScore": 0.025619833789170612,
+      "bestScore": 0.025619833789170612,
+      "accepted": false
+    },
+    {
+      "zM": 568.2199999999997,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.04999999999999993,
+      "support": 220,
+      "baselineScore": 0.02654382792559076,
+      "bestScore": 0.026299762748407597,
+      "accepted": false
+    },
+    {
+      "zM": 568.2199999999997,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.12499999999999994,
+      "support": 179,
+      "baselineScore": 0.025988342270657824,
+      "bestScore": 0.02512506106989788,
+      "accepted": false
+    },
+    {
+      "zM": 568.2199999999997,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.04999999999999993,
+      "support": 91,
+      "baselineScore": 0.018488810425906468,
+      "bestScore": 0.01726639396323389,
+      "accepted": false
+    },
+    {
+      "zM": 568.2199999999997,
+      "acrossM": 17.01,
+      "offsetM": -0.35,
+      "support": 64,
+      "baselineScore": 0.025006408792288125,
+      "bestScore": 0.02401279952997963,
+      "accepted": false
+    },
+    {
+      "zM": 570.4599999999995,
+      "acrossM": 1.33,
+      "offsetM": 0.025000000000000133,
+      "support": 109,
+      "baselineScore": 0.018021826441499435,
+      "bestScore": 0.018021826441499435,
+      "accepted": false
+    },
+    {
+      "zM": 570.4599999999995,
+      "acrossM": 3.5700000000000003,
+      "offsetM": 0.025000000000000133,
+      "support": 228,
+      "baselineScore": 0.024223137054352733,
+      "bestScore": 0.024223137054352733,
+      "accepted": false
+    },
+    {
+      "zM": 570.4599999999995,
+      "acrossM": 5.8100000000000005,
+      "offsetM": 0.10000000000000009,
+      "support": 251,
+      "baselineScore": 0.028705553635856692,
+      "bestScore": 0.028525720594097102,
+      "accepted": false
+    },
+    {
+      "zM": 570.4599999999995,
+      "acrossM": 8.05,
+      "offsetM": 0.40000000000000013,
+      "support": 227,
+      "baselineScore": 0.030353457712255283,
+      "bestScore": 0.02882113130913607,
+      "accepted": false
+    },
+    {
+      "zM": 570.4599999999995,
+      "acrossM": 10.290000000000001,
+      "offsetM": 0.10000000000000009,
+      "support": 170,
+      "baselineScore": 0.032130872235266554,
+      "bestScore": 0.03208112560066522,
+      "accepted": false
+    },
+    {
+      "zM": 570.4599999999995,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.5,
+      "support": 218,
+      "baselineScore": 0.03252415234480447,
+      "bestScore": 0.030097641677393462,
+      "accepted": false
+    },
+    {
+      "zM": 570.4599999999995,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.04999999999999993,
+      "support": 151,
+      "baselineScore": 0.0266135166564309,
+      "bestScore": 0.023395230255971677,
+      "accepted": true
+    },
+    {
+      "zM": 570.4599999999995,
+      "acrossM": 17.01,
+      "offsetM": -0.12499999999999994,
+      "support": 61,
+      "baselineScore": 0.032638314464282545,
+      "bestScore": 0.027011679414191535,
+      "accepted": false
+    },
+    {
+      "zM": 572.6999999999992,
+      "acrossM": 1.33,
+      "offsetM": -0.19999999999999996,
+      "support": 242,
+      "baselineScore": 0.02615111939235423,
+      "bestScore": 0.022189813862572693,
+      "accepted": true
+    },
+    {
+      "zM": 572.6999999999992,
+      "acrossM": 3.5700000000000003,
+      "offsetM": 0.025000000000000133,
+      "support": 251,
+      "baselineScore": 0.023338196880788916,
+      "bestScore": 0.023338196880788916,
+      "accepted": false
+    },
+    {
+      "zM": 572.6999999999992,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.04999999999999993,
+      "support": 255,
+      "baselineScore": 0.02605134699858871,
+      "bestScore": 0.024134136888326385,
+      "accepted": false
+    },
+    {
+      "zM": 572.6999999999992,
+      "acrossM": 8.05,
+      "offsetM": -0.425,
+      "support": 248,
+      "baselineScore": 0.030595221739803623,
+      "bestScore": 0.026853786723347758,
+      "accepted": true
+    },
+    {
+      "zM": 572.6999999999992,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.425,
+      "support": 180,
+      "baselineScore": 0.036841220376155684,
+      "bestScore": 0.030255024071644855,
+      "accepted": true
+    },
+    {
+      "zM": 572.6999999999992,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.19999999999999996,
+      "support": 225,
+      "baselineScore": 0.030515932703267742,
+      "bestScore": 0.026972163540345654,
+      "accepted": true
+    },
+    {
+      "zM": 572.6999999999992,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.19999999999999996,
+      "support": 186,
+      "baselineScore": 0.027428944780704834,
+      "bestScore": 0.02403202482422406,
+      "accepted": true
+    },
+    {
+      "zM": 572.6999999999992,
+      "acrossM": 17.01,
+      "offsetM": -0.35,
+      "support": 85,
+      "baselineScore": 0.035187770788278956,
+      "bestScore": 0.028947584769305063,
+      "accepted": true
+    },
+    {
+      "zM": 574.939999999999,
+      "acrossM": 1.33,
+      "offsetM": -0.425,
+      "support": 256,
+      "baselineScore": 0.02652723431587219,
+      "bestScore": 0.01908615875290707,
+      "accepted": true
+    },
+    {
+      "zM": 574.939999999999,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.27499999999999997,
+      "support": 256,
+      "baselineScore": 0.02627578646255036,
+      "bestScore": 0.020482536539202553,
+      "accepted": true
+    },
+    {
+      "zM": 574.939999999999,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.27499999999999997,
+      "support": 256,
+      "baselineScore": 0.026648200512863696,
+      "bestScore": 0.02242979055736214,
+      "accepted": true
+    },
+    {
+      "zM": 574.939999999999,
+      "acrossM": 8.05,
+      "offsetM": -0.19999999999999996,
+      "support": 254,
+      "baselineScore": 0.02744832495105235,
+      "bestScore": 0.024721754039209974,
+      "accepted": true
+    },
+    {
+      "zM": 574.939999999999,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.12499999999999994,
+      "support": 153,
+      "baselineScore": 0.03041978549528745,
+      "bestScore": 0.028484204716672047,
+      "accepted": false
+    },
+    {
+      "zM": 574.939999999999,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.19999999999999996,
+      "support": 235,
+      "baselineScore": 0.0260029021688845,
+      "bestScore": 0.020961019031122224,
+      "accepted": true
+    },
+    {
+      "zM": 574.939999999999,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.27499999999999997,
+      "support": 209,
+      "baselineScore": 0.028864499116153047,
+      "bestScore": 0.024994111847744412,
+      "accepted": true
+    },
+    {
+      "zM": 574.939999999999,
+      "acrossM": 17.01,
+      "offsetM": -0.5,
+      "support": 169,
+      "baselineScore": 0.029299720057419373,
+      "bestScore": 0.02701834540894986,
+      "accepted": false
+    },
+    {
+      "zM": 577.1799999999988,
+      "acrossM": 1.33,
+      "offsetM": -0.35,
+      "support": 238,
+      "baselineScore": 0.0247636057974137,
+      "bestScore": 0.013937861791678838,
+      "accepted": true
+    },
+    {
+      "zM": 577.1799999999988,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.35,
+      "support": 250,
+      "baselineScore": 0.028923076656260507,
+      "bestScore": 0.017070239514112472,
+      "accepted": true
+    },
+    {
+      "zM": 577.1799999999988,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.27499999999999997,
+      "support": 251,
+      "baselineScore": 0.03170379774367556,
+      "bestScore": 0.020696994727588743,
+      "accepted": true
+    },
+    {
+      "zM": 577.1799999999988,
+      "acrossM": 8.05,
+      "offsetM": -0.27499999999999997,
+      "support": 181,
+      "baselineScore": 0.03481046287549867,
+      "bestScore": 0.023974052914049523,
+      "accepted": true
+    },
+    {
+      "zM": 577.1799999999988,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.19999999999999996,
+      "support": 106,
+      "baselineScore": 0.03224452586150637,
+      "bestScore": 0.02767583871225141,
+      "accepted": true
+    },
+    {
+      "zM": 577.1799999999988,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.12499999999999994,
+      "support": 195,
+      "baselineScore": 0.028962164121238806,
+      "bestScore": 0.025167760298802303,
+      "accepted": true
+    },
+    {
+      "zM": 577.1799999999988,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.19999999999999996,
+      "support": 161,
+      "baselineScore": 0.028295278319703878,
+      "bestScore": 0.025049596333849254,
+      "accepted": true
+    },
+    {
+      "zM": 577.1799999999988,
+      "acrossM": 17.01,
+      "offsetM": -0.27499999999999997,
+      "support": 121,
+      "baselineScore": 0.034578966779052894,
+      "bestScore": 0.02440825489762729,
+      "accepted": true
+    },
+    {
+      "zM": 579.4199999999986,
+      "acrossM": 1.33,
+      "offsetM": -0.425,
+      "support": 250,
+      "baselineScore": 0.018797978940850568,
+      "bestScore": 0.012385184685389202,
+      "accepted": true
+    },
+    {
+      "zM": 579.4199999999986,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.425,
+      "support": 221,
+      "baselineScore": 0.020518663874109916,
+      "bestScore": 0.015259908582470177,
+      "accepted": true
+    },
+    {
+      "zM": 579.4199999999986,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.35,
+      "support": 250,
+      "baselineScore": 0.020848784418333148,
+      "bestScore": 0.019521567632754647,
+      "accepted": false
+    },
+    {
+      "zM": 579.4199999999986,
+      "acrossM": 8.05,
+      "offsetM": -0.35,
+      "support": 182,
+      "baselineScore": 0.02289098240051073,
+      "bestScore": 0.019980730905091806,
+      "accepted": true
+    },
+    {
+      "zM": 579.4199999999986,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.35,
+      "support": 66,
+      "baselineScore": 0.042762499380111695,
+      "bestScore": 0.02393213463853104,
+      "accepted": true
+    },
+    {
+      "zM": 579.4199999999986,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.19999999999999996,
+      "support": 208,
+      "baselineScore": 0.028167141719251616,
+      "bestScore": 0.024235379404555533,
+      "accepted": true
+    },
+    {
+      "zM": 579.4199999999986,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.5,
+      "support": 168,
+      "baselineScore": 0.03191024070978165,
+      "bestScore": 0.022632664409540003,
+      "accepted": false
+    },
+    {
+      "zM": 579.4199999999986,
+      "acrossM": 17.01,
+      "offsetM": -0.425,
+      "support": 89,
+      "baselineScore": 0.02772792567641048,
+      "bestScore": 0.020012972674119785,
+      "accepted": true
+    },
+    {
+      "zM": 581.6599999999984,
+      "acrossM": 1.33,
+      "offsetM": -0.35,
+      "support": 197,
+      "baselineScore": 0.019749785161981677,
+      "bestScore": 0.01313824944084671,
+      "accepted": true
+    },
+    {
+      "zM": 581.6599999999984,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.425,
+      "support": 242,
+      "baselineScore": 0.023927661787224504,
+      "bestScore": 0.014411495613657739,
+      "accepted": true
+    },
+    {
+      "zM": 581.6599999999984,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.35,
+      "support": 218,
+      "baselineScore": 0.022351698250997632,
+      "bestScore": 0.017337251602691978,
+      "accepted": true
+    },
+    {
+      "zM": 581.6599999999984,
+      "acrossM": 8.05,
+      "offsetM": -0.27499999999999997,
+      "support": 151,
+      "baselineScore": 0.0207599430939572,
+      "bestScore": 0.01646539345219172,
+      "accepted": true
+    },
+    {
+      "zM": 581.6599999999984,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.04999999999999993,
+      "support": 122,
+      "baselineScore": 0.019452998214516758,
+      "bestScore": 0.018450661760861756,
+      "accepted": false
+    },
+    {
+      "zM": 581.6599999999984,
+      "acrossM": 14.770000000000001,
+      "offsetM": 0.025000000000000133,
+      "support": 135,
+      "baselineScore": 0.018513679430808547,
+      "bestScore": 0.018513679430808547,
+      "accepted": false
+    },
+    {
+      "zM": 581.6599999999984,
+      "acrossM": 17.01,
+      "offsetM": -0.12499999999999994,
+      "support": 61,
+      "baselineScore": 0.02097603589296341,
+      "bestScore": 0.01938640574614207,
+      "accepted": false
+    },
+    {
+      "zM": 583.8999999999982,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.35,
+      "support": 164,
+      "baselineScore": 0.017981412467010217,
+      "bestScore": 0.015313644325587808,
+      "accepted": true
+    },
+    {
+      "zM": 583.8999999999982,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.19999999999999996,
+      "support": 244,
+      "baselineScore": 0.024162108364964827,
+      "bestScore": 0.01998419472387905,
+      "accepted": true
+    },
+    {
+      "zM": 583.8999999999982,
+      "acrossM": 8.05,
+      "offsetM": -0.425,
+      "support": 148,
+      "baselineScore": 0.03306288159099118,
+      "bestScore": 0.030453986211402995,
+      "accepted": true
+    },
+    {
+      "zM": 583.8999999999982,
+      "acrossM": 10.290000000000001,
+      "offsetM": 0.5500000000000003,
+      "support": 88,
+      "baselineScore": 0.02985208541677709,
+      "bestScore": 0.02607076016790939,
+      "accepted": true
+    },
+    {
+      "zM": 583.8999999999982,
+      "acrossM": 12.530000000000001,
+      "offsetM": 0.025000000000000133,
+      "support": 204,
+      "baselineScore": 0.02110619873441512,
+      "bestScore": 0.02110619873441512,
+      "accepted": false
+    },
+    {
+      "zM": 583.8999999999982,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.19999999999999996,
+      "support": 152,
+      "baselineScore": 0.022736178381864387,
+      "bestScore": 0.02215628902705615,
+      "accepted": false
+    },
+    {
+      "zM": 583.8999999999982,
+      "acrossM": 17.01,
+      "offsetM": -0.27499999999999997,
+      "support": 105,
+      "baselineScore": 0.020385538601171115,
+      "bestScore": 0.017172943102935004,
+      "accepted": true
+    },
+    {
+      "zM": 586.1399999999979,
+      "acrossM": 3.5700000000000003,
+      "offsetM": 0.2500000000000001,
+      "support": 148,
+      "baselineScore": 0.018252622737033476,
+      "bestScore": 0.015486072446848895,
+      "accepted": true
+    },
+    {
+      "zM": 586.1399999999979,
+      "acrossM": 5.8100000000000005,
+      "offsetM": 0.3250000000000002,
+      "support": 171,
+      "baselineScore": 0.02446734017066363,
+      "bestScore": 0.017547681201503525,
+      "accepted": true
+    },
+    {
+      "zM": 586.1399999999979,
+      "acrossM": 8.05,
+      "offsetM": 0.3250000000000002,
+      "support": 167,
+      "baselineScore": 0.02745661683294965,
+      "bestScore": 0.021953478024272385,
+      "accepted": true
+    },
+    {
+      "zM": 586.1399999999979,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.27499999999999997,
+      "support": 52,
+      "baselineScore": 0.033976327473303626,
+      "bestScore": 0.023600636432186153,
+      "accepted": false
+    },
+    {
+      "zM": 586.1399999999979,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.04999999999999993,
+      "support": 99,
+      "baselineScore": 0.028044318238682777,
+      "bestScore": 0.025476993785964117,
+      "accepted": true
+    },
+    {
+      "zM": 586.1399999999979,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.04999999999999993,
+      "support": 84,
+      "baselineScore": 0.029729193977771268,
+      "bestScore": 0.023860102075906026,
+      "accepted": true
+    },
+    {
+      "zM": 586.1399999999979,
+      "acrossM": 17.01,
+      "offsetM": -0.5,
+      "support": 76,
+      "baselineScore": 0.04811215376150914,
+      "bestScore": 0.026780188541140476,
+      "accepted": false
+    },
+    {
+      "zM": 588.3799999999977,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.04999999999999993,
+      "support": 50,
+      "baselineScore": 0.028384526560703914,
+      "bestScore": 0.018962960044542947,
+      "accepted": false
+    },
+    {
+      "zM": 588.3799999999977,
+      "acrossM": 8.05,
+      "offsetM": -0.04999999999999993,
+      "support": 63,
+      "baselineScore": 0.025301377905739678,
+      "bestScore": 0.02277552923828206,
+      "accepted": false
+    },
+    {
+      "zM": 595.0999999999971,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.27499999999999997,
+      "support": 71,
+      "baselineScore": 0.03077544014395019,
+      "bestScore": 0.017281904047083966,
+      "accepted": true
+    },
+    {
+      "zM": 595.0999999999971,
+      "acrossM": 5.8100000000000005,
+      "offsetM": 0.5500000000000003,
+      "support": 74,
+      "baselineScore": 0.03910352482999492,
+      "bestScore": 0.026290998802528727,
+      "accepted": true
+    },
+    {
+      "zM": 595.0999999999971,
+      "acrossM": 8.05,
+      "offsetM": -0.19999999999999996,
+      "support": 118,
+      "baselineScore": 0.03481407842393649,
+      "bestScore": 0.025667441851001675,
+      "accepted": true
+    },
+    {
+      "zM": 595.0999999999971,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.35,
+      "support": 86,
+      "baselineScore": 0.027021304462794903,
+      "bestScore": 0.025069668426994207,
+      "accepted": false
+    },
+    {
+      "zM": 595.0999999999971,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.27499999999999997,
+      "support": 146,
+      "baselineScore": 0.020678628843726843,
+      "bestScore": 0.015050588065086436,
+      "accepted": true
+    },
+    {
+      "zM": 597.3399999999968,
+      "acrossM": 1.33,
+      "offsetM": -0.5,
+      "support": 175,
+      "baselineScore": 0.020505189059591138,
+      "bestScore": 0.011368813685008456,
+      "accepted": false
+    },
+    {
+      "zM": 597.3399999999968,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.35,
+      "support": 94,
+      "baselineScore": 0.019262888779242832,
+      "bestScore": 0.017355025871425657,
+      "accepted": false
+    },
+    {
+      "zM": 597.3399999999968,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.425,
+      "support": 146,
+      "baselineScore": 0.026471708750806726,
+      "bestScore": 0.019246724506491394,
+      "accepted": true
+    },
+    {
+      "zM": 597.3399999999968,
+      "acrossM": 8.05,
+      "offsetM": -0.425,
+      "support": 239,
+      "baselineScore": 0.026783997758362765,
+      "bestScore": 0.017133390855672805,
+      "accepted": true
+    },
+    {
+      "zM": 597.3399999999968,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.27499999999999997,
+      "support": 159,
+      "baselineScore": 0.030244069421473146,
+      "bestScore": 0.020025762153371575,
+      "accepted": true
+    },
+    {
+      "zM": 597.3399999999968,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.35,
+      "support": 176,
+      "baselineScore": 0.021496011853619455,
+      "bestScore": 0.018528426574035126,
+      "accepted": true
+    },
+    {
+      "zM": 597.3399999999968,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.19999999999999996,
+      "support": 95,
+      "baselineScore": 0.025872049259028557,
+      "bestScore": 0.0220295869990399,
+      "accepted": true
+    },
+    {
+      "zM": 597.3399999999968,
+      "acrossM": 17.01,
+      "offsetM": -0.5,
+      "support": 54,
+      "baselineScore": 0.04889488299687703,
+      "bestScore": 0.020858549593407428,
+      "accepted": false
+    },
+    {
+      "zM": 599.5799999999966,
+      "acrossM": 1.33,
+      "offsetM": -0.5,
+      "support": 231,
+      "baselineScore": 0.026352185958429523,
+      "bestScore": 0.01734478443774998,
+      "accepted": false
+    },
+    {
+      "zM": 599.5799999999966,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.5,
+      "support": 198,
+      "baselineScore": 0.02775364092579394,
+      "bestScore": 0.01767676841680851,
+      "accepted": false
+    },
+    {
+      "zM": 599.5799999999966,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.425,
+      "support": 213,
+      "baselineScore": 0.03794384905636705,
+      "bestScore": 0.029875622925250932,
+      "accepted": true
+    },
+    {
+      "zM": 599.5799999999966,
+      "acrossM": 8.05,
+      "offsetM": -0.425,
+      "support": 251,
+      "baselineScore": 0.03596502133990374,
+      "bestScore": 0.024210350634963074,
+      "accepted": true
+    },
+    {
+      "zM": 599.5799999999966,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.35,
+      "support": 194,
+      "baselineScore": 0.036729938229598566,
+      "bestScore": 0.028416214517199296,
+      "accepted": true
+    },
+    {
+      "zM": 599.5799999999966,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.27499999999999997,
+      "support": 226,
+      "baselineScore": 0.03247608627146185,
+      "bestScore": 0.02476623178539375,
+      "accepted": true
+    },
+    {
+      "zM": 599.5799999999966,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.19999999999999996,
+      "support": 196,
+      "baselineScore": 0.031856091982788506,
+      "bestScore": 0.022956408648973418,
+      "accepted": true
+    },
+    {
+      "zM": 599.5799999999966,
+      "acrossM": 17.01,
+      "offsetM": -0.5,
+      "support": 59,
+      "baselineScore": 0.06185754265060611,
+      "bestScore": 0.02587607852314825,
+      "accepted": false
+    },
+    {
+      "zM": 601.8199999999964,
+      "acrossM": 1.33,
+      "offsetM": -0.425,
+      "support": 232,
+      "baselineScore": 0.027665662138085616,
+      "bestScore": 0.020129967405963907,
+      "accepted": true
+    },
+    {
+      "zM": 601.8199999999964,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.425,
+      "support": 249,
+      "baselineScore": 0.028504826151267468,
+      "bestScore": 0.020407995047020303,
+      "accepted": true
+    },
+    {
+      "zM": 601.8199999999964,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.5,
+      "support": 230,
+      "baselineScore": 0.03459938466284715,
+      "bestScore": 0.02818982782571212,
+      "accepted": false
+    },
+    {
+      "zM": 601.8199999999964,
+      "acrossM": 8.05,
+      "offsetM": -0.425,
+      "support": 183,
+      "baselineScore": 0.02935044024093652,
+      "bestScore": 0.025805682731022163,
+      "accepted": true
+    },
+    {
+      "zM": 601.8199999999964,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.425,
+      "support": 186,
+      "baselineScore": 0.03511525088018089,
+      "bestScore": 0.02997283020647623,
+      "accepted": true
+    },
+    {
+      "zM": 601.8199999999964,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.35,
+      "support": 241,
+      "baselineScore": 0.03518669619675605,
+      "bestScore": 0.027611893829715697,
+      "accepted": true
+    },
+    {
+      "zM": 601.8199999999964,
+      "acrossM": 14.770000000000001,
+      "offsetM": 0.2500000000000001,
+      "support": 172,
+      "baselineScore": 0.033986931436517265,
+      "bestScore": 0.029084970279372943,
+      "accepted": true
+    },
+    {
+      "zM": 601.8199999999964,
+      "acrossM": 17.01,
+      "offsetM": -0.5,
+      "support": 48,
+      "baselineScore": 0.029111817928320828,
+      "bestScore": 0.026220569318864077,
+      "accepted": false
+    },
+    {
+      "zM": 604.0599999999962,
+      "acrossM": 1.33,
+      "offsetM": -0.425,
+      "support": 246,
+      "baselineScore": 0.02894056866797366,
+      "bestScore": 0.020125050854876755,
+      "accepted": true
+    },
+    {
+      "zM": 604.0599999999962,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.425,
+      "support": 238,
+      "baselineScore": 0.02382464952929369,
+      "bestScore": 0.017899707669303534,
+      "accepted": true
+    },
+    {
+      "zM": 604.0599999999962,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.425,
+      "support": 238,
+      "baselineScore": 0.022926785450554044,
+      "bestScore": 0.018925413551951657,
+      "accepted": true
+    },
+    {
+      "zM": 604.0599999999962,
+      "acrossM": 8.05,
+      "offsetM": 0.6250000000000002,
+      "support": 88,
+      "baselineScore": 0.026749254716921224,
+      "bestScore": 0.024178055792369625,
+      "accepted": false
+    },
+    {
+      "zM": 604.0599999999962,
+      "acrossM": 10.290000000000001,
+      "offsetM": 0.6250000000000002,
+      "support": 68,
+      "baselineScore": 0.032611428723160155,
+      "bestScore": 0.022688392586275644,
+      "accepted": false
+    },
+    {
+      "zM": 604.0599999999962,
+      "acrossM": 12.530000000000001,
+      "offsetM": -0.35,
+      "support": 194,
+      "baselineScore": 0.026775970176029742,
+      "bestScore": 0.021472051458055624,
+      "accepted": true
+    },
+    {
+      "zM": 604.0599999999962,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.425,
+      "support": 119,
+      "baselineScore": 0.029210450654291405,
+      "bestScore": 0.02460683976151362,
+      "accepted": true
+    },
+    {
+      "zM": 606.299999999996,
+      "acrossM": 1.33,
+      "offsetM": -0.35,
+      "support": 231,
+      "baselineScore": 0.02548562674533515,
+      "bestScore": 0.01840817190781988,
+      "accepted": true
+    },
+    {
+      "zM": 606.299999999996,
+      "acrossM": 3.5700000000000003,
+      "offsetM": -0.425,
+      "support": 248,
+      "baselineScore": 0.024172490218590047,
+      "bestScore": 0.017260524774751356,
+      "accepted": true
+    },
+    {
+      "zM": 606.299999999996,
+      "acrossM": 5.8100000000000005,
+      "offsetM": -0.425,
+      "support": 244,
+      "baselineScore": 0.028093604589823625,
+      "bestScore": 0.014775528404556338,
+      "accepted": true
+    },
+    {
+      "zM": 606.299999999996,
+      "acrossM": 8.05,
+      "offsetM": -0.35,
+      "support": 141,
+      "baselineScore": 0.025523952475176172,
+      "bestScore": 0.01673388142957755,
+      "accepted": true
+    },
+    {
+      "zM": 606.299999999996,
+      "acrossM": 10.290000000000001,
+      "offsetM": -0.35,
+      "support": 57,
+      "baselineScore": 0.03051723024727386,
+      "bestScore": 0.025853305532221208,
+      "accepted": false
+    },
+    {
+      "zM": 606.299999999996,
+      "acrossM": 12.530000000000001,
+      "offsetM": 0.025000000000000133,
+      "support": 140,
+      "baselineScore": 0.020824775596459708,
+      "bestScore": 0.020824775596459708,
+      "accepted": false
+    },
+    {
+      "zM": 606.299999999996,
+      "acrossM": 14.770000000000001,
+      "offsetM": -0.35,
+      "support": 181,
+      "baselineScore": 0.024534944158333998,
+      "bestScore": 0.02109558443996788,
+      "accepted": true
+    },
+    {
+      "zM": 606.299999999996,
+      "acrossM": 17.01,
+      "offsetM": -0.5,
+      "support": 56,
+      "baselineScore": 0.050008716642856596,
+      "bestScore": 0.02052598907834008,
+      "accepted": false
+    }
+  ]
+}

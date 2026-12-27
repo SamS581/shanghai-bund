@@ -1,0 +1,35 @@
+{
+  "limits": "Training-only triangulation on native projected pavement features, bounded to the old physical deck. Repetitive grout and moving people are potential outliers. Three-camera long-baseline subset more reliable; no change to geometry selected.",
+  "trainingRows": [
+    71,
+    73,
+    74,
+    75,
+    76,
+    77,
+    81,
+    83,
+    84,
+    86
+  ],
+  "pairCounts": {
+    "71-73": 2,
+    "71-74": 1,
+    "73-74": 18,
+    "74-75": 1,
+    "75-76": 23,
+    "75-77": 3,
+    "76-77": 17,
+    "83-84": 0,
+    "83-86": 0,
+    "84-86": 2
+  },
+  "tracks": 67,
+  "threeViewLongBaselineTracks": 0,
+  "medianHeightResidualM": null,
+  "heightResidualPercentilesM": null,
+  "pairOnlyMedianResidualM": -0.19366846276360428,
+  "longPairTracks": 9,
+  "longPairMedianResidualM": -0.3782500165731659,
+  "selection": "No multi-view long-baseline three-camera tracks in this trial. Reject geometry update; conservative existing physical deck retained. Texture sample library is independently tested."
+}

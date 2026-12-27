@@ -1,0 +1,414 @@
+{
+  "limits": "Actual manually checked stone-only patches from existing training orthographic photos. Patches resized to a physical 0.6\u00d71.2m slab library; absolute albedo normalization approximate because source photos include lighting/exposure. Stone color variations and micro/macro mottling are source-derived, no visible persons, no photograph emission. Grout dimensions estimated separately from visible seams.",
+  "tilePixels": [
+    128,
+    256
+  ],
+  "tilePadPixels": 5,
+  "atlasCellsXY": [
+    4,
+    4
+  ],
+  "slabLongitudinalM": 0.61,
+  "slabAcrossM": 1.2,
+  "sources": {
+    "light": {
+      "distinctPatches": 16,
+      "estimatedAlbedoMedian": 0.32,
+      "globalLinearGain": 1.2997492916833087,
+      "patches": [
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            10,
+            90,
+            62,
+            245
+          ],
+          "medianSourceRgb": [
+            129.0,
+            128.0,
+            132.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            80,
+            90,
+            130,
+            245
+          ],
+          "medianSourceRgb": [
+            136.0,
+            135.0,
+            139.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            150,
+            90,
+            205,
+            245
+          ],
+          "medianSourceRgb": [
+            137.0,
+            136.0,
+            138.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            220,
+            90,
+            272,
+            245
+          ],
+          "medianSourceRgb": [
+            141.0,
+            138.0,
+            140.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            630,
+            90,
+            680,
+            244
+          ],
+          "medianSourceRgb": [
+            139.0,
+            141.0,
+            142.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            700,
+            90,
+            748,
+            244
+          ],
+          "medianSourceRgb": [
+            135.0,
+            138.0,
+            142.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            760,
+            88,
+            816,
+            245
+          ],
+          "medianSourceRgb": [
+            136.0,
+            136.0,
+            139.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            830,
+            86,
+            885,
+            242
+          ],
+          "medianSourceRgb": [
+            138.0,
+            139.0,
+            148.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            5,
+            268,
+            58,
+            425
+          ],
+          "medianSourceRgb": [
+            135.0,
+            134.0,
+            139.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            75,
+            268,
+            132,
+            425
+          ],
+          "medianSourceRgb": [
+            131.0,
+            131.0,
+            137.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            150,
+            270,
+            205,
+            425
+          ],
+          "medianSourceRgb": [
+            135.0,
+            134.0,
+            139.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 77,
+          "sourceRectXYXY": [
+            118,
+            88,
+            169,
+            233
+          ],
+          "medianSourceRgb": [
+            134.0,
+            133.0,
+            138.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 77,
+          "sourceRectXYXY": [
+            183,
+            90,
+            244,
+            237
+          ],
+          "medianSourceRgb": [
+            129.0,
+            129.0,
+            134.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 77,
+          "sourceRectXYXY": [
+            256,
+            91,
+            311,
+            240
+          ],
+          "medianSourceRgb": [
+            129.0,
+            129.0,
+            135.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 77,
+          "sourceRectXYXY": [
+            728,
+            103,
+            775,
+            230
+          ],
+          "medianSourceRgb": [
+            137.0,
+            140.0,
+            145.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 77,
+          "sourceRectXYXY": [
+            790,
+            104,
+            840,
+            234
+          ],
+          "medianSourceRgb": [
+            131.0,
+            137.0,
+            142.0
+          ],
+          "alphaSupport": 1.0
+        }
+      ]
+    },
+    "dark": {
+      "distinctPatches": 8,
+      "estimatedAlbedoMedian": 0.16,
+      "globalLinearGain": 1.0669526824628903,
+      "patches": [
+        {
+          "row": 83,
+          "sourceRectXYXY": [
+            491,
+            10,
+            546,
+            73
+          ],
+          "medianSourceRgb": [
+            89.0,
+            102.0,
+            111.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 77,
+          "sourceRectXYXY": [
+            625,
+            106,
+            686,
+            245
+          ],
+          "medianSourceRgb": [
+            95.0,
+            109.0,
+            115.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 73,
+          "sourceRectXYXY": [
+            115,
+            180,
+            160,
+            330
+          ],
+          "medianSourceRgb": [
+            104.0,
+            110.0,
+            118.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 73,
+          "sourceRectXYXY": [
+            140,
+            440,
+            195,
+            600
+          ],
+          "medianSourceRgb": [
+            96.0,
+            108.0,
+            111.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 73,
+          "sourceRectXYXY": [
+            170,
+            650,
+            215,
+            795
+          ],
+          "medianSourceRgb": [
+            93.0,
+            107.0,
+            108.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 86,
+          "sourceRectXYXY": [
+            485,
+            75,
+            626,
+            229
+          ],
+          "medianSourceRgb": [
+            106.0,
+            112.0,
+            123.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 86,
+          "sourceRectXYXY": [
+            665,
+            75,
+            800,
+            229
+          ],
+          "medianSourceRgb": [
+            104.0,
+            112.0,
+            124.0
+          ],
+          "alphaSupport": 1.0
+        },
+        {
+          "row": 86,
+          "sourceRectXYXY": [
+            490,
+            260,
+            625,
+            414
+          ],
+          "medianSourceRgb": [
+            98.0,
+            105.0,
+            115.0
+          ],
+          "alphaSupport": 0.9995189995189995
+        }
+      ]
+    }
+  },
+  "atlasPixels": [
+    552,
+    1064
+  ],
+  "manualSeamEvidence": [
+    {
+      "row": 83,
+      "longitudinalSeamPixelSpacing": 70,
+      "alongMetersPerPixel": 0.00881539,
+      "longitudinalSpacingM": 0.6171,
+      "acrossSeamPixels": 178.5,
+      "acrossMetersPerPixel": 0.00667408,
+      "acrossSpacingM": 1.1913
+    },
+    {
+      "row": 77,
+      "longitudinalSeamPixelSpacing": 70.5,
+      "alongMetersPerPixel": 0.00852935,
+      "longitudinalSpacingM": 0.6013,
+      "acrossSeamPixels": 180.75,
+      "acrossMetersPerPixel": 0.00667408,
+      "acrossSpacingM": 1.2064
+    }
+  ]
+}
