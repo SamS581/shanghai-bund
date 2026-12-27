@@ -1,0 +1,115 @@
+{
+  "source": "Gensler, Shanghai Tower Fa\u00e7ade Design Process, 2010 ICBEST, Figs 3\u20134 (geometry reference only): https://www.gensler.com/uploads/document/242/file/Shanghai_Tower_Facade_Design_Process_11_10_2011.pdf",
+  "approximateProfile": "original radial rounded triangle with one notch, exponential scale .5586 and signed 120-degree twist from 45m to 605m; top/crown separate inference",
+  "fitParameters": {
+    "centerXZ": [
+      1427.2832058763452,
+      471.3319356843735
+    ],
+    "radiusAt45M": 40.85147914319299,
+    "orientationRad": 0.6886655500466405,
+    "triangleAmplitude": 0.1580023984631587,
+    "twistSign": 1.0
+  },
+  "trainingEdgeMAE": 1.5602762209784795,
+  "validationEdgeMAE": 1.416158808420233,
+  "rows": [
+    {
+      "row": 44,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 1.3744299693224844
+    },
+    {
+      "row": 47,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 1.0704522763437625
+    },
+    {
+      "row": 50,
+      "validation": true,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 1.336422821311794
+    },
+    {
+      "row": 53,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 1.1724083323073409
+    },
+    {
+      "row": 56,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 2.067123759524468
+    },
+    {
+      "row": 59,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 1.6282311759504569
+    },
+    {
+      "row": 62,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 3.4311078592246327
+    },
+    {
+      "row": 65,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 3.109718334914387
+    },
+    {
+      "row": 68,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 1.9639320332666625
+    },
+    {
+      "row": 71,
+      "validation": true,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 2.2472233381217257
+    },
+    {
+      "row": 74,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 1.4401675962237528
+    },
+    {
+      "row": 77,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 0.7567299252832868
+    },
+    {
+      "row": 80,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 0.6615857199055813
+    },
+    {
+      "row": 83,
+      "validation": true,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 0.6648302658271791
+    },
+    {
+      "row": 86,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 0.7926268417860024
+    },
+    {
+      "row": 88,
+      "validation": false,
+      "edgeSamples": 25,
+      "meanAbsEdgeErrorPx": 0.815077048667415
+    }
+  ],
+  "limits": "Photo masks from source sky-connected segmentation. Visible upper side contours only, no independent whole reserve fitting; crown and lower occlusion require separate review. Not final production geometry."
+}

@@ -1,0 +1,113 @@
+{
+  "limits": "Actual offline same-camera upper tower shell vs CP955 selected baseline. Fixed architect-informed inferred shell with actual calibrated native dusk image color; prior lower shell unchanged; only local upper fragment gated. Crop extents from candidate geometry, not reference color. No final production save.",
+  "shellQuads": 16384,
+  "gatedOldObject": "measured upperLandmarks",
+  "gateRadiusM": 95,
+  "gateMinHeight": 308.5,
+  "views": [
+    {
+      "row": 45,
+      "variant": "prior",
+      "crop": [
+        1724,
+        323,
+        1915,
+        785
+      ],
+      "angularAnchor": 0,
+      "mix": 0.009290952451401262,
+      "seconds": 19.128201246261597
+    },
+    {
+      "row": 45,
+      "variant": "designed",
+      "crop": [
+        1724,
+        323,
+        1915,
+        785
+      ],
+      "angularAnchor": 0,
+      "mix": 0.009290952451401262,
+      "seconds": 13.283053874969482
+    },
+    {
+      "row": 60,
+      "variant": "prior",
+      "crop": [
+        1658,
+        316,
+        1847,
+        781
+      ],
+      "angularAnchor": 1,
+      "mix": 0.0538321086077871,
+      "seconds": 20.26081681251526
+    },
+    {
+      "row": 60,
+      "variant": "designed",
+      "crop": [
+        1658,
+        316,
+        1847,
+        781
+      ],
+      "angularAnchor": 1,
+      "mix": 0.0538321086077871,
+      "seconds": 14.148402690887451
+    },
+    {
+      "row": 73,
+      "variant": "prior",
+      "crop": [
+        1607,
+        316,
+        1794,
+        782
+      ],
+      "angularAnchor": 1,
+      "mix": 0.9916516693501339,
+      "seconds": 21.22363257408142
+    },
+    {
+      "row": 73,
+      "variant": "designed",
+      "crop": [
+        1607,
+        316,
+        1794,
+        782
+      ],
+      "angularAnchor": 1,
+      "mix": 0.9916516693501339,
+      "seconds": 15.791210174560547
+    },
+    {
+      "row": 85,
+      "variant": "prior",
+      "crop": [
+        1556,
+        307,
+        1741,
+        778
+      ],
+      "angularAnchor": 2,
+      "mix": 0.8956739828366626,
+      "seconds": 22.298516750335693
+    },
+    {
+      "row": 85,
+      "variant": "designed",
+      "crop": [
+        1556,
+        307,
+        1741,
+        778
+      ],
+      "angularAnchor": 2,
+      "mix": 0.8956739828366626,
+      "seconds": 14.510650873184204
+    }
+  ]
+}

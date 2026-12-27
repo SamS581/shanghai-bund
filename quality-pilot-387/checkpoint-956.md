@@ -1,0 +1,11 @@
+# Checkpoint 956 — architect-informed physical Shanghai Tower experiment
+
+The existing selected CP955 physical dusk scene is preserved. The new landmark is an experiment, not a selected build.
+
+Gensler's ICBEST façade paper Figures 3–4 document the tower's rounded triangular plan, 120° rotation, exponential taper (55.86% of the reference section at 605 m), and separate upper crown. Our original parametric approximation fits the actual calibrated training silhouettes at 400 sampled horizontal positions across 16 source cameras (13 fit; three source-camera validation). The side contour without roof constraints has 1.56 px training / 1.42 px validation mean error at 1200 px. Adding the real highest roof points yields 1.59 / 1.63 px side error, with 3.21 / 5.06 px median roof error. A more complete crown contour fit is prepared for the next trial.
+
+The actual CP955 scene raycast at two training silhouettes found 55 missing rays from 350 sample locations. It primarily hits a shared measured upper-landmark mesh, not a solid continuous tower. The first physical shell attaches to the old lower ring at 310 m and suppresses only the old local upper fragment. Native fixed UV dusk color comes from 13 prior training cameras; 444,258 texels observed, 435,233 supported by at least two views. Texels are not independent source pixels. Back and lower connection appearance is inferred.
+
+All four completely reserved native photo crop comparisons show lower whole-crop error. Three of four source-defined upper tower silhouette regions also improve: 37.71 -> 20.76, 9.37 -> 13.18, 16.33 -> 14.73, 30.95 -> 19.28 RGB MAE /255. The new shell removes prominent broken fragments but still shows an artificial crown and lower join, and the second reserve regresses in the tower-only region. Do not select yet. A refined full roof contour (3.62 px validation at 1200 px) and an earlier 200 m lower-shell join are prepared to test on separate new whole-photo reserves with an improved smooth inferred side texture.
+
+Source: Gensler, *Shanghai Tower Façade Design Process*, ICBEST 2010, Figures 3–4, https://www.gensler.com/uploads/document/242/file/Shanghai_Tower_Facade_Design_Process_11_10_2011.pdf. Architectural facts inform our original geometry; the proprietary drawings and private calibrated photo derivatives are not embedded in this commit.

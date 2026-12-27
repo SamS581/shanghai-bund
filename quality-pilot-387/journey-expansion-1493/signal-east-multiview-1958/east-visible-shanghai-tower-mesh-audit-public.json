@@ -1,0 +1,96 @@
+{
+  "counts": {
+    "measured upperLandmarks": 272,
+    "missing": 55,
+    "Shanghai Tower physical lower shell": 14,
+    "solid east context 964405392": 6,
+    "solid east context 964405398": 3
+  },
+  "objects": [
+    {
+      "name": "measured upperLandmarks",
+      "hits": 272,
+      "boundsMap": [
+        [
+          1406.531982421875,
+          260.0,
+          252.69259643554688
+        ],
+        [
+          1672.6197509765625,
+          639.615234375,
+          493.0291748046875
+        ]
+      ],
+      "materials": [
+        "1672 projected 407 east dusk measured upperLandmarks"
+      ],
+      "vertices": 104706,
+      "hideRender": false
+    },
+    {
+      "name": "Shanghai Tower physical lower shell",
+      "hits": 14,
+      "boundsMap": [
+        [
+          1403.516845703125,
+          -4.0,
+          403.27325439453125
+        ],
+        [
+          1503.3941650390625,
+          310.0,
+          504.2388610839844
+        ]
+      ],
+      "materials": [
+        "1672 projected 407 east dusk context glass curtainwall"
+      ],
+      "vertices": 2048,
+      "hideRender": false
+    },
+    {
+      "name": "solid east context 964405392",
+      "hits": 6,
+      "boundsMap": [
+        [
+          1036.6400146484375,
+          -3.4000000953674316,
+          460.80999755859375
+        ],
+        [
+          1075.1199951171875,
+          206.10000610351562,
+          500.57000732421875
+        ]
+      ],
+      "materials": [
+        "1672 projected 407 east dusk context glass curtainwall"
+      ],
+      "vertices": 155,
+      "hideRender": false
+    },
+    {
+      "name": "solid east context 964405398",
+      "hits": 3,
+      "boundsMap": [
+        [
+          998.2899780273438,
+          -3.4000000953674316,
+          453.42999267578125
+        ],
+        [
+          1044.9300537109375,
+          195.60000610351562,
+          492.07000732421875
+        ]
+      ],
+      "materials": [
+        "1672 projected 407 east dusk context glass curtainwall"
+      ],
+      "vertices": 100,
+      "hideRender": false
+    }
+  ],
+  "limits": "Actual selected-scene raycast at prior training source silhouette; render visibility may differ from viewport if objects use hide flags."
+}

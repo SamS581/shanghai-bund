@@ -1,0 +1,17 @@
+{
+  "crownParameters": [
+    -2.804439137000876,
+    0.07404703472569556,
+    0.10678090981168245,
+    0.03247702433450795,
+    0.017092710756496043,
+    606.2087157379184
+  ],
+  "roofMinHeightM": 606.2087157379184,
+  "roofMaxHeightM": 632,
+  "trainingContourMAE": 3.4524051612968525,
+  "validationContourMAE": 3.622509143336413,
+  "trainingContourSamples": 117,
+  "validationContourSamples": 27,
+  "limits": "Full native upper roof source contour, actual masks from training photos; final whole reserves not used. Approximate crown geometry inferred, not a surveyed CAD model."
+}
