@@ -1,0 +1,143 @@
+{
+  "limits": "Approximate manual anonymous visible-foot count, excludes partial/occluded people. Projected visible deck area neglects occlusion, lower bound on density. Overlapping views are separate snapshots, do not sum. Exact stored deck mesh prior, prior camera vertical uncertainty. Only coarse 10m bin counts public. No identities or clothing copied.",
+  "binEdgesZ": [
+    545,
+    555,
+    565,
+    575,
+    585,
+    595,
+    605,
+    615
+  ],
+  "records": [
+    {
+      "row": 73,
+      "approxVisibleDeckAreaM2": 113.45583809349779,
+      "markedFeet": 1,
+      "onSelectedDeck": 1,
+      "densityPer100M2VisibleLowerBound": 0.8814002142189548,
+      "countsPerLongitudinalBin": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 75,
+      "approxVisibleDeckAreaM2": 61.72315861326406,
+      "markedFeet": 1,
+      "onSelectedDeck": 1,
+      "densityPer100M2VisibleLowerBound": 1.6201374370123436,
+      "countsPerLongitudinalBin": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 76,
+      "approxVisibleDeckAreaM2": 57.31652776889692,
+      "markedFeet": 0,
+      "onSelectedDeck": 0,
+      "densityPer100M2VisibleLowerBound": 0.0,
+      "countsPerLongitudinalBin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 77,
+      "approxVisibleDeckAreaM2": 57.719805399188516,
+      "markedFeet": 0,
+      "onSelectedDeck": 0,
+      "densityPer100M2VisibleLowerBound": 0.0,
+      "countsPerLongitudinalBin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 81,
+      "approxVisibleDeckAreaM2": 299.82438429814033,
+      "markedFeet": 2,
+      "onSelectedDeck": 1,
+      "densityPer100M2VisibleLowerBound": 0.3335285761833223,
+      "countsPerLongitudinalBin": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 83,
+      "approxVisibleDeckAreaM2": 618.206182753873,
+      "markedFeet": 15,
+      "onSelectedDeck": 15,
+      "densityPer100M2VisibleLowerBound": 2.4263749568438016,
+      "countsPerLongitudinalBin": [
+        0,
+        0,
+        4,
+        6,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 84,
+      "approxVisibleDeckAreaM2": 742.8486985826162,
+      "markedFeet": 16,
+      "onSelectedDeck": 16,
+      "densityPer100M2VisibleLowerBound": 2.1538706375239824,
+      "countsPerLongitudinalBin": [
+        0,
+        0,
+        0,
+        5,
+        7,
+        4,
+        0
+      ]
+    },
+    {
+      "row": 86,
+      "approxVisibleDeckAreaM2": 898.6523903410975,
+      "markedFeet": 23,
+      "onSelectedDeck": 23,
+      "densityPer100M2VisibleLowerBound": 2.559387839748581,
+      "countsPerLongitudinalBin": [
+        0,
+        0,
+        1,
+        8,
+        8,
+        6,
+        0
+      ]
+    }
+  ]
+}

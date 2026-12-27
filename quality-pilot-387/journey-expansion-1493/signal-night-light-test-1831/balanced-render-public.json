@@ -1,0 +1,48 @@
+{
+  "variant": "C",
+  "mastEnergyMultiplier": 5.4,
+  "diffuseEnvironmentMultiplier": 4.0,
+  "limits": "Balanced relative encoded appearance fit from training photo ranges and A/B test renders, no absolute photometry. Night sources unregistered; no camera-aligned MAE. Separate higher-sample raw walking render.",
+  "views": [
+    {
+      "label": "C-west",
+      "cameraXYZ": [
+        242.58,
+        -0.31612262725830087,
+        581.85
+      ],
+      "seconds": 23.678516149520874,
+      "samples": 48
+    },
+    {
+      "label": "C-forward",
+      "cameraXYZ": [
+        240.0,
+        -0.16931400299072275,
+        582.3
+      ],
+      "seconds": 17.175415515899658,
+      "samples": 48
+    },
+    {
+      "label": "C-west-high",
+      "cameraXYZ": [
+        242.58,
+        -0.31612262725830087,
+        581.85
+      ],
+      "seconds": 54.149229526519775,
+      "samples": 112
+    },
+    {
+      "label": "C-river-high",
+      "cameraXYZ": [
+        249.0,
+        -0.5737701416015626,
+        588.5
+      ],
+      "seconds": 58.826372146606445,
+      "samples": 112
+    }
+  ]
+}

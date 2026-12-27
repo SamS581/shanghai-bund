@@ -1,0 +1,37 @@
+{
+  "limits": "Fixed green foliage proxy from two independent local reserve photographs, may include neighboring vegetation. Trees and branch geometry inferred. Same region mask for all variants. No ground movement.",
+  "rows": [
+    {
+      "reserve": 72,
+      "fixedMaskPixels": 80211,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.15471476619524144,
+          "greenRawMAE": 0.132582959503134,
+          "greenBroadMAE": 0.11493436010006866
+        },
+        "candidate": {
+          "wholeMAE": 0.15655208141009072,
+          "greenRawMAE": 0.13835860858163063,
+          "greenBroadMAE": 0.12046407136472825
+        }
+      }
+    },
+    {
+      "reserve": 82,
+      "fixedMaskPixels": 69993,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.15592744605689107,
+          "greenRawMAE": 0.19030289583580204,
+          "greenBroadMAE": 0.17807100758533548
+        },
+        "candidate": {
+          "wholeMAE": 0.1565867459350344,
+          "greenRawMAE": 0.19276446785668294,
+          "greenBroadMAE": 0.18067444279673794
+        }
+      }
+    }
+  ]
+}
