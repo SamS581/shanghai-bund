@@ -1,0 +1,47 @@
+{
+  "limits": "Actual offline multi-anchor fixed-world cell test. Isolated hides old six material groups; gated keeps fallback except where training-coordinate coverage/front or multi-view certain sky indicates conflict, only above 5m. No view-dependent masks; no production save.",
+  "oldMeshUsers": 1112,
+  "retainedCells": 141470,
+  "views": [
+    {
+      "row": 45,
+      "variant": "isolated",
+      "seconds": 17.605639457702637
+    },
+    {
+      "row": 45,
+      "variant": "gated",
+      "seconds": 29.496346950531006
+    },
+    {
+      "row": 60,
+      "variant": "isolated",
+      "seconds": 20.423439502716064
+    },
+    {
+      "row": 60,
+      "variant": "gated",
+      "seconds": 27.113202810287476
+    },
+    {
+      "row": 73,
+      "variant": "isolated",
+      "seconds": 16.674304246902466
+    },
+    {
+      "row": 73,
+      "variant": "gated",
+      "seconds": 36.11152219772339
+    },
+    {
+      "row": 85,
+      "variant": "isolated",
+      "seconds": 22.093925714492798
+    },
+    {
+      "row": 85,
+      "variant": "gated",
+      "seconds": 44.00500726699829
+    }
+  ]
+}

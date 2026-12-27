@@ -15,7 +15,7 @@ for i in [45,60,73,85]:
  m=cv2.resize(m.astype(np.uint8),(w,525),interpolation=cv2.INTER_NEAREST)[:h].astype(bool)
  a=cv2.resize(cv2.imread(str(O/f'view{i:02d}-private.jpg')),(w,525),interpolation=cv2.INTER_AREA)[:h].astype(float)
  deg={'reservedPhotoRow':i,'fixedSkylineMaskPixels':int(m.sum()),'variants':[]}
- for name in ['current','overlay','isolated','piecewise-overlay','piecewise-isolated','cells-isolated']:
+ for name in ['current','overlay','isolated','piecewise-overlay','piecewise-isolated','cells-isolated','merged-isolated','merged-gated']:
   path=O/f'east{i}-{name}-private.png'
   if not path.exists():continue
   b=cv2.imread(str(path)).astype(float);delta=np.abs(a-b).mean(2)
