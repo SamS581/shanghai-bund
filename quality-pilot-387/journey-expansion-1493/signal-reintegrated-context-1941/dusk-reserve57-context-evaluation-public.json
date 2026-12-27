@@ -1,0 +1,31 @@
+{
+  "limits": "Raw exact calibrated source57 perspective, source excluded from local context assembly. Previous project asset use unknown, not globally unseen. Static skyline-region masks, no fitting against evaluation. Source dynamic scene/lighting differs, metrics do not establish lifelike realism.",
+  "regions": {
+    "whole_skyline_band": {
+      "oldRGBMAE": 0.1058276688453159,
+      "newRGBMAE": 0.09934245253657017,
+      "improvementPct": 6.128091433465201,
+      "fixedPixels": 126000
+    },
+    "added_historic_landmarks": {
+      "oldRGBMAE": 0.13009321547224897,
+      "newRGBMAE": 0.10740752177219678,
+      "improvementPct": 17.438029814007802,
+      "fixedPixels": 40005
+    },
+    "hsbc_customs_neighborhood": {
+      "oldRGBMAE": 0.20845068856741847,
+      "newRGBMAE": 0.14024207556871082,
+      "improvementPct": 32.72170193702535,
+      "fixedPixels": 7055
+    },
+    "far_magnolia_neighborhood": {
+      "oldRGBMAE": 0.13853063949654718,
+      "newRGBMAE": 0.17569311670073964,
+      "improvementPct": -26.826178915545057,
+      "fixedPixels": 4738
+    }
+  },
+  "wholeFrameOldMAE": 0.10025091814503578,
+  "wholeFrameNewMAE": 0.09840431061313414
+}

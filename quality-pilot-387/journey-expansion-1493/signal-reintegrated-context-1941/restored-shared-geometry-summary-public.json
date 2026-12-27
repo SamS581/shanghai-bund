@@ -1,0 +1,41 @@
+{
+  "modes": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "allNewGeometryWorldHashesIdentical": true,
+  "exactObjectCount": 689,
+  "aggregateSHA256": "669a27fd2f0590a9985d478117ef91e4540df3af26e4f09dc261a441b189da30",
+  "remainingProxyFaces": 40303,
+  "proxyFacesRemovedEach": 36,
+  "modeViews": {
+    "day": [
+      {
+        "name": "walking-north",
+        "actualRenderSeconds": 80.83816766738892
+      }
+    ],
+    "dusk": [
+      {
+        "name": "reserve57",
+        "actualRenderSeconds": 52.26070833206177
+      },
+      {
+        "name": "walking-north",
+        "actualRenderSeconds": 83.39535331726074
+      }
+    ],
+    "night": [
+      {
+        "name": "approx-source",
+        "actualRenderSeconds": 60.297566652297974
+      },
+      {
+        "name": "walking-north",
+        "actualRenderSeconds": 53.48594069480896
+      }
+    ]
+  },
+  "limits": "Identical restored geometric objects across day/dusk/night; same original current foreground. Not a full scene photorealism claim."
+}

@@ -1,0 +1,408 @@
+[
+  {
+    "object": "1876 fixed forward waterfront scene",
+    "faces": 5288,
+    "boundsXYZ": [
+      [
+        247.2338104248047,
+        -706.6292724609375,
+        -10.920000076293945
+      ],
+      [
+        371.65838623046875,
+        -578.0078735351562,
+        2.0385358333587646
+      ]
+    ],
+    "materials": [
+      {
+        "name": "1876 weathered pale waterfront granite",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 dark painted rail steel",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 grey physical pavement context",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 dark grey transverse paving bands",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 worn yellow safety edge",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 warm frosted lantern glass",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 dark shade cap",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 white off-white hull coating",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 dark navy hull band",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 deep blue tinted cabin glass",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 muted green non-slip roof deck",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 dull orange roof accent",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 rubber fender dark",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      },
+      {
+        "name": "1876 small red flag appearance",
+        "images": [],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output"
+        ],
+        "hasUV": false
+      }
+    ]
+  },
+  {
+    "object": "1792 connected graded photographic-pattern stone deck",
+    "faces": 2928,
+    "boundsXYZ": [
+      [
+        210.8274383544922,
+        -607.5,
+        -2.4255664348602295
+      ],
+      [
+        262.8470153808594,
+        -549.7591552734375,
+        -1.3791497945785522
+      ]
+    ],
+    "materials": [
+      {
+        "name": "1811 native granite slab material",
+        "images": [
+          {
+            "name": "light-slabs-albedo-private.png",
+            "packed": true
+          },
+          {
+            "name": "dark-slabs-albedo-private.png",
+            "packed": true
+          },
+          {
+            "name": "light-slabs-rough-private.png",
+            "packed": true
+          },
+          {
+            "name": "dark-slabs-rough-private.png",
+            "packed": true
+          },
+          {
+            "name": "light-slabs-microheight-private.png",
+            "packed": true
+          },
+          {
+            "name": "dark-slabs-microheight-private.png",
+            "packed": true
+          }
+        ],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output",
+          "UV Map",
+          "Separate XYZ",
+          "UV Map.001",
+          "Separate XYZ.001",
+          "Math",
+          "Math.001",
+          "Math.002",
+          "Math.003",
+          "Math.004",
+          "Math.005",
+          "Math.006",
+          "Math.007",
+          "Math.008",
+          "White Noise Texture",
+          "Combine XYZ",
+          "Math.009",
+          "Math.010",
+          "Math.011",
+          "Math.012",
+          "Math.013",
+          "Math.014",
+          "Math.015",
+          "White Noise Texture.001",
+          "Combine XYZ.001",
+          "Math.016",
+          "Math.017",
+          "Math.018",
+          "Math.019",
+          "Math.020",
+          "Math.021",
+          "Math.022",
+          "Math.023",
+          "Math.024",
+          "Math.025",
+          "Math.026",
+          "Math.027",
+          "Math.028",
+          "Math.029",
+          "Math.030",
+          "Math.031",
+          "Combine XYZ.002",
+          "Math.032",
+          "Math.033",
+          "Math.034",
+          "Math.035",
+          "Math.036",
+          "Math.037",
+          "Math.038",
+          "Math.039",
+          "Math.040",
+          "Math.041",
+          "Math.042",
+          "Math.043",
+          "Math.044",
+          "Math.045",
+          "Math.046",
+          "Math.047",
+          "Math.048",
+          "Math.049",
+          "Math.050",
+          "Math.051",
+          "Math.052",
+          "Math.053",
+          "Math.054",
+          "Math.055",
+          "Math.056",
+          "Math.057",
+          "Math.058",
+          "Math.059",
+          "Math.060",
+          "Math.061",
+          "Math.062",
+          "Math.063",
+          "Math.064",
+          "Math.065",
+          "Math.066",
+          "Math.067",
+          "Math.068",
+          "Math.069",
+          "Math.070",
+          "Math.071",
+          "Math.072",
+          "Math.073",
+          "Math.074",
+          "Math.075",
+          "Math.076",
+          "Math.077",
+          "Math.078",
+          "Image Texture",
+          "Image Texture.001",
+          "Mix (Legacy)",
+          "Geometry",
+          "Noise Texture",
+          "Color Ramp",
+          "Mix (Legacy).001",
+          "Math.079",
+          "Math.080",
+          "Math.081",
+          "Math.082",
+          "Math.083",
+          "Math.084",
+          "Math.085",
+          "Map Range",
+          "Mix (Legacy).002",
+          "Image Texture.002",
+          "Image Texture.003",
+          "Mix (Legacy).003",
+          "RGB to BW",
+          "Image Texture.004",
+          "Image Texture.005",
+          "Mix (Legacy).004",
+          "Bump",
+          "RGB to BW.001",
+          "Bump.001",
+          "Bump.002",
+          "Math.086"
+        ],
+        "hasUV": true
+      }
+    ]
+  },
+  {
+    "object": "1656 upper path scoped to fitted landward edge",
+    "faces": 21582,
+    "boundsXYZ": [
+      [
+        161.19859313964844,
+        -596.810546875,
+        -2.997504472732544
+      ],
+      [
+        255.35873413085938,
+        -457.572509765625,
+        -1.759932518005371
+      ]
+    ],
+    "materials": [
+      {
+        "name": "1744 night native local stone on previous upper material",
+        "images": [
+          {
+            "name": "full-west-dusk-candidate-fill-private.png",
+            "packed": true
+          },
+          {
+            "name": "broad-stone-color-inferred-private.png",
+            "packed": true
+          },
+          {
+            "name": "licensed-granite-micrograin.png",
+            "packed": true
+          }
+        ],
+        "nodeNames": [
+          "Principled BSDF",
+          "Material Output",
+          "Texture Coordinate",
+          "Image Texture",
+          "Geometry",
+          "Noise Texture",
+          "Bump",
+          "Mix Shader",
+          "Texture Coordinate.001",
+          "Separate XYZ",
+          "Math",
+          "Math.001",
+          "Math.002",
+          "Math.003",
+          "Math.004",
+          "Math.005",
+          "Math.006",
+          "Math.007",
+          "Math.008",
+          "Math.009",
+          "Math.010",
+          "Math.011",
+          "Math.012",
+          "Math.013",
+          "Math.014",
+          "Geometry.001",
+          "Noise Texture.001",
+          "White Noise Texture",
+          "Combine XYZ",
+          "Math.015",
+          "Math.016",
+          "Math.017",
+          "Math.018",
+          "Math.019",
+          "Math.020",
+          "Math.021",
+          "Math.022",
+          "Math.023",
+          "Math.024",
+          "Math.025",
+          "Mix (Legacy)",
+          "Bump.001",
+          "Math.026",
+          "Math.027",
+          "1668 broad observed-class color and bounded inferred fill",
+          "Math.028",
+          "1668 alpha gated source radiance candidate",
+          "Vector Math",
+          "1668 licensed granite micrograin",
+          "Math.029",
+          "Mix (Legacy).001",
+          "1668 granite microscopic relief",
+          "Mix (Legacy).002",
+          "Principled BSDF.001",
+          "Group",
+          "Mix Shader.001"
+        ],
+        "hasUV": true
+      }
+    ]
+  }
+]

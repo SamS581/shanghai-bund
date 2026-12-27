@@ -1,0 +1,41 @@
+{
+  "limits": "Repeated dark band centers projected on existing upper path from distinct training views. Periodic pattern hypothesis, individual bands not cross-view matched/surveyed. 1.2x.61m slabs and dark texture estimated from prior source-ground material. No reserve57 used.",
+  "originXZ": [
+    185.0,
+    500.0
+  ],
+  "alongXZ": [
+    0.5707710617518376,
+    0.8211092467307137
+  ],
+  "acrossXZ": [
+    -0.8211092467307137,
+    0.5707710617518376
+  ],
+  "selectedBandPoints": 6,
+  "trainingRows": [
+    50,
+    56,
+    62
+  ],
+  "periodM": 4.799507836239772,
+  "phaseM": 0.08239592171032527,
+  "medianCentreResidualM": 0.07980696461464731,
+  "maxCentreResidualM": 0.28509987910556234,
+  "medianSlopeSouthPerAcross": -0.06403190291020441,
+  "inferredBandWidthM": 0.78,
+  "trainingStationCrosschecks": [
+    {
+      "heldOutTrainingStation": 50,
+      "predictedMedianResidualM": 0.30361618486722897
+    },
+    {
+      "heldOutTrainingStation": 56,
+      "predictedMedianResidualM": 0.17357601967968989
+    },
+    {
+      "heldOutTrainingStation": 62,
+      "predictedMedianResidualM": 0.31138088833725774
+    }
+  ]
+}
