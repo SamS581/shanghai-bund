@@ -1,0 +1,74 @@
+{
+  "limits": "Forward foliage/trunk SIFT tracks using training-only masks and calibrated geometric filtering, no individual trees surveyed. Static assumption can fail in moving vegetation. \u22653 unique training cameras, max4px and median\u22642.1px, source position uncertainty.",
+  "trainingRows": [
+    73,
+    75,
+    77,
+    79,
+    81,
+    83,
+    86,
+    88
+  ],
+  "featureStats": {
+    "73": {
+      "features": 3368,
+      "greenMaskPx": 173497
+    },
+    "75": {
+      "features": 3413,
+      "greenMaskPx": 169464
+    },
+    "77": {
+      "features": 3386,
+      "greenMaskPx": 174739
+    },
+    "79": {
+      "features": 3421,
+      "greenMaskPx": 181457
+    },
+    "81": {
+      "features": 3437,
+      "greenMaskPx": 186524
+    },
+    "83": {
+      "features": 3185,
+      "greenMaskPx": 189587
+    },
+    "86": {
+      "features": 3906,
+      "greenMaskPx": 185302
+    },
+    "88": {
+      "features": 3665,
+      "greenMaskPx": 184565
+    }
+  },
+  "pairwiseConsistent": 268,
+  "multiViewTrackCount": 28,
+  "medianReprojectionPx": 1.4296202571705066,
+  "boundsXYZ": [
+    [
+      241.05150650479436,
+      -1.3838191733556187,
+      610.978580730654
+    ],
+    [
+      307.8647002826927,
+      10.093063464959528,
+      680.7363580138233
+    ]
+  ],
+  "mastOriginXZ": [
+    249.14907316855638,
+    606.0587867376225
+  ],
+  "alongXZ": [
+    0.6404463665117338,
+    0.7680028981858844
+  ],
+  "riverwardXZ": [
+    0.7680028981858844,
+    -0.6404463665117338
+  ]
+}

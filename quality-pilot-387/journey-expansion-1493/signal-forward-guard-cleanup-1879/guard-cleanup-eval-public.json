@@ -1,0 +1,65 @@
+{
+  "limits": "Same source camera and fixed manually preselected boat/rail proxy regions. These include occlusion and may contain some dynamic bodies; do not infer survey accuracy.",
+  "rows": [
+    {
+      "row": 74,
+      "fixedProxyPixels": {
+        "boat": 14582,
+        "rail": 10202,
+        "whole": 495000
+      },
+      "variants": {
+        "baseline": {
+          "boat": 0.2723174690257395,
+          "rail": 0.33775576492114195,
+          "whole": 0.18714107876147093
+        },
+        "candidate": {
+          "boat": 0.20742575455638296,
+          "rail": 0.28220046562701406,
+          "whole": 0.18290935762857333
+        }
+      }
+    },
+    {
+      "row": 76,
+      "fixedProxyPixels": {
+        "boat": 19597,
+        "rail": 10187,
+        "whole": 495000
+      },
+      "variants": {
+        "baseline": {
+          "boat": 0.2686891184158173,
+          "rail": 0.33525363288209825,
+          "whole": 0.17545058691490065
+        },
+        "candidate": {
+          "boat": 0.2089745629333021,
+          "rail": 0.2555952704042253,
+          "whole": 0.16849847494553377
+        }
+      }
+    },
+    {
+      "row": 78,
+      "fixedProxyPixels": {
+        "boat": 22965,
+        "rail": 10426,
+        "whole": 495000
+      },
+      "variants": {
+        "baseline": {
+          "boat": 0.27341623869229814,
+          "rail": 0.4114255587777665,
+          "whole": 0.1742190242292203
+        },
+        "candidate": {
+          "boat": 0.20792806330747696,
+          "rail": 0.2943521036523824,
+          "whole": 0.16714750115534427
+        }
+      }
+    }
+  ]
+}
