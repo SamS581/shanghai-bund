@@ -23,7 +23,7 @@ for o in s.objects:
   if k:faces.append(tuple(base+i for i in tri.vertices));labels.append(k)
 assert faces;tree=BVHTree.FromPolygons(vertices,faces,all_triangles=True);labels=np.array(labels)
 def w(v):return Vector((v[0],-v[2],v[1]))
-span=np.linalg.norm(p[1]-p[0]);step=.20;tt=np.linspace(0,1,int(span/step)+1);off=np.arange(-5,.201,step);xyz=[];kind=[];elev=[];occupied=[]
+span=np.linalg.norm(p[1]-p[0]);step=.20;tt=np.linspace(0,1,int(span/step)+1);off=np.arange(-12,.201,step);xyz=[];kind=[];elev=[];occupied=[]
 for t in tt:
  for d in off:
   a=p[0]*(1-t)+p[1]*t+normal*d;start=w([a[0],-1.5,a[2]]);v=Vector((0,0,-1));loc,no,ix,dist=tree.ray_cast(start,v,9)

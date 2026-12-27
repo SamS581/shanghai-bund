@@ -1,0 +1,17 @@
+{
+  "limits": "Approximate fixed held-out source curb annotations compared to predicted current-grade tapered curb. Taper endpoints inferred, source central line unchanged. Model diagnostic not survey measurement.",
+  "views": [
+    {
+      "reserve": 64,
+      "priorModelMedianPxAt1800": 56.726765845829206,
+      "taperedCurrentGroundCurbMedianPxAt1800": 18.553608864399592,
+      "p90PxAt1800": 21.163208785937
+    },
+    {
+      "reserve": 66,
+      "priorModelMedianPxAt1800": 70.6997530339849,
+      "taperedCurrentGroundCurbMedianPxAt1800": 20.696783633604586,
+      "p90PxAt1800": 27.035685622956677
+    }
+  ]
+}
