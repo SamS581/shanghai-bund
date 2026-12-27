@@ -1,0 +1,151 @@
+{
+  "limits": "Native four-view conservative foliage patch stereo and supported envelope. Green semantic masks approximate; no actual tree trunks, roots, species or individual leaf shape measured. Need terrain/root and existing foliage overlap audit before any modeled tree addition. No scene changes.",
+  "training": [
+    63,
+    64,
+    67,
+    68
+  ],
+  "localReserves": [
+    62,
+    69,
+    70
+  ],
+  "rawCrossCameraPatchCount": 126,
+  "crossReferencePatchCount": 41,
+  "voxelCount": 1242,
+  "voxelSpacingM": 0.55,
+  "boundsXYZ": [
+    [
+      198.55000000000004,
+      1.6500000000000001,
+      558.8
+    ],
+    [
+      210.10000000000028,
+      8.8,
+      578.5999999999983
+    ]
+  ],
+  "components": [
+    {
+      "voxels": 233,
+      "boundsXYZ": [
+        [
+          198.55000000000004,
+          1.6500000000000001,
+          568.6999999999991
+        ],
+        [
+          204.60000000000016,
+          3.8500000000000005,
+          572.5499999999988
+        ]
+      ]
+    },
+    {
+      "voxels": 680,
+      "boundsXYZ": [
+        [
+          198.55000000000004,
+          1.6500000000000001,
+          562.0999999999997
+        ],
+        [
+          205.15000000000018,
+          8.8,
+          569.799999999999
+        ]
+      ]
+    },
+    {
+      "voxels": 135,
+      "boundsXYZ": [
+        [
+          201.3000000000001,
+          4.4,
+          569.799999999999
+        ],
+        [
+          204.05000000000015,
+          7.150000000000001,
+          573.0999999999988
+        ]
+      ]
+    },
+    {
+      "voxels": 140,
+      "boundsXYZ": [
+        [
+          204.05000000000015,
+          3.3000000000000007,
+          574.7499999999986
+        ],
+        [
+          206.8000000000002,
+          6.050000000000001,
+          578.5999999999983
+        ]
+      ]
+    },
+    {
+      "voxels": 54,
+      "boundsXYZ": [
+        [
+          207.90000000000023,
+          3.3000000000000007,
+          558.8
+        ],
+        [
+          210.10000000000028,
+          5.500000000000001,
+          562.0999999999997
+        ]
+      ]
+    }
+  ],
+  "projectionValidation": {
+    "63": {
+      "maskPixels": 94974,
+      "projectedPixels": 26599,
+      "precision": 0.9025903229444716,
+      "recall": 0.25278497272937855
+    },
+    "64": {
+      "maskPixels": 97088,
+      "projectedPixels": 34030,
+      "precision": 0.8609462239200705,
+      "recall": 0.30176746868820037
+    },
+    "67": {
+      "maskPixels": 155581,
+      "projectedPixels": 95676,
+      "precision": 0.7546824700029265,
+      "recall": 0.4640990866493981
+    },
+    "68": {
+      "maskPixels": 139810,
+      "projectedPixels": 93621,
+      "precision": 0.6630990910159046,
+      "recall": 0.444031185179887
+    },
+    "62": {
+      "maskPixels": 80017,
+      "projectedPixels": 18568,
+      "precision": 0.8799009047824213,
+      "recall": 0.2041816114075759
+    },
+    "69": {
+      "maskPixels": 136150,
+      "projectedPixels": 48574,
+      "precision": 0.6732408284267304,
+      "recall": 0.24019096584649283
+    },
+    "70": {
+      "maskPixels": 93047,
+      "projectedPixels": 16664,
+      "precision": 0.6603456553048488,
+      "recall": 0.11826281341687535
+    }
+  }
+}

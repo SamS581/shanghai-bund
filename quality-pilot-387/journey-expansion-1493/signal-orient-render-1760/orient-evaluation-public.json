@@ -1,0 +1,155 @@
+{
+  "limits": "Two actual global whole-photo reserve crops, manually predeclared static Oriental Hotel masks. No holdout fitting. The full walk has no independent aligned reference.",
+  "rows": [
+    {
+      "reserve": "1778329123243485",
+      "regionPolygon": [
+        [
+          600,
+          75
+        ],
+        [
+          600,
+          40
+        ],
+        [
+          626,
+          12
+        ],
+        [
+          645,
+          0
+        ],
+        [
+          800,
+          0
+        ],
+        [
+          822,
+          22
+        ],
+        [
+          823,
+          160
+        ],
+        [
+          780,
+          175
+        ],
+        [
+          725,
+          188
+        ],
+        [
+          704,
+          173
+        ],
+        [
+          658,
+          198
+        ],
+        [
+          602,
+          196
+        ]
+      ],
+      "pixels": 39978,
+      "variants": {
+        "prior selected hotel": {
+          "staticRawMAE": 0.18456373227497347,
+          "staticBroad2pxMAE": 0.1280984405636024,
+          "wholeCropMAE": 0.2131984749455338
+        },
+        "new physical fit": {
+          "staticRawMAE": 0.1671296337168449,
+          "staticBroad2pxMAE": 0.11484509629164436,
+          "wholeCropMAE": 0.2029471100858644
+        },
+        "fixed photo detail": {
+          "staticRawMAE": 0.15644728783837647,
+          "staticBroad2pxMAE": 0.09335635696738893,
+          "wholeCropMAE": 0.198637344611047
+        }
+      }
+    },
+    {
+      "reserve": "4152828981687626",
+      "regionPolygon": [
+        [
+          606,
+          47
+        ],
+        [
+          612,
+          7
+        ],
+        [
+          631,
+          0
+        ],
+        [
+          870,
+          0
+        ],
+        [
+          867,
+          120
+        ],
+        [
+          844,
+          137
+        ],
+        [
+          819,
+          166
+        ],
+        [
+          798,
+          161
+        ],
+        [
+          760,
+          163
+        ],
+        [
+          746,
+          147
+        ],
+        [
+          710,
+          149
+        ],
+        [
+          665,
+          149
+        ],
+        [
+          617,
+          165
+        ],
+        [
+          607,
+          155
+        ]
+      ],
+      "pixels": 40049,
+      "variants": {
+        "prior selected hotel": {
+          "staticRawMAE": 0.18120655138631644,
+          "staticBroad2pxMAE": 0.12906193525130394,
+          "wholeCropMAE": 0.20286468025118545
+        },
+        "new physical fit": {
+          "staticRawMAE": 0.15904285224456252,
+          "staticBroad2pxMAE": 0.11065633272246049,
+          "wholeCropMAE": 0.18685746507753428
+        },
+        "fixed photo detail": {
+          "staticRawMAE": 0.14704203037553507,
+          "staticBroad2pxMAE": 0.09192961210134967,
+          "wholeCropMAE": 0.18203983083429448
+        }
+      }
+    }
+  ]
+}
