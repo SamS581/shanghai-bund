@@ -1,0 +1,19 @@
+{
+  "limits": "Actual raw matched camera. Source-green color mask is approximate (not semantic segmentation); fixed source-only polygon avoids most upper sky and walk. One local reserve, prior global use unknown. No photorealism claim.",
+  "sourceGreenCoverageFraction": 0.5066219706545035,
+  "sourceMaskPixels": 18438,
+  "metrics": {
+    "prior": {
+      "fixedRegionRGBMAE": 0.20517495342369513,
+      "sourceGreenSubsetMAE": 0.1970095859148519,
+      "sourceGreenMaskIoU": 0.4024802705749718,
+      "greenCoverageFraction": 0.31373303291751387
+    },
+    "candidate": {
+      "fixedRegionRGBMAE": 0.19185910483700358,
+      "sourceGreenSubsetMAE": 0.18126893379472772,
+      "sourceGreenMaskIoU": 0.49063919786934046,
+      "greenCoverageFraction": 0.5391273286805517
+    }
+  }
+}

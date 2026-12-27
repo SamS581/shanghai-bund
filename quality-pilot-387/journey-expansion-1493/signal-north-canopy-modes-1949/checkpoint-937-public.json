@@ -1,0 +1,11 @@
+{
+  "checkpoint": 937,
+  "selection": "six inferred mature trees shared across day dusk night; upper navigation geometry unchanged",
+  "limits": "Training-only coarse foliage hull, individual trees inferred, one local reserve comparison, not lifelike. Actual raw preview renders; nighttime noise is visible. Private photo-derived builds and proof excluded from this repository.",
+  "validation": "12 instances with identical matrix and geometry hashes across all three modes, same root positions, actual walking-height views. Source-only fixed-region RGB error 6.49% lower; green IoU 0.4025 to 0.4906.",
+  "packedSHA256": {
+    "day": "ac32006a4bf0bbcb2be93108e54be483697ecd116e6ff68fe8efb1f8e641dfca",
+    "dusk": "46c9a440562f2a34a6dd59b9e1e986b7e1fd48ca52511e9747d52e04fb348d81",
+    "night": "8fdb7e381a5494eb867356ac276dc17f35183ab232ef2b58343b9ccf70d5c334"
+  }
+}
