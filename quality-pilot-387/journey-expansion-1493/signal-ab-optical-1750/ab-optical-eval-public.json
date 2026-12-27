@@ -1,0 +1,51 @@
+{
+  "limits": "Paired identical walking cameras. Fixed rectangle includes visitors and stone, not a registered photograph. Relative display luma, not absolute photometry.",
+  "rows": [
+    {
+      "view": "nearA",
+      "variants": {
+        "prior": {
+          "encodedMeanLuma": 0.11555669644335512,
+          "linearizedP10P50P90": [
+            0.0014957202695319613,
+            0.008156929058392446,
+            0.046580140796122604
+          ],
+          "overexposedFraction": 0.0
+        },
+        "optical": {
+          "encodedMeanLuma": 0.24534205886165578,
+          "linearizedP10P50P90": [
+            0.0016259940508711224,
+            0.02665000082628388,
+            0.28884816307578476
+          ],
+          "overexposedFraction": 0.0010069444444444444
+        }
+      }
+    },
+    {
+      "view": "nearB",
+      "variants": {
+        "prior": {
+          "encodedMeanLuma": 0.11774401316993463,
+          "linearizedP10P50P90": [
+            0.0015821647544466703,
+            0.007149820610045166,
+            0.05079364766714349
+          ],
+          "overexposedFraction": 0.0
+        },
+        "optical": {
+          "encodedMeanLuma": 0.29759321682461876,
+          "linearizedP10P50P90": [
+            0.0024282158683907,
+            0.054761333456022514,
+            0.39452292358743063
+          ],
+          "overexposedFraction": 0.005944444444444444
+        }
+      }
+    }
+  ]
+}

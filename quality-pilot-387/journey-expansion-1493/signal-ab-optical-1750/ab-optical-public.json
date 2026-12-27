@@ -1,0 +1,51 @@
+{
+  "limits": "Paired same camera A/B optical correction, estimated visual light output based on local photographic shadow/lit contrast. No fixture power claims. All geometry unchanged.",
+  "lights": [
+    {
+      "name": "1712 inferred A local luminaire",
+      "old": [
+        189.73330688476562,
+        -487.37762451171875,
+        1.3107142448425293
+      ],
+      "new": [
+        189.59889221191406,
+        -487.4643859863281,
+        0.897144079208374
+      ],
+      "visualEnergy": 180.0
+    },
+    {
+      "name": "1712 inferred B local luminaire",
+      "old": [
+        197.31117248535156,
+        -499.11712646484375,
+        1.197098731994629
+      ],
+      "new": [
+        197.17674255371094,
+        -499.2038879394531,
+        0.7724244594573975
+      ],
+      "visualEnergy": 180.0
+    }
+  ],
+  "actualViews": [
+    {
+      "label": "nearA-prior",
+      "seconds": 55.27951121330261
+    },
+    {
+      "label": "nearB-prior",
+      "seconds": 28.7042977809906
+    },
+    {
+      "label": "nearA-optical",
+      "seconds": 58.990296840667725
+    },
+    {
+      "label": "nearB-optical",
+      "seconds": 47.365938901901245
+    }
+  ]
+}

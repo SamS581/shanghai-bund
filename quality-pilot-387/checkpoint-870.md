@@ -1,0 +1,3 @@
+# Checkpoint 870 — Four local lantern optical models
+
+Same bounded area-emission correction is applied to earlier A/B measured fixtures, leaving all geometry and selected C/D unchanged. Two actual before/after walk-height pairs show local light pools and shadows. Fixed foreground mean encoded luma 0.116 to 0.245 and 0.118 to 0.298, while high-luma fraction remains 0.10% and 0.59%. This is a relative render comparison rather than photo registration or actual wattage. Caps and metal are still imperfect, generic skyline and people visibly synthetic. The night scene is provisionally selected; exact owner-private scene delta verified bit-for-bit. C/D day-dusk geometry synchronization script staged, and local terminal material/geometry trial remains separate.
