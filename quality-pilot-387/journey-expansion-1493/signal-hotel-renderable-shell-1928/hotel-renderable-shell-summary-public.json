@@ -1,0 +1,101 @@
+{
+  "limits": "Render-hidden proxy surfaces excluded; local mesh ray casts from physical source-plane normal, not heldout appearance. A panel must connect to the actual render-visible structure, not overlap old hidden panels.",
+  "objects": [
+    {
+      "name": "1759 Oriental Hotel native geometry constrained exterior",
+      "renderVisible": true,
+      "vertices": 84792,
+      "faces": 42376,
+      "localUVDepthBounds": [
+        [
+          -23.6696340912175,
+          -3.4866676330566406,
+          -45.57193191281503
+        ],
+        [
+          14.705230568425982,
+          73.44161224365234,
+          3.915522766549203
+        ]
+      ],
+      "materials": [
+        "1759 Oriental Hotel pale stone",
+        "1759 Oriental Hotel carved stone trim",
+        "1759 Oriental Hotel fine dark joint",
+        "1759 Oriental Hotel warm gray glass",
+        "1759 Oriental Hotel roof slab",
+        "1759 Oriental Hotel stone recess",
+        "1759 Oriental Hotel muted room lamps"
+      ]
+    },
+    {
+      "name": "1760 fixed supported hotel wall [9, 10]",
+      "renderVisible": true,
+      "vertices": 4,
+      "faces": 1,
+      "localUVDepthBounds": [
+        [
+          -0.38683130028912327,
+          35.0,
+          -2.6280977944374864
+        ],
+        [
+          14.057826611075514,
+          64.26306915283203,
+          0.02124403593378421
+        ]
+      ],
+      "materials": [
+        "1760 fixed supported hotel wall [9, 10]"
+      ]
+    },
+    {
+      "name": "1760 fixed supported hotel wall [10, 11]",
+      "renderVisible": true,
+      "vertices": 4,
+      "faces": 1,
+      "localUVDepthBounds": [
+        [
+          -5.272160550826846,
+          35.0,
+          -9.745302957330509
+        ],
+        [
+          -0.5425349386384715,
+          64.26306915283203,
+          -2.7300085234290776
+        ]
+      ],
+      "materials": [
+        "1760 fixed supported hotel wall [10, 11]"
+      ]
+    },
+    {
+      "name": "1760 fixed supported hotel wall [11, 0]",
+      "renderVisible": true,
+      "vertices": 4,
+      "faces": 1,
+      "localUVDepthBounds": [
+        [
+          -20.43010944461515,
+          35.0,
+          -40.189266986947736
+        ],
+        [
+          -5.288022162180717,
+          64.26306915283203,
+          -9.772502741207756
+        ]
+      ],
+      "materials": [
+        "1760 fixed supported hotel wall [11, 0]"
+      ]
+    }
+  ],
+  "visibleHits": 306,
+  "visibleHitObjects": {
+    "1760 fixed supported hotel wall [11, 0]": 54,
+    "1760 fixed supported hotel wall [10, 11]": 90,
+    "1760 fixed supported hotel wall [9, 10]": 162
+  }
+}

@@ -1,0 +1,950 @@
+{
+  "limits": "Actual render-visible scene ray audit from the already rendered northern walking-height camera. Source nearby north photos contain amber masonry; this only locates actual existing shaders, no absolute night photometry.",
+  "hits": 459,
+  "grouped": [
+    {
+      "object": "1651 Asia and Club licensed reference geometry",
+      "material": "1651 178410323 wall1 observed dusk atlas",
+      "count": 120,
+      "medianXYZ": [
+        67.32856750488281,
+        12.916509628295898,
+        485.2770690917969
+      ],
+      "minXYZ": [
+        47.874114990234375,
+        -3.0405678749084473,
+        480.55242919921875
+      ],
+      "maxXYZ": [
+        83.004150390625,
+        24.1936092376709,
+        491.14068603515625
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        },
+        {
+          "name": "Emission",
+          "type": "EMISSION",
+          "strength": 0.8799999952316284,
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "colorLinked": true
+        }
+      ]
+    },
+    {
+      "object": "1651 Asia and Club licensed reference geometry",
+      "material": "1651 178410323 wall2 observed dusk atlas",
+      "count": 101,
+      "medianXYZ": [
+        79.60491943359375,
+        11.63884162902832,
+        464.9787902832031
+      ],
+      "minXYZ": [
+        73.54806518554688,
+        -3.390434980392456,
+        444.8785400390625
+      ],
+      "maxXYZ": [
+        83.68928527832031,
+        24.111722946166992,
+        478.5330810546875
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        },
+        {
+          "name": "Emission",
+          "type": "EMISSION",
+          "strength": 0.8799999952316284,
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "colorLinked": true
+        }
+      ]
+    },
+    {
+      "object": "1792 continuous stone parapet and solid retaining wall",
+      "material": "1792 physical weathered granite wall",
+      "count": 45,
+      "medianXYZ": [
+        224.36251831054688,
+        -0.9452189207077026,
+        576.302490234375
+      ],
+      "minXYZ": [
+        222.75392150878906,
+        -1.350155234336853,
+        573.3703002929688
+      ],
+      "maxXYZ": [
+        226.3775634765625,
+        -0.6241716146469116,
+        578.8742065429688
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 Asia and Club licensed reference geometry",
+      "material": "1651 lighter pale carved limestone",
+      "count": 23,
+      "medianXYZ": [
+        73.07173156738281,
+        23.556640625,
+        477.36639404296875
+      ],
+      "minXYZ": [
+        59.536102294921875,
+        1.9675928354263306,
+        419.44189453125
+      ],
+      "maxXYZ": [
+        83.82069396972656,
+        28.422258377075195,
+        487.94952392578125
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 Asia and Club licensed reference geometry",
+      "material": "1651 178410325 wall4 observed dusk atlas",
+      "count": 23,
+      "medianXYZ": [
+        68.0413818359375,
+        10.481040000915527,
+        429.5786437988281
+      ],
+      "minXYZ": [
+        63.232757568359375,
+        -0.7915979623794556,
+        413.36529541015625
+      ],
+      "maxXYZ": [
+        70.91102600097656,
+        16.123838424682617,
+        439.25421142578125
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        },
+        {
+          "name": "Emission",
+          "type": "EMISSION",
+          "strength": 0.8799999952316284,
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "colorLinked": true
+        }
+      ]
+    },
+    {
+      "object": "1792 connected graded photographic-pattern stone deck",
+      "material": "1811 native granite slab material",
+      "count": 15,
+      "medianXYZ": [
+        218.85302734375,
+        -1.7190377712249756,
+        567.4493408203125
+      ],
+      "minXYZ": [
+        215.18182373046875,
+        -1.8142445087432861,
+        566.5820922851562
+      ],
+      "maxXYZ": [
+        221.5167694091797,
+        -1.6769721508026123,
+        567.7732543945312
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 Asia and Club licensed reference geometry",
+      "material": "1651 shadowed carved stone trim",
+      "count": 11,
+      "medianXYZ": [
+        64.68299865722656,
+        -0.6821688413619995,
+        486.1214294433594
+      ],
+      "minXYZ": [
+        50.79316711425781,
+        -3.0121099948883057,
+        482.9132385253906
+      ],
+      "maxXYZ": [
+        75.32723999023438,
+        3.8184170722961426,
+        490.3078918457031
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1792 photographed plinth lamp visual approximation",
+      "material": "1792 rectangular matte lamp mast",
+      "count": 9,
+      "medianXYZ": [
+        222.6851806640625,
+        0.8136507272720337,
+        573.9288940429688
+      ],
+      "minXYZ": [
+        222.6851806640625,
+        -0.2573375701904297,
+        573.9288940429688
+      ],
+      "maxXYZ": [
+        222.6851806640625,
+        1.8846391439437866,
+        573.9288940429688
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1664 dense additional leaves within observed crowns",
+      "material": "1622 gold-olive autumn broadleaf 3",
+      "count": 8,
+      "medianXYZ": [
+        184.20834350585938,
+        -0.3929171860218048,
+        538.199951171875
+      ],
+      "minXYZ": [
+        176.10934448242188,
+        -3.1003012657165527,
+        524.1317749023438
+      ],
+      "maxXYZ": [
+        185.22926330566406,
+        0.5095697641372681,
+        538.8914794921875
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 Asia and Club licensed reference geometry",
+      "material": "1651 unobserved dark window fallback",
+      "count": 7,
+      "medianXYZ": [
+        70.064697265625,
+        -2.932313919067383,
+        484.50775146484375
+      ],
+      "minXYZ": [
+        50.80352783203125,
+        -3.0256857872009277,
+        437.9976501464844
+      ],
+      "maxXYZ": [
+        75.3363037109375,
+        20.804882049560547,
+        490.3131103515625
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1656 continuous graded mapped terrain",
+      "material": "1651 mapped carriageway micro-asphalt",
+      "count": 7,
+      "medianXYZ": [
+        112.57565307617188,
+        -4.850736618041992,
+        483.94085693359375
+      ],
+      "minXYZ": [
+        98.43672180175781,
+        -5.582000732421875,
+        469.73321533203125
+      ],
+      "maxXYZ": [
+        136.1331787109375,
+        -4.752410411834717,
+        502.081787109375
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 Asia and Club licensed reference geometry",
+      "material": "1651 archival front roof-pediment",
+      "count": 5,
+      "medianXYZ": [
+        81.88067626953125,
+        26.819324493408203,
+        472.1151428222656
+      ],
+      "minXYZ": [
+        80.84315490722656,
+        24.98219871520996,
+        468.6720886230469
+      ],
+      "maxXYZ": [
+        82.88131713867188,
+        28.5911865234375,
+        475.43585205078125
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        },
+        {
+          "name": "Emission",
+          "type": "EMISSION",
+          "strength": 0.8799999952316284,
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "colorLinked": true
+        }
+      ]
+    },
+    {
+      "object": "1650 five tree groups",
+      "material": "1622 gold-olive autumn broadleaf 2",
+      "count": 5,
+      "medianXYZ": [
+        184.45050048828125,
+        -1.3707743883132935,
+        536.93212890625
+      ],
+      "minXYZ": [
+        181.95632934570312,
+        -3.286754846572876,
+        533.2197265625
+      ],
+      "maxXYZ": [
+        189.28762817382812,
+        0.5169022083282471,
+        543.6448974609375
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 Asia and Club licensed reference geometry",
+      "material": "1651 inferred Asia roof warm gray",
+      "count": 4,
+      "medianXYZ": [
+        75.15557098388672,
+        26.126919746398926,
+        479.51499938964844
+      ],
+      "minXYZ": [
+        55.1370849609375,
+        24.830631256103516,
+        453.17291259765625
+      ],
+      "maxXYZ": [
+        80.74856567382812,
+        27.355697631835938,
+        487.9268798828125
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 Asia and Club licensed reference geometry",
+      "material": "1651 archival front roof-pediment.001",
+      "count": 4,
+      "medianXYZ": [
+        74.3701171875,
+        26.511178016662598,
+        447.1905517578125
+      ],
+      "minXYZ": [
+        73.71591186523438,
+        24.9648494720459,
+        445.01959228515625
+      ],
+      "maxXYZ": [
+        75.0242919921875,
+        28.110748291015625,
+        449.3615417480469
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        },
+        {
+          "name": "Emission",
+          "type": "EMISSION",
+          "strength": 0.8799999952316284,
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "colorLinked": true
+        }
+      ]
+    },
+    {
+      "object": "1676 inferred bounded lower mature canopy",
+      "material": "1676 measured-color mature foliage 16",
+      "count": 4,
+      "medianXYZ": [
+        98.18939208984375,
+        2.9628134965896606,
+        513.306884765625
+      ],
+      "minXYZ": [
+        95.64012145996094,
+        2.9110052585601807,
+        511.53790283203125
+      ],
+      "maxXYZ": [
+        103.19264221191406,
+        4.654413223266602,
+        514.617431640625
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.17000000178813934,
+          "emission": [
+            0.034567445516586304,
+            0.03419504314661026,
+            0.005399999674409628,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1676 inferred bounded lower mature canopy",
+      "material": "1676 measured-color mature foliage 15",
+      "count": 4,
+      "medianXYZ": [
+        106.15998840332031,
+        2.001086711883545,
+        514.0041809082031
+      ],
+      "minXYZ": [
+        96.25370788574219,
+        1.120926856994629,
+        513.2294311523438
+      ],
+      "maxXYZ": [
+        109.47952270507812,
+        2.838162422180176,
+        514.9190063476562
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.17000000178813934,
+          "emission": [
+            0.028469981625676155,
+            0.029226338490843773,
+            0.005399999674409628,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1650 five tree groups",
+      "material": "1622 young-tree weathered warm-gray bark, physical estimate",
+      "count": 4,
+      "medianXYZ": [
+        181.64517974853516,
+        -1.8500127792358398,
+        533.0303344726562
+      ],
+      "minXYZ": [
+        176.1968994140625,
+        -3.7340731620788574,
+        524.2145385742188
+      ],
+      "maxXYZ": [
+        187.7559814453125,
+        1.4199588298797607,
+        542.9486083984375
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 Signal Tower source-constrained",
+      "material": "1651 Signal Tower cream painted concrete and pale broad brick j",
+      "count": 4,
+      "medianXYZ": [
+        161.8411102294922,
+        0.1993129849433899,
+        509.21815490722656
+      ],
+      "minXYZ": [
+        160.27157592773438,
+        -3.1866414546966553,
+        508.35821533203125
+      ],
+      "maxXYZ": [
+        162.31495666503906,
+        2.2371857166290283,
+        509.2755432128906
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1664 dense additional leaves within observed crowns",
+      "material": "1622 gold-olive autumn broadleaf 2",
+      "count": 4,
+      "medianXYZ": [
+        182.61759185791016,
+        -1.4738472700119019,
+        535.2319030761719
+      ],
+      "minXYZ": [
+        174.75831604003906,
+        -2.0445520877838135,
+        522.8546752929688
+      ],
+      "maxXYZ": [
+        186.06063842773438,
+        0.5152984857559204,
+        543.636962890625
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 distinct previously located tree A",
+      "material": "1622 young autumn leaf olive palette 2",
+      "count": 4,
+      "medianXYZ": [
+        190.71270751953125,
+        -0.360759973526001,
+        548.7437744140625
+      ],
+      "minXYZ": [
+        189.25375366210938,
+        -2.6366541385650635,
+        548.2948608398438
+      ],
+      "maxXYZ": [
+        192.6435546875,
+        -0.35757699608802795,
+        548.8148193359375
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1792 continuous stone parapet and solid retaining wall",
+      "material": "1792 pale stone coping",
+      "count": 4,
+      "medianXYZ": [
+        222.95779418945312,
+        -0.5198805332183838,
+        574.0580749511719
+      ],
+      "minXYZ": [
+        222.8126678466797,
+        -0.5287860035896301,
+        573.474365234375
+      ],
+      "maxXYZ": [
+        223.2057342529297,
+        -0.5193912982940674,
+        574.3026733398438
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1651 distinct previously located tree A",
+      "material": "1622 inferred young-tree rough gray brown bark",
+      "count": 4,
+      "medianXYZ": [
+        189.95803833007812,
+        -1.8884211778640747,
+        547.48974609375
+      ],
+      "minXYZ": [
+        189.72369384765625,
+        -2.6731088161468506,
+        546.951416015625
+      ],
+      "maxXYZ": [
+        191.5806121826172,
+        -1.12080717086792,
+        548.3640747070312
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1664 dense additional leaves within observed crowns",
+      "material": "1622 green-olive autumn broadleaf 2",
+      "count": 3,
+      "medianXYZ": [
+        177.72312927246094,
+        0.6141376495361328,
+        528.4039916992188
+      ],
+      "minXYZ": [
+        177.64566040039062,
+        -0.4242795407772064,
+        527.8160400390625
+      ],
+      "maxXYZ": [
+        180.0069122314453,
+        1.6670995950698853,
+        528.473876953125
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1664 dense additional leaves within observed crowns",
+      "material": "1622 gold-olive autumn broadleaf 4",
+      "count": 3,
+      "medianXYZ": [
+        175.29751586914062,
+        -2.22322416305542,
+        524.8452758789062
+      ],
+      "minXYZ": [
+        175.29147338867188,
+        -3.7338922023773193,
+        524.8397216796875
+      ],
+      "maxXYZ": [
+        183.61422729492188,
+        -0.43557971715927124,
+        537.379638671875
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    },
+    {
+      "object": "1664 dense additional leaves within observed crowns",
+      "material": "1622 gold-olive autumn broadleaf 1",
+      "count": 3,
+      "medianXYZ": [
+        181.28399658203125,
+        -2.8332366943359375,
+        533.947265625
+      ],
+      "minXYZ": [
+        180.98098754882812,
+        -3.333700656890869,
+        532.9628295898438
+      ],
+      "maxXYZ": [
+        186.99224853515625,
+        -2.3413851261138916,
+        544.350341796875
+      ],
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "emissionStrength": 0.0,
+          "emission": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "emissionColorLinked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "limits": "Approximate appearance statistics in display sRGB weighted luma, not calibrated light measurement. Nearby source region band includes some visitors and objects; different viewpoints and source exposures. Independent same-camera photo comparison unavailable for this night trial. Raw before/after images identical camera and sampling settings.",
+  "sourceCount": 6,
+  "sourceLowerBandMedianRange": [
+    37.629799999999996,
+    61.188599999999994
+  ],
+  "sourceUpperBandMedianRange": [
+    8.6458,
+    11.6418
+  ],
+  "sourceBands": [
+    {
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "upperCentralBandDisplayLuma10_50_90": [
+        2.5736,
+        8.6458,
+        15.5736
+      ],
+      "lowerCentralBandDisplayLuma10_50_90": [
+        22.8464,
+        37.629799999999996,
+        54.0562
+      ],
+      "wholeHighlightFractionAbove235": 0.002980865378558831
+    },
+    {
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "upperCentralBandDisplayLuma10_50_90": [
+        4.1444,
+        10.573599999999999,
+        17.144399999999997
+      ],
+      "lowerCentralBandDisplayLuma10_50_90": [
+        28.068199999999997,
+        37.9238,
+        55.132400000000004
+      ],
+      "wholeHighlightFractionAbove235": 0.005653843327454439
+    },
+    {
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "upperCentralBandDisplayLuma10_50_90": [
+        4.1444,
+        10.1444,
+        17.0762
+      ],
+      "lowerCentralBandDisplayLuma10_50_90": [
+        6.999999999999999,
+        42.984,
+        66.26599999999999
+      ],
+      "wholeHighlightFractionAbove235": 0.00588332362265894
+    },
+    {
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "upperCentralBandDisplayLuma10_50_90": [
+        4.5736,
+        10.931799999999999,
+        17.144399999999997
+      ],
+      "lowerCentralBandDisplayLuma10_50_90": [
+        17.068199999999997,
+        49.276799999999994,
+        73.11639999999998
+      ],
+      "wholeHighlightFractionAbove235": 0.0034668091773746535
+    },
+    {
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "upperCentralBandDisplayLuma10_50_90": [
+        4.0762,
+        10.076199999999998,
+        16.1484
+      ],
+      "lowerCentralBandDisplayLuma10_50_90": [
+        24.6338,
+        61.188599999999994,
+        90.5428
+      ],
+      "wholeHighlightFractionAbove235": 0.006805181563366087
+    },
+    {
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "upperCentralBandDisplayLuma10_50_90": [
+        5.144399999999999,
+        11.6418,
+        18.5736
+      ],
+      "lowerCentralBandDisplayLuma10_50_90": [
+        28.5524,
+        45.5548,
+        60.55479999999999
+      ],
+      "wholeHighlightFractionAbove235": 0.003355185631351306
+    }
+  ],
+  "paired": {
+    "south": {
+      "baseline": {
+        "dimensions": [
+          960,
+          600
+        ],
+        "upperCentralBandDisplayLuma10_50_90": [
+          12.4292,
+          16.2888,
+          24.009139999999917
+        ],
+        "lowerCentralBandDisplayLuma10_50_90": [
+          44.4934,
+          53.8504,
+          65.349
+        ],
+        "wholeHighlightFractionAbove235": 0.0024930555555555556
+      },
+      "candidate": {
+        "dimensions": [
+          960,
+          600
+        ],
+        "upperCentralBandDisplayLuma10_50_90": [
+          13.2166,
+          16.5014,
+          40.7906
+        ],
+        "lowerCentralBandDisplayLuma10_50_90": [
+          58.4974,
+          79.9868,
+          104.2768
+        ],
+        "wholeHighlightFractionAbove235": 0.005430555555555556
+      },
+      "rawMeanAbsoluteDisplayChange": 0.06921953068264343
+    },
+    "north": {
+      "baseline": {
+        "dimensions": [
+          960,
+          600
+        ],
+        "upperCentralBandDisplayLuma10_50_90": [
+          13.501399999999999,
+          16.5014,
+          19.2888
+        ],
+        "lowerCentralBandDisplayLuma10_50_90": [
+          35.99988,
+          44.5616,
+          53.349
+        ],
+        "wholeHighlightFractionAbove235": 0.00042708333333333335
+      },
+      "candidate": {
+        "dimensions": [
+          960,
+          600
+        ],
+        "upperCentralBandDisplayLuma10_50_90": [
+          13.501399999999999,
+          16.5014,
+          19.2888
+        ],
+        "lowerCentralBandDisplayLuma10_50_90": [
+          48.709999999999994,
+          64.2808,
+          84.706
+        ],
+        "wholeHighlightFractionAbove235": 0.0005972222222222222
+      },
+      "rawMeanAbsoluteDisplayChange": 0.036868550290486565
+    },
+    "west": {
+      "baseline": {
+        "dimensions": [
+          960,
+          600
+        ],
+        "upperCentralBandDisplayLuma10_50_90": [
+          2.6430000000000002,
+          11.4292,
+          18.2162
+        ],
+        "lowerCentralBandDisplayLuma10_50_90": [
+          39.208600000000004,
+          57.6338,
+          80.702
+        ],
+        "wholeHighlightFractionAbove235": 0.001828125
+      },
+      "candidate": {
+        "dimensions": [
+          960,
+          600
+        ],
+        "upperCentralBandDisplayLuma10_50_90": [
+          1.7151999999999998,
+          11.5014,
+          28.7882
+        ],
+        "lowerCentralBandDisplayLuma10_50_90": [
+          53.363279999999996,
+          87.56559999999999,
+          128.1312
+        ],
+        "wholeHighlightFractionAbove235": 0.004397569444444444
+      },
+      "rawMeanAbsoluteDisplayChange": 0.060703136347131446
+    }
+  }
+}

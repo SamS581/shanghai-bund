@@ -1,0 +1,174 @@
+{
+  "limits": "Rigid candidate fitted only to source training point tracks. Main plane association and original geometry are hypotheses; independent actual camera renders required before selection. Holds whole connected shell together; no free facade sheet. Rot/trans applies to all visible hotel objects; heights unchanged.",
+  "centreXZ": [
+    231.91564195382722,
+    662.6264753847373
+  ],
+  "alongXZ": [
+    0.5755971043496627,
+    0.8177334366798777
+  ],
+  "facingXZ": [
+    0.8177334366798777,
+    -0.5755971043496627
+  ],
+  "localPivotUD": [
+    6.835497655393196,
+    -1.303426879251851
+  ],
+  "rotationDeg": -6.451300875328035,
+  "translationUD": [
+    -4.762497296131331,
+    1.0695350606476695
+  ],
+  "originalFacetEndpointsUD": [
+    [
+      [
+        14.057826611075514,
+        0.02124403593378421
+      ],
+      [
+        -0.38683130028912327,
+        -2.6280977944374864
+      ]
+    ],
+    [
+      [
+        -0.5425349386384715,
+        -2.7300085234290776
+      ],
+      [
+        -5.272160550826846,
+        -9.745302957330509
+      ]
+    ],
+    [
+      [
+        -5.288022162180717,
+        -9.772502741207756
+      ],
+      [
+        -20.43010944461515,
+        -40.189266986947736
+      ]
+    ]
+  ],
+  "transformedFacetEndpointsUD": [
+    [
+      [
+        9.398433740434191,
+        0.2708995795318955
+      ],
+      [
+        -5.252433021910463,
+        -0.7386832167402588
+      ]
+    ],
+    [
+      [
+        -5.418601255081908,
+        -0.8224539632064436
+      ],
+      [
+        -10.90650672825347,
+        -7.261911078781504
+      ]
+    ],
+    [
+      [
+        -10.925324031083019,
+        -7.287156436214729
+      ],
+      [
+        -29.38911467746867,
+        -35.809968173773676
+      ]
+    ]
+  ],
+  "previous": {
+    "n": 64,
+    "mainN": 27,
+    "mainMedianM": 2.5480713663071026,
+    "main90M": 6.487361354333113,
+    "allMedianM": 2.5545501311988783,
+    "all90M": 7.229857178220469
+  },
+  "directPlaneAlignment": {
+    "n": 64,
+    "mainN": 27,
+    "mainMedianM": 0.4183328166227928,
+    "main90M": 0.695853021103126,
+    "allMedianM": 0.8817808389471731,
+    "all90M": 6.6462714415442825
+  },
+  "robustFit": {
+    "n": 64,
+    "mainN": 27,
+    "mainMedianM": 0.3395044630316951,
+    "main90M": 1.53665472536973,
+    "allMedianM": 1.1624515267868556,
+    "all90M": 4.352497928608421
+  },
+  "sourceTrackCrosschecks": [
+    {
+      "testTrackCount": 16,
+      "oldMedianM": 2.1048849177636413,
+      "newMedianM": 1.5611364790653002,
+      "rotationDeg": -7.952840062260377,
+      "deltaUD": [
+        -5.16790656776137,
+        1.0385706054061485
+      ]
+    },
+    {
+      "testTrackCount": 16,
+      "oldMedianM": 2.4392754374946257,
+      "newMedianM": 1.1213952670308736,
+      "rotationDeg": -3.1086285670464107,
+      "deltaUD": [
+        -3.845301260979694,
+        1.2719962174511996
+      ]
+    },
+    {
+      "testTrackCount": 16,
+      "oldMedianM": 2.6286617093657414,
+      "newMedianM": 2.7881945183839623,
+      "rotationDeg": -3.9452595306453566,
+      "deltaUD": [
+        -4.388922573950082,
+        1.24151693319746
+      ]
+    },
+    {
+      "testTrackCount": 16,
+      "oldMedianM": 2.2959498360464865,
+      "newMedianM": 1.1389451113882711,
+      "rotationDeg": -5.555337743466709,
+      "deltaUD": [
+        -4.225255039761708,
+        1.0386702202408644
+      ]
+    },
+    {
+      "testTrackCount": 16,
+      "oldMedianM": 2.2172264984125496,
+      "newMedianM": 0.798990886239014,
+      "rotationDeg": -8.941706110496577,
+      "deltaUD": [
+        -5.177722274505469,
+        1.0337856810584027
+      ]
+    },
+    {
+      "testTrackCount": 16,
+      "oldMedianM": 2.5056876252665474,
+      "newMedianM": 1.2237283809373096,
+      "rotationDeg": -6.338806022591091,
+      "deltaUD": [
+        -4.960684286273546,
+        1.0927793771819552
+      ]
+    }
+  ]
+}

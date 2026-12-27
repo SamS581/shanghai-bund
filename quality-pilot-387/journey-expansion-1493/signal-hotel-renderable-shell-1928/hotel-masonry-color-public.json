@@ -1,0 +1,145 @@
+{
+  "limits": "Rectified local primary training photograph, alpha gated by multiview agreement. Measured dusk sRGB, not intrinsic PBR diffuse reflectance; window coverage incomplete. Physical depth and glass/stone details require actual rendered validation.",
+  "masonry": {
+    "eligibleTexels": 8783,
+    "sRGB10_50_90": [
+      [
+        0.615686274509804,
+        0.5686274509803921,
+        0.5254901960784314
+      ],
+      [
+        0.6980392156862745,
+        0.6431372549019608,
+        0.6078431372549019
+      ],
+      [
+        0.7372549019607844,
+        0.6901960784313725,
+        0.6509803921568628
+      ]
+    ]
+  },
+  "windowImage": {
+    "eligibleTexels": 5526,
+    "sRGB10_50_90": [
+      [
+        0.6588235294117647,
+        0.6274509803921569,
+        0.6
+      ],
+      [
+        0.7019607843137254,
+        0.6784313725490196,
+        0.6588235294117647
+      ],
+      [
+        0.7725490196078432,
+        0.7529411764705882,
+        0.7490196078431373
+      ]
+    ]
+  },
+  "bays": [
+    {
+      "u": -5.530357142857143,
+      "y": 52.7,
+      "nativeEligibleFraction": 0.0
+    },
+    {
+      "u": -5.530357142857143,
+      "y": 49.325,
+      "nativeEligibleFraction": 0.3735632183908046
+    },
+    {
+      "u": -5.530357142857143,
+      "y": 45.95,
+      "nativeEligibleFraction": 0.5
+    },
+    {
+      "u": -5.530357142857143,
+      "y": 42.725,
+      "nativeEligibleFraction": 0.38482758620689655
+    },
+    {
+      "u": -5.530357142857143,
+      "y": 39.275,
+      "nativeEligibleFraction": 0.16954022988505746
+    },
+    {
+      "u": -1.7696428571428573,
+      "y": 52.7,
+      "nativeEligibleFraction": 0.13095238095238096
+    },
+    {
+      "u": -1.7696428571428573,
+      "y": 49.325,
+      "nativeEligibleFraction": 0.6041666666666666
+    },
+    {
+      "u": -1.7696428571428573,
+      "y": 45.95,
+      "nativeEligibleFraction": 0.5327380952380952
+    },
+    {
+      "u": -1.7696428571428573,
+      "y": 42.725,
+      "nativeEligibleFraction": 0.4942857142857143
+    },
+    {
+      "u": -1.7696428571428573,
+      "y": 39.275,
+      "nativeEligibleFraction": 0.5119047619047619
+    },
+    {
+      "u": 2.060714285714285,
+      "y": 52.7,
+      "nativeEligibleFraction": 0.6580459770114943
+    },
+    {
+      "u": 2.060714285714285,
+      "y": 49.325,
+      "nativeEligibleFraction": 0.5632183908045977
+    },
+    {
+      "u": 2.060714285714285,
+      "y": 45.95,
+      "nativeEligibleFraction": 0.6609195402298851
+    },
+    {
+      "u": 2.060714285714285,
+      "y": 42.725,
+      "nativeEligibleFraction": 0.5489655172413793
+    },
+    {
+      "u": 2.060714285714285,
+      "y": 39.275,
+      "nativeEligibleFraction": 0.5689655172413793
+    },
+    {
+      "u": 5.960714285714285,
+      "y": 52.7,
+      "nativeEligibleFraction": 0.8388888888888889
+    },
+    {
+      "u": 5.960714285714285,
+      "y": 49.325,
+      "nativeEligibleFraction": 0.7041666666666667
+    },
+    {
+      "u": 5.960714285714285,
+      "y": 45.95,
+      "nativeEligibleFraction": 0.7597222222222222
+    },
+    {
+      "u": 5.960714285714285,
+      "y": 42.725,
+      "nativeEligibleFraction": 0.6013333333333334
+    },
+    {
+      "u": 5.960714285714285,
+      "y": 39.275,
+      "nativeEligibleFraction": 0.5333333333333333
+    }
+  ]
+}

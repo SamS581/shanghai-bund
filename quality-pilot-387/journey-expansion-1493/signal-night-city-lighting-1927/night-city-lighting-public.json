@@ -1,0 +1,325 @@
+{
+  "limits": "Nearby night images indicate warmly floodlit masonry, localized pools from white mast lights and urban sky haze. Not same viewpoints; no exact photometric or fixture placement claim. No geometry changes. Trial only. Before/after same camera and raw render settings (Blender build lacks OpenImageDenoise).",
+  "views": [
+    {
+      "candidate": "baseline",
+      "label": "south",
+      "eyeXYZ": [
+        240.0,
+        -0.16931400299072275,
+        582.3
+      ],
+      "direction": [
+        0.18,
+        0,
+        0.98
+      ],
+      "seconds": 96.38012266159058
+    },
+    {
+      "candidate": "baseline",
+      "label": "north",
+      "eyeXYZ": [
+        242.3,
+        -0.1999631881713868,
+        586.7
+      ],
+      "direction": [
+        -0.57,
+        0,
+        -0.82
+      ],
+      "seconds": 54.2692711353302
+    },
+    {
+      "candidate": "baseline",
+      "label": "west",
+      "eyeXYZ": [
+        240.0,
+        -0.16931400299072275,
+        582.3
+      ],
+      "direction": [
+        -0.87,
+        0.13,
+        0.49
+      ],
+      "seconds": 90.02809524536133
+    },
+    {
+      "candidate": "candidate",
+      "label": "south",
+      "eyeXYZ": [
+        240.0,
+        -0.16931400299072275,
+        582.3
+      ],
+      "direction": [
+        0.18,
+        0,
+        0.98
+      ],
+      "seconds": 105.77089834213257
+    },
+    {
+      "candidate": "candidate",
+      "label": "north",
+      "eyeXYZ": [
+        242.3,
+        -0.1999631881713868,
+        586.7
+      ],
+      "direction": [
+        -0.57,
+        0,
+        -0.82
+      ],
+      "seconds": 81.56070852279663
+    },
+    {
+      "candidate": "candidate",
+      "label": "west",
+      "eyeXYZ": [
+        240.0,
+        -0.16931400299072275,
+        582.3
+      ],
+      "direction": [
+        -0.87,
+        0.13,
+        0.49
+      ],
+      "seconds": 138.67440581321716
+    }
+  ],
+  "newLights": [
+    {
+      "name": "1927 inferred warm architecture wash 00",
+      "locationXYZ": [
+        241,
+        0,
+        651
+      ],
+      "targetXYZ": [
+        229,
+        22,
+        668
+      ],
+      "estimatedWatts": 9000,
+      "colour": [
+        1,
+        0.66,
+        0.34
+      ],
+      "coneDegrees": 47,
+      "softRadiusM": 1.0
+    },
+    {
+      "name": "1927 inferred warm architecture wash 01",
+      "locationXYZ": [
+        226,
+        0,
+        642
+      ],
+      "targetXYZ": [
+        217,
+        25,
+        659
+      ],
+      "estimatedWatts": 9000,
+      "colour": [
+        1,
+        0.66,
+        0.34
+      ],
+      "coneDegrees": 47,
+      "softRadiusM": 1.0
+    },
+    {
+      "name": "1927 inferred warm architecture wash 02",
+      "locationXYZ": [
+        254,
+        4,
+        668
+      ],
+      "targetXYZ": [
+        246,
+        27,
+        686
+      ],
+      "estimatedWatts": 9000,
+      "colour": [
+        1,
+        0.66,
+        0.34
+      ],
+      "coneDegrees": 47,
+      "softRadiusM": 1.0
+    },
+    {
+      "name": "1927 inferred warm architecture wash 03",
+      "locationXYZ": [
+        269,
+        5,
+        678
+      ],
+      "targetXYZ": [
+        259,
+        31,
+        702
+      ],
+      "estimatedWatts": 9000,
+      "colour": [
+        1,
+        0.66,
+        0.34
+      ],
+      "coneDegrees": 47,
+      "softRadiusM": 1.0
+    },
+    {
+      "name": "1927 inferred warm architecture wash 04",
+      "locationXYZ": [
+        190,
+        -1,
+        606
+      ],
+      "targetXYZ": [
+        168,
+        14,
+        618
+      ],
+      "estimatedWatts": 9000,
+      "colour": [
+        1,
+        0.66,
+        0.34
+      ],
+      "coneDegrees": 47,
+      "softRadiusM": 1.0
+    },
+    {
+      "name": "1927 inferred warm architecture wash 05",
+      "locationXYZ": [
+        180,
+        -1,
+        582
+      ],
+      "targetXYZ": [
+        157,
+        12,
+        592
+      ],
+      "estimatedWatts": 9000,
+      "colour": [
+        1,
+        0.66,
+        0.34
+      ],
+      "coneDegrees": 47,
+      "softRadiusM": 1.0
+    },
+    {
+      "name": "1927 inferred warm architecture wash 06",
+      "locationXYZ": [
+        148,
+        -0.8,
+        544
+      ],
+      "targetXYZ": [
+        130,
+        11,
+        553
+      ],
+      "estimatedWatts": 9000,
+      "colour": [
+        1,
+        0.66,
+        0.34
+      ],
+      "coneDegrees": 47,
+      "softRadiusM": 1.0
+    },
+    {
+      "name": "1927 inferred warm architecture wash 07",
+      "locationXYZ": [
+        161,
+        -0.8,
+        565
+      ],
+      "targetXYZ": [
+        144,
+        12,
+        574
+      ],
+      "estimatedWatts": 9000,
+      "colour": [
+        1,
+        0.66,
+        0.34
+      ],
+      "coneDegrees": 47,
+      "softRadiusM": 1.0
+    },
+    {
+      "name": "1927 inferred warm source core 0",
+      "locationXYZ": [
+        255.4481187479548,
+        2.7036927008534803,
+        621.8722417728919
+      ],
+      "estimatedWatts": 360.0,
+      "colour": [
+        1.0,
+        0.6399999856948853,
+        0.3400000035762787
+      ]
+    },
+    {
+      "name": "1927 inferred warm source core 1",
+      "locationXYZ": [
+        227.74653730769973,
+        3.0673155525753373,
+        593.9383515289825
+      ],
+      "estimatedWatts": 360.0,
+      "colour": [
+        1.0,
+        0.6399999856948853,
+        0.3400000035762787
+      ]
+    }
+  ],
+  "adjustedMasts": [
+    {
+      "name": "1807 bounded visual mast illumination 1",
+      "oldW": 594.0,
+      "newW": 1395.9000244140625,
+      "color": [
+        1.0,
+        0.9300000071525574,
+        0.8100000023841858
+      ]
+    },
+    {
+      "name": "1807 bounded visual mast illumination 2",
+      "oldW": 594.0,
+      "newW": 1395.9000244140625,
+      "color": [
+        1.0,
+        0.9300000071525574,
+        0.8100000023841858
+      ]
+    },
+    {
+      "name": "1807 bounded visual mast illumination 3",
+      "oldW": 594.0,
+      "newW": 1395.9000244140625,
+      "color": [
+        1.0,
+        0.9300000071525574,
+        0.8100000023841858
+      ]
+    }
+  ]
+}
