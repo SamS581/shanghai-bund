@@ -1,0 +1,36 @@
+{
+  "limits": "Conservative manually visible cloth polygons, color gates and two agreeing cameras with \u22658m separation. Source-relative albedo estimate, no emission. Untested as render. Only front plane, no heldout colors; lower fabric obscured by foliage.",
+  "trainingRows": [
+    59,
+    63,
+    67,
+    73,
+    77,
+    81
+  ],
+  "atlasWH": [
+    722,
+    900
+  ],
+  "multiviewSupported": 243718,
+  "atlasTotal": 649800,
+  "sourceMedianRGB": [
+    0.540971040725708,
+    0.5768994688987732,
+    0.6282850503921509
+  ],
+  "frontXZ": [
+    [
+      177.25072672177575,
+      594.3577992841831
+    ],
+    [
+      159.47512295172612,
+      574.5529897299446
+    ]
+  ],
+  "heightRange": [
+    -5.58,
+    27.6
+  ]
+}

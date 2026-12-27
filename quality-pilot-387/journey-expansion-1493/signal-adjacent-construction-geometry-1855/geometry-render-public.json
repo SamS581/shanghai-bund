@@ -1,0 +1,46 @@
+{
+  "limits": "Multi-view cloth front and upper roof/upper opening landmarks. Rear shape retained from mapped footprint, upper side and stepped geometry inferred. Not a measured survey.",
+  "cropXYXY": [
+    275,
+    155,
+    770,
+    755
+  ],
+  "reserves": [
+    62,
+    69,
+    70
+  ],
+  "actualViews": [
+    {
+      "label": "62-baseline",
+      "seconds": 24.762129545211792
+    },
+    {
+      "label": "69-baseline",
+      "seconds": 18.85801410675049
+    },
+    {
+      "label": "70-baseline",
+      "seconds": 23.254657983779907
+    },
+    {
+      "label": "62-candidate",
+      "seconds": 25.418864727020264
+    },
+    {
+      "label": "69-candidate",
+      "seconds": 21.289047718048096
+    },
+    {
+      "label": "70-candidate",
+      "seconds": 24.186235904693604
+    }
+  ],
+  "removedOldClothFaces": 1616,
+  "frontM": 26.612075658795593,
+  "upperRoofM": 15.50056530174843,
+  "upperFrontOffsetM": 5.51891902318179,
+  "frontTopY": 27.6,
+  "faces": 624
+}
