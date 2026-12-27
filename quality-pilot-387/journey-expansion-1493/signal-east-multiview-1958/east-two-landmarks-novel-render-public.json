@@ -1,0 +1,88 @@
+{
+  "limits": "Preselected green-high upper facade and physically fitted gold cylinder, new completely withheld camera rows, current baseline and candidate. No other geometry changed. Same fixed direct landmark geometry, native multi-view UV atlas radiance; angular interpolation chooses two consecutive training camera group textures without changing geometry. Fixed consensus diagnostic. Fixed common physical upper landmark skins, only five training-shape qualified surfaces. Old fallback compatible-depth mask static in source53 world frame; no runtime camera dependence. Production not saved.",
+  "triangles": 1920,
+  "views": [
+    {
+      "row": 52,
+      "variant": "current",
+      "firstGroup": -1,
+      "mix": 0,
+      "seconds": 39.811782360076904
+    },
+    {
+      "row": 52,
+      "variant": "two-landmarks-selected",
+      "firstGroup": 0,
+      "mix": 0.2149297888615285,
+      "seconds": 44.467552185058594
+    },
+    {
+      "row": 64,
+      "variant": "current",
+      "firstGroup": -1,
+      "mix": 0,
+      "seconds": 33.57836031913757
+    },
+    {
+      "row": 64,
+      "variant": "two-landmarks-selected",
+      "firstGroup": 1,
+      "mix": 0.27123449134815325,
+      "seconds": 30.869139432907104
+    },
+    {
+      "row": 70,
+      "variant": "current",
+      "firstGroup": -1,
+      "mix": 0,
+      "seconds": 34.32660961151123
+    },
+    {
+      "row": 70,
+      "variant": "two-landmarks-selected",
+      "firstGroup": 1,
+      "mix": 0.9832948529356396,
+      "seconds": 37.06050968170166
+    },
+    {
+      "row": 82,
+      "variant": "current",
+      "firstGroup": -1,
+      "mix": 0,
+      "seconds": 42.77046513557434
+    },
+    {
+      "row": 82,
+      "variant": "two-landmarks-selected",
+      "firstGroup": 2,
+      "mix": 0.9751944567305649,
+      "seconds": 42.94258403778076
+    },
+    {
+      "walkingTranslationIndex": 0,
+      "groundHeightWorld": -2.9277191162109375,
+      "groundHits": [
+        "1656 upper path scoped to fitted landward edge",
+        "1656 upper path scoped to fitted landward edge",
+        "1656 upper path scoped to fitted landward edge",
+        "1656 upper path scoped to fitted landward edge",
+        "1656 upper path scoped to fitted landward edge"
+      ],
+      "eyeHeightMeters": 1.65,
+      "seconds": 111.62981295585632
+    },
+    {
+      "walkingTranslationIndex": 1,
+      "groundHeightWorld": -2.8657798767089844,
+      "groundHits": [
+        "1656 upper path scoped to fitted landward edge",
+        "1656 upper path scoped to fitted landward edge",
+        "1656 upper path scoped to fitted landward edge",
+        "1656 upper path scoped to fitted landward edge",
+        "1656 upper path scoped to fitted landward edge"
+      ],
+      "eyeHeightMeters": 1.65,
+      "seconds": 106.78137159347534
+    }
+  ]
+}

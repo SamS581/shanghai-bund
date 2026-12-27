@@ -1,0 +1,24 @@
+{
+  "cylinderCenterXZ": [
+    856.7920760290901,
+    370.48372615257045
+  ],
+  "cylinderRadius": 27.076804883041262,
+  "ellipseCenterXZ": [
+    858.9113041096928,
+    369.94324846057305
+  ],
+  "ellipseRadii": [
+    24.037941145378095,
+    27.21663154425964
+  ],
+  "ellipseRotationRadians": -0.3030365228959725,
+  "featureFitPairs": 73,
+  "featureValidationPairs": 23,
+  "cylinderFeatureValidationMedianPixels": 6.1609590716731555,
+  "ellipseFeatureValidationMedianPixels": 5.840102328730032,
+  "cylinderSilhouetteValidationMAE": 0.6991114640548138,
+  "ellipseSilhouetteValidationMAE": 0.8001673385846478,
+  "ellipseValidationRayHitFraction": 0.9130434782608695,
+  "limits": "Training-camera pair and silhouette validation, actual whole-photo reserves not consulted. Candidate elliptical shape inferred and not yet rendered."
+}

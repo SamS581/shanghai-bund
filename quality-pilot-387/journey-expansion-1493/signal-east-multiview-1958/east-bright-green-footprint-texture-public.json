@@ -1,0 +1,75 @@
+{
+  "textureDimensions": [
+    1280,
+    768
+  ],
+  "perimeterMeters": 143.2274493696308,
+  "potentialFrontVisibleTexels": 364032,
+  "observedTexels": 360042,
+  "independentTwoViewTexels": 352882,
+  "boundedCompletionTexels": 94981,
+  "inferredUnseenTexels": 528017,
+  "angularGroups": [
+    {
+      "group": 0,
+      "rows": [
+        44,
+        47,
+        50,
+        53
+      ],
+      "twoViewTexels": 323569,
+      "centerPosition": [
+        179.39349327146394,
+        1.325741574814822,
+        481.8632159473068
+      ]
+    },
+    {
+      "group": 1,
+      "rows": [
+        56,
+        59,
+        62,
+        65
+      ],
+      "twoViewTexels": 319383,
+      "centerPosition": [
+        202.68003964910037,
+        1.1028543992390887,
+        522.7944377650277
+      ]
+    },
+    {
+      "group": 2,
+      "rows": [
+        68,
+        71,
+        74
+      ],
+      "twoViewTexels": 295270,
+      "centerPosition": [
+        221.07887042425716,
+        2.15022399867128,
+        556.4565683655346
+      ]
+    },
+    {
+      "group": 3,
+      "rows": [
+        77,
+        80,
+        83,
+        86,
+        88
+      ],
+      "twoViewTexels": 324437,
+      "centerPosition": [
+        250.72974757255278,
+        1.6338670014710455,
+        593.4399889333706
+      ]
+    }
+  ],
+  "limits": "Actual native projected color on registered nonrectangular mapped upper footprint, self-occlusion checked, unseen physically plausible material. No whole-photo reserve used."
+}

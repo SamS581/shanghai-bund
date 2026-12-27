@@ -1,0 +1,125 @@
+{
+  "limits": "Four additional whole-photo reserves excluded from new fitting and prior selections. Candidate geometry and material subset frozen before reading these photos. Actual same-camera Cycles. Earlier baseline historical project may have used these photos.",
+  "rows": [
+    {
+      "row": 52,
+      "cropBefore": 14.668442343052272,
+      "cropAfter": 14.303654671219682,
+      "skylineBefore": 35.02094013338411,
+      "skylineAfter": 33.98102254640615,
+      "changedPixelFraction": 0.046296296296296294,
+      "objects": {
+        "gold-cylinder": {
+          "fixedRectangle": [
+            556,
+            275,
+            608,
+            411
+          ],
+          "before": 32.763056184012065,
+          "after": 19.66209464555053
+        },
+        "green-high": {
+          "fixedRectangle": [
+            436,
+            270,
+            494,
+            328
+          ],
+          "before": 29.719678953626634,
+          "after": 24.033789139912805
+        }
+      }
+    },
+    {
+      "row": 64,
+      "cropBefore": 9.973759740828298,
+      "cropAfter": 9.904898870501707,
+      "skylineBefore": 17.68890054941663,
+      "skylineAfter": 18.24525690886269,
+      "changedPixelFraction": 0.03930391384292094,
+      "objects": {
+        "gold-cylinder": {
+          "fixedRectangle": [
+            520,
+            275,
+            571,
+            411
+          ],
+          "before": 15.48861014994233,
+          "after": 14.572183775470974
+        },
+        "green-high": {
+          "fixedRectangle": [
+            410,
+            271,
+            466,
+            328
+          ],
+          "before": 29.587928153717623,
+          "after": 26.37228487886383
+        }
+      }
+    },
+    {
+      "row": 70,
+      "cropBefore": 11.79267402153927,
+      "cropAfter": 11.69868487873216,
+      "skylineBefore": 25.36107271508754,
+      "skylineAfter": 25.61806777247215,
+      "changedPixelFraction": 0.03990281061203047,
+      "objects": {
+        "gold-cylinder": {
+          "fixedRectangle": [
+            504,
+            275,
+            556,
+            412
+          ],
+          "before": 27.102330151600224,
+          "after": 25.15216170690623
+        },
+        "green-high": {
+          "fixedRectangle": [
+            397,
+            270,
+            453,
+            328
+          ],
+          "before": 39.52935139573071,
+          "after": 34.85827175697865
+        }
+      }
+    },
+    {
+      "row": 82,
+      "cropBefore": 14.03415988092111,
+      "cropAfter": 13.732384204535503,
+      "skylineBefore": 34.739039868236205,
+      "skylineAfter": 33.615182978356934,
+      "changedPixelFraction": 0.050333596007354875,
+      "objects": {
+        "gold-cylinder": {
+          "fixedRectangle": [
+            470,
+            272,
+            522,
+            411
+          ],
+          "before": 35.0274857037447,
+          "after": 25.649234458586974
+        },
+        "green-high": {
+          "fixedRectangle": [
+            371,
+            269,
+            426,
+            327
+          ],
+          "before": 36.13207941483803,
+          "after": 29.71494252873563
+        }
+      }
+    }
+  ]
+}
