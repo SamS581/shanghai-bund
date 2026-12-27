@@ -1,0 +1,62 @@
+{
+  "limits": "Three local reserve photos, fixed common crop and projected structural region with source neutral proxy; some occlusion/static context remains. No measured survey or proof of realism.",
+  "rows": [
+    {
+      "row": 62,
+      "structureProxyPixels": 29581,
+      "corniceProxyPixels": 5231,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.16914198921958984,
+          "fixedStructureMAE": 0.2144840808211772,
+          "fixedStructureBroadMAE": 0.1943183895948149,
+          "corniceBroadMAE": 0.17368346095253595
+        },
+        "candidate": {
+          "wholeMAE": 0.1685357076549124,
+          "fixedStructureMAE": 0.21118250033750247,
+          "fixedStructureBroadMAE": 0.19159649386086902,
+          "corniceBroadMAE": 0.1733627798673718
+        }
+      }
+    },
+    {
+      "row": 69,
+      "structureProxyPixels": 19815,
+      "corniceProxyPixels": 7732,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.17596299098465687,
+          "fixedStructureMAE": 0.17731572602125212,
+          "fixedStructureBroadMAE": 0.1526783837803835,
+          "corniceBroadMAE": 0.21732088741668376
+        },
+        "candidate": {
+          "wholeMAE": 0.17629163300691805,
+          "fixedStructureMAE": 0.1770382574764282,
+          "fixedStructureBroadMAE": 0.15190731079370012,
+          "corniceBroadMAE": 0.21722227367169517
+        }
+      }
+    },
+    {
+      "row": 70,
+      "structureProxyPixels": 32179,
+      "corniceProxyPixels": 7769,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.16611596995295203,
+          "fixedStructureMAE": 0.19531249523955763,
+          "fixedStructureBroadMAE": 0.16221431288960503,
+          "corniceBroadMAE": 0.19633740132911182
+        },
+        "candidate": {
+          "wholeMAE": 0.16632908467511542,
+          "fixedStructureMAE": 0.19505344593061646,
+          "fixedStructureBroadMAE": 0.16206216309487353,
+          "corniceBroadMAE": 0.19648135565432714
+        }
+      }
+    }
+  ]
+}
