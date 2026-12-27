@@ -1,0 +1,97 @@
+{
+  "limits": "Approximate source pose with only one withheld landmark, source photo different actual exposure and time. Fixed image neighborhoods are qualitative landmark appearance/presence summaries, NOT independent pixel accuracy. Raw before/after same camera/settings.",
+  "landmarks": {
+    "historic_turret_neighborhood": {
+      "source": {
+        "medianLuma": 0.19913019607843135,
+        "brightFractionAbove0_16": 0.8797619047619047,
+        "meanLuma": 0.2807841089324619
+      },
+      "previous": {
+        "medianLuma": 0.09553333333333333,
+        "brightFractionAbove0_16": 0.0,
+        "meanLuma": 0.08784072517896045
+      },
+      "restored": {
+        "medianLuma": 0.09525019607843137,
+        "brightFractionAbove0_16": 0.010714285714285714,
+        "meanLuma": 0.08836867040149393
+      },
+      "bounds": [
+        230,
+        235,
+        270,
+        298
+      ]
+    },
+    "hsbc_dome_body_neighborhood": {
+      "source": {
+        "medianLuma": 0.2618596078431373,
+        "brightFractionAbove0_16": 0.7540485829959515,
+        "meanLuma": 0.28623980630308804
+      },
+      "previous": {
+        "medianLuma": 0.10421019607843136,
+        "brightFractionAbove0_16": 0.0,
+        "meanLuma": 0.07741218570559129
+      },
+      "restored": {
+        "medianLuma": 0.10729803921568627,
+        "brightFractionAbove0_16": 0.25809716599190285,
+        "meanLuma": 0.1340978915614829
+      },
+      "bounds": [
+        310,
+        286,
+        349,
+        362
+      ]
+    },
+    "customs_clock_neighborhood": {
+      "source": {
+        "medianLuma": 0.33366235294117647,
+        "brightFractionAbove0_16": 0.8514705882352941,
+        "meanLuma": 0.4090579636678201
+      },
+      "previous": {
+        "medianLuma": 0.10421019607843136,
+        "brightFractionAbove0_16": 0.0,
+        "meanLuma": 0.0825222727797001
+      },
+      "restored": {
+        "medianLuma": 0.10729803921568627,
+        "brightFractionAbove0_16": 0.2536764705882353,
+        "meanLuma": 0.14217587975778548
+      },
+      "bounds": [
+        346,
+        280,
+        380,
+        360
+      ]
+    },
+    "white_magnolia_neighborhood": {
+      "source": {
+        "medianLuma": 0.27310980392156864,
+        "brightFractionAbove0_16": 0.8557983193277311,
+        "meanLuma": 0.32431218955346847
+      },
+      "previous": {
+        "medianLuma": 0.11233647058823529,
+        "brightFractionAbove0_16": 0.0,
+        "meanLuma": 0.10900748854836054
+      },
+      "restored": {
+        "medianLuma": 0.11906274509803921,
+        "brightFractionAbove0_16": 0.3169747899159664,
+        "meanLuma": 0.17429917205470427
+      },
+      "bounds": [
+        668,
+        250,
+        703,
+        335
+      ]
+    }
+  }
+}
