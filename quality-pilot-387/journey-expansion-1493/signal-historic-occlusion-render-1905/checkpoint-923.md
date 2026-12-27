@@ -1,0 +1,5 @@
+# CP923: Source-constrained local tree occlusion
+
+Of 7,573 training ray samples in six photos, the original scene classified 920 masonry pixels as foliage. The exact mesh BVH baseline reproduces the ray audit; a root-fixed scale grid reduces false foliage to 414, keeps 95.8% of originally correct classified foliage hits, and raises macro accuracy from 69.3% to 79.9%. Two inferred trees only were scaled; both roots and all other geometry are unchanged.
+
+Actual independent row 74/76/78 crops reduce whole-frame error 6.0/11.9/5.9%, and fixed masonry-region error 37.2/41.2/42.2%. Rows 80/82 are essentially unchanged. Green-only errors worsen in several views (18.5%, 14.1%, 1.1% and smaller), a documented trade-off: the previous trees hid too much real façade. The walking eye render still has generic trunks, repetitive canopy and inaccurate buildings. The corrected dusk geometry is selected; day and night need synchronization. Exact private reconstruction delta verified. No private imagery committed.

@@ -1,0 +1,218 @@
+{
+  "limits": "Root-fixed moderate scale fit using six training photograph color masks; exact mesh BVH ray hits. Masks are approximate, foliage can be misclassified. No reserve fitting. Candidate requires independent render check.",
+  "baseline": {
+    "macroAccuracy": 0.693159235320658,
+    "falseFoliage": 920,
+    "missedFoliage": 138,
+    "trueFoliage": 6109
+  },
+  "baselineBVHAgreement": 1.0,
+  "sampleCount": 7573,
+  "staticRayChecks": 2999,
+  "selected": {
+    "macroAccuracy": 0.7993108329347391,
+    "falseFoliage": 414,
+    "missedFoliage": 397,
+    "trueFoliage": 5850,
+    "scales": [
+      {
+        "objects": [
+          "1890 near roadside 01 branches",
+          "1890 near roadside 01 leaves"
+        ],
+        "rootXZ": [
+          231.02856974389283,
+          596.4301910125567
+        ],
+        "rootY": -5.440156936645508,
+        "xyScale": 0.82,
+        "zScale": 0.9
+      },
+      {
+        "objects": [
+          "1890 near roadside 02 branches",
+          "1890 near roadside 02 leaves"
+        ],
+        "rootXZ": [
+          238.77637255380023,
+          601.0368765476015
+        ],
+        "rootY": -5.209796905517578,
+        "xyScale": 1.0,
+        "zScale": 0.8
+      }
+    ]
+  },
+  "top10": [
+    {
+      "rank": 0.7887508329347391,
+      "macroAccuracy": 0.7993108329347391,
+      "falseFoliage": 414,
+      "missedFoliage": 397,
+      "trueFoliage": 5850,
+      "scales": [
+        [
+          0.82,
+          0.9
+        ],
+        [
+          1.0,
+          0.8
+        ]
+      ]
+    },
+    {
+      "rank": 0.7883200713041546,
+      "macroAccuracy": 0.7962400713041546,
+      "falseFoliage": 437,
+      "missedFoliage": 380,
+      "trueFoliage": 5867,
+      "scales": [
+        [
+          0.94,
+          0.9
+        ],
+        [
+          1.0,
+          0.8
+        ]
+      ]
+    },
+    {
+      "rank": 0.7882001472881499,
+      "macroAccuracy": 0.7974401472881499,
+      "falseFoliage": 428,
+      "missedFoliage": 387,
+      "trueFoliage": 5860,
+      "scales": [
+        [
+          0.88,
+          0.9
+        ],
+        [
+          1.0,
+          0.8
+        ]
+      ]
+    },
+    {
+      "rank": 0.7881966702511147,
+      "macroAccuracy": 0.8000766702511147,
+      "falseFoliage": 407,
+      "missedFoliage": 402,
+      "trueFoliage": 5845,
+      "scales": [
+        [
+          0.82,
+          0.9
+        ],
+        [
+          0.94,
+          0.8
+        ]
+      ]
+    },
+    {
+      "rank": 0.7879112145137901,
+      "macroAccuracy": 0.8024312145137901,
+      "falseFoliage": 382,
+      "missedFoliage": 425,
+      "trueFoliage": 5822,
+      "scales": [
+        [
+          0.82,
+          0.9
+        ],
+        [
+          0.82,
+          0.8
+        ]
+      ]
+    },
+    {
+      "rank": 0.7872513893358998,
+      "macroAccuracy": 0.7978113893358998,
+      "falseFoliage": 423,
+      "missedFoliage": 392,
+      "trueFoliage": 5855,
+      "scales": [
+        [
+          0.88,
+          0.9
+        ],
+        [
+          0.94,
+          0.8
+        ]
+      ]
+    },
+    {
+      "rank": 0.7871884528035139,
+      "macroAccuracy": 0.793788452803514,
+      "falseFoliage": 452,
+      "missedFoliage": 374,
+      "trueFoliage": 5873,
+      "scales": [
+        [
+          1.0,
+          0.9
+        ],
+        [
+          1.0,
+          0.8
+        ]
+      ]
+    },
+    {
+      "rank": 0.7865032171838058,
+      "macroAccuracy": 0.7997032171838058,
+      "falseFoliage": 400,
+      "missedFoliage": 417,
+      "trueFoliage": 5830,
+      "scales": [
+        [
+          0.82,
+          0.9
+        ],
+        [
+          0.88,
+          0.8
+        ]
+      ]
+    },
+    {
+      "rank": 0.786305305682084,
+      "macroAccuracy": 0.798405305682084,
+      "falseFoliage": 478,
+      "missedFoliage": 299,
+      "trueFoliage": 5948,
+      "scales": [
+        [
+          0.82,
+          0.9
+        ],
+        [
+          0.88,
+          0.85
+        ]
+      ]
+    },
+    {
+      "rank": 0.786253175714326,
+      "macroAccuracy": 0.799673175714326,
+      "falseFoliage": 463,
+      "missedFoliage": 311,
+      "trueFoliage": 5936,
+      "scales": [
+        [
+          0.82,
+          0.9
+        ],
+        [
+          0.82,
+          0.85
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "limits": "Approximate color masks are evaluation only. Scene-wide crops plus visible masonry and green pixel errors; no photorealism claim.",
+  "results": [
+    {
+      "row": 74,
+      "crop": "upper",
+      "wholeMAE": [
+        0.11404940485954285,
+        0.10723639279603958
+      ],
+      "masonryMAE": [
+        0.2843477725982666,
+        0.1787024885416031
+      ],
+      "greenMAE": [
+        0.0682004764676094,
+        0.08078471571207047
+      ],
+      "greenPixels": 40712,
+      "masonryPixels": 17539,
+      "wholeImprovementPct": 5.973737497266041,
+      "masonryImprovementPct": 37.15354725353228,
+      "greenImprovementPct": -18.451834790974985
+    },
+    {
+      "row": 76,
+      "crop": "upper",
+      "wholeMAE": [
+        0.13920387625694275,
+        0.12260491400957108
+      ],
+      "masonryMAE": [
+        0.3383592963218689,
+        0.19887001812458038
+      ],
+      "greenMAE": [
+        0.06041881442070007,
+        0.06895512342453003
+      ],
+      "greenPixels": 26294,
+      "masonryPixels": 31144,
+      "wholeImprovementPct": 11.924209794800023,
+      "masonryImprovementPct": 41.225194553128944,
+      "greenImprovementPct": -14.128560922084787
+    },
+    {
+      "row": 80,
+      "crop": "upper",
+      "wholeMAE": [
+        0.12848371267318726,
+        0.12858866155147552
+      ],
+      "masonryMAE": [
+        0.35655665397644043,
+        0.35608789324760437
+      ],
+      "greenMAE": [
+        0.05357654020190239,
+        0.054153360426425934
+      ],
+      "greenPixels": 53208,
+      "masonryPixels": 9283,
+      "wholeImprovementPct": -0.08168263206653759,
+      "masonryImprovementPct": 0.13146879285753643,
+      "greenImprovementPct": -1.076628357019338
+    },
+    {
+      "row": 78,
+      "crop": "broad",
+      "wholeMAE": [
+        0.1500438153743744,
+        0.14118430018424988
+      ],
+      "masonryMAE": [
+        0.3351670205593109,
+        0.19380487501621246
+      ],
+      "greenMAE": [
+        0.10568615049123764,
+        0.10687260329723358
+      ],
+      "greenPixels": 80592,
+      "masonryPixels": 18395,
+      "wholeImprovementPct": 5.9046187062219975,
+      "masonryImprovementPct": 42.17662743404765,
+      "greenImprovementPct": -1.1226190002012748
+    },
+    {
+      "row": 82,
+      "crop": "broad",
+      "wholeMAE": [
+        0.19079656898975372,
+        0.19081175327301025
+      ],
+      "masonryMAE": [
+        0.4290510416030884,
+        0.42873650789260864
+      ],
+      "greenMAE": [
+        0.1336497962474823,
+        0.13376805186271667
+      ],
+      "greenPixels": 107402,
+      "masonryPixels": 13218,
+      "wholeImprovementPct": -0.007958362845261746,
+      "masonryImprovementPct": 0.07330915904656399,
+      "greenImprovementPct": -0.08848170259490029
+    }
+  ]
+}
