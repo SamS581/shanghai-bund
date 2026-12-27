@@ -1,0 +1,248 @@
+{
+  "limits": "Training-only multiview static matches within building bounds; repeated windows and other nearby fa\u00e7ade tracks may remain. Robust vertical plane hypotheses not survey.",
+  "trainingRows": [
+    60,
+    63,
+    65,
+    67,
+    71,
+    73
+  ],
+  "paircounts": [
+    {
+      "rows": [
+        60,
+        63
+      ],
+      "acceptedPairs": 91
+    },
+    {
+      "rows": [
+        60,
+        65
+      ],
+      "acceptedPairs": 55
+    },
+    {
+      "rows": [
+        60,
+        67
+      ],
+      "acceptedPairs": 41
+    },
+    {
+      "rows": [
+        60,
+        71
+      ],
+      "acceptedPairs": 1
+    },
+    {
+      "rows": [
+        60,
+        73
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        63,
+        65
+      ],
+      "acceptedPairs": 78
+    },
+    {
+      "rows": [
+        63,
+        67
+      ],
+      "acceptedPairs": 40
+    },
+    {
+      "rows": [
+        63,
+        71
+      ],
+      "acceptedPairs": 1
+    },
+    {
+      "rows": [
+        63,
+        73
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        65,
+        67
+      ],
+      "acceptedPairs": 50
+    },
+    {
+      "rows": [
+        65,
+        71
+      ],
+      "acceptedPairs": 7
+    },
+    {
+      "rows": [
+        65,
+        73
+      ],
+      "acceptedPairs": 2
+    },
+    {
+      "rows": [
+        67,
+        71
+      ],
+      "acceptedPairs": 7
+    },
+    {
+      "rows": [
+        67,
+        73
+      ],
+      "acceptedPairs": 2
+    },
+    {
+      "rows": [
+        71,
+        73
+      ],
+      "acceptedPairs": 12
+    }
+  ],
+  "tracks": 67,
+  "medianTrackReprojectionPx": 1.194549941415969,
+  "planes": [
+    {
+      "plane": 0,
+      "centreXZ": [
+        231.91564195382722,
+        662.6264753847373
+      ],
+      "alongXZ": [
+        -0.5755971043496627,
+        -0.8177334366798777
+      ],
+      "facingXZ": [
+        0.8177334366798777,
+        -0.5755971043496627
+      ],
+      "support": 28,
+      "alongRangeM": [
+        -7.213128985467328,
+        6.797550273276925
+      ],
+      "heightRangeY": [
+        45.39105977468894,
+        59.659295410191454
+      ],
+      "medianAbsResidualM": 0.28647235379154146,
+      "trackIndices": [
+        1,
+        11,
+        12,
+        13,
+        18,
+        19,
+        20,
+        26,
+        27,
+        28,
+        29,
+        32,
+        33,
+        34,
+        37,
+        39,
+        42,
+        44,
+        45,
+        51,
+        52,
+        53,
+        56,
+        58,
+        61,
+        63,
+        65,
+        66
+      ]
+    },
+    {
+      "plane": 1,
+      "centreXZ": [
+        230.7169185452494,
+        667.7471573087041
+      ],
+      "alongXZ": [
+        -0.7690550743753976,
+        -0.6391825189861278
+      ],
+      "facingXZ": [
+        0.6391825189861278,
+        -0.7690550743753976
+      ],
+      "support": 9,
+      "alongRangeM": [
+        -5.410366687499774,
+        19.05448845300661
+      ],
+      "heightRangeY": [
+        43.06345303171024,
+        60.70450528067031
+      ],
+      "medianAbsResidualM": 0.1888788543208018,
+      "trackIndices": [
+        5,
+        7,
+        8,
+        9,
+        10,
+        15,
+        22,
+        30,
+        62
+      ]
+    },
+    {
+      "plane": 2,
+      "centreXZ": [
+        229.66955136039556,
+        662.2190993004747
+      ],
+      "alongXZ": [
+        0.812638937094032,
+        0.5827674990239948
+      ],
+      "facingXZ": [
+        0.5827674990239948,
+        -0.812638937094032
+      ],
+      "support": 8,
+      "alongRangeM": [
+        -11.010899238293616,
+        6.03744239763221
+      ],
+      "heightRangeY": [
+        35.645720306527416,
+        58.04701833748937
+      ],
+      "medianAbsResidualM": 0.09075870627638202,
+      "trackIndices": [
+        0,
+        6,
+        31,
+        36,
+        40,
+        47,
+        54,
+        60
+      ]
+    }
+  ]
+}

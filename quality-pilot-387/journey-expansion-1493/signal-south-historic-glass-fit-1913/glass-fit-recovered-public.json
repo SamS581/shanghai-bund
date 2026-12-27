@@ -1,0 +1,8 @@
+{
+ "provenance": "Training result recorded from the successfully completed 1913 run before the workspace reset; exact experimental .blend restored and verified. No recreated training pixels were used for assessment.",
+ "trainingRows":[73,75,77],
+ "trainingWholeImprovementPct":[0.24878383,0.3417611,0.42512417],
+ "upperWindow":{"samples":95,"sourceMedianRGB":[0.4470588267,0.4039215744,0.3568627536],"baselineRenderMedianRGB":[0.3686274588,0.3490196168,0.3372549117],"oldBase":[0.035,0.047,0.042],"newBase":[0.0429056915,0.0531547542,0.0410042042]},
+ "lowerWindow":{"samples":77,"sourceMedianRGB":[0.6666666865,0.6549019814,0.5960784554],"baselineRenderMedianRGB":[0.4039215744,0.4274509847,0.4078431427],"oldBase":[0.095,0.178,0.16],"newBase":[0.1923857850,0.3216530223,0.2669786830]},
+ "limitations":"Non-emissive, view-dependent reflections not measured. Training color adjustment not evidence of independent realism."
+}

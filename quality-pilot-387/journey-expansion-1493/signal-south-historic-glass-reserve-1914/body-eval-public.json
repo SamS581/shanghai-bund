@@ -1,0 +1,47 @@
+{
+  "limits": "Approximate independent evaluation masks and fixed crop. Visual verification necessary.",
+  "results": [
+    {
+      "row": 74,
+      "wholeMAE": [
+        0.10723639279603958,
+        0.10751760005950928
+      ],
+      "masonryMAE": [
+        0.1787024885416031,
+        0.1821160465478897
+      ],
+      "masonryPixels": 17539,
+      "wholeImprovementPct": -0.26223118489685504,
+      "masonryImprovementPct": -1.910190526245481
+    },
+    {
+      "row": 76,
+      "wholeMAE": [
+        0.12260491400957108,
+        0.12277760356664658
+      ],
+      "masonryMAE": [
+        0.19887001812458038,
+        0.19941028952598572
+      ],
+      "masonryPixels": 31144,
+      "wholeImprovementPct": -0.1408504369262209,
+      "masonryImprovementPct": -0.2716706150581727
+    },
+    {
+      "row": 80,
+      "wholeMAE": [
+        0.12858866155147552,
+        0.12858186662197113
+      ],
+      "masonryMAE": [
+        0.35608789324760437,
+        0.35540640354156494
+      ],
+      "masonryPixels": 9283,
+      "wholeImprovementPct": 0.005284236901148542,
+      "masonryImprovementPct": 0.19138244207745903
+    }
+  ]
+}

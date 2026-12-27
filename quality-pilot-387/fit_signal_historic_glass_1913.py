@@ -14,7 +14,8 @@ def look(i):
  q=cams[i];assert q['role']=='training';c.location=w(q['C']);c.rotation_euler=(w(q['target'])-c.location).to_track_quat('-Z','Y').to_euler();W,H=q['W'],q['H'];c.data.lens=36*q['F']/W;s.render.resolution_x=W;s.render.resolution_y=H;s.render.use_border=True;s.render.use_crop_to_border=True;x0,y0,x1,y1=crop;s.render.border_min_x=x0/W;s.render.border_max_x=x1/W;s.render.border_min_y=(H-y1)/H;s.render.border_max_y=(H-y0)/H
 def render(i,label):
  look(i);s.render.filepath=str(O/f'{i}-{label}.png');bpy.ops.render.render(write_still=True)
-for i in rows:render(i,'baseline')
+for i in rows:
+ if not (O/f'{i}-baseline.png').exists():render(i,'baseline')
 names=['1909 upper dark reflective window','1909 cool green reflective lower glazing'];mats=[bpy.data.materials[name].node_tree.nodes.get('Principled BSDF')for name in names]
 # Sample actual rendered window facets and source corresponding projected position, excluding foliage, saturated lamps and weakly matching locations.
 # Source colors may include view-dependent reflection; estimate low/high window diffuse proxy only, no emission.
@@ -24,7 +25,7 @@ for i in rows:
  for u in centres:
   for du in [-.9,.35,.9]:
    for y,key in [(27.1,names[0]),(27.6,names[0]),(24.7,names[1]),(23.6,names[1])]:
-    X=np.array([P[0]+t[0]*(u+du)+n[0]*.164,y,P[1]+t[1]*(u+du)+n[1]*.164]);Xw=w(X);d=Xw-Cw;hit,loc,no,face,ob,mat=scene.ray_cast(dg,Cw,d.normalized(),distance=d.length+.75)
+    X=np.array([P[0]+t[0]*(u+du)+n[0]*.164,y,P[1]+t[1]*(u+du)+n[1]*.164]);Xw=w(X);d=Xw-Cw;hit,loc,no,face,ob,mat=s.ray_cast(dg,Cw,d.normalized(),distance=d.length+.75)
     if not hit or not ob.name.startswith('1909 native photo-constrained'):continue
     if not 0<=face<len(ob.data.polygons):continue
     if ob.data.materials[ob.data.polygons[face].material_index].name!=key:continue
@@ -43,3 +44,4 @@ for key,bs in zip(names,mats):
 (O/'glass-fit-public.json').write_text(json.dumps({'limits':'Actual training-only projected window facet samples and physical shader color adjustment. Source reflections view-dependent, no emissive photo. No independent release until actual reserves tested.','results':rep},indent=2));print(rep,flush=True)
 for i in rows:render(i,'candidate')
 bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=str(O/'signal-dusk-historic-glass-1913.blend'))
+
