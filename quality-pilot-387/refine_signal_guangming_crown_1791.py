@@ -17,15 +17,17 @@ def render(lab):
 # Existing 1788 corrected shaft and visible atlas. Remove atlas temporarily for physical-only validation.
 atl=[x for x in bpy.data.objects if x.name.startswith('1788 fixed corroborated shaft appearance')];assert len(atl)==3
 for x in atl:x.hide_render=True
-for i in [62,69]:look(i);render(str(i)+'-previous-physical')
-# Remove lower crown panels and huge underside horizontal cap(s), not any roof >115.8 or unchanged spire.
+for i in [62,69]:
+ if not (O/(str(i)+'-previous-physical.png')).exists():look(i);render(str(i)+'-previous-physical')
+ else:rep['actualViews'].append({'label':str(i)+'-previous-physical','reusedExact1788':True})
+# Remove lower crown panels and huge underside horizontal cap(s), not any roof >119.0 or unchanged spire.
 bm=bmesh.new();bm.from_mesh(ob.data);inv=ob.matrix_world.inverted()
 def world(v):
  q=ob.matrix_world@v.co;return np.array([q.x,q.z,-q.y])
 kill=[]
 for f in bm.faces:
  q=np.array([world(v)for v in f.verts]);mn,mx=q[:,1].min(),q[:,1].max()
- if mn>=100.30 and mx<=116.0:kill.append(f)
+ if mn>=100.20 and mx<=119.01:kill.append(f)
  # Some remaining old slab faces at the shaft base are wholly horizontal and extend outside new body; retain full podium roof itself.
 assert len(kill)>20,len(kill);rep['removedLowerCrownFaces']=len(kill);bmesh.ops.delete(bm,geom=kill,context='FACES_ONLY');bm.to_mesh(ob.data);bm.free();ob.data.update()
 # Build new ring profile with corner glass rising into stepped roof; visual physical geometry.
@@ -43,7 +45,7 @@ def ring(p,q,y0,y1,m):
 lower=center+(P-center)*1.025;ring(lower,lower,22.9,24.5,0);ring(lower,P,24.5,25.08,1)
 # Glass facade rises in a tapered stepped profile. Concentrate realistic vertical divisions.
 low=center+(P-center)*.985;mid=center+(P-center)*.97;upper=center+(P-center)*.78
-ring(P,low,100.35,100.8,1);ring(low,mid,100.8,110.5,2);ring(mid,upper,110.5,116.3,4)
+ring(P,low,100.35,100.8,1);ring(low,mid,100.8,110.5,2);ring(mid,upper,110.5,119.05,4)
 # Visible blue glass panel divisions along stable six sides.
 sg=np.sign(np.sum(P[:,0]*np.roll(P[:,1],-1)-P[:,1]*np.roll(P[:,0],-1)))
 for i in range(len(P)):

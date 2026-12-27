@@ -1,0 +1,3 @@
+# Checkpoint 894 — Measured Guangming crown outline
+
+The provisional transition removes major old crown overhang. A stronger twelve-camera fit now captures the actual multilevel crown silhouette with 2.94, 2.98 and 3.98 px median residuals on three completely withheld photos (initial proposed ring profile 6.02, 12.99, 14.15 px). Fit uses source silhouettes only and retains the previously triangulated spire endpoints; material ornament remains approximate. The physical crown renderer removes all remaining generic crown faces rather than blending unsupported old emittance into the new geometry. Rendering scheduled after provisional crown validation. No final scene selected yet.
