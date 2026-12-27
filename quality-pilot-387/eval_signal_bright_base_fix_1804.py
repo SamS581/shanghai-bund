@@ -1,0 +1,6 @@
+"""Visual before/after of the exact old horizontal cap removed at verified walking eye height."""
+from pathlib import Path
+from PIL import Image,ImageDraw
+import numpy as np,json
+J=Path('quality-pilot-387/journey-expansion-1493');A=J/'signal-middle-plinth-render-1803';O=J/'signal-middle-plinth-base-fix-1804';p=Image.open(A/'actual-eyeheight-west.png').convert('RGB');q=Image.open(O/'actual-eyeheight-base-fixed-private.png').convert('RGB');a=np.asarray(p,float)/255;b=np.asarray(q,float)/255;d=np.abs(a-b).mean(2);out={'limits':'Actual same-camera eye-height before/after, no independent eye-height source color reference. Difference measures change only, not accuracy.','wholeMeanAbsoluteChange':float(d.mean()),'oldSlabRegionMeanChange':float(d[108:145,145:370].mean()),'eyeHeightM':1.65}
+im=Image.new('RGB',(2100,684));dr=ImageDraw.Draw(im);dr.text((5,5),'Previous 1.65m viewpoint — orphan old rectangular base cap',fill='white');dr.text((1055,5),'Corrected 1.65m viewpoint — exact obsolete cap removed',fill='white');im.paste(p,(0,24));im.paste(q,(1050,24));im.save(O/'eyeheight-before-after-private.jpg',quality=94);(O/'base-fix-evaluation-public.json').write_text(json.dumps(out,indent=2));print(out)

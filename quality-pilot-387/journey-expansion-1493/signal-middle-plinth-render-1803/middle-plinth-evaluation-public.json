@@ -1,0 +1,43 @@
+{
+  "limits": "Fixed local fixture rectangles independently visible in withheld source crops: 79 and 80. The mast and plinth do not have fully surveyed dimensions. No source reserve colors used.",
+  "rows": [
+    {
+      "reserve": 79,
+      "roiXYXY": [
+        175,
+        0,
+        375,
+        250
+      ],
+      "variants": {
+        "continuous wall": {
+          "wholeRawMAE": 0.13568879801474956,
+          "fixtureBroadMAE": 0.14694935124687572
+        },
+        "with plinth": {
+          "wholeRawMAE": 0.1355597916885114,
+          "fixtureBroadMAE": 0.14636522098271368
+        }
+      }
+    },
+    {
+      "reserve": 80,
+      "roiXYXY": [
+        325,
+        0,
+        525,
+        265
+      ],
+      "variants": {
+        "continuous wall": {
+          "wholeRawMAE": 0.14911046450665827,
+          "fixtureBroadMAE": 0.19793042027780494
+        },
+        "with plinth": {
+          "wholeRawMAE": 0.14874515745692216,
+          "fixtureBroadMAE": 0.19571860935458982
+        }
+      }
+    }
+  ]
+}

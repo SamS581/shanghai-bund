@@ -1,0 +1,29 @@
+{
+  "limits": "Fixed same-pixel intersection of held-out camera rays with exact same measured surfaces, comparing old and direct-native RGB atlas before physical lighting. Only texels supported in both; not an actual Blender render or final texture selection.",
+  "rows": [
+    {
+      "reserve": 62,
+      "commonSupportedPixels": 37827,
+      "oldMAE": 0.06169373683875383,
+      "oldEdgeError": 0.03616293822068068,
+      "directNativeMAE": 0.06126605073831268,
+      "directNativeEdgeError": 0.03520976524683122
+    },
+    {
+      "reserve": 69,
+      "commonSupportedPixels": 47896,
+      "oldMAE": 0.0737500649208167,
+      "oldEdgeError": 0.04863763574321741,
+      "directNativeMAE": 0.07590394828135553,
+      "directNativeEdgeError": 0.05090869361690193
+    },
+    {
+      "reserve": 70,
+      "commonSupportedPixels": 48519,
+      "oldMAE": 0.07745467644770304,
+      "oldEdgeError": 0.0514191044460718,
+      "directNativeMAE": 0.08041760633056297,
+      "directNativeEdgeError": 0.053300079562714216
+    }
+  ]
+}
