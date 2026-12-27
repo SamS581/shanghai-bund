@@ -1,0 +1,744 @@
+{
+  "limits": "Existing modeled objects and rays, not measured shoreline. Source camera heights retained.",
+  "objects": [
+    {
+      "name": "1651 mapped city proxy context",
+      "bboxMinXYZ": [
+        -1503.7655029296875,
+        -3.4000000953674316,
+        -1087.034912109375
+      ],
+      "bboxMaxXYZ": [
+        1738.3134765625,
+        329.6000061035156,
+        2147.6064453125
+      ],
+      "faces": 40339,
+      "mats": [
+        "1651 mapped facade proxy 00",
+        "1651 mapped facade proxy 01",
+        "1651 mapped facade proxy 02",
+        "1651 mapped facade proxy 03",
+        "1651 mapped facade proxy 04",
+        "1651 mapped facade proxy 05",
+        "1651 mapped facade proxy 06",
+        "1651 mapped facade proxy 07",
+        "1651 mapped facade proxy 08",
+        "1651 mapped facade proxy 09"
+      ]
+    },
+    {
+      "name": "1661 physically inferred local streetlight fixtures",
+      "bboxMinXYZ": [
+        125.296142578125,
+        -5.590000152587891,
+        521.1404418945312
+      ],
+      "bboxMaxXYZ": [
+        224.9710693359375,
+        1.2929103374481201,
+        597.9114379882812
+      ],
+      "faces": 420,
+      "mats": [
+        "1661 street lamp dark powder-coated steel",
+        "1661 warm luminaire diffuser"
+      ]
+    },
+    {
+      "name": "1671 physically rendered scenic far-bank trees",
+      "bboxMinXYZ": [
+        458.7899169921875,
+        -3.2850043773651123,
+        -1337.7965087890625
+      ],
+      "bboxMaxXYZ": [
+        2200.118896484375,
+        5.501298904418945,
+        645.3674926757812
+      ],
+      "faces": 376164,
+      "mats": [
+        "1671 inferred foliage 00",
+        "1671 inferred foliage 01",
+        "1671 inferred foliage 02",
+        "1671 inferred foliage 03",
+        "1671 inferred foliage 04",
+        "1671 inferred foliage 05",
+        "1671 inferred foliage 06",
+        "1671 inferred foliage 07",
+        "1671 inferred foliage 08",
+        "1671 inferred foliage 09",
+        "1671 inferred foliage 10",
+        "1671 inferred foliage 11",
+        "1671 distant tree bark"
+      ]
+    },
+    {
+      "name": "1691 separate physical trial water datum",
+      "bboxMinXYZ": [
+        -1173.369140625,
+        -10.4399995803833,
+        -1050.531494140625
+      ],
+      "bboxMaxXYZ": [
+        1757.9307861328125,
+        -10.4399995803833,
+        1666.5926513671875
+      ],
+      "faces": 1039,
+      "mats": [
+        "1689 physical Huangpu satin-ripple"
+      ]
+    },
+    {
+      "name": "1691 inferred bank wall below prior water elevation",
+      "bboxMinXYZ": [
+        -1169.8568115234375,
+        -10.4399995803833,
+        -1050.531494140625
+      ],
+      "bboxMaxXYZ": [
+        1757.9307861328125,
+        -5.559999942779541,
+        1666.5926513671875
+      ],
+      "faces": 5242,
+      "mats": [
+        "1691 inferred submerged-bank vertical backing"
+      ]
+    },
+    {
+      "name": "1691 observed moored sightseeing vessel visual-only",
+      "bboxMinXYZ": [
+        251.8852081298828,
+        -11.119999885559082,
+        528.2860717773438
+      ],
+      "bboxMaxXYZ": [
+        267.0273132324219,
+        0.5339524745941162,
+        553.1205444335938
+      ],
+      "faces": 13614,
+      "mats": [
+        "1691 static scenic marine_white",
+        "1691 static scenic navy_waterline",
+        "1691 static scenic marine_blue_trim",
+        "1691 static scenic pale_teal_trim",
+        "1691 static scenic dark_glass",
+        "1691 static scenic window_frame",
+        "1691 static scenic upper_deck_wood",
+        "1691 static scenic ship_stainless",
+        "1691 static scenic amber_rail_light",
+        "1691 static scenic light_cabin_glass",
+        "1691 static scenic roof_green",
+        "1691 static scenic dark_blue_glass",
+        "1691 static scenic red_ad_marker",
+        "1691 static scenic red_flag",
+        "1691 static scenic rubber",
+        "1691 static scenic dock_gray",
+        "1691 static scenic dock_maroon",
+        "1691 static scenic dock_plank",
+        "1691 static scenic dock_white",
+        "1691 static scenic dock_dark_box",
+        "1691 static scenic warm_interior",
+        "1691 static scenic red_cylinders",
+        "1691 static scenic hairline_joint",
+        "1691 static scenic red_flota"
+      ]
+    },
+    {
+      "name": "1792 connected graded photographic-pattern stone deck",
+      "bboxMinXYZ": [
+        210.8274383544922,
+        -2.4255664348602295,
+        549.7591552734375
+      ],
+      "bboxMaxXYZ": [
+        262.8470153808594,
+        -1.3791497945785522,
+        607.5
+      ],
+      "faces": 2928,
+      "mats": [
+        "1811 native granite slab material"
+      ]
+    },
+    {
+      "name": "1792 photographed plinth lamp visual approximation",
+      "bboxMinXYZ": [
+        222.53518676757812,
+        -0.46694934368133545,
+        573.8025512695312
+      ],
+      "bboxMaxXYZ": [
+        222.6851806640625,
+        2.101199150085449,
+        573.9525756835938
+      ],
+      "faces": 6,
+      "mats": [
+        "1792 rectangular matte lamp mast"
+      ]
+    },
+    {
+      "name": "1792 photographed plinth lamp visual approximation.001",
+      "bboxMinXYZ": [
+        222.5201873779297,
+        2.101199150085449,
+        573.7875366210938
+      ],
+      "bboxMaxXYZ": [
+        222.70018005371094,
+        2.4511990547180176,
+        573.9675903320312
+      ],
+      "faces": 6,
+      "mats": [
+        "1792 warm pale lamp diffuser"
+      ]
+    },
+    {
+      "name": "1792 photographed plinth lamp visual approximation.002",
+      "bboxMinXYZ": [
+        222.53518676757812,
+        2.4511990547180176,
+        573.8025512695312
+      ],
+      "bboxMaxXYZ": [
+        222.6851806640625,
+        2.9489283561706543,
+        573.9525756835938
+      ],
+      "faces": 6,
+      "mats": [
+        "1792 rectangular matte lamp mast"
+      ]
+    },
+    {
+      "name": "1792 photographed plinth lamp visual approximation.003",
+      "bboxMinXYZ": [
+        249.23765563964844,
+        -1.2819191217422485,
+        606.6648559570312
+      ],
+      "bboxMaxXYZ": [
+        249.3876495361328,
+        1.2862292528152466,
+        606.8148803710938
+      ],
+      "faces": 6,
+      "mats": [
+        "1792 rectangular matte lamp mast"
+      ]
+    },
+    {
+      "name": "1792 photographed plinth lamp visual approximation.004",
+      "bboxMinXYZ": [
+        249.22265625,
+        1.2862292528152466,
+        606.6498413085938
+      ],
+      "bboxMaxXYZ": [
+        249.40264892578125,
+        1.636229157447815,
+        606.8298950195312
+      ],
+      "faces": 6,
+      "mats": [
+        "1792 warm pale lamp diffuser"
+      ]
+    },
+    {
+      "name": "1792 photographed plinth lamp visual approximation.005",
+      "bboxMinXYZ": [
+        249.23765563964844,
+        1.6362292766571045,
+        606.6648559570312
+      ],
+      "bboxMaxXYZ": [
+        249.3876495361328,
+        2.133958578109741,
+        606.8148803710938
+      ],
+      "faces": 6,
+      "mats": [
+        "1792 rectangular matte lamp mast"
+      ]
+    },
+    {
+      "name": "1803 intermediate measured visual mast",
+      "bboxMinXYZ": [
+        235.11639404296875,
+        -0.8987663388252258,
+        590.8233032226562
+      ],
+      "bboxMaxXYZ": [
+        235.26638793945312,
+        1.6412336826324463,
+        590.9733276367188
+      ],
+      "faces": 6,
+      "mats": [
+        "1792 rectangular matte lamp mast"
+      ]
+    },
+    {
+      "name": "1803 intermediate measured visual mast.001",
+      "bboxMinXYZ": [
+        235.1013946533203,
+        1.6412336826324463,
+        590.8082885742188
+      ],
+      "bboxMaxXYZ": [
+        235.28138732910156,
+        1.9912335872650146,
+        590.9883422851562
+      ],
+      "faces": 6,
+      "mats": [
+        "1792 warm pale lamp diffuser"
+      ]
+    },
+    {
+      "name": "1803 intermediate measured visual mast.002",
+      "bboxMinXYZ": [
+        235.11639404296875,
+        1.9912337064743042,
+        590.8233032226562
+      ],
+      "bboxMaxXYZ": [
+        235.26638793945312,
+        2.5012335777282715,
+        590.9733276367188
+      ],
+      "faces": 6,
+      "mats": [
+        "1792 rectangular matte lamp mast"
+      ]
+    },
+    {
+      "name": "1820 connected tree A branches",
+      "bboxMinXYZ": [
+        214.5357208251953,
+        -5.627660751342773,
+        581.2833251953125
+      ],
+      "bboxMaxXYZ": [
+        223.3058319091797,
+        11.257566452026367,
+        590.0813598632812
+      ],
+      "faces": 10508,
+      "mats": [
+        "1820 pale mottled mature tree bark",
+        "1820 fine dark olive brown twigs.001"
+      ]
+    },
+    {
+      "name": "1820 irregular tree A lobed leaf sprays",
+      "bboxMinXYZ": [
+        213.96319580078125,
+        -0.1039462611079216,
+        580.6705322265625
+      ],
+      "bboxMaxXYZ": [
+        223.96629333496094,
+        11.790685653686523,
+        590.4054565429688
+      ],
+      "faces": 661668,
+      "mats": [
+        "1820 broad foliage pigment 00",
+        "1820 broad foliage pigment 01",
+        "1820 broad foliage pigment 02",
+        "1820 broad foliage pigment 03",
+        "1820 broad foliage pigment 04",
+        "1820 broad foliage pigment 05",
+        "1820 broad foliage pigment 06",
+        "1820 broad foliage pigment 07",
+        "1820 broad foliage pigment 08",
+        "1820 broad foliage pigment 09"
+      ]
+    },
+    {
+      "name": "mapped far east land actual bank",
+      "bboxMinXYZ": [
+        447.2030334472656,
+        -3.31499981880188,
+        -1344.0
+      ],
+      "bboxMaxXYZ": [
+        3500.0,
+        -3.31499981880188,
+        2529.0
+      ],
+      "faces": 1291,
+      "mats": [
+        "approximate Pudong hinterland ground"
+      ]
+    },
+    {
+      "name": "actual far east retaining shoreline",
+      "bboxMinXYZ": [
+        435.2030334472656,
+        -5.505000114440918,
+        -1344.0
+      ],
+      "bboxMaxXYZ": [
+        2183.60888671875,
+        -3.31499981880188,
+        2529.0
+      ],
+      "faces": 1291,
+      "mats": [
+        "estimated river retaining concrete"
+      ]
+    },
+    {
+      "name": "actual far east bank walk strip",
+      "bboxMinXYZ": [
+        435.2030334472656,
+        -3.31499981880188,
+        -1344.0
+      ],
+      "bboxMaxXYZ": [
+        2195.60888671875,
+        -3.31499981880188,
+        2529.0
+      ],
+      "faces": 1291,
+      "mats": [
+        "estimated far riverfront concrete"
+      ]
+    }
+  ],
+  "hits": [
+    {
+      "row": 75,
+      "pixel": [
+        132,
+        540
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        340.3175964355469,
+        -10.440000534057617,
+        627.062744140625
+      ]
+    },
+    {
+      "row": 75,
+      "pixel": [
+        249,
+        530
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        338.73065185546875,
+        -10.440000534057617,
+        643.7993774414062
+      ]
+    },
+    {
+      "row": 75,
+      "pixel": [
+        171,
+        500
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        411.43304443359375,
+        -10.440000534057617,
+        674.2894897460938
+      ]
+    },
+    {
+      "row": 75,
+      "pixel": [
+        175,
+        602
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        294.88079833984375,
+        -10.4399995803833,
+        606.1779174804688
+      ]
+    },
+    {
+      "row": 75,
+      "pixel": [
+        300,
+        570
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        300.488525390625,
+        -10.4399995803833,
+        622.8598022460938
+      ]
+    },
+    {
+      "row": 75,
+      "pixel": [
+        690,
+        480
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        288.6561584472656,
+        -3.392000913619995,
+        689.2825927734375
+      ]
+    },
+    {
+      "row": 75,
+      "pixel": [
+        700,
+        520
+      ],
+      "object": "1792 continuous stone parapet and solid retaining wall",
+      "XYZ": [
+        249.24037170410156,
+        -1.4893553256988525,
+        606.2376098632812
+      ]
+    },
+    {
+      "row": 75,
+      "pixel": [
+        560,
+        493
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        286.1825866699219,
+        -3.430000066757202,
+        648.6083374023438
+      ]
+    },
+    {
+      "row": 79,
+      "pixel": [
+        33,
+        560
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        338.1369934082031,
+        -10.4399995803833,
+        622.5872802734375
+      ]
+    },
+    {
+      "row": 79,
+      "pixel": [
+        195,
+        545
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        336.09552001953125,
+        -10.4399995803833,
+        640.0277709960938
+      ]
+    },
+    {
+      "row": 79,
+      "pixel": [
+        208,
+        501
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        407.1228942871094,
+        -10.439998626708984,
+        687.1895141601562
+      ]
+    },
+    {
+      "row": 79,
+      "pixel": [
+        206,
+        614
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        297.3250732421875,
+        -10.440000534057617,
+        616.8319702148438
+      ]
+    },
+    {
+      "row": 79,
+      "pixel": [
+        350,
+        513
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        357.02496337890625,
+        -10.4399995803833,
+        683.2916259765625
+      ]
+    },
+    {
+      "row": 79,
+      "pixel": [
+        789,
+        478
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        286.11798095703125,
+        -3.430000066757202,
+        711.6390991210938
+      ]
+    },
+    {
+      "row": 79,
+      "pixel": [
+        745,
+        553
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        259.37408447265625,
+        -4.015451431274414,
+        624.605224609375
+      ]
+    },
+    {
+      "row": 79,
+      "pixel": [
+        600,
+        512
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        276.5187683105469,
+        -3.4667141437530518,
+        637.6909790039062
+      ]
+    },
+    {
+      "row": 83,
+      "pixel": [
+        90,
+        555
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        344.12030029296875,
+        -10.4399995803833,
+        641.724365234375
+      ]
+    },
+    {
+      "row": 83,
+      "pixel": [
+        260,
+        510
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        382.18731689453125,
+        -10.4399995803833,
+        690.6624755859375
+      ]
+    },
+    {
+      "row": 83,
+      "pixel": [
+        420,
+        550
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        279.8303527832031,
+        -3.5638606548309326,
+        625.9326171875
+      ]
+    },
+    {
+      "row": 83,
+      "pixel": [
+        606,
+        576
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        269.0099182128906,
+        -3.7744662761688232,
+        625.421142578125
+      ]
+    },
+    {
+      "row": 83,
+      "pixel": [
+        842,
+        522
+      ],
+      "object": "730 simulated suv 2 wheel_FL_mesh.002",
+      "XYZ": [
+        266.3569030761719,
+        -3.344606876373291,
+        650.1213989257812
+      ]
+    },
+    {
+      "row": 86,
+      "pixel": [
+        150,
+        545
+      ],
+      "object": "1691 separate physical trial water datum",
+      "XYZ": [
+        352.83624267578125,
+        -10.439998626708984,
+        655.3685913085938
+      ]
+    },
+    {
+      "row": 86,
+      "pixel": [
+        390,
+        510
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        303.0207214355469,
+        -3.4300003051757812,
+        645.9684448242188
+      ]
+    },
+    {
+      "row": 86,
+      "pixel": [
+        580,
+        600
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        272.768798828125,
+        -3.7009410858154297,
+        625.2012939453125
+      ]
+    },
+    {
+      "row": 86,
+      "pixel": [
+        670,
+        523
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "XYZ": [
+        281.1401062011719,
+        -3.429999828338623,
+        648.6751098632812
+      ]
+    }
+  ]
+}

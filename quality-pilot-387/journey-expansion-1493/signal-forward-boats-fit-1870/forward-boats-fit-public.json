@@ -1,0 +1,325 @@
+{
+  "limits": "Training-only rough source landmarks of moored visual scenery, no operational boating model. Boats can move and some potential correspondences uncertain; verify before building. Reserved rows80/82/84 excluded.",
+  "trainingMarks": {
+    "outerBoatBowTip": {
+      "75": [
+        108,
+        548
+      ],
+      "77": [
+        69,
+        552
+      ],
+      "79": [
+        13,
+        568
+      ]
+    },
+    "outerBoatOrangeRoofLeft": {
+      "75": [
+        133,
+        504
+      ],
+      "77": [
+        102,
+        511
+      ],
+      "79": [
+        53,
+        519
+      ]
+    },
+    "outerBoatWindshieldLeft": {
+      "75": [
+        122,
+        525
+      ],
+      "77": [
+        83,
+        531
+      ],
+      "79": [
+        31,
+        540
+      ]
+    },
+    "outerBoatWindshieldRight": {
+      "75": [
+        158,
+        524
+      ],
+      "77": [
+        123,
+        530
+      ],
+      "79": [
+        76,
+        540
+      ]
+    },
+    "innerFloatingFrontLeft": {
+      "75": [
+        211,
+        520
+      ],
+      "77": [
+        181,
+        522
+      ],
+      "79": [
+        144,
+        542
+      ],
+      "81": [
+        94,
+        550
+      ]
+    },
+    "innerFloatingFrontWindowLeft": {
+      "75": [
+        242,
+        525
+      ],
+      "77": [
+        216,
+        533
+      ],
+      "79": [
+        183,
+        542
+      ],
+      "81": [
+        136,
+        555
+      ]
+    },
+    "innerFloatingFrontWindowRight": {
+      "75": [
+        275,
+        527
+      ],
+      "77": [
+        250,
+        534
+      ],
+      "79": [
+        222,
+        543
+      ],
+      "81": [
+        183,
+        559
+      ]
+    },
+    "innerFloatingRoofLongEdge": {
+      "75": [
+        271,
+        511
+      ],
+      "77": [
+        250,
+        516
+      ],
+      "79": [
+        222,
+        525
+      ],
+      "81": [
+        194,
+        533
+      ]
+    }
+  },
+  "pointsXYZ": {
+    "outerBoatBowTip": [
+      317.0707203985163,
+      -8.179543345627946,
+      612.1287516512598
+    ],
+    "outerBoatOrangeRoofLeft": [
+      321.1206385522279,
+      -4.6333262405231475,
+      616.9723337079351
+    ],
+    "outerBoatWindshieldLeft": [
+      316.6842342875549,
+      -6.052477422275791,
+      613.264436583868
+    ],
+    "outerBoatWindshieldRight": [
+      313.4424961055441,
+      -5.977527781632426,
+      615.3111142111513
+    ],
+    "innerFloatingFrontLeft": [
+      311.29227560489664,
+      -6.224068723777008,
+      619.9171954454933
+    ],
+    "innerFloatingFrontWindowLeft": [
+      308.27775397544974,
+      -6.5222512322012225,
+      621.6436086240623
+    ],
+    "innerFloatingFrontWindowRight": [
+      307.178990923638,
+      -6.869509495363318,
+      624.774960784802
+    ],
+    "innerFloatingRoofLongEdge": [
+      318.6180501972823,
+      -6.369874319850573,
+      632.7174310036767
+    ]
+  },
+  "reprojectionPx": {
+    "outerBoatBowTip": {
+      "75": 1.3198888915057454,
+      "77": 1.9374889304467198,
+      "79": 0.5007132124943149
+    },
+    "outerBoatOrangeRoofLeft": {
+      "75": 3.5759842028840927,
+      "77": 2.4785761433365523,
+      "79": 1.7299788905663136
+    },
+    "outerBoatWindshieldLeft": {
+      "75": 0.22889500521148334,
+      "77": 0.7272978186883265,
+      "79": 0.48697641494600924
+    },
+    "outerBoatWindshieldRight": {
+      "75": 0.6389343891553763,
+      "77": 0.4706469796837515,
+      "79": 0.20247969729765247
+    },
+    "innerFloatingFrontLeft": {
+      "75": 4.580531360230582,
+      "77": 7.524007408563778,
+      "79": 2.7990527222513113,
+      "81": 3.427479651056339
+    },
+    "innerFloatingFrontWindowLeft": {
+      "75": 2.8490721455166654,
+      "77": 0.7355966102865554,
+      "79": 1.2169230544585745,
+      "81": 3.974930709280394
+    },
+    "innerFloatingFrontWindowRight": {
+      "75": 2.1314875978113883,
+      "77": 0.34694420815214094,
+      "79": 2.394524470556297,
+      "81": 6.883287019444002
+    },
+    "innerFloatingRoofLongEdge": {
+      "75": 3.2416611133236426,
+      "77": 1.823612821752871,
+      "79": 5.063633535044207,
+      "81": 4.291531699749987
+    }
+  },
+  "reserveProjections": {
+    "80": {
+      "outerBoatBowTip": [
+        -25.25649727722714,
+        573.5327801511598
+      ],
+      "outerBoatOrangeRoofLeft": [
+        20.502980336292808,
+        520.2956477882198
+      ],
+      "outerBoatWindshieldLeft": [
+        -6.140347194569358,
+        544.921918322653
+      ],
+      "outerBoatWindshieldRight": [
+        41.289647355123236,
+        544.2259740418413
+      ],
+      "innerFloatingFrontLeft": [
+        114.62174438427604,
+        543.4697394651382
+      ],
+      "innerFloatingFrontWindowLeft": [
+        155.27234096903732,
+        547.6080204943912
+      ],
+      "innerFloatingFrontWindowRight": [
+        198.65192499527421,
+        548.8704062732686
+      ],
+      "innerFloatingRoofLongEdge": [
+        205.97973496849283,
+        527.1975512424092
+      ]
+    },
+    "82": {
+      "outerBoatBowTip": [
+        -89.37563626786539,
+        584.2692044041443
+      ],
+      "outerBoatOrangeRoofLeft": [
+        -32.73286604281816,
+        524.7528504744068
+      ],
+      "outerBoatWindshieldLeft": [
+        -67.36676929065402,
+        552.4494472608369
+      ],
+      "outerBoatWindshieldRight": [
+        -15.013606696086867,
+        551.700441717507
+      ],
+      "innerFloatingFrontLeft": [
+        68.24112090057247,
+        550.5518437583066
+      ],
+      "innerFloatingFrontWindowLeft": [
+        112.86171089646848,
+        555.1550863258516
+      ],
+      "innerFloatingFrontWindowRight": [
+        161.9125838352112,
+        556.3092978267757
+      ],
+      "innerFloatingRoofLongEdge": [
+        176.224396458096,
+        531.5485218869221
+      ]
+    },
+    "84": {
+      "outerBoatBowTip": [
+        -209.28249146807548,
+        613.3445151086742
+      ],
+      "outerBoatOrangeRoofLeft": [
+        -126.88816801049222,
+        538.3994713146232
+      ],
+      "outerBoatWindshieldLeft": [
+        -180.40691765592226,
+        573.9195875264511
+      ],
+      "outerBoatWindshieldRight": [
+        -116.6699748818977,
+        573.0780743678183
+      ],
+      "innerFloatingFrontLeft": [
+        -10.441525834903814,
+        570.5926261701976
+      ],
+      "innerFloatingFrontWindowLeft": [
+        43.2772391475433,
+        576.3107207215207
+      ],
+      "innerFloatingFrontWindowRight": [
+        105.08800587686716,
+        576.9093141141511
+      ],
+      "innerFloatingRoofLongEdge": [
+        133.25196106370282,
+        543.8966678092532
+      ]
+    }
+  }
+}

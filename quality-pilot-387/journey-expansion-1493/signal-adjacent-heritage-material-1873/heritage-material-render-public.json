@@ -1,0 +1,42 @@
+{
+  "limits": "Geometry unchanged; source-relative nonemissive material on specific front faces only, stable source support and unsupported fallback. Three actual local reserve crops.",
+  "cropXYXY": [
+    240,
+    290,
+    725,
+    720
+  ],
+  "reserves": [
+    62,
+    69,
+    70
+  ],
+  "actualViews": [
+    {
+      "label": "62-baseline",
+      "seconds": 17.838733673095703
+    },
+    {
+      "label": "69-baseline",
+      "seconds": 17.949756145477295
+    },
+    {
+      "label": "70-baseline",
+      "seconds": 18.88096785545349
+    },
+    {
+      "label": "62-candidate",
+      "seconds": 23.19125485420227
+    },
+    {
+      "label": "69-candidate",
+      "seconds": 20.622684001922607
+    },
+    {
+      "label": "70-candidate",
+      "seconds": 16.122178077697754
+    }
+  ],
+  "stoneAssignedFaces": 140,
+  "clothAssignedFaces": 1497
+}

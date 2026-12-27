@@ -1,0 +1,39 @@
+{
+  "limits": "Fixed cornice plane approximate, training-only clear wall areas and color gates; two agreeing cameras >=8m apart. Source-relative physical reflectance, not emissive. The actual front stones and trim positions need physical geometry; unsupported retained procedural.",
+  "trainingRows": [
+    59,
+    63,
+    67,
+    73
+  ],
+  "atlasWH": [
+    1100,
+    740
+  ],
+  "multiviewSupported": 68652,
+  "atlasTotal": 814000,
+  "sourceMedianRGB": [
+    0.6275225877761841,
+    0.5277665853500366,
+    0.468706876039505
+  ],
+  "frontXZ": [
+    [
+      153.58195641323337,
+      572.5434345925522
+    ],
+    [
+      130.54273682053574,
+      545.2005798558981
+    ]
+  ],
+  "heightRange": [
+    -5.58,
+    18.46
+  ],
+  "actualWallOffsetSlopeAndIntercept": [
+    -0.06694360748828779,
+    1.2230687171677217
+  ],
+  "modeledPlaneFitMedianM": 8.22415485224326e-06
+}
