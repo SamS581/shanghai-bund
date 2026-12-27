@@ -1,0 +1,52 @@
+{
+  "limits": "Two visually reviewed dusk training lamp cores approximate 3D positions; estimated warm point lights and output, not absolute night photometry. Candidate only; no other light or sky changed.",
+  "existingLightCount": 31,
+  "lights": [
+    {
+      "group": 0,
+      "XYZ": [
+        255.4481187479548,
+        2.7036927008534803,
+        621.8722417728919
+      ],
+      "powerWEstimated": 360.0,
+      "color": [
+        1.0,
+        0.6399999856948853,
+        0.3400000035762787
+      ],
+      "radiusM": 0.2199999988079071,
+      "nearestPriorLight": [
+        16.26211872841399,
+        "1807 bounded visual mast illumination 2"
+      ],
+      "firstSurfaceBelow": "1656 continuous graded mapped terrain",
+      "surfaceHeightM": -4.190321922302246,
+      "heightAboveFirstSurfaceM": 6.894014623155726
+    },
+    {
+      "group": 1,
+      "XYZ": [
+        227.74653730769973,
+        3.0673155525753373,
+        593.9383515289825
+      ],
+      "powerWEstimated": 360.0,
+      "color": [
+        1.0,
+        0.6399999856948853,
+        0.3400000035762787
+      ],
+      "radiusM": 0.2199999988079071,
+      "nearestPriorLight": [
+        5.537110645220038,
+        "1693 modeled fixture warm pool 4"
+      ],
+      "firstSurfaceBelow": "1656 continuous graded mapped terrain",
+      "surfaceHeightM": -5.516672134399414,
+      "heightAboveFirstSurfaceM": 8.583987686974751
+    }
+  ],
+  "skips": [],
+  "actualRenderSeconds": 53.01910853385925
+}
