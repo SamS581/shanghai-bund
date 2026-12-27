@@ -1,0 +1,50 @@
+{
+  "limits": "Fixed broad source-projected skyline regions; includes sky and possible nearer occlusion. Does not establish exact geometry.",
+  "rows": [
+    {
+      "row": 64,
+      "variants": {
+        "baseline": {
+          "whole": 0.08807825107054316,
+          "centralFarSkyline": 0.1336199947604941,
+          "rightTower": 0.1847717221427859
+        },
+        "candidate": {
+          "whole": 0.08205492342530882,
+          "centralFarSkyline": 0.11078542628082409,
+          "rightTower": 0.1848026099454291
+        }
+      }
+    },
+    {
+      "row": 74,
+      "variants": {
+        "baseline": {
+          "whole": 0.0886972278566599,
+          "centralFarSkyline": 0.13640595917473378,
+          "rightTower": 0.17655549287427846
+        },
+        "candidate": {
+          "whole": 0.08046697790227203,
+          "centralFarSkyline": 0.10898692042137148,
+          "rightTower": 0.17658113521491128
+        }
+      }
+    },
+    {
+      "row": 82,
+      "variants": {
+        "baseline": {
+          "whole": 0.09993172993335266,
+          "centralFarSkyline": 0.14912165683963383,
+          "rightTower": 0.1805965076088915
+        },
+        "candidate": {
+          "whole": 0.0881317492514247,
+          "centralFarSkyline": 0.10632443214904783,
+          "rightTower": 0.18063022479947147
+        }
+      }
+    }
+  ]
+}

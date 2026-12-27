@@ -1,0 +1,68 @@
+{
+  "limits": "New far scenic volumes anchored to source roof features, front polygons inferred from training silhouette and texture corroborated across training photographs. Unseen sides/back and depth estimates not surveyed; no navigable east side. Actual reserves.",
+  "cropXYXY": [
+    0,
+    130,
+    1050,
+    420
+  ],
+  "reserves": [
+    64,
+    74,
+    82
+  ],
+  "views": [
+    {
+      "label": "64-candidate",
+      "seconds": 17.40606951713562
+    },
+    {
+      "label": "74-candidate",
+      "seconds": 15.266013145446777
+    },
+    {
+      "label": "82-candidate",
+      "seconds": 14.166626214981079
+    },
+    {
+      "label": "eye-south-east",
+      "seconds": 50.34063744544983
+    }
+  ],
+  "towers": [
+    {
+      "name": "middle-residential",
+      "faces": 9,
+      "frontWidthM": 74.65680778682776,
+      "heightM": 70.50777956847809,
+      "depthM": 41.06124428275527,
+      "sourceSupportedTexels": 13636
+    },
+    {
+      "name": "middle-gap",
+      "faces": 7,
+      "frontWidthM": 37.557627653792196,
+      "heightM": 60.907101346155535,
+      "depthM": 20.65669520958571,
+      "sourceSupportedTexels": 5542
+    },
+    {
+      "name": "second-dark-slab",
+      "faces": 7,
+      "frontWidthM": 46.097410029459795,
+      "heightM": 104.47307153880739,
+      "depthM": 26.73649781708668,
+      "sourceSupportedTexels": 11256
+    },
+    {
+      "name": "low-waterfront-block",
+      "faces": 10,
+      "frontWidthM": 183.622144723136,
+      "heightM": 59.48731836216421,
+      "depthM": 70.0,
+      "sourceSupportedTexels": 17313
+    }
+  ],
+  "removedNewRightTower": true,
+  "mergedNearTrees": 3
+}
