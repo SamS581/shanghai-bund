@@ -1,0 +1,50 @@
+{
+  "limits": "Actual raw identical camera and prior material scene; fixed source-only ground polygon and neutral luminance subset may include moving people. Source57 excluded from local stripe material fitting, prior global asset use unknown. No photorealism claim.",
+  "regions": {
+    "fixedGroundRegion": {
+      "maskPixels": 135339,
+      "old": {
+        "RGBMAE": 0.18347679540318676,
+        "lumaLowpassMAE": 0.16852881907136336
+      },
+      "new": {
+        "RGBMAE": 0.19869728240394843,
+        "lumaLowpassMAE": 0.18096612186648947
+      },
+      "improvementPct": {
+        "RGBMAE": -8.295592348511944,
+        "lumaLowpassMAE": -7.379926391022506
+      }
+    },
+    "sourceNeutralPavingSubset": {
+      "maskPixels": 95679,
+      "old": {
+        "RGBMAE": 0.12376994234602673,
+        "lumaLowpassMAE": 0.11574237717056292
+      },
+      "new": {
+        "RGBMAE": 0.12768163317334166,
+        "lumaLowpassMAE": 0.11650859846698389
+      },
+      "improvementPct": {
+        "RGBMAE": -3.1604529768454785,
+        "lumaLowpassMAE": -0.6620058401702188
+      }
+    },
+    "whole": {
+      "maskPixels": 504000,
+      "old": {
+        "RGBMAE": 0.0978582970225127,
+        "lumaLowpassMAE": 0.0863956763744149
+      },
+      "new": {
+        "RGBMAE": 0.10212454870837225,
+        "lumaLowpassMAE": 0.08993810777617722
+      },
+      "improvementPct": {
+        "RGBMAE": -4.35962183653991,
+        "lumaLowpassMAE": -4.100241528766325
+      }
+    }
+  }
+}

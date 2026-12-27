@@ -1,0 +1,34 @@
+{
+  "limits": "Original raised walk geometry intact. Copy previously source-validated six packed native granite reflectance/roughness/microheight atlases, metric .61m longitudinal by1.20m cross slabs; dark band periodic pitch fit from six center positions three training stations, not surveyed individual band widths. Source57 excluded local fit. Only 58m measured-neighborhood interval replaces older generic material.",
+  "originalGeometrySHA256": "2eb848ce3691efac14343cfc8b0532fbc956285f1cdb0455b5245f722ef0ec36",
+  "views": [
+    {
+      "view": "eye-baseline",
+      "seconds": 93.51606750488281
+    },
+    {
+      "view": "source57-candidate",
+      "seconds": 77.68750429153442
+    },
+    {
+      "view": "eye-candidate",
+      "seconds": 76.70710301399231
+    }
+  ],
+  "periodM": 4.799507836239772,
+  "phaseM": 0.08239592171032527,
+  "bandWidthM": 0.78,
+  "eyeXYZ": [
+    192.0,
+    -1.2225118637084962,
+    504.0
+  ],
+  "physicalFacesReassigned": 8513,
+  "surfaceAreaM2": 918.992361629963,
+  "scopeLongitudinalM": [
+    -29,
+    29
+  ],
+  "sameGeometrySHA256": "2eb848ce3691efac14343cfc8b0532fbc956285f1cdb0455b5245f722ef0ec36",
+  "relinkedBandConsumers": 3
+}

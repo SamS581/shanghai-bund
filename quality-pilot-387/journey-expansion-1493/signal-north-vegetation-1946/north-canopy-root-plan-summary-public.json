@@ -1,0 +1,291 @@
+{
+  "limits": "Source-visual-hull constrained approximate tree root candidates; actual modeled terrain and raised-path clearance checks. No surveyed trunk locations or dense foliage reconstruction. Existing tall canopy collision candidates rejected.",
+  "originXZ": [
+    185.0,
+    500.0
+  ],
+  "alongXZ": [
+    0.570771,
+    0.821109
+  ],
+  "acrossXZ": [
+    -0.821109,
+    0.570771
+  ],
+  "plans": [
+    {
+      "stationQ": -46,
+      "sourceHullVoxels": 1430,
+      "hullLocal10_50_90": [
+        [
+          -49.0,
+          6.5,
+          1.5
+        ],
+        [
+          -46.0,
+          12.5,
+          3.75
+        ],
+        [
+          -43.0,
+          17.75,
+          6.0
+        ]
+      ],
+      "selected": {
+        "rootAcross": 11.399999999999997,
+        "xz": [
+          149.38389139999998,
+          468.7357754
+        ],
+        "ground": {
+          "Y": -5.500055313110352,
+          "material": "1651 lower stone and city land, inferred grade",
+          "object": "1656 continuous graded mapped terrain"
+        },
+        "topSurface": {
+          "object": "1656 continuous graded mapped terrain",
+          "Y": -5.500055313110352
+        },
+        "clearanceFromRaisedWalkM": 12.598306056243894
+      },
+      "groundOptionCount": 16
+    },
+    {
+      "stationQ": -38,
+      "sourceHullVoxels": 1262,
+      "hullLocal10_50_90": [
+        [
+          -40.75,
+          6.5,
+          0.75
+        ],
+        [
+          -37.75,
+          12.5,
+          3.0
+        ],
+        [
+          -34.75,
+          17.0,
+          5.25
+        ]
+      ],
+      "selected": {
+        "rootAcross": 11.399999999999997,
+        "xz": [
+          153.9500594,
+          475.3046474
+        ],
+        "ground": {
+          "Y": -5.584815979003906,
+          "material": "1651 lower stone and city land, inferred grade",
+          "object": "1656 continuous graded mapped terrain"
+        },
+        "topSurface": {
+          "object": "1656 continuous graded mapped terrain",
+          "Y": -5.584815979003906
+        },
+        "clearanceFromRaisedWalkM": 9.444160404922483
+      },
+      "groundOptionCount": 17
+    },
+    {
+      "stationQ": -30,
+      "sourceHullVoxels": 1062,
+      "hullLocal10_50_90": [
+        [
+          -33.25,
+          6.5,
+          0.75
+        ],
+        [
+          -30.25,
+          11.75,
+          3.0
+        ],
+        [
+          -27.25,
+          17.0,
+          5.25
+        ]
+      ],
+      "selected": {
+        "rootAcross": 10.799999999999997,
+        "xz": [
+          159.0088928,
+          481.53105680000004
+        ],
+        "ground": {
+          "Y": -5.590000152587891,
+          "material": "1651 lower stone and city land, inferred grade",
+          "object": "1656 continuous graded mapped terrain"
+        },
+        "topSurface": {
+          "object": "1656 continuous graded mapped terrain",
+          "Y": -5.590000152587891
+        },
+        "clearanceFromRaisedWalkM": 8.050426941558836
+      },
+      "groundOptionCount": 18
+    },
+    {
+      "stationQ": -22,
+      "sourceHullVoxels": 823,
+      "hullLocal10_50_90": [
+        [
+          -25.0,
+          5.75,
+          0.75
+        ],
+        [
+          -22.0,
+          11.0,
+          3.0
+        ],
+        [
+          -19.75,
+          14.75,
+          4.5
+        ]
+      ],
+      "selected": {
+        "rootAcross": 10.199999999999998,
+        "xz": [
+          164.0677262,
+          487.7574662
+        ],
+        "ground": {
+          "Y": -5.590000152587891,
+          "material": "1651 lower stone and city land, inferred grade",
+          "object": "1656 continuous graded mapped terrain"
+        },
+        "topSurface": {
+          "object": "1656 continuous graded mapped terrain",
+          "Y": -5.590000152587891
+        },
+        "clearanceFromRaisedWalkM": 7.0742394239501944
+      },
+      "groundOptionCount": 18
+    },
+    {
+      "stationQ": -14,
+      "sourceHullVoxels": 548,
+      "hullLocal10_50_90": [
+        [
+          -16.75,
+          5.75,
+          0.75
+        ],
+        [
+          -13.75,
+          9.5,
+          2.25
+        ],
+        [
+          -11.5,
+          12.5,
+          3.75
+        ]
+      ],
+      "selected": {
+        "rootAcross": 8.999999999999998,
+        "xz": [
+          169.619225,
+          493.641413
+        ],
+        "ground": {
+          "Y": -5.617044448852539,
+          "material": "1651 lower stone and city land, inferred grade",
+          "object": "1656 continuous graded mapped terrain"
+        },
+        "topSurface": {
+          "object": "1656 continuous graded mapped terrain",
+          "Y": -5.617044448852539
+        },
+        "clearanceFromRaisedWalkM": 6.449230511169433
+      },
+      "groundOptionCount": 12
+    },
+    {
+      "stationQ": -6,
+      "sourceHullVoxels": 329,
+      "hullLocal10_50_90": [
+        [
+          -9.25,
+          5.75,
+          0.75
+        ],
+        [
+          -7.0,
+          8.0,
+          2.25
+        ],
+        [
+          -4.0,
+          11.0,
+          3.75
+        ]
+      ],
+      "selected": {
+        "rootAcross": 7.199999999999999,
+        "xz": [
+          175.6633892,
+          499.1828972
+        ],
+        "ground": {
+          "Y": -5.902395248413086,
+          "material": "1651 lower stone and city land, inferred grade",
+          "object": "1656 continuous graded mapped terrain"
+        },
+        "topSurface": {
+          "object": "1718 detailed source-fit six shrub crowns",
+          "Y": -1.4742803573608398
+        },
+        "clearanceFromRaisedWalkM": 4.3452738001098625
+      },
+      "groundOptionCount": 10
+    },
+    {
+      "stationQ": 2,
+      "sourceHullVoxels": 135,
+      "hullLocal10_50_90": [
+        [
+          -1.0,
+          5.0,
+          1.5
+        ],
+        [
+          1.25,
+          6.5,
+          2.25
+        ],
+        [
+          4.25,
+          8.75,
+          3.0
+        ]
+      ],
+      "selected": {
+        "rootAcross": 5.4,
+        "xz": [
+          181.7075534,
+          504.7243814
+        ],
+        "ground": {
+          "Y": -6.277332305908203,
+          "material": "1656 inferred local pale plaza backing",
+          "object": "1656 continuous graded mapped terrain"
+        },
+        "topSurface": {
+          "object": "1656 continuous graded mapped terrain",
+          "Y": -6.277332305908203
+        },
+        "clearanceFromRaisedWalkM": 2.2851731896820073
+      },
+      "groundOptionCount": 8
+    }
+  ],
+  "accepted": 7
+}

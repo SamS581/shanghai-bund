@@ -1,0 +1,481 @@
+{
+  "limits": "Silhouette visual hull from eight training perspective sources with color/shape mask. Coarse .75m voxels, conservative source agreement; occlusion, dark foliage and distant repeated crowns produce uncertainty. Not dense stereo, source exact trees, or render improvement. Reserve57 excluded. No trees placed across upper path.",
+  "originXZ": [
+    185.0,
+    500.0
+  ],
+  "alongXZ": [
+    0.570771,
+    0.821109
+  ],
+  "acrossXZ": [
+    -0.821109,
+    0.570771
+  ],
+  "gridStepM": 0.75,
+  "sourceRows": [
+    47,
+    50,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68
+  ],
+  "supportedVoxels": 50972,
+  "multiViewSupportMedian": 7.0,
+  "localBounds": [
+    [
+      -115.0,
+      5.0,
+      -1.5
+    ],
+    [
+      -86.5,
+      18.5,
+      4.5
+    ],
+    [
+      11.75,
+      41.0,
+      14.25
+    ]
+  ],
+  "coverageBins": [
+    {
+      "southQRange": [
+        -115.0,
+        -107.0
+      ],
+      "voxels": 8406,
+      "centreLocal": [
+        -111.25,
+        23.75,
+        6.0
+      ],
+      "boundsLocal10_90": [
+        [
+          -114.25,
+          10.25,
+          0.75
+        ],
+        [
+          -108.25,
+          35.0,
+          12.0
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -107.0,
+        -99.0
+      ],
+      "voxels": 7518,
+      "centreLocal": [
+        -103.0,
+        22.25,
+        6.0
+      ],
+      "boundsLocal10_90": [
+        [
+          -106.0,
+          9.5,
+          0.75
+        ],
+        [
+          -100.0,
+          33.5,
+          11.25
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -99.0,
+        -91.0
+      ],
+      "voxels": 6111,
+      "centreLocal": [
+        -95.5,
+        21.5,
+        6.0
+      ],
+      "boundsLocal10_90": [
+        [
+          -98.5,
+          9.5,
+          0.75
+        ],
+        [
+          -92.5,
+          32.0,
+          10.5
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -91.0,
+        -83.0
+      ],
+      "voxels": 5787,
+      "centreLocal": [
+        -87.25,
+        20.0,
+        5.25
+      ],
+      "boundsLocal10_90": [
+        [
+          -90.25,
+          8.75,
+          0.75
+        ],
+        [
+          -84.25,
+          29.75,
+          9.75
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -83.0,
+        -75.0
+      ],
+      "voxels": 4998,
+      "centreLocal": [
+        -79.0,
+        18.5,
+        5.25
+      ],
+      "boundsLocal10_90": [
+        [
+          -82.0,
+          8.0,
+          0.75
+        ],
+        [
+          -76.0,
+          28.25,
+          9.0
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -75.0,
+        -67.0
+      ],
+      "voxels": 3923,
+      "centreLocal": [
+        -71.5,
+        17.75,
+        4.5
+      ],
+      "boundsLocal10_90": [
+        [
+          -74.5,
+          8.0,
+          0.75
+        ],
+        [
+          -68.5,
+          26.75,
+          8.25
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -67.0,
+        -59.0
+      ],
+      "voxels": 3509,
+      "centreLocal": [
+        -63.25,
+        16.25,
+        4.5
+      ],
+      "boundsLocal10_90": [
+        [
+          -66.25,
+          7.25,
+          0.75
+        ],
+        [
+          -60.25,
+          24.5,
+          7.5
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -59.0,
+        -51.0
+      ],
+      "voxels": 2911,
+      "centreLocal": [
+        -55.0,
+        15.5,
+        3.75
+      ],
+      "boundsLocal10_90": [
+        [
+          -58.0,
+          7.25,
+          0.75
+        ],
+        [
+          -52.0,
+          23.0,
+          6.75
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -51.0,
+        -43.0
+      ],
+      "voxels": 2149,
+      "centreLocal": [
+        -47.5,
+        14.0,
+        3.75
+      ],
+      "boundsLocal10_90": [
+        [
+          -50.5,
+          7.25,
+          0.75
+        ],
+        [
+          -44.5,
+          21.5,
+          6.0
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -43.0,
+        -35.0
+      ],
+      "voxels": 1868,
+      "centreLocal": [
+        -39.25,
+        13.25,
+        3.0
+      ],
+      "boundsLocal10_90": [
+        [
+          -43.0,
+          6.5,
+          0.75
+        ],
+        [
+          -36.25,
+          19.25,
+          5.25
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -35.0,
+        -27.0
+      ],
+      "voxels": 1410,
+      "centreLocal": [
+        -31.0,
+        11.75,
+        3.0
+      ],
+      "boundsLocal10_90": [
+        [
+          -34.75,
+          6.5,
+          0.75
+        ],
+        [
+          -28.0,
+          17.0,
+          5.25
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -27.0,
+        -19.0
+      ],
+      "voxels": 976,
+      "centreLocal": [
+        -23.5,
+        11.0,
+        3.0
+      ],
+      "boundsLocal10_90": [
+        [
+          -26.5,
+          6.5,
+          0.75
+        ],
+        [
+          -20.5,
+          15.5,
+          4.5
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -19.0,
+        -11.0
+      ],
+      "voxels": 752,
+      "centreLocal": [
+        -16.0,
+        9.5,
+        2.25
+      ],
+      "boundsLocal10_90": [
+        [
+          -19.0,
+          5.75,
+          0.75
+        ],
+        [
+          -12.25,
+          13.25,
+          3.75
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -11.0,
+        -3.0
+      ],
+      "voxels": 430,
+      "centreLocal": [
+        -7.75,
+        8.0,
+        2.25
+      ],
+      "boundsLocal10_90": [
+        [
+          -10.75,
+          5.75,
+          0.75
+        ],
+        [
+          -4.0,
+          11.0,
+          3.75
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        -3.0,
+        5.0
+      ],
+      "voxels": 171,
+      "centreLocal": [
+        -0.25,
+        7.25,
+        2.25
+      ],
+      "boundsLocal10_90": [
+        [
+          -2.5,
+          5.0,
+          1.5
+        ],
+        [
+          3.5,
+          8.75,
+          3.0
+        ]
+      ]
+    },
+    {
+      "southQRange": [
+        5.0,
+        13.0
+      ],
+      "voxels": 53,
+      "centreLocal": [
+        6.5,
+        5.75,
+        2.25
+      ],
+      "boundsLocal10_90": [
+        [
+          5.0,
+          5.0,
+          1.5
+        ],
+        [
+          10.100000000000003,
+          7.100000000000003,
+          3.0
+        ]
+      ]
+    }
+  ],
+  "perSource": [
+    {
+      "row": 47,
+      "greenMaskPixels": 55267,
+      "visibleVoxelCount": 51934,
+      "supportedVoxelCount": 29248
+    },
+    {
+      "row": 50,
+      "greenMaskPixels": 50841,
+      "visibleVoxelCount": 74429,
+      "supportedVoxelCount": 44022
+    },
+    {
+      "row": 53,
+      "greenMaskPixels": 42945,
+      "visibleVoxelCount": 95075,
+      "supportedVoxelCount": 49002
+    },
+    {
+      "row": 56,
+      "greenMaskPixels": 36678,
+      "visibleVoxelCount": 123735,
+      "supportedVoxelCount": 59116
+    },
+    {
+      "row": 59,
+      "greenMaskPixels": 28367,
+      "visibleVoxelCount": 151353,
+      "supportedVoxelCount": 62177
+    },
+    {
+      "row": 62,
+      "greenMaskPixels": 20067,
+      "visibleVoxelCount": 187406,
+      "supportedVoxelCount": 57534
+    },
+    {
+      "row": 65,
+      "greenMaskPixels": 14734,
+      "visibleVoxelCount": 240052,
+      "supportedVoxelCount": 61824
+    },
+    {
+      "row": 68,
+      "greenMaskPixels": 11732,
+      "visibleVoxelCount": 264976,
+      "supportedVoxelCount": 62759
+    }
+  ]
+}
