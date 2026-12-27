@@ -1,0 +1,113 @@
+{
+  "limits": "Night-only bounded trial on actual high-coverage Asia/Club material hit groups. Training amber color from four neighboring sources, not measured absolute flux or building-specific exact fixture survey. Approximate night source camera derived from four hand landmarks and existing ground, one reserved landmark; do not claim exact aligned pixel comparison. Original geometry and prior masts unchanged.",
+  "materials": [
+    {
+      "name": "1651 178410323 wall1 observed dusk atlas",
+      "oldEmissionStrength": 0.8799999952316284,
+      "newEmissionStrength": 0.5983999967575073,
+      "linearWarmTint": [
+        1,
+        0.455,
+        0.105
+      ]
+    },
+    {
+      "name": "1651 178410323 wall2 observed dusk atlas",
+      "oldEmissionStrength": 0.8799999952316284,
+      "newEmissionStrength": 0.5983999967575073,
+      "linearWarmTint": [
+        1,
+        0.455,
+        0.105
+      ]
+    },
+    {
+      "name": "1651 178410325 wall4 observed dusk atlas",
+      "oldEmissionStrength": 0.8799999952316284,
+      "newEmissionStrength": 0.5983999967575073,
+      "linearWarmTint": [
+        1,
+        0.455,
+        0.105
+      ]
+    },
+    {
+      "name": "1651 archival front roof-pediment",
+      "oldEmissionStrength": 0.8799999952316284,
+      "newEmissionStrength": 0.5983999967575073,
+      "linearWarmTint": [
+        1,
+        0.455,
+        0.105
+      ]
+    },
+    {
+      "name": "1651 archival front roof-pediment.001",
+      "oldEmissionStrength": 0.8799999952316284,
+      "newEmissionStrength": 0.5983999967575073,
+      "linearWarmTint": [
+        1,
+        0.455,
+        0.105
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "name": "1936 inferred amber architecture wash 0",
+      "sourceXYZ": [
+        73.38469443946427,
+        -1.2,
+        488.7875286845336
+      ],
+      "targetXYZ": [
+        67.32856750488281,
+        12.916509628295898,
+        485.2770690917969
+      ],
+      "estimatedPowerW": 5500.0
+    },
+    {
+      "name": "1936 inferred amber architecture wash 1",
+      "sourceXYZ": [
+        85.20987809000827,
+        -1.2,
+        469.1721705974465
+      ],
+      "targetXYZ": [
+        79.60491943359375,
+        11.63884162902832,
+        464.9787902832031
+      ],
+      "estimatedPowerW": 5500.0
+    },
+    {
+      "name": "1936 inferred amber architecture wash 2",
+      "sourceXYZ": [
+        73.24015747202156,
+        -1.2,
+        434.2661518666248
+      ],
+      "targetXYZ": [
+        68.0413818359375,
+        10.481040000915527,
+        429.5786437988281
+      ],
+      "estimatedPowerW": 5500.0
+    }
+  ],
+  "views": [
+    {
+      "name": "approx-night-source-baseline",
+      "actualSeconds": 52.82161211967468
+    },
+    {
+      "name": "approx-night-source-candidate",
+      "actualSeconds": 81.3651397228241
+    },
+    {
+      "name": "walking-north-candidate",
+      "actualSeconds": 82.899334192276
+    }
+  ]
+}

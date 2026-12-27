@@ -1,0 +1,74 @@
+{
+  "limits": "Fixed actual render pairs: colors from four nearby training photos as approximate appearance target; not same-coordinate source pixel error. Walking baseline differs in texture limit/adaptive threshold, approximate source pair matched exact settings. Source pose only hand-constrained with one reserved landmark. Ground statistic descriptive. No geometry changes.",
+  "sourceWarmNormalizedMedian": [
+    1.0,
+    0.7047563261480787,
+    0.27529448381536104
+  ],
+  "views": [
+    {
+      "view": "north-walking",
+      "fixedMaskPixels": 11778,
+      "baseline": {
+        "normalizedMedianRGB": [
+          1.0,
+          0.9349352960985231,
+          0.8881578947368421
+        ],
+        "targetHueL1": 0.2810141269573085,
+        "medianRGB": [
+          0.5098039215686274,
+          0.4745098039215686,
+          0.45098039215686275
+        ],
+        "groundMedianLuma": 0.1747670588235294
+      },
+      "candidate": {
+        "normalizedMedianRGB": [
+          1.0,
+          0.6422018348623854,
+          0.28205128205128205
+        ],
+        "targetHueL1": 0.023103763173871455,
+        "medianRGB": [
+          0.43137254901960786,
+          0.27450980392156865,
+          0.12156862745098039
+        ],
+        "groundMedianLuma": 0.1747670588235294
+      }
+    },
+    {
+      "view": "nearby-approx-source",
+      "fixedMaskPixels": 19739,
+      "baseline": {
+        "normalizedMedianRGB": [
+          1.0,
+          0.9342105263157895,
+          0.9032258064516129
+        ],
+        "targetHueL1": 0.28579517426798756,
+        "medianRGB": [
+          0.5058823529411764,
+          0.4666666666666667,
+          0.44313725490196076
+        ],
+        "groundMedianLuma": 0.06442823529411765
+      },
+      "candidate": {
+        "normalizedMedianRGB": [
+          1.0,
+          0.6356589147286822,
+          0.27586206896551724
+        ],
+        "targetHueL1": 0.023221665523184238,
+        "medianRGB": [
+          0.4235294117647059,
+          0.26666666666666666,
+          0.11372549019607843
+        ],
+        "groundMedianLuma": 0.06554509803921568
+      }
+    }
+  ]
+}
