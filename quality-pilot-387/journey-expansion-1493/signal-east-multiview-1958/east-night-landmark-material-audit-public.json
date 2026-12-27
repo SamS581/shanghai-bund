@@ -1,0 +1,450 @@
+{
+  "mode": "night",
+  "objects": {
+    "solid east context 164970992": {
+      "materialSlots": [
+        {
+          "name": "1701 coherent unsupported 1695 actual night 1672 projected 407 ",
+          "nodes": [],
+          "images": [
+            {
+              "name": "dusk-building-tint.png",
+              "packed": true,
+              "size": [
+                2048,
+                1
+              ]
+            }
+          ],
+          "groups": [
+            {
+              "name": "403 exact source visibility dusk",
+              "outputs": [
+                "Observed radiance",
+                "Supported weight"
+              ]
+            },
+            {
+              "name": "1673 three depth gated skyline sources",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            },
+            {
+              "name": "1695 actual multi-anchor night facade source",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            }
+          ],
+          "principled": {
+            "Metallic": 0.11999999731779099,
+            "Roughness": 0.3499999940395355,
+            "Emission Strength": 1.0
+          },
+          "outputSource": [
+            "Mix Shader.002"
+          ]
+        }
+      ],
+      "bounds": [
+        [
+          844.77001953125,
+          -380.3699951171875,
+          -3.4000000953674316
+        ],
+        [
+          844.77001953125,
+          -380.3699951171875,
+          181.60000610351562
+        ],
+        [
+          844.77001953125,
+          -323.8299865722656,
+          181.60000610351562
+        ],
+        [
+          844.77001953125,
+          -323.8299865722656,
+          -3.4000000953674316
+        ],
+        [
+          894.2000122070312,
+          -380.3699951171875,
+          -3.4000000953674316
+        ],
+        [
+          894.2000122070312,
+          -380.3699951171875,
+          181.60000610351562
+        ],
+        [
+          894.2000122070312,
+          -323.8299865722656,
+          181.60000610351562
+        ],
+        [
+          894.2000122070312,
+          -323.8299865722656,
+          -3.4000000953674316
+        ]
+      ]
+    },
+    "solid east context 448242492": {
+      "materialSlots": [
+        {
+          "name": "1701 coherent unsupported 1695 actual night 1672 projected 407 ",
+          "nodes": [],
+          "images": [
+            {
+              "name": "dusk-building-tint.png",
+              "packed": true,
+              "size": [
+                2048,
+                1
+              ]
+            }
+          ],
+          "groups": [
+            {
+              "name": "403 exact source visibility dusk",
+              "outputs": [
+                "Observed radiance",
+                "Supported weight"
+              ]
+            },
+            {
+              "name": "1673 three depth gated skyline sources",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            },
+            {
+              "name": "1695 actual multi-anchor night facade source",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            }
+          ],
+          "principled": {
+            "Metallic": 0.11999999731779099,
+            "Roughness": 0.3499999940395355,
+            "Emission Strength": 1.0
+          },
+          "outputSource": [
+            "Mix Shader.002"
+          ]
+        }
+      ],
+      "bounds": [
+        [
+          882.1400146484375,
+          -317.1499938964844,
+          -3.4000000953674316
+        ],
+        [
+          882.1400146484375,
+          -317.1499938964844,
+          176.60000610351562
+        ],
+        [
+          882.1400146484375,
+          -245.52999877929688,
+          176.60000610351562
+        ],
+        [
+          882.1400146484375,
+          -245.52999877929688,
+          -3.4000000953674316
+        ],
+        [
+          944.47998046875,
+          -317.1499938964844,
+          -3.4000000953674316
+        ],
+        [
+          944.47998046875,
+          -317.1499938964844,
+          176.60000610351562
+        ],
+        [
+          944.47998046875,
+          -245.52999877929688,
+          176.60000610351562
+        ],
+        [
+          944.47998046875,
+          -245.52999877929688,
+          -3.4000000953674316
+        ]
+      ]
+    },
+    "measured eastFacadeLandmarks": {
+      "materialSlots": [
+        {
+          "name": "1701 coherent unsupported 1695 actual night 1672 projected .001",
+          "nodes": [],
+          "images": [],
+          "groups": [
+            {
+              "name": "403 exact source visibility dusk",
+              "outputs": [
+                "Observed radiance",
+                "Supported weight"
+              ]
+            },
+            {
+              "name": "1673 three depth gated skyline sources",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            },
+            {
+              "name": "1695 actual multi-anchor night facade source",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            }
+          ],
+          "principled": {
+            "Metallic": 0.0,
+            "Roughness": 0.7200000286102295,
+            "Emission Strength": 1.0
+          },
+          "outputSource": [
+            "Mix Shader.002"
+          ]
+        }
+      ],
+      "bounds": [
+        [
+          735.4692993164062,
+          -466.21270751953125,
+          23.773681640625
+        ],
+        [
+          735.4692993164062,
+          -466.21270751953125,
+          255.76480102539062
+        ],
+        [
+          735.4692993164062,
+          -27.346511840820312,
+          255.76480102539062
+        ],
+        [
+          735.4692993164062,
+          -27.346511840820312,
+          23.773681640625
+        ],
+        [
+          1124.134033203125,
+          -466.21270751953125,
+          23.773681640625
+        ],
+        [
+          1124.134033203125,
+          -466.21270751953125,
+          255.76480102539062
+        ],
+        [
+          1124.134033203125,
+          -27.346511840820312,
+          255.76480102539062
+        ],
+        [
+          1124.134033203125,
+          -27.346511840820312,
+          23.773681640625
+        ]
+      ]
+    },
+    "measured upperLandmarks": {
+      "materialSlots": [
+        {
+          "name": "1701 coherent unsupported 1695 actual night 1672 projected .003",
+          "nodes": [],
+          "images": [],
+          "groups": [
+            {
+              "name": "403 exact source visibility dusk",
+              "outputs": [
+                "Observed radiance",
+                "Supported weight"
+              ]
+            },
+            {
+              "name": "1673 three depth gated skyline sources",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            },
+            {
+              "name": "1695 actual multi-anchor night facade source",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            }
+          ],
+          "principled": {
+            "Metallic": 0.0,
+            "Roughness": 0.7200000286102295,
+            "Emission Strength": 1.0
+          },
+          "outputSource": [
+            "Mix Shader.002"
+          ]
+        }
+      ],
+      "bounds": [
+        [
+          1406.531982421875,
+          -493.0291748046875,
+          260.0
+        ],
+        [
+          1406.531982421875,
+          -493.0291748046875,
+          639.615234375
+        ],
+        [
+          1406.531982421875,
+          -252.69259643554688,
+          639.615234375
+        ],
+        [
+          1406.531982421875,
+          -252.69259643554688,
+          260.0
+        ],
+        [
+          1672.6197509765625,
+          -493.0291748046875,
+          260.0
+        ],
+        [
+          1672.6197509765625,
+          -493.0291748046875,
+          639.615234375
+        ],
+        [
+          1672.6197509765625,
+          -252.69259643554688,
+          639.615234375
+        ],
+        [
+          1672.6197509765625,
+          -252.69259643554688,
+          260.0
+        ]
+      ]
+    },
+    "measured pearlLandmark": {
+      "materialSlots": [
+        {
+          "name": "1695 actual night 1672 projected 407 east dusk measured pearlLa",
+          "nodes": [],
+          "images": [],
+          "groups": [
+            {
+              "name": "403 exact source visibility dusk",
+              "outputs": [
+                "Observed radiance",
+                "Supported weight"
+              ]
+            },
+            {
+              "name": "1673 three depth gated skyline sources",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            },
+            {
+              "name": "1695 actual multi-anchor night facade source",
+              "outputs": [
+                "Color",
+                "Weight"
+              ]
+            }
+          ],
+          "principled": {
+            "Metallic": 0.0,
+            "Roughness": 0.7200000286102295,
+            "Emission Color": [
+              0.5099999904632568,
+              0.11999999731779099,
+              0.41999998688697815,
+              1.0
+            ],
+            "Emission Strength": 0.20000000298023224
+          },
+          "outputSource": [
+            "Mix Shader.002"
+          ]
+        }
+      ],
+      "bounds": [
+        [
+          859.4927978515625,
+          227.7031707763672,
+          71.19464874267578
+        ],
+        [
+          859.4927978515625,
+          227.7031707763672,
+          451.1837158203125
+        ],
+        [
+          859.4927978515625,
+          275.6953430175781,
+          451.1837158203125
+        ],
+        [
+          859.4927978515625,
+          275.6953430175781,
+          71.19464874267578
+        ],
+        [
+          907.4849853515625,
+          227.7031707763672,
+          71.19464874267578
+        ],
+        [
+          907.4849853515625,
+          227.7031707763672,
+          451.1837158203125
+        ],
+        [
+          907.4849853515625,
+          275.6953430175781,
+          451.1837158203125
+        ],
+        [
+          907.4849853515625,
+          275.6953430175781,
+          71.19464874267578
+        ]
+      ]
+    }
+  },
+  "modeEastMaterials": [
+    "1672 projected 407 east dusk measured eastFacadeLandmarks",
+    "1672 projected 407 east dusk measured pearlLandmark",
+    "1672 projected 407 east dusk measured upperLandmarks",
+    "1695 actual night 1672 projected 407 east dusk context glass cu",
+    "1695 actual night 1672 projected 407 east dusk context masonry ",
+    "1695 actual night 1672 projected 407 east dusk measured eastFac",
+    "1695 actual night 1672 projected 407 east dusk measured pearlLa",
+    "1695 actual night 1672 projected 407 east dusk measured upperLa",
+    "1695 actual night 1672 projected 407 east dusk Pearl structural"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "limits": "Selected dusk two-landmark geometry. Driver tests compare to manual angular material trial, same world coordinates and smoothstep. Lifelike overall scene remains incomplete.",
+  "geometry": {
+    "1965 selected green upper landmark physical planes": {
+      "vertices": 3350,
+      "polygons": 6434,
+      "meshSHA256": "7d5b2906e7961224265e1e38138413796d7ba23b8cdbcfd2fe4902db83bc9e50",
+      "matrixWorld": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "1965 gold tower physical cylindrical facade": {
+      "vertices": 2093,
+      "polygons": 1920,
+      "meshSHA256": "4304e8303474f17e76ce72147d2e1d27126d132507a5c1283739157af4e7148d",
+      "matrixWorld": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "1965 inferred gold tower low stone pedestal": {
+      "vertices": 256,
+      "polygons": 130,
+      "meshSHA256": "1e4e2985ae4dc45e2788183cbe048cc6bba7f7594ab8492fec9e8a4b917cc7fc",
+      "matrixWorld": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          856.7920532226562
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -370.4837341308594
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.9514214396476746
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "1965 inferred curved gold roof lip": {
+      "vertices": 256,
+      "polygons": 130,
+      "meshSHA256": "ce5f54d028a6316919fe333a76a9e031afe6a22f2cf45439c56f64741e49ac8b",
+      "matrixWorld": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          856.7920532226562
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -370.4837341308594
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          164.66636657714844
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "driverTests": [
+    {
+      "row": 52,
+      "expectedStationGreen": 516.6829015632485,
+      "expectedStationGold": 516.6829015632485,
+      "seconds": 41.32096219062805,
+      "meanAbsoluteRGB255": 0.0,
+      "changedPixelFraction": 0.0,
+      "maxRGBDifference": 0.0
+    },
+    {
+      "row": 70,
+      "expectedStationGreen": 584.9849850251017,
+      "expectedStationGold": 584.9849850251017,
+      "seconds": 30.18522882461548,
+      "meanAbsoluteRGB255": 0.0,
+      "changedPixelFraction": 0.0,
+      "maxRGBDifference": 0.0
+    }
+  ]
+}
