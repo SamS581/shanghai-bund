@@ -1,0 +1,34 @@
+{
+  "variants": [
+    "prior",
+    "matched stone",
+    "matched stone plus corrected rail and crest"
+  ],
+  "rows": [
+    {
+      "row": 64,
+      "wholeCropMAE": [
+        47.44329061522878,
+        42.006359272471045,
+        43.226577707314924
+      ]
+    },
+    {
+      "row": 66,
+      "wholeCropMAE": [
+        44.98562422604976,
+        35.8425081616571,
+        38.905181245074864
+      ]
+    },
+    {
+      "row": 70,
+      "wholeCropMAE": [
+        51.4385775862069,
+        49.07546455938697,
+        50.028831417624524
+      ]
+    }
+  ],
+  "limits": "Three unchanged previously held-out independent source crops; no reserve fitting. Local correction, walking transition must be checked."
+}

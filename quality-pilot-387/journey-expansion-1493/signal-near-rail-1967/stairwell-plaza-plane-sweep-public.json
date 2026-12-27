@@ -1,0 +1,37 @@
+{
+  "trainingPair": [
+    67,
+    68
+  ],
+  "thirdTrainingPhoto": 69,
+  "searchVolumeM": [
+    -4,
+    7,
+    0.35,
+    5.6
+  ],
+  "bestPlaneHeightAtOriginM": -2.6250000000000013,
+  "alongSlope": 0.0375,
+  "crossSlope": -0.11999999999999997,
+  "trainingOverlapSamples": 1328,
+  "trainingMAE": 14.272092819213867,
+  "trainingCorrelation": 0.8188955457840438,
+  "baselineFlatRailFootPlane": [
+    -2.835992948765188,
+    0.0,
+    0.0
+  ],
+  "referencePair68_69Baseline": [
+    19.231053413620113,
+    1452,
+    16.359943389892578,
+    0.4603825466384675
+  ],
+  "referencePair68_69Fitted": [
+    17.295304743986403,
+    2131,
+    15.210087776184082,
+    0.5391493037931886
+  ],
+  "limits": "Actual masked source RGB, two-view plane sweep. Third training image not used in fitting. Fixed final reserves not accessed. Support mask area and texture ambiguities may affect estimated slope."
+}
