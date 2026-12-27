@@ -1,0 +1,3 @@
+# Checkpoint 877 — Huarong roof landmark fit
+
+Four native calibrated training views triangulate the visible pyramid apex at local [260.735, 50.833, 722.539]m, which lies inside the exact mapped Huarong footprint. Three separate local reserve apex residuals 1.07, 1.16, 1.86px. Two eave/junction landmark estimates also fall inside the footprint but differ vertically (43.57 and 48.19m) and are not assumed to form a level eave plane. The apex and one roof junction are well-supported; use conservative physical roof and visible stone wall candidates, then actual global independent renders. Prior 32.35m rectangular proxy clearly omits rooftop structure. No selected scene changes in this preparation checkpoint.
