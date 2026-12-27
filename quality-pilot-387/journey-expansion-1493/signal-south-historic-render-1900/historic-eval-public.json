@@ -1,0 +1,112 @@
+{
+  "limits": "Fixed ROIs and approximate hand-marked independent roof points; no holdout imagery used to fit candidate; nearest roof corner correspondences approximate. Pixel error not photorealism.",
+  "results": [
+    {
+      "row": 74,
+      "wholeMAE": [
+        0.11674302816390991,
+        0.11404940485954285
+      ],
+      "roofFixedROI": [
+        820,
+        168,
+        1005,
+        260
+      ],
+      "roofMAE": [
+        0.16396266222000122,
+        0.1306716501712799
+      ],
+      "landmarks": {
+        "apex": {
+          "candidateErrorPx": 1.4667944365148156,
+          "oldErrorPx": 4.644773130270405
+        },
+        "left": {
+          "candidateErrorPx": 4.040519209778893,
+          "oldErrorPx": 10.952934899067861
+        },
+        "near": {
+          "candidateErrorPx": 7.145948705331788,
+          "oldErrorPx": 38.436596159596924
+        },
+        "dome": {
+          "candidateErrorPx": 3.533951467116315,
+          "oldErrorPx": null
+        }
+      },
+      "wholeImprovementPct": 2.3073097783493757,
+      "roofImprovementPct": 20.304020194580772
+    },
+    {
+      "row": 76,
+      "wholeMAE": [
+        0.14346233010292053,
+        0.13920387625694275
+      ],
+      "roofFixedROI": [
+        843,
+        144,
+        1080,
+        245
+      ],
+      "roofMAE": [
+        0.21172882616519928,
+        0.1743059754371643
+      ],
+      "landmarks": {
+        "apex": {
+          "candidateErrorPx": 4.086799969251104,
+          "oldErrorPx": 2.74075380848997
+        },
+        "left": {
+          "candidateErrorPx": 1.2805390184870156,
+          "oldErrorPx": 6.434158263691308
+        },
+        "near": {
+          "candidateErrorPx": 8.459059326346779,
+          "oldErrorPx": 38.13549918471897
+        },
+        "dome": {
+          "candidateErrorPx": 3.2627656455289205,
+          "oldErrorPx": null
+        }
+      },
+      "wholeImprovementPct": 2.9683428694645797,
+      "roofImprovementPct": 17.6748964256932
+    },
+    {
+      "row": 80,
+      "wholeMAE": [
+        0.1313529908657074,
+        0.12848371267318726
+      ],
+      "roofFixedROI": [
+        890,
+        95,
+        1100,
+        192
+      ],
+      "roofMAE": [
+        0.1859380453824997,
+        0.15634506940841675
+      ],
+      "landmarks": {
+        "apex": {
+          "candidateErrorPx": 4.912007252166253,
+          "oldErrorPx": 15.619125657209434
+        },
+        "left": {
+          "candidateErrorPx": 12.438122435724042,
+          "oldErrorPx": 9.094807467803886
+        },
+        "near": {
+          "candidateErrorPx": 10.283744996836168,
+          "oldErrorPx": 37.61399195087866
+        }
+      },
+      "wholeImprovementPct": 2.1844026341612865,
+      "roofImprovementPct": 15.91550342115633
+    }
+  ]
+}
