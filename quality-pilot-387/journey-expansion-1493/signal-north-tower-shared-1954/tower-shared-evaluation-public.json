@@ -1,0 +1,55 @@
+{
+  "limits": "Local reserve source-defined tower rectangles; actual dusk raw renders. Row57 baseline is original selected CP937. Row45 earlier empty baseline uses provisional global-balanced water but tower-region area above shore is not materially affected; other whole scene comparisons not directly attributed. Day/night same geometry, appearance unverified against same construction date.",
+  "sourceTests": [
+    {
+      "row": 57,
+      "priorMAE": 0.14006507335058266,
+      "candidateMAE": 0.07565717135301067,
+      "improvementPct": 45.98427035150948
+    },
+    {
+      "row": 45,
+      "priorMAE": 0.14464572294395583,
+      "candidateMAE": 0.06226454001811059,
+      "improvementPct": 56.953763477517064
+    }
+  ],
+  "sharedModes": {
+    "day": {
+      "exactGeometryAndMatrixHashes": true,
+      "actualViews": [
+        {
+          "name": "eye-north",
+          "seconds": 48.71774935722351
+        }
+      ]
+    },
+    "dusk": {
+      "exactGeometryAndMatrixHashes": true,
+      "actualViews": [
+        {
+          "name": "source57",
+          "seconds": 73.78037619590759
+        },
+        {
+          "name": "source45",
+          "seconds": 73.0303122997284
+        },
+        {
+          "name": "eye-north",
+          "seconds": 67.4235737323761
+        }
+      ]
+    },
+    "night": {
+      "exactGeometryAndMatrixHashes": true,
+      "actualViews": [
+        {
+          "name": "eye-north",
+          "seconds": 56.47564077377319
+        }
+      ]
+    }
+  },
+  "select": true
+}

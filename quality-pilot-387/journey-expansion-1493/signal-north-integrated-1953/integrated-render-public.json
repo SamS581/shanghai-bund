@@ -1,0 +1,48 @@
+{
+  "limits": "Actual same-camera raw renders with tower and directional water, and translated actual walking eye. Angular water proxy is approximate; roof details inferred from training landmarks; no exact surveyed tower identity. Existing path geometry unchanged.",
+  "water": {
+    "limits": "Smooth world-directional proxy bound to source-training north heading. Prior physical shader preserved outside angular support. Not an optical model or true wave simulation. No position-dependent switch.",
+    "northSupportDotRange": [
+      0.8,
+      0.92
+    ],
+    "mixName": "1953 angular water appearance"
+  },
+  "roof": {
+    "removedGenericObjects": 18,
+    "newVisualObjects": 12,
+    "names": [
+      "1953 source-bounded visual roof tall upright",
+      "1953 source-bounded visual roof slant far jib",
+      "1953 source-bounded visual roof slant lower chord",
+      "1953 source-bounded visual roof decorative brace",
+      "1953 source-bounded visual roof decorative brace.001",
+      "1953 source-bounded visual roof decorative brace.002",
+      "1953 source-bounded visual roof decorative brace.003",
+      "1953 source-bounded visual roof decorative brace.004",
+      "1953 source-bounded visual roof short reverse silhouette",
+      "1953 source-bounded visual roof low upright",
+      "1953 source-bounded visual roof smaller angled silhouette",
+      "1953 source-bounded visual roof thin hanging line"
+    ],
+    "limits": "Six training views constrain visible decorative silhouette. Unseen details inferred, no functional construction."
+  },
+  "views": [
+    {
+      "name": "source57-integrated",
+      "seconds": 91.61407566070557
+    },
+    {
+      "name": "source45-integrated",
+      "seconds": 82.88022828102112
+    },
+    {
+      "name": "source62-water-crop",
+      "seconds": 25.149649143218994
+    },
+    {
+      "name": "eye-north-integrated",
+      "seconds": 74.69060587882996
+    }
+  ]
+}

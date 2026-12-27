@@ -1,0 +1,43 @@
+{
+  "limits": "Actual raw local reserve full renders plus one crop. Same source-defined water common supports as prior; geometry now also includes tower, so minor secondary reflections may differ. No reserve fit; prior whole-project source use unknown.",
+  "water": [
+    {
+      "row": 57,
+      "priorMAE": 0.06579730274269742,
+      "integratedMAE": 0.04006379804111227,
+      "improvementPct": 39.11027295787016
+    },
+    {
+      "row": 62,
+      "priorMAE": 0.08485393147157852,
+      "integratedMAE": 0.03948690334719747,
+      "improvementPct": 53.46485111249861
+    },
+    {
+      "row": 45,
+      "priorMAE": 0.04907923351158645,
+      "integratedMAE": 0.0639621212121212,
+      "improvementPct": -30.324205648039026
+    }
+  ],
+  "tower": [
+    {
+      "row": 57,
+      "emptyPriorMAE": 0.14006589085498697,
+      "genericRoofTowerMAE": 0.07480410550711841,
+      "integratedMAE": 0.07567433894550106,
+      "improvementVsEmptyPct": 45.97232882069181,
+      "improvementVsGenericRoofPct": -1.1633498355245162
+    },
+    {
+      "row": 45,
+      "emptyPriorMAE": 0.14464572294395583,
+      "genericRoofTowerMAE": 0.06278902964935403,
+      "integratedMAE": 0.06227350565283269,
+      "improvementVsEmptyPct": 56.94756513681289,
+      "improvementVsGenericRoofPct": 0.8210415090029
+    }
+  ],
+  "waterSelect": false,
+  "towerSelect": true
+}
