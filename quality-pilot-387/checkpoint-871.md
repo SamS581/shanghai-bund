@@ -1,0 +1,3 @@
+# Checkpoint 871 — Reject inaccurate stair terminal variants
+
+Two actual local reserve views 69 and 70 (not used in fitting) evaluated separately for staggered lower corridor paving and brushed divider, then combined with bounded terminal block and coping. Material-only lower-floor raw color error rose from 0.11187 to 0.11705 and 0.12859 to 0.13255. The combined geometry reduced broad cavity error by 4.93% in 69 but increased it by 15.57% in 70 and visibly obscured the lower corridor while intersecting a visitor. Reject both; keep previous CP867 dusk, CP868 day, CP870 night. The larger real block still needs a better reconstruction. Exact prior closure and path preserved. All private source and derived imagery remains owner-only.

@@ -1,0 +1,91 @@
+{
+  "limits": "Same local independent reserve 69/70 and frozen cavity polygons as CP867. Source-specific illumination/crowds differ; not whole scene realism.",
+  "rows": [
+    {
+      "localReserve": 69,
+      "regionPolygon": [
+        [
+          470,
+          148
+        ],
+        [
+          610,
+          148
+        ],
+        [
+          760,
+          400
+        ],
+        [
+          840,
+          590
+        ],
+        [
+          625,
+          590
+        ],
+        [
+          520,
+          360
+        ]
+      ],
+      "pixels": 88619,
+      "variants": {
+        "CP867": {
+          "rawCavityMAE": 0.1505375991973276,
+          "broad5pxCavityMAE": 0.10270793875065694,
+          "wholeFrameMAE": 0.14279412099882688
+        },
+        "material-only": {
+          "rawCavityMAE": 0.1515663993624171,
+          "broad5pxCavityMAE": 0.10415593219486838,
+          "wholeFrameMAE": 0.14302289034132168
+        },
+        "terminal-geometry": {
+          "rawCavityMAE": 0.1462128947841413,
+          "broad5pxCavityMAE": 0.09764017267337981,
+          "wholeFrameMAE": 0.13877868945868946
+        }
+      }
+    },
+    {
+      "localReserve": 70,
+      "regionPolygon": [
+        [
+          515,
+          220
+        ],
+        [
+          650,
+          220
+        ],
+        [
+          730,
+          492
+        ],
+        [
+          480,
+          492
+        ]
+      ],
+      "pixels": 52825,
+      "variants": {
+        "CP867": {
+          "rawCavityMAE": 0.19600614929675922,
+          "broad5pxCavityMAE": 0.12126484195890193,
+          "wholeFrameMAE": 0.17531785039941902
+        },
+        "material-only": {
+          "rawCavityMAE": 0.1969901605065437,
+          "broad5pxCavityMAE": 0.12188807183634041,
+          "wholeFrameMAE": 0.17541668510139097
+        },
+        "terminal-geometry": {
+          "rawCavityMAE": 0.21091335616120563,
+          "broad5pxCavityMAE": 0.1401494993956991,
+          "wholeFrameMAE": 0.1751060298307357
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "limits": "Local floor masks based on actual source lower corridor, not entire route or registered photometry. Both material-only views worsen; terminal geometry causes reserve70 occlusion error and visually intersects a visitor. Rejected.",
+  "rows": [
+    {
+      "localReserve": 69,
+      "regionPolygon": [
+        [
+          551,
+          389
+        ],
+        [
+          658,
+          389
+        ],
+        [
+          681,
+          428
+        ],
+        [
+          770,
+          544
+        ],
+        [
+          794,
+          648
+        ],
+        [
+          660,
+          648
+        ]
+      ],
+      "pixels": 35152,
+      "variants": {
+        "prior": {
+          "rawMAE": 0.1118692750958675,
+          "broad5pxMAE": 0.0961025115269711
+        },
+        "material": {
+          "rawMAE": 0.1170480542391437,
+          "broad5pxMAE": 0.10290035897581597
+        },
+        "terminal": {
+          "rawMAE": 0.09619969744839217,
+          "broad5pxMAE": 0.08205325283562921
+        }
+      }
+    },
+    {
+      "localReserve": 70,
+      "regionPolygon": [
+        [
+          518,
+          421
+        ],
+        [
+          650,
+          421
+        ],
+        [
+          662,
+          447
+        ],
+        [
+          585,
+          450
+        ],
+        [
+          589,
+          518
+        ],
+        [
+          516,
+          527
+        ]
+      ],
+      "pixels": 9186,
+      "variants": {
+        "prior": {
+          "rawMAE": 0.12858911472274517,
+          "broad5pxMAE": 0.10766714041810962
+        },
+        "material": {
+          "rawMAE": 0.1325499588034648,
+          "broad5pxMAE": 0.1123611163306952
+        },
+        "terminal": {
+          "rawMAE": 0.2834596266839706,
+          "broad5pxMAE": 0.2694134419335021
+        }
+      }
+    }
+  ]
+}
