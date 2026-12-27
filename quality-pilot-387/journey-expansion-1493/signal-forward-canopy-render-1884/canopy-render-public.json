@@ -1,0 +1,427 @@
+{
+  "limits": "Training-only approximate foliage visual hull and camera tracks guide linked existing physical tree meshes with spatial variation. Root support checked on generated lower stone strip, not surveyed planting beds. No new walkable route.",
+  "cropXYXY": [
+    465,
+    125,
+    1100,
+    585
+  ],
+  "reserves": [
+    74,
+    78,
+    82
+  ],
+  "views": [
+    {
+      "label": "74-baseline",
+      "seconds": 17.958603382110596
+    },
+    {
+      "label": "78-baseline",
+      "seconds": 17.192854166030884
+    },
+    {
+      "label": "82-baseline",
+      "seconds": 19.8422908782959
+    },
+    {
+      "label": "74-candidate",
+      "seconds": 19.25654625892639
+    },
+    {
+      "label": "78-candidate",
+      "seconds": 24.951277494430542
+    },
+    {
+      "label": "82-candidate",
+      "seconds": 23.247620105743408
+    },
+    {
+      "label": "eye-forward",
+      "seconds": 47.815396785736084
+    },
+    {
+      "label": "eye-forward-optional",
+      "seconds": 43.21890187263489
+    }
+  ],
+  "placements": [
+    {
+      "stationM": 1.5,
+      "rootXZ": [
+        245.69372605375514,
+        610.8933576923439
+      ],
+      "rootY": -4.776914596557617,
+      "inlandDistanceM": 5.75,
+      "roadBoundaryInlandM": 9.75,
+      "roadRootClearanceM": 4.0,
+      "prototype": "A",
+      "scaleXYZ": [
+        0.8152941176313655,
+        0.8368001612032399,
+        0.8880562125588746
+      ],
+      "rotationZ": 1.6804760549270812,
+      "topWorldY": 10.691556140931189,
+      "trainingHullCells": 4629,
+      "nearbyTrainingTracks": 2,
+      "objects": [
+        "1884 roadside 00 branches",
+        "1884 roadside 00 leaves"
+      ]
+    },
+    {
+      "stationM": 10.0,
+      "rootXZ": [
+        251.90552306729077,
+        616.7809359604122
+      ],
+      "rootY": -4.435747146606445,
+      "inlandDistanceM": 4.75,
+      "roadBoundaryInlandM": 8.75,
+      "roadRootClearanceM": 4.0,
+      "prototype": "B",
+      "scaleXYZ": [
+        0.9315330496335377,
+        0.8767816207844534,
+        1.110039046873635
+      ],
+      "rotationZ": -0.022757852465968842,
+      "topWorldY": 12.377045480914369,
+      "trainingHullCells": 8435,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1884 roadside 01 branches",
+        "1884 roadside 01 leaves"
+      ]
+    },
+    {
+      "stationM": 18.5,
+      "rootXZ": [
+        256.58131428445466,
+        623.9494069615039
+      ],
+      "rootY": -4.101398468017578,
+      "inlandDistanceM": 5.75,
+      "roadBoundaryInlandM": 8.75,
+      "roadRootClearanceM": 3.0,
+      "prototype": "A",
+      "scaleXYZ": [
+        0.9343766191064348,
+        1.1108510768189346,
+        1.0185616214623663
+      ],
+      "rotationZ": -0.7404292794395215,
+      "topWorldY": 13.64026068948224,
+      "trainingHullCells": 8567,
+      "nearbyTrainingTracks": 1,
+      "objects": [
+        "1884 roadside 02 branches",
+        "1884 roadside 02 leaves"
+      ]
+    },
+    {
+      "stationM": 27.0,
+      "rootXZ": [
+        262.7931112979902,
+        629.8369852295722
+      ],
+      "rootY": -3.804271697998047,
+      "inlandDistanceM": 4.75,
+      "roadBoundaryInlandM": 7.75,
+      "roadRootClearanceM": 3.0,
+      "prototype": "B",
+      "scaleXYZ": [
+        0.8012375926915477,
+        0.9919928646250045,
+        1.1422012474617642
+      ],
+      "rotationZ": 2.3236776499152203,
+      "topWorldY": 13.49565371143337,
+      "trainingHullCells": 8292,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1884 roadside 03 branches",
+        "1884 roadside 03 leaves"
+      ]
+    },
+    {
+      "stationM": 35.5,
+      "rootXZ": [
+        267.4689025151541,
+        637.0054562306639
+      ],
+      "rootY": -3.5768203735351562,
+      "inlandDistanceM": 5.75,
+      "roadBoundaryInlandM": 7.75,
+      "roadRootClearanceM": 2.0,
+      "prototype": "B",
+      "scaleXYZ": [
+        0.9292233817431891,
+        0.7892755419954407,
+        1.0083444584299484
+      ],
+      "rotationZ": 0.00820214047068113,
+      "topWorldY": 11.695693079428464,
+      "trainingHullCells": 7983,
+      "nearbyTrainingTracks": 9,
+      "objects": [
+        "1884 roadside 04 branches",
+        "1884 roadside 04 leaves"
+      ]
+    },
+    {
+      "stationM": 44.0,
+      "rootXZ": [
+        272.91269663050383,
+        643.533480865244
+      ],
+      "rootY": -3.4488258361816406,
+      "inlandDistanceM": 5.75,
+      "roadBoundaryInlandM": 7.75,
+      "roadRootClearanceM": 2.0,
+      "prototype": "A",
+      "scaleXYZ": [
+        0.8272889173188045,
+        0.9478782166502142,
+        0.8796216062807011
+      ],
+      "rotationZ": 1.0128821201656981,
+      "topWorldY": 11.872728007363904,
+      "trainingHullCells": 8161,
+      "nearbyTrainingTracks": 3,
+      "objects": [
+        "1884 roadside 05 branches",
+        "1884 roadside 05 leaves"
+      ]
+    },
+    {
+      "stationM": 52.5,
+      "rootXZ": [
+        278.3564907458536,
+        650.061505499824
+      ],
+      "rootY": -3.4300003051757812,
+      "inlandDistanceM": 5.75,
+      "roadBoundaryInlandM": 7.75,
+      "roadRootClearanceM": 2.0,
+      "prototype": "A",
+      "scaleXYZ": [
+        0.9734841619347492,
+        1.039485618365093,
+        0.9251591313597843
+      ],
+      "rotationZ": -0.0023959390159142835,
+      "topWorldY": 12.684741924624944,
+      "trainingHullCells": 8374,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1884 roadside 06 branches",
+        "1884 roadside 06 leaves"
+      ]
+    },
+    {
+      "stationM": 61.0,
+      "rootXZ": [
+        283.80028486120335,
+        656.589530134404
+      ],
+      "rootY": -3.4300003051757812,
+      "inlandDistanceM": 5.75,
+      "roadBoundaryInlandM": 7.75,
+      "roadRootClearanceM": 2.0,
+      "prototype": "B",
+      "scaleXYZ": [
+        0.8556304931401839,
+        1.0090275957553012,
+        1.0283189923131622
+      ],
+      "rotationZ": 1.5179958822656934,
+      "topWorldY": 12.145049979222465,
+      "trainingHullCells": 8481,
+      "nearbyTrainingTracks": 1,
+      "objects": [
+        "1884 roadside 07 branches",
+        "1884 roadside 07 leaves"
+      ]
+    },
+    {
+      "stationM": 69.5,
+      "rootXZ": [
+        289.24407897655306,
+        663.117554768984
+      ],
+      "rootY": -3.4300003051757812,
+      "inlandDistanceM": 5.75,
+      "roadBoundaryInlandM": 7.75,
+      "roadRootClearanceM": 2.0,
+      "prototype": "A",
+      "scaleXYZ": [
+        1.0167151290485557,
+        0.833082343230613,
+        0.8840410268201832
+      ],
+      "rotationZ": -2.8486033888434976,
+      "topWorldY": 11.968532536235964,
+      "trainingHullCells": 8624,
+      "nearbyTrainingTracks": 3,
+      "objects": [
+        "1884 roadside 08 branches",
+        "1884 roadside 08 leaves"
+      ]
+    },
+    {
+      "stationM": 78.0,
+      "rootXZ": [
+        295.45587599008866,
+        669.0051330370524
+      ],
+      "rootY": -3.4300003051757812,
+      "inlandDistanceM": 4.75,
+      "roadBoundaryInlandM": 7.75,
+      "roadRootClearanceM": 3.0,
+      "prototype": "B",
+      "scaleXYZ": [
+        0.9063910196589592,
+        0.9324298194492326,
+        1.0639578857842258
+      ],
+      "rotationZ": 0.9864777083997112,
+      "topWorldY": 12.684841193856656,
+      "trainingHullCells": 8788,
+      "nearbyTrainingTracks": 1,
+      "objects": [
+        "1884 roadside 09 branches",
+        "1884 roadside 09 leaves"
+      ]
+    },
+    {
+      "stationM": 86.5,
+      "rootXZ": [
+        300.89967010543836,
+        675.5331576716324
+      ],
+      "rootY": -3.4300003051757812,
+      "inlandDistanceM": 4.75,
+      "roadBoundaryInlandM": 6.75,
+      "roadRootClearanceM": 2.0,
+      "prototype": "B",
+      "scaleXYZ": [
+        0.862616150834046,
+        0.9973456374626755,
+        1.067334852395264
+      ],
+      "rotationZ": 0.8653999674165531,
+      "topWorldY": 12.735989159778534,
+      "trainingHullCells": 8998,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1884 roadside 10 branches",
+        "1884 roadside 10 leaves"
+      ]
+    },
+    {
+      "stationM": 95.0,
+      "rootXZ": [
+        307.111467118974,
+        681.4207359397005
+      ],
+      "rootY": -3.4300003051757812,
+      "inlandDistanceM": 3.75,
+      "roadBoundaryInlandM": 6.75,
+      "roadRootClearanceM": 3.0,
+      "prototype": "A",
+      "scaleXYZ": [
+        0.8651048356456463,
+        0.8105208298834732,
+        0.9268069895426561
+      ],
+      "rotationZ": -1.3799953993421696,
+      "topWorldY": 12.713444889280566,
+      "trainingHullCells": 9229,
+      "nearbyTrainingTracks": 1,
+      "objects": [
+        "1884 roadside 11 branches",
+        "1884 roadside 11 leaves"
+      ]
+    },
+    {
+      "stationM": 103.5,
+      "rootXZ": [
+        312.5552612343237,
+        687.9487605742805
+      ],
+      "rootY": -3.4299964904785156,
+      "inlandDistanceM": 3.75,
+      "roadBoundaryInlandM": 6.75,
+      "roadRootClearanceM": 3.0,
+      "prototype": "A",
+      "scaleXYZ": [
+        0.8818068235781289,
+        0.9674625200732054,
+        0.931562738783327
+      ],
+      "rotationZ": 2.157574522667095,
+      "topWorldY": 12.796285991667293,
+      "trainingHullCells": 9558,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1884 roadside 12 branches",
+        "1884 roadside 12 leaves"
+      ]
+    },
+    {
+      "stationM": 112.0,
+      "rootXZ": [
+        317.2310524514876,
+        695.1172315753723
+      ],
+      "rootY": -3.4300003051757812,
+      "inlandDistanceM": 4.75,
+      "roadBoundaryInlandM": 6.75,
+      "roadRootClearanceM": 2.0,
+      "prototype": "B",
+      "scaleXYZ": [
+        1.0274732446450938,
+        0.9507864613773813,
+        1.06843717245651
+      ],
+      "rotationZ": 2.755025639443936,
+      "topWorldY": 12.7526850396677,
+      "trainingHullCells": 9902,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1884 roadside 13 branches",
+        "1884 roadside 13 leaves"
+      ]
+    },
+    {
+      "stationM": 120.5,
+      "rootXZ": [
+        322.67484656683735,
+        701.6452562099524
+      ],
+      "rootY": -3.4300003051757812,
+      "inlandDistanceM": 4.75,
+      "roadBoundaryInlandM": 6.75,
+      "roadRootClearanceM": 2.0,
+      "prototype": "A",
+      "scaleXYZ": [
+        0.8017222208809767,
+        0.8261610654355362,
+        0.9590724368398338
+      ],
+      "rotationZ": -0.30631482160405765,
+      "topWorldY": 13.275455627216026,
+      "trainingHullCells": 10243,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1884 roadside 14 branches",
+        "1884 roadside 14 leaves"
+      ]
+    }
+  ],
+  "linkedPrototypeCount": 2,
+  "inferredTreeCount": 15
+}

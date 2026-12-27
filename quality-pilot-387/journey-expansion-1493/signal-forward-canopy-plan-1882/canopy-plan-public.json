@@ -1,0 +1,317 @@
+{
+  "limits": "Color-based training-only silhouette intersections in source-mast anchored roadside corridor + 3-view feature tracks. Vegetation can occlude itself; depth not uniquely measured. Plan for linked static physical canopy instances, not surveyed trunks or a literal complete visual hull. No reserve data used.",
+  "gridCellM": 0.5,
+  "candidateCells": 278616,
+  "supportedCells": 188994,
+  "strictlyGreenTrackCount": 21,
+  "plannedRootCount": 15,
+  "plan": [
+    {
+      "stationM": 1.5,
+      "rootXZ": [
+        244.8105227208414,
+        611.6298710138324
+      ],
+      "rootInlandFromMastLineM": 6.900000000000004,
+      "observedHullY": [
+        2.5,
+        6.0,
+        10.0
+      ],
+      "observedInlandPercentilesM": [
+        2.0000000000000133,
+        9.49999999999998
+      ],
+      "hullCellCount": 4629,
+      "nearbyTrackCount": 2
+    },
+    {
+      "stationM": 10.0,
+      "rootXZ": [
+        248.33430959072635,
+        619.7590115646917
+      ],
+      "rootInlandFromMastLineM": 9.400000000000055,
+      "observedHullY": [
+        2.5,
+        6.5,
+        11.5
+      ],
+      "observedInlandPercentilesM": [
+        2.999999999999978,
+        12.5
+      ],
+      "hullCellCount": 8435,
+      "nearbyTrackCount": 0
+    },
+    {
+      "stationM": 18.5,
+      "rootXZ": [
+        253.3941022569832,
+        626.6072593825276
+      ],
+      "rootInlandFromMastLineM": 9.900000000000057,
+      "observedHullY": [
+        2.5,
+        6.5,
+        12.5
+      ],
+      "observedInlandPercentilesM": [
+        2.9999999999999747,
+        12.999999999999961
+      ],
+      "hullCellCount": 8567,
+      "nearbyTrackCount": 1
+    },
+    {
+      "stationM": 27.0,
+      "rootXZ": [
+        258.7610960825143,
+        633.1993286537587
+      ],
+      "rootInlandFromMastLineM": 10.0,
+      "observedHullY": [
+        2.5,
+        6.5,
+        12.5
+      ],
+      "observedInlandPercentilesM": [
+        2.500000000000031,
+        12.999999999999968
+      ],
+      "hullCellCount": 8292,
+      "nearbyTrackCount": 0
+    },
+    {
+      "stationM": 35.5,
+      "rootXZ": [
+        264.6656919367756,
+        639.3430854684317
+      ],
+      "rootInlandFromMastLineM": 9.40000000000006,
+      "observedHullY": [
+        2.5,
+        6.5,
+        10.5
+      ],
+      "observedInlandPercentilesM": [
+        2.5000000000000218,
+        12.999999999999947
+      ],
+      "hullCellCount": 7983,
+      "nearbyTrackCount": 9
+    },
+    {
+      "stationM": 44.0,
+      "rootXZ": [
+        270.1094860521253,
+        645.8711101030118
+      ],
+      "rootInlandFromMastLineM": 9.400000000000057,
+      "observedHullY": [
+        2.5,
+        6.5,
+        11.0
+      ],
+      "observedInlandPercentilesM": [
+        2.5000000000000284,
+        12.500000000000014
+      ],
+      "hullCellCount": 8161,
+      "nearbyTrackCount": 3
+    },
+    {
+      "stationM": 52.5,
+      "rootXZ": [
+        275.16927871838215,
+        652.7193579208476
+      ],
+      "rootInlandFromMastLineM": 9.899999999999974,
+      "observedHullY": [
+        2.5,
+        6.5,
+        11.5
+      ],
+      "observedInlandPercentilesM": [
+        2.500000000000029,
+        12.500000000000023
+      ],
+      "hullCellCount": 8374,
+      "nearbyTrackCount": 0
+    },
+    {
+      "stationM": 61.0,
+      "rootXZ": [
+        280.6130728337319,
+        659.2473825554276
+      ],
+      "rootInlandFromMastLineM": 9.899999999999984,
+      "observedHullY": [
+        2.5,
+        6.5,
+        11.5
+      ],
+      "observedInlandPercentilesM": [
+        2.5000000000000355,
+        12.50000000000002
+      ],
+      "hullCellCount": 8481,
+      "nearbyTrackCount": 1
+    },
+    {
+      "stationM": 69.5,
+      "rootXZ": [
+        286.05686694908167,
+        665.7754071900076
+      ],
+      "rootInlandFromMastLineM": 9.89999999999995,
+      "observedHullY": [
+        2.5,
+        6.5,
+        11.5
+      ],
+      "observedInlandPercentilesM": [
+        2.4999999999999996,
+        12.99999999999993
+      ],
+      "hullCellCount": 8624,
+      "nearbyTrackCount": 3
+    },
+    {
+      "stationM": 78.0,
+      "rootXZ": [
+        291.8846625135243,
+        671.9832086413319
+      ],
+      "rootInlandFromMastLineM": 9.40000000000004,
+      "observedHullY": [
+        2.5,
+        6.5,
+        11.5
+      ],
+      "observedInlandPercentilesM": [
+        2.0000000000000866,
+        12.500000000000007
+      ],
+      "hullCellCount": 8788,
+      "nearbyTrackCount": 1
+    },
+    {
+      "stationM": 86.5,
+      "rootXZ": [
+        297.328456628874,
+        678.5112332759119
+      ],
+      "rootInlandFromMastLineM": 9.400000000000015,
+      "observedHullY": [
+        3.0,
+        7.0,
+        11.5
+      ],
+      "observedInlandPercentilesM": [
+        2.0000000000000724,
+        12.500000000000005
+      ],
+      "hullCellCount": 8998,
+      "nearbyTrackCount": 0
+    },
+    {
+      "stationM": 95.0,
+      "rootXZ": [
+        302.7722507442238,
+        685.0392579104919
+      ],
+      "rootInlandFromMastLineM": 9.399999999999991,
+      "observedHullY": [
+        3.0,
+        7.0,
+        11.5
+      ],
+      "observedInlandPercentilesM": [
+        2.0000000000000795,
+        12.500000000000002
+      ],
+      "hullCellCount": 9229,
+      "nearbyTrackCount": 1
+    },
+    {
+      "stationM": 103.5,
+      "rootXZ": [
+        308.60004630866644,
+        691.247059361816
+      ],
+      "rootInlandFromMastLineM": 8.899999999999991,
+      "observedHullY": [
+        3.0,
+        7.0,
+        12.0
+      ],
+      "observedInlandPercentilesM": [
+        2.0000000000000746,
+        12.499999999999991
+      ],
+      "hullCellCount": 9558,
+      "nearbyTrackCount": 0
+    },
+    {
+      "stationM": 112.0,
+      "rootXZ": [
+        314.0438404240162,
+        697.775083996396
+      ],
+      "rootInlandFromMastLineM": 8.899999999999975,
+      "observedHullY": [
+        3.0,
+        7.5,
+        12.0
+      ],
+      "observedInlandPercentilesM": [
+        2.0000000000001075,
+        12.499999999999993
+      ],
+      "hullCellCount": 9902,
+      "nearbyTrackCount": 0
+    },
+    {
+      "stationM": 120.5,
+      "rootXZ": [
+        319.48763453936596,
+        704.3031086309761
+      ],
+      "rootInlandFromMastLineM": 8.899999999999975,
+      "observedHullY": [
+        3.0,
+        7.5,
+        12.5
+      ],
+      "observedInlandPercentilesM": [
+        2.499999999999974,
+        12.499999999999984
+      ],
+      "hullCellCount": 10243,
+      "nearbyTrackCount": 0
+    }
+  ],
+  "mastOriginXZ": [
+    249.14907316855638,
+    606.0587867376225
+  ],
+  "alongXZ": [
+    0.6404463665117338,
+    0.7680028981858844
+  ],
+  "riverwardXZ": [
+    0.7680028981858844,
+    -0.6404463665117338
+  ],
+  "trainingRows": [
+    73,
+    75,
+    77,
+    79,
+    81,
+    83,
+    86,
+    88
+  ]
+}
