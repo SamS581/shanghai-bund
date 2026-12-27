@@ -1,0 +1,198 @@
+{
+  "usedDirectRefinement": true,
+  "verticalPlaneNormalXZ": [
+    -0.8193900022630867,
+    0.5732364470192896
+  ],
+  "planeOffset": 133.96162304049977,
+  "triangulatedMedianResidualPriorM": 0.03136640256062151,
+  "triangulatedMedianResidualCandidateM": 0.0429917224381029,
+  "fixtures": [
+    {
+      "fixture": "black sign 12",
+      "widthMeters": 1.300778939972921,
+      "heightMeters": 0.7097031978625771,
+      "trainingProjectionChecks": [
+        {
+          "trainingRow": 68,
+          "medianNativeCornerErrorPixels": 6.455014629419016,
+          "maxNativeCornerErrorPixels": 7.1884669060219375
+        },
+        {
+          "trainingRow": 65,
+          "medianNativeCornerErrorPixels": 24.122428512852323,
+          "maxNativeCornerErrorPixels": 27.07505958708257
+        }
+      ],
+      "sourceCornersPreview": [
+        [
+          338,
+          329
+        ],
+        [
+          399,
+          341
+        ],
+        [
+          399,
+          369
+        ],
+        [
+          338,
+          358
+        ]
+      ]
+    },
+    {
+      "fixture": "white safety sign",
+      "widthMeters": 0.6580192999378882,
+      "heightMeters": 0.564496357600154,
+      "trainingProjectionChecks": [
+        {
+          "trainingRow": 68,
+          "medianNativeCornerErrorPixels": 6.234011536986922,
+          "maxNativeCornerErrorPixels": 8.682870986182978
+        }
+      ],
+      "sourceCornersPreview": [
+        [
+          308,
+          329
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          338,
+          358
+        ],
+        [
+          308,
+          352
+        ]
+      ]
+    },
+    {
+      "fixture": "silver vent left",
+      "widthMeters": 1.4768028108890618,
+      "heightMeters": 1.1043964078083244,
+      "trainingProjectionChecks": [
+        {
+          "trainingRow": 68,
+          "medianNativeCornerErrorPixels": 3.7171534604055116,
+          "maxNativeCornerErrorPixels": 6.397683422356361
+        }
+      ],
+      "sourceCornersPreview": [
+        [
+          430,
+          352
+        ],
+        [
+          506,
+          368
+        ],
+        [
+          503,
+          411
+        ],
+        [
+          430,
+          398
+        ]
+      ]
+    },
+    {
+      "fixture": "silver vent right",
+      "widthMeters": 1.2259237875317381,
+      "heightMeters": 1.0613052942216337,
+      "trainingProjectionChecks": [
+        {
+          "trainingRow": 68,
+          "medianNativeCornerErrorPixels": 5.904073161291571,
+          "maxNativeCornerErrorPixels": 8.00219717272922
+        }
+      ],
+      "sourceCornersPreview": [
+        [
+          506,
+          368
+        ],
+        [
+          574,
+          380
+        ],
+        [
+          567,
+          424
+        ],
+        [
+          503,
+          411
+        ]
+      ]
+    },
+    {
+      "fixture": "green patterned door",
+      "widthMeters": 2.034905507781783,
+      "heightMeters": 2.1561483078791195,
+      "trainingProjectionChecks": [
+        {
+          "trainingRow": 68,
+          "medianNativeCornerErrorPixels": 18.77166425837688,
+          "maxNativeCornerErrorPixels": 30.554082385866412
+        }
+      ],
+      "sourceCornersPreview": [
+        [
+          646,
+          395
+        ],
+        [
+          771,
+          417
+        ],
+        [
+          745,
+          502
+        ],
+        [
+          624,
+          482
+        ]
+      ]
+    },
+    {
+      "fixture": "brass door plaque",
+      "widthMeters": 0.5262944625035668,
+      "heightMeters": 0.21410551101700828,
+      "trainingProjectionChecks": [
+        {
+          "trainingRow": 68,
+          "medianNativeCornerErrorPixels": 18.010661696422464,
+          "maxNativeCornerErrorPixels": 21.376901518499075
+        }
+      ],
+      "sourceCornersPreview": [
+        [
+          703,
+          389
+        ],
+        [
+          738,
+          395
+        ],
+        [
+          735,
+          405
+        ],
+        [
+          701,
+          399
+        ]
+      ]
+    }
+  ],
+  "limits": "Training-only manual corner annotations constrained by independently triangulated vertical plane; doors/plaques may be slightly recessed. Accuracy measured on training camera projections; complete near-field holdout images excluded."
+}

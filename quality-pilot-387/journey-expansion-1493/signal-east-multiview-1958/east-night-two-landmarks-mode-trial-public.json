@@ -1,0 +1,37 @@
+{
+  "mode": "night",
+  "modeSpecificGroup": "1695 actual multi-anchor night facade source",
+  "goldSourceMaterial": "1701 coherent unsupported 1695 actual night 1672 projected 407 ",
+  "greenSourceMaterial": "1701 coherent unsupported 1695 actual night 1672 projected .001",
+  "limits": "Exact copied landmark geometry; existing mode-specific calibrated projection on new shape, including preexisting physical/mode fallback. No new dusk texture used. Actual visuals are comparisons; need independent day/night photo benchmark before claiming photorealism.",
+  "views": [
+    {
+      "variant": "prior",
+      "kind": "crop",
+      "verifiedReuse": true
+    },
+    {
+      "variant": "prior",
+      "kind": "walk",
+      "verifiedReuse": true
+    },
+    {
+      "variant": "candidate",
+      "kind": "crop",
+      "seconds": 49.56954336166382
+    },
+    {
+      "variant": "candidate",
+      "kind": "walk",
+      "seconds": 62.47427487373352
+    }
+  ],
+  "exactGeometry": {
+    "1965 selected green upper landmark physical planes": "7d5b2906e7961224265e1e38138413796d7ba23b8cdbcfd2fe4902db83bc9e50",
+    "1965 gold tower physical cylindrical facade": "4304e8303474f17e76ce72147d2e1d27126d132507a5c1283739157af4e7148d",
+    "1965 inferred gold tower low stone pedestal": "1e4e2985ae4dc45e2788183cbe048cc6bba7f7594ab8492fec9e8a4b917cc7fc",
+    "1965 inferred curved gold roof lip": "ce5f54d028a6316919fe333a76a9e031afe6a22f2cf45439c56f64741e49ac8b"
+  },
+  "oldEastMaterialGroupsGated": 6,
+  "candidateSaved": "signal-night-registered-two-landmarks-1967-trial.blend"
+}

@@ -1,0 +1,65 @@
+{
+  "night": [
+    {
+      "source": "owner-night-00",
+      "fitControlCount": 2,
+      "heldOutControlCount": 1,
+      "beforeHeldOutNativePx": 13.411721044642167,
+      "candidateHeldOutNativePx": 3.9691967540241113,
+      "correctionApplied": true,
+      "principalShiftNativePixels": [
+        0.012922549625955071,
+        -9.809597850641325
+      ]
+    },
+    {
+      "source": "owner-night-02",
+      "fitControlCount": 2,
+      "heldOutControlCount": 1,
+      "beforeHeldOutNativePx": 14.222778001679698,
+      "candidateHeldOutNativePx": 6.673313731777016,
+      "correctionApplied": true,
+      "principalShiftNativePixels": [
+        -5.8326433992751845,
+        -12.275592878051953
+      ]
+    },
+    {
+      "source": "owner-night-04",
+      "fitControlCount": 2,
+      "heldOutControlCount": 1,
+      "beforeHeldOutNativePx": 21.86184677718787,
+      "candidateHeldOutNativePx": 9.261262525568316,
+      "correctionApplied": true,
+      "principalShiftNativePixels": [
+        2.8178908052556153,
+        -15.678068258583522
+      ]
+    },
+    {
+      "source": "owner-night-05",
+      "fitControlCount": 2,
+      "heldOutControlCount": 1,
+      "beforeHeldOutNativePx": 21.414080044787347,
+      "candidateHeldOutNativePx": 17.786995478495964,
+      "correctionApplied": true,
+      "principalShiftNativePixels": [
+        -3.8360467227254844,
+        -15.066995349179592
+      ]
+    },
+    {
+      "source": "owner-night-06",
+      "fitControlCount": 2,
+      "heldOutControlCount": 1,
+      "beforeHeldOutNativePx": 27.158207946009792,
+      "candidateHeldOutNativePx": 23.646576436392355,
+      "correctionApplied": true,
+      "principalShiftNativePixels": [
+        0.5047997392952084,
+        -3.761890651865002
+      ]
+    }
+  ],
+  "limits": "Manual crop-center shifts checked against one separate architecture landmark per night photo, physical camera pose/focal prior preserved. Source photos are training data; actual scene outcome pending."
+}

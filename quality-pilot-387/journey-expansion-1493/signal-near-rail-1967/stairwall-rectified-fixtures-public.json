@@ -1,0 +1,87 @@
+{
+  "fixtures": [
+    {
+      "fixture": "black sign 12",
+      "acceptedForTrial": true,
+      "selectedOffsetMeters": -0.12151878740012098,
+      "training68MedianNativePixelsBefore": 6.455014629419016,
+      "training68MedianNativePixelsAfter": 5.080969251799294,
+      "widthMeters": 1.323440008788531,
+      "heightMeters": 0.7220670457933693,
+      "textureDimensions": [
+        330,
+        180
+      ]
+    },
+    {
+      "fixture": "white safety sign",
+      "acceptedForTrial": true,
+      "selectedOffsetMeters": -0.13281601745635893,
+      "training68MedianNativePixelsBefore": 6.234011536986922,
+      "training68MedianNativePixelsAfter": 4.447542512151305,
+      "widthMeters": 0.6705484771210228,
+      "heightMeters": 0.5752447883593444,
+      "textureDimensions": [
+        167,
+        143
+      ]
+    },
+    {
+      "fixture": "silver vent left",
+      "acceptedForTrial": true,
+      "selectedOffsetMeters": 0,
+      "training68MedianNativePixelsBefore": 3.7171534604055116,
+      "training68MedianNativePixelsAfter": 3.7171534604055116,
+      "widthMeters": 1.4768028108890618,
+      "heightMeters": 1.1043964078083244,
+      "textureDimensions": [
+        369,
+        276
+      ],
+      "candidateLouverPitchMeters": 0.04401579886192597,
+      "autocorrelationRelativeStrength": 0.9337674059791062
+    },
+    {
+      "fixture": "silver vent right",
+      "acceptedForTrial": true,
+      "selectedOffsetMeters": 0,
+      "training68MedianNativePixelsBefore": 5.904073161291571,
+      "training68MedianNativePixelsAfter": 5.904073161291571,
+      "widthMeters": 1.2259237875317381,
+      "heightMeters": 1.0613052942216337,
+      "textureDimensions": [
+        306,
+        265
+      ],
+      "candidateLouverPitchMeters": 0.044054182024294224,
+      "autocorrelationRelativeStrength": 0.8836339566286171
+    },
+    {
+      "fixture": "green patterned door",
+      "acceptedForTrial": false,
+      "selectedOffsetMeters": 0,
+      "training68MedianNativePixelsBefore": 18.77166425837688,
+      "training68MedianNativePixelsAfter": 18.77166425837688,
+      "widthMeters": 2.034905507781783,
+      "heightMeters": 2.1561483078791195,
+      "textureDimensions": [
+        508,
+        538
+      ]
+    },
+    {
+      "fixture": "brass door plaque",
+      "acceptedForTrial": false,
+      "selectedOffsetMeters": 0,
+      "training68MedianNativePixelsBefore": 18.010661696422464,
+      "training68MedianNativePixelsAfter": 18.010661696422464,
+      "widthMeters": 0.5262944625035668,
+      "heightMeters": 0.21410551101700828,
+      "textureDimensions": [
+        160,
+        100
+      ]
+    }
+  ],
+  "limits": "Native training source photo warp to world-measured rectangle. Offset inferred only when independent training view alignment supports it. No generated text or hidden fixture invention."
+}

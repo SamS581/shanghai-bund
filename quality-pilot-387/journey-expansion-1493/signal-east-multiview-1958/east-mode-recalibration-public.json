@@ -1,0 +1,56 @@
+{
+  "limits": "Descriptor-only source photo matching to dusk 3D training tracks, fixed focal/principal prior and robust PnP. Track IDs mod5 reserved before fitting; matches include outliers. Mode source photos are prior training sources, not independent final camera reserves.",
+  "results": [
+    {
+      "mode": "day",
+      "source": "day-2-color",
+      "candidateMatches": 56,
+      "fitMatches": 48,
+      "fitInliers": 11,
+      "validationMatches": 8,
+      "validationBeforeMedianPixels": 340.48376159406155,
+      "validationAfterMedianPixels": 28.85231838611319,
+      "validationBeforeUnder10px": 0,
+      "validationAfterUnder10px": 0,
+      "oldCameraMap": [
+        91.89444732666016,
+        5.0,
+        304.7110290527344
+      ],
+      "candidateCameraMap": [
+        100.28042873115854,
+        4.411082448080392,
+        305.19048481550186
+      ],
+      "accepted": false
+    },
+    {
+      "mode": "day",
+      "source": "commons165",
+      "candidateMatches": 43,
+      "accepted": false,
+      "reason": "PnP insufficient consistent inliers"
+    },
+    {
+      "mode": "night",
+      "source": "owner-night-02",
+      "candidateMatches": 16,
+      "accepted": false,
+      "reason": "PnP insufficient consistent inliers"
+    },
+    {
+      "mode": "night",
+      "source": "owner-night-04",
+      "candidateMatches": 19,
+      "accepted": false,
+      "reason": "PnP insufficient consistent inliers"
+    },
+    {
+      "mode": "night",
+      "source": "owner-night-05",
+      "candidateMatches": 24,
+      "accepted": false,
+      "reason": "PnP insufficient consistent inliers"
+    }
+  ]
+}

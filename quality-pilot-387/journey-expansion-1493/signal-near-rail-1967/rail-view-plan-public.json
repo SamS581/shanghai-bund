@@ -1,0 +1,21 @@
+{
+  "trainingRows": [
+    63,
+    65,
+    67,
+    69,
+    71
+  ],
+  "reserveRows": [
+    64,
+    66,
+    70
+  ],
+  "nativeCropSize": [
+    1600,
+    1000
+  ],
+  "focalPixels": 850.0,
+  "lookDownDegrees": 30,
+  "limits": "Separate near-field native crop calibration; actual survey optical camera pose. No held-out image used for fitting."
+}

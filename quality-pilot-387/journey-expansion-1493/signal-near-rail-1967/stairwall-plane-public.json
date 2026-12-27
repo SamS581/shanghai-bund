@@ -1,0 +1,51 @@
+{
+  "pairResults": [
+    {
+      "rows": [
+        65,
+        67
+      ],
+      "ratioMatches": 9,
+      "homographyInliers": 6,
+      "calibratedTriangulated": 0,
+      "medianSummedReprojectionPixels": null
+    },
+    {
+      "rows": [
+        67,
+        68
+      ],
+      "ratioMatches": 84,
+      "homographyInliers": 58,
+      "calibratedTriangulated": 58,
+      "medianSummedReprojectionPixels": 5.89413665539268
+    }
+  ],
+  "triangulatedPoints": 58,
+  "planeInliers": 55,
+  "medianInlierDistanceM": 0.03136640256062151,
+  "p90InlierDistanceM": 0.10206395588648434,
+  "normalXZ": [
+    -0.8192082849145071,
+    0.573496108031634
+  ],
+  "planeOffset": 134.12761784017027,
+  "origin": [
+    215.35577939896075,
+    -3.958854509400823,
+    541.5012450457467
+  ],
+  "alongXZ": [
+    -0.573496108031634,
+    -0.8192082849145071
+  ],
+  "inlierHeightRange": [
+    -5.478943107180902,
+    -3.7230477593799147
+  ],
+  "inlierAlongRange": [
+    -3.516098086421822,
+    1.6554410125207633
+  ],
+  "limits": "Training-only calibrated wall static feature plane. Multiple pair observations may share features; exact wall and individual sign/vent bounds still need validation."
+}

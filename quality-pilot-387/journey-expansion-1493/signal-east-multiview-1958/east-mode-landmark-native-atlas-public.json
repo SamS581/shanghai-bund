@@ -1,0 +1,119 @@
+{
+  "limits": "Mode-specific actual photo RGB transferred using corrected camera crop and selected fixed geometry. Old exact-depth gate relaxed only on these surfaces, strong nearer occlusions rejected where reliable; unseen color explicitly inferred. Mode source photos are prior training data. New actual comparisons pending.",
+  "atlases": [
+    {
+      "mode": "day",
+      "landmark": "gold",
+      "geometryTexels": 983040,
+      "cameraFacingPotentialTexels": 487308,
+      "sourceObservedTexels": 452857,
+      "twoSourceSupportedTexels": 288405,
+      "boundedCompletionTexels": 139248,
+      "sourceDetails": [
+        {
+          "source": "day-2-color",
+          "geometryVisiblePhotoTexels": 427110,
+          "oldAlphaSupportedAmongValid": 427110
+        },
+        {
+          "source": "commons165",
+          "geometryVisiblePhotoTexels": 328490,
+          "oldAlphaSupportedAmongValid": 73942
+        }
+      ]
+    },
+    {
+      "mode": "day",
+      "landmark": "green-high",
+      "geometryTexels": 13400,
+      "cameraFacingPotentialTexels": 13400,
+      "sourceObservedTexels": 12604,
+      "twoSourceSupportedTexels": 11037,
+      "boundedCompletionTexels": 796,
+      "sourceDetails": [
+        {
+          "source": "day-2-color",
+          "geometryVisiblePhotoTexels": 11601,
+          "oldAlphaSupportedAmongValid": 11535
+        },
+        {
+          "source": "commons165",
+          "geometryVisiblePhotoTexels": 12050,
+          "oldAlphaSupportedAmongValid": 8355
+        }
+      ]
+    },
+    {
+      "mode": "night",
+      "landmark": "gold",
+      "geometryTexels": 983040,
+      "cameraFacingPotentialTexels": 477286,
+      "sourceObservedTexels": 457070,
+      "twoSourceSupportedTexels": 420280,
+      "boundedCompletionTexels": 122874,
+      "sourceDetails": [
+        {
+          "source": "owner-night-00",
+          "geometryVisiblePhotoTexels": 336041,
+          "oldAlphaSupportedAmongValid": 296957
+        },
+        {
+          "source": "owner-night-02",
+          "geometryVisiblePhotoTexels": 366069,
+          "oldAlphaSupportedAmongValid": 337042
+        },
+        {
+          "source": "owner-night-04",
+          "geometryVisiblePhotoTexels": 373254,
+          "oldAlphaSupportedAmongValid": 361425
+        },
+        {
+          "source": "owner-night-05",
+          "geometryVisiblePhotoTexels": 371712,
+          "oldAlphaSupportedAmongValid": 313192
+        },
+        {
+          "source": "owner-night-06",
+          "geometryVisiblePhotoTexels": 414320,
+          "oldAlphaSupportedAmongValid": 401266
+        }
+      ]
+    },
+    {
+      "mode": "night",
+      "landmark": "green-high",
+      "geometryTexels": 13400,
+      "cameraFacingPotentialTexels": 13400,
+      "sourceObservedTexels": 13378,
+      "twoSourceSupportedTexels": 13261,
+      "boundedCompletionTexels": 22,
+      "sourceDetails": [
+        {
+          "source": "owner-night-00",
+          "geometryVisiblePhotoTexels": 12420,
+          "oldAlphaSupportedAmongValid": 11104
+        },
+        {
+          "source": "owner-night-02",
+          "geometryVisiblePhotoTexels": 12495,
+          "oldAlphaSupportedAmongValid": 9926
+        },
+        {
+          "source": "owner-night-04",
+          "geometryVisiblePhotoTexels": 11459,
+          "oldAlphaSupportedAmongValid": 9680
+        },
+        {
+          "source": "owner-night-05",
+          "geometryVisiblePhotoTexels": 12648,
+          "oldAlphaSupportedAmongValid": 10722
+        },
+        {
+          "source": "owner-night-06",
+          "geometryVisiblePhotoTexels": 13343,
+          "oldAlphaSupportedAmongValid": 11051
+        }
+      ]
+    }
+  ]
+}

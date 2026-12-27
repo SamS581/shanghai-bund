@@ -34,12 +34,16 @@ def render(label,kind):
  else:
   pt=C[64];cam.location=w(pt);cam.location.z=-2.9277191162109375+1.65;cam.rotation_euler=w(f).to_track_quat('-Z','Y').to_euler();cam.data.lens=26;cam.data.shift_x=cam.data.shift_y=0;S.render.resolution_x=1000;S.render.resolution_y=700;S.render.resolution_percentage=72;S.render.use_border=False;S.render.use_crop_to_border=False
  bpy.context.view_layer.update();S.render.filepath=str(O/f'east-{mode}-{kind}-{label}-private.png');now=time.time();bpy.ops.render.render(write_still=True);rep['views'].append({'variant':label,'kind':kind,'seconds':time.time()-now});(O/f'east-{mode}-two-landmarks-mode-trial-public.json').write_text(json.dumps(rep,indent=2))
-render('prior','crop');render('prior','walk')
+for kind in ['crop','walk']:
+ priorPath=O/f'east-{mode}-{kind}-prior-private.png'
+ if priorPath.exists():
+  rep['views'].append({'variant':'prior','kind':kind,'verifiedReuse':True})
+ else:render('prior',kind)
 # Append already verified objects, exact meshes and transforms. Remove their dusk
 # surface materials by assigning mode-specific old material copies before rendering.
 names=list(ref)
 with bpy.data.libraries.load(str(selected),link=False)as (src,dst):
- assert all(x in src.objects for x in names);dst.objects=names
+ assert all(x in src.objects for x in names);dst.objects=list(names)
 new={o.name:o for o in dst.objects}
 for name,ob in new.items():
  assert name in ref

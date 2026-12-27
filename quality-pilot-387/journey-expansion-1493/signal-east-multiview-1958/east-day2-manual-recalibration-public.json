@@ -1,0 +1,122 @@
+{
+  "source": "day-2-color",
+  "trainingControlCount": 6,
+  "heldOutControlCount": 3,
+  "oldHeldOutMedianNativePx": 341.13069085433904,
+  "newHeldOutMedianNativePx": 29.990108851534423,
+  "oldTrainingMedianNativePx": 339.7743845695268,
+  "newTrainingMedianNativePx": 4.52554467593033,
+  "oldOriginMap": [
+    91.89444732666016,
+    5.0,
+    304.7110290527344
+  ],
+  "newOriginMap": [
+    60.30098561037326,
+    8.519625313362088,
+    310.83916631413695
+  ],
+  "focalScale": 1.0855307069218585,
+  "controls": [
+    {
+      "landmark": "Pearl antenna tip",
+      "triangulatedWorld": [
+        872.697374643588,
+        443.606241178694,
+        -233.1399017496004
+      ],
+      "heldOutControl": false,
+      "oldNativeErrorPx": 337.69465108817036,
+      "newNativeErrorPx": 2.237682184070721
+    },
+    {
+      "landmark": "Pearl upper sphere center",
+      "triangulatedWorld": [
+        870.3386131007458,
+        261.3567646261542,
+        -230.40170234628937
+      ],
+      "heldOutControl": true,
+      "oldNativeErrorPx": 341.13069085433904,
+      "newNativeErrorPx": 33.15599862257441
+    },
+    {
+      "landmark": "Shanghai Tower roof center",
+      "triangulatedWorld": [
+        1408.0803092974575,
+        608.5764681561268,
+        469.0902971128612
+      ],
+      "heldOutControl": false,
+      "oldNativeErrorPx": 341.86362183694143,
+      "newNativeErrorPx": 8.224466732631418
+    },
+    {
+      "landmark": "SWFC top-right corner",
+      "triangulatedWorld": [
+        1626.4054956923007,
+        479.83398667824815,
+        385.622747468386
+      ],
+      "heldOutControl": false,
+      "oldNativeErrorPx": 341.94863252959055,
+      "newNativeErrorPx": 10.154010504192238
+    },
+    {
+      "landmark": "SWFC aperture lower-left",
+      "triangulatedWorld": [
+        1522.8330520340285,
+        393.74500293988484,
+        356.5581151472327
+      ],
+      "heldOutControl": true,
+      "oldNativeErrorPx": 351.0732087024433,
+      "newNativeErrorPx": 29.990108851534423
+    },
+    {
+      "landmark": "Jin Mao spire tip",
+      "triangulatedWorld": [
+        1443.499073160719,
+        386.85198702098694,
+        287.20166314616716
+      ],
+      "heldOutControl": false,
+      "oldNativeErrorPx": 331.2088584054553,
+      "newNativeErrorPx": 2.8875318728396184
+    },
+    {
+      "landmark": "green-high upper roof apex",
+      "triangulatedWorld": [
+        990.0332401018957,
+        228.83695575249274,
+        153.48979660072314
+      ],
+      "heldOutControl": false,
+      "oldNativeErrorPx": 339.50197805832164,
+      "newNativeErrorPx": 6.163557479021042
+    },
+    {
+      "landmark": "bright-green upper left corner",
+      "triangulatedWorld": [
+        909.4324347859467,
+        174.7830698479197,
+        246.62516473267414
+      ],
+      "heldOutControl": false,
+      "oldNativeErrorPx": 340.04679108073185,
+      "newNativeErrorPx": 2.682157468232204
+    },
+    {
+      "landmark": "bright-green upper right corner",
+      "triangulatedWorld": [
+        924.803773562351,
+        172.9277050010517,
+        293.00501753067454
+      ],
+      "heldOutControl": true,
+      "oldNativeErrorPx": 334.7247683842846,
+      "newNativeErrorPx": 9.966288053102096
+    }
+  ],
+  "limits": "Manual control landmark annotations are approximate; this is a source-camera calibration trial, not independent rendered appearance validation."
+}

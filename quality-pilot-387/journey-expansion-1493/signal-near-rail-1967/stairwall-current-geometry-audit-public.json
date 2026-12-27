@@ -1,0 +1,1097 @@
+{
+  "limits": "Actual selected scene raycast against frozen training-fit fixture corners. Near rails/people may occlude target. Ray difference is not true wall-normal offset if other geometry is first hit.",
+  "fixtures": [
+    {
+      "fixture": "black sign 12",
+      "trainingCamera": 65,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.408050301192766,
+          "actualDistance": 10.38174927881376,
+          "rayDifferenceM": -0.026301022379005445,
+          "hitWorld": [
+            215.13534545898438,
+            -4.079573631286621,
+            541.0272216796875
+          ],
+          "normalWorld": [
+            -0.841842770576477,
+            0.0,
+            0.5397229194641113
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.862585249412716,
+          "actualDistance": 9.899401559828402,
+          "rayDifferenceM": 0.036816310415686004,
+          "hitWorld": [
+            214.8382568359375,
+            -3.722568988800049,
+            540.530517578125
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.671986033363297,
+          "actualDistance": 10.630377508172643,
+          "rayDifferenceM": -0.04160852519065372,
+          "hitWorld": [
+            215.5120086669922,
+            -3.743238925933838,
+            541.5814208984375
+          ],
+          "normalWorld": [
+            -0.8418525457382202,
+            0.0,
+            0.5397076606750488
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.980479649905098,
+          "actualDistance": 10.940213733255495,
+          "rayDifferenceM": -0.04026591664960222,
+          "hitWorld": [
+            215.49160766601562,
+            -4.437861919403076,
+            541.5496215820312
+          ],
+          "normalWorld": [
+            -0.8418525457382202,
+            0.0,
+            0.5397076606750488
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.190705070192738,
+          "actualDistance": 10.234527141226437,
+          "rayDifferenceM": 0.043822071033698506,
+          "hitWorld": [
+            214.7881622314453,
+            -4.469302654266357,
+            540.452392578125
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "black sign 12",
+      "trainingCamera": 67,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.766830882578628,
+          "actualDistance": 9.742502019312774,
+          "rayDifferenceM": -0.02432886326585404,
+          "hitWorld": [
+            215.14862060546875,
+            -4.078559398651123,
+            541.0479736328125
+          ],
+          "normalWorld": [
+            -0.841842770576477,
+            0.0,
+            0.5397229194641113
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.796116898452517,
+          "actualDistance": 9.832154386504817,
+          "rayDifferenceM": 0.03603748805229934,
+          "hitWorld": [
+            214.81866455078125,
+            -3.7240891456604004,
+            540.4999389648438
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "HSRD LOD1 visitor HSR0161-Body-006",
+          "expectedDistance": 9.343733159180841,
+          "actualDistance": 5.379222364701181,
+          "rayDifferenceM": -3.9645107944796605,
+          "hitWorld": [
+            213.7939910888672,
+            -1.5029608011245728,
+            544.3336791992188
+          ],
+          "normalWorld": [
+            -0.06833066791296005,
+            0.033516108989715576,
+            0.9970996379852295
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.769071755019098,
+          "actualDistance": 9.733781579116929,
+          "rayDifferenceM": -0.035290175902169096,
+          "hitWorld": [
+            215.5109100341797,
+            -4.4364094734191895,
+            541.5797119140625
+          ],
+          "normalWorld": [
+            -0.8418525457382202,
+            0.0,
+            0.5397076606750488
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.253437582295428,
+          "actualDistance": 10.296860644224866,
+          "rayDifferenceM": 0.043423061929438234,
+          "hitWorld": [
+            214.7655792236328,
+            -4.471005439758301,
+            540.4171752929688
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "black sign 12",
+      "trainingCamera": 68,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.972808478315587,
+          "actualDistance": 10.943842209841984,
+          "rayDifferenceM": -0.028966268473602952,
+          "hitWorld": [
+            215.15264892578125,
+            -4.077002048492432,
+            541.0542602539062
+          ],
+          "normalWorld": [
+            -0.841842770576477,
+            0.0,
+            0.5397229194641113
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 11.134992076937765,
+          "actualDistance": 11.178403107487124,
+          "rayDifferenceM": 0.04341103054935935,
+          "hitWorld": [
+            214.8126220703125,
+            -3.726308822631836,
+            540.4905395507812
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "HSRD LOD1 visitor HSR0161-Body-006",
+          "expectedDistance": 10.419254230821966,
+          "actualDistance": 5.729660507650385,
+          "rayDifferenceM": -4.689593723171582,
+          "hitWorld": [
+            214.47052001953125,
+            -1.2438085079193115,
+            545.3949584960938
+          ],
+          "normalWorld": [
+            0.3994530141353607,
+            -0.03418133780360222,
+            0.9161161184310913
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "HSRD LOD1 visitor HSR0161-Body-006",
+          "expectedDistance": 10.829335462940868,
+          "actualDistance": 6.089595728454956,
+          "rayDifferenceM": -4.739739734485912,
+          "hitWorld": [
+            214.48751831054688,
+            -1.7046668529510498,
+            545.2717895507812
+          ],
+          "normalWorld": [
+            0.4150979816913605,
+            -0.2387961596250534,
+            0.8778781294822693
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 11.578415541407583,
+          "actualDistance": 11.630406209603668,
+          "rayDifferenceM": 0.05199066819608511,
+          "hitWorld": [
+            214.7586212158203,
+            -4.473753452301025,
+            540.4063110351562
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "white safety sign",
+      "trainingCamera": 65,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.876863703625611,
+          "actualDistance": 9.921512772864054,
+          "rayDifferenceM": 0.04464906923844225,
+          "hitWorld": [
+            214.61676025390625,
+            -4.182521820068359,
+            540.18505859375
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.559988758758147,
+          "actualDistance": 9.619375927365972,
+          "rayDifferenceM": 0.05938716860782556,
+          "hitWorld": [
+            214.4671630859375,
+            -3.8621697425842285,
+            539.9517211914062
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.943549998637948,
+          "actualDistance": 9.96741585488606,
+          "rayDifferenceM": 0.023865856248111328,
+          "hitWorld": [
+            214.80441284179688,
+            -3.92791748046875,
+            540.4777221679688
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.199534627171495,
+          "actualDistance": 10.22686492029803,
+          "rayDifferenceM": 0.027330293126535565,
+          "hitWorld": [
+            214.7796630859375,
+            -4.469949245452881,
+            540.4391479492188
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.833269674777346,
+          "actualDistance": 9.900200376152043,
+          "rayDifferenceM": 0.06693070137469626,
+          "hitWorld": [
+            214.41444396972656,
+            -4.470183849334717,
+            539.8695068359375
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "white safety sign",
+      "trainingCamera": 67,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.235809971040133,
+          "actualDistance": 10.281362144531096,
+          "rayDifferenceM": 0.045552173490962744,
+          "hitWorld": [
+            214.59304809570312,
+            -4.184329032897949,
+            540.1480712890625
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.190643761602056,
+          "actualDistance": 10.25300605237539,
+          "rayDifferenceM": 0.06236229077333455,
+          "hitWorld": [
+            214.43458557128906,
+            -3.864684581756592,
+            539.90087890625
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.942973470907798,
+          "actualDistance": 9.966493931254776,
+          "rayDifferenceM": 0.023520460346977856,
+          "hitWorld": [
+            214.79180908203125,
+            -3.928887367248535,
+            540.4580688476562
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.26974307161372,
+          "actualDistance": 10.296868748293933,
+          "rayDifferenceM": 0.027125676680213928,
+          "hitWorld": [
+            214.76559448242188,
+            -4.471010684967041,
+            540.4171752929688
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.568191710287556,
+          "actualDistance": 10.63906185639237,
+          "rayDifferenceM": 0.07087014610481468,
+          "hitWorld": [
+            214.37875366210938,
+            -4.472877025604248,
+            539.8137817382812
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "white safety sign",
+      "trainingCamera": 68,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 11.627641254748935,
+          "actualDistance": 11.682540412439465,
+          "rayDifferenceM": 0.054899157690529776,
+          "hitWorld": [
+            214.58567810058594,
+            -4.187139511108398,
+            540.1365356445312
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "HSRD LOD1 visitor HSR0161-Body-006",
+          "expectedDistance": 11.64444755414069,
+          "actualDistance": 6.6007413048652435,
+          "rayDifferenceM": -5.043706249275447,
+          "hitWorld": [
+            213.86941528320312,
+            -1.378075122833252,
+            544.3231201171875
+          ],
+          "normalWorld": [
+            0.34085527062416077,
+            0.45693060755729675,
+            0.8216033577919006
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 11.282029217466985,
+          "actualDistance": 11.310307801423553,
+          "rayDifferenceM": 0.02827858395656868,
+          "hitWorld": [
+            214.78793334960938,
+            -3.930342197418213,
+            540.4520263671875
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 11.59435310748704,
+          "actualDistance": 11.626821846896101,
+          "rayDifferenceM": 0.0324687394090617,
+          "hitWorld": [
+            214.76126098632812,
+            -4.472721099853516,
+            540.410400390625
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397077202796936
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "HSRD LOD1 visitor HSR0161-Body-006",
+          "expectedDistance": 12.011667718546322,
+          "actualDistance": 6.825142842062577,
+          "rayDifferenceM": -5.1865248764837455,
+          "hitWorld": [
+            213.838623046875,
+            -1.7272334098815918,
+            544.2630004882812
+          ],
+          "normalWorld": [
+            -0.5653173923492432,
+            0.08498020470142365,
+            0.8204843997955322
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "silver vent left",
+      "trainingCamera": 65,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 11.832161137902844,
+          "actualDistance": 11.899067031126544,
+          "rayDifferenceM": 0.06690589322369966,
+          "hitWorld": [
+            216.30416870117188,
+            -4.438643932342529,
+            542.8170166015625
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397076606750488
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 11.063381116874403,
+          "actualDistance": 11.17392926302878,
+          "rayDifferenceM": 0.11054814615437714,
+          "hitWorld": [
+            215.9278106689453,
+            -3.861910820007324,
+            542.22998046875
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 12.138596923793141,
+          "actualDistance": 12.154174666761177,
+          "rayDifferenceM": 0.015577742968035935,
+          "hitWorld": [
+            216.68263244628906,
+            -3.9043335914611816,
+            543.4073486328125
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 12.610995844362309,
+          "actualDistance": 12.626888851465381,
+          "rayDifferenceM": 0.015893007103072065,
+          "hitWorld": [
+            216.6846923828125,
+            -4.961554527282715,
+            543.4105224609375
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 11.602563186798946,
+          "actualDistance": 11.7202946979981,
+          "rayDifferenceM": 0.11773151119915326,
+          "hitWorld": [
+            215.91477966308594,
+            -5.02687406539917,
+            542.2096557617188
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "silver vent left",
+      "trainingCamera": 67,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.309119308561115,
+          "actualDistance": 9.360977774354973,
+          "rayDifferenceM": 0.05185846579385789,
+          "hitWorld": [
+            216.2743682861328,
+            -4.4408860206604,
+            542.7705078125
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397076606750488
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.09237534662806,
+          "actualDistance": 9.18186206789971,
+          "rayDifferenceM": 0.08948672127164947,
+          "hitWorld": [
+            215.87518310546875,
+            -3.8659558296203613,
+            542.1478881835938
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "HSRD LOD1 visitor HSR0161-Body-006",
+          "expectedDistance": 8.894540792601655,
+          "actualDistance": 5.086552455306513,
+          "rayDifferenceM": -3.807988337295142,
+          "hitWorld": [
+            214.4190673828125,
+            -1.5602974891662598,
+            545.3958740234375
+          ],
+          "normalWorld": [
+            -0.32649216055870056,
+            -0.24685971438884735,
+            0.9123942255973816
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.578794073286966,
+          "actualDistance": 9.590700242588571,
+          "rayDifferenceM": 0.011906169301605374,
+          "hitWorld": [
+            216.67803955078125,
+            -4.962042808532715,
+            543.400146484375
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.823622407503262,
+          "actualDistance": 9.921800315756073,
+          "rayDifferenceM": 0.09817790825281136,
+          "hitWorld": [
+            215.86134338378906,
+            -5.030803203582764,
+            542.1262817382812
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "silver vent left",
+      "trainingCamera": 68,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.050763458935988,
+          "actualDistance": 10.110113856865881,
+          "rayDifferenceM": 0.05935039792989372,
+          "hitWorld": [
+            216.2657012939453,
+            -4.444489002227783,
+            542.7570190429688
+          ],
+          "normalWorld": [
+            -0.8418524861335754,
+            0.0,
+            0.5397076606750488
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.025785889108365,
+          "actualDistance": 10.130440157057654,
+          "rayDifferenceM": 0.10465426794928945,
+          "hitWorld": [
+            215.8596649169922,
+            -3.8719801902770996,
+            542.1236572265625
+          ],
+          "normalWorld": [
+            -0.8418384194374084,
+            0.0,
+            0.5397295355796814
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.451514593990868,
+          "actualDistance": 9.46418480934992,
+          "rayDifferenceM": 0.01267021535905144,
+          "hitWorld": [
+            216.67393493652344,
+            -3.9056291580200195,
+            543.3937377929688
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.125326834219026,
+          "actualDistance": 10.138644408554589,
+          "rayDifferenceM": 0.01331757433556291,
+          "hitWorld": [
+            216.67613220214844,
+            -4.962883472442627,
+            543.397216796875
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "HSRD LOD1 visitor HSR0161-Body-006",
+          "expectedDistance": 10.72866162836719,
+          "actualDistance": 6.5176556759508175,
+          "rayDifferenceM": -4.2110059524163725,
+          "hitWorld": [
+            214.7718048095703,
+            -2.2971351146698,
+            545.270263671875
+          ],
+          "normalWorld": [
+            -0.016220463439822197,
+            0.8640516400337219,
+            0.5031417608261108
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "silver vent right",
+      "trainingCamera": 65,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 12.823315925900337,
+          "actualDistance": 12.71485297558709,
+          "rayDifferenceM": -0.10846295031324615,
+          "hitWorld": [
+            216.93023681640625,
+            -4.391905784606934,
+            543.871337890625
+          ],
+          "normalWorld": [
+            -0.8418237566947937,
+            0.0,
+            0.5397526025772095
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 12.138596923793141,
+          "actualDistance": 12.154174666761177,
+          "rayDifferenceM": 0.015577742968035935,
+          "hitWorld": [
+            216.68263244628906,
+            -3.9043335914611816,
+            543.4073486328125
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 13.07809320625989,
+          "actualDistance": 13.000959434317474,
+          "rayDifferenceM": -0.07713377194241566,
+          "hitWorld": [
+            217.30526733398438,
+            -3.888401985168457,
+            544.3784790039062
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 13.52628325123089,
+          "actualDistance": 13.445996601227435,
+          "rayDifferenceM": -0.0802866500034547,
+          "hitWorld": [
+            217.30859375,
+            -4.948470592498779,
+            544.3836059570312
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 12.610995844362309,
+          "actualDistance": 12.626888851465381,
+          "rayDifferenceM": 0.015893007103072065,
+          "hitWorld": [
+            216.6846923828125,
+            -4.961554527282715,
+            543.4105224609375
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "silver vent right",
+      "trainingCamera": 67,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.203273079009515,
+          "actualDistance": 9.126590642377911,
+          "rayDifferenceM": -0.07668243663160368,
+          "hitWorld": [
+            216.9749298095703,
+            -4.38855504989624,
+            543.9410400390625
+          ],
+          "normalWorld": [
+            -0.8418237566947937,
+            0.0,
+            0.5397526025772095
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "HSRD LOD1 visitor HSR0161-Body-006",
+          "expectedDistance": 8.894540792601655,
+          "actualDistance": 5.086552455306513,
+          "rayDifferenceM": -3.807988337295142,
+          "hitWorld": [
+            214.4190673828125,
+            -1.5602974891662598,
+            545.3958740234375
+          ],
+          "normalWorld": [
+            -0.32649216055870056,
+            -0.24685971438884735,
+            0.9123942255973816
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 8.880629513653684,
+          "actualDistance": 8.829030164377832,
+          "rayDifferenceM": -0.05159934927585219,
+          "hitWorld": [
+            217.3364715576172,
+            -3.886016368865967,
+            544.4271240234375
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.575947549811747,
+          "actualDistance": 9.519967878031032,
+          "rayDifferenceM": -0.05597967178071528,
+          "hitWorld": [
+            217.33998107910156,
+            -4.946162700653076,
+            544.4325561523438
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.578794073286966,
+          "actualDistance": 9.590700242588571,
+          "rayDifferenceM": 0.011906169301605374,
+          "hitWorld": [
+            216.67803955078125,
+            -4.962042808532715,
+            543.400146484375
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "silver vent right",
+      "trainingCamera": 68,
+      "hits": [
+        {
+          "sample": "center",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.59074349776094,
+          "actualDistance": 9.492923058161347,
+          "rayDifferenceM": -0.09782043959959275,
+          "hitWorld": [
+            216.98220825195312,
+            -4.37458610534668,
+            543.9690551757812
+          ],
+          "normalWorld": [
+            -0.8418436050415039,
+            0.0,
+            0.5397216081619263
+          ]
+        },
+        {
+          "sample": "0",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.451514593990868,
+          "actualDistance": 9.46418480934992,
+          "rayDifferenceM": 0.01267021535905144,
+          "hitWorld": [
+            216.67393493652344,
+            -3.9056291580200195,
+            543.3937377929688
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        },
+        {
+          "sample": "1",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.092009072946636,
+          "actualDistance": 9.036035978943895,
+          "rayDifferenceM": -0.05597309400274142,
+          "hitWorld": [
+            217.34512329101562,
+            -3.8824543952941895,
+            544.4406127929688
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        },
+        {
+          "sample": "2",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 9.800045297479068,
+          "actualDistance": 9.739328070302712,
+          "rayDifferenceM": -0.0607172271763563,
+          "hitWorld": [
+            217.3486785888672,
+            -4.942208766937256,
+            544.4461669921875
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295355796814
+          ]
+        },
+        {
+          "sample": "3",
+          "object": "1742 source-constrained long recessed stair and guard",
+          "expectedDistance": 10.125326834219026,
+          "actualDistance": 10.138644408554589,
+          "rayDifferenceM": 0.01331757433556291,
+          "hitWorld": [
+            216.67613220214844,
+            -4.962883472442627,
+            543.397216796875
+          ],
+          "normalWorld": [
+            -0.8418384790420532,
+            0.0,
+            0.5397295951843262
+          ]
+        }
+      ]
+    }
+  ]
+}
