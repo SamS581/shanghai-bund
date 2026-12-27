@@ -65,7 +65,7 @@ for i,p in enumerate(props['placements']):
  best=max(nearest.values());opts=[k for k,v in nearest.items()if v>=best-1.0];k=opts[int(rng.integers(len(opts)))];ref,col,mn,mx,h=pool[k]
  ob=bpy.data.objects.new(f'1916 optional anonymous visitor {i:02}',None);ob.instance_type='COLLECTION';ob.instance_collection=col;coll.objects.link(ob);ob.scale=ref.scale*float(p['scale']);ob.rotation_euler=(0,0,-float(p['headingRad'])+math.pi/2);ob.location=(x,-z,gy-mn[2]*ob.scale.z+.009);ob.hide_render=False
  existing.append(root);used.append({'asset':k,'worldXZ':[x,z],'standingY':gy,'estimatedHeightM':h*p['scale'],'supportObject':src,'supportMaterialIndex':mi,'rootClearanceM':.009,'object':ob.name,'location':list(ob.location),'rotation':list(ob.rotation_euler),'scale':list(ob.scale)})
-report['placements']=used;report['placedCount']=len(used);report['countByBand']={str(lo):sum(lo<((np.array(u['worldXZ'])-np.array(props['mastOriginXZ']))@np.array(props['alongXZ']))<hi for u in used) for lo,hi,k in props['targetBands']}
+report['placements']=used;report['placedCount']=len(used);report['countByBand']={str(lo):int(sum(lo<((np.array(u['worldXZ'])-np.array(props['mastOriginXZ']))@np.array(props['alongXZ']))<hi for u in used)) for lo,hi,k in props['targetBands']}
 report['minimumSeparationM']=float(min(np.linalg.norm(np.array(u['worldXZ'])-np.array(v['worldXZ']))for i,u in enumerate(used)for v in used[:i]))if len(used)>1 else None
 same=[np.linalg.norm(np.array(u['worldXZ'])-np.array(v['worldXZ']))for i,u in enumerate(used)for v in used[:i]if u['asset']==v['asset']];report['minimumRepeatedAssetSeparationM']=float(min(same))if same else None
 (O/'crowd-render-public.json').write_text(json.dumps(report,indent=2));assert len(used)>=15,report

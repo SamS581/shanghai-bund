@@ -1,0 +1,40 @@
+{
+  "limits": "Actual first ray hits of source-constrained plane grid from training camera positions, no holdout and no scene modification. Plane may span more than one facade facet.",
+  "samples": 505,
+  "hitsByObject": {
+    "1760 fixed supported hotel wall [10, 11]": {
+      "count": 75,
+      "offsetMMedian": -3.4444350210056323,
+      "offsetRangeM": [
+        -3.7025471606161493,
+        -2.744793175903237
+      ],
+      "materials": {
+        "1760 fixed supported hotel wall [10, 11]": 75
+      }
+    },
+    "1759 Oriental Hotel native geometry constrained exterior": {
+      "count": 29,
+      "offsetMMedian": -2.8443841027496815,
+      "offsetRangeM": [
+        -2.8465085516757873,
+        -2.1224544053121597
+      ],
+      "materials": {
+        "1759 Oriental Hotel carved stone trim": 15,
+        "1759 Oriental Hotel pale stone": 14
+      }
+    },
+    "1760 fixed supported hotel wall [9, 10]": {
+      "count": 401,
+      "offsetMMedian": -1.4064228619388697,
+      "offsetRangeM": [
+        -2.3635406044986498,
+        -0.6726134228024012
+      ],
+      "materials": {
+        "1760 fixed supported hotel wall [9, 10]": 401
+      }
+    }
+  }
+}
