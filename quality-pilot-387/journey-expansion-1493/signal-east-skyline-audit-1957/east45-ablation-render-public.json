@@ -1,0 +1,31 @@
+{
+  "limits": "Diagnostic actual raw same-camera crop, original two projection layers compared to first-only and physical-only. Six materials, scene geometry unchanged. Source45 local photographic diagnostic, not an independent validation of future tuning.",
+  "sourceCrop": [
+    125,
+    68,
+    835,
+    325
+  ],
+  "materials": [
+    "1672 projected 407 east dusk context glass curtainwall",
+    "1672 projected 407 east dusk context masonry with modeled windo",
+    "1672 projected 407 east dusk measured eastFacadeLandmarks",
+    "1672 projected 407 east dusk measured pearlLandmark",
+    "1672 projected 407 east dusk measured upperLandmarks",
+    "1672 projected 407 east dusk Pearl structural concrete"
+  ],
+  "views": [
+    {
+      "label": "current",
+      "seconds": 28.79843807220459
+    },
+    {
+      "label": "first-projector-only",
+      "seconds": 20.540637016296387
+    },
+    {
+      "label": "physical-only",
+      "seconds": 19.76302433013916
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "fusedTracks": 905,
+  "trainingObservations": 3265,
+  "medianTrainingPixels": 1.264141621469073,
+  "heldOut": [
+    {
+      "reservedRow": 45,
+      "descriptorSource": 44,
+      "descriptorOnlyMatches": 275,
+      "medianPixels": 5.551403095300554,
+      "p90Pixels": 7.348232058563139,
+      "under5px": 93,
+      "under10px": 269
+    },
+    {
+      "reservedRow": 60,
+      "descriptorSource": 59,
+      "descriptorOnlyMatches": 46,
+      "medianPixels": 3.7253422023245255,
+      "p90Pixels": 6.1858958462203155,
+      "under5px": 32,
+      "under10px": 45
+    },
+    {
+      "reservedRow": 73,
+      "descriptorSource": 74,
+      "descriptorOnlyMatches": 25,
+      "medianPixels": 4.148926455069154,
+      "p90Pixels": 5.632226884298959,
+      "under5px": 20,
+      "under10px": 25
+    },
+    {
+      "reservedRow": 85,
+      "descriptorSource": 86,
+      "descriptorOnlyMatches": 18,
+      "medianPixels": 3.0802720306337594,
+      "p90Pixels": 7.035326586688245,
+      "under5px": 13,
+      "under10px": 18
+    }
+  ],
+  "limits": "Sparse triangulated 3+ camera tracks; descriptor-only reserve correspondences may include repeated architectural texture and occluded or moving features. No reserve RGB used to fit."
+}

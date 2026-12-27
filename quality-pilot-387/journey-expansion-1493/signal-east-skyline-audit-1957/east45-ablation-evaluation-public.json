@@ -1,0 +1,23 @@
+{
+  "limits": "Same-camera source45 diagnostic only, not a selection result. First-only and full projection RGB rasters are identical, despite metadata difference. Physical fallback lacks actual measured fa\u00e7ade appearance. Existing projector contributes significant visual detail but is misregistered. None selected here.",
+  "views": [
+    {
+      "label": "Two projection layers (current)",
+      "photoMeanAbsoluteRGB255": 22.585846075153906,
+      "currentMeanAbsoluteRGB255": 0.0,
+      "currentChangedPixelFraction": 0.0
+    },
+    {
+      "label": "First projection only",
+      "photoMeanAbsoluteRGB255": 22.585846075153906,
+      "currentMeanAbsoluteRGB255": 0.0,
+      "currentChangedPixelFraction": 0.0
+    },
+    {
+      "label": "Physical geometry only",
+      "photoMeanAbsoluteRGB255": 31.128538024515446,
+      "currentMeanAbsoluteRGB255": 14.879255037357739,
+      "currentChangedPixelFraction": 0.38003507425878225
+    }
+  ]
+}

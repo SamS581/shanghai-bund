@@ -1,0 +1,915 @@
+{
+  "trainingRows": [
+    44,
+    47,
+    50,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68,
+    71,
+    74,
+    77,
+    80,
+    83,
+    86,
+    88
+  ],
+  "reserveRows": [
+    45,
+    60,
+    73,
+    85
+  ],
+  "dimensions": [
+    2400,
+    1400
+  ],
+  "focalPixels": 1350.0,
+  "pairs": [
+    {
+      "rows": [
+        44,
+        50
+      ],
+      "baseline": 26.688678463114726,
+      "ratioMatches": 181,
+      "calibratedMatches": 109,
+      "medianEpipolarPixels": 0.9395882915062789
+    },
+    {
+      "rows": [
+        44,
+        53
+      ],
+      "baseline": 35.755574311833186,
+      "ratioMatches": 727,
+      "calibratedMatches": 590,
+      "medianEpipolarPixels": 1.3748476918174224
+    },
+    {
+      "rows": [
+        44,
+        56
+      ],
+      "baseline": 48.960728275189624,
+      "ratioMatches": 723,
+      "calibratedMatches": 580,
+      "medianEpipolarPixels": 1.2923507801720087
+    },
+    {
+      "rows": [
+        44,
+        59
+      ],
+      "baseline": 61.77712020076513,
+      "ratioMatches": 189,
+      "calibratedMatches": 78,
+      "medianEpipolarPixels": 2.0581424911454524
+    },
+    {
+      "rows": [
+        44,
+        62
+      ],
+      "baseline": 70.54854837948061,
+      "ratioMatches": 405,
+      "calibratedMatches": 48,
+      "medianEpipolarPixels": 2.9294771010613654
+    },
+    {
+      "rows": [
+        44,
+        65
+      ],
+      "baseline": 82.44065087729989,
+      "ratioMatches": 526,
+      "calibratedMatches": 188,
+      "medianEpipolarPixels": 2.145201183326578
+    },
+    {
+      "rows": [
+        44,
+        68
+      ],
+      "baseline": 94.76438660396798,
+      "ratioMatches": 485,
+      "calibratedMatches": 6,
+      "medianEpipolarPixels": 1.6852699349624354
+    },
+    {
+      "rows": [
+        44,
+        71
+      ],
+      "baseline": 104.1838347051499,
+      "ratioMatches": 425,
+      "calibratedMatches": 7,
+      "medianEpipolarPixels": 1.990614865368037
+    },
+    {
+      "rows": [
+        44,
+        74
+      ],
+      "baseline": 113.75752950872952,
+      "ratioMatches": 378,
+      "calibratedMatches": 4,
+      "medianEpipolarPixels": 2.570769931416719
+    },
+    {
+      "rows": [
+        47,
+        53
+      ],
+      "baseline": 23.075297206616142,
+      "ratioMatches": 991,
+      "calibratedMatches": 853,
+      "medianEpipolarPixels": 1.1643839998670216
+    },
+    {
+      "rows": [
+        47,
+        56
+      ],
+      "baseline": 36.28288851076255,
+      "ratioMatches": 846,
+      "calibratedMatches": 713,
+      "medianEpipolarPixels": 1.0772208962822443
+    },
+    {
+      "rows": [
+        47,
+        59
+      ],
+      "baseline": 49.10210822359772,
+      "ratioMatches": 237,
+      "calibratedMatches": 120,
+      "medianEpipolarPixels": 2.3165174536893307
+    },
+    {
+      "rows": [
+        47,
+        62
+      ],
+      "baseline": 57.869192775820984,
+      "ratioMatches": 495,
+      "calibratedMatches": 78,
+      "medianEpipolarPixels": 2.933103081760078
+    },
+    {
+      "rows": [
+        47,
+        65
+      ],
+      "baseline": 69.81838307033233,
+      "ratioMatches": 602,
+      "calibratedMatches": 240,
+      "medianEpipolarPixels": 2.4840373790463133
+    },
+    {
+      "rows": [
+        47,
+        68
+      ],
+      "baseline": 82.1218178778587,
+      "ratioMatches": 550,
+      "calibratedMatches": 4,
+      "medianEpipolarPixels": 1.4319111474198305
+    },
+    {
+      "rows": [
+        47,
+        71
+      ],
+      "baseline": 91.50583758406299,
+      "ratioMatches": 551,
+      "calibratedMatches": 13,
+      "medianEpipolarPixels": 2.030537684066312
+    },
+    {
+      "rows": [
+        47,
+        74
+      ],
+      "baseline": 101.07819873206006,
+      "ratioMatches": 486,
+      "calibratedMatches": 11,
+      "medianEpipolarPixels": 1.4143031851341206
+    },
+    {
+      "rows": [
+        47,
+        77
+      ],
+      "baseline": 114.53491743385537,
+      "ratioMatches": 262,
+      "calibratedMatches": 2,
+      "medianEpipolarPixels": 1.9190149013250906
+    },
+    {
+      "rows": [
+        50,
+        56
+      ],
+      "baseline": 22.275084125458193,
+      "ratioMatches": 191,
+      "calibratedMatches": 133,
+      "medianEpipolarPixels": 0.9232958185897117
+    },
+    {
+      "rows": [
+        50,
+        59
+      ],
+      "baseline": 35.08864754564891,
+      "ratioMatches": 352,
+      "calibratedMatches": 237,
+      "medianEpipolarPixels": 2.1277258034316238
+    },
+    {
+      "rows": [
+        50,
+        62
+      ],
+      "baseline": 43.9218669885433,
+      "ratioMatches": 172,
+      "calibratedMatches": 41,
+      "medianEpipolarPixels": 2.9218536272911844
+    },
+    {
+      "rows": [
+        50,
+        65
+      ],
+      "baseline": 56.05060198232154,
+      "ratioMatches": 121,
+      "calibratedMatches": 37,
+      "medianEpipolarPixels": 2.200024582357088
+    },
+    {
+      "rows": [
+        50,
+        68
+      ],
+      "baseline": 68.28820220067787,
+      "ratioMatches": 99,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 2.2268516637425972
+    },
+    {
+      "rows": [
+        50,
+        71
+      ],
+      "baseline": 77.54925390571795,
+      "ratioMatches": 105,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 1.0462803526780398
+    },
+    {
+      "rows": [
+        50,
+        74
+      ],
+      "baseline": 87.11385525709204,
+      "ratioMatches": 104,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 2.291704815817029
+    },
+    {
+      "rows": [
+        50,
+        77
+      ],
+      "baseline": 100.55350703013764,
+      "ratioMatches": 174,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 0.3659185764392641
+    },
+    {
+      "rows": [
+        50,
+        80
+      ],
+      "baseline": 113.87031260951164,
+      "ratioMatches": 85,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 3.2934337728157588
+    },
+    {
+      "rows": [
+        53,
+        59
+      ],
+      "baseline": 26.031890122602324,
+      "ratioMatches": 338,
+      "calibratedMatches": 238,
+      "medianEpipolarPixels": 1.5707736142269193
+    },
+    {
+      "rows": [
+        53,
+        62
+      ],
+      "baseline": 34.83800744823507,
+      "ratioMatches": 611,
+      "calibratedMatches": 394,
+      "medianEpipolarPixels": 2.4133065417405444
+    },
+    {
+      "rows": [
+        53,
+        65
+      ],
+      "baseline": 47.02992054874745,
+      "ratioMatches": 593,
+      "calibratedMatches": 428,
+      "medianEpipolarPixels": 2.0286407155634185
+    },
+    {
+      "rows": [
+        53,
+        68
+      ],
+      "baseline": 59.233613610668634,
+      "ratioMatches": 462,
+      "calibratedMatches": 6,
+      "medianEpipolarPixels": 1.4884999219916133
+    },
+    {
+      "rows": [
+        53,
+        71
+      ],
+      "baseline": 68.46578807151877,
+      "ratioMatches": 468,
+      "calibratedMatches": 6,
+      "medianEpipolarPixels": 1.5488448869287132
+    },
+    {
+      "rows": [
+        53,
+        74
+      ],
+      "baseline": 78.03035400554991,
+      "ratioMatches": 525,
+      "calibratedMatches": 9,
+      "medianEpipolarPixels": 1.6846322638645441
+    },
+    {
+      "rows": [
+        53,
+        77
+      ],
+      "baseline": 91.47231406757028,
+      "ratioMatches": 334,
+      "calibratedMatches": 4,
+      "medianEpipolarPixels": 2.8187705629804283
+    },
+    {
+      "rows": [
+        53,
+        80
+      ],
+      "baseline": 104.7928375448584,
+      "ratioMatches": 353,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 2.1899585220277404
+    },
+    {
+      "rows": [
+        53,
+        83
+      ],
+      "baseline": 118.75642927727107,
+      "ratioMatches": 373,
+      "calibratedMatches": 4,
+      "medianEpipolarPixels": 0.14028846476252887
+    },
+    {
+      "rows": [
+        56,
+        65
+      ],
+      "baseline": 34.24145427397233,
+      "ratioMatches": 786,
+      "calibratedMatches": 591,
+      "medianEpipolarPixels": 2.015193697431377
+    },
+    {
+      "rows": [
+        56,
+        68
+      ],
+      "baseline": 46.27678394058407,
+      "ratioMatches": 698,
+      "calibratedMatches": 13,
+      "medianEpipolarPixels": 2.015243576306578
+    },
+    {
+      "rows": [
+        56,
+        71
+      ],
+      "baseline": 55.31699020415297,
+      "ratioMatches": 670,
+      "calibratedMatches": 6,
+      "medianEpipolarPixels": 2.7700109299821163
+    },
+    {
+      "rows": [
+        56,
+        74
+      ],
+      "baseline": 64.86893353595147,
+      "ratioMatches": 548,
+      "calibratedMatches": 8,
+      "medianEpipolarPixels": 2.3865386150327472
+    },
+    {
+      "rows": [
+        56,
+        77
+      ],
+      "baseline": 78.28989537507938,
+      "ratioMatches": 327,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 1.158762238935812
+    },
+    {
+      "rows": [
+        56,
+        80
+      ],
+      "baseline": 91.59869063180624,
+      "ratioMatches": 539,
+      "calibratedMatches": 8,
+      "medianEpipolarPixels": 2.035059108112011
+    },
+    {
+      "rows": [
+        56,
+        83
+      ],
+      "baseline": 105.55870477046547,
+      "ratioMatches": 451,
+      "calibratedMatches": 5,
+      "medianEpipolarPixels": 1.1195799890712999
+    },
+    {
+      "rows": [
+        56,
+        86
+      ],
+      "baseline": 113.49258865978183,
+      "ratioMatches": 401,
+      "calibratedMatches": 11,
+      "medianEpipolarPixels": 1.3716860929617838
+    },
+    {
+      "rows": [
+        56,
+        88
+      ],
+      "baseline": 122.43913326917158,
+      "ratioMatches": 332,
+      "calibratedMatches": 5,
+      "medianEpipolarPixels": 0.890004414154423
+    },
+    {
+      "rows": [
+        59,
+        65
+      ],
+      "baseline": 22.375896190121082,
+      "ratioMatches": 228,
+      "calibratedMatches": 157,
+      "medianEpipolarPixels": 1.258052758494865
+    },
+    {
+      "rows": [
+        59,
+        68
+      ],
+      "baseline": 33.93534910571209,
+      "ratioMatches": 180,
+      "calibratedMatches": 18,
+      "medianEpipolarPixels": 2.4287596711040145
+    },
+    {
+      "rows": [
+        59,
+        71
+      ],
+      "baseline": 42.61117256762141,
+      "ratioMatches": 202,
+      "calibratedMatches": 10,
+      "medianEpipolarPixels": 2.4640836218405653
+    },
+    {
+      "rows": [
+        59,
+        74
+      ],
+      "baseline": 52.135004467526535,
+      "ratioMatches": 196,
+      "calibratedMatches": 6,
+      "medianEpipolarPixels": 2.824478794455879
+    },
+    {
+      "rows": [
+        59,
+        77
+      ],
+      "baseline": 65.51772496191042,
+      "ratioMatches": 255,
+      "calibratedMatches": 5,
+      "medianEpipolarPixels": 1.6789319176857485
+    },
+    {
+      "rows": [
+        59,
+        80
+      ],
+      "baseline": 78.80623569312795,
+      "ratioMatches": 136,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 1.2086729377784282
+    },
+    {
+      "rows": [
+        59,
+        83
+      ],
+      "baseline": 92.75985469424387,
+      "ratioMatches": 155,
+      "calibratedMatches": 2,
+      "medianEpipolarPixels": 1.2503248967850875
+    },
+    {
+      "rows": [
+        59,
+        86
+      ],
+      "baseline": 100.67966308795262,
+      "ratioMatches": 121,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 2.0778824252643533
+    },
+    {
+      "rows": [
+        59,
+        88
+      ],
+      "baseline": 109.62091810582193,
+      "ratioMatches": 101,
+      "calibratedMatches": 0,
+      "medianEpipolarPixels": null
+    },
+    {
+      "rows": [
+        62,
+        68
+      ],
+      "baseline": 24.60974514200325,
+      "ratioMatches": 538,
+      "calibratedMatches": 247,
+      "medianEpipolarPixels": 2.343795717936736
+    },
+    {
+      "rows": [
+        62,
+        71
+      ],
+      "baseline": 33.6563626423707,
+      "ratioMatches": 609,
+      "calibratedMatches": 83,
+      "medianEpipolarPixels": 2.8495131014644377
+    },
+    {
+      "rows": [
+        62,
+        74
+      ],
+      "baseline": 43.225277514511205,
+      "ratioMatches": 619,
+      "calibratedMatches": 96,
+      "medianEpipolarPixels": 2.5530359401528475
+    },
+    {
+      "rows": [
+        62,
+        77
+      ],
+      "baseline": 56.696002201928536,
+      "ratioMatches": 408,
+      "calibratedMatches": 6,
+      "medianEpipolarPixels": 2.9218850668857197
+    },
+    {
+      "rows": [
+        62,
+        80
+      ],
+      "baseline": 70.04675250263807,
+      "ratioMatches": 349,
+      "calibratedMatches": 5,
+      "medianEpipolarPixels": 1.679797036024336
+    },
+    {
+      "rows": [
+        62,
+        83
+      ],
+      "baseline": 84.01809496826199,
+      "ratioMatches": 404,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 1.7197003199642693
+    },
+    {
+      "rows": [
+        62,
+        86
+      ],
+      "baseline": 92.02003437833609,
+      "ratioMatches": 275,
+      "calibratedMatches": 5,
+      "medianEpipolarPixels": 0.2757712327959117
+    },
+    {
+      "rows": [
+        62,
+        88
+      ],
+      "baseline": 101.00775659087215,
+      "ratioMatches": 226,
+      "calibratedMatches": 2,
+      "medianEpipolarPixels": 0.6802128368848198
+    },
+    {
+      "rows": [
+        65,
+        71
+      ],
+      "baseline": 22.73247859685947,
+      "ratioMatches": 890,
+      "calibratedMatches": 32,
+      "medianEpipolarPixels": 2.6261225724198347
+    },
+    {
+      "rows": [
+        65,
+        74
+      ],
+      "baseline": 32.15065820544142,
+      "ratioMatches": 726,
+      "calibratedMatches": 27,
+      "medianEpipolarPixels": 2.8300385954139045
+    },
+    {
+      "rows": [
+        65,
+        77
+      ],
+      "baseline": 45.635480198978996,
+      "ratioMatches": 321,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 0.3406375003618072
+    },
+    {
+      "rows": [
+        65,
+        80
+      ],
+      "baseline": 59.00315487526051,
+      "ratioMatches": 620,
+      "calibratedMatches": 2,
+      "medianEpipolarPixels": 1.265863813908747
+    },
+    {
+      "rows": [
+        65,
+        83
+      ],
+      "baseline": 72.92189344253129,
+      "ratioMatches": 553,
+      "calibratedMatches": 4,
+      "medianEpipolarPixels": 2.282924850434658
+    },
+    {
+      "rows": [
+        65,
+        86
+      ],
+      "baseline": 81.06279423982402,
+      "ratioMatches": 427,
+      "calibratedMatches": 4,
+      "medianEpipolarPixels": 1.9945661842004425
+    },
+    {
+      "rows": [
+        65,
+        88
+      ],
+      "baseline": 90.10914938179228,
+      "ratioMatches": 402,
+      "calibratedMatches": 2,
+      "medianEpipolarPixels": 1.2177977162786862
+    },
+    {
+      "rows": [
+        68,
+        77
+      ],
+      "baseline": 33.323856704150714,
+      "ratioMatches": 304,
+      "calibratedMatches": 95,
+      "medianEpipolarPixels": 2.7215707393391657
+    },
+    {
+      "rows": [
+        68,
+        80
+      ],
+      "baseline": 46.66705192906089,
+      "ratioMatches": 603,
+      "calibratedMatches": 4,
+      "medianEpipolarPixels": 1.5887490519143013
+    },
+    {
+      "rows": [
+        68,
+        83
+      ],
+      "baseline": 60.560280741411184,
+      "ratioMatches": 484,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 2.7908001284256683
+    },
+    {
+      "rows": [
+        68,
+        86
+      ],
+      "baseline": 68.72379936026911,
+      "ratioMatches": 496,
+      "calibratedMatches": 5,
+      "medianEpipolarPixels": 2.9047519287043118
+    },
+    {
+      "rows": [
+        68,
+        88
+      ],
+      "baseline": 77.77648402217692,
+      "ratioMatches": 385,
+      "calibratedMatches": 4,
+      "medianEpipolarPixels": 1.9583016519175909
+    },
+    {
+      "rows": [
+        71,
+        77
+      ],
+      "baseline": 23.104295666645505,
+      "ratioMatches": 472,
+      "calibratedMatches": 329,
+      "medianEpipolarPixels": 2.033531361492378
+    },
+    {
+      "rows": [
+        71,
+        80
+      ],
+      "baseline": 36.49176948148646,
+      "ratioMatches": 718,
+      "calibratedMatches": 8,
+      "medianEpipolarPixels": 2.4758489227204814
+    },
+    {
+      "rows": [
+        71,
+        83
+      ],
+      "baseline": 50.46244316237351,
+      "ratioMatches": 606,
+      "calibratedMatches": 5,
+      "medianEpipolarPixels": 0.6991156709468951
+    },
+    {
+      "rows": [
+        71,
+        86
+      ],
+      "baseline": 58.53547794284415,
+      "ratioMatches": 451,
+      "calibratedMatches": 1,
+      "medianEpipolarPixels": 1.2920200097250774
+    },
+    {
+      "rows": [
+        71,
+        88
+      ],
+      "baseline": 67.56237062609094,
+      "ratioMatches": 393,
+      "calibratedMatches": 5,
+      "medianEpipolarPixels": 2.8483923602824266
+    },
+    {
+      "rows": [
+        74,
+        80
+      ],
+      "baseline": 26.923812238718043,
+      "ratioMatches": 679,
+      "calibratedMatches": 20,
+      "medianEpipolarPixels": 2.0349903962549982
+    },
+    {
+      "rows": [
+        74,
+        83
+      ],
+      "baseline": 40.88804506375669,
+      "ratioMatches": 716,
+      "calibratedMatches": 8,
+      "medianEpipolarPixels": 2.581733247532394
+    },
+    {
+      "rows": [
+        74,
+        86
+      ],
+      "baseline": 48.98048231148422,
+      "ratioMatches": 433,
+      "calibratedMatches": 4,
+      "medianEpipolarPixels": 1.6700302335430275
+    },
+    {
+      "rows": [
+        74,
+        88
+      ],
+      "baseline": 58.016467745267526,
+      "ratioMatches": 350,
+      "calibratedMatches": 3,
+      "medianEpipolarPixels": 1.9345760157332286
+    },
+    {
+      "rows": [
+        77,
+        83
+      ],
+      "baseline": 27.358327496571057,
+      "ratioMatches": 466,
+      "calibratedMatches": 16,
+      "medianEpipolarPixels": 1.918453888012417
+    },
+    {
+      "rows": [
+        77,
+        86
+      ],
+      "baseline": 35.45170576895132,
+      "ratioMatches": 258,
+      "calibratedMatches": 7,
+      "medianEpipolarPixels": 1.8864158206879165
+    },
+    {
+      "rows": [
+        77,
+        88
+      ],
+      "baseline": 44.49249322705852,
+      "ratioMatches": 202,
+      "calibratedMatches": 3,
+      "medianEpipolarPixels": 1.9973197219315044
+    },
+    {
+      "rows": [
+        80,
+        86
+      ],
+      "baseline": 22.066098048195496,
+      "ratioMatches": 890,
+      "calibratedMatches": 205,
+      "medianEpipolarPixels": 2.763200988132601
+    },
+    {
+      "rows": [
+        80,
+        88
+      ],
+      "baseline": 31.1138584634958,
+      "ratioMatches": 795,
+      "calibratedMatches": 233,
+      "medianEpipolarPixels": 2.4644614326451624
+    }
+  ],
+  "acceptedPairObservations": 7508,
+  "limits": "Calibrated pair triangulation only; sparse static skyline features not yet fused or validated against reserved photographs."
+}
