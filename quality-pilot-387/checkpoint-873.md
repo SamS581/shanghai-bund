@@ -1,0 +1,3 @@
+# Checkpoint 873 — Synchronize dusk C/D fixtures
+
+All four exact world geometry hashes match the selected daytime geometry and independently measured-axis C/D source meshes. Both actual matched walking-height dusk pairs completed and the new piers and poles are grounded. No extra light objects imported in dusk; approximate dusk shade emission is unchanged at 0.25. Night retains its locally verified optical light pools. Exact dusk packed scene rebuilt bit-for-bit from the CP833 delta. The full city and near surfaces still look synthetic, and new work now targets the missing longitudinal architecture and vegetation instead of continuing to tweak individual lamps. No new navigation or playable release claim.

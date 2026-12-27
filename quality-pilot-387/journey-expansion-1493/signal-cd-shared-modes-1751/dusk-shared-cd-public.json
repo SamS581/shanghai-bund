@@ -1,0 +1,44 @@
+{
+  "mode": "dusk",
+  "limits": "Exact night-selected C/D meshes, no added lights in day/dusk. Adjust opal emission only. Same local standing and walking camera views. No change to navigation.",
+  "meshes": [
+    {
+      "name": "1743 C grounded pier",
+      "worldHash": "12fc4363b18f8f946cda9290c7f1f33301253f347dcd453093c695f44729e942",
+      "triangles": 36
+    },
+    {
+      "name": "1743 C grounded pole-shade",
+      "worldHash": "eae34130b1041252755a2b8800e1cfc57ca4f60f800b0956ccb8d6915b15b74f",
+      "triangles": 2568
+    },
+    {
+      "name": "1743 D grounded pier",
+      "worldHash": "1a688257b1ade9b805cb774d2340519fb4ccbed283f25cde65d244bd0995f57f",
+      "triangles": 36
+    },
+    {
+      "name": "1743 D grounded pole-shade",
+      "worldHash": "344d78856b0aff8851246cfa9d0e38c043432be6089fdc4b581ca52b411a0b75",
+      "triangles": 2568
+    }
+  ],
+  "actualViews": [
+    {
+      "label": "walk-1-prior",
+      "seconds": 90.66504526138306
+    },
+    {
+      "label": "walk-1-selected",
+      "seconds": 58.2933075428009
+    },
+    {
+      "label": "walk-2-prior",
+      "seconds": 37.142303228378296
+    },
+    {
+      "label": "walk-2-selected",
+      "seconds": 46.90967392921448
+    }
+  ]
+}
