@@ -1,0 +1,34 @@
+{
+  "limits": "One local whole-photo reserve; approximate source-only water polygon avoids outer sky, rail and near foreground. Actual same-camera raw RGB, no reserve fit. Does not measure dynamics or full realism.",
+  "pixels": 25157,
+  "results": {
+    "source": {
+      "medianRGB": [
+        0.7529411764705882,
+        0.7019607843137254,
+        0.6862745098039216
+      ],
+      "MAE": 0.0,
+      "lumaStd": 0.035484109392195026
+    },
+    "prior": {
+      "medianRGB": [
+        0.8509803921568627,
+        0.7529411764705882,
+        0.7058823529411765
+      ],
+      "MAE": 0.06579730274269742,
+      "lumaStd": 0.0508061403549637
+    },
+    "noEmission": {
+      "medianRGB": [
+        0.6196078431372549,
+        0.5607843137254902,
+        0.5490196078431373
+      ],
+      "MAE": 0.13886741589614607,
+      "lumaStd": 0.051857760274941635
+    }
+  },
+  "selected": false
+}

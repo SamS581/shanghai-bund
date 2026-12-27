@@ -1,0 +1,74 @@
+{
+  "limits": "Only rows 50,56,62 and neutral selected projected ground rays. Equalized world resolution. Per-station smooth illumination removed. Higher positive contrast means locations match darker source bands. Not independent whole-photo validation.",
+  "previous": {
+    "parameters": [
+      4.799507836239772,
+      0.08239592171032527,
+      -0.06403190291020441,
+      0.78
+    ],
+    "contrast": [
+      0.05867185923774151,
+      0.040589190014209346,
+      0.07187423022063008
+    ]
+  },
+  "leaveOneTrainingStationOut": [
+    {
+      "heldOut": 50,
+      "p": [
+        4.774290511808987,
+        0.5235325336516694,
+        -0.03970514791816867,
+        0.4016051279311729
+      ],
+      "trainContrast": [
+        0.07113697297951779,
+        0.09814961413993478
+      ],
+      "testContrast": 0.021191262140599493
+    },
+    {
+      "heldOut": 56,
+      "p": [
+        4.830342103218019,
+        0.31381430091432,
+        -0.05333796650978301,
+        0.4383175545265202
+      ],
+      "trainContrast": [
+        0.07484268310217528,
+        0.10153500088039835
+      ],
+      "testContrast": 0.06354501470546649
+    },
+    {
+      "heldOut": 62,
+      "p": [
+        4.890335043177576,
+        0.5677657418392085,
+        -0.031216396428418183,
+        0.4131856041161009
+      ],
+      "trainContrast": [
+        0.06932579647295675,
+        0.07364199900876148
+      ],
+      "testContrast": 0.029591230860472318
+    }
+  ],
+  "joint": {
+    "parameters": [
+      4.8370637199642665,
+      0.2984652902795123,
+      -0.05985578215908975,
+      0.4115314739122149
+    ],
+    "contrast": [
+      0.0762660678794429,
+      0.06616316558601565,
+      0.09999332432880045
+    ]
+  },
+  "selectedForTrial": true
+}

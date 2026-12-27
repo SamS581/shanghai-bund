@@ -1,0 +1,37 @@
+{
+  "limits": "Physical water appearance hypothesis based on training-only gray river vs artificial peach emission. Existing wave normals, geometry and index unchanged. Turbid water diffuse approximation, not measured optical constants. No source57 reserve fit.",
+  "old": {
+    "base": [
+      0.027000000700354576,
+      0.039000000804662704,
+      0.04600000008940697,
+      1.0
+    ],
+    "roughness": 0.10999999940395355,
+    "emissionColor": [
+      0.6000000238418579,
+      0.46000000834465027,
+      0.36000001430511475,
+      1.0
+    ],
+    "emissionLinked": true,
+    "ior": 1.3329999446868896
+  },
+  "newBaseColor": [
+    0.045,
+    0.061,
+    0.065
+  ],
+  "newRoughness": 0.18,
+  "emissionStrength": 0,
+  "views": [
+    {
+      "view": "source57-physical-water",
+      "actualSeconds": 78.771799325943
+    },
+    {
+      "view": "eye-river",
+      "actualSeconds": 134.7649323940277
+    }
+  ]
+}
