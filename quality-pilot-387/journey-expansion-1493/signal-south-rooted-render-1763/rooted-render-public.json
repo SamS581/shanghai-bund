@@ -1,0 +1,61 @@
+{
+  "limits": "Two modeled trees, source-aligned stem axes and actual supported canopy volume, terrain grade audited. Leaves and branching inferred. Independent local native reserve projections, static foliage color only. No change to navigation.",
+  "cropXYXY": [
+    350,
+    180,
+    680,
+    610
+  ],
+  "localReserves": [
+    69,
+    70
+  ],
+  "actualViews": [
+    {
+      "label": "69-baseline",
+      "seconds": 35.209654569625854
+    },
+    {
+      "label": "70-baseline",
+      "seconds": 22.845837354660034
+    },
+    {
+      "label": "69-candidate",
+      "seconds": 25.790144205093384
+    },
+    {
+      "label": "70-candidate",
+      "seconds": 20.925066232681274
+    },
+    {
+      "label": "actual-translated73",
+      "seconds": 84.05805230140686
+    }
+  ],
+  "treeGeometry": [
+    {
+      "name": "B",
+      "leafSurfaces": 42200,
+      "leafTriangles": 168800,
+      "branches": 7,
+      "groundY": -5.670000152587891,
+      "forkApproxXYZ": [
+        214.18148526722092,
+        -2.3410666197605665,
+        581.1400288931382
+      ]
+    },
+    {
+      "name": "A",
+      "leafSurfaces": 25700,
+      "leafTriangles": 102800,
+      "branches": 5,
+      "groundY": -5.670000152587891,
+      "forkApproxXYZ": [
+        218.84526606460975,
+        -1.5737277047129783,
+        585.5931974571747
+      ]
+    }
+  ]
+}
