@@ -1,0 +1,59 @@
+{
+  "limits": "Actual source and rendered fixed crops at three novel whole-photo reserves. Geometry/texture fitted only from distinct training views.",
+  "rows": [
+    {
+      "row": 64,
+      "crop": [
+        240,
+        153,
+        557,
+        407
+      ],
+      "nativeRasterSize": [
+        317,
+        254
+      ],
+      "wholeMAE": [
+        45.457140018380976,
+        44.11882229232387
+      ],
+      "changedFraction": 0.33437243846096526
+    },
+    {
+      "row": 66,
+      "crop": [
+        217,
+        85,
+        675,
+        415
+      ],
+      "nativeRasterSize": [
+        458,
+        330
+      ],
+      "wholeMAE": [
+        39.60723170570332,
+        36.68418243571082
+      ],
+      "changedFraction": 0.43541087733227474
+    },
+    {
+      "row": 70,
+      "crop": [
+        407,
+        167,
+        686,
+        485
+      ],
+      "nativeRasterSize": [
+        279,
+        318
+      ],
+      "wholeMAE": [
+        45.38076238137102,
+        43.75791423397428
+      ],
+      "changedFraction": 0.3162687946619779
+    }
+  ]
+}

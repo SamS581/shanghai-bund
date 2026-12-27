@@ -1,0 +1,258 @@
+{
+  "cameraCorrections": [
+    {
+      "row": 65,
+      "controlMedianBefore": 16.047873329132834,
+      "controlMedianAfter": 2.774000707110824,
+      "withheldFixture": "silver vent left",
+      "withheldMedianBeforeAfter": [
+        11.358180817648826,
+        10.230112886185005
+      ],
+      "deltaPose": [
+        0.0055039280031423206,
+        -0.006813763650302736,
+        0.004076194160390481,
+        -0.18609027953966364,
+        -0.021320214129337045,
+        -0.045604846505540655,
+        -0.011583895707875274,
+        16.879179112312816,
+        -2.5694217737577367
+      ]
+    },
+    {
+      "row": 63,
+      "controlMedianBefore": 20.67784220437291,
+      "controlMedianAfter": 3.596872441246985,
+      "withheldFixture": "silver vent right",
+      "withheldMedianBeforeAfter": [
+        18.839463785608366,
+        5.378009938690723
+      ],
+      "deltaPose": [
+        0.0025149348030724895,
+        -0.011112063454158353,
+        -0.015601990429535244,
+        -0.04662843412407187,
+        -0.017023958380346087,
+        0.15143138471906575,
+        0.004305219920436669,
+        -7.666304654514903,
+        -1.2100245152378724
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "part": "top",
+      "post": 0,
+      "trainingRows": [
+        63,
+        65,
+        67,
+        68
+      ],
+      "oldMedian": 12.394878084984573,
+      "newMedian": 11.944726033705813,
+      "validation69BeforeAfter": [
+        3.700002185104408,
+        4.548366831665351
+      ],
+      "deltaWorldM": 0.11839055554104691
+    },
+    {
+      "part": "top",
+      "post": 1,
+      "trainingRows": [
+        63,
+        65,
+        67,
+        68
+      ],
+      "oldMedian": 8.599301310625865,
+      "newMedian": 8.965912530988849,
+      "validation69BeforeAfter": [
+        2.466434490741327,
+        1.5682304300059673
+      ],
+      "deltaWorldM": 0.09575565741956696
+    },
+    {
+      "part": "top",
+      "post": 2,
+      "trainingRows": [
+        63,
+        65,
+        67,
+        68
+      ],
+      "oldMedian": 7.361473496582258,
+      "newMedian": 6.456052157161671,
+      "validation69BeforeAfter": [
+        1.1675806464245322,
+        5.206569485660069
+      ],
+      "deltaWorldM": 0.16919838680366564
+    },
+    {
+      "part": "top",
+      "post": 3,
+      "trainingRows": [
+        63,
+        65,
+        67,
+        68
+      ],
+      "oldMedian": 5.9885858225555895,
+      "newMedian": 5.928404610036571,
+      "validation69BeforeAfter": [
+        3.5522392041469892,
+        5.9957196773646055
+      ],
+      "deltaWorldM": 0.10883720086679026
+    },
+    {
+      "part": "top",
+      "post": 4,
+      "trainingRows": [
+        63,
+        67,
+        68
+      ],
+      "oldMedian": 1.6753286236537952,
+      "newMedian": 4.445331262446135,
+      "validation69BeforeAfter": [
+        1.4223689846250693,
+        15.895489109573324
+      ],
+      "deltaWorldM": 0.6118234160398924
+    },
+    {
+      "part": "top",
+      "post": 5,
+      "trainingRows": [
+        63,
+        67,
+        68
+      ],
+      "oldMedian": 1.3494675899993174,
+      "newMedian": 5.001368204932079,
+      "validation69BeforeAfter": [
+        3.2645644408191363,
+        19.686940598104698
+      ],
+      "deltaWorldM": 0.5778703186446376
+    },
+    {
+      "part": "foot",
+      "post": 0,
+      "trainingRows": [
+        63,
+        65,
+        67,
+        68
+      ],
+      "oldMedian": 5.189259141662034,
+      "newMedian": 9.549888536804907,
+      "validation69BeforeAfter": [
+        7.651636695915534,
+        9.438228506524224
+      ],
+      "deltaWorldM": 0.15376106189046101
+    },
+    {
+      "part": "foot",
+      "post": 1,
+      "trainingRows": [
+        63,
+        65,
+        67,
+        68
+      ],
+      "oldMedian": 4.485363136743559,
+      "newMedian": 5.002216858710081,
+      "validation69BeforeAfter": [
+        3.5059321410058453,
+        6.1078733766116695
+      ],
+      "deltaWorldM": 0.17292138853521025
+    },
+    {
+      "part": "foot",
+      "post": 2,
+      "trainingRows": [
+        63,
+        65,
+        67,
+        68
+      ],
+      "oldMedian": 2.68970331988944,
+      "newMedian": 3.909889713866967,
+      "validation69BeforeAfter": [
+        3.799434380014633,
+        5.756128796544621
+      ],
+      "deltaWorldM": 0.0804402098654436
+    },
+    {
+      "part": "foot",
+      "post": 3,
+      "trainingRows": [
+        63,
+        65,
+        67,
+        68
+      ],
+      "oldMedian": 5.644578194582326,
+      "newMedian": 3.6762889902769023,
+      "validation69BeforeAfter": [
+        1.631675849694824,
+        5.964188571369157
+      ],
+      "deltaWorldM": 0.18046927336066765
+    },
+    {
+      "part": "foot",
+      "post": 4,
+      "trainingRows": [
+        63,
+        67,
+        68
+      ],
+      "oldMedian": 0.8285502047709526,
+      "newMedian": 2.962918250697188,
+      "validation69BeforeAfter": [
+        3.657079551001099,
+        13.828352327414196
+      ],
+      "deltaWorldM": 0.40630009768417485
+    },
+    {
+      "part": "foot",
+      "post": 5,
+      "trainingRows": [
+        63,
+        67,
+        68
+      ],
+      "oldMedian": 6.181416633387433,
+      "newMedian": 9.03902251476326,
+      "validation69BeforeAfter": [],
+      "deltaWorldM": 0.4231321944808513
+    }
+  ],
+  "validation69MedianBeforeAfter": [
+    3.5059321410058453,
+    5.9957196773646055
+  ],
+  "newPostHeights": [
+    0.8274987037695161,
+    0.8686500270285711,
+    0.8076078065147827,
+    0.8118480063854703,
+    0.8039911967256252,
+    0.7962763518616076
+  ],
+  "limits": "Constrained adjustment based on older wall fixture world geometry, source-only control annotations. One held-out fixture per camera is checked. Row69 guard validation separate; final whole-photo reserve images not read."
+}
