@@ -1,0 +1,47 @@
+{
+  "limits": "Two wholly withheld crops; mask fixed before rendering; no moving person cleanup. Full crop and broad as well as raw fixed-region error, not a proof of lifelike realism.",
+  "rows": [
+    {
+      "reserve": 62,
+      "pixels": 32327,
+      "variants": {
+        "baseline": {
+          "wholeRawMAE": 0.17787802756430207,
+          "fixedRawMAE": 0.2151055260268284,
+          "fixedBroadMAE": 0.1880358999793133
+        },
+        "physical": {
+          "wholeRawMAE": 0.17724921193548643,
+          "fixedRawMAE": 0.2106054329218721,
+          "fixedBroadMAE": 0.1845202264469884
+        },
+        "atlas": {
+          "wholeRawMAE": 0.17294266082501375,
+          "fixedRawMAE": 0.18911935651030087,
+          "fixedBroadMAE": 0.1638418788915634
+        }
+      }
+    },
+    {
+      "reserve": 69,
+      "pixels": 11761,
+      "variants": {
+        "baseline": {
+          "wholeRawMAE": 0.2119010989010989,
+          "fixedRawMAE": 0.2075115883725596,
+          "fixedBroadMAE": 0.18060897112616917
+        },
+        "physical": {
+          "wholeRawMAE": 0.19315545021427374,
+          "fixedRawMAE": 0.18040971795004318,
+          "fixedBroadMAE": 0.1459219141541116
+        },
+        "atlas": {
+          "wholeRawMAE": 0.19742273775607108,
+          "fixedRawMAE": 0.1808703074801896,
+          "fixedBroadMAE": 0.14729677057834178
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "limits": "Manually identified front-right cap and base corners of a second photographed plinth. Full-width coordinate grid reannotation fixes inconsistent crop-origin readings; independent reserve views do not guide the fit. No inferred wall between anchors selected.",
+  "training": [
+    81,
+    83,
+    84,
+    86
+  ],
+  "reserves": [
+    82,
+    85,
+    87
+  ],
+  "features": {
+    "frontRightCap": {
+      "worldXYZ": [
+        248.99299583643884,
+        -1.327780721445017,
+        605.9291537394623
+      ],
+      "marks": {
+        "81": [
+          120,
+          590
+        ],
+        "83": [
+          277,
+          688
+        ],
+        "84": [
+          455,
+          664
+        ],
+        "86": [
+          706,
+          662
+        ],
+        "82": [
+          121,
+          610
+        ],
+        "85": [
+          577,
+          655
+        ],
+        "87": [
+          930,
+          631
+        ]
+      },
+      "trainResidualPx": [
+        0.5794276888863694,
+        4.1803265299737005,
+        1.7159116833086707,
+        4.12551971428059
+      ],
+      "reserveResidualPx": [
+        3.8711299703805335,
+        2.5303208063032647,
+        9.156010946730392
+      ]
+    },
+    "frontRightBase": {
+      "worldXYZ": [
+        248.9698471104185,
+        -2.383198899218361,
+        605.9599134718526
+      ],
+      "marks": {
+        "81": [
+          120,
+          635
+        ],
+        "83": [
+          275,
+          769
+        ],
+        "84": [
+          455,
+          738
+        ],
+        "86": [
+          706,
+          737
+        ],
+        "82": [
+          121,
+          665
+        ],
+        "85": [
+          577,
+          725
+        ],
+        "87": [
+          931,
+          698
+        ]
+      },
+      "trainResidualPx": [
+        0.12459279012858546,
+        6.1301360749362415,
+        2.555478975990208,
+        3.7128121691585623
+      ],
+      "reserveResidualPx": [
+        2.6564985403862615,
+        3.8020906836491264,
+        7.861151995118456
+      ]
+    }
+  },
+  "heightM": 1.0554181777733438
+}

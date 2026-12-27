@@ -1,0 +1,107 @@
+{
+  "limits": "Only existing mapped podium structure is detailed, physically modeled tall glass bays, stone pilasters and bands from multiple native training photos. Upper tower/roof unchanged; optional fixed training photo texture where supported. Actual local reserves 62/69. No claim of surveyed exact openings.",
+  "cropXYXY": [
+    340,
+    540,
+    760,
+    930
+  ],
+  "localReserves": [
+    62,
+    69
+  ],
+  "reservePolygons": {
+    "62": [
+      [
+        410,
+        645
+      ],
+      [
+        489,
+        642
+      ],
+      [
+        548,
+        657
+      ],
+      [
+        548,
+        812
+      ],
+      [
+        522,
+        883
+      ],
+      [
+        413,
+        885
+      ],
+      [
+        407,
+        775
+      ]
+    ],
+    "69": [
+      [
+        425,
+        638
+      ],
+      [
+        510,
+        635
+      ],
+      [
+        595,
+        665
+      ],
+      [
+        603,
+        715
+      ],
+      [
+        560,
+        742
+      ],
+      [
+        515,
+        712
+      ],
+      [
+        435,
+        685
+      ]
+    ]
+  },
+  "actualViews": [
+    {
+      "label": "62-baseline",
+      "seconds": 33.12957978248596
+    },
+    {
+      "label": "69-baseline",
+      "seconds": 28.113060474395752
+    },
+    {
+      "label": "62-physical",
+      "seconds": 26.17902660369873
+    },
+    {
+      "label": "69-physical",
+      "seconds": 29.37056303024292
+    },
+    {
+      "label": "62-atlas",
+      "seconds": 31.500030279159546
+    },
+    {
+      "label": "69-atlas",
+      "seconds": 36.04830765724182
+    },
+    {
+      "label": "actual-translated73",
+      "seconds": 59.24890971183777
+    }
+  ],
+  "physicalTriangles": 3503,
+  "atlasSupportedTexels": 9974
+}
