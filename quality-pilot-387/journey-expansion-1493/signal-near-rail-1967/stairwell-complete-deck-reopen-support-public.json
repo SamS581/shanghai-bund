@@ -1,0 +1,23 @@
+{
+  "limits": "Physical deck-only intersections below guards; not a collision or safety validation. Earlier candidate view camera is a fixed reserve.",
+  "validDeckPoints": 96,
+  "totalPoints": 96,
+  "medianAbsoluteHeightResidualM": 0.011999979846024633,
+  "maxAbsoluteHeightResidualM": 0.01200201586263816,
+  "guardInterceptPoints": 2,
+  "packedImages": [
+    {
+      "name": "stairwell-local-platform-atlas-private.png",
+      "packed": true
+    },
+    {
+      "name": "stairwell-local-platform-inferred-fallback-private.png",
+      "packed": true
+    }
+  ],
+  "reopenedActualCrop": {
+    "pixelIdentical": true,
+    "meanAbsRGBByteDifference": 0.0,
+    "maxAbsByteDifference": 0.0
+  }
+}
