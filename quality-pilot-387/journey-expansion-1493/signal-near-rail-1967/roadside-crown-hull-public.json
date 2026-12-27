@@ -1,0 +1,85 @@
+{
+  "limits": "Bounded source-supported visual hull from six training masks; two whole-photo reserve silhouettes separately. No branch detail or measured leaf depth.",
+  "spacingM": 0.3,
+  "supportedVoxelCount": 27386,
+  "volumeM3": 739.422,
+  "extentM": [
+    11.10000000000042,
+    12.6,
+    18.299999999997226
+  ],
+  "views": [
+    {
+      "row": 62,
+      "reserve": false,
+      "predictedPixels": 1509,
+      "foregroundMaskPixels": 2538,
+      "overlap": 1334,
+      "precision": 0.8840291583830351,
+      "recall": 0.5256107171000788
+    },
+    {
+      "row": 63,
+      "reserve": false,
+      "predictedPixels": 1852,
+      "foregroundMaskPixels": 3175,
+      "overlap": 1599,
+      "precision": 0.8633909287257019,
+      "recall": 0.5036220472440945
+    },
+    {
+      "row": 65,
+      "reserve": false,
+      "predictedPixels": 2392,
+      "foregroundMaskPixels": 3935,
+      "overlap": 2051,
+      "precision": 0.8574414715719063,
+      "recall": 0.5212198221092758
+    },
+    {
+      "row": 67,
+      "reserve": false,
+      "predictedPixels": 3719,
+      "foregroundMaskPixels": 8646,
+      "overlap": 3636,
+      "precision": 0.9776821726270503,
+      "recall": 0.4205412907702984
+    },
+    {
+      "row": 68,
+      "reserve": false,
+      "predictedPixels": 4272,
+      "foregroundMaskPixels": 9838,
+      "overlap": 2659,
+      "precision": 0.6224250936329588,
+      "recall": 0.2702785118926611
+    },
+    {
+      "row": 69,
+      "reserve": false,
+      "predictedPixels": 5145,
+      "foregroundMaskPixels": 8992,
+      "overlap": 4761,
+      "precision": 0.9253644314868804,
+      "recall": 0.529470640569395
+    },
+    {
+      "row": 64,
+      "reserve": true,
+      "predictedPixels": 2143,
+      "foregroundMaskPixels": 3428,
+      "overlap": 1976,
+      "precision": 0.922071861875875,
+      "recall": 0.5764294049008168
+    },
+    {
+      "row": 66,
+      "reserve": true,
+      "predictedPixels": 2713,
+      "foregroundMaskPixels": 5655,
+      "overlap": 2713,
+      "precision": 1.0,
+      "recall": 0.47975243147656943
+    }
+  ]
+}

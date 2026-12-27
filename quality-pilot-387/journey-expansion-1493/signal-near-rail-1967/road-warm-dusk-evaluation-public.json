@@ -1,0 +1,57 @@
+{
+  "limits": "Fixed warm lamp source regions, actual source and two actual render variants; tiny crop borders resampled; other foliage and street details remain mismatched.",
+  "rows": [
+    {
+      "wholePhotoReserve": 64,
+      "regions": [
+        {
+          "lamp": "far_left_warm",
+          "MAE255": [
+            45.93781435756745,
+            45.997256515775035
+          ]
+        },
+        {
+          "lamp": "right_road_warm",
+          "MAE255": [
+            35.87517146776406,
+            35.874256973022405
+          ]
+        },
+        {
+          "lamp": "mid_canopy_warm",
+          "MAE255": [
+            44.682670324645635,
+            45.59899405578418
+          ]
+        }
+      ]
+    },
+    {
+      "wholePhotoReserve": 66,
+      "regions": [
+        {
+          "lamp": "far_left_warm",
+          "MAE255": [
+            59.39460448102423,
+            59.394147233653406
+          ]
+        },
+        {
+          "lamp": "right_road_warm",
+          "MAE255": [
+            29.423411065386375,
+            29.44307270233196
+          ]
+        },
+        {
+          "lamp": "mid_canopy_warm",
+          "MAE255": [
+            46.51303155006859,
+            48.75903063557384
+          ]
+        }
+      ]
+    }
+  ]
+}

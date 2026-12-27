@@ -1,0 +1,54 @@
+{
+  "limits": "Observed luminous points manually associated then local color centroid refined, exact photometry not measured. Unvalidated groups are trials only.",
+  "groups": {
+    "far_left_warm": {
+      "trainingViews": 6,
+      "reserveViews": 2,
+      "trainingErrorsPx": {
+        "62": 5.395649306419477,
+        "63": 7.7084547489590065,
+        "65": 4.665456114059609,
+        "67": 2.939163511316636,
+        "68": 4.169331740190642,
+        "69": 3.451751207502806
+      },
+      "reserveErrorsPx": {
+        "64": 4.389882695222769,
+        "66": 4.342134380482101
+      },
+      "meanTrainingErrorPx": 4.721634438074696,
+      "meanReserveErrorPx": 4.366008537852435
+    },
+    "right_road_warm": {
+      "trainingViews": 4,
+      "reserveViews": 2,
+      "trainingErrorsPx": {
+        "62": 1.8498882693410927,
+        "63": 1.3329947358486365,
+        "65": 1.338842485966776,
+        "67": 2.3814489639444107
+      },
+      "reserveErrorsPx": {
+        "64": 2.9139111944448595,
+        "66": 1.1839083935140347
+      },
+      "meanTrainingErrorPx": 1.7257936137752288,
+      "meanReserveErrorPx": 2.048909793979447
+    },
+    "mid_canopy_warm": {
+      "trainingViews": 3,
+      "reserveViews": 2,
+      "trainingErrorsPx": {
+        "67": 2.4377060835988145,
+        "68": 3.9782308200714622,
+        "69": 2.6624983298928813
+      },
+      "reserveErrorsPx": {
+        "64": 8.622860847430731,
+        "66": 7.269877352022192
+      },
+      "meanTrainingErrorPx": 3.026145077854386,
+      "meanReserveErrorPx": 7.9463690997264615
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "limits": "Source-supported hull and physical inferred branch/leaf geometry; no direct leaf depth or measured albedo. New leaves avoid voxels containing existing leaves.",
+  "sourceHullVoxels": 27386,
+  "newVoxels": 17611,
+  "skippedExistingVoxels": 9775,
+  "leafCount": 65160,
+  "leafTriangles": 390960,
+  "branchQuads": 812,
+  "views": [
+    {
+      "wholePhotoReserve": 64,
+      "crop": [
+        487,
+        138,
+        607,
+        290
+      ],
+      "variant": "prior",
+      "seconds": 0.0006601810455322266
+    },
+    {
+      "wholePhotoReserve": 64,
+      "crop": [
+        487,
+        138,
+        607,
+        290
+      ],
+      "variant": "candidate",
+      "seconds": 0.00016045570373535156
+    },
+    {
+      "wholePhotoReserve": 66,
+      "crop": [
+        532,
+        123,
+        664,
+        291
+      ],
+      "variant": "prior",
+      "seconds": 6.508827209472656e-05
+    },
+    {
+      "wholePhotoReserve": 66,
+      "crop": [
+        532,
+        123,
+        664,
+        291
+      ],
+      "variant": "candidate",
+      "seconds": 0.0012319087982177734
+    }
+  ]
+}
