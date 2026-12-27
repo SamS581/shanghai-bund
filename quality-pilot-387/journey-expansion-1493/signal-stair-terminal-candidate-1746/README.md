@@ -1,0 +1,10 @@
+# Optional Signal Tower terminal detail refinement
+West-shore visual-only bounded objects, not a new walkable route. Existing 2026 photos 64–68 show a distinct inset dark masonry block with pale cap and a surrounding larger pale solid terminal parapet; outer wall side gaps are not fully observed.
+
+Inner cap block fits 24 train image observations with 5.47px median from five cameras. Fit width2.625m, longitudinal2.046m, cap Y−1.292. Source69 withheld corner errors20.6–30.7px; source70 two visible corner errors39.4–53.3px, indicating substantial pose/geometry uncertainty. Base extended to selected floor−6.162 (actual visible base−5.77). Unknown function; do not identify as surveyed utility housing.
+
+Broad coping top endpoints triangulated from training67/68, each pair errors0.06–3.8px, measured landward return width .739m. Actual upper mesh supports all corner samples beyond the cavity, bottom Y−2.087 to−2.044. Hidden backside/outer transverse thickness inferred from return width. Reserve discrepancy remains significant: optional physically coherent candidate only, not exact reconstructed wall. No extra cut beyond source-supported cavity. Keep the prior 12-face terminal solid to close unobserved side gaps; remove only old 360 terminal guard faces using guard-only recipe if parent confirms face indices match original 1739 NPZ. Other longitudinal guards retained.
+
+Lower corridor floor uses small approximately .30×.60m blue-gray staggered pavers, distinct from large upper slabs. Training65/66 native orthorectification supports dimensions and color variation; exact full material texture too blurry so aggregate colors plus authored micrograin are preferred. Private interior patches provided for owner only, no source pixels embedded in candidate meshes. Actual divider bright silver supports a separate physically reflective stainless-like material, not measured reflectance.
+
+Actual source-private projection proof images and native floor crops excluded from GitHub. Public aggregate measurements, reproducible code and isolated geometry only; no scene edits, navigation changes, or actual render quality claims.

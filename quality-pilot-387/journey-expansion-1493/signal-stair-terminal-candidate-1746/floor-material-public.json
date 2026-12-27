@@ -1,0 +1,242 @@
+{
+  "method": "Native training-only ortho floor crops using selected candidate Y\u22126.141657. Near rail/people/side walls excluded manually. Floor small blocks repeatedly visible in 65 and66, unlike large upper slabs. Resolution12mm sample; true resolved detail lower due oblique blur. Approx width .30m along and .60m cross, staggered joints. No reserve colors fitted.",
+  "intervals": {
+    "65": {
+      "along": {
+        "medianM": 0.324,
+        "rangeM": [
+          0.28800000000000003,
+          0.336
+        ]
+      },
+      "across": {
+        "medianM": 0.582,
+        "rangeM": [
+          0.5760000000000001,
+          0.588
+        ]
+      }
+    },
+    "66": {
+      "along": {
+        "medianM": 0.312,
+        "rangeM": [
+          0.28800000000000003,
+          0.336
+        ]
+      },
+      "across": {
+        "medianM": 0.606,
+        "rangeM": [
+          0.588,
+          0.624
+        ]
+      }
+    }
+  },
+  "rawSrgbMedian": [
+    0.38823529411764707,
+    0.4323529411764706,
+    0.47058823529411764
+  ],
+  "rawSrgbRange": [
+    [
+      0.3607843137254902,
+      0.4,
+      0.4392156862745098
+    ],
+    [
+      0.4588235294117647,
+      0.48627450980392156,
+      0.5294117647058824
+    ]
+  ],
+  "candidateMedianLinear": [
+    0.1579519846841206,
+    0.19807785992507232,
+    0.23845887586489498
+  ],
+  "candidateLinearRange": [
+    [
+      0.13553409801760588,
+      0.1691701747289593,
+      0.20485434274758246
+    ],
+    [
+      0.22389428815046455,
+      0.251059457125457,
+      0.30293328104907985
+    ]
+  ],
+  "samples": [
+    {
+      "view": 66,
+      "interiorSizeM": [
+        0.18,
+        0.40800000000000003
+      ],
+      "rawMedianSrgb": [
+        0.37254901960784315,
+        0.4215686274509804,
+        0.4745098039215686
+      ],
+      "candidateMedianLinear": [
+        0.14871026070210414,
+        0.1914761251513526,
+        0.24670904935611643
+      ],
+      "file": "paver-00-basecolor-private.png"
+    },
+    {
+      "view": 66,
+      "interiorSizeM": [
+        0.168,
+        0.432
+      ],
+      "rawMedianSrgb": [
+        0.3764705882352941,
+        0.4235294117647059,
+        0.4588235294117647
+      ],
+      "candidateMedianLinear": [
+        0.14633826237265218,
+        0.18713808052043446,
+        0.22295886822450173
+      ],
+      "file": "paver-01-basecolor-private.png"
+    },
+    {
+      "view": 66,
+      "interiorSizeM": [
+        0.168,
+        0.36
+      ],
+      "rawMedianSrgb": [
+        0.4,
+        0.44313725490196076,
+        0.47843137254901963
+      ],
+      "candidateMedianLinear": [
+        0.1671937086661371,
+        0.20662696593923002,
+        0.24435353685476316
+      ],
+      "file": "paver-02-basecolor-private.png"
+    },
+    {
+      "view": 66,
+      "interiorSizeM": [
+        0.168,
+        0.42
+      ],
+      "rawMedianSrgb": [
+        0.3607843137254902,
+        0.4,
+        0.4392156862745098
+      ],
+      "candidateMedianLinear": [
+        0.13553409801760588,
+        0.1691701747289593,
+        0.20485434274758246
+      ],
+      "file": "paver-03-basecolor-private.png"
+    },
+    {
+      "view": 65,
+      "interiorSizeM": [
+        0.168,
+        0.432
+      ],
+      "rawMedianSrgb": [
+        0.3764705882352941,
+        0.42549019607843136,
+        0.45098039215686275
+      ],
+      "candidateMedianLinear": [
+        0.14506991723605378,
+        0.18855496041633127,
+        0.21319444148529787
+      ],
+      "file": "paver-04-basecolor-private.png"
+    },
+    {
+      "view": 65,
+      "interiorSizeM": [
+        0.14400000000000002,
+        0.40800000000000003
+      ],
+      "rawMedianSrgb": [
+        0.41568627450980394,
+        0.4588235294117647,
+        0.48627450980392156
+      ],
+      "candidateMedianLinear": [
+        0.1825697971125737,
+        0.22366474161327593,
+        0.2542418179862551
+      ],
+      "file": "paver-05-basecolor-private.png"
+    },
+    {
+      "view": 65,
+      "interiorSizeM": [
+        0.14400000000000002,
+        0.36
+      ],
+      "rawMedianSrgb": [
+        0.4588235294117647,
+        0.48627450980392156,
+        0.5294117647058824
+      ],
+      "candidateMedianLinear": [
+        0.22389428815046455,
+        0.251059457125457,
+        0.30293328104907985
+      ],
+      "file": "paver-06-basecolor-private.png"
+    },
+    {
+      "view": 65,
+      "interiorSizeM": [
+        0.168,
+        0.492
+      ],
+      "rawMedianSrgb": [
+        0.403921568627451,
+        0.4392156862745098,
+        0.4666666666666667
+      ],
+      "candidateMedianLinear": [
+        0.17112414868500836,
+        0.20467959469879202,
+        0.2325642148750268
+      ],
+      "file": "paver-07-basecolor-private.png"
+    }
+  ],
+  "recommendedPhysicalFloor": {
+    "alongM": 0.3,
+    "acrossM": 0.6,
+    "stagger": "alternate longitudinal rows offset half cross length, observed approximate bond, not surveyed",
+    "jointM": 0.008,
+    "roughness": 0.84,
+    "bumpM": 0.002,
+    "jointColorLinear": [
+      0.07,
+      0.08,
+      0.08
+    ],
+    "limits": "joint width, roughness, bump, exposure normalization inferred not measured. Use source aggregate colors + authored stone micrograin; tiny private interiors are only color/medium-scale variation, not sharp enough as exact full textures."
+  },
+  "centerRail": {
+    "evidence": "Actual 65/66/67/68 show bright silvery center divider, much lighter than black guards; apparent reflectivity material supports brushed stainless appearance not a measured BRDF.",
+    "candidateBaseColorLinear": [
+      0.64,
+      0.66,
+      0.67
+    ],
+    "candidateMetallic": 0.9,
+    "candidateRoughness": 0.26,
+    "limits": "test under correct environment; do not emit or hard-code white highlights."
+  }
+}

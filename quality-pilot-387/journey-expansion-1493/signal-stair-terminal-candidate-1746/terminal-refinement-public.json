@@ -1,0 +1,189 @@
+{
+  "innerBlock": {
+    "fitParameters": [
+      24.33922927640723,
+      26.385237730719577,
+      -2.23538471722664,
+      0.38979635024190096,
+      -1.2919662322788512,
+      -5.769769362846536,
+      0.12191962389156728
+    ],
+    "lengthM": 2.0460084543123465,
+    "widthM": 2.625181067468541,
+    "topM": -1.2919662322788512,
+    "visibleBaseY": -5.769769362846536,
+    "supportedBaseY": -6.162,
+    "trainMedianPx": 5.474788590879787,
+    "reserveCornerErrorsPx": {
+      "69": [
+        30.694664365198665,
+        24.859192586859987,
+        24.174359706661114,
+        20.577284631563447
+      ],
+      "70": [
+        39.39304835446056,
+        53.31866847860256
+      ]
+    },
+    "mesh": {
+      "file": "terminal-inner-cap-block-candidate.npz",
+      "vertices": 16,
+      "triangles": 24,
+      "minAreaM2": 0.04603501409292221,
+      "bounds": [
+        [
+          216.42149353027344,
+          -6.1620001792907715,
+          547.0018310546875
+        ],
+        [
+          219.74832153320312,
+          -1.291966199874878,
+          550.2523193359375
+        ]
+      ]
+    },
+    "limits": "Actual cap corners and visible front base fitted from five training cameras; bottom extended 0.39m to candidate lower floor, inferred. No claimed utility identity. No route behind this block."
+  },
+  "broadCoping": {
+    "trainPointsSTY": {
+      "frontIn": [
+        25.619122734440857,
+        -3.2538934704546456,
+        -0.8810665172380122
+      ],
+      "frontOut": [
+        25.652005892754428,
+        -3.9925014063549207,
+        -0.899859129784487
+      ],
+      "backIn": [
+        26.61334076349684,
+        -3.219125104572636,
+        -0.5958126534583511
+      ],
+      "farIn": [
+        26.138356017287848,
+        0.49128700338627734,
+        -0.5237672285359266
+      ]
+    },
+    "trainingPairReprojectionErrorsPx": {
+      "frontIn": [
+        2.7390623894820143,
+        3.7952672118047728
+      ],
+      "frontOut": [
+        1.6363084431562227,
+        2.3996823235889155
+      ],
+      "backIn": [
+        1.7801505373255715,
+        2.641002192704188
+      ],
+      "farIn": [
+        0.05877055946414581,
+        0.07458554583587014
+      ]
+    },
+    "returnWidthM": 0.7393395600639399,
+    "groundContacts": [
+      {
+        "part": "landward-return",
+        "cornerGroundY": [
+          -2.0541000975214025,
+          -2.0620863286147237,
+          -2.0289810679919396,
+          -2.01894082923379
+        ],
+        "baseY": -2.0870863286147237
+      },
+      {
+        "part": "transverse-wall",
+        "cornerGroundY": [
+          -2.01894082923379,
+          -1.9948574227277158,
+          -1.9409381578552254,
+          -1.9608699096289424
+        ],
+        "baseY": -2.0439408292337897
+      }
+    ],
+    "mesh": {
+      "file": "terminal-broad-coping-candidate.npz",
+      "vertices": 32,
+      "triangles": 48,
+      "minAreaM2": 0.024028770625591278,
+      "bounds": [
+        [
+          215.65708923339844,
+          -2.0870864391326904,
+          548.5172119140625
+        ],
+        [
+          220.09326171875,
+          -0.5237672328948975,
+          551.5421142578125
+        ]
+      ]
+    },
+    "limits": "Return and inner transverse wall top endpoints independently triangulated from 67/68. Backside thickness uses return width as a bounded inference; actual whole parapet shape not validated exactly. Reserve near-frame parallax drift ~15\u201350px and stronger occlusion/mismatch in 70; optional visual candidate only."
+  },
+  "priorTerminalRemoval": {
+    "faces": 372,
+    "components": [
+      [
+        "old-terminal-closure",
+        12
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ],
+      [
+        "old-terminal-guard",
+        36
+      ]
+    ],
+    "limits": "Original old cavity NPZ only. Do not select if previous renderer has remapped face order; rerun based on source asset. Landward and riverward longitudinal guards remain."
+  },
+  "recommendedGuardOnlyRemoval": {
+    "file": "old-terminal-guards-only-removal-recipe.npz",
+    "faces": 360,
+    "note": "Retains original terminal closure solid (12 faces) to close hidden side gaps and preserve bounded cavity. Do not remove closure absent separate evidence."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "mode": "day",
+  "limits": "Same selected local stair and ground topology/visitor clearance, exact imported mesh geometry. Lighting and other surfaces unchanged, no navigation certification. Native stone group applied only within local source-supported scope.",
+  "meshes": [
+    {
+      "name": "1656 upper path scoped to fitted landward edge",
+      "worldHash": "8a93e01e7aac5b747ec487c1a1d61a3ac3bc68b6fe6e83c0dca91e5e218a9e3e",
+      "triangles": 21582,
+      "materialNames": [
+        "1744 day native local stone on previous upper material"
+      ]
+    },
+    {
+      "name": "1656 continuous graded mapped terrain",
+      "worldHash": "63da1d103a7cf519e74cd64aed093d1d53e932f4483ad43e980bff7277494f56",
+      "triangles": 48763,
+      "materialNames": [
+        "1651 lower stone and city land, inferred grade",
+        "1689 physical Huangpu satin-ripple",
+        "1651 distant mapped green surface",
+        "1651 mapped carriageway micro-asphalt",
+        "1651 mapped footway stone backing",
+        "1656 inferred local pale plaza backing",
+        "1664 source-informed pale plaza apron, inferred fill"
+      ]
+    },
+    {
+      "name": "1742 source-constrained long recessed stair and guard",
+      "worldHash": "71e18e2d3753b786f78bfa5b5e409321e40d0d2435e07bcdce7b01856ad1578f",
+      "triangles": 16676
+    }
+  ],
+  "actualViews": [
+    {
+      "label": "stair-source-pose69",
+      "seconds": 45.68884038925171,
+      "resolution": [
+        900,
+        650
+      ]
+    },
+    {
+      "label": "walk-bypass1",
+      "seconds": 45.10715079307556,
+      "resolution": [
+        900,
+        600
+      ]
+    },
+    {
+      "label": "walk-bypass2",
+      "seconds": 34.01560711860657,
+      "resolution": [
+        900,
+        600
+      ]
+    }
+  ],
+  "hiddenVisitorRoots": [
+    "1664 anonymous standing visitor 039",
+    "1664 anonymous standing visitor 057",
+    "1664 anonymous standing visitor 061",
+    "1664 anonymous standing visitor 069"
+  ]
+}
