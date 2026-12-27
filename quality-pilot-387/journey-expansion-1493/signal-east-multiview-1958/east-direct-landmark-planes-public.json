@@ -1,0 +1,89 @@
+{
+  "limits": "Native feature reprojection fit; whole prior/final reserve photos excluded. Training camera pairs involving rows50/71/83 reserved within training data; selection uses only these and training77 silhouette. Actual external reserve renders pending.",
+  "landmarks": [
+    {
+      "landmark": "Shanghai-Tower",
+      "fitPairCount": 92,
+      "validationPairCount": 12,
+      "trainMedianPixelsBefore": 13.320746988634841,
+      "trainMedianPixelsAfter": 2.558984599517581,
+      "validationMedianPixelsBefore": 5.353761901494326,
+      "validationMedianPixelsAfter": 3.3229784039747736,
+      "directPlaneSelected": true,
+      "training77MaskIoU": 0.7859025787965616,
+      "selectedForTrial": true,
+      "vertices": 8234,
+      "triangles": 15920
+    },
+    {
+      "landmark": "Oriental-Pearl",
+      "fitPairCount": 121,
+      "validationPairCount": 6,
+      "trainMedianPixelsBefore": 2.727978181519322,
+      "trainMedianPixelsAfter": 1.9164306410974963,
+      "validationMedianPixelsBefore": 1.4553135182936598,
+      "validationMedianPixelsAfter": 3.8682198973916,
+      "directPlaneSelected": false,
+      "training77MaskIoU": 0.09989200863930886,
+      "selectedForTrial": false,
+      "vertices": 3486,
+      "triangles": 6403
+    },
+    {
+      "landmark": "SWFC",
+      "fitPairCount": 39,
+      "validationPairCount": 5,
+      "trainMedianPixelsBefore": 6.40273157294823,
+      "trainMedianPixelsAfter": 2.9557573168900455,
+      "validationMedianPixelsBefore": 8.004210456582914,
+      "validationMedianPixelsAfter": 4.150079908944777,
+      "directPlaneSelected": true,
+      "training77MaskIoU": 0.6491365777080063,
+      "selectedForTrial": false,
+      "vertices": 2265,
+      "triangles": 4184
+    },
+    {
+      "landmark": "green-high",
+      "fitPairCount": 94,
+      "validationPairCount": 15,
+      "trainMedianPixelsBefore": 3.3919894593655493,
+      "trainMedianPixelsAfter": 3.3864709268025166,
+      "validationMedianPixelsBefore": 4.679235977328715,
+      "validationMedianPixelsAfter": 3.912667309081546,
+      "directPlaneSelected": true,
+      "training77MaskIoU": 0.8793161247066711,
+      "selectedForTrial": true,
+      "vertices": 3350,
+      "triangles": 6434
+    },
+    {
+      "landmark": "bright-green",
+      "fitPairCount": 232,
+      "validationPairCount": 36,
+      "trainMedianPixelsBefore": 3.229401701003674,
+      "trainMedianPixelsAfter": 2.0386208597711124,
+      "validationMedianPixelsBefore": 4.433547652395563,
+      "validationMedianPixelsAfter": 3.9259300727121196,
+      "directPlaneSelected": true,
+      "training77MaskIoU": 0.9129236257499594,
+      "selectedForTrial": true,
+      "vertices": 6216,
+      "triangles": 11933
+    },
+    {
+      "landmark": "gold-building",
+      "fitPairCount": 71,
+      "validationPairCount": 23,
+      "trainMedianPixelsBefore": 4.088265760693791,
+      "trainMedianPixelsAfter": 2.848520289459427,
+      "validationMedianPixelsBefore": 4.09165699210351,
+      "validationMedianPixelsAfter": 3.6820884689501696,
+      "directPlaneSelected": true,
+      "training77MaskIoU": 0.9150953224294197,
+      "selectedForTrial": true,
+      "vertices": 9572,
+      "triangles": 18686
+    }
+  ]
+}

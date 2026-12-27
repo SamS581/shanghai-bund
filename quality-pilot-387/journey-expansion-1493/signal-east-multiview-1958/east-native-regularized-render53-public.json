@@ -1,0 +1,29 @@
+{
+  "limits": "Offline same-camera physical mesh comparison; candidate is training-only fixed geometry and fixed texture, not a billboard or screen overlay. Isolated variant hides six prior east projection material groups to show missing geometry. All selected assets untouched.",
+  "oldMeshUsers": 1112,
+  "vertices": 445476,
+  "triangles": 111369,
+  "viewTransform": "Standard",
+  "views": [
+    {
+      "row": 45,
+      "variant": "isolated",
+      "seconds": 18.599860429763794
+    },
+    {
+      "row": 45,
+      "variant": "overlay",
+      "seconds": 35.35394048690796
+    },
+    {
+      "row": 60,
+      "variant": "isolated",
+      "seconds": 24.042815923690796
+    },
+    {
+      "row": 60,
+      "variant": "overlay",
+      "seconds": 32.381386041641235
+    }
+  ]
+}

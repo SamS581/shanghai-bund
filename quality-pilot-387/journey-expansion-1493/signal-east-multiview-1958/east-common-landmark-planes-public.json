@@ -1,0 +1,65 @@
+{
+  "landmarks": [
+    {
+      "selectedForTrial": true,
+      "landmark": "Shanghai-Tower",
+      "combinedStereoAnchorCount": 11085,
+      "medianAnchorResidualM": 36.82711260616247,
+      "medianRelativeResidual": 0.03247366094263566,
+      "training77MaskIoU": 0.7476507439310884,
+      "vertices": 6983,
+      "triangles": 13438
+    },
+    {
+      "selectedForTrial": false,
+      "landmark": "Oriental-Pearl",
+      "combinedStereoAnchorCount": 3396,
+      "medianAnchorResidualM": 12.44331219520825,
+      "medianRelativeResidual": 0.013019111249143334,
+      "training77MaskIoU": 0.17567200651642684,
+      "vertices": 3486,
+      "triangles": 6403
+    },
+    {
+      "selectedForTrial": true,
+      "landmark": "SWFC",
+      "combinedStereoAnchorCount": 2518,
+      "medianAnchorResidualM": 39.500931316077754,
+      "medianRelativeResidual": 0.02801180141179814,
+      "training77MaskIoU": 0.7059946544482627,
+      "vertices": 2029,
+      "triangles": 3727
+    },
+    {
+      "selectedForTrial": true,
+      "landmark": "green-high",
+      "combinedStereoAnchorCount": 2724,
+      "medianAnchorResidualM": 47.394045706085194,
+      "medianRelativeResidual": 0.054019017635086077,
+      "training77MaskIoU": 0.8691803278688525,
+      "vertices": 3350,
+      "triangles": 6434
+    },
+    {
+      "selectedForTrial": true,
+      "landmark": "bright-green",
+      "combinedStereoAnchorCount": 5113,
+      "medianAnchorResidualM": 21.385981997042563,
+      "medianRelativeResidual": 0.02899796680212575,
+      "training77MaskIoU": 0.9177455004736343,
+      "vertices": 6216,
+      "triangles": 11933
+    },
+    {
+      "selectedForTrial": true,
+      "landmark": "gold-building",
+      "combinedStereoAnchorCount": 10633,
+      "medianAnchorResidualM": 11.113561249916415,
+      "medianRelativeResidual": 0.016937671736919156,
+      "training77MaskIoU": 0.9054025865665415,
+      "vertices": 9572,
+      "triangles": 18686
+    }
+  ],
+  "limits": "Both 53 and77 are training cameras. One fixed physical plane per exposed upper silhouette; lower portions and complete curved structure not inferred. Training silhouette overlap is not independent validation."
+}

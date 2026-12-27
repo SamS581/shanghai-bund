@@ -1,0 +1,245 @@
+{
+  "limits": "Training-only robust depth profile over conservative upper landmark masks. Not final geometry or independently validated; aperture and lower occlusion need refinement.",
+  "fits": [
+    {
+      "trainingRow": 53,
+      "landmark": "Shanghai Tower upper",
+      "sourceVisibleMaskPixels": 8234,
+      "observedStereoAnchors": 5777,
+      "robustMedianDepthM": 1125.1695644177266,
+      "medianRelativeDepthResidual": 0.03389146560091384,
+      "within7_5Percent": 4628,
+      "parameters": [
+        0.7164002185709929,
+        0.07789350683911403,
+        0.022778394292290456
+      ],
+      "sourceBox": [
+        877,
+        174,
+        929,
+        390
+      ]
+    },
+    {
+      "trainingRow": 53,
+      "landmark": "Oriental Pearl upper",
+      "sourceVisibleMaskPixels": 3486,
+      "observedStereoAnchors": 2119,
+      "robustMedianDepthM": 935.2167789726489,
+      "medianRelativeDepthResidual": 0.020462947142658585,
+      "within7_5Percent": 1891,
+      "parameters": [
+        0.8508961729248065,
+        0.02425781882777048,
+        0.016042104482120456
+      ],
+      "sourceBox": [
+        309,
+        215,
+        350,
+        470
+      ]
+    },
+    {
+      "trainingRow": 53,
+      "landmark": "SWFC upper",
+      "sourceVisibleMaskPixels": 2451,
+      "observedStereoAnchors": 1418,
+      "robustMedianDepthM": 1358.816685143593,
+      "medianRelativeDepthResidual": 0.040080685211786156,
+      "within7_5Percent": 1071,
+      "parameters": [
+        0.5774860381542726,
+        0.09343375814647974,
+        0.24738806877796954
+      ],
+      "sourceBox": [
+        814,
+        300,
+        859,
+        388
+      ]
+    },
+    {
+      "trainingRow": 53,
+      "landmark": "green high upper",
+      "sourceVisibleMaskPixels": 3350,
+      "observedStereoAnchors": 1402,
+      "robustMedianDepthM": 850.1308287094839,
+      "medianRelativeDepthResidual": 0.06808959542701531,
+      "within7_5Percent": 767,
+      "parameters": [
+        0.9282599846943201,
+        -0.015785428465894796,
+        0.24999999976700393
+      ],
+      "sourceBox": [
+        584,
+        363,
+        653,
+        432
+      ]
+    },
+    {
+      "trainingRow": 53,
+      "landmark": "bright green building",
+      "sourceVisibleMaskPixels": 6216,
+      "observedStereoAnchors": 2634,
+      "robustMedianDepthM": 737.6140724769637,
+      "medianRelativeDepthResidual": 0.025870289046459743,
+      "within7_5Percent": 2423,
+      "parameters": [
+        1.083933433058978,
+        0.028846662428412124,
+        0.0398755352209728
+      ],
+      "sourceBox": [
+        668,
+        385,
+        718,
+        530
+      ]
+    },
+    {
+      "trainingRow": 53,
+      "landmark": "gold building",
+      "sourceVisibleMaskPixels": 9572,
+      "observedStereoAnchors": 5478,
+      "robustMedianDepthM": 653.6675105723966,
+      "medianRelativeDepthResidual": 0.013658866546164779,
+      "within7_5Percent": 5116,
+      "parameters": [
+        1.2232786549463528,
+        0.0482775001715552,
+        0.010113194462758334
+      ],
+      "sourceBox": [
+        740,
+        367,
+        801,
+        530
+      ]
+    },
+    {
+      "trainingRow": 77,
+      "landmark": "Shanghai Tower upper",
+      "sourceVisibleMaskPixels": 7682,
+      "observedStereoAnchors": 5308,
+      "robustMedianDepthM": 1102.8656027850807,
+      "medianRelativeDepthResidual": 0.03370674350226971,
+      "within7_5Percent": 4276,
+      "parameters": [
+        0.7265233033599198,
+        0.041732644477593187,
+        -0.0022342531234693613
+      ],
+      "sourceBox": [
+        824,
+        175,
+        872,
+        390
+      ]
+    },
+    {
+      "trainingRow": 77,
+      "landmark": "Oriental Pearl upper",
+      "sourceVisibleMaskPixels": 3645,
+      "observedStereoAnchors": 1292,
+      "robustMedianDepthM": 920.6199138197376,
+      "medianRelativeDepthResidual": 0.03719250403426434,
+      "within7_5Percent": 917,
+      "parameters": [
+        0.8607248002045685,
+        -0.0592916470441992,
+        0.027747004075387136
+      ],
+      "sourceBox": [
+        238,
+        220,
+        282,
+        465
+      ]
+    },
+    {
+      "trainingRow": 77,
+      "landmark": "SWFC upper",
+      "sourceVisibleMaskPixels": 2251,
+      "observedStereoAnchors": 1195,
+      "robustMedianDepthM": 1363.327876596123,
+      "medianRelativeDepthResidual": 0.04573961631200948,
+      "within7_5Percent": 786,
+      "parameters": [
+        0.5818138040221431,
+        -0.012078040422679756,
+        0.15525554346294354
+      ],
+      "sourceBox": [
+        777,
+        304,
+        814,
+        388
+      ]
+    },
+    {
+      "trainingRow": 77,
+      "landmark": "green high upper",
+      "sourceVisibleMaskPixels": 2731,
+      "observedStereoAnchors": 1346,
+      "robustMedianDepthM": 822.3385619920927,
+      "medianRelativeDepthResidual": 0.038916960351610935,
+      "within7_5Percent": 994,
+      "parameters": [
+        0.9659628288223611,
+        -0.2630902418222189,
+        0.23266427357613959
+      ],
+      "sourceBox": [
+        523,
+        368,
+        577,
+        430
+      ]
+    },
+    {
+      "trainingRow": 77,
+      "landmark": "bright green building",
+      "sourceVisibleMaskPixels": 5818,
+      "observedStereoAnchors": 2479,
+      "robustMedianDepthM": 735.7425115614411,
+      "medianRelativeDepthResidual": 0.031834696380261936,
+      "within7_5Percent": 2219,
+      "parameters": [
+        1.0862469443296336,
+        -0.032641004399450745,
+        0.028747448313700564
+      ],
+      "sourceBox": [
+        587,
+        391,
+        635,
+        529
+      ]
+    },
+    {
+      "trainingRow": 77,
+      "landmark": "gold building",
+      "sourceVisibleMaskPixels": 9128,
+      "observedStereoAnchors": 5150,
+      "robustMedianDepthM": 642.2927349898667,
+      "medianRelativeDepthResidual": 0.015427581729020735,
+      "within7_5Percent": 4897,
+      "parameters": [
+        1.246271140561666,
+        0.030881283284287485,
+        -0.015354245630540844
+      ],
+      "sourceBox": [
+        651,
+        370,
+        712,
+        529
+      ]
+    }
+  ]
+}

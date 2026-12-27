@@ -1,0 +1,138 @@
+{
+  "fixedTexels": 109488,
+  "globalTwoViewSupportedTexels": 109228,
+  "primarySupportedTexels": 78958,
+  "sourceVisibility": [
+    {
+      "trainingRow": 44,
+      "nonSkyDepthVisibleTexels": 107263
+    },
+    {
+      "trainingRow": 47,
+      "nonSkyDepthVisibleTexels": 107726
+    },
+    {
+      "trainingRow": 50,
+      "nonSkyDepthVisibleTexels": 107290
+    },
+    {
+      "trainingRow": 53,
+      "nonSkyDepthVisibleTexels": 91120
+    },
+    {
+      "trainingRow": 56,
+      "nonSkyDepthVisibleTexels": 107945
+    },
+    {
+      "trainingRow": 59,
+      "nonSkyDepthVisibleTexels": 89100
+    },
+    {
+      "trainingRow": 62,
+      "nonSkyDepthVisibleTexels": 99998
+    },
+    {
+      "trainingRow": 65,
+      "nonSkyDepthVisibleTexels": 105741
+    },
+    {
+      "trainingRow": 68,
+      "nonSkyDepthVisibleTexels": 74283
+    },
+    {
+      "trainingRow": 71,
+      "nonSkyDepthVisibleTexels": 98154
+    },
+    {
+      "trainingRow": 74,
+      "nonSkyDepthVisibleTexels": 100322
+    },
+    {
+      "trainingRow": 77,
+      "nonSkyDepthVisibleTexels": 85195
+    },
+    {
+      "trainingRow": 80,
+      "nonSkyDepthVisibleTexels": 97383
+    },
+    {
+      "trainingRow": 83,
+      "nonSkyDepthVisibleTexels": 95639
+    },
+    {
+      "trainingRow": 86,
+      "nonSkyDepthVisibleTexels": 95111
+    },
+    {
+      "trainingRow": 88,
+      "nonSkyDepthVisibleTexels": 95036
+    }
+  ],
+  "groups": [
+    {
+      "group": 0,
+      "rows": [
+        44,
+        47,
+        50,
+        53
+      ],
+      "twoViewSupportedTexels": 107689,
+      "supportedFraction": 0.983568975595499,
+      "centerPosition": [
+        179.39349327146394,
+        1.325741574814822,
+        481.8632159473068
+      ]
+    },
+    {
+      "group": 1,
+      "rows": [
+        56,
+        59,
+        62,
+        65
+      ],
+      "twoViewSupportedTexels": 104455,
+      "supportedFraction": 0.9540314920356568,
+      "centerPosition": [
+        202.68003964910037,
+        1.1028543992390887,
+        522.7944377650277
+      ]
+    },
+    {
+      "group": 2,
+      "rows": [
+        68,
+        71,
+        74
+      ],
+      "twoViewSupportedTexels": 96295,
+      "supportedFraction": 0.8795027765599883,
+      "centerPosition": [
+        221.07887042425716,
+        2.15022399867128,
+        556.4565683655346
+      ]
+    },
+    {
+      "group": 3,
+      "rows": [
+        77,
+        80,
+        83,
+        86,
+        88
+      ],
+      "twoViewSupportedTexels": 95792,
+      "supportedFraction": 0.8749086657898583,
+      "centerPosition": [
+        250.72974757255278,
+        1.6338670014710455,
+        593.4399889333706
+      ]
+    }
+  ],
+  "limits": "Fixed geometry and UV; native training photo colour observations only. Chooses medoid-like actual texel rather than averaging windows. Angular groups may capture lighting/reflection differences; independent actual views pending."
+}

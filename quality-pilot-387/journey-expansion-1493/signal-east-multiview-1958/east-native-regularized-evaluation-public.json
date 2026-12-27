@@ -1,0 +1,73 @@
+{
+  "limits": "Two training anchors tested separately at two withheld viewpoints each, actual Cycles. Not a continuous merged route. Candidate not selected unless all views improve visually and quantitatively.",
+  "rows": [
+    {
+      "row": 45,
+      "variants": {
+        "current": {
+          "fixedBuildingMaskRGB255MAE": 47.2060062126045,
+          "wholeCropRGB255MAE": 15.65042465633482
+        },
+        "regularized-53-isolated": {
+          "fixedBuildingMaskRGB255MAE": 25.627827464715327,
+          "wholeCropRGB255MAE": 9.520719726819017
+        },
+        "regularized-53-overlay": {
+          "fixedBuildingMaskRGB255MAE": 34.89175891758917,
+          "wholeCropRGB255MAE": 13.228137641187285
+        }
+      }
+    },
+    {
+      "row": 60,
+      "variants": {
+        "current": {
+          "fixedBuildingMaskRGB255MAE": 14.215376270241755,
+          "wholeCropRGB255MAE": 8.501287978285614
+        },
+        "regularized-53-isolated": {
+          "fixedBuildingMaskRGB255MAE": 31.34045962596917,
+          "wholeCropRGB255MAE": 10.080279310042902
+        },
+        "regularized-53-overlay": {
+          "fixedBuildingMaskRGB255MAE": 15.534601335682224,
+          "wholeCropRGB255MAE": 8.732763330706593
+        }
+      }
+    },
+    {
+      "row": 73,
+      "variants": {
+        "current": {
+          "fixedBuildingMaskRGB255MAE": 14.815703426672792,
+          "wholeCropRGB255MAE": 8.553087295333157
+        },
+        "regularized-77-isolated": {
+          "fixedBuildingMaskRGB255MAE": 29.56147885203556,
+          "wholeCropRGB255MAE": 8.74187899483408
+        },
+        "regularized-77-overlay": {
+          "fixedBuildingMaskRGB255MAE": 14.526551827963806,
+          "wholeCropRGB255MAE": 8.439218106995884
+        }
+      }
+    },
+    {
+      "row": 85,
+      "variants": {
+        "current": {
+          "fixedBuildingMaskRGB255MAE": 46.927503934321585,
+          "wholeCropRGB255MAE": 17.322536555468
+        },
+        "regularized-77-isolated": {
+          "fixedBuildingMaskRGB255MAE": 28.824144078708443,
+          "wholeCropRGB255MAE": 11.298969442255496
+        },
+        "regularized-77-overlay": {
+          "fixedBuildingMaskRGB255MAE": 34.76184423388029,
+          "wholeCropRGB255MAE": 15.157745381315122
+        }
+      }
+    }
+  ]
+}

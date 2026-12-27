@@ -1,0 +1,281 @@
+{
+  "limits": "Per-object rectangles derived from fitted training geometry only. Actual offline same-camera renders. Source mask no candidate selection; individual rectangles may overlap other buildings.",
+  "rows": [
+    {
+      "row": 45,
+      "wholeCropBefore": 15.65042465633482,
+      "wholeCropAfter": 14.666405743805269,
+      "wholeSkylineBefore": 47.2060062126045,
+      "wholeSkylineAfter": 41.88387328788542,
+      "landmarks": [
+        {
+          "landmark": "Shanghai-Tower",
+          "fixedRectangle": [
+            674,
+            129,
+            704,
+            298
+          ],
+          "before": 37.43497698882314,
+          "after": 33.406640368178834,
+          "changedPixelFraction": 0.7003944773175542
+        },
+        {
+          "landmark": "SWFC",
+          "fixedRectangle": [
+            625,
+            227,
+            658,
+            296
+          ],
+          "before": 48.97306397306397,
+          "after": 40.124579124579135,
+          "changedPixelFraction": 0.691699604743083
+        },
+        {
+          "landmark": "green-high",
+          "fixedRectangle": [
+            455,
+            271,
+            511,
+            329
+          ],
+          "before": 35.177032019704434,
+          "after": 32.70166256157635,
+          "changedPixelFraction": 0.39070197044334976
+        },
+        {
+          "landmark": "bright-green",
+          "fixedRectangle": [
+            519,
+            289,
+            564,
+            402
+          ],
+          "before": 56.21678138315306,
+          "after": 31.8879711569977,
+          "changedPixelFraction": 0.887512291052114
+        },
+        {
+          "landmark": "gold-building",
+          "fixedRectangle": [
+            575,
+            272,
+            628,
+            402
+          ],
+          "before": 53.19525882922109,
+          "after": 22.400048379293658,
+          "changedPixelFraction": 0.8927431059506531
+        }
+      ]
+    },
+    {
+      "row": 60,
+      "wholeCropBefore": 8.501287978285614,
+      "wholeCropAfter": 8.924374398038701,
+      "wholeSkylineBefore": 14.215376270241755,
+      "wholeSkylineAfter": 16.32197704856031,
+      "landmarks": [
+        {
+          "landmark": "Shanghai-Tower",
+          "fixedRectangle": [
+            628,
+            127,
+            691,
+            296
+          ],
+          "before": 13.628627782473936,
+          "after": 17.83838953069722,
+          "changedPixelFraction": 0.5537710153094768
+        },
+        {
+          "landmark": "SWFC",
+          "fixedRectangle": [
+            591,
+            226,
+            641,
+            295
+          ],
+          "before": 22.185700483091786,
+          "after": 22.476135265700485,
+          "changedPixelFraction": 0.5753623188405798
+        },
+        {
+          "landmark": "green-high",
+          "fixedRectangle": [
+            416,
+            270,
+            476,
+            328
+          ],
+          "before": 19.607088122605365,
+          "after": 17.796168582375476,
+          "changedPixelFraction": 0.3543103448275862
+        },
+        {
+          "landmark": "bright-green",
+          "fixedRectangle": [
+            477,
+            287,
+            523,
+            401
+          ],
+          "before": 19.065217391304348,
+          "after": 27.9394863971523,
+          "changedPixelFraction": 0.8401983218916858
+        },
+        {
+          "landmark": "gold-building",
+          "fixedRectangle": [
+            529,
+            270,
+            583,
+            401
+          ],
+          "before": 10.543728206578079,
+          "after": 20.923711243049663,
+          "changedPixelFraction": 0.8621713316369805
+        }
+      ]
+    },
+    {
+      "row": 73,
+      "wholeCropBefore": 8.553087295333157,
+      "wholeCropAfter": 9.360290692583838,
+      "wholeSkylineBefore": 14.815703426672792,
+      "wholeSkylineAfter": 17.264181840271725,
+      "landmarks": [
+        {
+          "landmark": "Shanghai-Tower",
+          "fixedRectangle": [
+            585,
+            127,
+            680,
+            297
+          ],
+          "before": 18.21023735810114,
+          "after": 28.8003302373581,
+          "changedPixelFraction": 0.6159752321981424
+        },
+        {
+          "landmark": "SWFC",
+          "fixedRectangle": [
+            564,
+            226,
+            628,
+            295
+          ],
+          "before": 30.327747584541058,
+          "after": 37.735884661835755,
+          "changedPixelFraction": 0.666213768115942
+        },
+        {
+          "landmark": "green-high",
+          "fixedRectangle": [
+            386,
+            270,
+            449,
+            328
+          ],
+          "before": 34.32256887429301,
+          "after": 33.0,
+          "changedPixelFraction": 0.4917898193760263
+        },
+        {
+          "landmark": "bright-green",
+          "fixedRectangle": [
+            444,
+            287,
+            492,
+            402
+          ],
+          "before": 16.342693236714975,
+          "after": 25.69269323671498,
+          "changedPixelFraction": 0.7829710144927536
+        },
+        {
+          "landmark": "gold-building",
+          "fixedRectangle": [
+            494,
+            271,
+            548,
+            402
+          ],
+          "before": 14.351003675431157,
+          "after": 25.78117048346056,
+          "changedPixelFraction": 0.8655640373197625
+        }
+      ]
+    },
+    {
+      "row": 85,
+      "wholeCropBefore": 17.322536555468,
+      "wholeCropAfter": 17.422764206286665,
+      "wholeSkylineBefore": 46.927503934321585,
+      "wholeSkylineAfter": 42.314866783320674,
+      "landmarks": [
+        {
+          "landmark": "Shanghai-Tower",
+          "fixedRectangle": [
+            541,
+            125,
+            669,
+            296
+          ],
+          "before": 18.59207480506823,
+          "after": 32.890685916179336,
+          "changedPixelFraction": 0.6456962719298246
+        },
+        {
+          "landmark": "SWFC",
+          "fixedRectangle": [
+            536,
+            225,
+            617,
+            294
+          ],
+          "before": 35.47146179996422,
+          "after": 38.18566231287648,
+          "changedPixelFraction": 0.780819466809805
+        },
+        {
+          "landmark": "green-high",
+          "fixedRectangle": [
+            353,
+            268,
+            421,
+            326
+          ],
+          "before": 48.20943204868154,
+          "after": 41.776031102096006,
+          "changedPixelFraction": 0.6506085192697769
+        },
+        {
+          "landmark": "bright-green",
+          "fixedRectangle": [
+            409,
+            285,
+            460,
+            401
+          ],
+          "before": 52.44292314627001,
+          "after": 39.900214108631964,
+          "changedPixelFraction": 0.8345165652467884
+        },
+        {
+          "landmark": "gold-building",
+          "fixedRectangle": [
+            456,
+            268,
+            512,
+            401
+          ],
+          "before": 52.806838524883645,
+          "after": 29.852756892230577,
+          "changedPixelFraction": 0.8619763694951665
+        }
+      ]
+    }
+  ]
+}
