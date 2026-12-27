@@ -1,0 +1,62 @@
+{
+  "limits": "Physically shaded native granite stone sample library, correct observed slab orientation and separate mortar/bevel microgeometry. Geometry and navigation unchanged. Source appearance normalized to approximate reflectance; independent reserve photos not used in texture extraction. No source photo emission.",
+  "oldGeometrySHA256": "2d9a422449f6d1973f19fe4778a4d075073850978b0659af0923e140230eeb5b",
+  "localReserves": [
+    79,
+    85
+  ],
+  "cropXYXY": [
+    0,
+    490,
+    1100,
+    830
+  ],
+  "actualViews": [
+    {
+      "label": "79-baseline",
+      "seconds": 40.50433540344238
+    },
+    {
+      "label": "85-baseline",
+      "seconds": 37.42681384086609
+    },
+    {
+      "label": "eye-baseline",
+      "seconds": 71.65450549125671
+    },
+    {
+      "label": "79-candidate",
+      "seconds": 62.60305452346802
+    },
+    {
+      "label": "85-candidate",
+      "seconds": 47.58777952194214
+    },
+    {
+      "label": "eye-candidate",
+      "seconds": 83.81555509567261
+    },
+    {
+      "label": "river-eye-candidate",
+      "seconds": 58.847365856170654
+    }
+  ],
+  "eyeCameraXYZ": [
+    242.58,
+    -0.31612262725830087,
+    581.85
+  ],
+  "newGeometrySHA256": "2d9a422449f6d1973f19fe4778a4d075073850978b0659af0923e140230eeb5b",
+  "material": "1811 native granite slab material",
+  "slabM": [
+    0.61,
+    1.2
+  ],
+  "distinctLightStonePatches": 16,
+  "distinctDarkStonePatches": 8,
+  "translatedEyeCameraXYZ": [
+    249.0,
+    -0.5737701416015626,
+    588.5
+  ]
+}

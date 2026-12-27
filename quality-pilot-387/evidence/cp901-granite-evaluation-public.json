@@ -1,0 +1,45 @@
+{
+  "limits": "Same exact geometric deck projection on two withheld whole-photo reserve cameras, neutral static-ground proxy, moving figures may remain. Fixed geometry unchanged. Texture gradient error measured across both neighbors within mask; spatially randomized real stone patches cannot be expected to match each exact stain. Broad and native errors considered separately.",
+  "rows": [
+    {
+      "reserve": 79,
+      "fixedStaticGroundProxyPixels": 143591,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.1357869455803712,
+          "groundRawMAE": 0.08652060639007224,
+          "groundBroadMAE": 0.08064117525802425,
+          "groundHighFreqStd": 0.022945565036644106,
+          "referenceHighFreqStd": 0.022294080363425506
+        },
+        "candidate": {
+          "wholeMAE": 0.1355561287616651,
+          "groundRawMAE": 0.08834505121049378,
+          "groundBroadMAE": 0.07950945821730199,
+          "groundHighFreqStd": 0.02961742405628692,
+          "referenceHighFreqStd": 0.022294080363425506
+        }
+      }
+    },
+    {
+      "reserve": 85,
+      "fixedStaticGroundProxyPixels": 84003,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.14581796162315194,
+          "groundRawMAE": 0.08593564857899956,
+          "groundBroadMAE": 0.08106152709741334,
+          "groundHighFreqStd": 0.02200056468008239,
+          "referenceHighFreqStd": 0.014369548725355393
+        },
+        "candidate": {
+          "wholeMAE": 0.14555856838278985,
+          "groundRawMAE": 0.08652661720220231,
+          "groundBroadMAE": 0.07891551745446092,
+          "groundHighFreqStd": 0.02875703499813467,
+          "referenceHighFreqStd": 0.014369548725355393
+        }
+      }
+    }
+  ]
+}
