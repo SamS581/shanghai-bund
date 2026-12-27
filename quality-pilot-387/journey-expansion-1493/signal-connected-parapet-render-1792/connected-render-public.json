@@ -1,0 +1,65 @@
+{
+  "limits": "Continuous measured/conditional parapet top/base chain across two photographed plinths. Broad grade from measured wall base to existing far deck edge replaces steep old strip. Last ~9m of surface is inferred visual continuation; no route extension, no surveyed exact deck elevation. Physical striped stone from training-only observations. Existing local guards clipped only if near prior wall boundary.",
+  "localReserves": [
+    78,
+    79,
+    80,
+    85
+  ],
+  "cropXYXY": [
+    0,
+    490,
+    1100,
+    830
+  ],
+  "actualViews": [
+    {
+      "label": "78-baseline",
+      "seconds": 60.72653937339783
+    },
+    {
+      "label": "79-baseline",
+      "seconds": 43.894569873809814
+    },
+    {
+      "label": "80-baseline",
+      "seconds": 45.00995349884033
+    },
+    {
+      "label": "85-baseline",
+      "seconds": 40.26559495925903
+    },
+    {
+      "label": "78-candidate",
+      "seconds": 41.945194482803345
+    },
+    {
+      "label": "79-candidate",
+      "seconds": 36.64654469490051
+    },
+    {
+      "label": "80-candidate",
+      "seconds": 31.427820205688477
+    },
+    {
+      "label": "85-candidate",
+      "seconds": 39.15184736251831
+    },
+    {
+      "label": "actual-translated77",
+      "seconds": 53.05994009971619
+    }
+  ],
+  "sampledWallStations": 123,
+  "inferredDeckStations": 27,
+  "widthRangeM": [
+    16.75,
+    18.75
+  ],
+  "clippedGuardFaces": 2205,
+  "retainedEndFragments": 0,
+  "corroboratedWallColorTexels": 20272,
+  "deckQuads": 2928,
+  "physicalStripeCount": 8,
+  "wallLengthM": 58.29218460283517
+}

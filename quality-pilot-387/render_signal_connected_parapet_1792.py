@@ -16,7 +16,9 @@ def look(i,cropped=True):
   x0,y0,x1,y1=crop;s.render.border_min_x=x0/W;s.render.border_max_x=x1/W;s.render.border_min_y=(H-y1)/H;s.render.border_max_y=(H-y0)/H
 def render(lab):
  s.render.filepath=str(O/(lab+'.png'));tt=time.time();bpy.ops.render.render(write_still=True);rep['actualViews'].append({'label':lab,'seconds':time.time()-tt});(O/'connected-render-public.json').write_text(json.dumps(rep,indent=2))
-for i in res:look(i);render(str(i)+'-baseline')
+for i in res:
+ if not (O/(str(i)+'-baseline.png')).exists():look(i);render(str(i)+'-baseline')
+ else:rep['actualViews'].append({'label':str(i)+'-baseline','reusedExactCP895':True})
 # 0.35 m longitudinal grid, slightly extended through measured second plinth cap; no inferred new walk control.
 zend=607.5;zs=np.linspace(Z.min(),zend,int(np.ceil((zend-Z.min())/.35))+1)
 def interp(z,vals):

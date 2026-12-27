@@ -1,0 +1,159 @@
+{
+  "limits": "Direct native equirectangular RGB sampling on geometrically fitted shaft with twelve existing training cameras. Three wholly withheld local photographs excluded. At least 3 corroborated observations including separated pair; rank fixed frontal source by face; preserve observed sharp detail and avoid unsupported opacity.",
+  "trainingRows": [
+    59,
+    63,
+    67,
+    71,
+    73,
+    74,
+    75,
+    77,
+    81,
+    83,
+    84,
+    86
+  ],
+  "reserveRows": [
+    62,
+    69,
+    70
+  ],
+  "faces": [
+    {
+      "edge": [
+        1,
+        2
+      ],
+      "quadXYZ": [
+        [
+          160.82643371811764,
+          25.5,
+          617.2115264006376
+        ],
+        [
+          180.25624605053915,
+          25.5,
+          611.0771826344653
+        ],
+        [
+          180.25624605053915,
+          100.2,
+          611.0771826344653
+        ],
+        [
+          160.82643371811764,
+          100.2,
+          617.2115264006376
+        ]
+      ],
+      "rankedTrainRows": [
+        63,
+        59,
+        67,
+        71,
+        73,
+        74,
+        75,
+        77,
+        81,
+        83,
+        84,
+        86
+      ],
+      "supportedTexels": 241281,
+      "totalTexels": 298110,
+      "texturePrivateFile": "native-shaft-1-2-private.png"
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "quadXYZ": [
+        [
+          180.25624605053915,
+          25.5,
+          611.0771826344653
+        ],
+        [
+          188.83255571421043,
+          25.5,
+          614.5782471688476
+        ],
+        [
+          188.83255571421043,
+          100.2,
+          614.5782471688476
+        ],
+        [
+          180.25624605053915,
+          100.2,
+          611.0771826344653
+        ]
+      ],
+      "rankedTrainRows": [
+        67,
+        71,
+        73,
+        74,
+        75,
+        77,
+        63,
+        59,
+        81,
+        83,
+        84,
+        86
+      ],
+      "supportedTexels": 130252,
+      "totalTexels": 135980,
+      "texturePrivateFile": "native-shaft-2-3-private.png"
+    },
+    {
+      "edge": [
+        3,
+        4
+      ],
+      "quadXYZ": [
+        [
+          188.83255571421043,
+          25.5,
+          614.5782471688476
+        ],
+        [
+          183.80222913346122,
+          25.5,
+          638.8764497349073
+        ],
+        [
+          183.80222913346122,
+          100.2,
+          638.8764497349073
+        ],
+        [
+          188.83255571421043,
+          100.2,
+          614.5782471688476
+        ]
+      ],
+      "rankedTrainRows": [
+        86,
+        84,
+        83,
+        81,
+        77,
+        75,
+        74,
+        73,
+        71,
+        67,
+        63,
+        59
+      ],
+      "supportedTexels": 328975,
+      "totalTexels": 362962,
+      "texturePrivateFile": "native-shaft-3-4-private.png"
+    }
+  ]
+}

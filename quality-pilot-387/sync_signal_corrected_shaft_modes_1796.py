@@ -5,6 +5,7 @@ from pathlib import Path
 J=Path.cwd()/'quality-pilot-387/journey-expansion-1493';O=J/'signal-corrected-shaft-modes-1796';O.mkdir(exist_ok=True);mode=os.environ['BUND_LIGHT_MODE'];assert mode in ('day','night');source=Path(os.environ['BUND_SELECTED_PHYSICAL_SCENE'])
 s=bpy.context.scene;c=s.camera;D=J/'signal-south-guangming-1768';cams={q['row']:q for q in json.load(open(D/'guangming-context-public.json'))['views']};crop=[390,100,710,755]
 names=['1651 Bright source-consistent physical crown','1772 Guangming physical visible podium relief','1788 measured bevelled physical shaft','1791 connected crown and podium cap','1794 measured six-sided crown and architectural spire']
+syncWall=os.environ.get('BUND_SYNC_WALL','0')=='1'
 rep={'limits':'Physically selected measured tower geometry only; no dusk photographic appearance layers transferred. Existing day/night worlds and fixtures unchanged; approximate material appearance, no claim of independent true lighting capture.','mode':mode,'actualViews':[]}
 def w(v):return Vector((float(v[0]),-float(v[2]),float(v[1])))
 s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=False;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_denoising=False;s.cycles.samples=28;s.cycles.adaptive_threshold=.10;s.render.use_persistent_data=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.clip_end=5000;s.render.resolution_percentage=100;c.data.shift_x=c.data.shift_y=0
@@ -36,4 +37,24 @@ for o in dst.objects:
   if mode=='day':
    for n in nodes:
     if n.type=='BSDF_PRINCIPLED' and 'Emission Strength' in n.inputs:n.inputs['Emission Strength'].default_value=0
-rep['worldMeshSHA256']={o.name:geo_hash(o)for o in dst.objects};look(69);render('69-candidate');look(73,False);s.render.resolution_x=900;s.render.resolution_y=818;render('actual-translated73');bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=str(O/f'signal-{mode}-corrected-shaft-1796.blend'))
+rep['worldMeshSHA256']={o.name:geo_hash(o)for o in dst.objects}
+if syncWall:
+ guardName='1651 retaining edges and inferred non-notch guard';guard=bpy.data.objects[guardName];base=J/'signal-guangming-measured-crown-1794/signal-dusk-measured-crown-1794.blend'
+ with bpy.data.libraries.load(str(base),link=False)as(src2,dst2):dst2.objects=[guardName]
+ original=dst2.objects[0];assert geo_hash(original)==geo_hash(guard),'Mode guard geometry differs from validated dusk baseline; do not replace';bpy.data.objects.remove(original,do_unlink=True)
+ mats0=list(guard.data.materials)
+ with bpy.data.libraries.load(str(source),link=False)as(src3,dst3):
+  wallNames=[x for x in src3.objects if x.startswith('1792 continuous stone parapet') or x.startswith('1792 connected graded photographic-pattern stone deck') or x.startswith('1792 photographed plinth lamp')]
+  assert len(wallNames)>=8 and guardName in src3.objects;dst3.objects=[guardName]+wallNames
+ newguard=dst3.objects[0];assert len(newguard.data.materials)==len(mats0);oldMesh=guard.data;guard.data=newguard.data
+ for i,m in enumerate(mats0):guard.data.materials[i]=m
+ bpy.data.objects.remove(newguard,do_unlink=True)
+ for obj in dst3.objects[1:]:
+  s.collection.objects.link(obj)
+  if mode=='day':
+   for m in obj.data.materials:
+    if m and m.use_nodes:
+     for n in m.node_tree.nodes:
+      if n.type=='BSDF_PRINCIPLED' and 'Emission Strength' in n.inputs:n.inputs['Emission Strength'].default_value=0
+ rep['wallWorldMeshSHA256']={obj.name:geo_hash(obj)for obj in dst3.objects[1:]};rep['guardUpdatedFromVerifiedSameBaseline']=True
+look(69);render('69-candidate');look(73,False);s.render.resolution_x=900;s.render.resolution_y=818;render('actual-translated73');bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=str(O/f'signal-{mode}-corrected-shaft-1796.blend'))

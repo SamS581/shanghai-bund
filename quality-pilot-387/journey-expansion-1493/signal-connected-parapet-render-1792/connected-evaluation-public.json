@@ -1,0 +1,117 @@
+{
+  "limits": "Neutral static approximation masks on independently captured whole photos, based on pre-fit 3D measured wall and candidate 5m ground region. Moving people may remain; no claims on unseen surfaces. Whole crop included.",
+  "rows": [
+    {
+      "reserve": 78,
+      "maskPixels": {
+        "wall": 60800,
+        "deck": 149950,
+        "combined": 210285
+      },
+      "variants": {
+        "baseline": {
+          "wholeRawMAE": 0.17591898919995808,
+          "wallRawMAE": 0.2322124183006536,
+          "wallBroadMAE": 0.22047851777947025,
+          "deckRawMAE": 0.13829893624672276,
+          "deckBroadMAE": 0.13157479634590288,
+          "combinedRawMAE": 0.1653301207620346,
+          "combinedBroadMAE": 0.15714283339326407
+        },
+        "candidate": {
+          "wholeRawMAE": 0.12521114606270317,
+          "wallRawMAE": 0.062133105435156516,
+          "wallBroadMAE": 0.04682839981622686,
+          "deckRawMAE": 0.07863818658507084,
+          "deckBroadMAE": 0.07261132002206383,
+          "combinedRawMAE": 0.07390154755738439,
+          "combinedBroadMAE": 0.06521536812272816
+        }
+      }
+    },
+    {
+      "reserve": 79,
+      "maskPixels": {
+        "wall": 57741,
+        "deck": 157654,
+        "combined": 215333
+      },
+      "variants": {
+        "baseline": {
+          "wholeRawMAE": 0.16823597916885114,
+          "wallRawMAE": 0.22469413505633054,
+          "wallBroadMAE": 0.2114530006609513,
+          "deckRawMAE": 0.11953402383361063,
+          "deckBroadMAE": 0.10989529881219544,
+          "combinedRawMAE": 0.14771650378017645,
+          "combinedBroadMAE": 0.13711096358714325
+        },
+        "candidate": {
+          "wholeRawMAE": 0.13568879801474956,
+          "wallRawMAE": 0.06302285402710525,
+          "wallBroadMAE": 0.04703777608071471,
+          "deckRawMAE": 0.09443433294935354,
+          "deckBroadMAE": 0.08834533423744823,
+          "combinedRawMAE": 0.08601814444622614,
+          "combinedBroadMAE": 0.07727563431211046
+        }
+      }
+    },
+    {
+      "reserve": 80,
+      "maskPixels": {
+        "wall": 61498,
+        "deck": 135130,
+        "combined": 196520
+      },
+      "variants": {
+        "baseline": {
+          "wholeRawMAE": 0.1786952920205515,
+          "wallRawMAE": 0.21449512041095126,
+          "wallBroadMAE": 0.1995699350744509,
+          "deckRawMAE": 0.12411421777818409,
+          "deckBroadMAE": 0.11280573021168068,
+          "combinedRawMAE": 0.1523689118771194,
+          "combinedBroadMAE": 0.1399296665175693
+        },
+        "candidate": {
+          "wholeRawMAE": 0.14911046450665827,
+          "wallRawMAE": 0.0629069822558659,
+          "wallBroadMAE": 0.04765710152226089,
+          "deckRawMAE": 0.10069803515278676,
+          "deckBroadMAE": 0.09695444223660611,
+          "combinedRawMAE": 0.08889574677825537,
+          "combinedBroadMAE": 0.08155090881411237
+        }
+      }
+    },
+    {
+      "reserve": 85,
+      "maskPixels": {
+        "wall": 29079,
+        "deck": 67031,
+        "combined": 96101
+      },
+      "variants": {
+        "baseline": {
+          "wholeRawMAE": 0.1595236063052672,
+          "wallRawMAE": 0.20570463108498438,
+          "wallBroadMAE": 0.18999295998407123,
+          "deckRawMAE": 0.0816890204834501,
+          "deckBroadMAE": 0.07726865057439697,
+          "combinedRawMAE": 0.11919932005087511,
+          "combinedBroadMAE": 0.11136903132523601
+        },
+        "candidate": {
+          "wholeRawMAE": 0.1456939463842578,
+          "wallRawMAE": 0.05440747730938954,
+          "wallBroadMAE": 0.04434850970937389,
+          "deckRawMAE": 0.07344948093960622,
+          "deckBroadMAE": 0.06763911540205027,
+          "combinedRawMAE": 0.06767315133390776,
+          "combinedBroadMAE": 0.06058403219877009
+        }
+      }
+    }
+  ]
+}
