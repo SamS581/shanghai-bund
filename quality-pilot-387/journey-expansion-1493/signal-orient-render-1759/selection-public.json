@@ -1,0 +1,9 @@
+{
+  "selected": true,
+  "mode": "dusk",
+  "route": "existing Bund shoreline; no new walkable geography",
+  "verification": "All 44 footprint test rays hit mapped terrain, no building overlap; no existing geometry deleted for hotel. Two whole-photo reserve crop improvements plus actual walking render. Whole crop MAE decreases 34.65% and 41.14%; broad hotel-region error improves 67.73% and 68.92%. Remaining synthetic geometry, nearby floating proxy and missing foliage; not photorealistic.",
+  "privateExactDeltaVerified": true,
+  "atlasVariant": "prepared, not rendered or selected",
+  "licenses": "OSM ODbL mapped outline; C.Y. Lee Architects reference visual only; native training-derived assets private."
+}

@@ -1,0 +1,145 @@
+{
+  "limits": "Two actual global whole-photo reserve crops, manually predeclared static Oriental Hotel masks. No holdout fitting. The full walk has no independent aligned reference.",
+  "rows": [
+    {
+      "reserve": "1778329123243485",
+      "regionPolygon": [
+        [
+          600,
+          75
+        ],
+        [
+          600,
+          40
+        ],
+        [
+          626,
+          12
+        ],
+        [
+          645,
+          0
+        ],
+        [
+          800,
+          0
+        ],
+        [
+          822,
+          22
+        ],
+        [
+          823,
+          160
+        ],
+        [
+          780,
+          175
+        ],
+        [
+          725,
+          188
+        ],
+        [
+          704,
+          173
+        ],
+        [
+          658,
+          198
+        ],
+        [
+          602,
+          196
+        ]
+      ],
+      "pixels": 39978,
+      "variants": {
+        "prior missing hotel": {
+          "staticRawMAE": 0.4005589021674339,
+          "staticBroad2pxMAE": 0.39698772073566546,
+          "wholeCropMAE": 0.3262627194668717
+        },
+        "physical hotel + Huarong": {
+          "staticRawMAE": 0.18456373227497347,
+          "staticBroad2pxMAE": 0.1280984405636024,
+          "wholeCropMAE": 0.2131984749455338
+        }
+      }
+    },
+    {
+      "reserve": "4152828981687626",
+      "regionPolygon": [
+        [
+          606,
+          47
+        ],
+        [
+          612,
+          7
+        ],
+        [
+          631,
+          0
+        ],
+        [
+          870,
+          0
+        ],
+        [
+          867,
+          120
+        ],
+        [
+          844,
+          137
+        ],
+        [
+          819,
+          166
+        ],
+        [
+          798,
+          161
+        ],
+        [
+          760,
+          163
+        ],
+        [
+          746,
+          147
+        ],
+        [
+          710,
+          149
+        ],
+        [
+          665,
+          149
+        ],
+        [
+          617,
+          165
+        ],
+        [
+          607,
+          155
+        ]
+      ],
+      "pixels": 40049,
+      "variants": {
+        "prior missing hotel": {
+          "staticRawMAE": 0.4164595429422487,
+          "staticBroad2pxMAE": 0.4152109921292165,
+          "wholeCropMAE": 0.3446644367550941
+        },
+        "physical hotel + Huarong": {
+          "staticRawMAE": 0.18120655138631644,
+          "staticBroad2pxMAE": 0.12906193525130394,
+          "wholeCropMAE": 0.20286468025118545
+        }
+      }
+    }
+  ]
+}
