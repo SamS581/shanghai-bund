@@ -1,0 +1,39 @@
+{
+  "worldLength": 6.179540529063907,
+  "worldWidthRange": [
+    3.789792180315799,
+    3.714281921232895
+  ],
+  "atlas": [
+    1175,
+    737
+  ],
+  "observedTexels": 158130,
+  "observedAreaM2": 4.380332409972299,
+  "boundedFillTexels": 48991,
+  "sourceStats": [
+    {
+      "row": 67,
+      "visibilityColourGateSamples": 203794
+    },
+    {
+      "row": 68,
+      "visibilityColourGateSamples": 147333
+    },
+    {
+      "row": 69,
+      "visibilityColourGateSamples": 215257
+    }
+  ],
+  "rightCornerTopErrorPx": [
+    3.1798591826404046,
+    4.496241743179613,
+    3.2973675355648586
+  ],
+  "rightCornerFootErrorPx": [
+    0.6775214906726609,
+    1.271674922552246,
+    0.8094440362147495
+  ],
+  "limits": "Three actual training camera photos using source ground masks, >=2 source consistency plus conservative measured rail height-envelope occlusion rejection. Candidate plane constrained by measured supports and third training texture comparison. Outside accepted ground texture explicitly inferred; final reserves not accessed."
+}

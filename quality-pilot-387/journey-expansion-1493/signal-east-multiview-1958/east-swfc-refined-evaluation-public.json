@@ -1,0 +1,177 @@
+{
+  "limits": "Fixed crop/body mask and post-render source-only silhouette/bright sky inside actual portal. Portal segmentation approximate; mesh through-hole separately verified. No reserve fitting.",
+  "rows": [
+    {
+      "row": 52,
+      "nativeCrop": [
+        1590,
+        569,
+        1750,
+        887
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "pixels": 50880,
+          "MAE": [
+            29.438816823899373,
+            23.132442348008382
+          ]
+        },
+        {
+          "region": "fixedPhysicalBody",
+          "pixels": 13209,
+          "MAE": [
+            34.60875160875161,
+            29.126832715068012
+          ]
+        },
+        {
+          "region": "actualUpperTower",
+          "pixels": 7464,
+          "MAE": [
+            35.71279921400501,
+            25.926312968917472
+          ]
+        },
+        {
+          "region": "actualVisiblePortal",
+          "pixels": 732,
+          "MAE": [
+            27.459927140255004,
+            31.782331511839704
+          ]
+        }
+      ]
+    },
+    {
+      "row": 64,
+      "nativeCrop": [
+        1545,
+        570,
+        1704,
+        887
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "pixels": 50403,
+          "MAE": [
+            25.09659477941128,
+            20.275982249733815
+          ]
+        },
+        {
+          "region": "fixedPhysicalBody",
+          "pixels": 12880,
+          "MAE": [
+            18.09689440993789,
+            19.519202898550724
+          ]
+        },
+        {
+          "region": "actualUpperTower",
+          "pixels": 7896,
+          "MAE": [
+            17.635849375211077,
+            21.352034785545424
+          ]
+        },
+        {
+          "region": "actualVisiblePortal",
+          "pixels": 720,
+          "MAE": [
+            6.7175925925925934,
+            22.49074074074074
+          ]
+        }
+      ]
+    },
+    {
+      "row": 70,
+      "nativeCrop": [
+        1526,
+        569,
+        1685,
+        888
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "pixels": 50721,
+          "MAE": [
+            33.59162214204504,
+            28.937212068636924
+          ]
+        },
+        {
+          "region": "fixedPhysicalBody",
+          "pixels": 12878,
+          "MAE": [
+            25.593544546254595,
+            27.755836827664748
+          ]
+        },
+        {
+          "region": "actualUpperTower",
+          "pixels": 7620,
+          "MAE": [
+            26.598337707786524,
+            27.822747156605423
+          ]
+        },
+        {
+          "region": "actualVisiblePortal",
+          "pixels": 672,
+          "MAE": [
+            22.709325396825392,
+            40.76934523809524
+          ]
+        }
+      ]
+    },
+    {
+      "row": 82,
+      "nativeCrop": [
+        1485,
+        565,
+        1645,
+        885
+      ],
+      "regions": [
+        {
+          "region": "wholeCrop",
+          "pixels": 50880,
+          "MAE": [
+            35.59552541928721,
+            32.14530267295598
+          ]
+        },
+        {
+          "region": "fixedPhysicalBody",
+          "pixels": 12955,
+          "MAE": [
+            48.549208799691236,
+            50.19199794159269
+          ]
+        },
+        {
+          "region": "actualUpperTower",
+          "pixels": 7240,
+          "MAE": [
+            38.54949355432781,
+            37.25865561694291
+          ]
+        },
+        {
+          "region": "actualVisiblePortal",
+          "pixels": 608,
+          "MAE": [
+            53.31469298245614,
+            60.438596491228076
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "floorSamples": 223,
+  "floorGroups": [
+    {
+      "object": "1656 upper path scoped to fitted landward edge",
+      "material": "1737 native local stone on 1651 upper promenade observed atlas ",
+      "count": 16
+    },
+    {
+      "object": "1703 source-bounded stair and connected landing",
+      "material": "1637 pale gray stone slabs",
+      "count": 28
+    },
+    {
+      "object": "1703 source-bounded stair and connected landing",
+      "material": "1704 source-supported landing pavement",
+      "count": 149
+    },
+    {
+      "object": "1703 source-bounded stair and connected landing",
+      "material": "1703 charcoal warning segments",
+      "count": 5
+    },
+    {
+      "object": "1703 source-bounded stair and connected landing",
+      "material": "1703 yellow tactile warning segments",
+      "count": 2
+    },
+    {
+      "object": "1703 source-bounded stair and connected landing",
+      "material": "1651 inferred retaining wall pale granite",
+      "count": 12
+    },
+    {
+      "object": "1742 source-constrained long recessed stair and guard",
+      "material": "1742 darker lower wall band",
+      "count": 11
+    }
+  ],
+  "actualMinusInferredGroundQuantilesM": [
+    -0.20565174757816962,
+    0.111579165916187,
+    0.25510645803677257,
+    0.388893525465845,
+    0.7325959180292831
+  ],
+  "objects": [
+    {
+      "name": "1656 upper path scoped to fitted landward edge",
+      "localPolygons": 373,
+      "materials": [
+        "1737 native local stone on 1651 upper promenade observed atlas "
+      ]
+    },
+    {
+      "name": "1703 source-bounded stair and connected landing",
+      "localPolygons": 558,
+      "materials": [
+        "1637 pale gray stone slabs",
+        "1651 inferred retaining wall pale granite",
+        "1703 dark slightly weathered stair nosing",
+        "1703 charcoal observed powder coated guard",
+        "1703 slender dark metal infill",
+        "1703 yellow tactile warning segments",
+        "1703 charcoal warning segments",
+        "1704 source-supported landing pavement"
+      ]
+    },
+    {
+      "name": "1742 source-constrained long recessed stair and guard",
+      "localPolygons": 5560,
+      "materials": [
+        "1742 medium textured weathered granite steps",
+        "1742 dark recessed granite risers",
+        "1742 lower mottled blue gray paving",
+        "1742 pale weathered masonry top wall",
+        "1742 darker lower wall band",
+        "1742 dark iron upper guards",
+        "1742 brushed steel stair center rail",
+        "1742 yellow worn warning nosing",
+        "1742 dark matte ventilator frames",
+        "1742 unlettered dark sign panel",
+        "1969 dusk measured height-colour stone continuation"
+      ]
+    }
+  ],
+  "limits": "Actual selected scene world ray audit on the small measured platform. Inferred target from guard/curb support; projected scene floor has not been validated."
+}
