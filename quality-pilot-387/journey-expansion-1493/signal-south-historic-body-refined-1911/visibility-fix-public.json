@@ -1,0 +1,23 @@
+{
+  "limits": "Second candidate only. Corrects hidden panels by splitting original long shell/trim along measured U bounds, moving source-constrained frontage behind physical new band. Does not claim unobserved shape exact.",
+  "previousFace14_15ShellEndpointsXZ": [
+    [
+      245.95480346679688,
+      674.5022583007812
+    ],
+    [
+      301.6468505859375,
+      741.1727294921875
+    ]
+  ],
+  "observedUBounds": [
+    -34.5,
+    12.0
+  ],
+  "originalFaces": 37418,
+  "afterSplitFaces": 39932,
+  "removedRemainingGenericFaces": 114,
+  "shiftedVertices": 5661,
+  "maxAdditionalShiftM": 5.52713464272178,
+  "newOldMeshFaces": 39818
+}

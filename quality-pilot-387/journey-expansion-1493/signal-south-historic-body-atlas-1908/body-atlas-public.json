@@ -1,0 +1,85 @@
+{
+  "limits": "Actual native panoramas reprojected onto a training-only 9-track vertical plane estimate. Six training poses, >3 agreeing pixels; source lighting partially baked, foreground false support possible. No reserve photos. Geometry outside locally supported stretch remains inferred.",
+  "plane": {
+    "plane": 0,
+    "centreXZ": [
+      264.9189278910218,
+      703.377348990992
+    ],
+    "alongXZ": [
+      -0.5489566927433298,
+      -0.8358507937977361
+    ],
+    "facingXZ": [
+      0.8358507937977361,
+      -0.5489566927433298
+    ],
+    "support": 9,
+    "alongRangeM": [
+      -4.720633753799024,
+      32.99618716177258
+    ],
+    "heightRangeY": [
+      30.152501700803782,
+      34.15195077690066
+    ],
+    "medianAbsResidualM": 0.20021148566506064,
+    "trackIndices": [
+      9,
+      12,
+      18,
+      30,
+      32,
+      33,
+      35,
+      60,
+      62
+    ]
+  },
+  "centreXZ": [
+    264.9189278910218,
+    703.377348990992
+  ],
+  "alongXZ": [
+    0.5489566927433298,
+    0.8358507937977361
+  ],
+  "facingXZ": [
+    0.8358507937977361,
+    -0.5489566927433298
+  ],
+  "uvBounds": [
+    -34.5,
+    12.0,
+    6.0,
+    34.1
+  ],
+  "atlasWH": [
+    420,
+    254
+  ],
+  "trainingRows": [
+    71,
+    73,
+    75,
+    77,
+    79,
+    81
+  ],
+  "validByCamera": {
+    "71": 45864,
+    "73": 47401,
+    "75": 45312,
+    "77": 35625,
+    "79": 22279,
+    "81": 14965
+  },
+  "supportedTexels": 21042,
+  "totalTexels": 106680,
+  "alphaTexels": 11727,
+  "medianSupportedRGB": [
+    0.49803924560546875,
+    0.43529412150382996,
+    0.38235294818878174
+  ]
+}

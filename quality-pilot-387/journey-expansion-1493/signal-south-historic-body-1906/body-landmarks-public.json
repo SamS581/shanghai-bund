@@ -1,0 +1,112 @@
+{
+  "limits": "Manual marks training only, unverified correspondence; lower sill two rays and left point tentative.",
+  "marks": {
+    "mainTopCorner": {
+      "73": [
+        920,
+        230
+      ],
+      "75": [
+        961,
+        207
+      ],
+      "77": [
+        985,
+        190
+      ],
+      "79": [
+        1042,
+        155
+      ]
+    },
+    "mainLowerSillCorner": {
+      "75": [
+        970,
+        278
+      ],
+      "77": [
+        998,
+        257
+      ]
+    },
+    "leftWallBandNear": {
+      "71": [
+        796,
+        342
+      ],
+      "73": [
+        816,
+        313
+      ],
+      "75": [
+        843,
+        300
+      ],
+      "77": [
+        854,
+        287
+      ]
+    }
+  },
+  "fits": {
+    "mainTopCorner": {
+      "XYZ": [
+        249.21601270360662,
+        33.962974492946714,
+        689.1617974029294
+      ],
+      "rows": [
+        73,
+        75,
+        77,
+        79
+      ],
+      "errors": [
+        2.948395752720707,
+        0.850818924592194,
+        0.26583042110983446,
+        5.890007316707833
+      ],
+      "medianPx": 1.8996073386564505,
+      "limits": "Candidate only; two-ray or occluded point weak."
+    },
+    "mainLowerSillCorner": {
+      "XYZ": [
+        245.81471024563882,
+        21.17996347590363,
+        670.2672894469035
+      ],
+      "rows": [
+        75,
+        77
+      ],
+      "errors": [
+        3.6433963715891946,
+        3.0339818689754448
+      ],
+      "medianPx": 3.3386891202823197,
+      "limits": "Candidate only; two-ray or occluded point weak."
+    },
+    "leftWallBandNear": {
+      "XYZ": [
+        261.2732302902197,
+        20.732280278146984,
+        675.9891726332577
+      ],
+      "rows": [
+        71,
+        73,
+        75,
+        77
+      ],
+      "errors": [
+        21.233910766891707,
+        7.670475278182711,
+        1.7930356139649504,
+        5.053282208592463
+      ],
+      "medianPx": 6.361878743387587,
+      "limits": "Candidate only; two-ray or occluded point weak."
+    }
+  }
+}

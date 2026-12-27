@@ -1,0 +1,158 @@
+{
+  "limits": "Training-only multiview static matches within building bounds; repeated windows and other nearby fa\u00e7ade tracks may remain. Robust vertical plane hypotheses not survey.",
+  "trainingRows": [
+    71,
+    73,
+    75,
+    77,
+    79,
+    81
+  ],
+  "paircounts": [
+    {
+      "rows": [
+        71,
+        73
+      ],
+      "acceptedPairs": 75
+    },
+    {
+      "rows": [
+        71,
+        75
+      ],
+      "acceptedPairs": 42
+    },
+    {
+      "rows": [
+        71,
+        77
+      ],
+      "acceptedPairs": 35
+    },
+    {
+      "rows": [
+        71,
+        79
+      ],
+      "acceptedPairs": 24
+    },
+    {
+      "rows": [
+        71,
+        81
+      ],
+      "acceptedPairs": 3
+    },
+    {
+      "rows": [
+        73,
+        75
+      ],
+      "acceptedPairs": 70
+    },
+    {
+      "rows": [
+        73,
+        77
+      ],
+      "acceptedPairs": 40
+    },
+    {
+      "rows": [
+        73,
+        79
+      ],
+      "acceptedPairs": 21
+    },
+    {
+      "rows": [
+        73,
+        81
+      ],
+      "acceptedPairs": 5
+    },
+    {
+      "rows": [
+        75,
+        77
+      ],
+      "acceptedPairs": 90
+    },
+    {
+      "rows": [
+        75,
+        79
+      ],
+      "acceptedPairs": 33
+    },
+    {
+      "rows": [
+        75,
+        81
+      ],
+      "acceptedPairs": 7
+    },
+    {
+      "rows": [
+        77,
+        79
+      ],
+      "acceptedPairs": 34
+    },
+    {
+      "rows": [
+        77,
+        81
+      ],
+      "acceptedPairs": 8
+    },
+    {
+      "rows": [
+        79,
+        81
+      ],
+      "acceptedPairs": 18
+    }
+  ],
+  "tracks": 67,
+  "medianTrackReprojectionPx": 0.8539452222068443,
+  "planes": [
+    {
+      "plane": 0,
+      "centreXZ": [
+        264.9189278910218,
+        703.377348990992
+      ],
+      "alongXZ": [
+        -0.5489566927433298,
+        -0.8358507937977361
+      ],
+      "facingXZ": [
+        0.8358507937977361,
+        -0.5489566927433298
+      ],
+      "support": 9,
+      "alongRangeM": [
+        -4.720633753799024,
+        32.99618716177258
+      ],
+      "heightRangeY": [
+        30.152501700803782,
+        34.15195077690066
+      ],
+      "medianAbsResidualM": 0.20021148566506064,
+      "trackIndices": [
+        9,
+        12,
+        18,
+        30,
+        32,
+        33,
+        35,
+        60,
+        62
+      ]
+    }
+  ]
+}
