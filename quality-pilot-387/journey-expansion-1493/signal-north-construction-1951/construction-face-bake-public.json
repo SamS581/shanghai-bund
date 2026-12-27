@@ -1,0 +1,47 @@
+{
+  "limits": "Actual native panorama texture samples projected onto the fixed visible front/side fit, with source-derived silhouette and sky gating. Per-texel median, at least three agreeing cameras. Unsupported front texels nearest-filled; unsupported side filled by same-height front material to avoid pastel sky bleeding, inferred rather than evidence. Resolution oversamples distant source; no invented fine detail. Not a lighting measurement.",
+  "trainRows": [
+    47,
+    50,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68
+  ],
+  "surfaces": {
+    "front": {
+      "textureSize": [
+        96,
+        360
+      ],
+      "multiCameraPixels": 33541,
+      "totalPixels": 34560,
+      "supportedFraction": 0.9705150462962963,
+      "medianRGB": [
+        0.5392156862745098,
+        0.5352941176470588,
+        0.5823529411764706
+      ],
+      "medianCameraCount": 8.0,
+      "inferredFillPixels": 1019
+    },
+    "side": {
+      "textureSize": [
+        96,
+        360
+      ],
+      "multiCameraPixels": 16616,
+      "totalPixels": 34560,
+      "supportedFraction": 0.480787037037037,
+      "medianRGB": [
+        0.5,
+        0.5254901960784314,
+        0.5901960784313726
+      ],
+      "medianCameraCount": 7.0,
+      "inferredFillPixels": 17944
+    }
+  }
+}

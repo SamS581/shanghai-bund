@@ -1,0 +1,43 @@
+{
+  "limits": "Source-training color suggests a weaker neutral unresolved reflected-light proxy, not zero. Existing physically dimensioned wind/capillary chain reconnected and moderated; geometry and IOR unchanged. Approximation, not a physical scattering measurement. No reserve fit.",
+  "old": {
+    "base": [
+      0.027000000700354576,
+      0.039000000804662704,
+      0.04600000008940697,
+      1.0
+    ],
+    "roughness": 0.10999999940395355,
+    "emissionColor": [
+      0.6000000238418579,
+      0.46000000834465027,
+      0.36000001430511475,
+      1.0
+    ],
+    "emissionLinked": true,
+    "ior": 1.3329999446868896
+  },
+  "newBaseColor": [
+    0.045,
+    0.061,
+    0.065
+  ],
+  "newRoughness": 0.13,
+  "emissionScale": 0.155,
+  "emissionColor": [
+    0.47,
+    0.435,
+    0.414
+  ],
+  "reconnectedWindNormal": true,
+  "views": [
+    {
+      "view": "source57-balanced-water",
+      "actualSeconds": 62.23753499984741
+    },
+    {
+      "view": "eye-river",
+      "actualSeconds": 122.07159876823425
+    }
+  ]
+}

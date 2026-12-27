@@ -1,0 +1,99 @@
+{
+  "limits": "Additional local reserve photos. Source rectangles fixed pretrial; upper rows common-water support selected before inspecting candidate because baseline rail intersects lower rows. Actual same-camera raw render; not a dynamic-reflection test. No prior whole-project holdout guarantee.",
+  "tests": [
+    {
+      "row": 62,
+      "sourceCrop": [
+        642,
+        328,
+        818,
+        430
+      ],
+      "commonRows": 60,
+      "pixels": 10560,
+      "results": {
+        "source": {
+          "rgbMAE": 0.0,
+          "medianRGB": [
+            0.7411764705882353,
+            0.7058823529411765,
+            0.6941176470588235
+          ],
+          "lumaStd": 0.021958138214567248,
+          "meanAbsoluteHorizontalLumaGradient": 0.0035442475443510754,
+          "meanAbsoluteVerticalLumaGradient": 0.008417272727272732
+        },
+        "prior": {
+          "rgbMAE": 0.08485393147157852,
+          "medianRGB": [
+            0.8901960784313725,
+            0.7764705882352941,
+            0.7254901960784313
+          ],
+          "lumaStd": 0.052227667921845904,
+          "meanAbsoluteHorizontalLumaGradient": 0.013269059495798322,
+          "meanAbsoluteVerticalLumaGradient": 0.01267713103114898
+        },
+        "balanced": {
+          "rgbMAE": 0.03668523469994058,
+          "medianRGB": [
+            0.7725490196078432,
+            0.6980392156862745,
+            0.6745098039215687
+          ],
+          "lumaStd": 0.04321794762960374,
+          "meanAbsoluteHorizontalLumaGradient": 0.019444151335200752,
+          "meanAbsoluteVerticalLumaGradient": 0.019406465301066503
+        }
+      },
+      "improvementPct": 56.7666057851095
+    },
+    {
+      "row": 45,
+      "sourceCrop": [
+        70,
+        330,
+        620,
+        440
+      ],
+      "commonRows": 80,
+      "pixels": 44000,
+      "results": {
+        "source": {
+          "rgbMAE": 0.0,
+          "medianRGB": [
+            0.7568627450980392,
+            0.6941176470588235,
+            0.6627450980392157
+          ],
+          "lumaStd": 0.03753351253373256,
+          "meanAbsoluteHorizontalLumaGradient": 0.007460162291510413,
+          "meanAbsoluteVerticalLumaGradient": 0.016516576240438643
+        },
+        "prior": {
+          "rgbMAE": 0.04907923351158645,
+          "medianRGB": [
+            0.7686274509803922,
+            0.6862745098039216,
+            0.6313725490196078
+          ],
+          "lumaStd": 0.054518988703644335,
+          "meanAbsoluteHorizontalLumaGradient": 0.012977894371227544,
+          "meanAbsoluteVerticalLumaGradient": 0.012730731289063385
+        },
+        "balanced": {
+          "rgbMAE": 0.08269860368389781,
+          "medianRGB": [
+            0.6392156862745098,
+            0.6078431372549019,
+            0.596078431372549
+          ],
+          "lumaStd": 0.046987229743779474,
+          "meanAbsoluteHorizontalLumaGradient": 0.01887758293153327,
+          "meanAbsoluteVerticalLumaGradient": 0.019250483738351497
+        }
+      },
+      "improvementPct": -68.5001940064419
+    }
+  ]
+}

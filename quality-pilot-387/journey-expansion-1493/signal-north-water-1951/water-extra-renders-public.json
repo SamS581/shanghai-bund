@@ -1,0 +1,39 @@
+{
+  "limits": "Actual cropped render. Source-only fixed rectangles on visible water; prior project-source use unknown. Local extra reserve source not used in material fit. Water dynamics and full realism unverified.",
+  "boundsSourcePixels": {
+    "62": [
+      642,
+      328,
+      818,
+      430
+    ],
+    "45": [
+      70,
+      330,
+      620,
+      440
+    ]
+  },
+  "views": [
+    {
+      "row": 62,
+      "variant": "prior",
+      "seconds": 30.04502820968628
+    },
+    {
+      "row": 45,
+      "variant": "prior",
+      "seconds": 35.15596008300781
+    },
+    {
+      "row": 62,
+      "variant": "balanced",
+      "seconds": 26.445762872695923
+    },
+    {
+      "row": 45,
+      "variant": "balanced",
+      "seconds": 29.701580286026
+    }
+  ]
+}

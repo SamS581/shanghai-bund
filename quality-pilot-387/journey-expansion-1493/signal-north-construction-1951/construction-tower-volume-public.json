@@ -1,0 +1,93 @@
+{
+  "limits": "Eight calibrated dusk training camera images; manually picked visible roof and cladding transitions. A regularized box provides a visual fit; depth/orientation and hidden ground not independently measured. Lower visible base and roof edges approximate. No reserve57 fit. Not a surveyed identity.",
+  "trainRows": [
+    47,
+    50,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68
+  ],
+  "additionalOuterRightAndLowerY": {
+    "47": [
+      804.0,
+      244.5,
+      297.5
+    ],
+    "50": [
+      801,
+      244.5,
+      298
+    ],
+    "53": [
+      798.5,
+      245.5,
+      299
+    ],
+    "56": [
+      795.0,
+      245.5,
+      299
+    ],
+    "59": [
+      791.5,
+      246.5,
+      300
+    ],
+    "62": [
+      789,
+      246.5,
+      300
+    ],
+    "65": [
+      786.5,
+      246.0,
+      301
+    ],
+    "68": [
+      783.5,
+      247.5,
+      301
+    ]
+  },
+  "centerXYZ": [
+    1109.1045335631616,
+    257.89100131986083,
+    -1505.1214119310341
+  ],
+  "widthM": 53.393552465258914,
+  "roofToCladdingBreakM": 132.51854200959107,
+  "angleRad": 0.19779105315957726,
+  "inferredDepthM": 61.73272547348652,
+  "lowerVisibleY": 43.90894289723126,
+  "sideXYZ": [
+    0.8118607443242927,
+    -0.0,
+    0.5838511212845323
+  ],
+  "inwardXYZ": [
+    0.5838511212845323,
+    0.0,
+    -0.8118607443242924
+  ],
+  "frontLeftXYZ": [
+    1087.43046893988,
+    257.89100131986083,
+    -1520.7083546691372
+  ],
+  "frontRightXYZ": [
+    1130.778598186443,
+    257.89100131986083,
+    -1489.534469192931
+  ],
+  "farRightXYZ": [
+    1166.8213191740883,
+    257.89100131986083,
+    -1539.652845645003
+  ],
+  "trainMedianPx": 0.822268837306207,
+  "leaveOneStationOutMedianPx": 0.9480926957903496,
+  "maxTrainPx": 1.863670340442013
+}
