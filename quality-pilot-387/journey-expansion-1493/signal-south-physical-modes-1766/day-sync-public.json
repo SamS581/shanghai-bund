@@ -1,0 +1,56 @@
+{
+  "limits": "Exactly the selected physical geometry from dusk; no dusk photographic emission transferred. Day/night stone and glass remain approximate physical appearance; no claim of independent photographic day/night colors. Proxy isolation verified separately in each mode.",
+  "mode": "day",
+  "actualViews": [
+    {
+      "label": "1778329123243485-baseline",
+      "seconds": 13.778845071792603
+    },
+    {
+      "label": "4152828981687626-baseline",
+      "seconds": 18.375071048736572
+    },
+    {
+      "label": "1778329123243485-candidate",
+      "seconds": 20.773626804351807
+    },
+    {
+      "label": "4152828981687626-candidate",
+      "seconds": 19.729628324508667
+    },
+    {
+      "label": "actual-southwalk",
+      "seconds": 40.364837646484375
+    }
+  ],
+  "isolations": [
+    {
+      "script": "isolate_proxy.py",
+      "deletedExactFaces": 10,
+      "uniqueMatch": true
+    },
+    {
+      "script": "isolate_wing_proxy.py",
+      "deletedExactFaces": 10,
+      "uniqueMatch": true
+    },
+    {
+      "script": "isolate_huarong_proxy.py",
+      "deletedExactFaces": 10,
+      "uniqueMatch": true
+    }
+  ],
+  "treeRootTerrainRays": 14,
+  "worldMeshSHA256": {
+    "1738 Bund SOHO 1287050297 exact bounded replacement": "4d6dab09efedaa9f6012d3a66b09b06b2d58f21a860a6d507e7a304b14a3a664",
+    "1756 source constrained lower SOHO wing": "3c6358d4eca4bd05ae2759985f5575c2810e46c955b6d92a657cc6b684c53a40",
+    "1757 Huarong photograph constrained structure": "51a20e1e694d0112a77e5c3b74c80cf916063ccf95c17928984fbe2e1d8b17de",
+    "1759 Oriental Hotel native geometry constrained exterior": "9b4be4edb385a0b93628c0b5aa4f3d366e2f8883f43c3b3aa5832336309b346c",
+    "1763 south rooted tree B branching": "9f241bc267822228360d29d7650e7d5ee10032e055faf4e97936443d2cbd6ad1",
+    "1763 south rooted tree B supported leaves": "81018562f5f64bfabf81423320965bae04e8d35d0170853ad5615baf224c2f84",
+    "1763 south rooted tree A branching": "f01f35e1d6be618fe86ef0412b7e8cf9750ad7f2878fed3aa215ec25e5494023",
+    "1763 south rooted tree A supported leaves": "1c3703e2e681f81f0e4816153aad25362ef95f185353ee0acca69aea7e6a6ee3",
+    "1765 inferred narrow planted strip": "5c69379ee4b7d978cdb030745fbfff95ece24a403272fccedf782d03696d2d1a"
+  },
+  "orientFootprintTerrainHits": 44
+}
