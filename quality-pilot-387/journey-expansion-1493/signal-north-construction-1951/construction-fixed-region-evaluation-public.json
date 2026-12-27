@@ -1,0 +1,36 @@
+{
+  "limits": "New local reserve viewpoints excluded from tower fit and bake. Source-defined outline+roof+base rectangle; actual raw renders; surrounding small structures may overlap. Prior global photo use unknown. No photorealism or actual construction engineering claim.",
+  "comparisons": [
+    {
+      "row": 57,
+      "sourceROI": [
+        765,
+        222,
+        804,
+        304
+      ],
+      "priorMAE": 0.14006589085498697,
+      "candidateMAE": 0.07480410550711841,
+      "improvementPct": 46.593631718257086,
+      "priorWholeMAE": 0.09566373327108622,
+      "candidateWholeMAE": 0.09542411816578483,
+      "wholeImprovementPct": 0.2504764314626778
+    },
+    {
+      "row": 45,
+      "sourceROI": [
+        47,
+        216,
+        83,
+        297
+      ],
+      "priorMAE": 0.14464572294395583,
+      "candidateMAE": 0.06278902964935403,
+      "improvementPct": 56.59116054632175,
+      "priorWholeMAE": 0.0978546866894906,
+      "candidateWholeMAE": 0.09749392053117545,
+      "wholeImprovementPct": 0.3686754007602343
+    }
+  ],
+  "select": true
+}

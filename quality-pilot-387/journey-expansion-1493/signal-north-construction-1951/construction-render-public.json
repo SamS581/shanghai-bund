@@ -1,0 +1,85 @@
+{
+  "limits": "Training triangulated visible plane and regularized visual box. Native multi-view photo textures frozen to front/side at dusk. Hidden backside, lower mass and roof crane silhouettes inferred, visual only. No real-world surveyed identity or construction engineering. No reserve fit. No walk geometry changed.",
+  "views": [
+    {
+      "name": "source45-baseline",
+      "seconds": 98.78450298309326
+    },
+    {
+      "name": "source57-construction",
+      "seconds": 75.98695182800293
+    },
+    {
+      "name": "source45-construction",
+      "seconds": 82.51507687568665
+    },
+    {
+      "name": "eye-northern-river",
+      "seconds": 88.91889929771423
+    }
+  ],
+  "objects": [
+    "1952 north construction bounded photographic volume",
+    "1952 inferred roof silhouette vertical",
+    "1952 inferred roof silhouette angled jib",
+    "1952 inferred roof silhouette lower chord",
+    "1952 inferred roof silhouette visual lattice",
+    "1952 inferred roof silhouette visual lattice.001",
+    "1952 inferred roof silhouette visual lattice.002",
+    "1952 inferred roof silhouette visual lattice.003",
+    "1952 inferred roof silhouette rear jib",
+    "1952 inferred roof silhouette hanging line",
+    "1952 inferred roof silhouette vertical.001",
+    "1952 inferred roof silhouette angled jib.001",
+    "1952 inferred roof silhouette lower chord.001",
+    "1952 inferred roof silhouette visual lattice.004",
+    "1952 inferred roof silhouette visual lattice.005",
+    "1952 inferred roof silhouette visual lattice.006",
+    "1952 inferred roof silhouette visual lattice.007",
+    "1952 inferred roof silhouette rear jib.001",
+    "1952 inferred roof silhouette hanging line.001"
+  ],
+  "geometry": {
+    "bodyFaces": 10,
+    "bodyVertices": 12,
+    "heightTopY": 257.89100131986083,
+    "lowerVisibleY": 43.90894289723126,
+    "inferredBottomY": -3.4,
+    "visibleTextureSupport": {
+      "front": {
+        "textureSize": [
+          96,
+          360
+        ],
+        "multiCameraPixels": 33541,
+        "totalPixels": 34560,
+        "supportedFraction": 0.9705150462962963,
+        "medianRGB": [
+          0.5392156862745098,
+          0.5352941176470588,
+          0.5823529411764706
+        ],
+        "medianCameraCount": 8.0,
+        "inferredFillPixels": 1019
+      },
+      "side": {
+        "textureSize": [
+          96,
+          360
+        ],
+        "multiCameraPixels": 16616,
+        "totalPixels": 34560,
+        "supportedFraction": 0.480787037037037,
+        "medianRGB": [
+          0.5,
+          0.5254901960784314,
+          0.5901960784313726
+        ],
+        "medianCameraCount": 7.0,
+        "inferredFillPixels": 17944
+      }
+    },
+    "meshSHA256": "5b75ea907f44199640a356eedab14398258209cc7e299d33ce95a861602ef37b",
+    "materialMode": "fixed source photometric texture on solid 3D faces; 84% baked appearance at dusk with diffuse component; hidden volumes estimated"
+  }
+}
