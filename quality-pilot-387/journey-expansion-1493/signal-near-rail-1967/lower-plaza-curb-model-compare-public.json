@@ -1,0 +1,28 @@
+{
+  "limits": "Actual original model material-transition samples versus inferred training line; approximate reserve curb annotations, short-baseline and limited samples. No geometry changed.",
+  "currentModelBorderSamples": 4,
+  "views": [
+    {
+      "currentModel": {
+        "medianPxAt1800": 56.726765845829206,
+        "p90Px": 57.764654225581545
+      },
+      "inferredSourceLine": {
+        "medianPxAt1800": 10.466382162713284,
+        "p90Px": 13.185793519458915
+      },
+      "reserve": 64
+    },
+    {
+      "currentModel": {
+        "medianPxAt1800": 70.6997530339849,
+        "p90Px": 72.19181445776474
+      },
+      "inferredSourceLine": {
+        "medianPxAt1800": 17.27633916458735,
+        "p90Px": 24.660526258703015
+      },
+      "reserve": 66
+    }
+  ]
+}

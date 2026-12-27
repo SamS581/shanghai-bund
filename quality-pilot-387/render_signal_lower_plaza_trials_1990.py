@@ -4,7 +4,7 @@ import bpy,numpy as np,json,time,sys
 from pathlib import Path
 from mathutils import Vector,Matrix
 O=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';Q=np.load(O/'local-canopy-calibrated-private.npz');C,A,K=Q['C'],Q['frame'],Q['K'];s=bpy.context.scene;cam=s.camera
-i=int(sys.argv[-2]);mode=sys.argv[-1];ob=bpy.data.objects['1990 lower plaza calibrated observed surface'];m=bpy.data.materials['1990 lower plaza observed alpha and physical mix'];tex=m.node_tree.nodes['Source consensus atlas']
+i=int(sys.argv[-2]);mode=sys.argv[-1];ob=bpy.data.objects['1990 lower plaza calibrated observed surface'];m=bpy.data.materials.get('1990 lower plaza observed alpha and physical mix');tex=m.node_tree.nodes['Source consensus atlas'] if m else None
 def w(v):return Vector((v[0],-v[2],v[1]))
 s.cycles.samples=24;s.cycles.adaptive_threshold=.12;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='512';s.render.use_persistent_data=False;s.render.resolution_x=1800;s.render.resolution_y=1200;s.render.resolution_percentage=50;cam.data.sensor_width=36;cam.data.sensor_fit='HORIZONTAL';cam.data.shift_x=cam.data.shift_y=0;cam.data.lens=36*K[0,0]/1800;cam.location=w(C[i]);frame=np.array([w(v)for v in A]);cam.rotation_euler=Matrix(np.column_stack([frame[0],-frame[1],-frame[2]])).to_euler()
 # Fixed source-independent crop spans lower right plaza. For eye height
