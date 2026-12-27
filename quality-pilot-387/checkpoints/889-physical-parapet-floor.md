@@ -1,0 +1,5 @@
+# Checkpoint 889 — Physical parapet deck trial
+
+The local 13 m measured wall is substantially more faithful than the prior misplaced rail. The physical slab alternative removes distorted projection colors and adds two fitted dark bands and a measured rectangular light mast. Two disjoint held-out source crops show 52.8% and 53.2% lower broad combined wall/deck error versus the prior narrow deck; the photographic atlas has lower error by a small margin but shows visibly distorted texture. Neither candidate is promoted to the full walk yet: the temporary returns intrude into the actual path of the continuous parapet, which must be extended from independent anchors. The physical floor is the preferred continuation candidate, not a final realism result. Guangming podium physical modeling and supported atlas pipeline are prepared for independent rendering; upper tower geometry stays intact.
+
+No personal image or texture derivatives are committed.

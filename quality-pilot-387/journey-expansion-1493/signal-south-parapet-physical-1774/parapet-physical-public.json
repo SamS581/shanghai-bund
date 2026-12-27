@@ -1,0 +1,53 @@
+{
+  "limits": "Same measured wall/deck geometry as trial 1771. Removes patchy source radiance from deck and renders physically coherent joints and two training-derived stripe bands. Stripe width/reflectance approximate; source-derived centers conditional. Lamp axis/top/base triangulated, visual mesh not fixture engineering. No navigation change.",
+  "localReserves": [
+    70,
+    72
+  ],
+  "cropXYXY": [
+    200,
+    470,
+    1050,
+    800
+  ],
+  "actualViews": [
+    {
+      "label": "70-candidate",
+      "seconds": 32.443705558776855
+    },
+    {
+      "label": "72-candidate",
+      "seconds": 49.002867460250854
+    },
+    {
+      "label": "actual-translated73",
+      "seconds": 65.2389030456543
+    }
+  ],
+  "stripeFit": [
+    {
+      "uIntercept": 0.64125886,
+      "uSlopeAcross": -0.10734106,
+      "widthU": 0.075,
+      "supportedRows": 36
+    },
+    {
+      "uIntercept": 0.7398558,
+      "uSlopeAcross": 0.05082762,
+      "widthU": 0.05,
+      "supportedRows": 135
+    }
+  ],
+  "lampHeightM": 3.4158776630315177,
+  "lampReserveResidualPx": [
+    [
+      3.065736205100483
+    ],
+    [
+      3.5180310472118186
+    ],
+    [
+      2.417976988125453
+    ]
+  ]
+}
