@@ -1,0 +1,136 @@
+{
+  "limits": "Source-constrained local podium support, four approximate manual multi-view cornice corners; east inset/underside fit, north/chamfer approximate, rear retained from mapped footprint. Window bay bounds inferred from training projections. Building not surveyed; no changes to path or upper shaft.",
+  "reserves": [
+    62,
+    69,
+    70
+  ],
+  "cropXYXY": [
+    320,
+    245,
+    790,
+    710
+  ],
+  "actualViews": [
+    {
+      "label": "62-baseline",
+      "seconds": 28.19795846939087
+    },
+    {
+      "label": "69-baseline",
+      "seconds": 24.188976526260376
+    },
+    {
+      "label": "70-baseline",
+      "seconds": 26.25076198577881
+    },
+    {
+      "label": "62-candidate",
+      "seconds": 28.22680163383484
+    },
+    {
+      "label": "69-candidate",
+      "seconds": 23.658454179763794
+    },
+    {
+      "label": "70-candidate",
+      "seconds": 26.074073553085327
+    },
+    {
+      "label": "eye-west",
+      "seconds": 109.58739471435547
+    },
+    {
+      "label": "eye-translated-west",
+      "seconds": 92.9168848991394
+    }
+  ],
+  "connectedPodiumXZ": [
+    [
+      150.2960402396054,
+      654.6400306297725
+    ],
+    [
+      183.30557399985716,
+      644.832324559855
+    ],
+    [
+      183.4827746970055,
+      638.8651906200433
+    ],
+    [
+      188.59114449753528,
+      614.1900909711975
+    ],
+    [
+      180.8655627351441,
+      611.0362898307776
+    ],
+    [
+      160.93817393098007,
+      617.3277448106116
+    ],
+    [
+      136.47543959906002,
+      628.823832699852
+    ],
+    [
+      143.83310095915007,
+      650.7214011898576
+    ]
+  ],
+  "measuredUnderY": 23.30092197646114,
+  "measuredEastInsetM": -0.6385720350675946,
+  "bayIntervalsM_Y": {
+    "1": [
+      [
+        1.35,
+        5.4,
+        10.72,
+        20.3
+      ],
+      [
+        8.48,
+        11.9,
+        10.7,
+        20.18
+      ],
+      [
+        14.2,
+        19.28,
+        10.7,
+        20.28
+      ]
+    ],
+    "2": [
+      [
+        0.75,
+        7.2,
+        10.73,
+        20.72
+      ]
+    ],
+    "3": [
+      [
+        1.1,
+        6.15,
+        10.7,
+        20.3
+      ],
+      [
+        9.5,
+        15.62,
+        11.05,
+        20.15
+      ],
+      [
+        20.1,
+        23.05,
+        7.3,
+        20.0
+      ]
+    ]
+  },
+  "meshFaces": 1717,
+  "meshVertices": 2576
+}

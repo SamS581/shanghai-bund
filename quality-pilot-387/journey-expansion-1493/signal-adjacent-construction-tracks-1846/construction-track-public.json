@@ -1,0 +1,121 @@
+{
+  "limits": "Training-only cloth facade feature tracks, occlusion/repeating seams may remain. RANSAC constrained to near roof-edge frontage orientation. No reserve used.",
+  "trainingRows": [
+    59,
+    63,
+    67,
+    73,
+    77,
+    81
+  ],
+  "paircounts": [
+    {
+      "rows": [
+        59,
+        63
+      ],
+      "acceptedPairs": 5
+    },
+    {
+      "rows": [
+        59,
+        67
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        59,
+        73
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        59,
+        77
+      ],
+      "acceptedPairs": 2
+    },
+    {
+      "rows": [
+        59,
+        81
+      ],
+      "acceptedPairs": 2
+    },
+    {
+      "rows": [
+        63,
+        67
+      ],
+      "acceptedPairs": 3
+    },
+    {
+      "rows": [
+        63,
+        73
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        63,
+        77
+      ],
+      "acceptedPairs": 1
+    },
+    {
+      "rows": [
+        63,
+        81
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        67,
+        73
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        67,
+        77
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        67,
+        81
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        73,
+        77
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        73,
+        81
+      ],
+      "acceptedPairs": 0
+    },
+    {
+      "rows": [
+        77,
+        81
+      ],
+      "acceptedPairs": 0
+    }
+  ],
+  "tracks": 0,
+  "medianTrackReprojectionPx": null,
+  "plane": null
+}

@@ -1,0 +1,65 @@
+{
+  "limits": "Fixed native-source stone/glass surface estimate, no emission or copied source light. \u22652 agreeing training cameras separated \u22658m, conservative masks and stone reflectance normalization. No reserve source colors. Source image projection and pose error limit coverage.",
+  "trainingRows": [
+    59,
+    63,
+    67,
+    73,
+    77,
+    81
+  ],
+  "Yrange": [
+    -5.56,
+    23.31
+  ],
+  "records": [
+    {
+      "edge": 1,
+      "atlasPixels": [
+        556,
+        768
+      ],
+      "totalTexels": 427008,
+      "multiViewSupported": 114015,
+      "stoneSupported": 52844,
+      "glassSupported": 7587,
+      "stoneSourceMedianRGB": [
+        0.4454628825187683,
+        0.4181811809539795,
+        0.3776606023311615
+      ]
+    },
+    {
+      "edge": 2,
+      "atlasPixels": [
+        240,
+        768
+      ],
+      "totalTexels": 184320,
+      "multiViewSupported": 88669,
+      "stoneSupported": 59921,
+      "glassSupported": 11737,
+      "stoneSourceMedianRGB": [
+        0.589603841304779,
+        0.5479658246040344,
+        0.5052581429481506
+      ]
+    },
+    {
+      "edge": 3,
+      "atlasPixels": [
+        670,
+        768
+      ],
+      "totalTexels": 514560,
+      "multiViewSupported": 76573,
+      "stoneSupported": 41780,
+      "glassSupported": 23755,
+      "stoneSourceMedianRGB": [
+        0.5871259570121765,
+        0.5120531320571899,
+        0.4642595648765564
+      ]
+    }
+  ]
+}
