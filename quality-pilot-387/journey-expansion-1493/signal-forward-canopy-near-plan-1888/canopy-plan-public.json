@@ -1,0 +1,113 @@
+{
+  "limits": "Color-based training-only silhouette intersections in source-mast anchored roadside corridor + 3-view feature tracks. Vegetation can occlude itself; depth not uniquely measured. Plan for linked static physical canopy instances, not surveyed trunks or a literal complete visual hull. No reserve data used.",
+  "gridCellM": 0.5,
+  "candidateCells": 73216,
+  "supportedCells": 42420,
+  "strictlyGreenTrackCount": 21,
+  "plannedRootCount": 4,
+  "plan": [
+    {
+      "stationM": -27.5,
+      "rootXZ": [
+        223.93356939744348,
+        591.2791260659769
+      ],
+      "rootInlandFromMastLineM": 9.899999999999983,
+      "observedHullY": [
+        3.0,
+        7.0,
+        11.5
+      ],
+      "observedInlandPercentilesM": [
+        2.500000000000024,
+        12.99999999999995
+      ],
+      "hullCellCount": 7852,
+      "nearbyTrackCount": 0
+    },
+    {
+      "stationM": -19.0,
+      "rootXZ": [
+        229.7613649618861,
+        597.4869275173011
+      ],
+      "rootInlandFromMastLineM": 9.400000000000048,
+      "observedHullY": [
+        3.0,
+        7.0,
+        12.0
+      ],
+      "observedInlandPercentilesM": [
+        2.5000000000000213,
+        12.999999999999948
+      ],
+      "hullCellCount": 8699,
+      "nearbyTrackCount": 0
+    },
+    {
+      "stationM": -10.5,
+      "rootXZ": [
+        234.8211576281429,
+        604.3351753351369
+      ],
+      "rootInlandFromMastLineM": 9.89999999999999,
+      "observedHullY": [
+        3.0,
+        7.0,
+        12.5
+      ],
+      "observedInlandPercentilesM": [
+        2.5000000000000187,
+        12.500000000000016
+      ],
+      "hullCellCount": 9118,
+      "nearbyTrackCount": 0
+    },
+    {
+      "stationM": -2.0,
+      "rootXZ": [
+        240.26495174349265,
+        610.8631999697169
+      ],
+      "rootInlandFromMastLineM": 9.899999999999999,
+      "observedHullY": [
+        3.0,
+        7.0,
+        12.5
+      ],
+      "observedInlandPercentilesM": [
+        2.500000000000018,
+        12.999999999999956
+      ],
+      "hullCellCount": 7712,
+      "nearbyTrackCount": 1
+    }
+  ],
+  "mastOriginXZ": [
+    249.14907316855638,
+    606.0587867376225
+  ],
+  "alongXZ": [
+    0.6404463665117338,
+    0.7680028981858844
+  ],
+  "riverwardXZ": [
+    0.7680028981858844,
+    -0.6404463665117338
+  ],
+  "trainingRows": [
+    60,
+    63,
+    65,
+    67,
+    71,
+    73,
+    75,
+    77,
+    79,
+    81,
+    83,
+    86,
+    88
+  ]
+}

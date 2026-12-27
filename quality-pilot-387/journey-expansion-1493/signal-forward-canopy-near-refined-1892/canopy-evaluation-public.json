@@ -1,0 +1,59 @@
+{
+  "limits": "Broad color-class vegetation IoU and fixed source green-region RGB error, not semantic ground truth. Reserve rows not used to fit tree sizes/placements. Existing dynamic street context differs.",
+  "rows": [
+    {
+      "row": 74,
+      "sourceGreenPixels": 122428,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.1767099950102145,
+          "sourceGreenRegionMAE": 0.2282296401449322,
+          "greenIoU": 0.34636520417409605,
+          "greenPixelCount": 61814
+        },
+        "candidate": {
+          "wholeMAE": 0.1384797399046347,
+          "sourceGreenRegionMAE": 0.15737924940875395,
+          "greenIoU": 0.6496869292981998,
+          "greenPixelCount": 130502
+        }
+      }
+    },
+    {
+      "row": 78,
+      "sourceGreenPixels": 132891,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.1549748429783873,
+          "sourceGreenRegionMAE": 0.17658640183560834,
+          "greenIoU": 0.5195168901736337,
+          "greenPixelCount": 103131
+        },
+        "candidate": {
+          "wholeMAE": 0.151619518787773,
+          "sourceGreenRegionMAE": 0.1663452307433956,
+          "greenIoU": 0.6153045228011886,
+          "greenPixelCount": 143255
+        }
+      }
+    },
+    {
+      "row": 82,
+      "sourceGreenPixels": 149031,
+      "variants": {
+        "baseline": {
+          "wholeMAE": 0.1914720851709393,
+          "sourceGreenRegionMAE": 0.16847892265287687,
+          "greenIoU": 0.5521345882929418,
+          "greenPixelCount": 155057
+        },
+        "candidate": {
+          "wholeMAE": 0.19129279747959896,
+          "sourceGreenRegionMAE": 0.16808560310565943,
+          "greenIoU": 0.5520068195623433,
+          "greenPixelCount": 155018
+        }
+      }
+    }
+  ]
+}

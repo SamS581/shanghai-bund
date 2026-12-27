@@ -1,0 +1,41 @@
+{
+  "limits": "SIFT feature tracks from source-only distal building band; positive depth, \u22653 unique views and \u226528m baseline, median\u22642/max3.8px. Distal depth uncertain, no surveyed tower heights or full surfaces.",
+  "trainingRows": [
+    44,
+    50,
+    55,
+    59,
+    67,
+    73,
+    79,
+    83,
+    88
+  ],
+  "featureStats": {
+    "44": 2896,
+    "50": 2127,
+    "55": 2419,
+    "59": 2222,
+    "67": 2511,
+    "73": 2539,
+    "79": 2785,
+    "83": 2819,
+    "88": 2500
+  },
+  "pairwiseConsistent": 761,
+  "tracks": 34,
+  "medianReprojectionPx": 1.742018351436753,
+  "baselineMedians": 61.30197462314287,
+  "boundsXYZ": [
+    [
+      1056.3731739023817,
+      -1.819182114111527,
+      726.8402452852774
+    ],
+    [
+      2387.4444373447163,
+      130.07682260552792,
+      2040.0700356177313
+    ]
+  ]
+}

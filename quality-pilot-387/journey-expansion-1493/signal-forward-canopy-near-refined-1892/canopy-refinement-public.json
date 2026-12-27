@@ -1,0 +1,141 @@
+{
+  "limits": "Three near tree roots fixed; reduce height to local training visual hull 92nd percentile +0.3m and narrow broad inferred crowns. Evaluated against reserved photos not used in fitting.",
+  "reserves": [
+    74,
+    78,
+    82
+  ],
+  "cropXYXY": [
+    465,
+    125,
+    1100,
+    585
+  ],
+  "placements": [
+    {
+      "stationM": -27.5,
+      "rootXZ": [
+        224.81677273035723,
+        590.5426127444885
+      ],
+      "rootY": -5.570636749267578,
+      "inlandDistanceM": 8.75,
+      "roadBoundaryInlandM": 11.75,
+      "roadRootClearanceM": 3.0,
+      "prototype": "B",
+      "scaleXYZ": [
+        0.9629361667545215,
+        1.106437178191282,
+        1.16
+      ],
+      "rotationZ": -2.066805201942765,
+      "topWorldY": 11.998870830535889,
+      "trainingHullCells": 7852,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1890 near roadside 00 branches",
+        "1890 near roadside 00 leaves"
+      ],
+      "previousTopY": 11.998870830535889,
+      "refinedTopY": 11.3,
+      "scaleFactors": [
+        0.95,
+        0.95,
+        0.9602225146401225
+      ],
+      "newScaleXYZ": [
+        0.9147893584167954,
+        1.051115319281718,
+        1.1138581169825421
+      ]
+    },
+    {
+      "stationM": -19.0,
+      "rootXZ": [
+        231.02856974389283,
+        596.4301910125567
+      ],
+      "rootY": -5.440156936645508,
+      "inlandDistanceM": 7.75,
+      "roadBoundaryInlandM": 11.75,
+      "roadRootClearanceM": 4.0,
+      "prototype": "A",
+      "scaleXYZ": [
+        1.073914107607835,
+        0.9763204520627777,
+        1.0476630820411041
+      ],
+      "rotationZ": 0.1205533980653728,
+      "topWorldY": 12.80840154210707,
+      "trainingHullCells": 8699,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1890 near roadside 01 branches",
+        "1890 near roadside 01 leaves"
+      ],
+      "previousTopY": 12.80840154210707,
+      "refinedTopY": 11.8,
+      "scaleFactors": [
+        0.92,
+        0.92,
+        0.9447407561928146
+      ],
+      "newScaleXYZ": [
+        0.9880009789992081,
+        0.8982148158977555,
+        0.9897700123628075
+      ]
+    },
+    {
+      "stationM": -10.5,
+      "rootXZ": [
+        238.77637255380023,
+        601.0368765476015
+      ],
+      "rootY": -5.209796905517578,
+      "inlandDistanceM": 4.75,
+      "roadBoundaryInlandM": 6.75,
+      "roadRootClearanceM": 2.0,
+      "prototype": "B",
+      "scaleXYZ": [
+        1.0808134958617233,
+        0.9677897892941892,
+        1.16
+      ],
+      "rotationZ": -1.9426082990011426,
+      "topWorldY": 12.359710674285889,
+      "trainingHullCells": 9118,
+      "nearbyTrainingTracks": 0,
+      "objects": [
+        "1890 near roadside 02 branches",
+        "1890 near roadside 02 leaves"
+      ],
+      "previousTopY": 12.359710674285889,
+      "refinedTopY": 9.8,
+      "scaleFactors": [
+        0.86,
+        0.86,
+        0.8543094812043377
+      ],
+      "newScaleXYZ": [
+        0.929499606441082,
+        0.8322992187930027,
+        0.9909989981970316
+      ]
+    }
+  ],
+  "views": [
+    {
+      "row": 74,
+      "seconds": 30.849609851837158
+    },
+    {
+      "row": 78,
+      "seconds": 24.958597660064697
+    },
+    {
+      "row": 82,
+      "seconds": 20.567073822021484
+    }
+  ]
+}
