@@ -1,0 +1,26 @@
+{
+  "limits": "Actual fixed whole-photo reserve crop, prior and candidate physical renders. Crown constrained by independent training images; bounded fill and non-carriageway grounded trunk explicitly inferred.",
+  "rows": [
+    {
+      "wholePhotoReserve": 64,
+      "MAE255PriorInitialFilledRooted": [
+        57.11759473403309,
+        41.22687244262587,
+        40.44731068018739,
+        40.38086342880863
+      ],
+      "finalRelativeImprovement": 0.2930223407193301
+    },
+    {
+      "wholePhotoReserve": 66,
+      "MAE255PriorInitialFilledRooted": [
+        54.44904392764858,
+        39.21076227390181,
+        39.230594315245476,
+        39.19195090439276
+      ],
+      "finalRelativeImprovement": 0.28020864872355356
+    }
+  ],
+  "fillVoxels": 2487
+}

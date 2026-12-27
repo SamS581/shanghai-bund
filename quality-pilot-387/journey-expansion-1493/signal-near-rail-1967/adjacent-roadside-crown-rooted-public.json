@@ -1,0 +1,73 @@
+{
+  "limits": "Inferred grounded trunk beside actual road, root is model ground-supported outside carriageway; source hull constrains canopy shape, not individual branches.",
+  "groundFootprintRays": [
+    {
+      "offsetM": [
+        0,
+        0
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "material": "1651 lower stone and city land, inferred grade",
+      "groundM": -5.599261283874512
+    },
+    {
+      "offsetM": [
+        0.36,
+        0
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "material": "1651 lower stone and city land, inferred grade",
+      "groundM": -5.599261283874512
+    },
+    {
+      "offsetM": [
+        -0.36,
+        0
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "material": "1651 lower stone and city land, inferred grade",
+      "groundM": -5.602353572845459
+    },
+    {
+      "offsetM": [
+        0,
+        0.36
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "material": "1651 lower stone and city land, inferred grade",
+      "groundM": -5.597927093505859
+    },
+    {
+      "offsetM": [
+        0,
+        -0.36
+      ],
+      "object": "1656 continuous graded mapped terrain",
+      "material": "1651 lower stone and city land, inferred grade",
+      "groundM": -5.603687286376953
+    }
+  ],
+  "trunkBranchFaces": 702,
+  "views": [
+    {
+      "wholePhotoReserve": 64,
+      "crop": [
+        372,
+        142,
+        518,
+        296
+      ],
+      "seconds": 12.939995288848877
+    },
+    {
+      "wholePhotoReserve": 66,
+      "crop": [
+        416,
+        126,
+        566,
+        298
+      ],
+      "seconds": 10.804410696029663
+    }
+  ]
+}

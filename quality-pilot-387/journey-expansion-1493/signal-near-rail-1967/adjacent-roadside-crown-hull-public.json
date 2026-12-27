@@ -1,0 +1,85 @@
+{
+  "limits": "Bounded source-supported visual hull from six training masks; two whole-photo reserve silhouettes separately. No branch detail or measured leaf depth.",
+  "spacingM": 0.3,
+  "supportedVoxelCount": 17453,
+  "volumeM3": 471.231,
+  "extentM": [
+    7.800000000000296,
+    10.799999999999999,
+    19.19999999999709
+  ],
+  "views": [
+    {
+      "row": 62,
+      "reserve": false,
+      "predictedPixels": 1803,
+      "foregroundMaskPixels": 1858,
+      "overlap": 1532,
+      "precision": 0.8496949528563505,
+      "recall": 0.8245425188374597
+    },
+    {
+      "row": 63,
+      "reserve": false,
+      "predictedPixels": 2466,
+      "foregroundMaskPixels": 2401,
+      "overlap": 2202,
+      "precision": 0.8929440389294404,
+      "recall": 0.9171178675551853
+    },
+    {
+      "row": 65,
+      "reserve": false,
+      "predictedPixels": 3219,
+      "foregroundMaskPixels": 3180,
+      "overlap": 2892,
+      "precision": 0.8984156570363467,
+      "recall": 0.909433962264151
+    },
+    {
+      "row": 67,
+      "reserve": false,
+      "predictedPixels": 4631,
+      "foregroundMaskPixels": 4294,
+      "overlap": 4096,
+      "precision": 0.8844741956380912,
+      "recall": 0.9538891476478808
+    },
+    {
+      "row": 68,
+      "reserve": false,
+      "predictedPixels": 5361,
+      "foregroundMaskPixels": 5072,
+      "overlap": 4782,
+      "precision": 0.8919977616116396,
+      "recall": 0.9428233438485805
+    },
+    {
+      "row": 69,
+      "reserve": false,
+      "predictedPixels": 6056,
+      "foregroundMaskPixels": 4458,
+      "overlap": 4446,
+      "precision": 0.7341479524438573,
+      "recall": 0.9973082099596231
+    },
+    {
+      "row": 64,
+      "reserve": true,
+      "predictedPixels": 2983,
+      "foregroundMaskPixels": 2764,
+      "overlap": 2343,
+      "precision": 0.7854508883674154,
+      "recall": 0.847684515195369
+    },
+    {
+      "row": 66,
+      "reserve": true,
+      "predictedPixels": 3546,
+      "foregroundMaskPixels": 3487,
+      "overlap": 2335,
+      "precision": 0.658488437676255,
+      "recall": 0.6696300544880986
+    }
+  ]
+}
