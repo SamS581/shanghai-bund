@@ -1,0 +1,151 @@
+{
+  "limits": "Two approximate tree trunk axes fitted from three native training views each. Reserved horizontal stem-center residual, not exact fork/root survey. Base from scene terrain; no existing elevated object within 4m. Crown restricted to supported voxels near each trunk, with >=4 source votes and <=1.5m from cross-reference stereo. Model branches and individual leaves inferred; no scene change.",
+  "treeRecords": [
+    {
+      "name": "B",
+      "forkApproxXYZ": [
+        214.18148526722092,
+        -2.3410666197605665,
+        581.1400288931382
+      ],
+      "groundY": -5.590000152587891,
+      "trainingMarks": {
+        "67": [
+          478,
+          539
+        ],
+        "73": [
+          645,
+          598
+        ],
+        "77": [
+          906,
+          620
+        ]
+      },
+      "trainingResidualPx": [
+        3.660916557865483,
+        1.3613886948173326,
+        0.1549263660657512
+      ],
+      "reserveHorizontalCenterResidualPx": {
+        "69": 0.09038764027462776,
+        "70": 0.1470292519427403
+      },
+      "supportedVoxelCount": 422,
+      "boundsXYZ": [
+        [
+          210.10000000000022,
+          1.0999999999999999,
+          577.4999999999994
+        ],
+        [
+          217.80000000000038,
+          6.6,
+          584.0999999999989
+        ]
+      ],
+      "sourcePaletteSRGB": [
+        [
+          0.043137254901960784,
+          0.0784313725490196,
+          0.00392156862745098
+        ],
+        [
+          0.06274509803921569,
+          0.09803921568627451,
+          0.011764705882352941
+        ],
+        [
+          0.0784313725490196,
+          0.12156862745098039,
+          0.023529411764705882
+        ],
+        [
+          0.10196078431372549,
+          0.1450980392156863,
+          0.047058823529411764
+        ],
+        [
+          0.1450980392156863,
+          0.18823529411764706,
+          0.09019607843137255
+        ]
+      ],
+      "leafSupportPrivateFile": "tree-B-support-private.npz"
+    },
+    {
+      "name": "A",
+      "forkApproxXYZ": [
+        218.84526606460975,
+        -1.5737277047129783,
+        585.5931974571747
+      ],
+      "groundY": -5.590000152587891,
+      "trainingMarks": {
+        "73": [
+          482,
+          566
+        ],
+        "77": [
+          695,
+          592
+        ],
+        "81": [
+          851,
+          568
+        ]
+      },
+      "trainingResidualPx": [
+        2.2086318167616716,
+        2.7255067713954233,
+        0.7605431130438751
+      ],
+      "reserveHorizontalCenterResidualPx": {
+        "69": 6.042971532692832,
+        "70": 6.415737223810538
+      },
+      "supportedVoxelCount": 257,
+      "boundsXYZ": [
+        [
+          217.25000000000037,
+          1.0999999999999999,
+          581.8999999999991
+        ],
+        [
+          222.75000000000048,
+          8.25,
+          586.8499999999987
+        ]
+      ],
+      "sourcePaletteSRGB": [
+        [
+          0.050980392156862744,
+          0.08235294117647059,
+          0.0
+        ],
+        [
+          0.06666666666666667,
+          0.10196078431372549,
+          0.011764705882352941
+        ],
+        [
+          0.08627450980392157,
+          0.12156862745098039,
+          0.023529411764705882
+        ],
+        [
+          0.11372549019607843,
+          0.15294117647058825,
+          0.043137254901960784
+        ],
+        [
+          0.16862745098039217,
+          0.2,
+          0.09019607843137255
+        ]
+      ],
+      "leafSupportPrivateFile": "tree-A-support-private.npz"
+    }
+  ]
+}
