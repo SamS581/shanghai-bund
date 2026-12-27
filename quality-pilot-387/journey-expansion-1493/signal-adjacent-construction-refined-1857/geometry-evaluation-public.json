@@ -1,0 +1,74 @@
+{
+  "limits": "Three local independent photos using same physical camera and fixed manually fitted structural region including possible foreground occluders. No claim of survey or lifelike accuracy.",
+  "rows": [
+    {
+      "row": 62,
+      "fixedProxyPixels": {
+        "whole": 297000,
+        "clothProxy": 146714,
+        "upperTierProxy": 21433,
+        "structureProxy": 162707
+      },
+      "variants": {
+        "baseline": {
+          "whole": 0.145427345348914,
+          "clothProxy": 0.11438561583645777,
+          "upperTierProxy": 0.41711141788866907,
+          "structureProxy": 0.15260588512869136
+        },
+        "candidate": {
+          "whole": 0.11485939129860696,
+          "clothProxy": 0.10704237072866234,
+          "upperTierProxy": 0.10542877347831776,
+          "structureProxy": 0.1073667325575935
+        }
+      }
+    },
+    {
+      "row": 69,
+      "fixedProxyPixels": {
+        "whole": 297000,
+        "clothProxy": 195949,
+        "upperTierProxy": 29062,
+        "structureProxy": 216731
+      },
+      "variants": {
+        "baseline": {
+          "whole": 0.15342999933980325,
+          "clothProxy": 0.11581526965950224,
+          "upperTierProxy": 0.38024988721430814,
+          "structureProxy": 0.1506829028110899
+        },
+        "candidate": {
+          "whole": 0.1296337712638366,
+          "clothProxy": 0.12753052289816508,
+          "upperTierProxy": 0.11002229625821379,
+          "structureProxy": 0.12559417123898928
+        }
+      }
+    },
+    {
+      "row": 70,
+      "fixedProxyPixels": {
+        "whole": 297000,
+        "clothProxy": 186069,
+        "upperTierProxy": 27613,
+        "structureProxy": 206100
+      },
+      "variants": {
+        "baseline": {
+          "whole": 0.15368641975308642,
+          "clothProxy": 0.12654220584485543,
+          "upperTierProxy": 0.3853875779358449,
+          "structureProxy": 0.1611713077920801
+        },
+        "candidate": {
+          "whole": 0.12909924957637375,
+          "clothProxy": 0.13688849069519046,
+          "upperTierProxy": 0.10763434576259312,
+          "structureProxy": 0.13378920696533506
+        }
+      }
+    }
+  ]
+}
