@@ -1,0 +1,28 @@
+{
+  "limits": "Visual inspection and mean RGB illumination diagnostics only, not source-photo error. Modeled power not measured lumens; still dark, further illumination required.",
+  "rows": [
+    {
+      "walkingStation": 65,
+      "wholeMeanRGB": [
+        38.469947525342874,
+        39.32802862254025
+      ],
+      "roadsideRegionMeanRGB": [
+        13.385446985446986,
+        15.53583367983368
+      ]
+    },
+    {
+      "walkingStation": 67,
+      "wholeMeanRGB": [
+        22.610343470483006,
+        23.259655336911152
+      ],
+      "roadsideRegionMeanRGB": [
+        26.221006237006236,
+        27.129984753984754
+      ]
+    }
+  ],
+  "selectedAsIncrementalNightImprovement": true
+}

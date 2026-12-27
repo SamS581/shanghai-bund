@@ -1,0 +1,59 @@
+{
+  "limits": "Existing physical scene ray/nearest mesh audit at training-source luminous points. Pole anchoring and light intensity not independently recovered.",
+  "groups": {
+    "far_left_warm": {
+      "hits": [
+        {
+          "object": "1656 continuous graded mapped terrain",
+          "groundBelowHeadM": 7.813370704650879,
+          "normalZ": 0.9999021291732788
+        }
+      ],
+      "nearby": [
+        {
+          "name": "1661 warm city street pool.004",
+          "type": "LIGHT",
+          "distanceM": 6.170493152299009,
+          "energyW": 95.0
+        }
+      ]
+    },
+    "right_road_warm": {
+      "hits": [
+        {
+          "object": "1683 observed mature roadside canopy hull foliage",
+          "groundBelowHeadM": -0.2535247802734375,
+          "normalZ": 0.9054700136184692
+        },
+        {
+          "object": "1683 observed mature roadside canopy hull foliage",
+          "groundBelowHeadM": 0.08473372459411621,
+          "normalZ": 0.8321908116340637
+        },
+        {
+          "object": "1656 continuous graded mapped terrain",
+          "groundBelowHeadM": 9.266400337219238,
+          "normalZ": 1.0
+        }
+      ],
+      "nearby": []
+    },
+    "mid_canopy_warm": {
+      "hits": [
+        {
+          "object": "1656 continuous graded mapped terrain",
+          "groundBelowHeadM": 8.77944016456604,
+          "normalZ": 0.9992498755455017
+        }
+      ],
+      "nearby": [
+        {
+          "name": "1661 warm city street pool.006",
+          "type": "LIGHT",
+          "distanceM": 8.766587760398549,
+          "energyW": 95.0
+        }
+      ]
+    }
+  }
+}

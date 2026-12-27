@@ -1,0 +1,23 @@
+{
+  "limits": "Inferred modeled night emission power and environment bounce; actual three positions source-triangulated; no actual nighttime photometric ground truth.",
+  "restoredPriorGenericPools": [
+    "1661 warm city street pool.004",
+    "1661 warm city street pool.006"
+  ],
+  "actualCenterLightCount": 3,
+  "trialEnergyPerLampW": 820,
+  "noncameraWorldFillPrior": 3.200000047683716,
+  "noncameraWorldFillNew": 4.1,
+  "views": [
+    {
+      "walkingStation": 65,
+      "eyeHeightM": 1.65,
+      "seconds": 34.697532415390015
+    },
+    {
+      "walkingStation": 67,
+      "eyeHeightM": 1.65,
+      "seconds": 33.09704852104187
+    }
+  ]
+}

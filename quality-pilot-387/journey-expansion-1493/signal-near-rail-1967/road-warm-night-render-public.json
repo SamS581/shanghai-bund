@@ -1,0 +1,54 @@
+{
+  "limits": "Triangulated actual lamp luminous centers; hidden pole and illumination power inferred; scene rendering only.",
+  "mode": "night",
+  "supports": [
+    {
+      "light": "far_left_warm",
+      "poleHeightM": 7.8433707664923284,
+      "groundObject": "1656 continuous graded mapped terrain",
+      "inferredWatts": 220.0,
+      "replacedInferredPool": "1661 warm city street pool.004"
+    },
+    {
+      "light": "right_road_warm",
+      "poleHeightM": 9.296401234199937,
+      "groundObject": "1656 continuous graded mapped terrain",
+      "inferredWatts": 220.0,
+      "replacedInferredPool": null
+    },
+    {
+      "light": "mid_canopy_warm",
+      "poleHeightM": 8.809440756651718,
+      "groundObject": "1656 continuous graded mapped terrain",
+      "inferredWatts": 220.0,
+      "replacedInferredPool": "1661 warm city street pool.006"
+    }
+  ],
+  "localizedRemovedLeafFaces": 61,
+  "views": [
+    {
+      "walkingStation": 65,
+      "variant": "prior",
+      "eyeHeightM": 1.65,
+      "seconds": 27.798256635665894
+    },
+    {
+      "walkingStation": 65,
+      "variant": "candidate",
+      "eyeHeightM": 1.65,
+      "seconds": 25.481338024139404
+    },
+    {
+      "walkingStation": 67,
+      "variant": "prior",
+      "eyeHeightM": 1.65,
+      "seconds": 27.603166580200195
+    },
+    {
+      "walkingStation": 67,
+      "variant": "candidate",
+      "eyeHeightM": 1.65,
+      "seconds": 26.08299422264099
+    }
+  ]
+}
