@@ -1,0 +1,133 @@
+{
+  "limits": "Two actual global whole-photo reserve crops, manually predeclared static Huarong masks. No holdout fitting. The full walk has no independent aligned reference.",
+  "rows": [
+    {
+      "reserve": "1778329123243485",
+      "regionPolygon": [
+        [
+          525,
+          219
+        ],
+        [
+          534,
+          204
+        ],
+        [
+          536,
+          199
+        ],
+        [
+          550,
+          188
+        ],
+        [
+          568,
+          176
+        ],
+        [
+          583,
+          184
+        ],
+        [
+          597,
+          185
+        ],
+        [
+          599,
+          200
+        ],
+        [
+          578,
+          202
+        ],
+        [
+          565,
+          208
+        ],
+        [
+          550,
+          216
+        ],
+        [
+          541,
+          223
+        ]
+      ],
+      "pixels": 1661,
+      "variants": {
+        "prior mapped rectangle": {
+          "staticRawMAE": 0.31198152148678054,
+          "staticBroad2pxMAE": 0.23643842849411534,
+          "wholeCropMAE": 0.19635266106442578
+        },
+        "physical Huarong": {
+          "staticRawMAE": 0.2160923610865177,
+          "staticBroad2pxMAE": 0.12838495686771711,
+          "wholeCropMAE": 0.20153165266106443
+        }
+      }
+    },
+    {
+      "reserve": "4152828981687626",
+      "regionPolygon": [
+        [
+          533,
+          196
+        ],
+        [
+          536,
+          190
+        ],
+        [
+          550,
+          177
+        ],
+        [
+          570,
+          167
+        ],
+        [
+          584,
+          174
+        ],
+        [
+          590,
+          179
+        ],
+        [
+          586,
+          189
+        ],
+        [
+          576,
+          193
+        ],
+        [
+          563,
+          201
+        ],
+        [
+          551,
+          207
+        ],
+        [
+          539,
+          205
+        ]
+      ],
+      "pixels": 1334,
+      "variants": {
+        "prior mapped rectangle": {
+          "staticRawMAE": 0.23517358967575033,
+          "staticBroad2pxMAE": 0.17535676247576512,
+          "wholeCropMAE": 0.21357460317460317
+        },
+        "physical Huarong": {
+          "staticRawMAE": 0.14161938638523874,
+          "staticBroad2pxMAE": 0.07335989588970365,
+          "wholeCropMAE": 0.24599645191409897
+        }
+      }
+    }
+  ]
+}
