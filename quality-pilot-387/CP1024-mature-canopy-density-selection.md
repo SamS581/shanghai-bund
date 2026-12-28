@@ -1,0 +1,3 @@
+# CP1024 — select denser source-supported lower canopy
+
+The same strict six-view selected center set and preserved original tree group now use a controlled 10 blades/cell (125,000 total new leaf blades) instead of five. Actual three independent source crop fixed vegetation errors improve a further 4.27%, 4.20%, 2.68%; all whole-crop errors improve, surrounding neutral color changes minimally (<0.2%). Compared with the original flattened group the held-out vegetation errors are ~20–24% lower. The supported lower foliage is visibly denser but still too uniform; individual botanical geometry remains inferred. Dusk candidate selected with exact owner-only recovery; day/night mesh sharing and full walking validation continue separately.
