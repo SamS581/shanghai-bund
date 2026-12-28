@@ -1,0 +1,60 @@
+{
+  "checkpoint": 1058,
+  "actualViews": [
+    {
+      "part": "training",
+      "sourceViewOrdinal": 1,
+      "source": [
+        0.9921568627450981,
+        0.9921568627450981,
+        0.6039215686274509
+      ],
+      "prior": [
+        0.7764705882352941,
+        0.7764705882352941,
+        0.7098039215686275
+      ],
+      "uniform": [
+        0.9882352941176471,
+        1.0,
+        0.5450980392156862
+      ],
+      "gradient": [
+        1.0,
+        0.996078431372549,
+        0.596078431372549
+      ],
+      "priorMedianAbsRGBDifference": 0.17908496732026147,
+      "uniformMedianAbsRGBDifference": 0.02352941176470587,
+      "gradientMedianAbsRGBDifference": 0.006535947712418277
+    },
+    {
+      "part": "reserve",
+      "sourceViewOrdinal": 1,
+      "source": [
+        0.996078431372549,
+        0.996078431372549,
+        0.6392156862745098
+      ],
+      "prior": [
+        0.7725490196078432,
+        0.7686274509803922,
+        0.696078431372549
+      ],
+      "uniform": [
+        1.0,
+        1.0,
+        0.5372549019607843
+      ],
+      "gradient": [
+        1.0,
+        1.0,
+        0.592156862745098
+      ],
+      "priorMedianAbsRGBDifference": 0.16928104575163397,
+      "uniformMedianAbsRGBDifference": 0.036601307189542465,
+      "gradientMedianAbsRGBDifference": 0.018300653594771215
+    }
+  ],
+  "limits": "Separately identified interior shade regions in source and actual render due to known fixture pose mismatch; compares display-referred color only, not scene pixel alignment or photometry. Existing C geometry must be re-registered. Material trial not selected."
+}

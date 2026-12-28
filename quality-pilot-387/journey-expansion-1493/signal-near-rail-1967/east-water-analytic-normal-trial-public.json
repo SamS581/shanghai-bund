@@ -1,0 +1,31 @@
+{
+  "checkpoint": 1060,
+  "status": "reject complete analytic normal replacement in this training view; preserve previous physical material",
+  "trainingViews": 1,
+  "limits": "Actual source-calibrated data; anisotropy approaches source but vertical color reflection streaks and median RGB degrade. No reserve selection. No geometry changed.",
+  "source": {
+    "highpassRMS": 0.02715453691780567,
+    "verticalHorizontalGradientRatio": 2.5667909044332182,
+    "medianRgbDifference": null
+  },
+  "prior": {
+    "highpassRMS": 0.019450554624199867,
+    "verticalHorizontalGradientRatio": 1.630613356558535,
+    "medianRgbDifference": 0.009150326251983643
+  },
+  "ripples": {
+    "highpassRMS": 0.019528860226273537,
+    "verticalHorizontalGradientRatio": 2.1086639687727233,
+    "medianRgbDifference": 0.009150326251983643
+  },
+  "ripples-strong": {
+    "highpassRMS": 0.019710218533873558,
+    "verticalHorizontalGradientRatio": 2.49894206534868,
+    "medianRgbDifference": 0.01437908411026001
+  },
+  "analytic": {
+    "highpassRMS": 0.020454466342926025,
+    "verticalHorizontalGradientRatio": 2.5935727737571233,
+    "medianRgbDifference": 0.03006535768508911
+  }
+}
