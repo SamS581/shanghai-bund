@@ -1,0 +1,3 @@
+# CP1021 — tower and terrace selected in all three lighting modes
+
+Same actual tower geometry and physically unchanged upper-stone mesh hashes in day, dusk and night. The renderer uses original panoramic source texture samples with mode-appropriate physical shading; only dusk has separately corroborated tower recorded appearance, and day/night tower luminance is approximate. Actual matched walking-position renders in all modes passed, after prior visitor and new terrace integrations. All selected scene byte hashes are independently recoverable and verified. Night remains visibly dim and noisy, and the mature urban canopy still needs reconstruction. No private photos or scene assets published.
