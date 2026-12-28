@@ -1,0 +1,5 @@
+# CP1150 – captured walking motion in the actual scene
+
+The anonymous visitor uses an actual Digital Reality Lab HSRD-100 clothing scan and the Ian Mason 100STYLE neutral walking capture (both CC BY 4.0). 120 candidate supported lateral lanes were found, the selected lane maintains minimum 1.39 m from existing static scan centers and 3.73 m from the active central route. Ground varies 1.22 cm. 48 sampled poses, 4,994 vertices, 768 individual sole-support probes, no additional vertical correction, minimum sole clearance 2.15 mm. Actual physical renders at poses 0, 24 and 47 show a moving visitor among the existing scanned pedestrians from a fixed route camera. The two displayed poses with flexed knee look plausible; the held source arm/jacket pose and remaining foot slip limit fidelity. It is a non-looping 2.35-second diagnostic, not yet selected or a full pedestrian simulation. The exact evaluated interpolation audit is prepared but not yet run. No private source images, coordinates, renders or scene assets are included in this commit.
+
+Sources: https://huggingface.co/datasets/digitalrealitylab/HSRD-100 and https://www.ianxmason.com/100style/ .
