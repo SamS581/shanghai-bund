@@ -1,0 +1,60 @@
+{
+  "checkpoint": 1044,
+  "reports": {
+    "balcony-pier-lantern-combined-dusk-public.json": {
+      "newPhysicalMeshObjects": 12,
+      "worldGeometrySHA256": "c502fc108f0670cf7d5680a8ba88bf1c40c930625e72786d1f48231be9ee9e5a",
+      "duskLampWattsModeled": 28,
+      "limits": "Independent source-confirmed approximate fixture and retaining geometry; appearance and concealed thickness approximate. No real photometry or structural claim. Prior scene retained."
+    },
+    "balcony-pier-lantern-shared-day-public.json": {
+      "mode": "day",
+      "newPhysicalMeshObjects": 12,
+      "worldGeometrySHA256": "c502fc108f0670cf7d5680a8ba88bf1c40c930625e72786d1f48231be9ee9e5a",
+      "sharedCleanStairGeometrySHA256": "f0b6ec050c7eae4e7f1f06b2ae037ff49350cab672c62fb04ee47a5c12b25cc5",
+      "receiverPierLowerFloorSupportCount": 4,
+      "receiverLanternSupportCount": 5,
+      "modeledLampEnergyW": 0,
+      "limits": "Exact physical mesh placement; receiver foundation verified. Source dusk stone color is approximate base material, day/night lights approximate and independently applied."
+    },
+    "balcony-pier-lantern-shared-night-public.json": {
+      "mode": "night",
+      "newPhysicalMeshObjects": 12,
+      "worldGeometrySHA256": "c502fc108f0670cf7d5680a8ba88bf1c40c930625e72786d1f48231be9ee9e5a",
+      "sharedCleanStairGeometrySHA256": "f0b6ec050c7eae4e7f1f06b2ae037ff49350cab672c62fb04ee47a5c12b25cc5",
+      "receiverPierLowerFloorSupportCount": 4,
+      "receiverLanternSupportCount": 5,
+      "modeledLampEnergyW": 520,
+      "limits": "Exact physical mesh placement; receiver foundation verified. Source dusk stone color is approximate base material, day/night lights approximate and independently applied."
+    },
+    "northern-balcony-terminal-clean-dusk-public.json": {
+      "mode": "dusk",
+      "removedCrossTerminalComponents": 9,
+      "removedFaces": 300,
+      "remainingStairFaces": 16376,
+      "remainingStairWorldGeometrySHA256": "f0b6ec050c7eae4e7f1f06b2ae037ff49350cab672c62fb04ee47a5c12b25cc5",
+      "retainedSideEndpointPosts": 2,
+      "limits": "One old transverse starter wall, three internal cross posts, five cross bars only. Actual source-confirmed replacement pier/retaining wall present; other side rails, steps, path and old terrain unchanged. No structural/safety claim."
+    },
+    "northern-balcony-terminal-clean-day-public.json": {
+      "mode": "day",
+      "removedCrossTerminalComponents": 9,
+      "removedFaces": 300,
+      "remainingStairFaces": 16376,
+      "remainingStairWorldGeometrySHA256": "f0b6ec050c7eae4e7f1f06b2ae037ff49350cab672c62fb04ee47a5c12b25cc5",
+      "retainedSideEndpointPosts": 2,
+      "limits": "One old transverse starter wall, three internal cross posts, five cross bars only. Actual source-confirmed replacement pier/retaining wall present; other side rails, steps, path and old terrain unchanged. No structural/safety claim."
+    },
+    "northern-balcony-terminal-clean-night-public.json": {
+      "mode": "night",
+      "removedCrossTerminalComponents": 9,
+      "removedFaces": 300,
+      "remainingStairFaces": 16376,
+      "remainingStairWorldGeometrySHA256": "f0b6ec050c7eae4e7f1f06b2ae037ff49350cab672c62fb04ee47a5c12b25cc5",
+      "retainedSideEndpointPosts": 2,
+      "limits": "One old transverse starter wall, three internal cross posts, five cross bars only. Actual source-confirmed replacement pier/retaining wall present; other side rails, steps, path and old terrain unchanged. No structural/safety claim."
+    }
+  },
+  "selection": "Dusk, day and night selected. Exact shared 12 added mesh placements and cleaned preexisting stair geometry match world hashes. Receiver actual lower floor and lamp support validated in other modes. Six actual physical scene renders at same reserved calibrated camera and translated eye-height passed and visually inspected. Night remains underlit and noisy; day/dusk materials and source location approximate, no lifelike claim. Three exact delta replay backups verified.",
+  "privateSourceDataExcluded": true
+}
