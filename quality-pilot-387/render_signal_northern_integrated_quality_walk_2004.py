@@ -11,7 +11,7 @@ for _ in range(35):
  loc=l+Vector((0,0,-.025))
 assert g is not None,(i,'no physical walk support');cam.location=g+Vector((0,0,1.65));fit=json.load(open(R/'northern-context-wide-roof-fit-private.json'));target=Vector(np.asarray(fit['front']).mean(0));direction=target-cam.location;direction.z=-.055*direction.length;cam.rotation_euler=direction.to_track_quat('-Z','Y').to_euler()
 cam.data.sensor_width=36;cam.data.sensor_fit='HORIZONTAL';cam.data.lens=25;cam.data.shift_x=cam.data.shift_y=0
-s.cycles.samples=48;s.cycles.adaptive_threshold=.10;s.cycles.use_denoising=True;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True
+s.cycles.samples=48;s.cycles.adaptive_threshold=.10;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True
 s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False;s.render.resolution_x=650;s.render.resolution_y=488;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False
 
 if tag=='mapped-gap-trimmed':
