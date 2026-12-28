@@ -1,0 +1,68 @@
+"""Public 2025 and 2026 visual lamp detection and mapped bank intersection.
+No assumption that every detected bright dot is a lamp: retain only the
+2025 line plus geometric/map/2026 corroboration. Output diagnostic only."""
+from pathlib import Path
+import numpy as np,json,xml.etree.ElementTree as ET
+from PIL import Image,ImageDraw
+from scipy.ndimage import label,center_of_mass
+R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967');P=R/'heritage-night-public-references';J=R.parent
+a=json.load(open(P/'hsbc-customs-independent-2025-fit-private.json'));b=json.load(open(P/'hsbc-customs-contemporary-fit-private.json'))
+q=np.load(J/'west-full-feature-refine-1559/west-full-corrected-1559-private.npz');C=q['C'];md={str(x['id']):x for x in json.load(open(R/'northern-route-night-metadata-private.json'))['all']};cams=json.load(open(J/'west-full-feature-refine-1559/camera-list-1559-private.json'));pairs=[]
+for i,x in enumerate(cams):
+ if str(x['id'])in md:
+  t=md[str(x['id'])];g=t.get('computed_geometry',t.get('geometry'))['coordinates'];pairs.append((g,[C[i,0],-C[i,2]]))
+G=np.array([p[0]for p in pairs]);X=np.array([p[1]for p in pairs]);center=G.mean(0);scale=np.array([111320*np.cos(center[1]*np.pi/180),111132]);O=np.median((G-center)*scale-X,axis=0)
+root=ET.parse(R/'south-proxy-public-osm-2026-12-28.xml').getroot();nd={n.get('id'):[float(n.get('lon')),float(n.get('lat'))]for n in root.findall('node')};way=next(w for w in root.findall('way')if w.get('id')=='160033684');g=np.array([nd[x.get('ref')]for x in way.findall('nd')]);bank=(g-center)*scale-O
+# Highest east intersection per latitude is the riverward perimeter.
+ys=np.arange(bank[:,1].min(),bank[:,1].max(),2);edge=[]
+for y in ys:
+ values=[]
+ for p0,p1 in zip(bank[:-1],bank[1:]):
+  if (p0[1]-y)*(p1[1]-y)>0 or abs(p0[1]-p1[1])<1e-8:continue
+  t=(y-p0[1])/(p1[1]-p0[1])
+  if 0<=t<=1:values.append(p0[0]+t*(p1[0]-p0[0]))
+ if values:edge.append([max(values),y])
+edge=np.array(edge)
+def detect(path,W,H,region):
+ im=np.array(Image.open(path).convert('RGB').resize((W*2,H*2)),np.float32)/255;Y,X=np.mgrid[:H*2,:W*2];mask=region(X/2,Y/2)&(im.min(-1)>.55)&(im.max(-1)-im.min(-1)<.27)
+ l,n=label(mask);obs=[]
+ for i in range(1,n+1):
+  count=(l==i).sum()
+  if not 2<=count<=150:continue
+  y,x=center_of_mass(mask,l,i);obs.append([x/2,y/2,int(count)])
+ return np.array(sorted(obs,key=lambda p:p[0]))
+s25=detect(P/'bund-2025-jourdier.jpg',1100,733,lambda x,y:(x>352)&(x<1095)&(abs(y-(508-.010*(x-350)))<6.0))
+s26=detect(P/'bund-2026-dvtor8303.jpg',1100,480,lambda x,y:(x>5)&(x<1095)&(y>326)&(y<353))
+def ray(d,x,y):
+ w,h=d['sourceResolution'];return np.array(d['frame'])@np.array([(x-w/2)/d['parameters'][3],(h/2-y)/d['parameters'][3],1.])
+def project(d,P):
+ q=(P-np.array(d['position']))@np.array(d['frame']);w,h=d['sourceResolution'];return np.array([w/2,h/2])+q[:2]/q[2]*np.array([d['parameters'][3],-d['parameters'][3]])
+# 2025 source + map only. The strict 2026 triangulation did not pass.
+# Keep as estimated scenic placements, never claim measured 3D lamp positions.
+c=np.array(a['position']);result=[]
+for x,y,n in s25:
+ v=ray(a,x,y);candidates=[]
+ for offset in (-1.0,-2.0,-3.0):
+  e=edge.copy();e[:,0]+=offset
+  for p0,p1 in zip(e[:-1],e[1:]):
+   if np.linalg.norm(p1-p0)>15:continue
+   M=np.column_stack([v[:2],p0-p1]);det=np.linalg.det(M)
+   if abs(det)<1e-9:continue
+   t,u=np.linalg.solve(M,p0-c[:2]);p=c+t*v
+   # Known upper-path floor near -2.8m; physical fixture heights
+   # validated subsequently against actual ground, not assumed exact.
+   if not (t>35 and 0<=u<=1 and -1.2<p[2]<3.2):continue
+   score=abs(p[2]-.5)+.2*abs(offset+1.5)
+   px=project(b,p);dist=np.linalg.norm(s26[:,:2]-px,axis=1);j=int(np.argmin(dist))
+   candidates.append((score,p.tolist(),px.tolist(),float(dist[j]),offset))
+ if candidates:
+  q=min(candidates,key=lambda x:x[0]);result.append(dict(observation2025=[float(x),float(y),int(n)],worldTop=q[1],projected2026=q[2],independent2026RawDistancePx=q[3],mapInlandOffsetM=q[4],score=q[0]))
+selected=[]
+for g in sorted(result,key=lambda r:r['score']):
+ p=np.array(g['worldTop'])
+ if any(np.linalg.norm(p[:2]-np.array(q['worldTop'])[:2])<4 for q in selected):continue
+ selected.append(g)
+selected.sort(key=lambda q:q['worldTop'][1]);out=dict(observations2025=s25.tolist(),candidateMatches=selected,limits='Single source 2025 plus exact mapped bank offset and rough height prior; 2026 pairs not validated. Actual ground rays and second-source appearance checks required.')
+(P/'distant-lamp-single-source-estimates-private.json').write_text(json.dumps(out,indent=2));print('2025 detections',len(s25),'single source scenic estimates',len(selected))
+if selected:
+ V=np.array([q['worldTop']for q in selected]);print('height',np.quantile(V[:,2],[0,.25,.5,.75,1]),'range',V.min(0),V.max(0))
