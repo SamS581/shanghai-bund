@@ -1,0 +1,9 @@
+# Checkpoint 1189 — independent skyline surface comparisons
+
+The first partial stereo surface improved projected-region RGB error on both completely withheld views (raw 24.8% and 13.3%, anchor-adjusted 27.1% and 22.9%; full-frame error also lower). Actual renders nonetheless showed many floating detached fragments. **Not selected.**
+
+A second, contiguous silhouette-constrained 3D surface uses robust narrow-column medians of cross-supported stereo depths, bounded interpolation and connected training-only source silhouettes. It retains 3,178 measured-grid locations and 12,134 inferred locations, 14,439 pixels with reprojected color agreement across at least three source images, and 28,314 physical triangles. The full city remains an incomplete inferred reconstruction, not a surveyed or watertight building model. The same geometry is viewed from different cameras; it is not a camera-following panorama.
+
+The actual independent comparisons show a much more continuous skyline, but the previously modeled tall landmark is partly duplicated. The raw projected-region MAE falls 25.9% and 13.1%, independently anchor-corrected MAE falls 30.8% and 26.2%, and full-frame MAE improves in both views. The candidate is **not selected** pending removal of the landmark overlap and translated walking verification. A separate semantic exclusion removes 3,903 experimental triangles associated with the existing landmark using the training image only; 24,411 triangles remain. The original verified landmark stays intact.
+
+Separately, three actual downward training-camera renders of the corrected deck supplied a physical color calibration for two real pavement bands: multipliers 0.571 and 0.594, nearby flank factor 0.937. No held-out photo used for calibration. Independent material rendering tests remain pending. The selected CP1187 physical scene is unchanged in all three modes.
