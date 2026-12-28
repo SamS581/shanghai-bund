@@ -1,0 +1,145 @@
+{
+  "checkpoints": [
+    1038,
+    1040,
+    1041
+  ],
+  "reports": {
+    "gable-cloth-physical-eval-public.json": {
+      "views": [
+        {
+          "reserveOrdinal": 1,
+          "fixedClothPixels": 2198,
+          "gableprior": {
+            "clothError": 0.052408904113662454,
+            "wholeRGBError": 0.13385300684867246
+          },
+          "clothphysical": {
+            "clothError": 0.0778521174924322,
+            "wholeRGBError": 0.13491567063827126
+          },
+          "clothErrorReductionPercent": -48.547501248241076
+        },
+        {
+          "reserveOrdinal": 2,
+          "fixedClothPixels": 2107,
+          "gableprior": {
+            "clothError": 0.0581187513765196,
+            "wholeRGBError": 0.13262717578259375
+          },
+          "clothphysical": {
+            "clothError": 0.09305365557075544,
+            "wholeRGBError": 0.13410738968633706
+          },
+          "clothErrorReductionPercent": -60.1095229453773
+        }
+      ],
+      "limits": "Source-defined independent cloth mask, unknown illumination, same physical matched camera. No reserve color during bake."
+    },
+    "gable-cloth-physical-broad-evaluation-public.json": {
+      "views": [
+        {
+          "view": 1,
+          "fixedSourceNeutralFacadePixels": 9412,
+          "gableprior": {
+            "fixedNeutralFacadeRGBError": 0.15864506363868713,
+            "wholeCropRGBError": 0.1338529884815216
+          },
+          "clothphysical": {
+            "fixedNeutralFacadeRGBError": 0.1657068431377411,
+            "wholeCropRGBError": 0.13491566479206085
+          },
+          "fixedFacadeErrorReductionPercent": -4.451307426203388
+        },
+        {
+          "view": 2,
+          "fixedSourceNeutralFacadePixels": 8973,
+          "gableprior": {
+            "fixedNeutralFacadeRGBError": 0.1507602035999298,
+            "wholeCropRGBError": 0.13262717425823212
+          },
+          "clothphysical": {
+            "fixedNeutralFacadeRGBError": 0.1605902761220932,
+            "wholeCropRGBError": 0.13410739600658417
+          },
+          "fixedFacadeErrorReductionPercent": -6.520336459779075
+        },
+        {
+          "view": 3,
+          "fixedSourceNeutralFacadePixels": 8018,
+          "gableprior": {
+            "fixedNeutralFacadeRGBError": 0.13397176563739777,
+            "wholeCropRGBError": 0.1277981400489807
+          },
+          "clothphysical": {
+            "fixedNeutralFacadeRGBError": 0.14458808302879333,
+            "wholeCropRGBError": 0.12932203710079193
+          },
+          "fixedFacadeErrorReductionPercent": -7.924294601094717
+        }
+      ],
+      "limits": "Approximate independently reserved neutral heritage facade region; projection, source-time illumination and foliage occlusion uncertain. Actual physical matched renders, not a claim of complete recreation."
+    },
+    "night-guide-denoise-eval-public.json": {
+      "dimensions": [
+        650,
+        488
+      ],
+      "raw": {
+        "meanAbsoluteLinearRGB": 0.009317212738096714,
+        "linearRGBMSE": 0.0018630477134138346,
+        "logLumaRMSE": 0.1943231076002121,
+        "logLumaGradientRMSE": 0.28185588121414185
+      },
+      "guided": {
+        "meanAbsoluteLinearRGB": 0.004049087408930063,
+        "linearRGBMSE": 0.00035061698872596025,
+        "logLumaRMSE": 0.08723443746566772,
+        "logLumaGradientRMSE": 0.11863848567008972
+      },
+      "limits": "Actual independent higher-sample physical renderer is only a noise-reference, not source-photo realism or exact ground truth. Geometry, shading and camera unchanged; no synthesized pixel content."
+    },
+    "northern-balcony-wall-audit-public.json": {
+      "sourcePoints": 6,
+      "nearbyCandidateMeshesExamined": 12,
+      "nearestSurfaceMedianM": 1.1887509226799011,
+      "actualTrainingRays": 36,
+      "limits": "Actual selected physical scene BVH nearest distances and training-camera ray hits; not surveyed structural dimensions."
+    },
+    "northern-balcony-front-native-public.json": {
+      "trainingPhotos": 6,
+      "atlasDimensions": [
+        512,
+        768
+      ],
+      "corroboratedTexels": 222216,
+      "corroboratedFraction": 0.56512451171875,
+      "actualLowerFloorSupportCount": 4,
+      "visualPierHeightM": 5.089900887596542,
+      "limits": "Source-facing stone color, exposure/shadows unknown; actual lower scene floor supported, rear concealed geometry inferred. No reserve colors."
+    },
+    "northern-balcony-rear-native-public.json": {
+      "trainingPhotos": 6,
+      "atlasDimensions": [
+        512,
+        160
+      ],
+      "corroboratedTexels": 73646,
+      "corroboratedFraction": 0.8989990234375,
+      "visibleBandHeightM": 0.8350128907338346,
+      "limits": "Source-facing visible rear wall band only, hidden lower retaining wall remains inferred; source camera exposures unknown."
+    },
+    "northern-balcony-cap-native-public.json": {
+      "trainingPhotos": 6,
+      "atlasDimensions": [
+        512,
+        96
+      ],
+      "corroboratedTexels": 39594,
+      "corroboratedFraction": 0.8055419921875,
+      "limits": "Actual original panorama surface color source consensus, projected physical cap rectangle from visual fit, approximate color only. No source holdout colors."
+    }
+  },
+  "decision": "Physical hanging cloth adds visible folds but independent color errors regress; prior selected. Actual 24-sample render guided by renderer's albedo, normal and depth passes gives 56.5% lower mean absolute linear radiance error and 81.2% lower MSE versus separately seeded 96-sample physical reference. This is a denoised preview, not new geometry or improved actual photo match; further views required. Actual scene rays show absent terminal pier/rear wall; prepared 222216 corroborated front texels, 73646 rear band, 39594 cap, visual candidate next.",
+  "privacy": "Source crops, coordinates and derivative images excluded."
+}
