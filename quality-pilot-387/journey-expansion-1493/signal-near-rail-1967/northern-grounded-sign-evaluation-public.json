@@ -1,0 +1,12 @@
+{
+  "limits": "Extra local holdout row53, left edge of frame. Fixed projected upper 78% of the source-height sign avoids visible pedestrian occlusion near bottom; inferred lower height not evaluated. Source texture acquired from separate training panoramas.",
+  "regionPixels": 1293,
+  "sign-prior": {
+    "signRGBError": 0.17924775183200836,
+    "wholeFrameRGBError": 0.16709847748279572
+  },
+  "sign-grounded": {
+    "signRGBError": 0.13284705579280853,
+    "wholeFrameRGBError": 0.16625797748565674
+  }
+}

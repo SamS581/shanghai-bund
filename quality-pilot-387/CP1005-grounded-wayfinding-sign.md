@@ -1,0 +1,7 @@
+# CP1005 — source-fitted wayfinding sign
+
+Three calibrated training photographs constrain the actual upper sign plane and its .780 m width. The upper source-atlas texture is about 1.929 m vertically, captured from separate photographs. A corrected physical support query finds all three roots on the actual upper promenade pavement, with only 3.0 mm range in support elevation. The candidate preserves the source sign's scale rather than stretching the atlas to fit the total 2.758 m ground-to-top height. The lower obscured .83 m support/back is explicitly inferred as a simple slate metal section.
+
+The fixed upper-region mask in an additional source view (row53, excluded from sign fitting, not claimed globally withheld) contains 1,293 pixels. Matched source-region error decreases .17925→.13285 (25.9%); whole-frame error improves slightly. The actual source shows people occluding the lower support, so that portion is not independently scored. The texture has limited original resolution and no invented legible wording. The model is grounded and 6.95 m from the sampled route centerline, not placed in the open walking corridor.
+
+The candidate is a localized scenic improvement, not a final photorealistic sign. A translated walking-height check and cross-mode transfer remain. Private source photographs, textures, coordinates and packed scene assets remain owner-only. Exact scene recovery was verified.
