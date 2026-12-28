@@ -1,0 +1,57 @@
+{
+  "limits": "Two independent direct landward source views, existing static masks and predeclared low green hedge color region. Physical model vs source, not individual leaves or full scene.",
+  "views": {
+    "52": {
+      "eligiblePixels": {
+        "lowHedge": 26147,
+        "grass": 35831,
+        "neutralArchitecture": 61009,
+        "upperStaticCrop": 219000
+      },
+      "candidate": {
+        "lowHedge": 0.20930637419223785,
+        "grass": 0.16196681559085846,
+        "neutralArchitecture": 0.19624727964401245,
+        "upperStaticCrop": 0.18004679679870605
+      },
+      "shrubs": {
+        "lowHedge": 0.2226196676492691,
+        "grass": 0.16045422852039337,
+        "neutralArchitecture": 0.19552332162857056,
+        "upperStaticCrop": 0.18178829550743103
+      },
+      "errorReductionPercent": {
+        "lowHedge": -6.360672726002892,
+        "grass": 0.9338870218242756,
+        "neutralArchitecture": 0.3689009176357172,
+        "upperStaticCrop": -0.9672478153954556
+      }
+    },
+    "53": {
+      "eligiblePixels": {
+        "lowHedge": 23412,
+        "grass": 34504,
+        "neutralArchitecture": 65643,
+        "upperStaticCrop": 219000
+      },
+      "candidate": {
+        "lowHedge": 0.20262297987937927,
+        "grass": 0.17114882171154022,
+        "neutralArchitecture": 0.19183887541294098,
+        "upperStaticCrop": 0.17869853973388672
+      },
+      "shrubs": {
+        "lowHedge": 0.20774425566196442,
+        "grass": 0.16210533678531647,
+        "neutralArchitecture": 0.19156555831432343,
+        "upperStaticCrop": 0.17810404300689697
+      },
+      "errorReductionPercent": {
+        "lowHedge": -2.527490112737363,
+        "grass": 5.283989007803946,
+        "neutralArchitecture": 0.14247221686909395,
+        "upperStaticCrop": 0.33268135703573565
+      }
+    }
+  }
+}
