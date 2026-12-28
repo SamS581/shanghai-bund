@@ -1,0 +1,9 @@
+# Checkpoints 1122–1123 — northern grey architecture and night camera alignment
+
+An omitted gray residential skyline mass was tested with an observed upper facade. The original source-relative fit gave a tapered wall and was visually implausible. The revised mass has a vertical upper shaft constrained inside the public mapped footprint, above an inferred podium. It has 11,404 supported texture texels from eight training views. Source-relative roof fitting has 1.24 px median training component error; one reserved photograph is partially occluded.
+
+In two actual wholly withheld panorama comparisons, the revised physically vertical mass reduces fixed gray-building ROI RGB error after the shared anchor alignment from 0.2032 to 0.0945 and 0.2019 to 0.1074. Raw (no alignment) values are 0.2270 to 0.1599 and 0.2333 to 0.2255. The tapered alternative scored better but showed unreasonable sloped walls. The vertical geometry is the candidate for integration, not yet selected in all modes. Distant texture and building details remain incomplete.
+
+Two nearby public nighttime perspective photos now have approximate camera fits against three existing landmark positions each. The independently marked roof check differs by about 2.0 px and 1.15 px, while partly occluded lower-sphere marks differ by about 8 px and 14 px at 1008 px image width. Consequently this is sufficiently promising for a bounded skyline appearance trial but not precise radiometric reconstruction. One photo is reserved from the appearance transfer; both share almost the same camera location, so this is not an independent spatial baseline. No photo content is embedded in this repository. Exact source data and actual render comparisons remain in the private owner archive.
+
+Public footprint: © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright. Public nighttime source photos used with their original attribution and CC BY-SA 4.0 retained in private records.
