@@ -1,0 +1,27 @@
+{
+  "limits": "Same local reserve53, frozen masks; source road region tiny and contains potential traffic occlusion, sign lower obscured support excluded. No global holdout claim.",
+  "pixels": {
+    "sign": 1293,
+    "road": 178
+  },
+  "sign-prior": {
+    "signRegionRGBError": 0.17924775183200836,
+    "roadRegionRGBError": 0.1655871570110321,
+    "wholeFrameRGBError": 0.16709847748279572
+  },
+  "sign-grounded": {
+    "signRegionRGBError": 0.13284705579280853,
+    "roadRegionRGBError": 0.16557246446609497,
+    "wholeFrameRGBError": 0.16625797748565674
+  },
+  "road-markings": {
+    "signRegionRGBError": 0.17924775183200836,
+    "roadRegionRGBError": 0.12572519481182098,
+    "wholeFrameRGBError": 0.1670811027288437
+  },
+  "sign-road-combined": {
+    "signRegionRGBError": 0.13284705579280853,
+    "roadRegionRGBError": 0.12571050226688385,
+    "wholeFrameRGBError": 0.1662406027317047
+  }
+}
