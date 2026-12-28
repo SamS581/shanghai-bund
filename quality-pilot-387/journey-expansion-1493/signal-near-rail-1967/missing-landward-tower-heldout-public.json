@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "holdoutView": 1,
+      "approximateMarkedFeatureCount": 5,
+      "medianReprojectionPx": 1.0239470260129266,
+      "maxReprojectionPx": 1.8809206733860244
+    },
+    {
+      "holdoutView": 2,
+      "approximateMarkedFeatureCount": 5,
+      "medianReprojectionPx": 0.8024102838024858,
+      "maxReprojectionPx": 1.1000762165897053
+    },
+    {
+      "holdoutView": 3,
+      "approximateMarkedFeatureCount": 5,
+      "medianReprojectionPx": 0.39945429778456665,
+      "maxReprojectionPx": 1.0784636492950364
+    }
+  ],
+  "limits": "Separate photographs excluded from triangulation. Approximate hand-marked image landmarks on enlarged crops; visual overlay is not a finished render nor proof of exact full tower geometry."
+}

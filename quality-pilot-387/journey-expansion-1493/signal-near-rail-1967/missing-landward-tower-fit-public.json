@@ -1,0 +1,20 @@
+{
+  "trainingImages": 6,
+  "featureMedianPx": {
+    "roofLeft": 2.400807349195437,
+    "roofRight": 1.7842440034884783,
+    "logoCenter": 2.0327641063649033,
+    "shoulderLeft": 1.0805670233818954,
+    "shoulderRight": 3.3080469230824137
+  },
+  "featureDepthMedianM": {
+    "roofLeft": 319.5677442816552,
+    "roofRight": 313.7966662752874,
+    "logoCenter": 311.8142386077478,
+    "shoulderLeft": 321.38967691981367,
+    "shoulderRight": 323.4526158987177
+  },
+  "roofFrontSpanM": 20.089713191544465,
+  "shoulderSpanM": 37.09051468180099,
+  "limits": "Six training source landmark manual marks on enlarged native perspective crops. Approximate full shape/identity not assumed. Independent reserve comparison pending."
+}

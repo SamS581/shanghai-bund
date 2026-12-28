@@ -1,0 +1,81 @@
+{
+  "trainingPhotos": 6,
+  "physicalPanels": 16,
+  "visibleTexturedPanels": 8,
+  "observedTexels": 20556,
+  "panels": [
+    {
+      "panel": 0,
+      "dimensions": [
+        24,
+        433
+      ],
+      "twoViewTexels": 2433,
+      "threePlusViewTexels": 2333
+    },
+    {
+      "panel": 1,
+      "dimensions": [
+        34,
+        433
+      ],
+      "twoViewTexels": 3674,
+      "threePlusViewTexels": 3553
+    },
+    {
+      "panel": 2,
+      "dimensions": [
+        38,
+        433
+      ],
+      "twoViewTexels": 4414,
+      "threePlusViewTexels": 4262
+    },
+    {
+      "panel": 3,
+      "dimensions": [
+        26,
+        433
+      ],
+      "twoViewTexels": 2953,
+      "threePlusViewTexels": 2901
+    },
+    {
+      "panel": 4,
+      "dimensions": [
+        50,
+        433
+      ],
+      "twoViewTexels": 5390,
+      "threePlusViewTexels": 5117
+    },
+    {
+      "panel": 8,
+      "dimensions": [
+        34,
+        24
+      ],
+      "twoViewTexels": 657,
+      "threePlusViewTexels": 593
+    },
+    {
+      "panel": 9,
+      "dimensions": [
+        38,
+        24
+      ],
+      "twoViewTexels": 548,
+      "threePlusViewTexels": 539
+    },
+    {
+      "panel": 10,
+      "dimensions": [
+        26,
+        24
+      ],
+      "twoViewTexels": 487,
+      "threePlusViewTexels": 482
+    }
+  ],
+  "limits": "Triangulated upper shoulder and roof anchors; faceted front central glass width, hidden body and rear/caps inferred, approximate base height. Multi-view source masks and consistent appearance only; no source color claimed calibrated albedo. Reserve photos excluded."
+}
