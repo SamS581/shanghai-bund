@@ -1,0 +1,226 @@
+{
+  "checkpoints": [
+    1035,
+    1037,
+    1038
+  ],
+  "reports": {
+    "gable-cloth-continuous-native-eval-public.json": {
+      "views": [
+        {
+          "reserveOrdinal": 1,
+          "fixedClothPixels": 2198,
+          "gableprior": {
+            "clothError": 0.052408904113662454,
+            "wholeRGBError": 0.13385300684867246
+          },
+          "clothnative": {
+            "clothError": 0.06537910280885179,
+            "wholeRGBError": 0.13439036807705537
+          },
+          "clothErrorReductionPercent": -24.74808224774183
+        },
+        {
+          "reserveOrdinal": 2,
+          "fixedClothPixels": 2107,
+          "gableprior": {
+            "clothError": 0.0581187513765196,
+            "wholeRGBError": 0.13262717578259375
+          },
+          "clothnative": {
+            "clothError": 0.07011859007168758,
+            "wholeRGBError": 0.13315588078931734
+          },
+          "clothErrorReductionPercent": -20.647103406313015
+        }
+      ],
+      "limits": "Source-defined independent cloth mask, unknown illumination, same physical matched camera. No reserve color during bake."
+    },
+    "gable-cloth-continuous-tone-fit-public.json": {
+      "trainingViews": [
+        {
+          "trainingViewOrdinal": 1,
+          "eligiblePixels": 1762,
+          "sourceLinearLumaMedian": 0.16934414207935333,
+          "renderLinearLumaMedian": 0.09798793494701385,
+          "gainRatio": 1.7282142639160156
+        },
+        {
+          "trainingViewOrdinal": 2,
+          "eligiblePixels": 1889,
+          "sourceLinearLumaMedian": 0.17007286846637726,
+          "renderLinearLumaMedian": 0.1530054807662964,
+          "gainRatio": 1.111547589302063
+        },
+        {
+          "trainingViewOrdinal": 3,
+          "eligiblePixels": 1933,
+          "sourceLinearLumaMedian": 0.16710937023162842,
+          "renderLinearLumaMedian": 0.15679362416267395,
+          "gainRatio": 1.0657918453216553
+        }
+      ],
+      "boundedSelectedGain": 1.111547589302063,
+      "limits": "Training-only median linear color ratio, physical material gain approximation; unknown source exposure and lighting, unchanged geometry; independent actual views required."
+    },
+    "gable-cloth-continuous-tone-eval-public.json": {
+      "views": [
+        {
+          "reserveOrdinal": 1,
+          "fixedClothPixels": 2198,
+          "gableprior": {
+            "clothError": 0.052408904113662454,
+            "wholeRGBError": 0.13385300684867246
+          },
+          "clothtone": {
+            "clothError": 0.05961569341112241,
+            "wholeRGBError": 0.1341444913531601
+          },
+          "clothErrorReductionPercent": -13.751078026417307
+        },
+        {
+          "reserveOrdinal": 2,
+          "fixedClothPixels": 2107,
+          "gableprior": {
+            "clothError": 0.0581187513765196,
+            "wholeRGBError": 0.13262717578259375
+          },
+          "clothtone": {
+            "clothError": 0.06560639759779882,
+            "wholeRGBError": 0.13296089064014763
+          },
+          "clothErrorReductionPercent": -12.883356995698092
+        }
+      ],
+      "limits": "Source-defined independent cloth mask, unknown illumination, same physical matched camera. No reserve color during bake."
+    },
+    "gable-cloth-tone-broad-evaluation-public.json": {
+      "views": [
+        {
+          "view": 1,
+          "fixedSourceNeutralFacadePixels": 9412,
+          "gableprior": {
+            "fixedNeutralFacadeRGBError": 0.15864506363868713,
+            "wholeCropRGBError": 0.1338529884815216
+          },
+          "clothtone": {
+            "fixedNeutralFacadeRGBError": 0.16072681546211243,
+            "wholeCropRGBError": 0.13414448499679565
+          },
+          "fixedFacadeErrorReductionPercent": -1.3122071217837927
+        },
+        {
+          "view": 2,
+          "fixedSourceNeutralFacadePixels": 8973,
+          "gableprior": {
+            "fixedNeutralFacadeRGBError": 0.1507602035999298,
+            "wholeCropRGBError": 0.13262717425823212
+          },
+          "clothtone": {
+            "fixedNeutralFacadeRGBError": 0.15300266444683075,
+            "wholeCropRGBError": 0.13296088576316833
+          },
+          "fixedFacadeErrorReductionPercent": -1.4874355389249416
+        },
+        {
+          "view": 3,
+          "fixedSourceNeutralFacadePixels": 8018,
+          "gableprior": {
+            "fixedNeutralFacadeRGBError": 0.13397176563739777,
+            "wholeCropRGBError": 0.1277981400489807
+          },
+          "clothtone": {
+            "fixedNeutralFacadeRGBError": 0.1343161016702652,
+            "wholeCropRGBError": 0.12784118950366974
+          },
+          "fixedFacadeErrorReductionPercent": -0.2570213441833724
+        }
+      ],
+      "limits": "Approximate independently reserved neutral heritage facade region; projection, source-time illumination and foliage occlusion uncertain. Actual physical matched renders, not a claim of complete recreation."
+    },
+    "landward-gable-cloth-physical-fit-public.json": {
+      "trainingPhotos": 6,
+      "reservePhotos": 2,
+      "physicalWidthM": 13.07039890997617,
+      "meanClothDropM": 4.169311877555426,
+      "hemOutwardDisplacementM": 0.04346714543021319,
+      "trainingMedianNativePx": 4.1739785007238,
+      "reserveMedianNativePx": 5.01613386232941,
+      "reserveMaximumNativePx": 10.842695445836489,
+      "limits": "Horizontal approximate eave and common vertical front-plane axis; curved hem and concealed cloth fold depth modeled, manual source registration uncertain."
+    },
+    "gable-reconstructed-cloth-public.json": {
+      "sourceCameras": 6,
+      "atlasDimensions": [
+        640,
+        256
+      ],
+      "corroboratedTexels": 154951,
+      "corroboratedFraction": 0.945745849609375,
+      "meshQuads": 3840,
+      "vertices": 3977,
+      "limits": "Source-fit horizontal eave and curved hem with shallow inferred folds; source photo atlas only on two separated agreeing cameras, color/exposure unknown. Existing building remains behind real positioned sheet."
+    },
+    "northern-balcony-wall-fit-public.json": {
+      "landmarks": {
+        "pierBackLeft": {
+          "trainingCount": 6,
+          "reserveCount": 3,
+          "trainingMedianNativePx": 5.857017069801254,
+          "reserveMedianNativePx": 9.81640777441058,
+          "reserveMaxNativePx": 15.393928690191677
+        },
+        "pierBackRight": {
+          "trainingCount": 6,
+          "reserveCount": 3,
+          "trainingMedianNativePx": 5.330856576291603,
+          "reserveMedianNativePx": 5.600658928968059,
+          "reserveMaxNativePx": 6.709093181679147
+        },
+        "pierFrontLeft": {
+          "trainingCount": 6,
+          "reserveCount": 3,
+          "trainingMedianNativePx": 6.02128686634471,
+          "reserveMedianNativePx": 4.040900863838933,
+          "reserveMaxNativePx": 20.407241566191487
+        },
+        "pierFrontRight": {
+          "trainingCount": 6,
+          "reserveCount": 3,
+          "trainingMedianNativePx": 5.520289747232583,
+          "reserveMedianNativePx": 2.5424215797636402,
+          "reserveMaxNativePx": 15.074249843137588
+        },
+        "rearTopLeft": {
+          "trainingCount": 6,
+          "reserveCount": 3,
+          "trainingMedianNativePx": 4.778070840358117,
+          "reserveMedianNativePx": 2.1762517368554044,
+          "reserveMaxNativePx": 9.96138560763458
+        },
+        "rearTopRight": {
+          "trainingCount": 6,
+          "reserveCount": 3,
+          "trainingMedianNativePx": 4.103746174479914,
+          "reserveMedianNativePx": 4.1895950577776055,
+          "reserveMaxNativePx": 7.0368496975297665
+        }
+      },
+      "limits": "Calibrated manual visible cap and wall edge landmarks; close source marks approximate and exact unseen stone thickness not measured. Reserved positions not used to fit."
+    },
+    "northern-balcony-rectangular-pier-fit-public.json": {
+      "trainingPhotos": 6,
+      "reservePhotos": 3,
+      "physicalCapWidthM": 3.3616473003689764,
+      "physicalCapDepthM": 0.5358467370696477,
+      "rearWallWidthM": 4.055499830744105,
+      "rearWallTopAboveCapM": 0.8350128907338346,
+      "trainingMedianNativePx": 6.6076834025044455,
+      "reserveMedianNativePx": 5.863198463881766,
+      "reserveMaximumNativePx": 28.36345675583559,
+      "limits": "Source-constrained visual rectangle and wall top edge; floor/bottom and masonry thickness remain uncertain. No structural specification."
+    }
+  },
+  "decision": "Training-calibrated 1.1115 material gain improves visual tone versus uncalibrated atlas but still worsens both fixed cloth holdouts; rejected. Fitted real horizontal eave and tapered hanging hem, a full physical source-correlated sheet with 94.6% corroborated atlas coverage; actual rendered validation pending. Balcony center pier and rear stone wall source tracks recovered; rectangular fit still has significant worst-direction residual, so compare existing physical geometry before modifying. No changes selected.",
+  "privacy": "Source crops, coordinates, derivative images excluded."
+}
