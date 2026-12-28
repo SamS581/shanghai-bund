@@ -1,0 +1,49 @@
+{
+  "views": [
+    {
+      "view": 1,
+      "fixedSourceNeutralFacadePixels": 9412,
+      "gableprior": {
+        "fixedNeutralFacadeRGBError": 0.15864506363868713,
+        "wholeCropRGBError": 0.1338529884815216
+      },
+      "gablebroad": {
+        "fixedNeutralFacadeRGBError": 0.15571139752864838,
+        "wholeCropRGBError": 0.13332322239875793
+      },
+      "fixedFacadeErrorReductionPercent": 1.8492010042746476
+    },
+    {
+      "view": 2,
+      "fixedSourceNeutralFacadePixels": 8973,
+      "gableprior": {
+        "fixedNeutralFacadeRGBError": 0.1507602035999298,
+        "wholeCropRGBError": 0.13262717425823212
+      },
+      "gablebroad": {
+        "fixedNeutralFacadeRGBError": 0.14666441082954407,
+        "wholeCropRGBError": 0.13192716240882874
+      },
+      "fixedFacadeErrorReductionPercent": 2.7167599091698524
+    },
+    {
+      "view": 3,
+      "fixedSourceNeutralFacadePixels": 8018,
+      "gableprior": {
+        "fixedNeutralFacadeRGBError": 0.13397176563739777,
+        "wholeCropRGBError": 0.1277981400489807
+      },
+      "gablebroad": {
+        "fixedNeutralFacadeRGBError": 0.13123804330825806,
+        "wholeCropRGBError": 0.12739156186580658
+      },
+      "fixedFacadeErrorReductionPercent": 2.0405212367945347
+    }
+  ],
+  "limits": "Approximate independently reserved neutral heritage facade region; projection, source-time illumination and foliage occlusion uncertain. Actual physical matched renders, not a claim of complete recreation.",
+  "checkpoint": 1029,
+  "selected": false,
+  "supportedTextureFaces": 40,
+  "corroboratedSamples": 5125,
+  "decision": "All three errors marginally lower, but architecture still flat, soft and visually almost unchanged. Prior geometry and selected materials retained. Candidate privately recovered byte-for-byte."
+}
