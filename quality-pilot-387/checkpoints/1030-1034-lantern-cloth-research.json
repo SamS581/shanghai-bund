@@ -1,0 +1,235 @@
+{
+  "checkpoints": [
+    1030,
+    1032,
+    1033,
+    1034
+  ],
+  "reports": {
+    "upper-lantern-original-zoom-fit-public.json": {
+      "trainingPhotos": 11,
+      "reservePhotos": 3,
+      "trainingMedianNativePx": 7.97809613134099,
+      "reserveMedianNativePx": 7.482501905988023,
+      "reserveMaximumNativePx": 11.104140256171844,
+      "physicalDiffuserHeightM": 0.6490696036691546,
+      "limits": "Manual native panorama zoom marks on repeated one lantern; shared vertical axis; uncertain exact camera pose and source fixture geometry. No real photometry measured."
+    },
+    "upper-lantern-refined-support-public.json": {
+      "physicalHeightM": 4.668618541783129,
+      "supportSampleCount": 5,
+      "supportHeightRangeM": 0.00060272216796875,
+      "minimumRouteCenterClearanceM": 3.2777826599019937,
+      "nearestExistingLightM": 16.50204242181428,
+      "nearFixtureCount": 0,
+      "limits": "Source-calibrated approximate physical cap, five actual scene deck rays, existing fixture/lighting and route clearance. No surveyed geometry or real photometry."
+    },
+    "upper-lantern-refined-render-evaluation-public.json": {
+      "views": [
+        {
+          "reserveOrdinal": 1,
+          "fixedFixtureRegionPixels": 700,
+          "prior": {
+            "fixedFixtureRGBError": 0.20253408029878614,
+            "wholeCropRGBError": 0.21163695987654318
+          },
+          "candidate": {
+            "fixedFixtureRGBError": 0.22166199813258633,
+            "wholeCropRGBError": 0.2125202432824982
+          },
+          "fixedFixtureErrorReductionPercent": -9.44429589606941
+        },
+        {
+          "reserveOrdinal": 2,
+          "fixedFixtureRegionPixels": 1972,
+          "prior": {
+            "fixedFixtureRGBError": 0.08981293666892044,
+            "wholeCropRGBError": 0.08342372458242557
+          },
+          "candidate": {
+            "fixedFixtureRGBError": 0.12462646992536026,
+            "wholeCropRGBError": 0.08650260984023239
+          },
+          "fixedFixtureErrorReductionPercent": -38.762270278249304
+        },
+        {
+          "reserveOrdinal": 3,
+          "fixedFixtureRegionPixels": 3300,
+          "prior": {
+            "fixedFixtureRGBError": 0.08420281243810655,
+            "wholeCropRGBError": 0.05385210148874364
+          },
+          "candidate": {
+            "fixedFixtureRGBError": 0.1170338680926916,
+            "wholeCropRGBError": 0.05690525145243281
+          },
+          "fixedFixtureErrorReductionPercent": -38.99045020463845
+        }
+      ],
+      "limits": "Source-defined local cap/diffuser and pole region, includes nearby appearance; calibrated approximate source direction and physical rendered geometry, exposure unknown. Not exact photometry."
+    },
+    "upper-lantern-front-native-fit-public.json": {
+      "target": "front",
+      "trainingPhotos": 8,
+      "reservePhotos": 3,
+      "trainingMedianNativePx": 4.00532596666305,
+      "reserveMedianNativePx": 5.388301907752508,
+      "reserveMaximumNativePx": 12.521818302903196,
+      "physicalDiffuserHeightM": 0.7353640373086701,
+      "limits": "Manual same-instance native source cap and luminous lower edge, vertical axis and uncertain calibration. No measured lamp intensity."
+    },
+    "upper-lantern-third-native-fit-public.json": {
+      "target": "third",
+      "trainingPhotos": 6,
+      "reservePhotos": 3,
+      "trainingMedianNativePx": 7.598880437085283,
+      "reserveMedianNativePx": 12.899688973024723,
+      "reserveMaximumNativePx": 14.036146504258317,
+      "physicalDiffuserHeightM": 0.50367019148908,
+      "limits": "Manual same-instance native source cap and luminous lower edge, vertical axis and uncertain calibration. No measured lamp intensity."
+    },
+    "upper-lantern-refined-native-color-public.json": {
+      "trainingPhotos": 10,
+      "medianEncodedTrainingDiffuserRGB": [
+        253.00001525878906,
+        253.00001525878906,
+        180
+      ],
+      "modeledAreaEnergyW": 28,
+      "geometryUnchanged": true,
+      "limits": "Encoded source colors, differing unknown camera exposures; approximate material and dusk energy, not spectral radiometry."
+    },
+    "upper-lantern-color-evaluation-public.json": {
+      "views": [
+        {
+          "reserveOrdinal": 1,
+          "sourceYellowPixels": 97,
+          "prior": {
+            "fixedRegionError": 0.20253407955169678,
+            "fixedSourceYellowPixelError": 0.7778451442718506,
+            "yellowIOU": 0,
+            "wholeRGBError": 0.2116369605064392
+          },
+          "candidate": {
+            "fixedRegionError": 0.2216619998216629,
+            "fixedSourceYellowPixelError": 0.5046425461769104,
+            "yellowIOU": 0.22627737226277372,
+            "wholeRGBError": 0.21252025663852692
+          },
+          "color": {
+            "fixedRegionError": 0.20988237857818604,
+            "fixedSourceYellowPixelError": 0.4997641444206238,
+            "yellowIOU": 0.21678321678321677,
+            "wholeRGBError": 0.21216800808906555
+          }
+        },
+        {
+          "reserveOrdinal": 2,
+          "sourceYellowPixels": 386,
+          "prior": {
+            "fixedRegionError": 0.08981293439865112,
+            "fixedSourceYellowPixelError": 0.09122218191623688,
+            "yellowIOU": 0,
+            "wholeRGBError": 0.08342372626066208
+          },
+          "candidate": {
+            "fixedRegionError": 0.12462646514177322,
+            "fixedSourceYellowPixelError": 0.15194891393184662,
+            "yellowIOU": 0.16350710900473933,
+            "wholeRGBError": 0.08650261163711548
+          },
+          "color": {
+            "fixedRegionError": 0.1220439001917839,
+            "fixedSourceYellowPixelError": 0.13386839628219604,
+            "yellowIOU": 0.1660939289805269,
+            "wholeRGBError": 0.08644283562898636
+          }
+        },
+        {
+          "reserveOrdinal": 3,
+          "sourceYellowPixels": 493,
+          "prior": {
+            "fixedRegionError": 0.08420280367136002,
+            "fixedSourceYellowPixelError": 0.1024380475282669,
+            "yellowIOU": 0,
+            "wholeRGBError": 0.053852103650569916
+          },
+          "candidate": {
+            "fixedRegionError": 0.11703386157751083,
+            "fixedSourceYellowPixelError": 0.11692053824663162,
+            "yellowIOU": 0.5584642233856894,
+            "wholeRGBError": 0.056905247271060944
+          },
+          "color": {
+            "fixedRegionError": 0.10722875595092773,
+            "fixedSourceYellowPixelError": 0.09021728485822678,
+            "yellowIOU": 0.5572139303482587,
+            "wholeRGBError": 0.056351397186517715
+          }
+        }
+      ],
+      "limits": "Fixed source fixture bounding region and source-defined luminous-yellow pixel mask. Camera pose, background and exact exposure uncertain; these are actual unchanged-camera renders."
+    },
+    "landward-gable-cloth-fit-public.json": {
+      "landmarks": {
+        "apex": {
+          "trainingCount": 6,
+          "reserveCount": 2,
+          "trainingMedianNativePx": 1.4088641129721522,
+          "reserveMedianNativePx": 3.0038929542601744,
+          "reserveMaxNativePx": 4.393214043731809
+        },
+        "left_eave": {
+          "trainingCount": 6,
+          "reserveCount": 2,
+          "trainingMedianNativePx": 4.42106241296556,
+          "reserveMedianNativePx": 4.235644667491446,
+          "reserveMaxNativePx": 7.16827988681614
+        },
+        "right_eave": {
+          "trainingCount": 6,
+          "reserveCount": 2,
+          "trainingMedianNativePx": 3.4906476784706424,
+          "reserveMedianNativePx": 1.2758886975840986,
+          "reserveMaxNativePx": 1.5092410606048436
+        },
+        "left_hem": {
+          "trainingCount": 6,
+          "reserveCount": 2,
+          "trainingMedianNativePx": 3.3294971623971326,
+          "reserveMedianNativePx": 9.349356956944277,
+          "reserveMaxNativePx": 10.929633765532916
+        },
+        "right_hem": {
+          "trainingCount": 6,
+          "reserveCount": 2,
+          "trainingMedianNativePx": 2.1894096384097854,
+          "reserveMedianNativePx": 3.5308191589325526,
+          "reserveMaxNativePx": 4.538431300736427
+        },
+        "mid_hem": {
+          "trainingCount": 6,
+          "reserveCount": 2,
+          "trainingMedianNativePx": 2.9874527132075706,
+          "reserveMedianNativePx": 2.20957957061615,
+          "reserveMaxNativePx": 2.8310461832441924
+        }
+      },
+      "limits": "Manual source landmark associations from original-resolution perspective crops and prior camera calibration; cloth folds may move between capture times. No holdout colors or coordinates used for fit."
+    },
+    "gable-cloth-continuous-native-public.json": {
+      "sourceCameras": 6,
+      "clothFaces": 1497,
+      "atlasDimensions": [
+        640,
+        480
+      ],
+      "rasterizedPhysicalTexels": 281169,
+      "corroboratedTexels": 120641,
+      "corroboratedFraction": 0.4290693497505059,
+      "limits": "Existing folded cloth geometry, training-only direct original panorama color; source polygons, actual object visibility rays and agreement, uncertain exposure, no reserve colors. No change to geometry."
+    }
+  },
+  "decision": "Original lantern is a photographed missing fixture; independent source-masked yellow silhouette appears in all three actual candidate renders whereas prior has none. Source-color variant closer in fixed ROI than original model, still worse overall than missing-fixture baseline due alignment/background errors. Keep experimental until actual walk and mode integration validation. Other front and third fits are separate; third not qualified. New continuous cloth atlas is prepared for independent actual rendered comparison, not selected yet.",
+  "privacy": "Private photographs, source coordinates and derivative images excluded."
+}
