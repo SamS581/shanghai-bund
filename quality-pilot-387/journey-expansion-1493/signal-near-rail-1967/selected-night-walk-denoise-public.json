@@ -1,0 +1,9 @@
+{
+ "checkpoint": 1057,
+ "actualSelectedScene": true,
+ "resolution": [800,600],
+ "physicalSamples": 32,
+ "geometryLightingUnchanged": true,
+ "filter": "Previously independently evaluated geometry/albedo/depth-guided A-trous physical radiance filter, same selected scene color management",
+ "limits": "Actual raw and filtered render of selected nighttime walk. No independent new high-sample noise reference for this particular view. The filter reduces noise, not the underlying remaining scene inaccuracies. Not a claim of lifelike realism."
+}

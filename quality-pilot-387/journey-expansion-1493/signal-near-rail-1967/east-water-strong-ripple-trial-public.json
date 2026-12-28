@@ -1,0 +1,26 @@
+{
+  "checkpoint": 1055,
+  "status": "reject stronger trial; no meaningful ripple detail benefit",
+  "trainingViews": 1,
+  "limits": "Actual same-camera training render; stronger bump plus roughness made reflections overly diffuse. No reserve selection. Analytic height-field normal alternative prepared.",
+  "source": {
+    "highpassRMS": 0.02715453691780567,
+    "verticalHorizontalGradientRatio": 2.5667909044332182,
+    "medianRgbDifference": null
+  },
+  "prior": {
+    "highpassRMS": 0.019450554624199867,
+    "verticalHorizontalGradientRatio": 1.630613356558535,
+    "medianRgbDifference": 0.009150326251983643
+  },
+  "ripples": {
+    "highpassRMS": 0.019528860226273537,
+    "verticalHorizontalGradientRatio": 2.1086639687727233,
+    "medianRgbDifference": 0.009150326251983643
+  },
+  "ripples-strong": {
+    "highpassRMS": 0.019710218533873558,
+    "verticalHorizontalGradientRatio": 2.49894206534868,
+    "medianRgbDifference": 0.01437908411026001
+  }
+}
