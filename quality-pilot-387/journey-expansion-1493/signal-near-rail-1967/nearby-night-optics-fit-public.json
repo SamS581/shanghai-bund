@@ -1,0 +1,45 @@
+{
+  "limits": "Distant angular matching between neighboring dusk panorama and independent night photo; hand-marked blurred landmarks, unknown exact camera translation/exposure and possible distortion. Pixel units at 330-wide preview. The Pearl upper sphere was excluded from fit.",
+  "focalEquivalentMm": 14.174481961455028,
+  "results": {
+    "0": {
+      "train": {
+        "count": 3,
+        "priorPx": [
+          13.038404810405298,
+          10.04987562112089,
+          9.055385138137417
+        ],
+        "fitPx": [
+          0.9614947079861617,
+          1.6833336143112485,
+          0.3412183222497226
+        ]
+      }
+    },
+    "2": {
+      "train": {
+        "count": 3,
+        "priorPx": [
+          18.384776310850235,
+          18.439088914585774,
+          13.45362404707371
+        ],
+        "fitPx": [
+          1.102390630627184,
+          1.4260971473013422,
+          0.1287262137732924
+        ]
+      },
+      "reserve": {
+        "count": 1,
+        "priorPx": [
+          16.492422502470642
+        ],
+        "fitPx": [
+          1.9015768895229008
+        ]
+      }
+    }
+  }
+}
