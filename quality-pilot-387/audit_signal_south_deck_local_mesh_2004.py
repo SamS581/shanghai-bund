@@ -1,0 +1,7 @@
+"""Read-only local mesh support audit for an evidence-based visible-deck
+height correction. Report density/topology and current physical route bounds."""
+import bpy,numpy as np,json
+from pathlib import Path
+R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';D=json.load(open(R/'south-native-pavement-atlas-private.json'));center=np.asarray(D['center']);F=np.asarray(D['forward']);U=np.asarray(D['side']);plane=np.asarray(D['plane']);obj=bpy.data.objects['1792 connected graded photographic-pattern stone deck'];V=np.array([tuple(obj.matrix_world@v.co)for v in obj.data.vertices]);X=(V[:,:2]-center)@F;Y=(V[:,:2]-center)@U;Z0=(V[:,:2]-center)@plane[:2]+plane[2];local=(X>D['startAlong']-2)&(X<D['startAlong']+D['length']+2)&(abs(Y)<D['width']/2+2);inside=(X>D['startAlong'])&(X<D['startAlong']+D['length'])&(abs(Y)<D['width']/2);faces=[f for f in obj.data.polygons if np.any(local[list(f.vertices)])];edges=[e for e in obj.data.edges if np.all(local[list(e.vertices)])];length=[float(np.linalg.norm(V[e.vertices[0]]-V[e.vertices[1]]))for e in edges]
+o=dict(vertices=len(V),localVertices=int(local.sum()),innerVertices=int(inside.sum()),localFaces=len(faces),localEdges=len(edges),localEdgeMedian=float(np.median(length)) if length else None,localEdgeMax=float(max(length)) if length else None,innerZMedianRelative=float(np.median((V[:,2]-Z0)[inside])) if np.any(inside) else None)
+(R/'south-deck-local-mesh-audit-private.json').write_text(json.dumps(o,indent=2));print(o,flush=True)
