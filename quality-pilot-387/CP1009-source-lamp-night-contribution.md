@@ -1,0 +1,9 @@
+# CP1009 — source-supported local night lighting
+
+The two source-confirmed streetlight heads from CP1008 are kept in the same world positions. Their modeled scenic bases/arms are checked against actual off-carriageway ground in all modes. At night, two downward area lights are attached to the confirmed heads. Their nominal renderer energy of 1,450 per light is a local appearance hypothesis, **not** measured real fixture wattage. No camera exposure, global sky, or unrelated fixture is modified.
+
+In the same actual 1.65 m walking view, landward road-context median display luma increases .0691→.1098 and foreground pavement .0826→.0964, with no clipped foreground samples. A nearby separate nighttime source view with approximate geographic/angular camera matching sees broad pavement luma .1751; the previous actual render .1392 and new actual render .1400. Thus the wider walkway illumination is not harmed, but the contribution mostly improves local road context. Source nighttime exposure and fixture photometry remain unknown.
+
+The actual night scene remains too dark from some headings, and vegetation, architecture and people still need significant improvement. The two fixture meshes are scenic, not a real engineering design or safety certification. Day/dusk/night actual render and cross-mode geometry checks retain the same physical fixtures, with lights activated only in night mode.
+
+Cross-mode verification found four generated sphere-mesh ordering differences (22 other world geometry fingerprints already matched). The exact dusk shade meshes were copied to day/night while retaining each lighting mode's original material values. All 26 physical world geometry fingerprints now match. Actual repeat walking renders are byte-identical at night and differ by one 8-bit channel value in day. The first render-only threshold bloom experiment was pixel-identical to the no-bloom render, so it was not promoted.

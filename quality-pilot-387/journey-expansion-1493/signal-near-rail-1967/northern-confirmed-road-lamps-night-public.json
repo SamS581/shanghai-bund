@@ -1,0 +1,28 @@
+{
+  "mode": "night",
+  "fixtureCount": 2,
+  "geometryParts": 26,
+  "fixtures": [
+    {
+      "fixture": "A",
+      "sourceConfirmedHead": "head11",
+      "actualSupportProbes": 5,
+      "heightM": 10.398393747779254,
+      "inferredArmHorizontalSpanM": 1.5999893463793358,
+      "inferredBaseOffCarriageway": true,
+      "routeClearanceM": 37.61075936319642,
+      "modeledLocalEnergy": 1450.0
+    },
+    {
+      "fixture": "B",
+      "sourceConfirmedHead": "head28",
+      "actualSupportProbes": 5,
+      "heightM": 9.616115898540958,
+      "inferredArmHorizontalSpanM": 3.5999879187805064,
+      "inferredBaseOffCarriageway": true,
+      "routeClearanceM": 55.28423656215832,
+      "modeledLocalEnergy": 1450.0
+    }
+  ],
+  "limits": "Measured dusk luminous heads; bases/arms and shade cross section inferred. Actual off-carriageway support. Modeled night light values are not real lamp wattages; no global exposure/sky edit."
+}

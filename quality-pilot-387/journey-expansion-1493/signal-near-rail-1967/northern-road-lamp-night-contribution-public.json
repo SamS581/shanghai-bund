@@ -1,0 +1,62 @@
+{
+  "limits": "Same actual walking camera; two source-confirmed head locations with inferred modeled night energy, not calibrated real night fixture photometry. Broad region diagnostics, no global exposure adjustment.",
+  "walking": {
+    "landwardRoadContext": {
+      "prior": {
+        "medianLuma": 0.06914117939658462,
+        "p75": 0.29729099139869214,
+        "p90": 0.4463709899246692,
+        "p99": 0.6516659009635448,
+        "clippedBrightFraction": 0.0011269048533743117
+      },
+      "localLamps": {
+        "medianLuma": 0.10978823620080946,
+        "p75": 0.32658902886807917,
+        "p90": 0.4882978893864152,
+        "p99": 0.739992265273094,
+        "clippedBrightFraction": 0.0018952490715840697
+      }
+    },
+    "foregroundPavement": {
+      "prior": {
+        "medianLuma": 0.08263608095645904,
+        "p75": 0.10811607943773269,
+        "p90": 0.13500079116821287,
+        "p99": 0.20365882629156112,
+        "clippedBrightFraction": 0.0
+      },
+      "localLamps": {
+        "medianLuma": 0.09635137425661086,
+        "p75": 0.12687451660484075,
+        "p90": 0.1523388293504715,
+        "p99": 0.21491056809624992,
+        "clippedBrightFraction": 0.0
+      }
+    }
+  },
+  "nearbyNightReserve5": {
+    "source": {
+      "medianLuma": 0.17511005370318888,
+      "p75": 0.2169645358584821,
+      "p90": 0.23437640262424947,
+      "p99": 0.48529234730720516,
+      "clippedBrightFraction": 0.0
+    },
+    "cp1007prior": {
+      "medianLuma": 0.13920549679994582,
+      "p75": 0.1714117693901062,
+      "p90": 0.21117804152965547,
+      "p99": 0.28904314982891083,
+      "clippedBrightFraction": 0.0,
+      "relativeSourceMedianLumaError": 0.03590455690324307
+    },
+    "roadlamps": {
+      "medianLuma": 0.14003922224044799,
+      "p75": 0.1750502005457878,
+      "p90": 0.21509960992336272,
+      "p99": 0.2968862866163253,
+      "clippedBrightFraction": 0.0,
+      "relativeSourceMedianLumaError": 0.0350708314627409
+    }
+  }
+}
