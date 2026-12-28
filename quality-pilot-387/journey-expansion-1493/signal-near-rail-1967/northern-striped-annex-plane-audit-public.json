@@ -1,0 +1,44 @@
+{
+  "limits": "Three calibrated training photos, approximate source feature marks, actual physical scene ray hits. No scene change.",
+  "landmarks": {
+    "leftPedimentApex": {
+      "medianTrainingErrorPx": 1.0189605362553815,
+      "sceneHitMaterials": {}
+    },
+    "rightPedimentApex": {
+      "medianTrainingErrorPx": 1.7589586523481193,
+      "sceneHitMaterials": {}
+    },
+    "rightWindowTL": {
+      "medianTrainingErrorPx": 0.4710557965800437,
+      "sceneHitMaterials": {
+        "1651 Signal Tower red-brown ceramic brick band": 3
+      }
+    },
+    "rightWindowTR": {
+      "medianTrainingErrorPx": 0.7098234935059072,
+      "sceneHitMaterials": {
+        "1651 Signal Tower red-brown ceramic brick band": 3
+      }
+    },
+    "rightWindowBR": {
+      "medianTrainingErrorPx": 0.8245433936618672,
+      "sceneHitMaterials": {
+        "1651 Signal Tower red-brown ceramic brick band": 3
+      }
+    },
+    "rightLowerWindowTL": {
+      "medianTrainingErrorPx": 3.170775914979571,
+      "sceneHitMaterials": {
+        "1820 broad foliage pigment 09": 1,
+        "2002 source-supported autumn pigment tree04 03": 1,
+        "1651 Signal Tower dark reflective glazing": 1
+      }
+    },
+    "facadeTopRight": {
+      "medianTrainingErrorPx": 2.2181086993775097,
+      "sceneHitMaterials": {}
+    }
+  },
+  "nearbyMeshCount": 1
+}

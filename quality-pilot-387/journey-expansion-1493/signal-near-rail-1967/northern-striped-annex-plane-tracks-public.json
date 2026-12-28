@@ -1,0 +1,21 @@
+{
+  "limits": "Three training calibrated cuts, mutual descriptor matches and positive-depth reprojection, robust vertical-plane consensus. Repeated stripes/occlusion and source pose accuracy limit survey confidence. No reserved view or model fitting.",
+  "pairMatches": {
+    "49-50": 30,
+    "49-51": 13,
+    "50-51": 51
+  },
+  "threeViewTracks": 3,
+  "independentPairRecords": 94,
+  "pairGroupsInPlane": [
+    "[49, 50]",
+    "[49, 51]",
+    "[50, 51]",
+    "three"
+  ],
+  "planeInliers": 71,
+  "planeMedianAbsResidualM": 0.08776042229401185,
+  "planeInlierHeightExtentM": 6.63395668093643,
+  "planeInlierWidthM": 9.440816483095913,
+  "medianReprojectionPx": 0.08169451174706517
+}

@@ -1,0 +1,69 @@
+{
+  "limits": "Actual two wholly withheld direct landward images; fixed source-plane region masks and shape-specific window crop, static appearance only.",
+  "views": {
+    "52": {
+      "eligiblePixels": {
+        "facadeRegion": 14958,
+        "upperFacade": 11098,
+        "rightWindow": 1056
+      },
+      "candidate": {
+        "facadeRegion": 0.21061132848262787,
+        "upperFacade": 0.20440047979354858,
+        "rightWindow": 0.1459323763847351
+      },
+      "annex-geometry": {
+        "facadeRegion": 0.20271103084087372,
+        "upperFacade": 0.19135673344135284,
+        "rightWindow": 0.16823753714561462
+      },
+      "annex-geometryReductionPercent": {
+        "facadeRegion": 3.7511266362890816,
+        "upperFacade": 6.381465623451743,
+        "rightWindow": -15.284586815796342
+      },
+      "annex-native": {
+        "facadeRegion": 0.1896056830883026,
+        "upperFacade": 0.18367132544517517,
+        "rightWindow": 0.10918375104665756
+      },
+      "annex-nativeReductionPercent": {
+        "facadeRegion": 9.973654098126017,
+        "upperFacade": 10.141441140114038,
+        "rightWindow": 25.181954990710032
+      }
+    },
+    "53": {
+      "eligiblePixels": {
+        "facadeRegion": 15208,
+        "upperFacade": 11139,
+        "rightWindow": 1056
+      },
+      "candidate": {
+        "facadeRegion": 0.19754041731357574,
+        "upperFacade": 0.18976570665836334,
+        "rightWindow": 0.17856386303901672
+      },
+      "annex-geometry": {
+        "facadeRegion": 0.19228537380695343,
+        "upperFacade": 0.1778472512960434,
+        "rightWindow": 0.18908941745758057
+      },
+      "annex-geometryReductionPercent": {
+        "facadeRegion": 2.6602371191108976,
+        "upperFacade": 6.2806160144503025,
+        "rightWindow": -5.894560209119115
+      },
+      "annex-native": {
+        "facadeRegion": 0.18315352499485016,
+        "upperFacade": 0.17595988512039185,
+        "rightWindow": 0.13839252293109894
+      },
+      "annex-nativeReductionPercent": {
+        "facadeRegion": 7.283012010594181,
+        "upperFacade": 7.275193068906926,
+        "rightWindow": 22.496903586332152
+      }
+    }
+  }
+}
