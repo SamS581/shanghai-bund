@@ -1,0 +1,3 @@
+# CP1019 — integrated dusk tower and source-derived stone
+
+The selected dusk scene now combines all three independently tested changes: native three-visitor texture, new physical landward tower, and corroborated upper-terrace stone. Actual source-57 full render and separate translated walking view passed; the merged result reduces fixed tower error .32605→.08468 and pavement .11167→.10863, preserving the separate improvements without a new geometry or placement change to the promenade. Whole-frame error falls .13946→.13798. The complete scene remains visibly synthetic, especially vegetation, traffic and distant material details. Exact merged file recovered byte-for-byte and private owner archive verified. Day/night tower/stone geometry integration pending.

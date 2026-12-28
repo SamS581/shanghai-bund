@@ -1,0 +1,27 @@
+{
+  "fixedPavementPixels": 23030,
+  "fixedTowerPixels": 1905,
+  "views": {
+    "prior": {
+      "wholeFrameRGBError": 0.13946415483951569,
+      "fixedPavementRGBError": 0.11167287826538086,
+      "fixedTowerRGBError": 0.3260480463504791
+    },
+    "stoneOnly": {
+      "wholeFrameRGBError": 0.13929054141044617,
+      "fixedPavementRGBError": 0.10866503417491913,
+      "fixedTowerRGBError": 0.3260480463504791
+    },
+    "towerOnly": {
+      "wholeFrameRGBError": 0.13815584778785706,
+      "fixedPavementRGBError": 0.11163592338562012,
+      "fixedTowerRGBError": 0.08468049019575119
+    },
+    "integrated": {
+      "wholeFrameRGBError": 0.13798226416110992,
+      "fixedPavementRGBError": 0.10862881690263748,
+      "fixedTowerRGBError": 0.08468049019575119
+    }
+  },
+  "limits": "Actual integrated physical render and previously frozen local source masks; separate source photo not used for tower or new pavement fit. Dynamic people and other scene limitations remain."
+}
