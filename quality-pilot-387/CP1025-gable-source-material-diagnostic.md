@@ -1,0 +1,3 @@
+# CP1025 — native source material coverage diagnostic on the heritage gable
+
+Actual six training camera scene rays identified 5,372 first-visible ray hits across 1,003 existing physical faces. A conservative same-face visibility gate and direct original spherical color consensus recovered just 2,038 texels over eight visible faces. Three actual held-out facade crops improved only 0.50–0.71% in fixed neutral RGB regions; visual change too small for worthwhile selection. Retain current selected physical scene. The strict result is useful evidence: a more extensive object-visible material bake is prepared and requires separate testing, rather than claiming the sparse texture restores the full historic façade. All experiments preserved privately with exact delta replay.
