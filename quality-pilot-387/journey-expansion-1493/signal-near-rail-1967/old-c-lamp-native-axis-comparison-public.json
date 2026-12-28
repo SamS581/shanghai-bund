@@ -1,0 +1,40 @@
+{
+  "reserveViews": [
+    {
+      "reserveOrdinal": 1,
+      "oldActualMeshAxisNativePx": [
+        37.41286982838223,
+        34.53316212068271
+      ],
+      "refinedAxisNativePx": [
+        5.119755519736224,
+        2.7556516177151753
+      ]
+    },
+    {
+      "reserveOrdinal": 2,
+      "oldActualMeshAxisNativePx": [
+        42.93926160303047,
+        41.74127850528671
+      ],
+      "refinedAxisNativePx": [
+        4.845611674556769,
+        4.748189059620345
+      ]
+    },
+    {
+      "reserveOrdinal": 3,
+      "oldActualMeshAxisNativePx": [
+        243.38953211424723,
+        241.96733349736363
+      ],
+      "refinedAxisNativePx": [
+        14.49588286202778,
+        16.36158232668189
+      ]
+    }
+  ],
+  "priorMedianNativePx": 42.34027005415859,
+  "refinedMedianNativePx": 4.982683597146497,
+  "limits": "Independent source manually marked diffuser top/bottom vs actual existing shade vertex bounds center and newly constrained axis. Distance in calibrated native crop, not measured physical photometric error. Actual source comparison renders separate."
+}

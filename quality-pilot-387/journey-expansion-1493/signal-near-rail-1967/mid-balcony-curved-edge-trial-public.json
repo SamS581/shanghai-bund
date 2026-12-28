@@ -1,0 +1,33 @@
+{
+  "geometrySHA256": "cd21fe8eb463793f93b641a2ecc570cef6f034701062dfb70f5b0cd50bdd85f1",
+  "vertices": 4044,
+  "faces": 3944,
+  "groundRays": 65,
+  "supportedDeckObjects": 1,
+  "railHeightRangeM": [
+    0.9680832956649388,
+    1.166699955054052
+  ],
+  "centerlineClearanceM": 4.33105266257206,
+  "sourceSpanM": 5.249154244349458,
+  "entireReconstructedRailLengthM": 8.044244008286405,
+  "oldGeometryChanged": true,
+  "limits": "Diagnostic source-shaped clipping with original deck UV layers; actual front guard measured, rear sign/line source-derived, endpoint transitions and depth inferred. Routes not changed. Validate actual views before selection.",
+  "frontGuardGeometryPreserved": true,
+  "localOldGuardFacesRemoved": 260,
+  "oldGuardMaterialScope": "guard only; no wall/deck material removed",
+  "rearPanelGeometrySHA256": "24b26270b4f108b1d842ed7dbbd2d433556bb33aa652ce2a42419c291b4d6e63",
+  "rearPanelFaces": 802,
+  "signCornersSourceFit": true,
+  "localDeckAreaRemovedM2": 21.907722142728744,
+  "fullyRemovedDeckFaces": 102,
+  "clippedDeckFaces": 42,
+  "replacementDeckPieces": 167,
+  "deckUvLayersPreserved": [
+    "upper metric source UV",
+    "Native source tile UV"
+  ],
+  "localOldRetainingFacesRemoved": 18,
+  "newRetainingFaces": 66,
+  "contourDeckSupportRays": 67
+}
