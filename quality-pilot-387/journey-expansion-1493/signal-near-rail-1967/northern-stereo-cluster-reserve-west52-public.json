@@ -1,0 +1,15 @@
+{
+  "limits": "Independent row52 using fixed western orientation; region predicted by training-only volume.",
+  "result": {
+    "projectedPixels": 690,
+    "sourceFoliagePixels": 422,
+    "prior": {
+      "wholeRegionError": 0.18076159060001373,
+      "foliageRegionError": 0.18183255195617676
+    },
+    "candidate": {
+      "wholeRegionError": 0.13854694366455078,
+      "foliageRegionError": 0.12048137187957764
+    }
+  }
+}

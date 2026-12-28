@@ -1,0 +1,12 @@
+{
+  "limits": "Training visual-hull corroboration only; no stereo depth, no surveyed tree locations or automatic geometry placement. Existing geometric sample nearest-distance is a diagnostic.",
+  "voxelSizeM": 0.4,
+  "testedVoxels": 333900,
+  "trainingSupportedVoxels": 58946,
+  "componentCount": 2,
+  "novelVoxelsBeyond1p2M": 44961,
+  "componentVolumesM3": [
+    3767.8720000000008,
+    4.6720000000000015
+  ]
+}

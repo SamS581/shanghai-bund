@@ -1,0 +1,18 @@
+{
+  "limits": "Single cluster of multi-pair stereo observations; inferred local silhouette support within1.3m of points; source RGB includes dusk lighting and is not albedo.",
+  "sparsePoints": 10,
+  "uniquePointCells": 9,
+  "trainingCameras": 4,
+  "independentPairs": 2,
+  "corroboratedLocalVoxels": 304,
+  "extentM": [
+    5.875881728899657,
+    2.7999999999999994,
+    3.785033868954997
+  ],
+  "medianEncodedAppearanceRGB": [
+    0.0882352963089943,
+    0.10980392247438431,
+    0.04313725605607033
+  ]
+}

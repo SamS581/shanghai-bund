@@ -1,0 +1,25 @@
+{
+  "limits": "Source-independent projected training-only local canopy region in exact held-out dusk views. No measured individual branch or root.",
+  "views": {
+    "0": {
+      "projectedPixels": 606,
+      "sourceFoliagePixels": 323,
+      "prior": {
+        "wholeRegionError": 0.17958541214466095,
+        "foliageRegionError": 0.18152938783168793
+      },
+      "candidate": {
+        "wholeRegionError": 0.14143532514572144,
+        "foliageRegionError": 0.11471297591924667
+      }
+    },
+    "2": {
+      "projectedPixels": 0,
+      "sourceFoliagePixels": 0,
+      "prior": {
+        "wholeRegionError": null,
+        "foliageRegionError": null
+      }
+    }
+  }
+}
