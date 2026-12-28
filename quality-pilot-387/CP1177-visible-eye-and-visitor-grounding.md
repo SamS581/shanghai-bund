@@ -1,0 +1,7 @@
+# CP1177 — correct physical eye and grounding reference
+
+The new visible-deck photographic pavement trial (35.39 m²) changed actual pixels, but did not improve the independent source-region error: 0.102737→0.104746 (view 86) and 0.096167→0.101286 (view 88). The material trial was rejected. Training imagery may support a better stripe pattern, but the prior physical granite remains selected.
+
+A read-only actual scene audit uncovered a larger issue. At 30 valid southern corridor eye probes, the prior 1.65 m nominal camera was only 1.267–1.608 m above the visible graded surface (median 1.378). All 30 new 1.65 m visible-surface eye positions pass the local 0.30 m clearance check. This corrects a physical scene convention, not a claim of surveyed ground accuracy.
+
+21 existing anonymous static visitors could be audited against this visible surface. The median visible foot offset was 0.103 m, with a maximum of 0.406 m; 14 exceeded 8 cm. A conservative correction adjusted 19 qualifying static visitors vertically only, leaving horizontal placement and animation unchanged. Actual instance bounds align to visible deck within the audit tolerance. The candidate dusk scene also integrates the previously validated two static scenic roof canopies and passes all 540 five-phase navigation probes and 14 unchanged route/river mesh fingerprints. It was saved separately, with actual matched walking views and verified private rollback pending. No new ferry route or operation. Source images, recovery scenes, exact coordinates, and proof remain private.

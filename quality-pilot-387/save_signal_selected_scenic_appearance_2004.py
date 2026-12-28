@@ -3,7 +3,7 @@ Validate five phase samples, route/river mesh fingerprints, and all ground probe
 import bpy,numpy as np,sys,json,runpy,hashlib
 from mathutils import Vector
 from pathlib import Path
-root=Path.cwd()/'quality-pilot-387';R=root/'journey-expansion-1493/signal-near-rail-1967';mode,features,out=sys.argv[-3:];assert mode in ('day','dusk','night');features=set(features.split(','));assert features<=set(('balance','canopy','pavement'))
+root=Path.cwd()/'quality-pilot-387';R=root/'journey-expansion-1493/signal-near-rail-1967';mode,features,out=sys.argv[-3:];assert mode in ('day','dusk','night');features=set(features.split(','));assert features<=set(('balance','canopy','groundedVisitors'))
 names=['1656 upper path scoped to fitted landward edge','1651 retaining edges and inferred non-notch guard','2004 C-D measured straight guard diagnostic','2004 curved mid balcony front guard diagnostic','2004 sloping rear panel diagnostic','2004 source rectified rear panel sign diagnostic','2004 inferred connected right lamp stone plinth diagnostic','2004 source right lantern diagnostic','2004 right plinth continuous masonry receiver diagnostic','2004 source-observed red scenic lifebuoy diagnostic','2004 inferred C inlet guard join diagnostic','2004 inferred right stone plinth guard join diagnostic','2004 inferred local curved retaining edge diagnostic']
 def h(n):
  o=bpy.data.objects[n];m=o.data;v=np.array([tuple(o.matrix_world@x.co)for x in m.vertices],dtype='<f4');f=np.array([k for x in m.polygons for k in x.vertices],dtype='<i4');uv=b''.join(np.array([tuple(q.uv)for q in l.data],dtype='<f4').tobytes()for l in m.uv_layers);return hashlib.sha256(v.tobytes()+f.tobytes()+uv).hexdigest()
@@ -49,7 +49,7 @@ s.frame_set(1)
 r={}
 if 'balance' in features and mode=='night':r['nightRailBalance']=runpy.run_path(str(root/'build_signal_night_rail_lantern_balance_2004.py'))['build']()
 if 'canopy' in features:r['scenicCanopy']=runpy.run_path(str(root/'build_signal_southern_canopy_visual_2004.py'))['build'](mode)
-if 'pavement' in features and mode=='dusk':r['nativePavement']=runpy.run_path(str(root/'build_signal_south_pavement_native_2004.py'))['build']()
+if 'groundedVisitors' in features:r['groundedStaticVisitors']=runpy.run_path(str(root/'build_signal_visible_deck_grounded_visitors_2004.py'))['build']()
 after=phase_probes()
 assert prior=={n:h(n) for n in names}
 assert before==after,[(frame,a,b)for frame in phases for a,b in zip(before[frame],after[frame])if a!=b][:3]
