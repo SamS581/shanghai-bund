@@ -1,0 +1,66 @@
+{
+  "status": "Actual diagnostic source views and walking-height render passed, not final selected",
+  "views": [
+    {
+      "part": "training",
+      "ordinal": 1,
+      "fixedSourcePixels": 26183,
+      "prior": {
+        "meanAbsRGBError": 0.14908677339553833,
+        "medianAbsRGBError": 0.11372551321983337,
+        "staticRegionDarkPixelFraction": 0.0
+      },
+      "front-guard": {
+        "meanAbsRGBError": 0.17409975826740265,
+        "medianAbsRGBError": 0.1411764919757843,
+        "staticRegionDarkPixelFraction": 0.11973417866554635
+      },
+      "rear-panel": {
+        "meanAbsRGBError": 0.16911791265010834,
+        "medianAbsRGBError": 0.14117646217346191,
+        "staticRegionDarkPixelFraction": 0.10671046098613604
+      }
+    },
+    {
+      "part": "training",
+      "ordinal": 2,
+      "fixedSourcePixels": 20154,
+      "prior": {
+        "meanAbsRGBError": 0.15463073551654816,
+        "medianAbsRGBError": 0.12156865000724792,
+        "staticRegionDarkPixelFraction": 0.03195395454996527
+      },
+      "front-guard": {
+        "meanAbsRGBError": 0.17445066571235657,
+        "medianAbsRGBError": 0.14509804546833038,
+        "staticRegionDarkPixelFraction": 0.13421653269822367
+      },
+      "rear-panel": {
+        "meanAbsRGBError": 0.1702156960964203,
+        "medianAbsRGBError": 0.14509806036949158,
+        "staticRegionDarkPixelFraction": 0.12657536965366675
+      }
+    },
+    {
+      "part": "reserve",
+      "ordinal": 3,
+      "fixedSourcePixels": 1334,
+      "prior": {
+        "meanAbsRGBError": 0.19775210320949554,
+        "medianAbsRGBError": 0.1882353127002716,
+        "staticRegionDarkPixelFraction": 0.08170914542728636
+      },
+      "front-guard": {
+        "meanAbsRGBError": 0.18993444740772247,
+        "medianAbsRGBError": 0.1607843041419983,
+        "staticRegionDarkPixelFraction": 0.09820089955022489
+      },
+      "rear-panel": {
+        "meanAbsRGBError": 0.19644981622695923,
+        "medianAbsRGBError": 0.16470590233802795,
+        "staticRegionDarkPixelFraction": 0.0952023988005997
+      }
+    }
+  ],
+  "limits": "Fixed source rail/curb region pixel error mixed due material/exposure and imperfect pose; source geometry physically closer. Old local guard removed, deck behind panel still overextended; localized edge clipping candidate is separate. No claim independent realism or navigation change."
+}

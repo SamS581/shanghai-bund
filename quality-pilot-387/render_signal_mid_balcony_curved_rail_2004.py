@@ -47,4 +47,7 @@ if tag=='front-guard':
 if tag=='rear-panel':
  import runpy
  mod=runpy.run_path(str(Path.cwd()/'quality-pilot-387/build_signal_mid_balcony_curved_rail_panel_2004.py'));report=mod['build_panel']();print(json.dumps(report),flush=True);(R/'mid-balcony-rear-panel-trial-public.json').write_text(json.dumps(report,indent=2))
+if tag=='edge':
+ import runpy
+ mod=runpy.run_path(str(Path.cwd()/'quality-pilot-387/build_signal_mid_balcony_curved_edge_2004.py'));report=mod['build_edge']();print(json.dumps(report),flush=True);(R/'mid-balcony-curved-edge-trial-public.json').write_text(json.dumps(report,indent=2))
 s.render.filepath=str(R/f'mid-balcony-rail-{q["part"]}{i}-{tag}-private.png');bpy.ops.render.render(write_still=True)
