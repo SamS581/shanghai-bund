@@ -1,0 +1,147 @@
+{
+  "limits": "Dusk whole-photograph reserve positions 52/53 exact calibrated camera, fixed static upper region only. Night camera angular fit approximate, colors/exposure uncalibrated; descriptive only.",
+  "dusk": {
+    "0": {
+      "prior": {
+        "architecture": {
+          "pixels": 1687,
+          "maeRGB": 0.24538978934288025,
+          "medianLuma": 0.45457176741361616,
+          "sourceMedianLuma": 0.5139364995598793,
+          "darkFraction": 0.26141078838174275
+        },
+        "foliage": {
+          "pixels": 2532,
+          "maeRGB": 0.13206125795841217,
+          "medianLuma": 0.12439216195866465,
+          "sourceMedianLuma": 0.1822956900410354,
+          "darkFraction": 0.8052922590837283
+        }
+      },
+      "mild": {
+        "architecture": {
+          "pixels": 1687,
+          "maeRGB": 0.2216387540102005,
+          "medianLuma": 0.4794807918727398,
+          "sourceMedianLuma": 0.5139364995598793,
+          "darkFraction": 0.1956135151155898
+        },
+        "foliage": {
+          "pixels": 2532,
+          "maeRGB": 0.1338614821434021,
+          "medianLuma": 0.12535255498476328,
+          "sourceMedianLuma": 0.1822956900410354,
+          "darkFraction": 0.7946287519747235
+        }
+      },
+      "strict": {
+        "architecture": {
+          "pixels": 1687,
+          "maeRGB": 0.18702031672000885,
+          "medianLuma": 0.5027270649969577,
+          "sourceMedianLuma": 0.5139364995598793,
+          "darkFraction": 0.10610551274451689
+        },
+        "foliage": {
+          "pixels": 2532,
+          "maeRGB": 0.1336296796798706,
+          "medianLuma": 0.13475686749219892,
+          "sourceMedianLuma": 0.1822956900410354,
+          "darkFraction": 0.7638230647709321
+        }
+      }
+    },
+    "2": {
+      "prior": {
+        "architecture": {
+          "pixels": 615,
+          "maeRGB": 0.14735108613967896,
+          "medianLuma": 0.6029168864130973,
+          "sourceMedianLuma": 0.5122266935884953,
+          "darkFraction": 0.004878048780487805
+        },
+        "foliage": {
+          "pixels": 1378,
+          "maeRGB": 0.24411149322986603,
+          "medianLuma": 0.3759043211221695,
+          "sourceMedianLuma": 0.10551843384876847,
+          "darkFraction": 0.15892597968069666
+        }
+      },
+      "mild": {
+        "architecture": {
+          "pixels": 615,
+          "maeRGB": 0.14735108613967896,
+          "medianLuma": 0.6029168864130973,
+          "sourceMedianLuma": 0.5122266935884953,
+          "darkFraction": 0.004878048780487805
+        },
+        "foliage": {
+          "pixels": 1378,
+          "maeRGB": 0.24411529302597046,
+          "medianLuma": 0.3759043211221695,
+          "sourceMedianLuma": 0.10551843384876847,
+          "darkFraction": 0.15892597968069666
+        }
+      },
+      "strict": {
+        "architecture": {
+          "pixels": 615,
+          "maeRGB": 0.14735108613967896,
+          "medianLuma": 0.6029168864130973,
+          "sourceMedianLuma": 0.5122266935884953,
+          "darkFraction": 0.004878048780487805
+        },
+        "foliage": {
+          "pixels": 1378,
+          "maeRGB": 0.24411432445049286,
+          "medianLuma": 0.3759043211221695,
+          "sourceMedianLuma": 0.10551843384876847,
+          "darkFraction": 0.15892597968069666
+        }
+      }
+    }
+  },
+  "night": {
+    "0": {
+      "prior": {
+        "sampleCount": 191,
+        "encodedLumaMedian": 0.006726274907588958,
+        "lumaAbove0p20Frac": 0.041884816753926704,
+        "roughSourceMAE": 0.5001334556504818
+      },
+      "mild": {
+        "sampleCount": 191,
+        "encodedLumaMedian": 0.006726274907588958,
+        "lumaAbove0p20Frac": 0.041884816753926704,
+        "roughSourceMAE": 0.49883995393781394
+      },
+      "strict": {
+        "sampleCount": 191,
+        "encodedLumaMedian": 0.006726274907588958,
+        "lumaAbove0p20Frac": 0.041884816753926704,
+        "roughSourceMAE": 0.496759400890702
+      }
+    },
+    "2": {
+      "prior": {
+        "sampleCount": 43,
+        "encodedLumaMedian": 0.010364706162270157,
+        "lumaAbove0p20Frac": 0.3488372093023256,
+        "roughSourceMAE": 0.3623954990976236
+      },
+      "mild": {
+        "sampleCount": 43,
+        "encodedLumaMedian": 0.03081098168324679,
+        "lumaAbove0p20Frac": 0.3488372093023256,
+        "roughSourceMAE": 0.35959872141112953
+      },
+      "strict": {
+        "sampleCount": 43,
+        "encodedLumaMedian": 0.06776784627959132,
+        "lumaAbove0p20Frac": 0.3488372093023256,
+        "roughSourceMAE": 0.3538531672408818
+      }
+    }
+  }
+}

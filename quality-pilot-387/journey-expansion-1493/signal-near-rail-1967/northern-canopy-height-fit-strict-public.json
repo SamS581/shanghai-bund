@@ -1,0 +1,107 @@
+{
+  "limits": "Fixed training-only alternate criterion, independent images unseen at selection.",
+  "trees": {
+    "1947 inferred northern tree 00 leaves": {
+      "scale": 1.0,
+      "prior": {
+        "multiConflictFrac": 0.0029142857142857143,
+        "threeConflictFrac": 0.00042857142857142855,
+        "anyConflictFrac": 0.07382857142857142,
+        "supportedDarkFrac": 0.9976857142857143,
+        "visibleFrac": 1.0
+      },
+      "candidate": {
+        "multiConflictFrac": 0.0029142857142857143,
+        "threeConflictFrac": 0.00042857142857142855,
+        "anyConflictFrac": 0.07382857142857142,
+        "supportedDarkFrac": 0.9976857142857143,
+        "visibleFrac": 1.0
+      }
+    },
+    "1947 inferred northern tree 01 leaves": {
+      "scale": 0.8,
+      "prior": {
+        "multiConflictFrac": 0.07702857142857143,
+        "threeConflictFrac": 0.01,
+        "anyConflictFrac": 0.16037142857142858,
+        "supportedDarkFrac": 0.9246571428571428,
+        "visibleFrac": 1.0
+      },
+      "candidate": {
+        "multiConflictFrac": 0.007028571428571428,
+        "threeConflictFrac": 0.0,
+        "anyConflictFrac": 0.03602857142857143,
+        "supportedDarkFrac": 0.9819142857142857,
+        "visibleFrac": 1.0
+      }
+    },
+    "1947 inferred northern tree 02 leaves": {
+      "scale": 0.8,
+      "prior": {
+        "multiConflictFrac": 0.08471428571428571,
+        "threeConflictFrac": 0.014628571428571428,
+        "anyConflictFrac": 0.16134285714285715,
+        "supportedDarkFrac": 0.7535714285714286,
+        "visibleFrac": 1.0
+      },
+      "candidate": {
+        "multiConflictFrac": 0.0015714285714285715,
+        "threeConflictFrac": 0.0,
+        "anyConflictFrac": 0.020771428571428573,
+        "supportedDarkFrac": 0.8528285714285714,
+        "visibleFrac": 1.0
+      }
+    },
+    "1947 inferred northern tree 03 leaves": {
+      "scale": 0.9,
+      "prior": {
+        "multiConflictFrac": 0.01937142857142857,
+        "threeConflictFrac": 0.0020285714285714286,
+        "anyConflictFrac": 0.038971428571428574,
+        "supportedDarkFrac": 0.7533428571428571,
+        "visibleFrac": 1.0
+      },
+      "candidate": {
+        "multiConflictFrac": 0.0018857142857142857,
+        "threeConflictFrac": 0.0,
+        "anyConflictFrac": 0.0082,
+        "supportedDarkFrac": 0.8009142857142857,
+        "visibleFrac": 1.0
+      }
+    },
+    "1947 inferred northern tree 04 leaves": {
+      "scale": 0.9,
+      "prior": {
+        "multiConflictFrac": 0.04045714285714286,
+        "threeConflictFrac": 0.017485714285714285,
+        "anyConflictFrac": 0.06745714285714285,
+        "supportedDarkFrac": 0.6508285714285714,
+        "visibleFrac": 0.9750571428571428
+      },
+      "candidate": {
+        "multiConflictFrac": 0.0056,
+        "threeConflictFrac": 0.0004,
+        "anyConflictFrac": 0.017371428571428572,
+        "supportedDarkFrac": 0.7117428571428571,
+        "visibleFrac": 0.9745428571428572
+      }
+    },
+    "1947 inferred northern tree 05 leaves": {
+      "scale": 1.0,
+      "prior": {
+        "multiConflictFrac": 0.0,
+        "threeConflictFrac": 0.0,
+        "anyConflictFrac": 0.0026285714285714285,
+        "supportedDarkFrac": 0.06365714285714286,
+        "visibleFrac": 0.13388571428571427
+      },
+      "candidate": {
+        "multiConflictFrac": 0.0,
+        "threeConflictFrac": 0.0,
+        "anyConflictFrac": 0.0026285714285714285,
+        "supportedDarkFrac": 0.06365714285714286,
+        "visibleFrac": 0.13388571428571427
+      }
+    }
+  }
+}

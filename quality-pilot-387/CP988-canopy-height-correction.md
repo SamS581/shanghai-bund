@@ -1,0 +1,7 @@
+# Checkpoint 988: source-constrained northern canopy heights
+
+The two exact neighboring dusk source views and the approximate night photographs from CP987 exposed excessive tree-crown occlusion of the historic facades. Six separate training panorama contours (rows 49, 50, 51, 54, 55, 56) provide conservative silhouette constraints; rows 52/53 were withheld. The selected alternative compresses the upper crown and associated branches of four inferred trees by 10–20% above their respective lower-crown anchors. Roots, trunks below the anchor, materials, all other scene geometry and navigation remain unchanged.
+
+In the exact calibrated dusk comparison where previous leaves obscured the historic building, fixed architecture-region error falls 23.79%; the dark fraction in that region drops from 26.14% to 10.61%. The separate reserve view is unchanged. The first view's foliage-region error increases slightly (1.19%), indicating the need for more accurate crown geometry rather than indiscriminate removal. The weaker alternative was not selected. The approximate night source photographs still reveal severe missing historic illumination; source exposure and precise translation are unknown, so night figures are descriptive rather than calibrated image-error metrics.
+
+The same geometry is carried into all lighting modes. These are local improvements, not a lifelike-quality claim for the whole shoreline. The next work is to constrain missing foliage with actual depth support and use localized architectural lighting where visible.
