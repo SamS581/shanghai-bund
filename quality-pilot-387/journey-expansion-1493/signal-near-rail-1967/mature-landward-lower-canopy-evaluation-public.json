@@ -1,0 +1,53 @@
+{
+  "views": [
+    {
+      "view": 1,
+      "fixedSourceVegetationPixels": 11527,
+      "fixedNeutralSurroundingPixels": 12331,
+      "prior": {
+        "sourceVegetationRGBError": 0.07283870875835419,
+        "neutralSurroundingRGBError": 0.15324583649635315,
+        "wholeCropRGBError": 0.13964596390724182
+      },
+      "fill": {
+        "sourceVegetationRGBError": 0.05841323733329773,
+        "neutralSurroundingRGBError": 0.15357902646064758,
+        "wholeCropRGBError": 0.1346987932920456
+      },
+      "fixedVegetationErrorReductionPercent": 19.804677582785867
+    },
+    {
+      "view": 2,
+      "fixedSourceVegetationPixels": 11199,
+      "fixedNeutralSurroundingPixels": 12645,
+      "prior": {
+        "sourceVegetationRGBError": 0.0723542645573616,
+        "neutralSurroundingRGBError": 0.15390372276306152,
+        "wholeCropRGBError": 0.13846687972545624
+      },
+      "fill": {
+        "sourceVegetationRGBError": 0.057379771023988724,
+        "neutralSurroundingRGBError": 0.1541217416524887,
+        "wholeCropRGBError": 0.1335691213607788
+      },
+      "fixedVegetationErrorReductionPercent": 20.696075932747927
+    },
+    {
+      "view": 3,
+      "fixedSourceVegetationPixels": 10054,
+      "fixedNeutralSurroundingPixels": 12192,
+      "prior": {
+        "sourceVegetationRGBError": 0.06971868872642517,
+        "neutralSurroundingRGBError": 0.140355184674263,
+        "wholeCropRGBError": 0.13263310492038727
+      },
+      "fill": {
+        "sourceVegetationRGBError": 0.057628802955150604,
+        "neutralSurroundingRGBError": 0.14067748188972473,
+        "wholeCropRGBError": 0.12848329544067383
+      },
+      "fixedVegetationErrorReductionPercent": 17.340954042774747
+    }
+  ],
+  "limits": "Three local source photos excluded from new foliage fit, approximate source dark foliage mask and surrounding neutral materials. Scene still approximate, color and silhouette only, no claim of exact branches."
+}

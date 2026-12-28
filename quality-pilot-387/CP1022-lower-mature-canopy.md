@@ -1,0 +1,5 @@
+# CP1022 — source-supported lower mature foliage
+
+Actual training-view scene rays exposed missing dark vegetation in front of the historic façade, while the existing leaf hull was flattened along the upper crown. Six source silhouettes and proximity to existing grounded trunk/leaf geometry bound 18,657 strict lower candidates. Sampled 12,500 centers and generated 62,500 folded individual leaf blades, preserving all previous geometry and using the existing palette. These are inferred leaf locations, not a measured leaf scan.
+
+Actual three independent reserve crops improve fixed foliage-region RGB error 19.8%, 20.7%, and 17.3%, with whole-crop error lower in all three. Surrounding neutral-building-region error increases only ~0.14–0.23%, and the more continuous lower canopy is visible; however the group remains too uniform/flat relative to actual source. Candidate accepted as a quality improvement, a controlled denser trial will be compared before cross-mode selection. Exact trial recoverable, private evidence and geometry inputs separately retained.
