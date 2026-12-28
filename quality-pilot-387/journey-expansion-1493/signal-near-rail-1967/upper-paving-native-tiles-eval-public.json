@@ -1,0 +1,24 @@
+{
+  "limits": "Approximate projected pre-existing upper path and neutral source color mask, lower image. Some occluders may remain. Row57 locally reserved for the deck extension, not globally held out. Gradient RMS or error not equivalent to perceptual realism.",
+  "fixedPixels": 132924,
+  "gradientPixels": 127541,
+  "sourceMeanGradient": 0.12094207108020782,
+  "extension": {
+    "fixedPhotoRGBError": 0.07925425469875336,
+    "wholeFrameRGBError": 0.14029455184936523,
+    "meanGradient": 0.08126964420080185,
+    "gradientMAE": 0.11896413564682007
+  },
+  "cap1024": {
+    "fixedPhotoRGBError": 0.07457027584314346,
+    "wholeFrameRGBError": 0.13877522945404053,
+    "meanGradient": 0.08340711891651154,
+    "gradientMAE": 0.11848719418048859
+  },
+  "native-tiles": {
+    "fixedPhotoRGBError": 0.07223527133464813,
+    "wholeFrameRGBError": 0.13794752955436707,
+    "meanGradient": 0.10207639634609222,
+    "gradientMAE": 0.11098053306341171
+  }
+}
