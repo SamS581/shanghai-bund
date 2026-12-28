@@ -1,0 +1,29 @@
+{
+  "limits": "Low-frequency color correction only, derived from independently corroborated training source appearance. Exact original image detail retained outside observed support; no direct photographic projection selected.",
+  "walls": {
+    "0": {
+      "outputPixels": [
+        2048,
+        1522
+      ],
+      "sourceSupportFraction": 0.3203041587959921,
+      "meanAbsoluteEncodedChange": 0.011709683574736118,
+      "ratioBounds": [
+        0.8105841875076294,
+        1.2336781024932861
+      ]
+    },
+    "1": {
+      "outputPixels": [
+        2048,
+        1248
+      ],
+      "sourceSupportFraction": 0.08715350811298077,
+      "meanAbsoluteEncodedChange": 0.0046310690231621265,
+      "ratioBounds": [
+        0.8105841875076294,
+        1.2336781024932861
+      ]
+    }
+  }
+}

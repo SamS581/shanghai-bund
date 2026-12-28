@@ -1,0 +1,29 @@
+{
+  "limits": "Training-only sparse stereo feature fits to approximate vertical wall plane; architectural relief and pose uncertainty retained. No source holdouts used; candidate not selected until independent renders.",
+  "walls": {
+    "0": {
+      "triangulatedMatches": 474,
+      "planeSupport": 158,
+      "uniquePointCells": 129,
+      "pairsSupporting": 12,
+      "medianRaySeparationM": 0.06628047390820219,
+      "medianConvergenceDeg": 5.166349993135303,
+      "priorPlaneMedianDistanceM": 0.7791776365840164,
+      "fittedPlaneMedianDistanceM": 0.3087471031111946,
+      "centerOffsetM": 0.9953353853267686,
+      "orientationChangeDeg": 2.3543784890415727
+    },
+    "1": {
+      "triangulatedMatches": 119,
+      "planeSupport": 64,
+      "uniquePointCells": 52,
+      "pairsSupporting": 10,
+      "medianRaySeparationM": 0.06297832699303343,
+      "medianConvergenceDeg": 3.6305351993338864,
+      "priorPlaneMedianDistanceM": 0.768142823887203,
+      "fittedPlaneMedianDistanceM": 0.31379127064269596,
+      "centerOffsetM": -0.8570346875504242,
+      "orientationChangeDeg": 6.830813210216057
+    }
+  }
+}

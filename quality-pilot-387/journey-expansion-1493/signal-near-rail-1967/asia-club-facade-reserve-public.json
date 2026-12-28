@@ -1,0 +1,37 @@
+{
+  "limits": "Whole-photo held-out source calibration, matched reserve points triangulated independently with training photos. Broad prior wall bounds only; candidate not used to filter. Architectural relief means not all points lie on one plane.",
+  "walls": {
+    "0": {
+      "52": {
+        "matchedPoints": 101,
+        "priorMedianM": 1.3224200326610642,
+        "candidateMedianM": 1.698687202049669,
+        "priorWithin1M": 0.44554455445544555,
+        "candidateWithin1M": 0.3069306930693069
+      },
+      "53": {
+        "matchedPoints": 150,
+        "priorMedianM": 1.3042787429908103,
+        "candidateMedianM": 1.419678272857368,
+        "priorWithin1M": 0.4,
+        "candidateWithin1M": 0.3466666666666667
+      }
+    },
+    "1": {
+      "52": {
+        "matchedPoints": 42,
+        "priorMedianM": 1.6045846952345357,
+        "candidateMedianM": 1.4831032832987319,
+        "priorWithin1M": 0.2857142857142857,
+        "candidateWithin1M": 0.40476190476190477
+      },
+      "53": {
+        "matchedPoints": 63,
+        "priorMedianM": 1.032314551168092,
+        "candidateMedianM": 1.004655595019031,
+        "priorWithin1M": 0.49206349206349204,
+        "candidateWithin1M": 0.49206349206349204
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "limits": "Exact calibrated heldout source crop, fixed upper static region, color and highpass diagnostics. Source and model geometry still imperfect. No rendered texture trial selected solely by a metric.",
+  "views": {
+    "wall0reserve52": {
+      "staticPixels": 13023,
+      "priorRGBError": 0.175698921084404,
+      "candidateRGBError": 0.1690269559621811,
+      "priorHighpassError": 0.08052652419110293,
+      "candidateHighpassError": 0.08131739339662174
+    },
+    "wall0reserve53": {
+      "staticPixels": 12675,
+      "priorRGBError": 0.18466304242610931,
+      "candidateRGBError": 0.17784668505191803,
+      "priorHighpassError": 0.08259903599622177,
+      "candidateHighpassError": 0.0831364445310143
+    },
+    "wall1reserve52": {
+      "staticPixels": 5109,
+      "priorRGBError": 0.25284281373023987,
+      "candidateRGBError": 0.2502020597457886,
+      "priorHighpassError": 0.08593177716715744,
+      "candidateHighpassError": 0.086206997289868
+    },
+    "wall1reserve53": {
+      "staticPixels": 5134,
+      "priorRGBError": 0.24525921046733856,
+      "candidateRGBError": 0.24248799681663513,
+      "priorHighpassError": 0.08146152060846892,
+      "candidateHighpassError": 0.0816915229857749
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "limits": "Training-only source-reprojection texture, current model wall planes retained; alignment and selective consensus only. Existing atlas kept outside corroborated texels, no source holdout used. Dusk color includes actual source illumination, not intrinsic albedo.",
+  "walls": {
+    "0": {
+      "workingPixels": [
+        1024,
+        761
+      ],
+      "outputPixels": [
+        2048,
+        1522
+      ],
+      "primaryTrainingRow": 49,
+      "trainingViews": 6,
+      "stereoBoundTexels": 255308,
+      "threeViewConsensusTexels": 245431,
+      "fractionAtlas": 0.314952313978318,
+      "meanBlendWeight": 0.22550533711910248,
+      "alignments": [
+        {
+          "row": 49,
+          "validTexels": 248383,
+          "alignment": null
+        },
+        {
+          "row": 50,
+          "validTexels": 244210,
+          "alignment": {
+            "inliers": 44,
+            "scale": 0.9923317845165542,
+            "absoluteRotationDeg": 0.25785211239115186,
+            "translationPx": 7.533054753044421
+          }
+        },
+        {
+          "row": 51,
+          "validTexels": 243624,
+          "alignment": {
+            "inliers": 31,
+            "scale": 0.9933166803757091,
+            "absoluteRotationDeg": 0.11960778676172243,
+            "translationPx": 9.927876483625877
+          }
+        },
+        {
+          "row": 54,
+          "validTexels": 244642,
+          "alignment": {
+            "inliers": 16,
+            "scale": 1.0042050819642288,
+            "absoluteRotationDeg": 0.16176546024933705,
+            "translationPx": 2.7045694145188413
+          }
+        },
+        {
+          "row": 55,
+          "validTexels": 230744,
+          "alignment": {
+            "inliers": 9,
+            "scale": 0.9927661126586913,
+            "absoluteRotationDeg": 0.19368086271170426,
+            "translationPx": 3.254023316372937
+          }
+        },
+        {
+          "row": 56,
+          "validTexels": 234250,
+          "alignment": {
+            "inliers": 14,
+            "scale": 0.9841955357107565,
+            "absoluteRotationDeg": 0.13053775707527093,
+            "translationPx": 9.569899542226013
+          }
+        }
+      ]
+    },
+    "1": {
+      "workingPixels": [
+        1024,
+        624
+      ],
+      "outputPixels": [
+        2048,
+        1248
+      ],
+      "primaryTrainingRow": 51,
+      "trainingViews": 6,
+      "stereoBoundTexels": 55740,
+      "threeViewConsensusTexels": 54898,
+      "fractionAtlas": 0.08591558994391026,
+      "meanBlendWeight": 0.06464605033397675,
+      "alignments": [
+        {
+          "row": 49,
+          "validTexels": 55138,
+          "alignment": null
+        },
+        {
+          "row": 50,
+          "validTexels": 56451,
+          "alignment": {
+            "inliers": 12,
+            "scale": 1.0082880572996087,
+            "absoluteRotationDeg": 0.3326893471995141,
+            "translationPx": 1.2016134304275294
+          }
+        },
+        {
+          "row": 51,
+          "validTexels": 55617,
+          "alignment": null
+        },
+        {
+          "row": 54,
+          "validTexels": 54897,
+          "alignment": {
+            "inliers": 10,
+            "scale": 0.9944323319272683,
+            "absoluteRotationDeg": 0.048703994094199135,
+            "translationPx": 1.3395373534916681
+          }
+        },
+        {
+          "row": 55,
+          "validTexels": 52029,
+          "alignment": {
+            "inliers": 29,
+            "scale": 1.012811156559821,
+            "absoluteRotationDeg": 0.18858094618045276,
+            "translationPx": 6.124846475465228
+          }
+        },
+        {
+          "row": 56,
+          "validTexels": 57178,
+          "alignment": {
+            "inliers": 22,
+            "scale": 1.020228025337343,
+            "absoluteRotationDeg": 0.4899024635172369,
+            "translationPx": 6.9908086273585655
+          }
+        }
+      ]
+    }
+  }
+}
