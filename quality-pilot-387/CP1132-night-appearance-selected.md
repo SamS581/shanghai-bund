@@ -1,0 +1,7 @@
+# Checkpoint 1132 — selected night appearance and restored physical walkthrough
+
+Following an interruption, the selected CP1124 day, dusk and night scenes and the CP1132 nighttime candidate were recovered from exact archived deltas, with full byte and SHA-256 verification. Four newly rendered physical walking views (north, east, and a matched westward prior/after pair at 1.65 m above supported ground) completed on the restored scenes.
+
+The night-only candidate is now selected. It retains the bounded modern facade illumination texture, source-observed luminous Pearl Tower sphere appearance, and revised night contrast. The observed shell detail is actual texture on unchanged 3D geometry, not a panorama or background. The independent held-out source-region checks from CP1125–1128 and the scene-wide comparison tests informed this selection. The existing 14 route/river objects and 108 physical navigation probes were previously verified unchanged in the exact saved candidate; day and dusk retain their CP1124 scenes. All rejected historic west-only treatments remain excluded.
+
+Nighttime scene realism is still incomplete: the foreground remains visibly dark/noisy, the western facade does not yet have the visual complexity of the true illuminated Bund, and the static crowd is too sparse from some walking angles. These are the next quality priorities. No expansion into ferry or tower interiors.
