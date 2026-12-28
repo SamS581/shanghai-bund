@@ -1,0 +1,5 @@
+# Checkpoint 1103 — actual independent northern context renders
+
+Four actual 480×520 Cycles images, prior and candidate at two wholly withheld camera positions, were produced and visually examined. The newly modeled rounded front and taller back masses visibly restore missing skyline structure. In the fixed candidate roof region, after applying the same per-view Magnolia anchor offset to prior and candidate, dark-silhouette intersection/union changes 0.061→0.891 and 0.065→0.869; RGB MAE 0.2392→0.0511 and 0.1907→0.0527. Unshifted RGB MAE changes 0.2057→0.1300 in the first view and 0.1593→0.1762 in the second. The latter is a regression, so this is not validated absolute registration. All image proof is actual unshifted physical renders. Relative metrics do not establish photorealism; surrounding lower buildings are still blocky and the water/context remain artificial.
+
+The selected scenes remain unchanged pending walking-view and shared geometry validation. Existing mapped context remains intact. Private source imagery and coordinates excluded from repository.
