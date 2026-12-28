@@ -1,0 +1,35 @@
+{
+  "limits": "Separate local source masks and matched physical renders, high-pass metric not proof of realism.",
+  "views": [
+    {
+      "localSourceReserve": 64,
+      "pixels": 56808,
+      "sourceDetailMagnitude": 0.019175714890773115,
+      "prior": {
+        "fixedNeutralPlazaRGBError": 0.07112429291009903,
+        "fixedDetailError": 0.031970471731214235,
+        "renderDetailMagnitude": 0.022851906512907697
+      },
+      "tiles": {
+        "fixedNeutralPlazaRGBError": 0.07112429291009903,
+        "fixedDetailError": 0.031970471731214235,
+        "renderDetailMagnitude": 0.022851906512907697
+      }
+    },
+    {
+      "localSourceReserve": 66,
+      "pixels": 65836,
+      "sourceDetailMagnitude": 0.017686875244717824,
+      "prior": {
+        "fixedNeutralPlazaRGBError": 0.06360535323619843,
+        "fixedDetailError": 0.029709758687564487,
+        "renderDetailMagnitude": 0.021860607226493904
+      },
+      "tiles": {
+        "fixedNeutralPlazaRGBError": 0.06360535323619843,
+        "fixedDetailError": 0.029709758687564487,
+        "renderDetailMagnitude": 0.021860607226493904
+      }
+    }
+  ]
+}
