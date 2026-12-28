@@ -1,0 +1,7 @@
+# CP1010 — native diffuse detail on an existing licensed scanned visitor
+
+A source-licensed anonymous scanned visitor visible from the grounded sign walking view uses a 2,048² packed diffuse texture that was downsampled by the scene-wide 512-pixel cap. The new trial assigns 9,999 of 10,002 original faces to 30 overlapping native-resolution image tiles, each at most 512 pixels. Three faces spanning unhandled UV bounds retain their original material. No geometry, anatomy, pose, placement, source identity or original UV map is modified; only the diffuse sampler receives remapped local UV. The 4,995 vertices and all original loops/UV values were verified exactly.
+
+At the same actual walking-height camera, a 273 × 539 crop of a 1,300 × 976 frame shows a modest improvement in existing beanie, cloth folds, hands and facial texture. Fixed central-region gradient magnitude rises .12792→.13018 and high-pass magnitude .01390→.01421; median brightness is essentially unchanged. Those are diagnostic detail metrics, not a ground-truth comparison to a particular real visitor. The existing scan remains static and some geometry is stylized; no synthetic identity or new person is generated.
+
+The verified exact dusk trial delta is saved privately. This is a texture-fidelity technique to test at closer walking distances and across more existing licensed assets. The source scan texture/pixels remain outside the public repository. The nearby lower plaza native atlas test is underway separately.
