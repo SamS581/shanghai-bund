@@ -1,0 +1,57 @@
+{
+  "limits": "Two whole reserve source images; source green color and projected observed lawn footprint predefine evaluation mask. No individual blade correspondence; static grass appearance only.",
+  "views": {
+    "52": {
+      "eligibleLawnPixels": 3241,
+      "sourceMedianRGB": [
+        0.24705882370471954,
+        0.38823530077934265,
+        0.0470588244497776
+      ],
+      "prior": {
+        "lawnMeanRGBError": 0.18042241036891937,
+        "lawnMedianRGB": [
+          0.3843137323856354,
+          0.4117647111415863,
+          0.4000000059604645
+        ],
+        "wholeCropMeanRGBError": 0.20210735499858856
+      },
+      "candidate": {
+        "lawnMeanRGBError": 0.1804215908050537,
+        "lawnMedianRGB": [
+          0.3843137323856354,
+          0.4117647111415863,
+          0.4000000059604645
+        ],
+        "wholeCropMeanRGBError": 0.20212207734584808
+      }
+    },
+    "53": {
+      "eligibleLawnPixels": 6037,
+      "sourceMedianRGB": [
+        0.2823529541492462,
+        0.4313725531101227,
+        0.06666667014360428
+      ],
+      "prior": {
+        "lawnMeanRGBError": 0.12650182843208313,
+        "lawnMedianRGB": [
+          0.3137255012989044,
+          0.4274509847164154,
+          0.23529411852359772
+        ],
+        "wholeCropMeanRGBError": 0.19182120263576508
+      },
+      "candidate": {
+        "lawnMeanRGBError": 0.13311009109020233,
+        "lawnMedianRGB": [
+          0.2705882489681244,
+          0.3686274588108063,
+          0.2078431397676468
+        ],
+        "wholeCropMeanRGBError": 0.19197075068950653
+      }
+    }
+  }
+}

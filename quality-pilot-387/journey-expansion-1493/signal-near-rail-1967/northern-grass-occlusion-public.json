@@ -1,0 +1,49 @@
+{
+  "limits": "Actual scene ray occlusion of sampled source-confirmed grass points; not proof that occluding objects are incorrect.",
+  "samples": {
+    "52": {
+      "sampled": 400,
+      "visible": 314,
+      "occluderCounts": {
+        "1651 retaining edges and inferred non-notch guard": 43,
+        "1955 service cart roof": 29,
+        "1955 service cart fixed observed rear panel": 9,
+        "1955 service cart rear horizontal edge.001": 2,
+        "1955 service cart body": 2,
+        "1955 service cart rear aluminum edge.001": 1
+      }
+    },
+    "53": {
+      "sampled": 400,
+      "visible": 334,
+      "occluderCounts": {
+        "1651 retaining edges and inferred non-notch guard": 49,
+        "1955 service cart roof": 7,
+        "1955 service cart fixed observed rear panel": 6,
+        "1955 service cart rear horizontal edge.001": 2,
+        "1955 service cart body": 2
+      }
+    },
+    "54": {
+      "sampled": 400,
+      "visible": 342,
+      "occluderCounts": {
+        "1651 retaining edges and inferred non-notch guard": 58
+      }
+    },
+    "55": {
+      "sampled": 400,
+      "visible": 339,
+      "occluderCounts": {
+        "1651 retaining edges and inferred non-notch guard": 61
+      }
+    },
+    "56": {
+      "sampled": 400,
+      "visible": 332,
+      "occluderCounts": {
+        "1651 retaining edges and inferred non-notch guard": 68
+      }
+    }
+  }
+}
