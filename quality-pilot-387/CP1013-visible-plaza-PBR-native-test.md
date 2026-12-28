@@ -1,0 +1,5 @@
+# CP1013 — texture-resolution isolation on visible plaza PBR
+
+Actual material-ray audit showed the rendered plaza uses the 1990 calibrated hybrid and 1992 physical curb extension, rather than the legacy photographic atlas. Their four repeated 2K CC0 pavement maps (color, roughness, displacement, normal) were preserved via 100 packed padded 426-pixel tiles; original texture period and geometry unchanged. An isolated synthetic repeated UV test against the uncapped 1024 texture produced mean 8-bit difference 0.00053 and zero pixel-channel differences above two levels. This is a technical check, not a scene realism result.
+
+Both actual independent reserve views rendered successfully. Source-constrained RGB error rose marginally (0.071124→0.071288 and 0.063605→0.063879), while detail error increased about 1.4–1.9%. Visual improvement was negligible at normal raised-walk distance. Do not select this candidate; keep CP1009 physical scene, retain repeatable bounded native tile technique for nearer assets.
