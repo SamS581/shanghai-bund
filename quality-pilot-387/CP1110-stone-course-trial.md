@@ -1,0 +1,3 @@
+# Checkpoint 1110 — physical stair wall visual courses
+
+Two actual crops of the course-seam and bounded weathering material succeeded. The source-observed horizontal course and vertical joints appear closer to slab geometry; the training and withheld full-crop MAE falls only slightly (0.183515→0.182844, 0.184013→0.182306). Existing geometry is exact and unchanged. Material remains experimental until combined guard/route validation.

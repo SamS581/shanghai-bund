@@ -1,0 +1,5 @@
+# Checkpoint 1113 — eliminate far-east bank sky leaks
+
+Ray audit of bright fragments in the actual day walk found 639 missing physical hits. Existing mapped retaining wall terminates substantially above the modeled water datum. Of those rays, 604 intersect the existing wall XY segment below its bottom yet above the water plane; suspected white gaps are actual missing geometry, not a water shader issue.
+
+A physical continuation reuses mapped wall edges and existing concrete material. 1,368 new quads, 2,756 vertices, about 5,977 m of existing segments extended down to the modeled water level. Thirteen already backed segments excluded; partial overlap clipped. All 604 predicted missing rays now hit the new wall. Two actual translated walking-height day renders confirm the major white strips disappear where the mapped wall exists. In the first fixed bank ROI (4,110 pixels), bright neutral pixels fall from 953 to zero. A separate northern bank gap remains where the compact mapped shoreline ends; do not claim complete coastline or measured tide. No previous land/water/route objects altered. Cross-mode integration pending.

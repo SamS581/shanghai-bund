@@ -1,0 +1,3 @@
+# Checkpoints 1108–1109 — actual northeast context tests
+
+Two translated walking-height views show the first two new physical masses coherently at their distant skyline location; the surrounding low buildings still appear artificial. The third separate medium tower was rendered in both entirely withheld panoramas. Fixed tower-region relative silhouette IoU changes from 0 to 0.890/0.844; anchor-relative RGB MAE from 0.2306/0.2232 to 0.0637/0.0717. Raw unshifted RGB MAE also decreases 0.2324→0.1551 and 0.1931→0.1878. The displayed proof is actual unshifted physical renders. Relative anchor fit does not establish exact absolute position; the incomplete low bank is obvious. Same geometry across modes and night/day appearance tests pending; no selection yet.
