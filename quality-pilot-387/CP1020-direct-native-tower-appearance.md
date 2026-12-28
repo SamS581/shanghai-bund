@@ -1,0 +1,3 @@
+# CP1020 — sample actual original 7680×3840 panoramas directly
+
+The same physical tower mesh and source masks now sample source sphere directions without a projected JPEG intermediate. The denser .22m atlas holds 36,954 corroborated texture samples (not independent geometric evidence). Three actual independent crop comparisons improve the already reconstructed tower by 8.35%, 1.98%, and 4.49% in fixed upper-tower regions; all whole crop errors fall. Visible differences are modest but genuine. The dusk merged scene is selected with these original samples; exact private delta replay and hash verified. This approach is reusable for other source-based distant surfaces without inventing sharpness.

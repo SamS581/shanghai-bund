@@ -3,9 +3,9 @@ training sources constrain the stepped upper silhouette and observed color.
 No existing mapped building is moved; unseen body/caps are inferred. Dusk
 uses recorded appearance on the measured-depth surface, not a camera billboard.
 Day/night are approximate physical material modes, not independently fitted."""
-import bpy,numpy as np,json,sys,hashlib
+import bpy,numpy as np,json,sys,hashlib,os
 from pathlib import Path
-R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';mode=sys.argv[-1];assert mode in ('day','dusk','night');D=json.loads((R/'missing-landward-tower-geometric-panels-private.json').read_text());P=R/'missing-landward-tower-native-textures-private';s=bpy.context.scene;assert '2004 measured missing distant landward tower' not in bpy.data.objects;V=[];F=[]
+R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';mode=sys.argv[-1];assert mode in ('day','dusk','night');D=json.loads((R/'missing-landward-tower-geometric-panels-private.json').read_text());P=R/('missing-landward-tower-direct-native-textures-private' if os.environ.get('BUND_TOWER_NATIVE_DIRECT')=='1' else 'missing-landward-tower-native-textures-private');s=bpy.context.scene;assert '2004 measured missing distant landward tower' not in bpy.data.objects;V=[];F=[]
 for panel in D['faces']:
  base=len(V);V.extend([(float(x),-float(z),float(y))for x,y,z in panel]);F.append(tuple(range(base,len(V))))
 m=bpy.data.meshes.new('Six-view source-fit faceted distant tower with inferred body closure');m.from_pydata(V,[],F);m.update();o=bpy.data.objects.new('2004 measured missing distant landward tower',m);s.collection.objects.link(o);uv=m.uv_layers.new(name='fixed geographic tower panel coordinates');
@@ -19,4 +19,5 @@ for j,role in enumerate(D['roles']):
  if len(m.polygons[j].loop_indices)==4:
   for k,l in enumerate(m.polygons[j].loop_indices):uv.data[l].uv=((0,0),(1,0),(1,1),(0,1))[k]
 # Nothing in current scene was removed or displaced; all new faces static.
-rep={'mode':mode,'faces':len(F),'vertices':len(V),'geometrySHA256':hashlib.sha256(np.array(V,dtype='<f8').tobytes()+np.array([k for f in F for k in f],dtype='<i4').tobytes()).hexdigest(),'visibleSourceTexturedPanels':sum(x=='visible'for x in D['roles']),'limits':'Physical measured upper tower silhouette and faceted source-correlated faces, inferred hidden body and rear. Dusk recorded-view appearance only on corroborated texels, approximate day/night physical color. No observed lower geometry claim.'};print(rep,flush=True);(R/f'missing-landward-tower-build-{mode}-public.json').write_text(json.dumps(rep,indent=2));bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(R/f'signal-{mode}-missing-landward-tower-2004-trial.blend'),compress=False)
+rep={'mode':mode,'faces':len(F),'vertices':len(V),'geometrySHA256':hashlib.sha256(np.array(V,dtype='<f8').tobytes()+np.array([k for f in F for k in f],dtype='<i4').tobytes()).hexdigest(),'visibleSourceTexturedPanels':sum(x=='visible'for x in D['roles']),'limits':'Physical measured upper tower silhouette and faceted source-correlated faces, inferred hidden body and rear. Dusk recorded-view appearance only on corroborated texels, approximate day/night physical color. No observed lower geometry claim.'};print(rep,flush=True);(R/f'missing-landward-tower-build-{mode}-public.json').write_text(json.dumps(rep,indent=2));bpy.context.preferences.filepaths.save_version=0
+if os.environ.get('BUND_DEFER_SAVE')!='1':bpy.ops.wm.save_as_mainfile(filepath=str(R/f'signal-{mode}-missing-landward-tower-2004-trial.blend'),compress=False)

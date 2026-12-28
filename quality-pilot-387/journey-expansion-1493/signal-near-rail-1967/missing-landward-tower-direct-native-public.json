@@ -1,0 +1,84 @@
+{
+  "originalSourceDimensions": [
+    7680,
+    3840
+  ],
+  "trainingSources": 6,
+  "directSampleM": 0.22,
+  "observedTexels": 36954,
+  "panels": [
+    {
+      "panel": 0,
+      "dimensions": [
+        25,
+        590
+      ],
+      "twoViewTexels": 3464,
+      "threePlusViewTexels": 3245
+    },
+    {
+      "panel": 1,
+      "dimensions": [
+        46,
+        590
+      ],
+      "twoViewTexels": 6825,
+      "threePlusViewTexels": 6621
+    },
+    {
+      "panel": 2,
+      "dimensions": [
+        51,
+        590
+      ],
+      "twoViewTexels": 8073,
+      "threePlusViewTexels": 7750
+    },
+    {
+      "panel": 3,
+      "dimensions": [
+        35,
+        590
+      ],
+      "twoViewTexels": 5448,
+      "threePlusViewTexels": 5312
+    },
+    {
+      "panel": 4,
+      "dimensions": [
+        68,
+        590
+      ],
+      "twoViewTexels": 10001,
+      "threePlusViewTexels": 9540
+    },
+    {
+      "panel": 8,
+      "dimensions": [
+        46,
+        33
+      ],
+      "twoViewTexels": 1223,
+      "threePlusViewTexels": 1090
+    },
+    {
+      "panel": 9,
+      "dimensions": [
+        51,
+        33
+      ],
+      "twoViewTexels": 1019,
+      "threePlusViewTexels": 997
+    },
+    {
+      "panel": 10,
+      "dimensions": [
+        35,
+        33
+      ],
+      "twoViewTexels": 901,
+      "threePlusViewTexels": 892
+    }
+  ],
+  "limits": "Exact same physical geometry and source training visibility gate; direct original panorama resampling rather than intermediate projected JPEG. Atlas sample density not independent stereo count; true source angular detail remains limited."
+}

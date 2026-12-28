@@ -1,0 +1,44 @@
+{
+  "views": [
+    {
+      "view": 1,
+      "fixedUpperTowerPixels": 1540,
+      "candidate": {
+        "fixedTowerRGBError": 0.08803752064704895,
+        "wholeCropRGBError": 0.10113957524299622
+      },
+      "directnative": {
+        "fixedTowerRGBError": 0.08068330585956573,
+        "wholeCropRGBError": 0.0998639166355133
+      },
+      "fixedTowerErrorReductionPercent": 8.353500568203165
+    },
+    {
+      "view": 2,
+      "fixedUpperTowerPixels": 1564,
+      "candidate": {
+        "fixedTowerRGBError": 0.0733739510178566,
+        "wholeCropRGBError": 0.09747406840324402
+      },
+      "directnative": {
+        "fixedTowerRGBError": 0.07191883027553558,
+        "wholeCropRGBError": 0.09736376255750656
+      },
+      "fixedTowerErrorReductionPercent": 1.9831571315641616
+    },
+    {
+      "view": 3,
+      "fixedUpperTowerPixels": 1905,
+      "candidate": {
+        "fixedTowerRGBError": 0.07649631798267365,
+        "wholeCropRGBError": 0.10609445720911026
+      },
+      "directnative": {
+        "fixedTowerRGBError": 0.07306262850761414,
+        "wholeCropRGBError": 0.10539886355400085
+      },
+      "fixedTowerErrorReductionPercent": 4.488699019261599
+    }
+  ],
+  "limits": "Actual matched calibrated physical-render crops and three separate source photographs. Fixed approximate silhouette mask chosen in source image independently from rendered candidate. Source resolution/display differs; 2\u00d7 nearest display magnification only."
+}
