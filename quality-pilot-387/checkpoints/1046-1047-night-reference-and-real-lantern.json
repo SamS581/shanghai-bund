@@ -1,0 +1,474 @@
+{
+  "checkpoints": [
+    1046,
+    1047
+  ],
+  "reports": {
+    "upper-lantern-front-native-fit-public.json": {
+      "target": "front",
+      "trainingPhotos": 8,
+      "reservePhotos": 3,
+      "trainingMedianNativePx": 4.00532596666305,
+      "reserveMedianNativePx": 5.388301907752508,
+      "reserveMaximumNativePx": 12.521818302903196,
+      "physicalDiffuserHeightM": 0.7353640373086701,
+      "limits": "Manual same-instance native source cap and luminous lower edge, vertical axis and uncertain calibration. No measured lamp intensity."
+    },
+    "upper-lantern-front-actual-duplicate-public.json": {
+      "physicalHeightM": 5.124852242609098,
+      "supportSampleCount": 5,
+      "supportHeightRangeM": 0.00807332992553711,
+      "minimumRouteCenterClearanceM": 4.038099922720588,
+      "nearestExistingLightM": 9.246918935178268,
+      "nearFixtureCount": 1,
+      "limits": "Source-calibrated approximate physical cap, five actual scene deck rays, existing fixture/lighting and route clearance. No surveyed geometry or real photometry.",
+      "actualNearbyFixtureSurfaceDistanceM": 33.12068737674684,
+      "actualDuplicateWithin1M": false
+    },
+    "upper-lantern-front-build-dusk-public.json": {
+      "mode": "dusk",
+      "heightM": 5.119852242609099,
+      "measuredDiffuserHeightM": 0.7353640373086701,
+      "modeledAreaEnergyW": 28,
+      "deckSupportCount": 5,
+      "geometrySHA256": "3740b82695fc09e947c0b22a487b0d668f37c99b1e882fcff6af055e7b9c7850",
+      "limits": "Approximate source-confirmed physical lamp position and cap/bottom axis, fixture width and metal profile modeled; actual fixture ground support, clear centerline. Light energy is modeled and not measured. No existing route or fixture removed."
+    },
+    "upper-lantern-front-render-evaluation-public.json": {
+      "views": [
+        {
+          "reserveOrdinal": 1,
+          "fixedFixtureRegionPixels": 700,
+          "prior": {
+            "fixedFixtureRGBError": 0.25923062558356674,
+            "wholeCropRGBError": 0.18764220225127087
+          },
+          "candidate": {
+            "fixedFixtureRGBError": 0.2369281045751634,
+            "wholeCropRGBError": 0.18755936819172114
+          },
+          "fixedFixtureErrorReductionPercent": 8.603351150427175
+        },
+        {
+          "reserveOrdinal": 2,
+          "fixedFixtureRegionPixels": 3984,
+          "prior": {
+            "fixedFixtureRGBError": 0.06245472084416095,
+            "wholeCropRGBError": 0.0532060866013072
+          },
+          "candidate": {
+            "fixedFixtureRGBError": 0.10336542247421056,
+            "wholeCropRGBError": 0.058475603667392885
+          },
+          "fixedFixtureErrorReductionPercent": -65.50457848035431
+        },
+        {
+          "reserveOrdinal": 3,
+          "fixedFixtureRegionPixels": 6976,
+          "prior": {
+            "fixedFixtureRGBError": 0.06332130329195898,
+            "wholeCropRGBError": 0.04592075163398692
+          },
+          "candidate": {
+            "fixedFixtureRGBError": 0.07731044252563411,
+            "wholeCropRGBError": 0.049539329157588956
+          },
+          "fixedFixtureErrorReductionPercent": -22.09231097025064
+        }
+      ],
+      "limits": "Source-defined local cap/diffuser and pole region, includes nearby appearance; calibrated approximate source direction and physical rendered geometry, exposure unknown. Not exact photometry."
+    },
+    "northern-night-expanded-reference-palette-public.json": {
+      "sourceViews": [
+        {
+          "sourceOrdinal": 1,
+          "referenceGroup": "nearby plaza",
+          "pavement": {
+            "medianEncodedLuma": 0.1632541228175163,
+            "p10EncodedLuma": 0.08932627663612366,
+            "p90EncodedLuma": 0.32622981427907943,
+            "medianEncodedRGB": [
+              0.1764705926179886,
+              0.16078431904315948,
+              0.13333334028720856
+            ],
+            "pixels": 86528
+          },
+          "pool": {
+            "medianEncodedLuma": 0.312498833629489,
+            "p10EncodedLuma": 0.19601568949222567,
+            "p90EncodedLuma": 0.3651623609781265,
+            "medianEncodedRGB": [
+              0.33725491166114807,
+              0.3137255012989044,
+              0.23529411852359772
+            ],
+            "pixels": 24472
+          },
+          "sky": {
+            "medianEncodedLuma": 0.052679216540604826,
+            "p10EncodedLuma": 0.0313725508749485,
+            "p90EncodedLuma": 0.07901333607435226,
+            "medianEncodedRGB": [
+              0.05098039284348488,
+              0.05098039284348488,
+              0.062745101749897
+            ],
+            "pixels": 71001
+          },
+          "poolToPavementEncodedMedianRatio": 1.9141864734331813
+        },
+        {
+          "sourceOrdinal": 2,
+          "referenceGroup": "nearby plaza",
+          "pavement": {
+            "medianEncodedLuma": 0.20609725751876834,
+            "p10EncodedLuma": 0.1453184370741248,
+            "p90EncodedLuma": 0.34919295016527174,
+            "medianEncodedRGB": [
+              0.2235294133424759,
+              0.2078431397676468,
+              0.16078431904315948
+            ],
+            "pixels": 67914
+          },
+          "pool": {
+            "medianEncodedLuma": 0.33405726479291914,
+            "p10EncodedLuma": 0.160485495531559,
+            "p90EncodedLuma": 0.42282196538448336,
+            "medianEncodedRGB": [
+              0.3607843220233917,
+              0.3333333432674408,
+              0.2549019753932953
+            ],
+            "pixels": 23152
+          },
+          "sky": {
+            "medianEncodedLuma": 0.05546823598220944,
+            "p10EncodedLuma": 0.03167137399055064,
+            "p90EncodedLuma": 0.08293490446805953,
+            "medianEncodedRGB": [
+              0.054901961237192154,
+              0.054901961237192154,
+              0.07058823853731155
+            ],
+            "pixels": 66010
+          },
+          "poolToPavementEncodedMedianRatio": 1.6208719553800859
+        },
+        {
+          "sourceOrdinal": 3,
+          "referenceGroup": "nearby plaza",
+          "pavement": {
+            "medianEncodedLuma": 0.1803294159173965,
+            "p10EncodedLuma": 0.14865333883613346,
+            "p90EncodedLuma": 0.22656549159288406,
+            "medianEncodedRGB": [
+              0.19607843458652496,
+              0.18039216101169586,
+              0.14509804546833038
+            ],
+            "pixels": 90177
+          },
+          "pool": {
+            "medianEncodedLuma": 0.1962988267302513,
+            "p10EncodedLuma": 0.1456172605857253,
+            "p90EncodedLuma": 0.26129334648549557,
+            "medianEncodedRGB": [
+              0.21176470816135406,
+              0.19607843458652496,
+              0.16470588743686676
+            ],
+            "pixels": 42667
+          },
+          "sky": {
+            "medianEncodedLuma": 0.05938980437591672,
+            "p10EncodedLuma": 0.035860393744707106,
+            "p90EncodedLuma": 0.08291921819448471,
+            "medianEncodedRGB": [
+              0.05882352963089943,
+              0.05882352963089943,
+              0.07058823853731155
+            ],
+            "pixels": 50784
+          },
+          "poolToPavementEncodedMedianRatio": 1.0885568820350968
+        },
+        {
+          "sourceOrdinal": 4,
+          "referenceGroup": "adjacent shore (not exact target camera)",
+          "pavement": {
+            "medianEncodedLuma": 0.24953805306851864,
+            "p10EncodedLuma": 0.13498981023877857,
+            "p90EncodedLuma": 0.4537364733457565,
+            "medianEncodedRGB": [
+              0.24705882370471954,
+              0.2549019753932953,
+              0.1921568661928177
+            ],
+            "pixels": 110414
+          },
+          "pool": {
+            "medianEncodedLuma": 0.46550117852687833,
+            "p10EncodedLuma": 0.38174353646039966,
+            "p90EncodedLuma": 0.5517757108390332,
+            "medianEncodedRGB": [
+              0.4588235318660736,
+              0.47843137383461,
+              0.37254902720451355
+            ],
+            "pixels": 30541
+          },
+          "sky": {
+            "medianEncodedLuma": 0.29825961986780164,
+            "p10EncodedLuma": 0.21620549221038815,
+            "p90EncodedLuma": 0.3904015751600265,
+            "medianEncodedRGB": [
+              0.3137255012989044,
+              0.29411765933036804,
+              0.2666666805744171
+            ],
+            "pixels": 67620
+          },
+          "poolToPavementEncodedMedianRatio": 1.8654516728118422
+        },
+        {
+          "sourceOrdinal": 5,
+          "referenceGroup": "adjacent shore (not exact target camera)",
+          "pavement": {
+            "medianEncodedLuma": 0.25150903017520904,
+            "p10EncodedLuma": 0.12631294801086188,
+            "p90EncodedLuma": 0.42823608270883556,
+            "medianEncodedRGB": [
+              0.24705882370471954,
+              0.25882354378700256,
+              0.1921568661928177
+            ],
+            "pixels": 111958
+          },
+          "pool": {
+            "medianEncodedLuma": 0.474733334839344,
+            "p10EncodedLuma": 0.35038667558431624,
+            "p90EncodedLuma": 0.5741929644048214,
+            "medianEncodedRGB": [
+              0.46666666865348816,
+              0.48627451062202454,
+              0.37254902720451355
+            ],
+            "pixels": 33088
+          },
+          "sky": {
+            "medianEncodedLuma": 0.3150784423947334,
+            "p10EncodedLuma": 0.2229474525928497,
+            "p90EncodedLuma": 0.4021662803411484,
+            "medianEncodedRGB": [
+              0.3333333432674408,
+              0.3137255012989044,
+              0.2823529541492462
+            ],
+            "pixels": 65849
+          },
+          "poolToPavementEncodedMedianRatio": 1.8875399205691739
+        },
+        {
+          "sourceOrdinal": 6,
+          "referenceGroup": "adjacent shore (not exact target camera)",
+          "pavement": {
+            "medianEncodedLuma": 0.2635568757623434,
+            "p10EncodedLuma": 0.13891137863248587,
+            "p90EncodedLuma": 0.38931922228336335,
+            "medianEncodedRGB": [
+              0.25882354378700256,
+              0.2705882489681244,
+              0.20392157137393951
+            ],
+            "pixels": 111958
+          },
+          "pool": {
+            "medianEncodedLuma": 0.480888628590107,
+            "p10EncodedLuma": 0.34646510719060897,
+            "p90EncodedLuma": 0.6041451194822788,
+            "medianEncodedRGB": [
+              0.4745098054409027,
+              0.4941176474094391,
+              0.3764705955982208
+            ],
+            "pixels": 35168
+          },
+          "sky": {
+            "medianEncodedLuma": 0.3257105986237526,
+            "p10EncodedLuma": 0.2363796086549759,
+            "p90EncodedLuma": 0.4127984365701675,
+            "medianEncodedRGB": [
+              0.34117648005485535,
+              0.32549020648002625,
+              0.29019609093666077
+            ],
+            "pixels": 64239
+          },
+          "poolToPavementEncodedMedianRatio": 1.8246104458444778
+        }
+      ],
+      "currentPhysicalWalkingReference": {
+        "pavement": {
+          "medianEncodedLuma": 0.1534760841846466,
+          "p10EncodedLuma": 0.07786510084867478,
+          "p90EncodedLuma": 0.20415294390916824,
+          "medianEncodedRGB": [
+            0.16470588743686676,
+            0.15294118225574493,
+            0.14901961386203766
+          ],
+          "pixels": 46142
+        },
+        "sky": {
+          "medianEncodedLuma": 0.06387765070199966,
+          "p10EncodedLuma": 0.045103530448675155,
+          "p90EncodedLuma": 0.07956392427682876,
+          "medianEncodedRGB": [
+            0.062745101749897,
+            0.062745101749897,
+            0.0784313753247261
+          ],
+          "pixels": 25480
+        }
+      },
+      "limits": "Encoded appearance from several source cameras and unrelated exposure/atmosphere. Ground pools and sky are broad manually chosen masks, not matched source-pixel or photometric calibration. Adjacent southern shore used only as visual lighting reference."
+    },
+    "northern-balcony-visible-density-public.json": {
+      "views": [
+        {
+          "trainingViewOrdinal": 1,
+          "sourceApproximateVisibleFeet": 30,
+          "sourceWalkableRayMatchCount": 24,
+          "actualCurrentVisibleScans": 30,
+          "approximateDeficitVsSupportedFeet": 0
+        },
+        {
+          "trainingViewOrdinal": 2,
+          "sourceApproximateVisibleFeet": 19,
+          "sourceWalkableRayMatchCount": 9,
+          "actualCurrentVisibleScans": 25,
+          "approximateDeficitVsSupportedFeet": 0
+        }
+      ],
+      "limits": "Approximate count from visible existing scene scan bodies, source anonymous foot marks and actual ray intersection. No individual identity/pose transfer, uncertain occlusions and pedestrians cropped."
+    },
+    "northern-balcony-density-depth-bins-public.json": {
+      "views": [
+        {
+          "viewOrdinal": 1,
+          "uniqueVisibleScanCenters": 30,
+          "bins": [
+            {
+              "distanceM": [
+                0,
+                10
+              ],
+              "sourceSupported": 0,
+              "visibleUniqueScanCenters": 3
+            },
+            {
+              "distanceM": [
+                10,
+                20
+              ],
+              "sourceSupported": 12,
+              "visibleUniqueScanCenters": 6
+            },
+            {
+              "distanceM": [
+                20,
+                35
+              ],
+              "sourceSupported": 10,
+              "visibleUniqueScanCenters": 9
+            },
+            {
+              "distanceM": [
+                35,
+                60
+              ],
+              "sourceSupported": 2,
+              "visibleUniqueScanCenters": 10
+            },
+            {
+              "distanceM": [
+                60,
+                100
+              ],
+              "sourceSupported": 0,
+              "visibleUniqueScanCenters": 2
+            }
+          ]
+        },
+        {
+          "viewOrdinal": 2,
+          "uniqueVisibleScanCenters": 25,
+          "bins": [
+            {
+              "distanceM": [
+                0,
+                10
+              ],
+              "sourceSupported": 1,
+              "visibleUniqueScanCenters": 2
+            },
+            {
+              "distanceM": [
+                10,
+                20
+              ],
+              "sourceSupported": 8,
+              "visibleUniqueScanCenters": 6
+            },
+            {
+              "distanceM": [
+                20,
+                35
+              ],
+              "sourceSupported": 0,
+              "visibleUniqueScanCenters": 12
+            },
+            {
+              "distanceM": [
+                35,
+                60
+              ],
+              "sourceSupported": 0,
+              "visibleUniqueScanCenters": 5
+            },
+            {
+              "distanceM": [
+                60,
+                100
+              ],
+              "sourceSupported": 0,
+              "visibleUniqueScanCenters": 0
+            }
+          ]
+        }
+      ],
+      "limits": "Approximate physical distance distribution, clustering scan centers 0.65m; visibility and source projected feet limited."
+    }
+  },
+  "nightReferences": {
+    "metadataNearby": 68,
+    "nightMatchesImmediateRoute": 0,
+    "expandedMetadata": 327,
+    "nightMatchesExpanded": 40,
+    "verifiedPreviews": 22,
+    "verifiedOriginals": 6,
+    "originalResolution": [
+      4032,
+      3024
+    ],
+    "sourceGroups": [
+      "nearby plaza, new orientations",
+      "adjacent southern shoreline, visual appearance only"
+    ],
+    "attribution": "Mapillary CC BY-SA 4.0, individual contributor and source attribution retained with private source files."
+  },
+  "decision": "The source-confirmed missing forward lantern is a genuine physical fixture with actual deck support and no duplicate. Actual three source crop renders show plausible yellow shape but pose mismatch and RGB region error mixed. Actual walking/night test pending. Newly recovered night references indicate current dark sky already plausible for nearby plaza, but current brighter pavement regions lack authentic localized warm pools. Adjacent hazy photos are not exact target poses. No global exposure adjustment or inferred extra crowd count selected.",
+  "privacy": "Source IDs, coordinates, images, access tokens and derivatives excluded from repository."
+}
