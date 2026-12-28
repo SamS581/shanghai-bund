@@ -1,0 +1,17 @@
+{
+  "limits": "Fixed measured guard span projected into local reserve photo (not used to fit rail); holdout not necessarily globally withheld; area includes real background and possible moving people. Guard profile inferred.",
+  "regionPixels": 8162,
+  "sourceDarkFraction": 0.3673119333496692,
+  "native-tiles": {
+    "fixedRegionRGBError": 0.21236370503902435,
+    "darkFraction": 0.010659152168586131,
+    "darkMaskIoU": 0.011475409836065573,
+    "wholeFrameRGBError": 0.13794752955436707
+  },
+  "far-guard": {
+    "fixedRegionRGBError": 0.20198625326156616,
+    "darkFraction": 0.039328595932369516,
+    "darkMaskIoU": 0.0320273631840796,
+    "wholeFrameRGBError": 0.13756325840950012
+  }
+}
