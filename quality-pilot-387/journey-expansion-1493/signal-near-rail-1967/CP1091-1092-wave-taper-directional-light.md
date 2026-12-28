@@ -1,0 +1,5 @@
+# Checkpoints 1091–1092: tapered wave patch and directional lamp trial
+
+The extended wave mesh tapers its height gradually over the outer 45 m and lateral 12 m. Actual training crop high-pass RMS 0.01870 and directional ratio 2.61, prior 0.01346/1.29 and source 0.04726/2.83. The hard boundary is softened visibly, though remaining ripples are still too smooth and regular. Additional independent source views required before selection.
+
+A directional visual area beneath the measured shade uses the same direct-ray-confirmed position. On actual walk 60 lower mean luminance rises 0.3360→0.4279, p90 0.6477→0.6785, and clipping 0.624%→0.698%, substantially less clipping than the earlier point trial. On walk 66 lower mean is effectively unchanged (0.1731→0.1728), p90 0.280→0.295. This confirms localized visual illumination but pole glare persists and the near ground appears too bright compared with nearby night imagery. Do not select the 520 setting. No physical luminaire photometry or absolute measured luminance claim. Current selected scene unchanged. Both actual proofs retained privately with owner.
