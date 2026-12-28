@@ -1,0 +1,7 @@
+# Checkpoint 1124 — vertical northern mass selected across lighting modes
+
+The source-supported vertical gray skyline candidate replaces a gap in the previous scenic context. Its 256 vertices and 316 faces, including the public mapped-base podium and bounded upper shaft, have the same world geometry hash in day, dusk and night. 11,404 upper-facade texels were supported by training photographs; remaining portions use median fallback and inferred day/night appearance. Actual walking-height renders completed in all three modes. Fourteen retained route/river objects and the same 108 physical navigation probes per mode are unchanged. Exact binary delta replay and full byte comparison passed for all three selected scene files, with owner-only archives verified.
+
+A separate night-appearance test is now in progress: 2,266 upper facade texels on 59 faces passed physical ray visibility and conservative source-image bounds using just one nearby real nighttime photograph. A second photograph is held out of appearance transfer. These are sample counts, not a confirmed quality increase; the real-render test is required before selection. The Pearl Tower's actual source-observed blue, pink and gold night color families are also being tested in the existing fixed landmark geometry. No changes were made to the walkable route.
+
+Public footprint: © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright. Private source imagery is not embedded in this public report.
