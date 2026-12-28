@@ -1,0 +1,33 @@
+{
+  "corroboratedRoadTexels": 2439,
+  "corroboratedRoadM2": 62.4384,
+  "candidatePaintTexels": 99,
+  "candidatePaintM2": 2.5344,
+  "lineLikeComponents": [
+    {
+      "areaM2": 0.1792,
+      "lengthM": 1.183750477600013,
+      "widthM": 0.3856812892448527,
+      "meanLuma": 0.47501835227012634
+    },
+    {
+      "areaM2": 0.8704000000000001,
+      "lengthM": 2.9578255795851556,
+      "widthM": 0.5782779932907636,
+      "meanLuma": 0.5473780632019043
+    },
+    {
+      "areaM2": 0.9728,
+      "lengthM": 2.8218830993029655,
+      "widthM": 0.6820615432774314,
+      "meanLuma": 0.6131917238235474
+    },
+    {
+      "areaM2": 0.512,
+      "lengthM": 2.8175923554044378,
+      "widthM": 0.4587299409823903,
+      "meanLuma": 0.5708182454109192
+    }
+  ],
+  "limits": "Two separated training images corroborate a color; current physical road depth visibility and neutral materials only. Thin high-contrast components are candidate road paint, not measured lane geometry; visual inspection and independent holdout required."
+}
