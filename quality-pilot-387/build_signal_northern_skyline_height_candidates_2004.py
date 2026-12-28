@@ -7,10 +7,12 @@ from pathlib import Path
 from mathutils import Vector
 from mathutils.geometry import tessellate_polygon
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967'
-def build(mode='dusk'):
+def build(mode='dusk',ids=None):
  Q=json.load(open(R/'northern-missing-skyline-textured-candidates-private.json'));out=[]
  for q in Q:
-  id=q['publicOSMWay'];name=f'2004 northern skyline height candidate {id}'
+  id=q['publicOSMWay']
+  if ids is not None and id not in ids:continue
+  name=f'2004 northern skyline height candidate {id}'
   assert not any(str(id)in o.name and not o.hide_render for o in bpy.context.scene.objects),('duplicate existing mapped actor',id)
   P=np.array(q['baseWithoutClosingVertex']);n=len(P);V=np.r_[np.c_[P,np.full(n,-3.4)],np.c_[P,np.full(n,q['height'])]];F=[(i,(i+1)%n,(i+1)%n+n,i+n)for i in range(n)]
   pts=[Vector((x,y,0.))for x,y in P];tris=tessellate_polygon([pts]);coords=np.array([tuple(v)for v in pts]);T=[tuple(int(v)if isinstance(v,int)else int(np.argmin(np.linalg.norm(coords-np.array(tuple(v)),axis=1)))for v in f)for f in tris];F += [tuple(k+n for k in f)for f in T]+[tuple(reversed(f))for f in T]
