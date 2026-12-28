@@ -27,4 +27,5 @@ def build():
   else:mul.inputs[1].default_value=c.default_value
   L.new(mul.outputs[0],c)
  obj.material_slots[0].link='OBJECT';obj.material_slots[0].material=m
- return dict(stripeCount=len(D['stripes']),trainingCrossBins=[q['crossBins'] for q in D['stripes']],geometryChanged=False,limits=D['limits'])
+ return dict(stripeCount=len(D['stripes']),trainingViewCounts=[len(q.get('trainingCalibration',[])) for q in D['stripes']],geometryChanged=False,limits=D['limits'])
+
