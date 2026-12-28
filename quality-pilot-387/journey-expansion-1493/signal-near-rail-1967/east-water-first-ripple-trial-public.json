@@ -1,0 +1,102 @@
+{
+  "checkpoint": 1052,
+  "status": "rejected first trial; keep selected physical water unchanged",
+  "trainingViews": [
+    {
+      "trainingOrdinal": 1,
+      "pixels": 56453,
+      "source": {
+        "medianRgb": [
+          0.7215686440467834,
+          0.6784313917160034,
+          0.6313725709915161
+        ],
+        "highpassRMS": 0.02715453691780567,
+        "verticalHorizontalGradientRatio": 2.5667909044332182
+      },
+      "prior": {
+        "medianRgb": [
+          0.7411764860153198,
+          0.6784313917160034,
+          0.6235294342041016
+        ],
+        "highpassRMS": 0.019450554624199867,
+        "verticalHorizontalGradientRatio": 1.630613356558535
+      },
+      "ripples": {
+        "medianRgb": [
+          0.7333333492279053,
+          0.6745098233222961,
+          0.6196078658103943
+        ],
+        "highpassRMS": 0.019528860226273537,
+        "verticalHorizontalGradientRatio": 2.1086639687727233
+      }
+    },
+    {
+      "trainingOrdinal": 2,
+      "pixels": 78995,
+      "source": {
+        "medianRgb": [
+          0.7137255072593689,
+          0.6784313917160034,
+          0.6352941393852234
+        ],
+        "highpassRMS": 0.04267080873250961,
+        "verticalHorizontalGradientRatio": 2.80376367802435
+      },
+      "prior": {
+        "medianRgb": [
+          0.7215686440467834,
+          0.6627451181411743,
+          0.615686297416687
+        ],
+        "highpassRMS": 0.035241104662418365,
+        "verticalHorizontalGradientRatio": 3.149465719758894
+      },
+      "ripples": {
+        "medianRgb": [
+          0.7176470756530762,
+          0.6627451181411743,
+          0.615686297416687
+        ],
+        "highpassRMS": 0.03529256954789162,
+        "verticalHorizontalGradientRatio": 3.4962947783994553
+      }
+    },
+    {
+      "trainingOrdinal": 3,
+      "pixels": 7755,
+      "source": {
+        "medianRgb": [
+          0.7647058963775635,
+          0.7098039388656616,
+          0.6431372761726379
+        ],
+        "highpassRMS": 0.05032188445329666,
+        "verticalHorizontalGradientRatio": 2.864630420466558
+      },
+      "prior": {
+        "medianRgb": [
+          0.7529411911964417,
+          0.6941176652908325,
+          0.6235294342041016
+        ],
+        "highpassRMS": 0.012411143630743027,
+        "verticalHorizontalGradientRatio": 0.4612789714021049
+      },
+      "ripples": {
+        "medianRgb": [
+          0.7450980544090271,
+          0.6901960968971252,
+          0.6235294342041016
+        ],
+        "highpassRMS": 0.012492341920733452,
+        "verticalHorizontalGradientRatio": 0.9231609169440226
+      }
+    }
+  ],
+  "reserveViewsEvaluated": 0,
+  "physicalNormalChangeOnly": true,
+  "limits": "Three same-camera actual physical color/texture comparisons with source-defined water-only masks, dynamic individual ripples not phase-matched. Directionality partially improved but high-pass energy barely changed and actual images remain too smooth. No independent reserve test or selection justified. Stronger bounded physical trial prepared."
+}

@@ -1,0 +1,20 @@
+{
+  "checkpoint": 1053,
+  "status": "source-confirmed guard position has actual receiving deck; initial physical guard candidate prepared, not selected",
+  "sourceCurvedGuardSpanM": 5.24915,
+  "sourceLowerStraightLengthM": 4.17693,
+  "supportedKeypoints": 3,
+  "deckHeightRangeM": [
+    -2.9735050201416016,
+    -2.9532482624053955
+  ],
+  "existingGuardType": "Existing grouped straight inferred guard and retaining wall; actual source shows closer curved front guard with a separate farther lower rail. Need physical render and identify safe local changes, not delete entire old guard or route.",
+  "sourceRightLamp": {
+    "actualNearestExistingLightM": 35.200988272667416,
+    "actualNearestFixtureSurfaceM": 57.817909240722656,
+    "centerAxisDeckSupportRays": 0,
+    "floorBoundaryGapMApprox": 0.25,
+    "status": "No duplicate nearby; source-axis deck support absent at exact foot. Do not add floating lamp. Reconstruct verified plinth/edge before consideration."
+  },
+  "limits": "Actual scene ray support at measured guard positions. Existing deck and rail components remain unchanged until diagnostic candidate validation."
+}
