@@ -1,0 +1,128 @@
+{
+  "limits": "Native parametric reference beam angles; inferred model mount, aim and render power. No exact installed lighting or electrical consumption claim, no proprietary IES redistribution. No change to sky/exposure or existing lights.",
+  "sourceReferences": [
+    "https://www.fmsp.com/projects/shanghai-bund/",
+    "https://www.signify.com/global/our-company/news/press-releases/2019/20190321-signify-illuminates-shanghai-bund-with-tunable-white-led-to-show-historic-buildings-in-the-best-light"
+  ],
+  "addedLightCount": 13,
+  "variant": "narrow",
+  "lights": [
+    {
+      "wall": 0,
+      "station": 0,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 13.974671593613541
+    },
+    {
+      "wall": 0,
+      "station": 1,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 13.974671593613541
+    },
+    {
+      "wall": 0,
+      "station": 2,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 13.974712916856326
+    },
+    {
+      "wall": 0,
+      "station": 3,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 13.974711824970592
+    },
+    {
+      "wall": 0,
+      "station": 4,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 13.974669241360456
+    },
+    {
+      "wall": 0,
+      "station": 5,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 13.97467814494552
+    },
+    {
+      "wall": 0,
+      "station": 6,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 13.97467814494552
+    },
+    {
+      "wall": 1,
+      "station": 0,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 10.542713921185538
+    },
+    {
+      "wall": 1,
+      "station": 1,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 10.542700390617535
+    },
+    {
+      "wall": 1,
+      "station": 2,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 10.54269841891
+    },
+    {
+      "wall": 1,
+      "station": 3,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 10.542694438745134
+    },
+    {
+      "wall": 1,
+      "station": 4,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 10.542704931903812
+    },
+    {
+      "wall": 1,
+      "station": 5,
+      "level": "upper",
+      "beamDegrees": 13,
+      "colorTemperatureK": 2700,
+      "inferredRenderEnergyW": 1900.0,
+      "rayHitDistanceM": 10.542722243331347
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "limits": "Equal actual renderer camera/exposure with ray-defined facade and pavement regions. Nearby night references have uncertain exact translation/exposure; source color comparisons are descriptive only. No claim of calibrated installed luminaire photometry.",
+  "exactRender": {
+    "prior": {
+      "facade": {
+        "pixels": 330,
+        "medianRGB": [
+          0.3607843220233917,
+          0.22745098173618317,
+          0.10588235408067703
+        ],
+        "lumaPercentiles": [
+          0.10645537496939302,
+          0.24925882620364426,
+          0.34305749910831457
+        ],
+        "brightFraction": 0.27575757575757576
+      },
+      "floor": {
+        "pixels": 2576,
+        "medianRGB": [
+          0.054901961237192154,
+          0.054901961237192154,
+          0.06666667014360428
+        ],
+        "lumaPercentiles": [
+          0.02830039246715605,
+          0.05575137322023511,
+          0.186405886143446
+        ],
+        "brightFraction": 0.027950310559006212
+      },
+      "foliage": {
+        "pixels": 683,
+        "medianRGB": [
+          0.003921568859368563,
+          0.007843137718737125,
+          0.003921568859368563
+        ],
+        "lumaPercentiles": [
+          0.0028047060482203957,
+          0.006726274907588958,
+          0.02576062784392387
+        ],
+        "brightFraction": 0.0
+      }
+    },
+    "narrow": {
+      "facade": {
+        "pixels": 330,
+        "medianRGB": [
+          0.364705890417099,
+          0.23137255012989044,
+          0.10588235408067703
+        ],
+        "lumaPercentiles": [
+          0.10645537496939302,
+          0.25006666929274796,
+          0.34305749910831457
+        ],
+        "brightFraction": 0.27575757575757576
+      },
+      "floor": {
+        "pixels": 2576,
+        "medianRGB": [
+          0.05098039284348488,
+          0.05098039284348488,
+          0.062745101749897
+        ],
+        "lumaPercentiles": [
+          0.02492941227592528,
+          0.05127137335278094,
+          0.18431372940540316
+        ],
+        "brightFraction": 0.025232919254658384
+      },
+      "foliage": {
+        "pixels": 683,
+        "medianRGB": [
+          0.003921568859368563,
+          0.007843137718737125,
+          0.003921568859368563
+        ],
+        "lumaPercentiles": [
+          0.0028047060482203957,
+          0.006726274907588958,
+          0.025395137905739266
+        ],
+        "brightFraction": 0.0
+      }
+    },
+    "upper": {
+      "facade": {
+        "pixels": 330,
+        "medianRGB": [
+          0.3705882430076599,
+          0.23529411852359772,
+          0.10980392247438431
+        ],
+        "lumaPercentiles": [
+          0.11862949191771446,
+          0.2548894143722951,
+          0.34648353811979293
+        ],
+        "brightFraction": 0.3
+      },
+      "floor": {
+        "pixels": 2576,
+        "medianRGB": [
+          0.0470588244497776,
+          0.0470588244497776,
+          0.05882352963089943
+        ],
+        "lumaPercentiles": [
+          0.024661961311474443,
+          0.0479082361638546,
+          0.16973647537231445
+        ],
+        "brightFraction": 0.026785714285714284
+      },
+      "foliage": {
+        "pixels": 683,
+        "medianRGB": [
+          0.003921568859368563,
+          0.007843137718737125,
+          0.003921568859368563
+        ],
+        "lumaPercentiles": [
+          0.0028047060482203957,
+          0.006726274907588958,
+          0.025395137905739266
+        ],
+        "brightFraction": 0.0
+      }
+    }
+  },
+  "approximateNightSource": {
+    "0": {
+      "prior": {
+        "lumaMedian": 0.006726274907588958,
+        "brightFraction": 0.041884816753926704,
+        "approximateSourceColorError": 0.496759400890702
+      },
+      "narrow": {
+        "lumaMedian": 0.006726274907588958,
+        "brightFraction": 0.041884816753926704,
+        "approximateSourceColorError": 0.4976217353807129
+      },
+      "upper": {
+        "lumaMedian": 0.006726274907588958,
+        "brightFraction": 0.04712041884816754,
+        "approximateSourceColorError": 0.49693734291449493
+      }
+    },
+    "2": {
+      "prior": {
+        "lumaMedian": 0.06776784627959132,
+        "brightFraction": 0.3488372093023256,
+        "approximateSourceColorError": 0.3538531672408818
+      },
+      "narrow": {
+        "lumaMedian": 0.0677835328221321,
+        "brightFraction": 0.37209302325581395,
+        "approximateSourceColorError": 0.35485635898518375
+      },
+      "upper": {
+        "lumaMedian": 0.06386196442842483,
+        "brightFraction": 0.37209302325581395,
+        "approximateSourceColorError": 0.3530627732675057
+      }
+    }
+  }
+}
