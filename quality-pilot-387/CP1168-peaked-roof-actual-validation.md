@@ -1,0 +1,5 @@
+# CP1168 — actual reserved northern peaked-roof comparison
+
+The source-fitted physical peaked tower fills the missing northern silhouette in both independently reserved actual renders. Fixed-region raw RGB error was 0.19630→0.11558 (41.1%) at row 44 and 0.15316→0.14187 (7.4%) at row 88. After the previously evaluated two-landmark registration correction, errors were 0.20268→0.10964 (45.9%) and 0.14922→0.08937 (40.1%). Each fixed region contained 1,360 pixels. Both visual comparisons show a recognizable rounded crown instead of blank sky; the adjoining narrowing blue tower and lower building layers remain incomplete. The mapped site and unseen facade are approximate, source images are private, and no claim of surveyed geometry or photorealism is made.
+
+A broader pedestrian placement candidate was prepared from five training photos, with 41 physically checked locations (7 near, 18 middle, 16 farther in the source depth bands). It must pass actual source-reserved and translated walking comparisons before replacing the narrower 21-person candidate. All tests are visual reconstructions and do not identify people or add walkable territory.
