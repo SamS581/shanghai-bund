@@ -1,0 +1,15 @@
+{
+  "checkpoint": 1031,
+  "status": "selected across day, dusk and night",
+  "actualWalkingRenders": 3,
+  "addedLeafBlades": 125000,
+  "faces": 500000,
+  "vertices": 625000,
+  "sharedWorldGeometrySHA256": "a604a348c3836f32d6abb6a0f80b6de871aac3bfae3dfee8bbe79729f2064775",
+  "paletteSlots": 20,
+  "exactRecoveryTests": [
+    "day delta replay byte-identical",
+    "night delta replay byte-identical"
+  ],
+  "limits": "Dusk reserved foliage comparison previously selected; day/night are actual eye-height continuity checks, not independent photo validation of leaf colors. Night remains noisy and underlit. Modeled leaf clusters, not exact botanical reconstruction."
+}
