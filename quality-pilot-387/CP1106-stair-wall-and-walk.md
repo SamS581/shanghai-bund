@@ -1,0 +1,5 @@
+# Checkpoint 1106 — walking-height stair guard and stone trials
+
+An actual translated walking eye-height Cycles render confirms the thin straight source-observed cable spans remain physically coherent and do not visually tear. The rear wall-side guard is the corrected component; the thicker, separate foreground guard is not yet resolved. Independent source-crop comparison was recorded at CP1105. Cross-mode integration and full route-probe regression are still pending.
+
+The corrected stone shader (88 actual wall faces, exact world geometry unchanged) successfully rendered two crops. The vertical-only joints look closer to real slab divisions but whole-crop RGB error remains almost unchanged: 0.183515→0.183609 training; 0.184013→0.183862 withheld. A single horizontal course seam and subtle broad modeled weathering were prepared using source-visible line intersection and clean stone color variation. The source supports a horizontal course, not a fully surveyed stone pattern. Actual retest pending; selected material unchanged.
