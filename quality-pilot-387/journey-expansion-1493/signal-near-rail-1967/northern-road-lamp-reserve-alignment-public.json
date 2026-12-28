@@ -1,0 +1,29 @@
+{
+  "limits": "Training source54\u201356 only, independent local reserves52/53 scored; manually confirmed fixture head, weighted bright neighborhood not exact geometry or photometric calibration.",
+  "heads": {
+    "head11": [
+      {
+        "localReserve": 52,
+        "validWarmPixels": 54,
+        "independentWeightedCentroidErrorPx": 2.908397226779795
+      },
+      {
+        "localReserve": 53,
+        "validWarmPixels": 70,
+        "independentWeightedCentroidErrorPx": 1.6813069754383836
+      }
+    ],
+    "head28": [
+      {
+        "localReserve": 52,
+        "validWarmPixels": 47,
+        "independentWeightedCentroidErrorPx": 3.4583843499491156
+      },
+      {
+        "localReserve": 53,
+        "validWarmPixels": 49,
+        "independentWeightedCentroidErrorPx": 1.4745269244270487
+      }
+    ]
+  }
+}

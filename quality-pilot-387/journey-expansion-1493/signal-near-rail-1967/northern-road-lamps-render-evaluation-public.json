@@ -1,0 +1,35 @@
+{
+  "limits": "Fixed 7px-radius local reserve53 around each measured source head, unknown photometry, partial occlusion and nearby bright structures. Not scene-wide metric.",
+  "heads": {
+    "head11": {
+      "fixedRegionPixels": 149,
+      "sourcePeakLuma": 0.9699176488518714,
+      "sourceBrightPixels": 28,
+      "sign-road-combined": {
+        "fixedRegionRGBError": 0.25199809670448303,
+        "peakLuma": 0.3802886345863342,
+        "brightPixels": 0
+      },
+      "lamps-candidate": {
+        "fixedRegionRGBError": 0.2166513204574585,
+        "peakLuma": 0.9844274519085884,
+        "brightPixels": 5
+      }
+    },
+    "head28": {
+      "fixedRegionPixels": 149,
+      "sourcePeakLuma": 0.9673898058652877,
+      "sourceBrightPixels": 17,
+      "sign-road-combined": {
+        "fixedRegionRGBError": 0.21110674738883972,
+        "peakLuma": 0.5281890455782413,
+        "brightPixels": 0
+      },
+      "lamps-candidate": {
+        "fixedRegionRGBError": 0.2057025134563446,
+        "peakLuma": 0.9406313760876656,
+        "brightPixels": 1
+      }
+    }
+  }
+}
