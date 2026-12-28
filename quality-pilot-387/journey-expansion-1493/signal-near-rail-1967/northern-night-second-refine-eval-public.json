@@ -1,0 +1,143 @@
+{
+  "limits": "Same actual camera pairs; geographic/angular photo prior, possible exposure and moving people differences. Four existing source-located promenade lights only, not calibrated source lumens. Fixed foreground pavement region.",
+  "views": [
+    {
+      "sourceRole": "lightTraining",
+      "source": {
+        "medianLuma": 0.18845568994283676,
+        "p25": 0.1514894176363945,
+        "p75": 0.23100627880990504,
+        "p90": 0.2774988357156515,
+        "medianRGB": [
+          0.2078431397676468,
+          0.1882352977991104,
+          0.14509804546833038
+        ],
+        "foregroundClippedFraction": 0.0,
+        "wholeFrameClippedFraction": 0.0015825977301387139
+      },
+      "cp1025prior": {
+        "medianLuma": 0.14003922224044799,
+        "p25": 0.07227137569189072,
+        "p75": 0.19625255459919572,
+        "p90": 0.2613090327590704,
+        "medianRGB": [
+          0.14901961386203766,
+          0.13725490868091583,
+          0.1411764770746231
+        ],
+        "foregroundClippedFraction": 0.0,
+        "wholeFrameClippedFraction": 0.004104665825977302,
+        "sourceMedianLumaAbsError": 0.04841646770238878,
+        "medianRGBAbsError": 0.03790849447250366
+      },
+      "cp1025warm": {
+        "medianLuma": 0.15627608401775359,
+        "p25": 0.09578509978055953,
+        "p75": 0.21928862928152082,
+        "p90": 0.29349962015151976,
+        "medianRGB": [
+          0.16862745583057404,
+          0.15294118225574493,
+          0.15294118225574493
+        ],
+        "foregroundClippedFraction": 0.0,
+        "wholeFrameClippedFraction": 0.006286254728877679,
+        "sourceMedianLumaAbsError": 0.03217960592508318,
+        "medianRGBAbsError": 0.027450978755950928
+      }
+    },
+    {
+      "sourceRole": "lightTraining",
+      "source": {
+        "medianLuma": 0.24671766107976437,
+        "p25": 0.1817341217160225,
+        "p75": 0.32426353881061076,
+        "p90": 0.3872760851502418,
+        "medianRGB": [
+          0.2666666805744171,
+          0.24705882370471954,
+          0.18039216101169586
+        ],
+        "foregroundClippedFraction": 0.0,
+        "wholeFrameClippedFraction": 0.004057377049180328
+      },
+      "cp1025prior": {
+        "medianLuma": 0.18401020001173019,
+        "p25": 0.09523451157808303,
+        "p75": 0.2652306022286415,
+        "p90": 0.3542941263318062,
+        "medianRGB": [
+          0.1921568661928177,
+          0.18431372940540314,
+          0.18039216101169586
+        ],
+        "foregroundClippedFraction": 0.0,
+        "wholeFrameClippedFraction": 0.0040069356872635565,
+        "sourceMedianLumaAbsError": 0.06270746106803418,
+        "medianRGBAbsError": 0.045751636226971946
+      },
+      "cp1025warm": {
+        "medianLuma": 0.20752392410039902,
+        "p25": 0.1319129482150078,
+        "p75": 0.2977043257832527,
+        "p90": 0.3943294180631638,
+        "medianRGB": [
+          0.2235294133424759,
+          0.20392157137393951,
+          0.19607843458652496
+        ],
+        "foregroundClippedFraction": 0.0,
+        "wholeFrameClippedFraction": 0.0061506935687263556,
+        "sourceMedianLumaAbsError": 0.039193736979365346,
+        "medianRGBAbsError": 0.03398693104585012
+      }
+    },
+    {
+      "sourceRole": "localReserve",
+      "source": {
+        "medianLuma": 0.17501882799863816,
+        "p25": 0.143646280311048,
+        "p75": 0.21815608032941816,
+        "p90": 0.23384235707223414,
+        "medianRGB": [
+          0.1882352977991104,
+          0.1725490242242813,
+          0.14901961386203766
+        ],
+        "foregroundClippedFraction": 0.0,
+        "wholeFrameClippedFraction": 0.0029918032786885244
+      },
+      "cp1025prior": {
+        "medianLuma": 0.14003922224044799,
+        "p25": 0.09915607997179031,
+        "p75": 0.1750502005457878,
+        "p90": 0.21509960992336272,
+        "medianRGB": [
+          0.14901961386203766,
+          0.13725490868091583,
+          0.1411764770746231
+        ],
+        "foregroundClippedFraction": 0.0,
+        "wholeFrameClippedFraction": 0.0012168978562421186,
+        "sourceMedianLumaAbsError": 0.034979605758190174,
+        "medianRGBAbsError": 0.027450978755950928
+      },
+      "cp1025warm": {
+        "medianLuma": 0.15627608401775359,
+        "p25": 0.11258823603391646,
+        "p75": 0.19492549347877502,
+        "p90": 0.23973019985854624,
+        "medianRGB": [
+          0.16862745583057404,
+          0.15294118225574493,
+          0.15294118225574493
+        ],
+        "foregroundClippedFraction": 0.0,
+        "wholeFrameClippedFraction": 0.0022414880201765447,
+        "sourceMedianLumaAbsError": 0.018742743980884574,
+        "medianRGBAbsError": 0.01437908411026001
+      }
+    }
+  ]
+}
