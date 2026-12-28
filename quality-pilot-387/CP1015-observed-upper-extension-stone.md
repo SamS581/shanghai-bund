@@ -1,0 +1,5 @@
+# CP1015 — real source-informed stone stripe and close extension texture
+
+Three calibrated training photographs were rectified onto the independently fitted guard-side upper deck. Two-view neutral stone/color agreement yielded 164,685 texels, 65,984 supported by all three, at approximate 1.25 cm samples (25.70 m² total support); the existing physical wing exposes about 7.85 m² of that coverage. The 1.845 m² inferred guard edge is unchanged outside observed support. The original procedural stone and geometry are preserved with an alpha-weighted .82 recorded-color guidance on the base-color, coverage-gated relative microrelief, and physically shaded fill. Recorded color is not calibrated albedo.
+
+Actual fixed 23,030-pixel local source holdout gives RGB error .111673→.108665 (2.69% reduction), fixed detail error .029030→.028780; whole-frame error .139464→.139291. The visual comparison improves stone variation on the immediate side extension, but does not resolve missing background city or lifelike atmosphere. Candidate accepted for integration with native visitor batch; final cross-mode selection pending.

@@ -1,0 +1,25 @@
+{
+  "limits": "Actual fixed local source row57, separate from three texture-fitting views, approximate neutral pavement region. No claims of calibrated reflectance or exact relief.",
+  "eligiblePixels": 23030,
+  "cp1015prior": {
+    "fixedPavementRGBError": 0.11167287826538086,
+    "fixedDetailError": 0.029029511886866356,
+    "medianRGB": [
+      0.48235294222831726,
+      0.4901960790157318,
+      0.5254902243614197
+    ],
+    "wholeRGBError": 0.13946415483951569
+  },
+  "cp1015detail": {
+    "fixedPavementRGBError": 0.10866503417491913,
+    "fixedDetailError": 0.028779885120904083,
+    "medianRGB": [
+      0.47843137383461,
+      0.48627451062202454,
+      0.5215686559677124
+    ],
+    "wholeRGBError": 0.13929054141044617
+  },
+  "fixedPavementReductionPercent": 2.6934418967100027
+}
