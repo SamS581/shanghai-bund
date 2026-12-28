@@ -1,0 +1,70 @@
+{
+  "checkpoints": [
+    1041,
+    1042
+  ],
+  "reports": {
+    "northern-balcony-pier-build-public.json": {
+      "newPhysicalObjects": 11,
+      "actualLowerFloorSupportCount": 4,
+      "minimumKnownRouteCenterClearanceM": 1.7443708076399342,
+      "visualPierHeightM": 5.089900887596542,
+      "rearStoneEdgeHeightM": 5.924913778330376,
+      "estimatedRearWallThicknessM": 0.34,
+      "geometrySHA256": "66e8b1483d3bab338709dd69987d78fa277222213475f56c452b919a82fe4fdc",
+      "limits": "Approximate source-correlated cap, rear edge and physical lower scene support. Concealed thickness and coarse rear masonry joints inferred, old stairs/guards/path retained. Visual model, not structural measurements."
+    },
+    "northern-balcony-pier-local-eval-public.json": {
+      "views": [
+        {
+          "reserveOrdinal": 1,
+          "fixedSourceStonePixels": 1021,
+          "prior": {
+            "fixedStoneRGBError": 0.2663184106349945,
+            "wholeCropRGBError": 0.18090824782848358
+          },
+          "candidate": {
+            "fixedStoneRGBError": 0.1193729117512703,
+            "wholeCropRGBError": 0.1646258383989334
+          },
+          "fixedStoneErrorReductionPercent": 55.176620547319914
+        },
+        {
+          "reserveOrdinal": 2,
+          "fixedSourceStonePixels": 11607,
+          "prior": {
+            "fixedStoneRGBError": 0.20428375899791718,
+            "wholeCropRGBError": 0.19271042943000793
+          },
+          "candidate": {
+            "fixedStoneRGBError": 0.11259793490171432,
+            "wholeCropRGBError": 0.16767677664756775
+          },
+          "fixedStoneErrorReductionPercent": 44.881602211528545
+        },
+        {
+          "reserveOrdinal": 3,
+          "fixedSourceStonePixels": 19400,
+          "prior": {
+            "fixedStoneRGBError": 0.1919775754213333,
+            "wholeCropRGBError": 0.1726391315460205
+          },
+          "candidate": {
+            "fixedStoneRGBError": 0.10740833729505539,
+            "wholeCropRGBError": 0.14283515512943268
+          },
+          "fixedStoneErrorReductionPercent": 44.05162318602772
+        }
+      ],
+      "limits": "Independent source-defined stone regions with approximate calibrated pose; source crowd/occlusion and exposure variations remain. Actual unchanged-camera physical render crops, not surveyed or photometric measurement."
+    },
+    "northern-balcony-pier-occluding-components-public.json": {
+      "sourceTrainingRays": 1383,
+      "oldStairComponentHits": 628,
+      "identifiedOldStairComponents": 79,
+      "newPierHits": 569,
+      "limits": "Source-defined training stone masks cast into actual candidate; connected component diagnostic, not authority to delete side rails or route."
+    }
+  },
+  "decision": "Source-measured pier now physically present, major independent region improvement in all three actual reserve renders. Old inaccurate transverse end-stair wall and guard still occlude the true pier; six-source training ray diagnostic identified old components. Candidate retained pending exact local cleanup and crossmode test; source images show the actual side rails remain, preserve them."
+}
