@@ -1,0 +1,59 @@
+{
+  "visibleTrainingCameras": 5,
+  "reservedCameras": 3,
+  "featureResults": [
+    {
+      "feature": "leftCurveStart",
+      "trainingViews": 5,
+      "trainingMedianNativePx": 3.4383328087627567,
+      "reserveViews": 1,
+      "reserveResidualNativePx": [
+        2.939432762200924
+      ]
+    },
+    {
+      "feature": "lowerLeftCurveEnd",
+      "trainingViews": 5,
+      "trainingMedianNativePx": 7.30803697248591,
+      "reserveViews": 1,
+      "reserveResidualNativePx": [
+        10.467651662146583
+      ]
+    },
+    {
+      "feature": "lowerRightEnd",
+      "trainingViews": 5,
+      "trainingMedianNativePx": 3.680925026931251,
+      "reserveViews": 3,
+      "reserveResidualNativePx": [
+        6.148509998290513,
+        4.832928667039545,
+        6.928099859173946
+      ]
+    },
+    {
+      "feature": "signCenter",
+      "trainingViews": 4,
+      "trainingMedianNativePx": 2.751049760886234,
+      "reserveViews": 1,
+      "reserveResidualNativePx": [
+        5.418199625156236
+      ]
+    },
+    {
+      "feature": "lowerRightStoneCorner",
+      "trainingViews": 4,
+      "trainingMedianNativePx": 10.044425658051537,
+      "reserveViews": 2,
+      "reserveResidualNativePx": [
+        9.84037992929858,
+        10.580805036018692
+      ]
+    }
+  ],
+  "reserveMedianNativePx": 6.538304928732229,
+  "reserveMaximumNativePx": 10.580805036018692,
+  "curvedGuardSpanM": 5.249154244349458,
+  "recessedSegmentLengthM": 4.176927698889894,
+  "limits": "Hand-marked physically visible top-rail transitions, stone corner and sign in source photo crops; approximate landmarks partly occluded, not measured construction dimensions. Receiver geometry and walk clearance must pass before selection."
+}
