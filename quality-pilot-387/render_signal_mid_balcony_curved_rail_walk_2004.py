@@ -3,7 +3,7 @@ newly measured guard. No source pixels rendered as backdrop."""
 import bpy,numpy as np,json,sys,runpy
 from pathlib import Path
 from mathutils import Vector
-R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';i=int(sys.argv[-2]);tag=sys.argv[-1];Q=np.load(R/'lower-plaza-curb-wide-camera-private.npz');C=Q['C'];D=json.loads((R/'mid-balcony-curved-rail-fit-private.json').read_text());s=bpy.context.scene;cam=s.camera;deps=bpy.context.evaluated_depsgraph_get();W=lambda q:Vector((q[0],-q[2],q[1]));p=C[i];loc=W(p)+Vector((0,0,2.));g=None
+R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';i=int(sys.argv[-2]);tag=sys.argv[-1];Q=np.load(R.parent/'west-full-feature-refine-1559/west-full-corrected-1559-private.npz');C=Q['C'];D=json.loads((R/'mid-balcony-curved-rail-fit-private.json').read_text());s=bpy.context.scene;cam=s.camera;deps=bpy.context.evaluated_depsgraph_get();W=lambda q:Vector((q[0],-q[2],q[1]));p=C[i];loc=W(p)+Vector((0,0,2.));g=None
 for _ in range(35):
  hit,l,n,ix,o,ma=s.ray_cast(deps,loc,Vector((0,0,-1)),distance=12)
  if not hit:break
@@ -15,4 +15,8 @@ s.cycles.samples=32;s.cycles.adaptive_threshold=.10;s.cycles.use_denoising=False
 s.render.use_simplify=True;s.cycles.texture_limit_render='512';s.cycles.use_persistent_data=False;s.render.resolution_x=650;s.render.resolution_y=488;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False
 if tag=='rear-panel':
  mod=runpy.run_path(str(Path.cwd()/'quality-pilot-387/build_signal_mid_balcony_curved_rail_panel_2004.py'));report=mod['build_panel']();print(json.dumps(report),flush=True)
+if tag=='continuous':
+ import runpy
+ m=runpy.run_path(str(Path.cwd()/'quality-pilot-387/build_signal_mid_balcony_continuous_edge_2004.py'));report=m['build_edge']();print(json.dumps(report),flush=True);(R/'mid-balcony-continuous-edge-trial-public.json').write_text(json.dumps(report,indent=2))
 s.render.filepath=str(R/f'mid-balcony-rail-walk{i}-{tag}-private.png');bpy.ops.render.render(write_still=True)
+

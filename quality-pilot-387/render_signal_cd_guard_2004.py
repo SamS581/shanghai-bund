@@ -14,4 +14,7 @@ box={55:(240,520,220,400),56:(210,520,210,405),59:(230,700,210,440),57:(210,620,
 x0,x1,y0,y1=box;s.render.border_min_x=x0/800;s.render.border_max_x=x1/800;s.render.border_min_y=1-y1/560;s.render.border_max_y=1-y0/560
 if tag=='candidate':
  m=runpy.run_path(str(Path.cwd()/'quality-pilot-387/build_signal_cd_measured_guard_2004.py'));report=m['build']();print(json.dumps(report),flush=True);(R/'cd-straight-guard-trial-public.json').write_text(json.dumps(report,indent=2))
+if tag=='continuous':
+ import runpy
+ m=runpy.run_path(str(Path.cwd()/'quality-pilot-387/build_signal_mid_balcony_continuous_edge_2004.py'));report=m['build_edge']();print(json.dumps(report),flush=True);(R/'mid-balcony-continuous-edge-trial-public.json').write_text(json.dumps(report,indent=2))
 s.render.filepath=str(R/f'cd-straight-{i}-{tag}-private.png');bpy.ops.render.render(write_still=True)

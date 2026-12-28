@@ -11,4 +11,7 @@ s.cycles.samples=24;s.cycles.adaptive_threshold=.10;s.cycles.use_denoising=False
 s.render.use_simplify=True;s.cycles.texture_limit_render='512';s.cycles.use_persistent_data=False;s.render.resolution_x=440;s.render.resolution_y=440;s.render.resolution_percentage=100;s.render.use_border=False
 if tag=='candidate':
  m=runpy.run_path(str(Path.cwd()/'quality-pilot-387/build_signal_mid_right_pier_lamp_2004.py'));report=m['build']();print(json.dumps(report),flush=True);(R/'mid-right-lamp-pier-trial-public.json').write_text(json.dumps(report,indent=2))
+if tag=='continuous':
+ import runpy
+ m=runpy.run_path(str(Path.cwd()/'quality-pilot-387/build_signal_mid_balcony_continuous_edge_2004.py'));report=m['build_edge']();print(json.dumps(report),flush=True);(R/'mid-balcony-continuous-edge-trial-public.json').write_text(json.dumps(report,indent=2))
 s.render.filepath=str(R/f'mid-right-pier-{i}-{tag}-private.png');bpy.ops.render.render(write_still=True)

@@ -1,0 +1,86 @@
+{
+  "geometrySHA256": "cd21fe8eb463793f93b641a2ecc570cef6f034701062dfb70f5b0cd50bdd85f1",
+  "vertices": 4044,
+  "faces": 3944,
+  "groundRays": 65,
+  "supportedDeckObjects": 1,
+  "railHeightRangeM": [
+    0.9680832956649388,
+    1.166699955054052
+  ],
+  "centerlineClearanceM": 4.33105266257206,
+  "sourceSpanM": 5.249154244349458,
+  "entireReconstructedRailLengthM": 8.044244008286405,
+  "oldGeometryChanged": true,
+  "limits": "Combined diagnostic coherent source-shaped clipping; straight and curved guard source constrained, rear sign observed, source right lamp on inferred stone footing; end joins and retaining depth modeled. No navigation change. Independent actual walking validation required before selection.",
+  "frontGuardGeometryPreserved": true,
+  "localOldGuardFacesRemoved": 812,
+  "oldGuardMaterialScope": "guard only; no wall/deck material removed",
+  "rearPanelGeometrySHA256": "24b26270b4f108b1d842ed7dbbd2d433556bb33aa652ce2a42419c291b4d6e63",
+  "rearPanelFaces": 802,
+  "signCornersSourceFit": true,
+  "centralRouteSupportRays": 114,
+  "unsupportedPriorStaticVisitorsHidden": 0,
+  "scenicLifebuoy": {
+    "sourceTiltApplied": false,
+    "geometrySHA256": "ef71ed02025eed887ad8ac16c6f41309a6adc2ac0be792c481f97fe470ba3ff9",
+    "faces": 1408,
+    "diameterM": 0.6918719847252117,
+    "trainingCenterMedianPx": 3.6708084756010493,
+    "reserveCenterMedianPx": 3.8636078583435203,
+    "ropeTies": 2,
+    "limits": "Source-correlated scenic object only. Center triangulated, diameter estimated from visible training edges, finish and rope representative."
+  },
+  "straightGuard": {
+    "geometrySHA256": "c49dde6212a506946d0912799c71f5ba4e9dc74a2443601c50d042f427cc78e2",
+    "vertices": 3156,
+    "faces": 3068,
+    "groundRays": 45,
+    "heightRangeM": [
+      1.055154638694232,
+      1.413085235999371
+    ],
+    "centerlineClearanceM": 4.826647473887151,
+    "spanM": 7.946665354248539,
+    "reserveLineMedianPx": 3.728125640433973,
+    "reserveLineMaximumPx": 10.423209571311673,
+    "oldGuardRetained": true,
+    "limits": "Diagnostic only. Existing outer guard and deck remain; duplicate visible geometry must be resolved before selection. Profile and ground edge inferred; no as-built dimensions claimed."
+  },
+  "rightLamp": {
+    "luminousDuskShade": true,
+    "groundSupportRays": 9,
+    "supportRangeM": 0.005122184753417969,
+    "retainingWallFaces": 8,
+    "pierHeightM": 1.2208913608007894,
+    "shadeHeightM": 0.5646335122049372,
+    "routeSampleClearanceM": 8.106688934725588,
+    "poleGeometrySHA256": "5bee96231c4e5d263f5511f13ce799f7e1acaeaff41b1418820dd0f799175215",
+    "pierGeometrySHA256": "a948e51997593c0990a815ef5a656e34a27a42cee74156df8d9680a4e6747659",
+    "receiverGeometrySHA256": "e9f683bbac53c469e9655e438710973708d722fa2d0a17b547a9cb0b15cbadbd",
+    "limits": "Diagnostic visual geometry, source axis and diffuser supported by photographs, repeated nearby pier prototype and buried support modeled. No new lights or old guard/deck changes; inspect actual reserve and walking views before selecting."
+  },
+  "inferredJoins": [
+    {
+      "faces": 754,
+      "groundRays": 13,
+      "lengthM": 1.685953418486106
+    },
+    {
+      "faces": 754,
+      "groundRays": 13,
+      "lengthM": 1.4963862962896628
+    }
+  ],
+  "localDeckAreaRemovedM2": 48.084293350286316,
+  "fullyRemovedDeckFaces": 286,
+  "clippedDeckFaces": 92,
+  "replacementDeckPieces": 503,
+  "deckUvLayersPreserved": [
+    "upper metric source UV",
+    "Native source tile UV"
+  ],
+  "localOldRetainingFacesRemoved": 74,
+  "newRetainingFaces": 244,
+  "contourDeckSupportRays": 245
+}
