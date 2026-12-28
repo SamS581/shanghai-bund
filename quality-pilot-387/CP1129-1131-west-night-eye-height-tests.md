@@ -1,0 +1,9 @@
+# Checkpoints 1129–1131 — western night diagnostics and eye-height correction
+
+The source16 west-facing photo revealed the scale of the remaining architecture and illumination gap. Coarse physical visibility found 573 warm source pixels on east-facing upper stone of the existing historic façade actor, enabling an inferred six-wash trial and two material irradiance trials. The approximate warm-region MAE changed from 0.3290 to 0.3233 / 0.3106 / 0.3052, but the strongest treatment produced conspicuous artificial cornice lines and median rendered luminance remains only 0.28 compared with 0.60 in the actual photo. These candidates are not selected. This is a geometry/material/detail problem as well as a lighting problem.
+
+The better scene-wide night balance reduces the very bright near pavement patch in source6 broad-region tests: median 0.634 to 0.507 (source 0.268), fraction above 0.8 from 20.7% to 2.2%. The center region improves, left side remains dim. Different people and near-view alignment preclude an exact per-pixel ground comparison. Source-facing actual night scenes remain visibly incomplete.
+
+The physical ground ray checks found all three approximate source camera positions were set 2.3 m above the local raised walkway, not walking eye height. A revised 1.65 m physical eye-height comparison pose is prepared; distant held-out roof checks remain within 2.04 and 1.12 px. This will improve fair near-field comparisons without treating the new viewpoint as an exact recovered handheld pose.
+
+The earlier ray-supported modern facade, stronger source sphere and bounded lighting balance are now being tested in actual translated physical walkthrough views. Historic west-only experimental washes remain separate. Existing selected CP1124 is preserved until the walking tests pass.
