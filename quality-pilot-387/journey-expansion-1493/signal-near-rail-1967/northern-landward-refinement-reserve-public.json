@@ -1,0 +1,49 @@
+{
+  "limits": "Independent direct landward source cuts from same wholly withheld panoramas; predeclared grass/neutral static region masks, exclude lower moving-person area for upper crop. No claim of global lifelike quality.",
+  "views": {
+    "52": {
+      "eligiblePixels": {
+        "grass": 35831,
+        "neutralArchitecture": 61009,
+        "upperStaticCrop": 219000
+      },
+      "prior": {
+        "grass": 0.15854182839393616,
+        "neutralArchitecture": 0.3064795434474945,
+        "upperStaticCrop": 0.19473908841609955
+      },
+      "candidate": {
+        "grass": 0.16196681559085846,
+        "neutralArchitecture": 0.19624727964401245,
+        "upperStaticCrop": 0.18004679679870605
+      },
+      "errorReductionPercent": {
+        "grass": -2.1603050952661462,
+        "neutralArchitecture": 35.96725006945426,
+        "upperStaticCrop": 7.5446032621866
+      }
+    },
+    "53": {
+      "eligiblePixels": {
+        "grass": 34504,
+        "neutralArchitecture": 65643,
+        "upperStaticCrop": 219000
+      },
+      "prior": {
+        "grass": 0.1781141608953476,
+        "neutralArchitecture": 0.28427308797836304,
+        "upperStaticCrop": 0.19624970853328705
+      },
+      "candidate": {
+        "grass": 0.17114882171154022,
+        "neutralArchitecture": 0.19183887541294098,
+        "upperStaticCrop": 0.17869853973388672
+      },
+      "errorReductionPercent": {
+        "grass": 3.91060382217443,
+        "neutralArchitecture": 32.51599130356565,
+        "upperStaticCrop": 8.943284008201912
+      }
+    }
+  }
+}

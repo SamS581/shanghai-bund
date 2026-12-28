@@ -1,0 +1,39 @@
+{
+  "limits": "Same six training cameras, direct landward+longitudinal views; 3+ distinct cameras, at least 2 landward, majority visible agreement, existing lawn plane not survey. No scene modification or reserve selection.",
+  "areaM2": 50.45040000000001,
+  "cells": 2574,
+  "fourPlusCameraCells": 2078,
+  "fivePlusCameraCells": 1367,
+  "heightOffsetTrials": [
+    {
+      "heightOffsetM": -0.35,
+      "supportedAreaM2": 67.32600000000001,
+      "fourPlusCameraCells": 2929,
+      "fivePlusCameraCells": 1845
+    },
+    {
+      "heightOffsetM": -0.2,
+      "supportedAreaM2": 59.48600000000001,
+      "fourPlusCameraCells": 2516,
+      "fivePlusCameraCells": 1558
+    },
+    {
+      "heightOffsetM": 0,
+      "supportedAreaM2": 50.45040000000001,
+      "fourPlusCameraCells": 2078,
+      "fivePlusCameraCells": 1367
+    },
+    {
+      "heightOffsetM": 0.2,
+      "supportedAreaM2": 44.433200000000014,
+      "fourPlusCameraCells": 1774,
+      "fivePlusCameraCells": 1218
+    },
+    {
+      "heightOffsetM": 0.35,
+      "supportedAreaM2": 39.90560000000001,
+      "fourPlusCameraCells": 1555,
+      "fivePlusCameraCells": 1089
+    }
+  ]
+}

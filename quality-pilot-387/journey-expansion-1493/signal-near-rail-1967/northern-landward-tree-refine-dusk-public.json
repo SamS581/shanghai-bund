@@ -1,0 +1,27 @@
+{
+  "limits": "Training-only inferred crown scale around retained existing root, actual rendered validation required; bounded warm albedo palette based on source warm-color rays, not measured material reflectance.",
+  "trees": {
+    "4": {
+      "horizontalScale": 0.65,
+      "verticalScale": 0.6,
+      "crownTopAboveExistingLawnM": 1.6755826126922608,
+      "sourceTrainingNeutralFractionPrior": 0.7883127744093665,
+      "sourceTrainingNeutralFractionCandidate": 0.3492893801816028,
+      "rootUnchanged": true,
+      "warmMaterialSlots": 7,
+      "totalMaterialSlots": 10
+    },
+    "5": {
+      "horizontalScale": 0.55,
+      "verticalScale": 0.6,
+      "crownTopAboveExistingLawnM": 1.870664123236084,
+      "sourceTrainingNeutralFractionPrior": 0.4885904574735233,
+      "sourceTrainingNeutralFractionCandidate": 0.15076618882847256,
+      "rootUnchanged": true
+    },
+    "3": {
+      "warmMaterialSlots": 7,
+      "totalMaterialSlots": 10
+    }
+  }
+}
