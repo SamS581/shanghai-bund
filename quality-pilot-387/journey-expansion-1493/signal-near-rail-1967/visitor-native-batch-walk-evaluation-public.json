@@ -1,0 +1,24 @@
+{
+  "limits": "Actual matched walking views; projected region includes background, high-pass and changes not evidence of independent human appearance accuracy. Existing static licensed anonymous scans only.",
+  "selectedAssets": 3,
+  "views": [
+    {
+      "view": 1,
+      "projectedAssetRegionPixels": 58980,
+      "targetRGBMeanChange": 0.0012706422712653875,
+      "outsideMeanRGBChange": 3.1892552669887664e-06,
+      "priorHighPassRMS": 0.02821935899555683,
+      "nativeHighPassRMS": 0.028527813032269478,
+      "pixelsChanged": 17824
+    },
+    {
+      "view": 2,
+      "projectedAssetRegionPixels": 37700,
+      "targetRGBMeanChange": 0.0014914097264409065,
+      "outsideMeanRGBChange": 1.839886863308493e-05,
+      "priorHighPassRMS": 0.03305856138467789,
+      "nativeHighPassRMS": 0.033304598182439804,
+      "pixelsChanged": 16451
+    }
+  ]
+}
