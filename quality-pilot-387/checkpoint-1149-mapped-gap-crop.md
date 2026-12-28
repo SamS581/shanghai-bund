@@ -1,0 +1,5 @@
+# CP1149 – actual rendered sky-gap diagnosis and bounded closure trial
+
+The conspicuous white wedge behind the scanned pedestrians is not a clothing/scan issue. Actual render Object Index, not viewport raycasting, identified 829 bright sky pixels in the fixed diagnostic crop. 359 of their rays hit mapped dry promenade at the prospective height; 470 cross the mapped river boundary between the proposed promenade and water datum. The candidate adds 873 non-overlapping 1 m land cells and 178 vertical boundary faces. In the actual repeated crop 803/829 pixels are now covered by the new land or wall (189 and 614); 26 remain sky and just 11 remain above the original brightness threshold (RGB channels >0.83). That removes 98.7% of the conspicuous bright pixels in the fixed mask. Land elevations and wall height are inferred, not surveyed. The trial does not extend navigation. Full-frame and walking checks are pending, so the prior selected scene remains intact.
+
+Public map: © OpenStreetMap contributors, ODbL 1.0, ways 71118583, 160033684, 160033693. https://www.openstreetmap.org/copyright. Private source imagery, coordinates, renders and scene files are not included.
