@@ -28,6 +28,7 @@ for q in Q:
  good &= (rgb.mean(-1)>.055)&(rgb.mean(-1)<.95)
  assert good.sum()>200
  tex=np.broadcast_to([.095,.095,.105],(H,N,3)).copy();tex[good]=rgb[good];file=f"hyatt-night-tower-{q['tower']}-appearance-private.png";Image.fromarray(np.uint8(np.clip(tex*255,0,255))).save(R/file)
- q2=dict(tower=q['tower'],file=file,supportedTexels=int(good.sum()),totalTexels=H*N,coverage=float(good.mean()),visibleMedian=np.median(rgb[good],axis=0).tolist(),limits='One actual night training image, visibly blurred; bounded broad appearance on calibrated source-facing upper walls only. Lower/rear dark inferred, lighting/time not measured.')
+ maskfile=f"hyatt-night-tower-{q['tower']}-observed-mask-private.png";Image.fromarray(np.uint8(good)*255).save(R/maskfile)
+ q2=dict(tower=q['tower'],file=file,observedMask=maskfile,supportedTexels=int(good.sum()),totalTexels=H*N,coverage=float(good.mean()),visibleMedian=np.median(rgb[good],axis=0).tolist(),limits='One actual night training image, visibly blurred; bounded broad appearance on calibrated source-facing upper walls only. Lower/rear dark inferred, lighting/time not measured.')
  out.append(q2);print(q2,flush=True)
 (R/'hyatt-night-facade-appearance-private.json').write_text(json.dumps(out,indent=2))
