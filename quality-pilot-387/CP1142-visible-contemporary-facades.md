@@ -1,0 +1,7 @@
+# CP1142 — visibility-gated contemporary facade illumination
+
+Using the already verified April 2026 CC0 photograph by DvTor8303, ray-checked 9,484 HSBC and 6,374 Customs House source pixels on actual physical surfaces. The visibility masks are separately bounded to the observed facade areas; ray hits are checked against landmark groups, vertical/facing normals and exact source pose. Existing physical shape and underlying albedo detail are preserved, with separate inferred fallback illumination tested (source median palette, not measured texture outside the support mask).
+
+Actual 1100×480 renders of the two variants: supported-mask RGB MAE prior→source-only→with bounded inferred fallback is HSBC .2855→.1127→.0948 and Customs .2427→.1029→.0851. Broader fixed facade regions show similar source-camera improvement. The fallback produces some visibly flat golden wall patches, so these metrics alone are not sufficient for selection. The original source-only renders show residual sharp mask boundaries. Both remain candidates.
+
+For an independent photo comparison: the 2025 Ernest Jourdier CC BY 4.0 photograph is never used for material training. Approximate camera pose fitted on five modeled landmark features using source 75 mm-equivalent lens as weak prior; two reserved features within 3.8–4.0 px at 1100 width. Camera GPS is not available, so this is not a survey calibration. Three actual comparison renders are in progress. No independent appearance improvement claim yet; no private image files or local scene outputs published.
