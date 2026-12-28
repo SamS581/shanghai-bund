@@ -1,0 +1,3 @@
+# CP1017 — native visitor material selected across day/dusk/night
+
+Three preexisting licensed anonymous static scans use identical native source tile content (102 packed tiles per scene), original mesh geometry/UV exact on all 30,011 faces, and each lighting mode's existing instance count and exact world placement unchanged. The existing per-mode visitor populations are not identical and were not modified. Actual matching walking-height day, dusk and night renders passed; all three new physical scene files were byte-replayed, owner-only backed up and selected. Night is still visibly dark and noisy in the low-sample result. The source-derived upper terrace material and missing distant tower are separate candidates, not integrated yet.
