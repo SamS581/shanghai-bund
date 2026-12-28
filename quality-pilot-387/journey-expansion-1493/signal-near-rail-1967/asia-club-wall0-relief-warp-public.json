@@ -1,0 +1,185 @@
+{
+  "limits": "Training-only local in-plane feature corrections; camera reserve comparison is of atlas landmark projection, not yet actual rendered physical geometry. Original wall depth retained, nonfolding displacement field.",
+  "landmarks": {
+    "leftColonnadeTop": {
+      "priorProjectedErrorPx": [
+        6.7556654296184036,
+        6.418251134331222
+      ],
+      "candidateProjectedErrorPx": [
+        0.8817008522379725,
+        0.7748070947310167
+      ],
+      "horizontalDisplacementM": 0.6163974233377201,
+      "verticalDisplacementM": 0.5361673275683744,
+      "actualBoundedWarpReserveErrorPx": [
+        3.155091720112673,
+        2.9065785332770204
+      ]
+    },
+    "rightColonnadeTop": {
+      "priorProjectedErrorPx": [
+        8.140076343722793,
+        8.319405663725743
+      ],
+      "candidateProjectedErrorPx": [
+        4.593223288684131,
+        5.022833232694787
+      ],
+      "horizontalDisplacementM": -0.10120156024060012,
+      "verticalDisplacementM": 0.7705892106703003,
+      "actualBoundedWarpReserveErrorPx": [
+        5.541321558144653,
+        5.89562384420446
+      ]
+    },
+    "leftColonnadeBottom": {
+      "priorProjectedErrorPx": [
+        8.078667532278198,
+        8.01055302595765
+      ],
+      "candidateProjectedErrorPx": [
+        0.5624487243685442,
+        0.671214625080002
+      ],
+      "horizontalDisplacementM": 0.8137692487715112,
+      "verticalDisplacementM": 0.7045479555982141,
+      "actualBoundedWarpReserveErrorPx": [
+        3.1666591751306554,
+        3.237612992965348
+      ]
+    },
+    "rightColonnadeBottom": {
+      "priorProjectedErrorPx": [
+        8.595520550632159,
+        9.01836598884759
+      ],
+      "candidateProjectedErrorPx": [
+        4.799118717681408,
+        5.303647467541487
+      ],
+      "horizontalDisplacementM": -0.33354957383533973,
+      "verticalDisplacementM": 0.8451049687262946,
+      "actualBoundedWarpReserveErrorPx": [
+        5.451864419876275,
+        6.024251464634061
+      ]
+    },
+    "leftArchApex": {
+      "priorProjectedErrorPx": [
+        4.9087758488713025,
+        5.0478880087252875
+      ],
+      "candidateProjectedErrorPx": [
+        0.4038766907947291,
+        0.8283536287933342
+      ],
+      "horizontalDisplacementM": 0.4772829252455147,
+      "verticalDisplacementM": 0.36924715491115256,
+      "actualBoundedWarpReserveErrorPx": [
+        1.7241300667568629,
+        1.991290611064943
+      ]
+    },
+    "rightArchApex": {
+      "priorProjectedErrorPx": [
+        6.038379793004818,
+        6.56843808800679
+      ],
+      "candidateProjectedErrorPx": [
+        1.5029448628086246,
+        2.1246735148198623
+      ],
+      "horizontalDisplacementM": 0.5347262753057587,
+      "verticalDisplacementM": 0.3545781598967465,
+      "actualBoundedWarpReserveErrorPx": [
+        3.6425693150324703,
+        4.190757221030289
+      ]
+    },
+    "centerLeftPillarTop": {
+      "priorProjectedErrorPx": [
+        5.233009051049364,
+        5.130968025549767
+      ],
+      "candidateProjectedErrorPx": [
+        0.987983526298659,
+        1.0181237880452552
+      ],
+      "horizontalDisplacementM": 0.3183372038986481,
+      "verticalDisplacementM": 0.6146210697990075,
+      "actualBoundedWarpReserveErrorPx": [
+        1.9172702831615795,
+        1.9009334697400306
+      ]
+    },
+    "centerRightPillarTop": {
+      "priorProjectedErrorPx": [
+        6.56306323054859,
+        6.499153549159991
+      ],
+      "candidateProjectedErrorPx": [
+        3.3125713193172084,
+        3.5089020534301523
+      ],
+      "horizontalDisplacementM": -0.3864103178359552,
+      "verticalDisplacementM": 0.6337763210211339,
+      "actualBoundedWarpReserveErrorPx": [
+        3.5857968937142153,
+        3.7040355090592723
+      ]
+    },
+    "centerLeftPillarBottom": {
+      "priorProjectedErrorPx": [
+        6.6784566051126015,
+        6.890681631024521
+      ],
+      "candidateProjectedErrorPx": [
+        1.2117379641061279,
+        1.3437001415221168
+      ],
+      "horizontalDisplacementM": 0.25055451175625987,
+      "verticalDisplacementM": 0.6667137376658211,
+      "actualBoundedWarpReserveErrorPx": [
+        2.976080543844808,
+        3.241604254612852
+      ]
+    },
+    "centerRightPillarBottom": {
+      "priorProjectedErrorPx": [
+        5.462514747425785,
+        5.803775984757459
+      ],
+      "candidateProjectedErrorPx": [
+        4.532355343624901,
+        4.784501519792113
+      ],
+      "horizontalDisplacementM": -0.570502808959237,
+      "verticalDisplacementM": 0.492965554638048,
+      "actualBoundedWarpReserveErrorPx": [
+        3.5388713389750146,
+        3.959457290144284
+      ]
+    },
+    "middleArchApex": {
+      "priorProjectedErrorPx": [
+        5.6342717693023685,
+        5.908331113922866
+      ],
+      "candidateProjectedErrorPx": [
+        3.48461022225776,
+        3.6919796005892676
+      ],
+      "horizontalDisplacementM": 0.20056714740963014,
+      "verticalDisplacementM": 0.2674660110193907,
+      "actualBoundedWarpReserveErrorPx": [
+        4.381765139706472,
+        4.6121526699506346
+      ]
+    }
+  },
+  "minimumJacobianDeterminant": 0.6254793690526036,
+  "globalBoundScale": 0.6302494097246091,
+  "maximumHorizontalDisplacementM": 0.46142455549215783,
+  "maximumVerticalDisplacementM": 0.6109198873925632
+}

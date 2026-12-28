@@ -1,0 +1,9 @@
+# Checkpoint 992: source-aligned three-dimensional facade relief
+
+Distinctive colonnade corners, central pillars, arch apices and roof-window apices were matched across six separate calibrated training photographs. Two whole panoramas were reserved. The 13 individual source-feature fits have sub-two-pixel independent reprojection disagreement in the native perspective crops (manual source marks are approximate). The retained front wall plane is unchanged; the earlier whole-plane movement was rejected.
+
+The prior flat atlas had six measured facade-feature offsets of roughly five to nine native pixels in the reserved sources. A broad nonfolding texture-only warp reduces the image mismatch, but changes a wide area of the existing atlas and adds no physical relief. An explicitly compact warp confines correction to the central colonnade and arch neighborhood and leaves the surrounding atlas intact. A read-only mesh audit found no existing physical vertices in that central front-wall interior. The new scene therefore adds two projecting stone column shafts, their capitals and bases, upper/lower stone courses and three raised arch rims, with matching prior sharp mode texture UVs. The source fixes their in-plane placement; shallow relief thickness (up to 0.35 m) and unseen trim details remain inferred.
+
+Both actual withheld source views improve over the previous tone-corrected scene in the central architectural region (7.9% and 7.3% lower RGB error). Adding the physical features also improves both views relative to the compact texture-only version. The broader texture-only version had lower pixel error but lacked physical geometry and changed far more original texture, so it was not selected. The new dimensional mesh/UV/transform hashes are identical across day, dusk and night, with actual renders checked in all three modes.
+
+This is a localized improvement to recognizable architectural detailing, not a completed lifelike skyline or shoreline.

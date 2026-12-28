@@ -1,0 +1,32 @@
+{
+  "limits": "Deterministic nonfolding in-plane image warp of existing sharp mode atlases. No new texture generation or direct photograph projection.",
+  "modes": {
+    "dusk": {
+      "resolution": [
+        2048,
+        1522
+      ],
+      "changedFraction": 0.23899602702036793,
+      "maximumImageDisplacementPx": 29.48779296875,
+      "meanEncodedAbsoluteChange": 0.024506834805209862
+    },
+    "day": {
+      "resolution": [
+        2048,
+        1522
+      ],
+      "changedFraction": 0.23899602702036793,
+      "maximumImageDisplacementPx": 29.48779296875,
+      "meanEncodedAbsoluteChange": 0.024078085176936524
+    },
+    "night": {
+      "resolution": [
+        2048,
+        1522
+      ],
+      "changedFraction": 0.23899602702036793,
+      "maximumImageDisplacementPx": 29.48779296875,
+      "meanEncodedAbsoluteChange": 0.024078085176936524
+    }
+  }
+}

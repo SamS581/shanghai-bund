@@ -1,0 +1,65 @@
+{
+  "limits": "Two exactly calibrated whole reserved source photos; actual renderer static/central upper source mask. No training source in observation; actual photo geometry and lighting differ.",
+  "views": {
+    "52": {
+      "tone": {
+        "staticPixels": 13023,
+        "centralPixels": 4140,
+        "staticRGBError": 0.1690269559621811,
+        "centralRGBError": 0.16826623678207397,
+        "centralHighpassError": 0.09111269117564937
+      },
+      "relief": {
+        "staticPixels": 13023,
+        "centralPixels": 4140,
+        "staticRGBError": 0.1609920859336853,
+        "centralRGBError": 0.14337122440338135,
+        "centralHighpassError": 0.07609931418132358
+      },
+      "compact": {
+        "staticPixels": 13023,
+        "centralPixels": 4140,
+        "staticRGBError": 0.1656746119260788,
+        "centralRGBError": 0.15785987675189972,
+        "centralHighpassError": 0.08802411711401661
+      },
+      "physical": {
+        "staticPixels": 13023,
+        "centralPixels": 4140,
+        "staticRGBError": 0.16477786004543304,
+        "centralRGBError": 0.1550399512052536,
+        "centralHighpassError": 0.08514665098988201
+      }
+    },
+    "53": {
+      "tone": {
+        "staticPixels": 12675,
+        "centralPixels": 3977,
+        "staticRGBError": 0.17784668505191803,
+        "centralRGBError": 0.1756567507982254,
+        "centralHighpassError": 0.09424278373591462
+      },
+      "relief": {
+        "staticPixels": 12675,
+        "centralPixels": 3977,
+        "staticRGBError": 0.17057859897613525,
+        "centralRGBError": 0.15349535644054413,
+        "centralHighpassError": 0.08184458088120711
+      },
+      "compact": {
+        "staticPixels": 12675,
+        "centralPixels": 3977,
+        "staticRGBError": 0.174583300948143,
+        "centralRGBError": 0.1657235026359558,
+        "centralHighpassError": 0.09007666658203176
+      },
+      "physical": {
+        "staticPixels": 12675,
+        "centralPixels": 3977,
+        "staticRGBError": 0.17367377877235413,
+        "centralRGBError": 0.16282415390014648,
+        "centralHighpassError": 0.0876410210561481
+      }
+    }
+  }
+}
