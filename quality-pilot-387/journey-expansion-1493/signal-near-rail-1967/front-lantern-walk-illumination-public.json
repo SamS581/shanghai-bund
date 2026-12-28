@@ -1,0 +1,18 @@
+{
+ "checkpoint": 1048,
+ "status": "dusk and nighttime trial, not yet integrated or selected across all modes",
+ "source": "Existing independently registered panoramic capture; additional licensed original-resolution nearby night references support appearance direction, not calibrated photometry.",
+ "exactPhysicalGeometryShared": true,
+ "receiverGroundSupportRays": 5,
+ "heightM": 5.11985,
+ "routeCenterClearanceM": 4.038,
+ "modeledAreaLightW": 520,
+ "duskWalkingViews": 2,
+ "nightWalkingViewsVerified": 1,
+ "nightFixedRegions": {
+   "nearPavement": {"medianBefore":0.148716,"medianAfter":0.164423,"p90Before":0.207524,"p90After":0.298826},
+   "middleCorridor": {"medianBefore":0.107398,"medianAfter":0.135001,"p90Before":0.224050,"p90After":0.378909},
+   "unobstructedSky": {"medianBefore":0.064711,"medianAfter":0.064711,"p90Before":0.080681,"p90After":0.080681}
+ },
+ "limits": "Actual raw 32-sample physical render, not denoised. Brightness is only a same-camera localized comparison, not validated real-world photometry. Reserve dusk pixel metrics were mixed; fixture position is confirmed by multi-view geometry but material and shape are approximations. Night scene remains underlit/noisy in places. Day mode and further night camera pending."
+}
