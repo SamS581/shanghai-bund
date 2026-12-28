@@ -1,0 +1,5 @@
+# CP1178 — verified dusk scenic integration at corrected walking eye
+
+The matched actual physical renders use the same camera station and azimuth, 640×480, 24 samples, and 1.65 m above the actual visible graded stone surface. The previous nominal camera height at this station was 1.342 m above that surface. The new dusk candidate combines previously validated scenic shelter roofs and 19 grounding corrections to anonymous static visitors. Several nearby visitor shoes are now visibly above or resting on the rendered stone instead of sinking into it. The scene remains visibly synthetic in distant façades, rail detail, vegetation and overall material response. No claim of lifelike realism.
+
+The integrated candidate passed 540 unchanged five-phase navigation probes and 14 unchanged route/river mesh fingerprints, rendered both matched views, and was selected as the dusk physical scene. Its byte-exact private recovery delta replayed identically; source photos, derivative pixels, exact scene and private render proof are not published. Day and night counterparts are pending actual integration and verification. No ferry navigation or operational facility simulation.
