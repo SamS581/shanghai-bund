@@ -1,0 +1,3 @@
+# CP1012 — close eye-height native texture test
+
+Actual 800×600 matched physical rendering, 1.65 m eye height, 1.55 m horizontal distance from an existing licensed anonymous visitor asset. The 2K native tile version improves belt and hood detail, phone and hand edges without changing geometry or placement. Face/hood, jacket and phone/hand high-pass RMS increased about 11.9%, 20.3% and 9.9%, respectively; unchanged surroundings have mean RGB difference about 0.0000195. No independent portrait reference, no synthetic identity reconstruction, and the render remains a static figure with incomplete surroundings. Candidate accepted for cross-mode verification, not yet the selected integrated scene. Private comparison is retained separately.

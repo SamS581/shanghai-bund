@@ -1,0 +1,52 @@
+{
+  "limits": "Actual identical 1.65m eye height at 1.55m horizontal distance from existing anonymous licensed scan. Matched rendering comparison only, no independent portrait reference. Native texture detail does not prove lifelike human appearance.",
+  "pixelsChanged": 73111,
+  "targetMeanRGBChange": 0.004772304557263851,
+  "outsideMeanRGBChange": 1.94552540051518e-05,
+  "regions": {
+    "hood_and_face": {
+      "prior": {
+        "highPassRMS": 0.020008429884910583,
+        "meanGradient": 0.21675235033035278
+      },
+      "native": {
+        "highPassRMS": 0.022388335317373276,
+        "meanGradient": 0.23402591049671173
+      },
+      "meanRGBChange": 0.008208955638110638
+    },
+    "jacket": {
+      "prior": {
+        "highPassRMS": 0.01693916879594326,
+        "meanGradient": 0.13742540776729584
+      },
+      "native": {
+        "highPassRMS": 0.02037246711552143,
+        "meanGradient": 0.1536698043346405
+      },
+      "meanRGBChange": 0.00597080634906888
+    },
+    "phone_and_hand": {
+      "prior": {
+        "highPassRMS": 0.02942698635160923,
+        "meanGradient": 0.2795375883579254
+      },
+      "native": {
+        "highPassRMS": 0.032328050583601,
+        "meanGradient": 0.2997153401374817
+      },
+      "meanRGBChange": 0.008932667784392834
+    },
+    "trousers": {
+      "prior": {
+        "highPassRMS": 0.016891218721866608,
+        "meanGradient": 0.0852792039513588
+      },
+      "native": {
+        "highPassRMS": 0.01702931523323059,
+        "meanGradient": 0.08517537266016006
+      },
+      "meanRGBChange": 0.001967358635738492
+    }
+  }
+}
