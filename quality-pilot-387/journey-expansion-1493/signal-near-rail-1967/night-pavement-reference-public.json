@@ -1,0 +1,65 @@
+{
+  "limits": "Nearby actual 2025 night photos, non-person pavement patches manually selected; uncalibrated color/exposure, not the same view. Encoded appearance only.",
+  "patches": [
+    {
+      "sourceIndex": 0,
+      "patch": 0,
+      "pixelCount": 3990,
+      "luminanceEncodedPercentiles": [
+        0.10776549019607842,
+        0.13972470588235295,
+        0.1884556862745098
+      ]
+    },
+    {
+      "sourceIndex": 0,
+      "patch": 1,
+      "pixelCount": 2296,
+      "luminanceEncodedPercentiles": [
+        0.015382745098039214,
+        0.04281803921568627,
+        0.0783592156862745
+      ]
+    },
+    {
+      "sourceIndex": 1,
+      "patch": 0,
+      "pixelCount": 4620,
+      "luminanceEncodedPercentiles": [
+        0.0708556862745098,
+        0.11175450980392157,
+        0.15713019607843134
+      ]
+    },
+    {
+      "sourceIndex": 1,
+      "patch": 1,
+      "pixelCount": 2952,
+      "luminanceEncodedPercentiles": [
+        0.12939607843137255,
+        0.1456250980392157,
+        0.20919607843137258
+      ]
+    },
+    {
+      "sourceIndex": 2,
+      "patch": 0,
+      "pixelCount": 4972,
+      "luminanceEncodedPercentiles": [
+        0.08287215686274509,
+        0.12293725490196078,
+        0.18425098039215687
+      ]
+    },
+    {
+      "sourceIndex": 2,
+      "patch": 1,
+      "pixelCount": 2772,
+      "luminanceEncodedPercentiles": [
+        0.07753215686274521,
+        0.2052635294117647,
+        0.26435450980392156
+      ]
+    }
+  ]
+}

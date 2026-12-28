@@ -1,0 +1,92 @@
+{
+  "limits": "Same rendered camera in each pair, nearby reference photos differ in view/exposure; encoded intensities only. Local trial selection based on visual inspection plus broad source ranges, not calibrated photometry.",
+  "nearbyNightSourceMedianRange": [
+    0.04281803921568627,
+    0.2052635294117647
+  ],
+  "results": {
+    "63": {
+      "night-busflower-edge": {
+        "upper": [
+          0.44977835294117646,
+          0.5049858823529412,
+          0.5497502745098038
+        ]
+      },
+      "night-light-trial-edge": {
+        "upper": [
+          0.22514078431372553,
+          0.2546031372549019,
+          0.27837960784313726
+        ]
+      }
+    },
+    "64": {
+      "night-busflower-edge": {
+        "upper": [
+          0.46578117647058825,
+          0.5257058823529411,
+          0.6052666666666666
+        ],
+        "lower": [
+          0.10893411764705882,
+          0.1470329411764706,
+          0.19930172549019615
+        ]
+      },
+      "night-light-trial-edge": {
+        "upper": [
+          0.2293858823529412,
+          0.26159215686274506,
+          0.30556784313725494
+        ],
+        "lower": [
+          0.06619631372549019,
+          0.09915607843137254,
+          0.12518996078431371
+        ]
+      },
+      "night-light-low-trial-edge": {
+        "upper": [
+          0.16553960784313726,
+          0.18961960784313722,
+          0.2240643137254902
+        ],
+        "lower": [
+          0.04742219607843137,
+          0.08934196078431371,
+          0.11065333333333333
+        ]
+      }
+    },
+    "66": {
+      "night-busflower-edge": {
+        "upper": [
+          0.28174509803921566,
+          0.32516,
+          0.36465882352941176
+        ],
+        "lower": [
+          0.12295294117647057,
+          0.15233882352941175,
+          0.18679921568627453
+        ]
+      },
+      "night-light-trial-edge": {
+        "upper": [
+          0.1372392156862745,
+          0.1599349019607843,
+          0.1817607843137255
+        ],
+        "lower": [
+          0.08320078431372549,
+          0.09970666666666665,
+          0.12075058823529411
+        ]
+      }
+    }
+  },
+  "selectedInferredLightW": 120,
+  "rejectedLowW": 60,
+  "reason": "120W substantially reduces flat artificially bright near deck while retaining more of the already-dark lower plaza. 60W is closer to nearby upper-pavement intensity but darkens lower plaza further. Restore localized observed light sources next."
+}

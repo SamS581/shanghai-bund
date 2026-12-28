@@ -1,0 +1,18 @@
+{
+  "limits": "Targeted visual trial only; actual nearby night photos not same camera/calibrated exposure. Existing inferred model light reduced, other lights/world unchanged.",
+  "prior": {
+    "energyW": 550.0,
+    "sizeM": 0.5,
+    "shape": "DISK",
+    "color": [
+      1.0,
+      0.8399999737739563,
+      0.6399999856948853
+    ]
+  },
+  "trial": {
+    "energyW": 120.0,
+    "sizeM": 0.5,
+    "shape": "DISK"
+  }
+}
