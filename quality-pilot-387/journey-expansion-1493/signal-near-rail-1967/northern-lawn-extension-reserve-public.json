@@ -1,0 +1,49 @@
+{
+  "limits": "Independent wholly withheld two actual source camera renders; original fixed mask from grass candidate reused, not adapted to this trial. Static grass only; thin inferred raised platform not surveyed exact structure.",
+  "views": {
+    "52": {
+      "eligiblePixels": 3241,
+      "prior": {
+        "lawnMeanRGBError": 0.18042241036891937,
+        "lawnMedianRGB": [
+          0.3843137323856354,
+          0.4117647111415863,
+          0.4000000059604645
+        ],
+        "wholeCropMeanRGBError": 0.20210735499858856
+      },
+      "extension": {
+        "lawnMeanRGBError": 0.11657703667879105,
+        "lawnMedianRGB": [
+          0.2862745225429535,
+          0.4156862795352936,
+          0.23137255012989044
+        ],
+        "wholeCropMeanRGBError": 0.20115511119365692
+      },
+      "lawnErrorReductionPercent": 35.38660943481482
+    },
+    "53": {
+      "eligiblePixels": 6037,
+      "prior": {
+        "lawnMeanRGBError": 0.12650182843208313,
+        "lawnMedianRGB": [
+          0.3137255012989044,
+          0.4274509847164154,
+          0.23529411852359772
+        ],
+        "wholeCropMeanRGBError": 0.19182120263576508
+      },
+      "extension": {
+        "lawnMeanRGBError": 0.10900168120861053,
+        "lawnMedianRGB": [
+          0.2980392277240753,
+          0.42352941632270813,
+          0.22745098173618317
+        ],
+        "wholeCropMeanRGBError": 0.19138376414775848
+      },
+      "lawnErrorReductionPercent": 13.833908521621218
+    }
+  }
+}
