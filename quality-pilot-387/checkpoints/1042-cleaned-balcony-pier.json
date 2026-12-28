@@ -1,0 +1,60 @@
+{
+  "checkpoint": 1042,
+  "reports": {
+    "northern-balcony-terminal-clean-dusk-public.json": {
+      "mode": "dusk",
+      "removedCrossTerminalComponents": 9,
+      "removedFaces": 300,
+      "remainingStairFaces": 16376,
+      "remainingStairWorldGeometrySHA256": "f0b6ec050c7eae4e7f1f06b2ae037ff49350cab672c62fb04ee47a5c12b25cc5",
+      "retainedSideEndpointPosts": 2,
+      "limits": "One old transverse starter wall, three internal cross posts, five cross bars only. Actual source-confirmed replacement pier/retaining wall present; other side rails, steps, path and old terrain unchanged. No structural/safety claim."
+    },
+    "northern-balcony-pier-clean-eval-public.json": {
+      "views": [
+        {
+          "reserveOrdinal": 1,
+          "fixedSourceStonePixels": 1021,
+          "prior": {
+            "fixedStoneRGBError": 0.2663184106349945,
+            "wholeCropRGBError": 0.18090824782848358
+          },
+          "cleaned": {
+            "fixedStoneRGBError": 0.10226166248321533,
+            "wholeCropRGBError": 0.1600048989057541
+          },
+          "fixedStoneErrorReductionPercent": 61.60172995949156
+        },
+        {
+          "reserveOrdinal": 2,
+          "fixedSourceStonePixels": 11607,
+          "prior": {
+            "fixedStoneRGBError": 0.20428375899791718,
+            "wholeCropRGBError": 0.19271042943000793
+          },
+          "cleaned": {
+            "fixedStoneRGBError": 0.07304371148347855,
+            "wholeCropRGBError": 0.1554279774427414
+          },
+          "fixedStoneErrorReductionPercent": 64.24399480321719
+        },
+        {
+          "reserveOrdinal": 3,
+          "fixedSourceStonePixels": 19400,
+          "prior": {
+            "fixedStoneRGBError": 0.1919775754213333,
+            "wholeCropRGBError": 0.1726391315460205
+          },
+          "cleaned": {
+            "fixedStoneRGBError": 0.0802282840013504,
+            "wholeCropRGBError": 0.1289970576763153
+          },
+          "fixedStoneErrorReductionPercent": 58.20955451423254
+        }
+      ],
+      "limits": "Independent source-defined stone regions with approximate calibrated pose; source crowd/occlusion and exposure variations remain. Actual unchanged-camera physical render crops, not surveyed or photometric measurement."
+    }
+  },
+  "decision": "Cleaned actual physical pier qualifies: all three independent stone region errors down 58–64% against previous scene, and 14–35% versus initial pier, whole crops improve. Old transverse wall and crosswise guard members only removed, physical source-confirmed new wall replaces them; side rails and steps retained. Candidate selected for combined dusk and all-mode integration after exact byte recovery.",
+  "privateSourceDataExcluded": true
+}
