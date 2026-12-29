@@ -1,0 +1,90 @@
+{
+  "checkpoint": 1230,
+  "actualIntegratedFutureCanopy": [
+    {
+      "row": 72,
+      "fixedFutureCrown": {
+        "pixels": 21527,
+        "priorError": 0.2723038494597604,
+        "afterError": 0.23961870652784115,
+        "reduction": 0.12003187981648156
+      },
+      "fixedCrownBandStatic": {
+        "pixels": 29637,
+        "priorError": 0.24074534988833296,
+        "afterError": 0.21699416975909597,
+        "reduction": 0.0986568593754924
+      },
+      "allStatic": {
+        "pixels": 364204,
+        "priorError": 0.11242616093271866,
+        "afterError": 0.11034148928816236,
+        "reduction": 0.01854258499321948
+      }
+    }
+  ],
+  "groundedProxyAudit": {
+    "supportedClusterCount": 14,
+    "groundedProxyInstances": 14,
+    "rejectedGround": 0,
+    "sourceCells": 7180,
+    "stationRange": [
+      309.1592871099733,
+      501.5414900164463
+    ],
+    "uniqueProxyPolygons": 502298,
+    "limits": "Future landward context only, approximate tree crowns; no new walkable route or exact individual tree scan."
+  },
+  "vendorAndCrowd": {
+    "anonymousVisitors": 148,
+    "prototypeCount": 16,
+    "nearDetailedPrototypeInstances": 65,
+    "detailPoolCount": 5,
+    "rejectedWrongHeightOrMissingFeet": 0,
+    "maxFootToGroundM": 0.0,
+    "layoutMinimumSpacingM": 0.7733053109292299,
+    "sourceDerived": "coarse population count only",
+    "naturalTrial": true,
+    "limits": "Reused existing project HSRD assets, synthetic poses/placements, static optional crowd, no actual person identities or exact locations."
+  },
+  "staticClearance": {
+    "checked": 1385,
+    "exactGround": 1385,
+    "eyeClear": 1385,
+    "forwardClear": 1385,
+    "seamM": [
+      0.0,
+      0.0
+    ]
+  },
+  "decision": "The additional 14 source-constrained far tree proxies improve raw source crown region and all-static error at independent row72. Retain regional context candidate; trees remain too thin and scene-wide realism unmet. Distant photo-derived canopy hull candidate prepared for actual next comparison.",
+  "sourceColoredHullPreparation": {
+    "colorSupport": {
+      "cells": 8265,
+      "corroboratedColorCells": 8153,
+      "supportedFraction": 0.9864488808227465,
+      "fallbackMedianRGB": [
+        0.09627857804298401,
+        0.08566969633102417,
+        0.04261338710784912
+      ],
+      "limits": "Observed source-surface foliage colors, \u22653 agreeing semantic and unoccluded training photographs. Fallback only for unobserved cell color, not measured."
+    },
+    "geometry": {
+      "sourceCells": 7324,
+      "vertexCount": 39309,
+      "faceCount": 78480,
+      "maximumInferredNearestSourceDistanceM": 1.1970815748356114,
+      "medianNearestSourceDistanceM": 0.6593989786311975,
+      "resolutionM": 0.32,
+      "rejectedBeyondBoundTriangles": 64,
+      "limits": "Continuous approximate foliage hull of short-range source-supported cells. Surface color nearest corroborated observations; branches, interior, and individual leaves inferred. Actual holdout render required."
+    }
+  },
+  "futureVisitorPreparation": {
+    "trainingViews": 77,
+    "candidateFictionalStaticPeople": 358,
+    "limits": "Coarse inferred future crowd only; no source identities or precise positions; physical ground checks pending."
+  },
+  "northFaceRaysPreparation": "11681 building-labeled training rays in eight views; actual mapped scene face export pending. No new sky texture claim."
+}
