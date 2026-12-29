@@ -1,0 +1,45 @@
+{
+  "checkpoint": 1220,
+  "actualOptionalCrowd": {
+    "anonymousVisitors": 92,
+    "prototypeCount": 16,
+    "rejectedWrongHeightOrMissingFeet": 0,
+    "maxFootToGroundM": 0.0,
+    "layoutMinimumSpacingM": 0.8026189203455333,
+    "sourceDerived": "coarse population count only",
+    "limits": "Reused existing project HSRD assets, synthetic poses/placements, static optional crowd, no actual person identities or exact locations.",
+    "actualWholePhotoViews": 2
+  },
+  "staticClearance": {
+    "mode": "integrated",
+    "checked": 1385,
+    "exactGround": 1385,
+    "eyeClear": 1385,
+    "forwardClear": 1385,
+    "groundOrEyeBlocking": {},
+    "forwardBlocking": {},
+    "overheadObjects": {},
+    "seamM": [
+      0.0,
+      0.0
+    ],
+    "limits": "Actual static ray samples, not runtime walking/pathfinding. Overhead roofs are audited separately from floor and eye clearance."
+  },
+  "visual": "Visitors are grounded and help atmosphere, but sparse in local westward views and static. Canopy still looks artificial, so test a licensed detailed tree proxy constrained by source canopy clusters.",
+  "expandedCrowdPrep": {
+    "positions": 129,
+    "minimumSpacingM": 0.7662418582596598,
+    "limits": "Fictional anonymous crowd, randomized positions and appearance, central path kept open; no source identities or individual tracks."
+  },
+  "assetTreePrep": {
+    "source": "https://polyhaven.com/a/jacaranda_tree",
+    "license": "CC0",
+    "author": "Rico Cilliers and Rob Tuytel",
+    "providerVerifiedFiles": 12,
+    "sourceClusteringCells": 13487,
+    "candidateCrowns": 13,
+    "limits": "Approximate broadleaf proxy clusters from measured crown cells; no exact species, count or root survey. Positions sampled from available source evidence."
+  },
+  "northTower": "Existing map-based Magnolia tower is the dominant source ray hit; do not replace its geographic footprint using underconstrained far geometry. Prepare new source texture on existing actual geometry.",
+  "selection": "Static navigation preserved on regional candidate, not complete runtime. Additional visual alternatives not selected or globally integrated."
+}

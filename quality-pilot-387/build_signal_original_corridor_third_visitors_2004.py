@@ -6,8 +6,8 @@ import bpy,json,numpy as np
 from pathlib import Path
 from mathutils import Vector
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967'
-def build():
- D=json.load(open(R/'original-corridor-third-synthetic-visitor-layout-private.json'));s=bpy.context.scene;proto={}
+def build(extended=False):
+ D=json.load(open(R/('original-corridor-third-synthetic-visitor-extended-layout-private.json' if extended else 'original-corridor-third-synthetic-visitor-layout-private.json')));s=bpy.context.scene;proto={}
  for o in s.objects:
   if o.instance_type!='COLLECTION' or not o.instance_collection or 'visitor' not in o.name.lower():continue
   c=o.instance_collection
@@ -21,7 +21,7 @@ def build():
  bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get()
  for j,p in enumerate(D['placements']):
   pt=Vector(p['world']);hit,l,n,idx,obj,M=s.ray_cast(deps,pt+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2)
-  if not hit or obj.name!='2004 third corridor corridor refined upper promenade paving' or abs(l.z-pt.z)>.07:continue
+  if not hit or obj.name not in ('2004 third corridor corridor refined upper promenade paving','2004 third corridor regional landward extension paving') or abs(l.z-pt.z)>.07:continue
   ob=prototypes[p['prototypeIndex']%len(prototypes)].copy();ob.animation_data_clear();ob.parent=None;ob.name='2004 third anonymous visitor %03d'%j;ob.hide_render=False;ob.hide_viewport=False;ob.location=l;ob.rotation_euler.z+=p['yaw'];ob.scale*=p['scale'];group.objects.link(ob);ob.hide_set(False);created[ob.name]=float(l.z)
  bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get()
  def feet():
