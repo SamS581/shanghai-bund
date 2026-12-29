@@ -17,7 +17,7 @@ def build(extended=False,natural=False):
   if 'hsrd' not in (o.name+' '+c.name).lower() and not any('hsrd' in x.name.lower() for x in c.all_objects):continue
   proto.setdefault(c.name,o)
  if len(proto)<3:raise RuntimeError('Insufficient existing project-authorized HSRD visitor prototypes')
- prototypes=list(proto.values());group=bpy.data.collections.new('2004 third regional optional anonymous visitors');s.collection.children.link(group);created={}
+ prototypes=list(proto.values());detailPool=sorted(prototypes,key=lambda ob:sum(len(x.data.polygons) for x in ob.instance_collection.all_objects if x.type=='MESH'),reverse=True)[:max(5,min(18,len(prototypes)//4))];detailedSet=set();group=bpy.data.collections.new('2004 third regional optional anonymous visitors');s.collection.children.link(group);created={}
  bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get()
  for j,p in enumerate(D['placements']):
   pt=Vector(p['world'])
@@ -26,7 +26,13 @@ def build(extended=False,natural=False):
    if np.linalg.norm(np.array(pt)[:2]-vb[:2])<1.65:continue
   hit,l,n,idx,obj,M=s.ray_cast(deps,pt+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2)
   if not hit or obj.name not in ('2004 third corridor corridor refined upper promenade paving','2004 third corridor regional landward extension paving') or abs(l.z-pt.z)>.07:continue
-  ob=prototypes[p['prototypeIndex']%len(prototypes)].copy();ob.animation_data_clear();ob.parent=None;ob.name='2004 third anonymous visitor %03d'%j;ob.hide_render=False;ob.hide_viewport=False;ob.location=l;ob.rotation_euler.z+=p['yaw'];ob.scale*=p['scale'];group.objects.link(ob);ob.hide_set(False);created[ob.name]=float(l.z)
+  # Reuse the already-authorized high-detail instances close to the center
+  # walking strip; never load new per-visitor geometry. This is a fixed
+  # spatial choice, not a camera-dependent change in identity.
+  near=natural and not p.get('onLandwardExtension',False) and .20<p['fraction']<.80
+  pool=detailPool if near else prototypes
+  ob=pool[p['prototypeIndex']%len(pool)].copy();ob.animation_data_clear();ob.parent=None;ob.name='2004 third anonymous visitor %03d'%j;ob.hide_render=False;ob.hide_viewport=False;ob.location=l;ob.rotation_euler.z+=p['yaw'];ob.scale*=p['scale'];group.objects.link(ob);ob.hide_set(False);created[ob.name]=float(l.z)
+  if near:detailedSet.add(ob.name)
  bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get()
  def feet():
   low={};high={}
@@ -43,4 +49,4 @@ def build(extended=False,natural=False):
   o.location.z+=ground-low[name]
  bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get();low,high=feet();assert len(low)==len(created) and len(low)>35
  residual=[abs(low[name]-z)for name,z in created.items()];assert max(residual)<.04
- return dict(anonymousVisitors=len(created),prototypeCount=len(prototypes),rejectedWrongHeightOrMissingFeet=len(removed),maxFootToGroundM=max(residual),layoutMinimumSpacingM=D['minimumSpacingM'],sourceDerived='coarse population count only',naturalTrial=natural,limits='Reused existing project HSRD assets, synthetic poses/placements, static optional crowd, no actual person identities or exact locations.')
+ return dict(anonymousVisitors=len(created),prototypeCount=len(prototypes),nearDetailedPrototypeInstances=len(detailedSet&set(created)),detailPoolCount=len(detailPool),rejectedWrongHeightOrMissingFeet=len(removed),maxFootToGroundM=max(residual),layoutMinimumSpacingM=D['minimumSpacingM'],sourceDerived='coarse population count only',naturalTrial=natural,limits='Reused existing project HSRD assets, synthetic poses/placements, static optional crowd, no actual person identities or exact locations.')

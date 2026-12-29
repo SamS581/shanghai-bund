@@ -5,8 +5,8 @@ import json,zipfile,io,numpy as np,sys,os
 from pathlib import Path
 from PIL import Image,ImageDraw
 R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967');Z=zipfile.ZipFile('restore/Bund-490m-Prepared-Capture-Checkpoint.zip');P=json.loads(Z.read('poses.json'))['poses'];C={q['row']:q for q in json.load(open(R/'original-corridor-third-west-reserve-reference-cameras-private.json'))}
-mode=sys.argv[1] if len(sys.argv)>1 else 'combined';assert mode in ('canopy','landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating','hybrid-street')
-prior={'hull':'combined','textured':'hull','kiosk':'textured','visitors':'kiosk','asset':'visitors','hybrid':'denseproxy','denseproxy':'asset','hybrid-facade':'hybrid','hybrid-dense':'hybrid','hybrid-shrubs':'hybrid','hybrid-mapped':'hybrid','hybrid-seating':'hybrid-shrubs','hybrid-street':'hybrid'}.get(mode,'prior')
+mode=sys.argv[1] if len(sys.argv)>1 else 'combined';assert mode in ('canopy','landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating','hybrid-street','hybrid-seat-toned','hybrid-street-atlas','hybrid-traffic')
+prior={'hull':'combined','textured':'hull','kiosk':'textured','visitors':'kiosk','asset':'visitors','hybrid':'denseproxy','denseproxy':'asset','hybrid-facade':'hybrid','hybrid-dense':'hybrid','hybrid-shrubs':'hybrid','hybrid-mapped':'hybrid','hybrid-seating':'hybrid-shrubs','hybrid-street':'hybrid','hybrid-seat-toned':'hybrid-seating','hybrid-street-atlas':'hybrid','hybrid-traffic':'hybrid-street-atlas'}.get(mode,'prior')
 prior=os.environ.get('BUND_PRIOR',prior)
 suffix='no-crowd-actual' if os.environ.get('BUND_CROWD','1')=='0' else 'actual'
 rows=[int(x) for x in sys.argv[2:]] or [61,72,79];sheet=Image.new('RGB',(1350,250*len(rows)),'#222');draw=ImageDraw.Draw(sheet);out=[]

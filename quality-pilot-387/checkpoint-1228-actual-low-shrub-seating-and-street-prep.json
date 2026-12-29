@@ -1,0 +1,132 @@
+{
+  "checkpoint": 1228,
+  "actualNoCrowdIndependentComparisons": [
+    {
+      "row": 79,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.17975923182441703,
+        "afterError": 0.16400517388848546,
+        "reduction": 0.08763977113186383
+      },
+      "static": {
+        "pixels": 370594,
+        "priorError": 0.17071250849325414,
+        "afterError": 0.1565773174392596,
+        "reduction": 0.08280114432594798
+      },
+      "building": {
+        "pixels": 67849,
+        "priorError": 0.22840136069166275,
+        "afterError": 0.22070946277571196,
+        "reduction": 0.03367711073461899
+      },
+      "vegetation": {
+        "pixels": 211858,
+        "priorError": 0.18215285648538665,
+        "afterError": 0.16266245543552818,
+        "reduction": 0.10700024927373075
+      },
+      "lowerGround": {
+        "pixels": 69323,
+        "priorError": 0.06669974097760988,
+        "afterError": 0.06440399912543526,
+        "reduction": 0.034419051986202764
+      },
+      "fixedLowShrub": {
+        "pixels": 49488,
+        "priorError": 0.2537834219796335,
+        "afterError": 0.17246251286375094,
+        "reduction": 0.32043428401091023
+      },
+      "fixedLowSeat": {
+        "pixels": 7903,
+        "priorError": 0.22363742071969028,
+        "afterError": 0.222667821188115,
+        "reduction": 0.004335587168082133
+      },
+      "fixedLowAllStatic": {
+        "pixels": 69191,
+        "priorError": 0.24296877177063056,
+        "afterError": 0.18099529926773697,
+        "reduction": 0.25506764532438886
+      },
+      "fixedStreetAllStatic": {
+        "pixels": 80403,
+        "priorError": 0.217302967022578,
+        "afterError": 0.21764605895838926,
+        "reduction": -0.0015788644789906936
+      }
+    },
+    {
+      "row": 85,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.16268414104736545,
+        "afterError": 0.15574889050270313,
+        "reduction": 0.042630157432758775
+      },
+      "static": {
+        "pixels": 379866,
+        "priorError": 0.1546567487558134,
+        "afterError": 0.14743056796533238,
+        "reduction": 0.04672399263927618
+      },
+      "building": {
+        "pixels": 58955,
+        "priorError": 0.17226838017031934,
+        "afterError": 0.16998927397267108,
+        "reduction": 0.013229974040476544
+      },
+      "vegetation": {
+        "pixels": 224294,
+        "priorError": 0.17308186949540025,
+        "afterError": 0.1624687800343282,
+        "reduction": 0.06131832000667237
+      },
+      "lowerGround": {
+        "pixels": 79246,
+        "priorError": 0.07015615641473172,
+        "afterError": 0.06903374764673385,
+        "reduction": 0.015998720929959243
+      },
+      "fixedLowShrub": {
+        "pixels": 71496,
+        "priorError": 0.24119663717189535,
+        "afterError": 0.208047253066308,
+        "reduction": 0.1374371736450145
+      },
+      "fixedLowSeat": {
+        "pixels": 6388,
+        "priorError": 0.23246323785201828,
+        "afterError": 0.2131828059965376,
+        "reduction": 0.08293970278326002
+      },
+      "fixedLowAllStatic": {
+        "pixels": 90712,
+        "priorError": 0.23586535740203715,
+        "afterError": 0.20623314352051192,
+        "reduction": 0.12563190376031586
+      },
+      "fixedStreetAllStatic": {
+        "pixels": 70929,
+        "priorError": 0.16963727973577925,
+        "afterError": 0.16967740086583866,
+        "reduction": -0.0002365112793714097
+      }
+    }
+  ],
+  "staticClearance": {
+    "checked": 1385,
+    "exactGround": 1385,
+    "eyeClear": 1385,
+    "forwardClear": 1385,
+    "seamM": [
+      0.0,
+      0.0
+    ]
+  },
+  "decision": "Select the physical bounded shrub/low seating regional geometry candidate. Both independent source views improve low shrub and seat regions and all-static error. Seat texture has conspicuous dark support-patch seams; prepare tone harmonization and do not claim lifelike shrubs. Source road and architecture still visibly empty/incomplete. Raw renders retained; labeled separate OIDN color-only visual review.",
+  "lowerStreetDepthTrial": "No qualifying farther street SIFT tracks; reject fitted street depth, retain mapped approximation. Prepare source color projection on current visible approximate road instead.",
+  "next": "Road projected-color export, optional integrated east vendor/crowd preview, normalized seat finish, two-region eye height lighting tests. Generic exterior vehicle prototypes prepared but not tested or deployed. Avoid using access-notice placeholder files."
+}

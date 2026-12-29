@@ -20,12 +20,20 @@ if proxy:
   audit['hull']=build('third_canopy_hull');audit['innerTexture']=build('third_canopy_textured',True,'source' if 'hybrid-dense' in arg else True)
 else:
  for stem in ('third_canopy','third_canopy_hull','third_canopy_textured','third_trunks'):audit[stem]=build(stem)
+if 'shrubs' in arg or 'seating' in arg:audit['shrubVolumes']=build('third_shrub_volumes')
+if 'seating' in arg:audit['plantingSeat']=build('third_shrub_seating')
+if 'street' in arg and time!='day':audit['streetLight']=build('third_street_lights')
+if 'street-atlas' in arg and time=='dusk':audit['streetAppearance']=build('third_west_street_appearance')
 if 'facades' in arg and time=='dusk':audit['westFacades']=build('third_west_facades')
 audit['kiosk']=build('third_kiosk',time!='day')
 # Source dusk reflectance is not a daylight or night image. Physically
 # change material illumination and remove baked ambient compensation outside
 # dusk. Alternate light appearances must be judged against real references.
 if time!='dusk':
+ for m in bpy.data.materials:
+  if m.use_nodes and ('inferred matte dense shrub' in m.name or 'source shrub physical leaf' in m.name):
+   for n in m.node_tree.nodes:
+    if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
  for m in bpy.data.materials:
   if not m.use_nodes or not m.name.startswith('2004 third canopy projected tile'):continue
   for n in m.node_tree.nodes:
@@ -36,10 +44,11 @@ if 'vendor' in arg:
  audit['vendor']=build('third_vendor',time!='day');audit['vendorClearance']=runpy.run_path(str(root/'audit_signal_original_corridor_third_integrated_2004.py'))['audit_static']()
 if withCrowd:audit['visitors']=build('third_visitors',True,'natural' in arg)
 D=json.load(open(R/'original-corridor-third-refined-deck-private.json'));V=np.array(D['vertices']).reshape(-1,31,3)
-s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False;c.data.lens=24.
+s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=int(os.environ.get('BUND_SAMPLES','24'));assert 12<=s.cycles.samples<=96;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False;c.data.lens=24.
 bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get()
 rows=[int(i)for i in arg[1:] if i.isdigit()] or [70,140];checks=[]
 preview=os.environ.get('BUND_PREVIEW')=='1';denoise=os.environ.get('BUND_DENOISE')=='1';suffix='preview' if preview else ('denoised-actual' if denoise else 'actual')
+if not preview:s.render.resolution_percentage=int(os.environ.get('BUND_RES_PERCENT','100'));assert 60<=s.render.resolution_percentage<=150
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12;s.cycles.use_denoising=False
 elif denoise:raise RuntimeError('This Blender CPU build lacks verified denoiser support; use standard actual render.')
 for i in rows:
