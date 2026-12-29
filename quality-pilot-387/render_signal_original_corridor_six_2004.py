@@ -12,6 +12,7 @@ for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next
 if time=='dusk':audit['duskAppearance']=build('dusk_sky_water',True,3);audit['magnolia']=build('third_magnolia_surface')
 if time=='dusk' and 'reflection' in args:audit['sourceWaterReflection']=build('sixth_water_reflections')
 if time=='dusk' and 'far-skyline' in args:audit['farSkyline']=build('sixth_far_skyline',True,True)
+if time=='dusk' and 'right-relief' in args:audit['rightRelief']=build('sixth_right_skyline_relief',0.)
 for stem in ('third_landward','third_wall','third_shrub','third_shrub_volumes','third_shrub_seating'):audit[stem]=build(stem)
 audit['thirdTree']=build('third_asset_trees',True,1.15);audit['thirdHull']=build('third_canopy_hull');audit['thirdSourceCanopy']=build('third_canopy_textured',True,True)
 audit['futureTrees']=runpy.run_path(str(root/'build_signal_original_corridor_future_canopy_2004.py'))['build']()
@@ -23,9 +24,26 @@ if mode!='baseline':
   audit[reg]=build('remaining_refined_deck',reg)
   if 'native' in args:audit['native'+reg.title()]=build('native_deck_tiles',reg)
  if 'intrinsic' in args:audit['intrinsicStone']=build('native_stone_intrinsic')
+ if 'low-vegetation' in args:audit['lowVegetation']=build('remaining_low_vegetation')
  if 'vendor' in args:audit['remainingVendors']=build('remaining_vendors',time!='day')
+ if 'trim-unused' in args:
+  removed=0
+  for reg in ('fourth','fifth','sixth'):
+   ob=bpy.data.objects.get(f'2004 {reg} corridor corridor refined upper promenade paving');assert ob
+   mesh=ob.data;old=[mesh.materials[p.material_index].name for p in mesh.polygons];used={p.material_index for p in mesh.polygons}
+   for idx in reversed(range(len(mesh.materials))):
+    if idx not in used:mesh.materials.pop(index=idx);removed+=1
+   assert old==[mesh.materials[p.material_index].name for p in mesh.polygons]
+  audit['unusedTileMaterialSlotsRemoved']=removed
+  audit['orphanDatablocksPurged']=bpy.data.orphans_purge(do_recursive=True)
+ if 'cache-static' in args:
+  assert time=='dusk' and all(v in args for v in ('native','reflection','far-skyline','intrinsic','vendor','low-vegetation'))
+  # Save a fresh local assembled static scene, not global selected file.
+  # Reusable for subsequent geographic crowd bands without rebuilding geometry.
+  cache=R/'original-corridor-six-region-dusk-integrated-static-cache-private.blend';assert not cache.exists();(R/'original-corridor-six-region-dusk-integrated-static-cache-audit-private.json').write_text(json.dumps(audit,indent=2));bpy.ops.wm.save_as_mainfile(filepath=str(cache),compress=True)
  crowd=next((float(q.split('=')[1])for q in args if q.startswith('crowd-center=')),None)
- if crowd is not None:audit['remainingCrowd']=build('remaining_cc0_crowd',crowd)
+ if crowd is not None:
+  width=next((float(q.split('=')[1])for q in args if q.startswith('crowd-width=')),65.);audit['remainingCrowd']=build('remaining_cc0_crowd',crowd,width)
  if 'skip-global-audit' not in args:
   bounds=(3,6) if 'new-audit' in args else ((0,3) if 'old-audit' in args else (0,6));audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_six_integrated_2004.py'))['audit_static'](*bounds)
  else:audit['clearance']={'limits':'Full static audit skipped in this render-only invocation; each eye-height view tests exact deck hit and unobstructed forward ray.'}
@@ -53,9 +71,10 @@ if time!='dusk':
   if m.use_nodes and any(k in m.name for k in ('third canopy projected tile','inferred matte dense shrub','future porous physically shaded foliage')):
    for n in m.node_tree.nodes:
     if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
-s.render.resolution_x=900;s.render.resolution_y=450;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('crowd-' if any(q.startswith('crowd-center=')for q in args)else '')+('intrinsic-' if 'intrinsic' in args else '')+('far-skyline-' if 'far-skyline' in args else '')+('reflection-' if 'reflection' in args else '')+('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
+s.render.resolution_x=900;s.render.resolution_y=450;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree='no-light-tree' not in args;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('right-relief-' if 'right-relief' in args else '')+('low-vegetation-' if 'low-vegetation' in args else '')+('crowd-' if any(q.startswith('crowd-center=')for q in args)else '')+('intrinsic-' if 'intrinsic' in args else '')+('far-skyline-' if 'far-skyline' in args else '')+('reflection-' if 'reflection' in args else '')+('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
+(R/f'original-corridor-six-{time}-{mode}-{suffix}-pre-render-audit-private.json').write_text(json.dumps(audit,indent=2))
 if mode=='diagnose':
  # Source-grounded ray inspection of visible geometry in the actual walking
  # camera, not an image-space visual guess. Sample the water/skyline/ground.

@@ -1,0 +1,28 @@
+"""Render actual walking views from a locally cached, already assembled
+static dusk scene. No scene rebuild or previous selected file overwrite.
+Optional fixed regional anonymous CC0 population, exact ground and eye checks."""
+import bpy,numpy as np,json,sys,os,runpy
+from pathlib import Path
+from mathutils import Vector
+R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera
+args=sys.argv[sys.argv.index('--')+1:];assert args;center=float(args[0]);frames=[q.split(':')for q in args[1:]]
+assert 'integrated-static-cache' in bpy.data.filepath;state=runpy.run_path(str(root/'build_signal_original_corridor_remaining_cc0_crowd_2004.py'))['build'](center,float(os.environ.get('BUND_CROWD_WIDTH','65')))
+print('cached crowd audit',state,flush=True)
+s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;c.data.lens=24.;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=os.environ.get('BUND_NO_LIGHT_TREE')!='1';s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix='preview' if preview else 'actual'
+if preview:s.render.resolution_percentage=50;s.cycles.samples=12
+dep=bpy.context.evaluated_depsgraph_get();checks=[]
+for reg,row,heading in frames:
+ assert reg in ('fourth','fifth','sixth') and heading in ('north','south','east','west');i=int(row);D=json.load(open(R/f'original-corridor-{reg}-refined-deck-private.json'));V=np.asarray(D['vertices']).reshape(-1,31,3);assert 0<=i<len(V);p=Vector(V[i,15]);hit,l,n,ix,o,M=s.ray_cast(dep,p+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2);assert hit and o.name==f'2004 {reg} corridor corridor refined upper promenade paving' and abs(l.z-p.z)<.06
+ c.location=l+Vector((0,0,1.65));d=Vector(V[min(i+4,len(V)-1),15]-V[max(i-4,0),15]);d.z=0;d.normalize();w=Vector(V[i,-1]-V[i,15]);w.z=0;w.normalize();d0=(d if heading=='north' else -d if heading=='south' else .48*d+w*(1 if heading=='west' else -1));d0.z=-.055;c.rotation_euler=d0.to_track_quat('-Z','Y').to_euler()
+ # A pedestrian can naturally enter the view, but the centerline is
+ # explicitly kept clear in both walking directions.
+ hit=s.ray_cast(dep,c.location,d,distance=1.5);assert not hit[0]
+ scope={}
+ if os.environ.get('BUND_REGION_CULL')=='1':
+  funcs=runpy.run_path(str(root/'cull_signal_original_corridor_camera_region_2004.py'));hidden,scope=funcs['cull'](c);print('render region scope',scope,flush=True)
+ s.render.filepath=str(R/f'original-corridor-{reg}-dusk-cached-tour-{heading}-{i}-{suffix}-private.png');print('cached actual eye height',reg,i,heading,flush=True)
+ (R/f'original-corridor-dusk-cached-crowd-{center:.0f}-{suffix}-pre-render-audit-private.json').write_text(json.dumps(dict(crowd=state,regionScope=scope),indent=2))
+ bpy.ops.render.render(write_still=True);checks.append(dict(region=reg,row=i,heading=heading,eyeHeightM=1.65,centerForwardClear=True,regionScope=scope))
+ if scope:funcs['restore'](hidden)
+(R/f'original-corridor-dusk-cached-crowd-{center:.0f}-{suffix}-audit-private.json').write_text(json.dumps(dict(crowd=state,walkingViews=checks),indent=2))

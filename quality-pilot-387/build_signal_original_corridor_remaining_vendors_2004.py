@@ -26,7 +26,12 @@ def build_one(d,ix,V,i,j,reg,illuminated=True):
   if bevel:b=o.modifiers.new('Small rounded enclosure corners','BEVEL');b.width=bevel;b.segments=2
   return o
  def rod(n,a,b,r,m):
-  a,b=Vector(a),Vector(b);v=b-a;bpy.ops.mesh.primitive_cylinder_add(vertices=12,radius=r,depth=v.length,location=(a+b)/2);o=bpy.context.object;o.name='2004 optional vendor '+n;o.rotation_euler=v.to_track_quat('Z','Y').to_euler();o.data.materials.append(m)
+  # Explicit ring geometry avoids repeated operator-driven whole-scene
+  # dependency graph refreshes for dozens of tiny rods and wheels.
+  a=np.asarray(a,float);b=np.asarray(b,float);v=b-a;v/=np.linalg.norm(v).clip(1e-8);up=np.array([0.,0.,1.]) if abs(v[2])<.9 else np.array([1.,0.,0.]);u=np.cross(v,up);u/=np.linalg.norm(u);w=np.cross(v,u);ang=np.arange(12)*2*np.pi/12;ring=r*(np.cos(ang)[:,None]*u+np.sin(ang)[:,None]*w);verts=np.concatenate([a+ring,b+ring]);faces=[[k,(k+1)%12,(k+1)%12+12,k+12]for k in range(12)]+[list(range(11,-1,-1)),list(range(12,24))]
+  o=mesh('2004 optional vendor '+n,verts,faces,m)
+  for p0 in o.data.polygons:p0.use_smooth=len(p0.vertices)==4
+
  # Broad octagonal fabric with slight scalloped tension at each seam.
  radius=width/2;top=apex[2]-floor;segments=48;vv=[point(0,0,top)]
  for radiusFactor,h in ((.36,.12),(.74,.28),(1.,.44)):
