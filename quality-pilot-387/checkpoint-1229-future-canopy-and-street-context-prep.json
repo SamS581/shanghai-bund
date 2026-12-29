@@ -1,0 +1,65 @@
+{
+  "checkpoint": 1229,
+  "sourceConstrainedFutureCanopy": {
+    "rawRecords": 115624,
+    "corroboratedCells": 8265,
+    "medianViews": 4.0,
+    "stationRange": [
+      248.14889003710059,
+      514.5577813446998
+    ],
+    "voxelM": 0.36,
+    "limits": "Source depth-correlated vegetation cells only; individual branches, exact species and roots not measured. Continuation scenery, not new walkable reconstruction.",
+    "qualifiedCrownClusters": 14,
+    "clusterSupportedCells": 7180,
+    "sourceProjectionReview": "Source north-facing reserved view shows the projected crown tops align with distant visible tree line; no trained new view or actual future proxy render completed yet. Existing third-region clusters out of north-facing field due to nearer geographic range. Add future context rather than enlarge first 13 trees."
+  },
+  "streetAppearancePrep": {
+    "sourceMarkedRays": 7008,
+    "observedDirectSupportedM2": 64.6875,
+    "sourceAppearanceGridM": 0.75,
+    "views": 7,
+    "limits": "Hand-marked road strips because segmentation incorrectly labeled the distant road as vegetation. Existing approximate terrain source intersections only, three-camera color agreement; no measured depth. Marked SIFT gave zero qualified lower-road tracks. Do not select until actual independent comparisons."
+  },
+  "vendorPhysicalPreview": {
+    "vendor": {
+      "trainingViews": 3,
+      "medianTrainingPx": 1.9057228573139626,
+      "medianLeaveOneTrainingPx": 3.237592280807797,
+      "worstLeaveOneTrainingPx": 43.873584734119746,
+      "approximateUmbrellaWidthM": 2.3880019294307364,
+      "modeledCabinets": 2,
+      "illuminated": true,
+      "limits": "Optional inferred transient vendor with measured canopy apex; no branding, faces, or permanent placement claimed."
+    },
+    "visitors": {
+      "anonymousVisitors": 148,
+      "prototypeCount": 16,
+      "nearDetailedPrototypeInstances": 65,
+      "detailPoolCount": 5,
+      "rejectedWrongHeightOrMissingFeet": 0,
+      "maxFootToGroundM": 0.0,
+      "layoutMinimumSpacingM": 0.7733053109292299,
+      "sourceDerived": "coarse population count only",
+      "naturalTrial": true,
+      "limits": "Reused existing project HSRD assets, synthetic poses/placements, static optional crowd, no actual person identities or exact locations."
+    },
+    "clearance": {
+      "mode": "integrated",
+      "checked": 1385,
+      "exactGround": 1385,
+      "eyeClear": 1385,
+      "forwardClear": 1385,
+      "groundOrEyeBlocking": {},
+      "forwardBlocking": {},
+      "overheadObjects": {},
+      "seamM": [
+        0.0,
+        0.0
+      ],
+      "limits": "Actual static ray samples, not runtime walking/pathfinding. Overhead roofs are audited separately from floor and eye clearance."
+    }
+  },
+  "previewOnly": true,
+  "next": "Actual integrated vendor image and separate future-canopy context, street atlas/grounded lights and optional traffic, actual day/dusk/night walking at physical eye height."
+}

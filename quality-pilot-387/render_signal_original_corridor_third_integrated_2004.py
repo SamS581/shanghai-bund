@@ -23,8 +23,9 @@ else:
 if 'shrubs' in arg or 'seating' in arg:audit['shrubVolumes']=build('third_shrub_volumes')
 if 'seating' in arg:audit['plantingSeat']=build('third_shrub_seating')
 if 'street' in arg and time!='day':audit['streetLight']=build('third_street_lights')
-if 'street-atlas' in arg and time=='dusk':audit['streetAppearance']=build('third_west_street_appearance')
+if 'street-atlas' in arg and time=='dusk':audit['streetAppearance']=build('third_west_street_marked_appearance')
 if 'facades' in arg and time=='dusk':audit['westFacades']=build('third_west_facades')
+if 'future' in arg:audit['futureCanopy']=runpy.run_path(str(root/'build_signal_original_corridor_future_canopy_2004.py'))['build']()
 audit['kiosk']=build('third_kiosk',time!='day')
 # Source dusk reflectance is not a daylight or night image. Physically
 # change material illumination and remove baked ambient compensation outside

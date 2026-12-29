@@ -24,7 +24,7 @@ if mode in ('asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid
  if mode in ('hybrid-seating','hybrid-seat-toned'):audit['plantingSeat']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_seating_2004.py'))['build'](mode=='hybrid-seat-toned')
  if mode=='hybrid-mapped':audit['mappedFaceTexture']=runpy.run_path(str(root/'build_signal_original_corridor_third_west_visible_face_atlas_2004.py'))['build']()
  if mode=='hybrid-street':audit['streetLight']=runpy.run_path(str(root/'build_signal_original_corridor_third_street_lights_2004.py'))['build']()
- if mode in ('hybrid-street-atlas','hybrid-traffic'):audit['streetAppearance']=runpy.run_path(str(root/'build_signal_original_corridor_third_west_street_appearance_2004.py'))['build']()
+ if mode in ('hybrid-street-atlas','hybrid-traffic'):audit['streetAppearance']=runpy.run_path(str(root/'build_signal_original_corridor_third_west_street_marked_appearance_2004.py'))['build']()
  if mode=='hybrid-traffic':audit['streetVehicles']=runpy.run_path(str(root/'build_signal_original_corridor_third_street_vehicles_2004.py'))['build'](True)
  if mode=='hybrid-facade':audit['westFacades']=runpy.run_path(str(root/'build_signal_original_corridor_third_west_facades_2004.py'))['build']()
  audit['kiosk']=runpy.run_path(str(root/'build_signal_original_corridor_third_kiosk_2004.py'))['build'](True)

@@ -7,13 +7,13 @@ from pathlib import Path
 from mathutils import Vector
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387'
 def build(illuminated=True):
- D=np.load(R/'original-corridor-third-west-street-appearance-hits-private.npz');P=D['world'];N=D['name'];s=bpy.context.scene;bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get();M=runpy.run_path(str(root/'build_signal_original_corridor_third_street_vehicle_mesh_2004.py'));prototypes=[];used=[]
+ D=np.load(R/'original-corridor-third-west-street-marked-appearance-hits-private.npz');P=D['world'];N=D['name'];s=bpy.context.scene;bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get();M=runpy.run_path(str(root/'build_signal_original_corridor_third_street_vehicle_mesh_2004.py'));prototypes=[];used=[]
  if len(P)<120:return dict(placed=0,limits='Too little source-visible approximate street area; no inferred traffic placed.')
  # Two lanes on a physically supported existing road patch. The direction is
  # approximate and static rather than an operational traffic route.
  for name in sorted(set(N),key=lambda k:-int((N==k).sum())):
   q=P[N==name]
-  if len(q)<120 or not any(k in name.lower()for k in ('road','street','asphalt')):continue
+  if len(q)<120 or not any(k in name.lower()for k in ('road','street','asphalt','terrain')):continue
   A=q[:,:2]-np.median(q[:,:2],0);_,_,vv=np.linalg.svd(A,full_matrices=False);t=vv[0]
   if abs(t[1])<.70:t=np.array([0.,1.])
   if t[1]<0:t=-t
