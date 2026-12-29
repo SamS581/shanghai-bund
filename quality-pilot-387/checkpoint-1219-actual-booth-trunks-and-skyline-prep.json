@@ -1,0 +1,45 @@
+{
+  "checkpoint": 1219,
+  "kioskActualComparisons": [
+    {
+      "row": 61,
+      "part": "whole-photo holdout",
+      "pixels": 5427,
+      "afterError": 0.18127710515445047,
+      "priorError": 0.256674988649105,
+      "reduction": 0.2937484633445504
+    },
+    {
+      "row": 69,
+      "part": "kiosk landmark reserved; scene training photo",
+      "pixels": 10586,
+      "afterError": 0.192605969902288
+    }
+  ],
+  "trunks": {
+    "sourceAnchoredCandidates": 5,
+    "groundedModeledTrunks": 5,
+    "limits": "Bark/roots/branches modeled near measured low vegetation; actual root position not surveyed."
+  },
+  "kioskPhysicalModel": {
+    "frontWidthM": 1.0743278819335909,
+    "depthM": 0.9058673265172222,
+    "whiteBodyHeightM": 1.4495315757669744,
+    "groundToRoofM": 2.513240715518487,
+    "trainingMedianPx": 1.4334140321756053,
+    "reservedMedianPx": 2.5208236526780547,
+    "limits": "Observed booth body and opaque paint, rest modeled; mobile object not guaranteed present every date."
+  },
+  "skylineTexturePreparation": {
+    "observedTexels": 65527,
+    "totalTexels": 92160,
+    "coverage": 0.7110134548611111,
+    "sources": 6,
+    "limits": "Supersampled texture grid does not equal independent raw image resolution. Far plane registration is approximate; existing mapped geometry must be inspected before replacement."
+  },
+  "visibleLowerFacadeFit": {
+    "trainingMedianPx": 1.0132120969629401,
+    "limits": "Visible lower front above nearer buildings; no base/basement claim."
+  },
+  "selection": "Booth and five grounded trunks modeled and actually rendered. ROI improved 29.4% at whole-photo held-out61, but glazing too dark and trunk shapes repetitive, broader frame static score essentially unchanged. Continue lighting/material, regional crowd, skyline and strict static clearance before selection; no global modifications."
+}

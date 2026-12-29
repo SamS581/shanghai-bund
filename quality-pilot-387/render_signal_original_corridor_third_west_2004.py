@@ -18,7 +18,10 @@ if mode in ('textured','kiosk','visitors'): audit['textured']=runpy.run_path(str
 if mode in ('kiosk','visitors'):
  audit['trunks']=runpy.run_path(str(root/'build_signal_original_corridor_third_trunks_2004.py'))['build']()
  audit['kiosk']=runpy.run_path(str(root/'build_signal_original_corridor_third_kiosk_2004.py'))['build']()
-if mode=='visitors': audit['visitors']=runpy.run_path(str(root/'build_signal_original_corridor_third_visitors_2004.py'))['build']()
+if mode=='visitors':
+ audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_third_integrated_2004.py'))['audit_static']()
+ audit['northTowerSceneObjectCounts']=runpy.run_path(str(root/'inspect_signal_original_corridor_third_tall_tower_2004.py'))['inspect']()['counts']
+ audit['visitors']=runpy.run_path(str(root/'build_signal_original_corridor_third_visitors_2004.py'))['build']()
 (R/f'original-corridor-third-west-{mode}-audit-private.json').write_text(json.dumps(audit,indent=2))
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
 cs={q['row']:q for q in json.load(open(R/'original-corridor-third-west-reserve-reference-cameras-private.json'))};

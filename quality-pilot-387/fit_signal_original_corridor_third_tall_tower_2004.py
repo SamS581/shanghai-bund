@@ -26,3 +26,10 @@ def unpack(x):return np.array([[x[0],x[4],x[1]],[x[2],x[4],x[3]],[x[2],x[5],x[3]
 def residual(x):return np.concatenate([project(p,i)-O[i][k]for k,p in enumerate(unpack(x))for i in train])
 fit=least_squares(residual,x0,loss='soft_l1',f_scale=1.2,max_nfev=100);A=unpack(fit.x);Q=A[:,[0,2,1]]*[1,-1,1];t=np.array([np.linalg.norm(project(p,i)-O[i][k])for k,p in enumerate(A)for i in train]);e=np.array([np.linalg.norm(project(p,i)-O[i][k])for k,p in enumerate(A)for i in hold]);print('vertical constrained width',np.linalg.norm(Q[0,:2]-Q[1,:2]),'height roof to band',Q[1,2]-Q[2,2],'held independent median/max',np.median(e),e.max())
 f=R/'original-corridor-third-tall-tower-fit-private.json';d=json.load(open(f));d['verticalFit']=dict(landmarks=Q.tolist(),roofWidthM=float(np.linalg.norm(Q[0,:2]-Q[1,:2])),roofToBandM=float(Q[1,2]-Q[2,2]),trainingMedianPx=float(np.median(t)),reservedMedianPx=float(np.median(e)),reservedMaxPx=float(e.max()),limits='Approximate vertical fit; no separate overall base/roof elevation survey. Far-roof angular validation only.');f.write_text(json.dumps(d,indent=2))
+
+# Visible lower edge is not necessarily physical ground; use only this
+# independently observed image boundary for visible texture support.
+b={int(i):v for i,v in M['visible_base_right'].items()}
+xy=A[1,[0,2]];z0=np.array([max(-10,A[1,1]*.08)])
+rf=least_squares(lambda z:np.concatenate([project(np.array([xy[0],z[0],xy[1]]),i)-b[i]for i in train]),z0,loss='soft_l1',f_scale=1.4)
+e=[float(np.linalg.norm(project(np.array([xy[0],rf.x[0],xy[1]]),i)-b[i]))for i in train];d['visibleLowerFacade']=dict(heightM=float(rf.x[0]),trainingMedianPx=float(np.median(e)),limits='Visible lower front above nearer buildings; no base/basement claim.');f.write_text(json.dumps(d,indent=2));print('visible lower facade height',rf.x[0], 'median residual',np.median(e))
