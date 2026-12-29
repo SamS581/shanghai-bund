@@ -1,0 +1,82 @@
+{
+  "checkpoint": 1217,
+  "actualIndependentHullComparisons": [
+    {
+      "row": 61,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.1813668554829339,
+        "afterError": 0.12515392560316307,
+        "reduction": 0.3099404779891567
+      },
+      "static": {
+        "pixels": 357936,
+        "priorError": 0.17306437445420553,
+        "afterError": 0.11049580046880254,
+        "reduction": 0.36153352868102395
+      },
+      "building": {
+        "pixels": 4931,
+        "priorError": 0.14581406415063827,
+        "afterError": 0.14652982398935374,
+        "reduction": -0.00490871606168275
+      },
+      "vegetation": {
+        "pixels": 201452,
+        "priorError": 0.2450101478949104,
+        "afterError": 0.13489476855545085,
+        "reduction": 0.4494319124556839
+      },
+      "lowerGround": {
+        "pixels": 144644,
+        "priorError": 0.07477296975960633,
+        "afterError": 0.07237713038258638,
+        "reduction": 0.03204151693750468
+      }
+    },
+    {
+      "row": 72,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.20144098442669248,
+        "afterError": 0.13558550472040667,
+        "reduction": 0.3269219513283884
+      },
+      "static": {
+        "pixels": 350250,
+        "priorError": 0.19110583756700397,
+        "afterError": 0.1176256287525717,
+        "reduction": 0.3845000746702426
+      },
+      "building": {
+        "pixels": 3710,
+        "priorError": 0.18360904110071702,
+        "afterError": 0.18972534925920054,
+        "reduction": -0.033311584886108525
+      },
+      "vegetation": {
+        "pixels": 218494,
+        "priorError": 0.24668225884487577,
+        "afterError": 0.12970372767448904,
+        "reduction": 0.4742073131572375
+      },
+      "lowerGround": {
+        "pixels": 107733,
+        "priorError": 0.07494509695932494,
+        "afterError": 0.072932811564101,
+        "reduction": 0.026850127318082895
+      }
+    }
+  ],
+  "visualAssessment": "Foliage silhouette markedly fuller but the connected canopy looks like dark smooth rocks and lacks trunks/leaf texture. Not qualified as final; do not select by metrics alone.",
+  "kioskPreparation": {
+    "frontWidthM": 1.0743278819335909,
+    "depthM": 0.9058673265172222,
+    "whiteBodyHeightM": 1.4495315757669744,
+    "trainingMedianPx": 1.4334140321756053,
+    "independentCornerMedianPx": 2.5208236526780547,
+    "rearReservedCornerMedianPx": 3.933584014409244,
+    "opaquePaintPanels": 2,
+    "limits": "Mobile service booth observed in source; no claim permanently there; rest of physical structure inferred. Independent actual render pending."
+  }
+}
