@@ -1,0 +1,5 @@
+# CP1260 — physically shaded stone analogy trial
+
+Exact source-projected front texture failed earlier because of occluding people and absent depth. Tested CC0 [Granite Tile 03](https://polyhaven.com/a/granite_tile_03) by Charlotte Baglioni: verified diffuse, displacement and roughness source maps at 2048 pixels / 1.8 m scan width. Apply a gray-toned, physically shaded detail layer to existing modeled northern stone piers; no geometry changes, no recovered exact site stone claim. Actual same-eye dusk comparisons use same 22 scanned visitor layout and selected tower/skyline. The more detailed material produces only subtle visible change at this view, with raw ray noise masking fine grain. Retain prior stone as selected until a closer or daylight test establishes a convincing benefit. Available as an optional material trial, no exaggerated realism claim. Walker still clears at exact 1.65 m.
+
+The cached renderer now hashes long configuration suffixes, retaining the complete flags and arguments in an audit to prevent filename-length failures. This correction was exercised in the actual pier trial.

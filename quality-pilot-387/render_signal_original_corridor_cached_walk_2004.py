@@ -28,13 +28,20 @@ towerRect=os.environ.get('BUND_TOWER_RECTANGULAR')=='1'
 if towerRect:assert forwardSkyline;forwardAudit['rectangularTowerFront']=runpy.run_path(str(root/'build_signal_original_corridor_sixth_tower_faces_2004.py'))['build'](('rectangular_front',))
 if canopyLeaves:assert forward in ('canopy','complete-canopy');forwardAudit['canopyLeaves']=runpy.run_path(str(root/'build_signal_original_corridor_sixth_canopy_leaf_surface_2004.py'))['build']()
 if hedgeBand:forwardAudit['hedgeBand']=runpy.run_path(str(root/'build_signal_original_corridor_sixth_hedge_band_2004.py'))['build']()
+pierPBR=os.environ.get('BUND_PIER_PBR')=='1'
+if pierPBR:forwardAudit['pierPBR']=runpy.run_path(str(root/'build_signal_original_corridor_pier_pbr_2004.py'))['build']()
 print('forward proxy audit',forwardAudit,flush=True)
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;c.data.lens=24.;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=os.environ.get('BUND_NO_LIGHT_TREE')!='1';s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')+('-pudong-skyline' if pudongSkyline else '')+('-sky-cleanup' if skyCleanup else '')+('-canopy-leaves' if canopyLeaves else '')+('-hedge-band' if hedgeBand else '')+('-endpoint-crowd' if endpointCrowd else '')+('-tower-rectangular' if towerRect else '')+('-scan-crowd' if scanned else '')+('-extended-poses' if scanned and os.environ.get('BUND_SCAN_EXTENDED')=='1' else '')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')+('-pudong-skyline' if pudongSkyline else '')+('-sky-cleanup' if skyCleanup else '')+('-canopy-leaves' if canopyLeaves else '')+('-hedge-band' if hedgeBand else '')+('-endpoint-crowd' if endpointCrowd else '')+('-tower-rectangular' if towerRect else '')+('-scan-crowd' if scanned else '')+('-extended-poses' if scanned and os.environ.get('BUND_SCAN_EXTENDED')=='1' else '')+('-pier-pbr' if pierPBR else '')
 # The scene population band is part of the render identity. Preserve earlier
 # default-band artifacts while distinguishing alternate crowd centers/widths.
 width=float(os.environ.get('BUND_CROWD_WIDTH','65'))
 if center!=472 or width!=55:suffix+=f'-center{center:g}-width{width:g}'
+# Preserve full variant settings; cap the artifact path component length.
+import hashlib
+fullSuffix=suffix;flags={k:v for k,v in sorted(os.environ.items()) if k.startswith('BUND_')}
+if len(suffix)>178:suffix=suffix[:65].rstrip('-')+'-cfg-'+hashlib.sha256(json.dumps(dict(arguments=args,flags=flags),sort_keys=True).encode()).hexdigest()[:16]+'-'+('preview' if preview else 'actual')
+renderConfiguration=dict(arguments=args,flags=flags,fullVariant=fullSuffix,artifactVariant=suffix)
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 dep=bpy.context.evaluated_depsgraph_get();checks=[]
 for reg,row,heading in frames:
@@ -47,7 +54,7 @@ for reg,row,heading in frames:
  if os.environ.get('BUND_REGION_CULL')=='1':
   funcs=runpy.run_path(str(root/'cull_signal_original_corridor_camera_region_2004.py'));hidden,scope=funcs['cull'](c);print('render region scope',scope,flush=True)
  s.render.filepath=str(R/f'original-corridor-{reg}-dusk-cached-tour-{heading}-{i}-{suffix}-private.png');print('cached actual eye height',reg,i,heading,flush=True)
- (R/f'original-corridor-dusk-cached-crowd-{center:.0f}-{suffix}-pre-render-audit-private.json').write_text(json.dumps(dict(crowd=state,regionScope=scope),indent=2))
+ (R/f'original-corridor-dusk-cached-crowd-{center:.0f}-{suffix}-pre-render-audit-private.json').write_text(json.dumps(dict(crowd=state,regionScope=scope,renderConfiguration=renderConfiguration),indent=2))
  bpy.ops.render.render(write_still=True);checks.append(dict(region=reg,row=i,heading=heading,eyeHeightM=1.65,centerForwardClear=True,regionScope=scope))
  if scope:funcs['restore'](hidden)
-(R/f'original-corridor-dusk-cached-crowd-{center:.0f}-{suffix}-audit-private.json').write_text(json.dumps(dict(crowd=state,walkingViews=checks,vendorDisplay=vendor,forwardProxy=forwardAudit,wardrobe=wardrobeAudit),indent=2))
+(R/f'original-corridor-dusk-cached-crowd-{center:.0f}-{suffix}-audit-private.json').write_text(json.dumps(dict(crowd=state,walkingViews=checks,vendorDisplay=vendor,forwardProxy=forwardAudit,wardrobe=wardrobeAudit,renderConfiguration=renderConfiguration),indent=2))
