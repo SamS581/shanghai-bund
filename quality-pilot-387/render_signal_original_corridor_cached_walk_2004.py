@@ -34,12 +34,16 @@ if pierPBR:forwardAudit['pierPBR']=runpy.run_path(str(root/'build_signal_origina
 firstGrid=os.environ.get('BUND_FIRST_PUDONG')=='1'
 if firstGrid:assert skyScope;forwardAudit['firstPudongGrid']=runpy.run_path(str(root/'build_signal_original_corridor_first_pudong_skyline_anchor_2004.py'))['build'](0.)
 skyCurrent=skyFuncs['snapshot']() if skyScope else {}
+analyticSky=os.environ.get('BUND_ANALYTIC_SKY')=='1';localWater=os.environ.get('BUND_LOCAL_WATER')=='1';oldWorld=s.world
+if analyticSky:forwardAudit['analyticDuskSky']=runpy.run_path(str(root/'build_signal_original_corridor_dusk_analytic_sky_2004.py'))['build']();analyticWorld=s.world
+if localWater:
+ m=bpy.data.materials['2004 original corridor nonperiodic dusk river trial'];waterOut=next(n for n in m.node_tree.nodes if n.type=='OUTPUT_MATERIAL'and n.is_active_output);originalWaterSocket=waterOut.inputs['Surface'].links[0].from_socket;forwardAudit['firstWaterScope']=runpy.run_path(str(root/'build_signal_original_corridor_first_water_scope_2004.py'))['build']();physicalWaterSocket=waterOut.inputs['Surface'].links[0].from_socket
 print('forward proxy audit',forwardAudit,flush=True)
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;c.data.lens=24.;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=os.environ.get('BUND_NO_LIGHT_TREE')!='1';s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
 quality=os.environ.get('BUND_QUALITY')=='1'
 if quality:
  s.cycles.samples=96;s.cycles.adaptive_threshold=.035;s.cycles.texture_limit_render='2048';s.cycles.use_denoising=True;s.cycles.denoiser='OPENIMAGEDENOISE';s.cycles.denoising_input_passes='RGB_ALBEDO_NORMAL';s.cycles.denoising_prefilter='ACCURATE'
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')+('-pudong-skyline' if pudongSkyline else '')+('-sky-cleanup' if skyCleanup else '')+('-canopy-leaves' if canopyLeaves else '')+('-hedge-band' if hedgeBand else '')+('-endpoint-crowd' if endpointCrowd else '')+('-tower-rectangular' if towerRect else '')+('-scan-crowd' if scanned else '')+('-extended-poses' if scanned and os.environ.get('BUND_SCAN_EXTENDED')=='1' else '')+('-pier-pbr' if pierPBR else '')+('-full-route' if scanned and os.environ.get('BUND_SCAN_FULL_ROUTE')=='1' else '')+('-regional-sky' if skyScope else '')+('-first-pudong' if firstGrid else '')+('-quality96-oidn' if quality else '')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')+('-pudong-skyline' if pudongSkyline else '')+('-sky-cleanup' if skyCleanup else '')+('-canopy-leaves' if canopyLeaves else '')+('-hedge-band' if hedgeBand else '')+('-endpoint-crowd' if endpointCrowd else '')+('-tower-rectangular' if towerRect else '')+('-scan-crowd' if scanned else '')+('-extended-poses' if scanned and os.environ.get('BUND_SCAN_EXTENDED')=='1' else '')+('-pier-pbr' if pierPBR else '')+('-full-route' if scanned and os.environ.get('BUND_SCAN_FULL_ROUTE')=='1' else '')+('-regional-sky' if skyScope else '')+('-first-pudong' if firstGrid else '')+('-quality96-oidn' if quality else '')+('-analytic-sky' if analyticSky else '')+('-local-water' if localWater else '')
 # The scene population band is part of the render identity. Preserve earlier
 # default-band artifacts while distinguishing alternate crowd centers/widths.
 width=float(os.environ.get('BUND_CROWD_WIDTH','65'))
@@ -53,6 +57,9 @@ assert not (preview and quality)
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 dep=bpy.context.evaluated_depsgraph_get();checks=[]
 for reg,row,heading in frames:
+ if analyticSky:s.world=analyticWorld if reg=='first' else oldWorld
+ if localWater:m.node_tree.links.new(physicalWaterSocket if reg=='first' else originalWaterSocket,waterOut.inputs['Surface'])
+ bpy.context.view_layer.update()
  skyAudit=skyFuncs['apply'](skyOriginal,skyCurrent,reg=='sixth',reg=='first' and firstGrid) if skyScope else {}
  if skyScope:dep=bpy.context.evaluated_depsgraph_get()
  assert reg in ('first','second','third','fourth','fifth','sixth') and heading in ('north','south','east','west');i=int(row);D=json.load(open(R/('original-corridor-refined-deck-private.json' if reg=='first' else 'original-corridor-next-refined-deck-private.json' if reg=='second' else f'original-corridor-{reg}-refined-deck-private.json')));V=np.asarray(D['vertices']).reshape(-1,31,3);assert 0<=i<len(V);p=Vector(V[i,15]);hit,l,n,ix,o,M=s.ray_cast(dep,p+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2);expected=('2004 original corridor refined upper promenade paving' if reg=='first' else '2004 next corridor corridor refined upper promenade paving' if reg=='second' else f'2004 {reg} corridor corridor refined upper promenade paving');assert hit and o.name==expected and abs(l.z-p.z)<.06
