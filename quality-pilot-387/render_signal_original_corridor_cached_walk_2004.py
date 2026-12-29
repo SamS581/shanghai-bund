@@ -24,11 +24,13 @@ pudongSkyline=os.environ.get('BUND_PUDONG_SKYLINE')=='1'
 if pudongSkyline:forwardAudit['pudongSkyline']=runpy.run_path(str(root/'build_signal_original_corridor_sixth_pudong_skyline_selected_2004.py'))['build']()
 skyCleanup=os.environ.get('BUND_FORWARD_SKY_CLEANUP')=='1';canopyLeaves=os.environ.get('BUND_CANOPY_LEAVES')=='1';hedgeBand=os.environ.get('BUND_HEDGE_BAND')=='1'
 if skyCleanup:forwardAudit['skyCleanup']=runpy.run_path(str(root/'build_signal_original_corridor_forward_sky_conflict_cleanup_2004.py'))['build']()
+towerRect=os.environ.get('BUND_TOWER_RECTANGULAR')=='1'
+if towerRect:assert forwardSkyline;forwardAudit['rectangularTowerFront']=runpy.run_path(str(root/'build_signal_original_corridor_sixth_tower_faces_2004.py'))['build'](('rectangular_front',))
 if canopyLeaves:assert forward in ('canopy','complete-canopy');forwardAudit['canopyLeaves']=runpy.run_path(str(root/'build_signal_original_corridor_sixth_canopy_leaf_surface_2004.py'))['build']()
 if hedgeBand:forwardAudit['hedgeBand']=runpy.run_path(str(root/'build_signal_original_corridor_sixth_hedge_band_2004.py'))['build']()
 print('forward proxy audit',forwardAudit,flush=True)
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;c.data.lens=24.;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=os.environ.get('BUND_NO_LIGHT_TREE')!='1';s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')+('-pudong-skyline' if pudongSkyline else '')+('-sky-cleanup' if skyCleanup else '')+('-canopy-leaves' if canopyLeaves else '')+('-hedge-band' if hedgeBand else '')+('-endpoint-crowd' if endpointCrowd else '')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')+('-pudong-skyline' if pudongSkyline else '')+('-sky-cleanup' if skyCleanup else '')+('-canopy-leaves' if canopyLeaves else '')+('-hedge-band' if hedgeBand else '')+('-endpoint-crowd' if endpointCrowd else '')+('-tower-rectangular' if towerRect else '')
 # The scene population band is part of the render identity. Preserve earlier
 # default-band artifacts while distinguishing alternate crowd centers/widths.
 width=float(os.environ.get('BUND_CROWD_WIDTH','65'))
