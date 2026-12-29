@@ -1,0 +1,48 @@
+{
+  "checkpoint": 1224,
+  "magnoliaIsolatedActual": [
+    {
+      "row": 61,
+      "physicalFacePixels": 3195,
+      "fixedSourceBuildingPixels": 1153,
+      "priorError": 0.08793542279588909,
+      "newError": 0.0643754003480548,
+      "reduction": 0.2679241390869357
+    },
+    {
+      "row": 72,
+      "physicalFacePixels": 3035,
+      "fixedSourceBuildingPixels": 2477,
+      "priorError": 0.0949836535340822,
+      "newError": 0.09179351999176738,
+      "reduction": 0.033586132177681804
+    }
+  ],
+  "pavingCombinedActual": [
+    {
+      "row": 61,
+      "sourceStaticPavementPixels": 84097,
+      "priorError": 0.06323922087791402,
+      "newError": 0.06367272277632093,
+      "reduction": -0.00685495318235807
+    },
+    {
+      "row": 72,
+      "sourceStaticPavementPixels": 147127,
+      "priorError": 0.0763776579844251,
+      "newError": 0.07675025858012224,
+      "reduction": -0.004878397760941011
+    }
+  ],
+  "pavingDecision": "Reject the new band overlay: fixed source pavement error worsens slightly in both reserved views. Retain old pavement.",
+  "magnoliaDecision": "Select actual isolated mapped-face texture as regional dusk candidate, not full scene replacement. Two reserved whole panoramas improve; visual stripe/shading detail recovered, lower building still incomplete.",
+  "vendorPreparation": {
+    "trainingRows": 3,
+    "medianReprojectionPx": 1.9057228573139626,
+    "leaveOneTrainingViewMedianPx": 3.237592280807797,
+    "apparentCanopyWidthM": 2.3880019294307364,
+    "apexAboveNearbyDeckM": 2.8208226789413744,
+    "limits": "Transient anonymous scenery, not a stationary survey. No people or identifying details retained."
+  },
+  "next": "Optional inferred vendor trial, finer nonperiodic water, hybrid dense canopy actual comparison and translated day/night. These are pending, no final quality claim."
+}

@@ -6,6 +6,7 @@ import bpy,numpy as np,json
 from pathlib import Path
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967'
 def build(water=True,variant=1):
+    assert variant in (1,2,3)
     s=bpy.context.scene
     world=s.world.copy();world.name='2004 original corridor source directional dusk candidate';s.world=world;world.use_nodes=True;nt=world.node_tree;N,L=nt.nodes,nt.links
     O=next(q for q in N if q.type=='OUTPUT_WORLD' and q.is_active_output);prior=O.inputs['Surface'].links[0].from_socket
@@ -39,6 +40,20 @@ def build(water=True,variant=1):
         broad=noise(.9,(1.6,.65,1.),3);fine=noise(5.5,(1.1,2.1,1.),3)
         B=N.new('ShaderNodeBump');B.inputs['Strength'].default_value=.20 if variant==1 else .43;B.inputs['Distance'].default_value=.035;L.new(broad,B.inputs['Height']);F=N.new('ShaderNodeBump');F.inputs['Strength'].default_value=.28 if variant==1 else .41;F.inputs['Distance'].default_value=.012;L.new(B.outputs['Normal'],F.inputs['Normal']);L.new(fine,F.inputs['Height']);L.new(F.outputs['Normal'],P.inputs['Normal'])
         ramp=N.new('ShaderNodeMapRange');ramp.inputs['From Min'].default_value=0;ramp.inputs['From Max'].default_value=1;ramp.inputs['To Min'].default_value=.23 if variant==1 else .10;ramp.inputs['To Max'].default_value=.39 if variant==1 else .25;L.new(fine,ramp.inputs[0]);L.new(ramp.outputs[0],P.inputs['Roughness'])
+        if variant==3:
+            # Deliberately nonperiodic water texture. The observed dusk water has
+            # narrow, mostly transverse dark/light streaks; the source does not
+            # establish wave speed, height or a particular current direction.
+            # Material coordinates remain in the shared Blender world, so this
+            # detail does not slide with the camera.
+            streak=noise(1.5,(.23,2.9,1.),3)
+            micro=noise(4.2,(.45,2.5,1.),2)
+            nr=N.new('ShaderNodeMapRange');nr.inputs['To Min'].default_value=.68;nr.inputs['To Max'].default_value=1.28;L.new(streak,nr.inputs[0])
+            base=N.new('ShaderNodeRGB');base.outputs[0].default_value=tuple(np.clip(linear*.73,0,1))+(1.,)
+            mixc=N.new('ShaderNodeMixRGB');mixc.blend_type='MULTIPLY';mixc.inputs[0].default_value=1.;L.new(base.outputs[0],mixc.inputs[1]);L.new(nr.outputs[0],mixc.inputs[2]);L.new(mixc.outputs[0],P.inputs['Base Color'])
+            rb=N.new('ShaderNodeBump');rb.inputs['Strength'].default_value=.56;rb.inputs['Distance'].default_value=.028;L.new(streak,rb.inputs['Height']);L.new(F.outputs['Normal'],rb.inputs['Normal'])
+            rm=N.new('ShaderNodeBump');rm.inputs['Strength'].default_value=.35;rm.inputs['Distance'].default_value=.009;L.new(micro,rm.inputs['Height']);L.new(rb.outputs['Normal'],rm.inputs['Normal']);L.new(rm.outputs['Normal'],P.inputs['Normal'])
+            rr=N.new('ShaderNodeMapRange');rr.inputs['To Min'].default_value=.15;rr.inputs['To Max'].default_value=.31;L.new(streak,rr.inputs[0]);L.new(rr.outputs[0],P.inputs['Roughness'])
         for name in ('2004 public-map north scenic water','1691 separate physical trial water datum'):
             q=bpy.data.objects.get(name)
             if q is None or q.type!='MESH':continue

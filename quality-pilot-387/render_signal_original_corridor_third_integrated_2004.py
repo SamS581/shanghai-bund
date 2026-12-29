@@ -6,15 +6,21 @@ photo validation. No edits to selected blend files."""
 import bpy,numpy as np,json,sys,runpy,os
 from mathutils import Vector
 from pathlib import Path
-R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera;s.frame_set(85);arg=sys.argv[sys.argv.index('--')+1:];time=arg[0];assert time in ('day','dusk','night');proxy='asset' in arg;withCrowd='crowd' in arg;headingMode='east' if 'east' in arg else 'west'
+R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera;s.frame_set(85);arg=sys.argv[sys.argv.index('--')+1:];time=arg[0];assert time in ('day','dusk','night');hybrid='hybrid' in arg or 'hybrid-dense' in arg;proxy='asset' in arg or hybrid;withCrowd='crowd' in arg;headingMode='east' if 'east' in arg else 'west'
 def build(stem,*args):return runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build'](*args)
 audit={}
 for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup','third_refined_deck'):build(stem)
-if time=='dusk':audit['duskSkyRiver']=build('dusk_sky_water',True,2)
+if time=='dusk':
+ audit['duskSkyRiver']=build('dusk_sky_water',True,3 if 'water-v3' in arg else 2)
+ if 'magnolia' in arg:audit['magnoliaPhotographicFace']=build('third_magnolia_surface')
 for stem in ('third_landward','third_wall','third_shrub'):audit[stem]=build(stem)
-if proxy:audit['treesLicensedProxy']=build('third_asset_trees')
+if proxy:
+ audit['treesLicensedProxy']=build('third_asset_trees',hybrid,1.15 if hybrid else 1.)
+ if hybrid:
+  audit['hull']=build('third_canopy_hull');audit['innerTexture']=build('third_canopy_textured',True,'source' if 'hybrid-dense' in arg else True)
 else:
  for stem in ('third_canopy','third_canopy_hull','third_canopy_textured','third_trunks'):audit[stem]=build(stem)
+if 'facades' in arg and time=='dusk':audit['westFacades']=build('third_west_facades')
 audit['kiosk']=build('third_kiosk',time!='day')
 # Source dusk reflectance is not a daylight or night image. Physically
 # change material illumination and remove baked ambient compensation outside
