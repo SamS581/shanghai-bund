@@ -8,12 +8,13 @@ base=Path.cwd()/'restore/human-assets';sys.path.insert(0,str(base))
 # Enable only this verified locally extracted extension in a factory-startup
 # temporary Blender process. No global user preferences are saved.
 import addon_utils
-mod=addon_utils.enable('mpfb',default_set=True,persistent=False)
+module='bl_ext.user_default.mpfb'
+mod=addon_utils.enable(module,default_set=True,persistent=False) if module not in bpy.context.preferences.addons else __import__(module,fromlist=['register'])
 assert mod is not None
-from mpfb.services.humanservice import HumanService
-from mpfb.services.targetservice import TargetService
-from mpfb.services.objectservice import ObjectService
-from mpfb.services.locationservice import LocationService
+from bl_ext.user_default.mpfb.services.humanservice import HumanService
+from bl_ext.user_default.mpfb.services.targetservice import TargetService
+from bl_ext.user_default.mpfb.services.objectservice import ObjectService
+from bl_ext.user_default.mpfb.services.locationservice import LocationService
 A=base/'system-selected'
 def ap(sub,name,extension):return str(A/sub/name/(name+extension))
 def attachment(body,sub,name,asset_type):

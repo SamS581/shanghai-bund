@@ -11,6 +11,7 @@ audit={}
 for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup','third_refined_deck'):build(stem)
 if time=='dusk':audit['duskAppearance']=build('dusk_sky_water',True,3);audit['magnolia']=build('third_magnolia_surface')
 if time=='dusk' and 'reflection' in args:audit['sourceWaterReflection']=build('sixth_water_reflections')
+if time=='dusk' and 'far-skyline' in args:audit['farSkyline']=build('sixth_far_skyline',True,True)
 for stem in ('third_landward','third_wall','third_shrub','third_shrub_volumes','third_shrub_seating'):audit[stem]=build(stem)
 audit['thirdTree']=build('third_asset_trees',True,1.15);audit['thirdHull']=build('third_canopy_hull');audit['thirdSourceCanopy']=build('third_canopy_textured',True,True)
 audit['futureTrees']=runpy.run_path(str(root/'build_signal_original_corridor_future_canopy_2004.py'))['build']()
@@ -21,6 +22,7 @@ if mode!='baseline':
  for reg in ('fifth','sixth'):
   audit[reg]=build('remaining_refined_deck',reg)
   if 'native' in args:audit['native'+reg.title()]=build('native_deck_tiles',reg)
+ if 'intrinsic' in args:audit['intrinsicStone']=build('native_stone_intrinsic')
  if 'vendor' in args:audit['remainingVendors']=build('remaining_vendors',time!='day')
  if 'skip-global-audit' not in args:
   bounds=(3,6) if 'new-audit' in args else ((0,3) if 'old-audit' in args else (0,6));audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_six_integrated_2004.py'))['audit_static'](*bounds)
@@ -37,7 +39,7 @@ if time!='dusk':
    for n in m.node_tree.nodes:
     if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
 s.render.resolution_x=900;s.render.resolution_y=450;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('reflection-' if 'reflection' in args else '')+('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('intrinsic-' if 'intrinsic' in args else '')+('far-skyline-' if 'far-skyline' in args else '')+('reflection-' if 'reflection' in args else '')+('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 if mode=='diagnose':
  # Source-grounded ray inspection of visible geometry in the actual walking

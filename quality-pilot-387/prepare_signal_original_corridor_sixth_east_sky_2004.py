@@ -1,0 +1,15 @@
+"""Smooth directional dusk-sky correction in locally observed east-facing
+training-ray domain only. Preserve previous sky outside this angular support."""
+import json,zipfile,io,numpy as np
+from pathlib import Path
+from PIL import Image
+from scipy.ndimage import gaussian_filter,binary_erosion
+R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967');C=json.load(open(R/'original-corridor-sixth-east-train-cameras-private.json'));B=np.array([[1,0,0],[0,0,-1],[0,1,0]],np.float32);Z=zipfile.ZipFile('restore/Bund-490m-Prepared-Capture-Checkpoint.zip');P=json.loads(Z.read('poses.json'))['poses'];prior=np.asarray(Image.open(R/'original-corridor-dusk-sky-fit-private.png').convert('RGB'),np.float32)/255;H,W=prior.shape[:2];acc=np.zeros((H,W,3),np.float64);support=np.zeros((H,W),np.float64);num=0
+for q in C:
+ assert q['part']=='train';row=q['row'];p=P[row];im=np.asarray(Image.open(R/f'original-corridor-sixth-east-{row}-train-source-private.jpg').convert('RGB'),np.float32)/255;w,h=q['resolution'];x,y=np.meshgrid(np.arange(w,dtype=np.float32)+.5,np.arange(h,dtype=np.float32)+.5);l=np.stack([(x-q['principal'][0])/q['focalPx'],(y-q['principal'][1])/q['focalPx'],np.ones_like(x)],-1)@np.array(q['cameraFrame'],np.float32);l/=np.linalg.norm(l,axis=-1,keepdims=True)
+ r=l@np.array(p['rotationCameraToWorld'],np.float32);u=np.arctan2(-r[...,0],r[...,2])/(2*np.pi)+.5;v=.5-np.arcsin(np.clip(r[...,1],-1,1))/np.pi;L=np.asarray(Image.open(io.BytesIO(Z.read(f"train/{p['id']}-labels.png"))));lh,lw=L.shape;label=L[np.clip((v*lh).astype(int),0,lh-1),np.minimum((u%1*lw).astype(int),lw-1)];d=l@B.T
+ m=binary_erosion(label==10,iterations=5)&(d[...,2]>.008)&(y<190)&(im.max(-1)<.98)
+ dirs=d[m][::4];col=im[m][::4];num+=len(col);az=(np.arctan2(dirs[:,1],dirs[:,0])/(2*np.pi)+.5)%1;el=np.arcsin(dirs[:,2])/np.pi+.5;ix=np.clip((az*W).astype(int),0,W-1);iy=np.clip(((1-el)*H).astype(int),0,H-1);bi=iy*W+ix;s=np.bincount(bi,minlength=H*W).reshape(H,W);rgb=np.stack([np.bincount(bi,weights=col[:,k],minlength=H*W).reshape(H,W)for k in range(3)],-1);ok=s>0;acc[ok]+=rgb[ok]/s[ok,None];support[ok]+=1
+sm=gaussian_filter(support,(8.,16.),mode=('nearest','wrap'));rgb=gaussian_filter(acc,(8.,16.,0.),mode=('nearest','wrap','nearest'))/np.maximum(sm[...,None],1e-8);mask=1.-np.exp(-sm/.48);out=prior*(1-mask[...,None])+rgb*mask[...,None];out=np.uint8(np.clip(out*255,0,255));Image.fromarray(out).save(R/'original-corridor-sixth-east-sky-correction-private.png');Image.fromarray(np.uint8(mask*255)).save(R/'original-corridor-sixth-east-sky-support-private.png')
+report=dict(trainingViews=len(C),sourceRaySamples=num,observedSphericalBins=int((support>=2).sum()),fullyCorrectedBins=int((mask>=.95).sum()),sourceMedianRgb=np.median(rgb[mask>.6],axis=0).tolist(),limits='Smooth static direction-only source sky recolor; local east angular domain, prior outside support. No claimed change to diffuse lighting or weather dynamics.')
+(R/'original-corridor-sixth-east-sky-prep-private.json').write_text(json.dumps(report,indent=2));print(report)
