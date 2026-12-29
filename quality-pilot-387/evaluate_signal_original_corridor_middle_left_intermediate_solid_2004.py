@@ -16,6 +16,9 @@ for j,row in enumerate(rows):
  fixed=(mask>0)&build;assert fixed.sum()>200
  src=Image.open(R/f'original-corridor-middle-pudong-{row}-holdout-source-private.jpg').convert('RGB').resize((W,H),Image.Resampling.LANCZOS);prior=Image.open(R/f'original-corridor-middle-pudong-{row}-prior-actual-private.png').convert('RGB');new=Image.open(R/f'original-corridor-middle-pudong-{row}-left-intermediate-solid-actual-private.png').convert('RGB');a,b,c=[np.array(im,np.float32)/255 for im in [src,prior,new]];err0=np.mean(abs(a-b),axis=-1);err1=np.mean(abs(a-c),axis=-1)
  m=dict(row=row,projectedBuildingPixels=int(fixed.sum()),allBuildingPixels=int(build.sum()),projectedPixels=int((mask>0).sum()),projectedSkyPixels=int(((mask>0)&(label==10)).sum()))
+ m['faces']={}
+ for i,tower in enumerate(D):
+  fm=np.zeros((H,W),np.uint8);cv2.fillConvexPoly(fm,np.rint(px[i*4:i*4+4]).astype(np.int32),1);sel=(fm>0)&build;n=int(sel.sum());m['faces'][tower['name']]=dict(buildingPixels=n,projectedPixels=int(fm.sum()),projectedSkyPixels=int(((fm>0)&(label==10)).sum()),reductionPct=float((err0[sel].mean()-err1[sel].mean())/err0[sel].mean()*100) if n else None)
  for name,region in [('projected',fixed),('allBuilding',build),('upperSky',(label==10)&(gy<405))]:
   v0=float(err0[region].mean());v1=float(err1[region].mean());m[name]=dict(priorMAE=v0,cleanupMAE=v1,reductionPct=(v0-v1)/v0*100)
  out.append(m)
