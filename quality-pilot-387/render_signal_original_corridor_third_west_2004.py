@@ -17,7 +17,7 @@ if mode in ('hull','textured','kiosk','visitors'): audit['hull']=runpy.run_path(
 if mode in ('textured','kiosk','visitors'): audit['textured']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_textured_2004.py'))['build']()
 if mode in ('asset','hybrid','denseproxy'):
  audit['shrub']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_2004.py'))['build']()
- audit['treeProxy']=runpy.run_path(str(root/'build_signal_original_corridor_third_asset_trees_2004.py'))['build'](mode=='denseproxy')
+ audit['treeProxy']=runpy.run_path(str(root/'build_signal_original_corridor_third_asset_trees_2004.py'))['build'](mode in ('denseproxy','hybrid'),1.15 if mode=='hybrid' else 1.0)
  if mode=='hybrid':
   audit['innerCanopy']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_hull_2004.py'))['build']();audit['innerTexture']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_textured_2004.py'))['build'](True,True)
  audit['kiosk']=runpy.run_path(str(root/'build_signal_original_corridor_third_kiosk_2004.py'))['build'](True)

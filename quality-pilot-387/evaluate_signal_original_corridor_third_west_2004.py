@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image,ImageDraw
 R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967');Z=zipfile.ZipFile('restore/Bund-490m-Prepared-Capture-Checkpoint.zip');P=json.loads(Z.read('poses.json'))['poses'];C={q['row']:q for q in json.load(open(R/'original-corridor-third-west-reserve-reference-cameras-private.json'))}
 mode=sys.argv[1] if len(sys.argv)>1 else 'combined';assert mode in ('canopy','landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy')
-prior={'hull':'combined','textured':'hull','kiosk':'textured','visitors':'kiosk','asset':'visitors','hybrid':'asset','denseproxy':'asset'}.get(mode,'prior')
+prior={'hull':'combined','textured':'hull','kiosk':'textured','visitors':'kiosk','asset':'visitors','hybrid':'denseproxy','denseproxy':'asset'}.get(mode,'prior')
 rows=[int(x) for x in sys.argv[2:]] or [61,72,79];sheet=Image.new('RGB',(1350,250*len(rows)),'#222');draw=ImageDraw.Draw(sheet);out=[]
 for j,i in enumerate(rows):
  q=P[i];c=C[i];assert q['role']=='holdout' and c['part']=='holdout';W,H=c['resolution'];x,y=np.meshgrid(np.arange(W)+.5,np.arange(H)+.5);l=np.stack([(x-c['principal'][0])/c['focalPx'],(y-c['principal'][1])/c['focalPx'],np.ones_like(x)],-1)@np.asarray(c['cameraFrame']);l/=np.linalg.norm(l,axis=-1,keepdims=True)

@@ -6,7 +6,7 @@ import bpy,json,numpy as np
 from mathutils import Vector
 from pathlib import Path
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';A=Path.cwd()/'restore/tree-source'
-def build(dense=False):
+def build(dense=False, widen=1.0):
  D=json.load(open(R/'original-corridor-third-asset-tree-layout-private.json'));M=json.load(open(A/'jacaranda_proxy_reduced-metrics.json'));s=bpy.context.scene;bounds=np.array(M['bounds']);span=bounds[1]-bounds[0];assert M['license']=='CC0' and M['reducedPolygons']<600000
  for n in ('2004 third physically contiguous source canopy envelope','2004 third real source foliage cell leaf mesh','2004 third dense surface botanical leaf facets','2004 third physically grounded modeled mature tree branches'):
   o=bpy.data.objects.get(n)
@@ -35,11 +35,11 @@ def build(dense=False):
   if ground is None or not 3.8<d['topZ']-ground<14.0:continue
   e=bpy.data.objects.new(f'2004 district inferred broadleaf tree {i}',None);s.collection.objects.link(e);e.instance_type='COLLECTION';e.instance_collection=col;e.rotation_euler.z=d['yaw']
   # preserve believable widths while source canopy height constrains vertical scale.
-  w,dep=d['crownExtentM'];sx=float(np.clip(w/span[0],.14,.55));sy=float(np.clip(dep/span[1],.14,.55));sz=float(np.clip((d['topZ']-ground)/span[2],.20,.68));e.scale=(sx,sy,sz);e.location=(x,y,ground-bounds[0,2]*sz)
+  w,dep=np.array(d['crownExtentM'])*widen;sx=float(np.clip(w/span[0],.14,.55));sy=float(np.clip(dep/span[1],.14,.55));sz=float(np.clip((d['topZ']-ground)/span[2],.20,.68));e.scale=(sx,sy,sz);e.location=(x,y,ground-bounds[0,2]*sz)
   if dense:
    for l in range(3):
     g=bpy.data.objects.new(f'2004 additional mature canopy foliage {i}-{l}',None);s.collection.objects.link(g);g.instance_type='COLLECTION';g.instance_collection=leafCol;g.location=e.location;g.rotation_euler.z=d['yaw']+(l+1)*.98;g.scale=(sx*(.84+.075*l),sy*(.84+.075*l),sz*(.88+.045*l))
   out.append(dict(grounded=True,sourceCells=d['sourceCells'],rootInferred=d['rootInferred']))
  assert len(out)>=6
  bpy.context.view_layer.update()
- return dict(licensedProxy=M['source'],license=M['license'],assetAuthors=M['authors'],uniqueProxyPolygons=M['reducedPolygons'],foliageOnlyTriangles=leafFaces,additionalFoliageLayersPerTree=3 if dense else 0,physicallyGroundedInstances=len(out),qualifiedSourceClusters=len(D['placements']),rootInferred=sum(q['rootInferred']for q in out),limits='Detailed CC0 Jacaranda asset used as unverified broadleaf visual proxy. Source captures constrain approximate crown clusters/scale, not tree species/individual branches.')
+ return dict(licensedProxy=M['source'],license=M['license'],assetAuthors=M['authors'],uniqueProxyPolygons=M['reducedPolygons'],foliageOnlyTriangles=leafFaces,additionalFoliageLayersPerTree=3 if dense else 0,crownHorizontalScaleMultiplier=widen,physicallyGroundedInstances=len(out),qualifiedSourceClusters=len(D['placements']),rootInferred=sum(q['rootInferred']for q in out),limits='Detailed CC0 Jacaranda asset used as unverified broadleaf visual proxy. Source captures constrain approximate crown clusters/scale, not tree species/individual branches.')

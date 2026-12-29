@@ -1,0 +1,73 @@
+{
+  "checkpoint": 1222,
+  "denseProxyActual": [
+    {
+      "row": 61,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.19018715081094167,
+        "afterError": 0.1595918502380376,
+        "reduction": 0.16086944066646114
+      },
+      "static": {
+        "pixels": 357936,
+        "priorError": 0.18506401845526554,
+        "afterError": 0.15091483474023762,
+        "reduction": 0.18452632770039312
+      },
+      "building": {
+        "pixels": 4931,
+        "priorError": 0.14933321669098923,
+        "afterError": 0.16305963472389565,
+        "reduction": -0.09191804969493211
+      },
+      "vegetation": {
+        "pixels": 201452,
+        "priorError": 0.2589358317438923,
+        "afterError": 0.19619179138539175,
+        "reduction": 0.24231501656580023
+      },
+      "lowerGround": {
+        "pixels": 144644,
+        "priorError": 0.08452231514362148,
+        "afterError": 0.08603557293606857,
+        "reduction": -0.01790364816528922
+      }
+    }
+  ],
+  "denseModel": {
+    "licensedProxy": "https://polyhaven.com/a/jacaranda_tree",
+    "license": "CC0",
+    "assetAuthors": "Rico Cilliers and Rob Tuytel",
+    "uniqueProxyPolygons": 502298,
+    "foliageOnlyTriangles": 455863,
+    "additionalFoliageLayersPerTree": 3,
+    "physicallyGroundedInstances": 13,
+    "qualifiedSourceClusters": 13,
+    "rootInferred": 11,
+    "limits": "Detailed CC0 Jacaranda asset used as unverified broadleaf visual proxy. Source captures constrain approximate crown clusters/scale, not tree species/individual branches."
+  },
+  "staticClearance": {
+    "mode": "integrated",
+    "checked": 1385,
+    "exactGround": 1385,
+    "eyeClear": 1385,
+    "forwardClear": 1385,
+    "groundOrEyeBlocking": {},
+    "forwardBlocking": {},
+    "overheadObjects": {},
+    "seamM": [
+      0.0,
+      0.0
+    ],
+    "limits": "Actual static ray samples, not runtime walking/pathfinding. Overhead roofs are audited separately from floor and eye clearance."
+  },
+  "pavingPatternPreparation": {
+    "bands": 15,
+    "medianWithheldTrainingRowResidualM": 0.028974767417924742,
+    "medianWidthM": 0.6497327795779809,
+    "bandsWithExtensionEvidence": 13,
+    "limits": "Stripe fits from masked training atlas rows, held-in row residual only. Material not an actual independent view improvement until rendered."
+  },
+  "visualDecision": "Tripled physically modeled foliage layers improve standalone sparse proxy texture and density; foliage error -24.2% vs previous proxy, still substantially worse than source hull and canopy too narrow. Hybrid needs actual test, no global selection. Dark stone bands fitted from training atlas only; independent comparison pending. Magnolia and paving material candidates can be rendered together with separate fixed regional masks to save time."
+}
