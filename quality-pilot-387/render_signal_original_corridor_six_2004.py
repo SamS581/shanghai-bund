@@ -4,12 +4,13 @@ not edited; dusk original source only, alternate lighting is approximation."""
 import bpy,numpy as np,json,sys,runpy,os
 from pathlib import Path
 from mathutils import Vector,Matrix
-R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera;s.frame_set(85);args=sys.argv[sys.argv.index('--')+1:];time=args[0];mode=args[1];region=next((x for x in ('fourth','fifth','sixth') if x in args[2:]),'fifth');assert time in ('day','dusk','night') and mode in ('baseline','full','walk','walk-crowd','audit','tour')
+R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera;s.frame_set(85);args=sys.argv[sys.argv.index('--')+1:];time=args[0];mode=args[1];region=next((x for x in ('fourth','fifth','sixth') if x in args[2:]),'fifth');assert time in ('day','dusk','night') and mode in ('baseline','full','walk','walk-crowd','audit','tour','diagnose','east-holdout','reflection-ab')
 def build(stem,*arg):
  print('building',stem,arg,flush=True);result=runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build'](*arg);print('built',stem,flush=True);return result
 audit={}
 for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup','third_refined_deck'):build(stem)
 if time=='dusk':audit['duskAppearance']=build('dusk_sky_water',True,3);audit['magnolia']=build('third_magnolia_surface')
+if time=='dusk' and 'reflection' in args:audit['sourceWaterReflection']=build('sixth_water_reflections')
 for stem in ('third_landward','third_wall','third_shrub','third_shrub_volumes','third_shrub_seating'):audit[stem]=build(stem)
 audit['thirdTree']=build('third_asset_trees',True,1.15);audit['thirdHull']=build('third_canopy_hull');audit['thirdSourceCanopy']=build('third_canopy_textured',True,True)
 audit['futureTrees']=runpy.run_path(str(root/'build_signal_original_corridor_future_canopy_2004.py'))['build']()
@@ -36,9 +37,22 @@ if time!='dusk':
    for n in m.node_tree.nodes:
     if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
 s.render.resolution_x=900;s.render.resolution_y=450;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('reflection-' if 'reflection' in args else '')+('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
-if mode=='tour':
+if mode=='diagnose':
+ # Source-grounded ray inspection of visible geometry in the actual walking
+ # camera, not an image-space visual guess. Sample the water/skyline/ground.
+ reg='sixth';i=80;D=json.load(open(R/f'original-corridor-{reg}-refined-deck-private.json'));V=np.asarray(D['vertices']).reshape(-1,31,3);p=Vector(V[i,15]);dep=bpy.context.evaluated_depsgraph_get();hit,l,n,ix,o,M=s.ray_cast(dep,p+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2);assert hit and o.name==f'2004 {reg} corridor corridor refined upper promenade paving'
+ c.location=l+Vector((0,0,1.65));d=Vector(V[i+4,15]-V[i-4,15]);d.z=0;d.normalize();w=Vector(V[i,-1]-V[i,15]);w.z=0;w.normalize();d0=.48*d-w;d0.z=-.055;c.rotation_euler=d0.to_track_quat('-Z','Y').to_euler();bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get()
+ rays=[]
+ for x,y in [(96,230),(200,230),(300,230),(400,230),(500,235),(600,240),(700,250),(400,245),(470,260),(750,230),(650,80),(650,110),(640,135),(690,88),(700,120),(560,140),(460,85),(560,210),(384,10),(384,400),(100,460)]:
+  dr=c.rotation_euler.to_matrix()@Vector(((x-384)/512,-(y-256)/512,-1));dr.normalize();h,l,n,ix,ob,M=s.ray_cast(dep,c.location,dr,distance=3000);rec=dict(px=[x,y],hit=bool(h))
+  if h:
+   ev=ob.evaluated_get(dep);mat=ev.data.polygons[ix].material_index if ev.type=='MESH' and ix<len(ev.data.polygons) else -1;rec.update(object=ob.name,distanceM=(l-c.location).length,world=list(l),faceIndex=ix,material=ev.data.materials[mat].name if 0<=mat<len(ev.data.materials) and ev.data.materials[mat]else None)
+  rays.append(rec)
+ (R/'original-corridor-sixth-east-visible-surface-audit-private.json').write_text(json.dumps(rays,indent=2));print([{k:v for k,v in q.items()if k not in ('world','faceIndex')}for q in rays],flush=True)
+ sys.exit(0)
+elif mode=='tour':
  # Reuse the same assembled scene for multiple true walking-height views.
  s.render.resolution_x=768;s.render.resolution_y=512;c.data.lens=24.;checks=[];bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get()
  frames=[v.split(':') for v in args[2:] if ':' in v] or [['fourth','95','north'],['fifth','135','north'],['sixth','80','east']]
@@ -50,6 +64,17 @@ if mode=='tour':
   clear=s.ray_cast(dep,c.location,d0.normalized(),distance=1.5);assert not clear[0],(reg,i,clear[4].name if clear[0]else '')
   s.render.filepath=str(R/f'original-corridor-{reg}-{time}-tour-{heading}-{i}-{suffix}-private.png');print('render true walking view',reg,i,heading,flush=True);bpy.ops.render.render(write_still=True);checks.append(dict(region=reg,row=i,eyeHeightM=1.65,heading=heading,forwardClear=True))
  audit['walkingViews']=checks
+elif mode=='reflection-ab':
+ assert time=='dusk' and 'reflection' not in args
+ B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);C={q['row']:q for q in json.load(open(R/'original-corridor-sixth-east-holdout-cameras-private.json'))};rows=[int(q)for q in args[2:]if q.isdigit()] or [158,164]
+ for trial in ('prior','reflection'):
+  if trial=='reflection':audit['sourceWaterReflection']=build('sixth_water_reflections')
+  for i in rows:
+   q=C[i];assert q['part']=='holdout';M=np.asarray(q['cameraFrame']);c.location=Vector(B@np.asarray(q['cameraLocalM']));c.rotation_euler=Matrix(B@M.T@np.diag([1,-1,-1])).to_euler();c.data.lens=36*q['focalPx']/900;s.render.filepath=str(R/f'original-corridor-sixth-east-{time}-holdout-{i}-{trial}-{suffix}-private.png');print('render same-scene east A/B',trial,i,flush=True);bpy.ops.render.render(write_still=True)
+elif mode=='east-holdout':
+ B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);C={q['row']:q for q in json.load(open(R/'original-corridor-sixth-east-holdout-cameras-private.json'))};rows=[int(q)for q in args[2:]if q.isdigit()] or [158,164]
+ for i in rows:
+  q=C[i];assert q['part']=='holdout';M=np.asarray(q['cameraFrame']);c.location=Vector(B@np.asarray(q['cameraLocalM']));c.rotation_euler=Matrix(B@M.T@np.diag([1,-1,-1])).to_euler();c.data.lens=36*q['focalPx']/900;s.render.filepath=str(R/f'original-corridor-sixth-east-{time}-holdout-{i}-{suffix}-private.png');print('render true east source holdout',i,flush=True);bpy.ops.render.render(write_still=True)
 elif mode in ('baseline','full'):
  B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);C={q['row']:q for q in json.load(open(R/f'original-corridor-{region}-reserve-cameras-private.json'))}
  rows=[int(q)for q in args[2:]if q.isdigit()] or list(C)[:2]
