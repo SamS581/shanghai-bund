@@ -1,0 +1,31 @@
+{
+  "checkpoint": 1214,
+  "baseRecovery": "All selected day/dusk/night base scene digests and regional checkpoint archives verified and exact replay succeeded after cloud reset.",
+  "translatedDuskViews": {
+    "count": 2,
+    "eyeHeightM": 1.65,
+    "forwardClearanceM": 1.5,
+    "actualRenderCount": 2,
+    "quality": "Regional continuous pavement and rail present; west context too empty, stylized geometry and missing mature foliage."
+  },
+  "landwardPreparation": {
+    "supportedTexels": 203740,
+    "supportedAreaM2": 315.9294978816661,
+    "supportedFraction": 0.6961186528205872,
+    "qualifiedDepthBins": 19,
+    "validationFlatMedianHeightResidualM": 0.07992618326851886,
+    "validationFitMedianHeightResidualM": 0.07439141354168079,
+    "widthRangeM": [
+      1.4,
+      7.900000000000001
+    ]
+  },
+  "wallPreparation": {
+    "lengthM": 39.5,
+    "qualifiedDepthBins": 7,
+    "validationMedianOffsetResidualM": 0.32515006265815494,
+    "observedTexels": 24222,
+    "textureCoverage": 0.3352247476577759
+  },
+  "limits": "Ground and wall prep only, actual reserve rendering pending. Partial source coverage, modeled parapet profile, independent whole-photo color/geometry validation not yet complete; no selection, no claim of lifelike quality."
+}
