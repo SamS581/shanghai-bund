@@ -10,7 +10,9 @@ for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next
 audit=runpy.run_path(str(root/'build_signal_original_corridor_dusk_sky_water_2004.py'))['build'](True,2)
 if mode in ('landward','combined'):
  audit['landward']=runpy.run_path(str(root/'build_signal_original_corridor_third_landward_2004.py'))['build']();audit['wall']=runpy.run_path(str(root/'build_signal_original_corridor_third_wall_2004.py'))['build']()
-if mode in ('canopy','combined'): audit['canopy']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_2004.py'))['build']()
+if mode in ('canopy','combined'):
+ audit['canopy']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_2004.py'))['build']()
+ audit['shrub']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_2004.py'))['build']()
 (R/f'original-corridor-third-west-{mode}-audit-private.json').write_text(json.dumps(audit,indent=2))
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
 cs={q['row']:q for q in json.load(open(R/'original-corridor-third-west-reserve-reference-cameras-private.json'))};s.render.resolution_x=900;s.render.resolution_y=450

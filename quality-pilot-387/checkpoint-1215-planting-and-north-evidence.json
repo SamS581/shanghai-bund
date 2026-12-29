@@ -1,0 +1,66 @@
+{
+  "checkpoint": 1215,
+  "independentEastViews": [
+    {
+      "row": 61,
+      "static": {
+        "pixels": 306958,
+        "meanRGBError": 0.11163058777026276
+      },
+      "sky": {
+        "pixels": 59512,
+        "meanRGBError": 0.024092993383220566
+      },
+      "lowerGround": {
+        "pixels": 124321,
+        "meanRGBError": 0.0671389103255945
+      },
+      "building": {
+        "pixels": 55577,
+        "meanRGBError": 0.14828774916411674
+      },
+      "vegetation": {
+        "pixels": 54293,
+        "meanRGBError": 0.2608204647044017
+      }
+    },
+    {
+      "row": 72,
+      "static": {
+        "pixels": 364204,
+        "meanRGBError": 0.10869534584617986
+      },
+      "sky": {
+        "pixels": 71918,
+        "meanRGBError": 0.052801438530119725
+      },
+      "lowerGround": {
+        "pixels": 183503,
+        "meanRGBError": 0.07724355203681554
+      },
+      "building": {
+        "pixels": 61706,
+        "meanRGBError": 0.15572072842144774
+      },
+      "vegetation": {
+        "pixels": 37516,
+        "meanRGBError": 0.2671018622468357
+      }
+    }
+  ],
+  "nearPlanting": {
+    "qualifiedCells": 718,
+    "qualifiedRecords": 7220,
+    "supportedColorCells": 691,
+    "medianDistinctViews": 4.0,
+    "voxelSizeM": 0.18,
+    "note": "No added hedge in open plaza; shrub leaves approximate botanical form."
+  },
+  "architectureTracks": {
+    "tracks": 132,
+    "medianResidualPx": 0.8726465235661707,
+    "verticalPlaneCandidates": 2,
+    "note": "Two candidates correspond to western frontage visible in northward images, not full northern skyline. No replacement selected."
+  },
+  "limitations": "Actual east views have visibly incomplete architecture and canopy, not lifelike; near-field combined trial and whole-photo reserve test pending."
+}
