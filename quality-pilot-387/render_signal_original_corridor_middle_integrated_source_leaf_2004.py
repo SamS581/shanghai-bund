@@ -15,8 +15,7 @@ for label,name in [('facades','middle_tower_faces'),('pair','middle_left_pair_so
 audit['fixtureCleanup']=runpy.run_path(str(root/'build_signal_original_corridor_middle_scoped_rail_fixture_2004.py'))['build'](True,False)
 for label,name in [('firstBow','middle_rail_bay_correction'),('singleBand','middle_rail_bay_paving_band'),('continuousBands','middle_paving_continuous_bands'),('crossSeamBow','middle_continuous_rail_geometry')]:
  audit[label]=runpy.run_path(str(root/f'build_signal_original_corridor_{name}_2004.py'))['build']()
-# Run source-only opaque silhouette gate on exact assets before physical candidate.
-runpy.run_path(str(root/'audit_signal_original_corridor_middle_source_leaf_substitution_bvh_2004.py'));import gc;gc.collect()
+# Use separately completed and checksum-preserved source-only opaque silhouette gate.
 Q=json.loads((R/'original-corridor-middle-source-leaf-substitution-bvh-audit-private.json').read_text());assert Q['qualified'],'Source silhouette nonregression gate failed; do not render candidate'
 audit['sourceLeafReplacement']=runpy.run_path(str(root/'build_signal_original_corridor_middle_source_leaf_substitution_2004.py'))['build']()
 os.environ['BUND_SCAN_EXTENDED']='1';os.environ['BUND_SCAN_FULL_ROUTE']='1';audit['crowd']=runpy.run_path(str(root/'build_signal_original_corridor_middle_integrated_scanned_visitors_2004.py'))['build'](267,80,True)

@@ -1,0 +1,7 @@
+# Checkpoint 1297 — bounded source-leaf substitution rejected
+
+Separate cache-only opaque geometric silhouette qualification completed cleanly before any actual render. The locked candidate replaces exactly one extra inferred layer per six mature trees with independently source-supported finite modeled leaf facets; primary trees/source hull and other scene layers retained.
+
+Training vegetation recall 60.709% → 60.038% (−0.671 percentage point), false sky/building occlusion 1.804% → 1.742%. Completely separate reserved views: vegetation recall 52.405% → 51.772% (−0.633 point), false occlusion 2.460% → 2.349%. Both miss the predeclared recall nonregression gate of ≤0.5 percentage-point drop. Therefore reject, do not adjust the gate or render/promote the candidate. Despite very high projected source support, most new leaf facets lie inside the already valid silhouette and cannot compensate for the removed inferred layer. This proxy does not model full rendered visibility/leaf opacity.
+
+Prior selected canopy, physical scene, lights and visitors remain unchanged. Retain private source meshes and diagnostic audit. Next priority physical leaf appearance, texture variation and local contrast on the retained silhouette, without another speculative opaque canopy.
