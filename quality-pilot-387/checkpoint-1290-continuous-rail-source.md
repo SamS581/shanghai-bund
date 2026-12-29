@@ -1,0 +1,7 @@
+# Checkpoint 1290 — continuous rail-top source sweep, strict physical mesh gate
+
+27 original training panoramas evaluated dark physical rail-top hypotheses over 621 station samples and 45 lateral offsets, 271,304 valid source scores. Source-only continuous, pier-anchored training fits then evaluated separately on five whole-photo holdouts. Two additional bowed bays show source support: first 73/78 and second 68/88 changed stations have at least three dark-stroke training votes. The first improves median independent contrast by +0.361 and +0.530 in its two eligible reserved views; the second improves +0.075/+0.112/+0.226 across three reserved views. These are source contrast observations, not actual final render accuracy.
+
+A strict physical topology gate qualifies only the first new cross-region bay, maximum outward correction 0.975 m, minimum signed face-area ratios 0.899/0.916, zero seam displacement and no inverted faces. It preserves all deck elevation, centerline, inland half, lamp and pier geometry. The second 1.725 m source-qualified bow would invert two existing deck faces (negative signed area ratio), so its source evidence is preserved but it is excluded from the actual geometry candidate until a physically valid reparameterization is available.
+
+Prepared reversible rail/curb/shore/retaining correction only for the safe first bow, retaining CP1289 material network and CP1285 bay. Three matched/translated physical walking tests pending. Prior unchanged; source imagery, exact parameters and confidence arrays remain private.
