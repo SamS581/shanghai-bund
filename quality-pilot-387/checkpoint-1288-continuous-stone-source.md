@@ -1,0 +1,7 @@
+# Checkpoint 1288 — continuous source-qualified paving band network
+
+Direct reprojected native training panoramas (28 photo positions) onto 53.94 m of existing physical measured deck: 161,324 cross-supported texture samples (98.9% of grid, 158,982 with at least three agreeing sources). The source correspondence atlas shows the actual repeated dark granite bands, joints, stone texture and transient ghost marks. It is NOT used directly in the final renderer, because agreement alone does not prove static visibility.
+
+A robust physical boundary fit extracted nine alternating dark stone bands, widths 0.60–0.63 m and 1.49–1.53 m, median training edge residuals 0.018–0.042 m, corroborated cross-deck spans 8.9–10.8 m. The locked fit was evaluated on separate whole-photo holdouts: all nine bands are darker than adjacent matched paving in every eligible reserved view (2–3 eligible independent photos per band, median sRGB contrast ratios 0.508–0.711). No fit alteration based on holdouts. These are source contrast observations, not final rendered image metrics.
+
+Prepared a localized physical non-emissive material mask network: eight additional line-pair masks plus the retained previous individually qualified band. Geo-referenced scene objects, deck mesh, lamps and lighting, actual bow correction, native material roughness, relief and UV remain unchanged. It won't introduce crowd/ghost texture marks. The source grid, proof and geometry coordinates remain private. Actual matched and translated walking-height qualification pending; previous scene remains selected.
