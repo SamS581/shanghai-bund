@@ -1,0 +1,7 @@
+# Checkpoint 1287 — actual walking verification of the dark granite band
+
+Three real 880 × 560, 24-sample physical renders completed with clean exit. The material-only prior and candidate camera positions are exactly identical; translated candidate walking camera moved 12.953 m. All three 1.65 m eye-height ground rays have zero deviation and forward/backward clearance checks pass. The same CP1285 rail bay geometry, lamps, water, skyline, sky, UVs and PBR stone relief are retained. Six local deck material slots were copied; no lights or geometry changed.
+
+The native real dark stone band is now visibly present, follows the source-measured 0.742 m width and preserves stone joints and variation. The fixed A/B changes 4.16% of image pixels by more than four RGB levels, concentrated on pavement; mean upper-half difference is only 0.00053 RGB levels from indirect effects. This is a localization measurement, not an image accuracy score. The translated view shows the same band as a coherent cross-deck stripe rather than a projected image. Source-derived relative linear RGB multipliers 0.339, 0.328, 0.362 are inferred contrast estimates (not absolute reflectance).
+
+Qualify the material band as part of the narrowly scoped optional dusk physical bay candidate. Prior baseline unchanged. Other paving bands, rail pier profiles, water detail, human-scale foliage, overall skyline continuity and realism remain incomplete; no day/night or browser delivery acceptance. Actual raw proof and camera audit are retained privately; code and aggregate results only in GitHub.
