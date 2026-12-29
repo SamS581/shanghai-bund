@@ -26,6 +26,7 @@ if mode!='baseline':
  if 'intrinsic' in args:audit['intrinsicStone']=build('native_stone_intrinsic')
  if 'low-vegetation' in args:audit['lowVegetation']=build('remaining_low_vegetation')
  if 'vendor' in args:audit['remainingVendors']=build('remaining_vendors',time!='day')
+ if 'vendor-display' in args:audit['vendorDisplays']=build('vendor_display',time)
  if 'trim-unused' in args:
   removed=0
   for reg in ('fourth','fifth','sixth'):
@@ -72,7 +73,7 @@ if time!='dusk':
    for n in m.node_tree.nodes:
     if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
 s.render.resolution_x=900;s.render.resolution_y=450;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree='no-light-tree' not in args;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('right-relief-' if 'right-relief' in args else '')+('low-vegetation-' if 'low-vegetation' in args else '')+('crowd-' if any(q.startswith('crowd-center=')for q in args)else '')+('intrinsic-' if 'intrinsic' in args else '')+('far-skyline-' if 'far-skyline' in args else '')+('reflection-' if 'reflection' in args else '')+('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('vendor-display-' if 'vendor-display' in args else '')+('region-cull-' if 'region-cull' in args else '')+('right-relief-' if 'right-relief' in args else '')+('low-vegetation-' if 'low-vegetation' in args else '')+('crowd-' if any(q.startswith('crowd-center=')for q in args)else '')+('intrinsic-' if 'intrinsic' in args else '')+('far-skyline-' if 'far-skyline' in args else '')+('reflection-' if 'reflection' in args else '')+('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 (R/f'original-corridor-six-{time}-{mode}-{suffix}-pre-render-audit-private.json').write_text(json.dumps(audit,indent=2))
 if mode=='diagnose':
@@ -98,7 +99,11 @@ elif mode=='tour':
   p=Vector(V[i,15]);hit,l,n,ix,o,M=s.ray_cast(dep,p+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2);assert hit and o.name==f'2004 {reg} corridor corridor refined upper promenade paving' and abs(l.z-p.z)<.06
   c.location=l+Vector((0,0,1.65));d=Vector(V[min(i+4,len(V)-1),15]-V[max(i-4,0),15]);d.z=0;d.normalize();w=Vector(V[i,-1]-V[i,15]);w.z=0;w.normalize();d0=(d if heading=='north' else -d if heading=='south' else .48*d+w*(1 if heading=='west' else -1));d0.z=-.055;c.rotation_euler=d0.to_track_quat('-Z','Y').to_euler()
   clear=s.ray_cast(dep,c.location,d0.normalized(),distance=1.5);assert not clear[0],(reg,i,clear[4].name if clear[0]else '')
-  s.render.filepath=str(R/f'original-corridor-{reg}-{time}-tour-{heading}-{i}-{suffix}-private.png');print('render true walking view',reg,i,heading,flush=True);bpy.ops.render.render(write_still=True);checks.append(dict(region=reg,row=i,eyeHeightM=1.65,heading=heading,forwardClear=True))
+  scope={}
+  if 'region-cull' in args:
+   funcs=runpy.run_path(str(root/'cull_signal_original_corridor_camera_region_2004.py'));hidden,scope=funcs['cull'](c);print('render region scope',scope,flush=True)
+  s.render.filepath=str(R/f'original-corridor-{reg}-{time}-tour-{heading}-{i}-{suffix}-private.png');print('render true walking view',reg,i,heading,flush=True);bpy.ops.render.render(write_still=True);checks.append(dict(region=reg,row=i,eyeHeightM=1.65,heading=heading,forwardClear=True,regionScope=scope))
+  if scope:funcs['restore'](hidden)
  audit['walkingViews']=checks
 elif mode=='reflection-ab':
  assert time=='dusk' and 'reflection' not in args
