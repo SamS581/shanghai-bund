@@ -13,6 +13,17 @@ def build():
  for q in audit:
   name=q['object'];m=re.match(r'(2004 source canopy dense verge foliage \d+) (?:branch|leaf|trunk)',name)
   if m:groups.add(m.group(1))
+ # Additional actual source-supported facade visibility rays identify the
+ # same over-tall generic foliage family in this local view. Require
+ # multiple actual intersections, not a blanket vegetation removal.
+ vfile=R/'original-corridor-west-facade-visibility-private.json'
+ if vfile.exists():
+  vis=json.load(open(vfile));counts={}
+  for v in vis.values():
+   for name,count in v['otherHits'].items():
+    m=re.match(r'(2004 source canopy dense verge foliage \d+) (?:branch|leaf|trunk)',name)
+    if m:counts[m.group(1)]=counts.get(m.group(1),0)+count
+  groups.update(g for g,k in counts.items() if k>=10)
  hidden=[]
  for o in bpy.context.scene.objects:
   if any(o.name.startswith(g+' ')for g in groups):o.hide_render=True;o.hide_viewport=True;hidden.append(o.name)
