@@ -7,12 +7,12 @@ from pathlib import Path
 from mathutils import Vector
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967'
 def build(gain=3.5,fill=160.):
- assert 1.0<=gain<=5.0 and 0<=fill<=250.
+ assert 1.0<=gain<=8.0 and 0<=fill<=800.
  E=json.load(open(R/'original-corridor-lamp-pool-evidence-private.json'));assert E['qualifiedLamps']>=2
  chosen=[]
  for ld in bpy.data.lights:
   if ld.name.startswith('2004 ') and 'tracked dusk lantern' in ld.name.lower() and ld.energy>0:
-   old=float(ld.energy);ld.energy=min(175.,old*gain);chosen.append((old,float(ld.energy)))
+   old=float(ld.energy);ld.energy=min(175. if gain<=5. else 360.,old*gain);chosen.append((old,float(ld.energy)))
  # Diffuse inferred area fill from urban surroundings, not actual added
  # visible fixtures or a claim of measured source positions. Place only
  # landward, above measured/inferred deck, and aim at promenade.
