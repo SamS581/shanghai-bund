@@ -1,0 +1,60 @@
+{
+  "checkpoint": 1226,
+  "actualWaterV3": [
+    {
+      "row": 61,
+      "pixels": 25305,
+      "priorError": 0.04750534976554015,
+      "afterError": 0.02909378781480319,
+      "reduction": 0.38756818003879845,
+      "referenceHighpass": 0.013997032056348993,
+      "priorHighpass": 0.015016693667553411,
+      "afterHighpass": 0.0157337652768026
+    },
+    {
+      "row": 72,
+      "pixels": 19415,
+      "priorError": 0.07627307906594691,
+      "afterError": 0.057186293866847114,
+      "reduction": 0.25024275187051326,
+      "referenceHighpass": 0.004696568322446373,
+      "priorHighpass": 0.013298071314540763,
+      "afterHighpass": 0.014507278491502802
+    }
+  ],
+  "waterDecision": "Regional dusk candidate only: independent fixed water-region error falls 38.8% and 25.0%, restrained world-space variation. Fine texture highpass still deviates (especially row72), visible reflections overly smooth, no claim measured wave dynamics.",
+  "shrubPreview": {
+    "staticProbes": {
+      "checked": 1385,
+      "exactGround": 1385,
+      "eyeClear": 1385,
+      "forwardClear": 1385,
+      "seamM": [
+        0.0,
+        0.0
+      ]
+    },
+    "modeledLeaves": 72000,
+    "view": "450x225 preview only, raw 12 sample, no crowd. Fuller low shrubs but actual reserve checks needed."
+  },
+  "seatingPrep": {
+    "lengthM": 12.0,
+    "bins": 6,
+    "sourceSupport": 1441,
+    "medianHeldTrainingOffsetM": 0.2831366786411778,
+    "atlas": {
+      "observedTexels": 12211,
+      "totalTexels": 38400,
+      "coverage": 0.3179948031902313,
+      "fallbackRGB": [
+        0.2455626279115677,
+        0.2187565118074417,
+        0.24119776487350464
+      ],
+      "sources": 19,
+      "limits": "Low seating front texture gated by at least two training views; unobserved material inferred."
+    }
+  },
+  "visibleMappedFacePrep": "4175 source building-labeled camera rays from eight training views, candidate exporter prepared to find which existing mapped faces actually receive rays. No actual result yet.",
+  "next": "Actual paired no-crowd western comparisons at two independent photos; test shrub and seat together before selection. Then mapped facade texture, optional vendor and walking height views."
+}
