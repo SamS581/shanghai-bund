@@ -6,9 +6,9 @@ from pathlib import Path
 from mathutils import Vector
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera
 args=sys.argv[sys.argv.index('--')+1:];assert args;center=float(args[0]);frames=[q.split(':')for q in args[1:]]
-assert 'integrated-static-cache' in bpy.data.filepath;state=runpy.run_path(str(root/'build_signal_original_corridor_remaining_cc0_crowd_2004.py'))['build'](center,float(os.environ.get('BUND_CROWD_WIDTH','65')))
+scanned=os.environ.get('BUND_SCAN_CROWD')=='1';assert 'integrated-static-cache' in bpy.data.filepath;state=runpy.run_path(str(root/'build_signal_original_corridor_remaining_cc0_crowd_2004.py'))['build'](center,float(os.environ.get('BUND_CROWD_WIDTH','65')),scanned)
 print('cached crowd audit',state,flush=True)
-wardrobe=os.environ.get('BUND_WARDROBE')=='1';wardrobeAudit=runpy.run_path(str(root/'build_signal_original_corridor_anonymous_wardrobe_2004.py'))['build']() if wardrobe else {};print('wardrobe audit',wardrobeAudit,flush=True)
+wardrobe=os.environ.get('BUND_WARDROBE')=='1';assert not (wardrobe and scanned);wardrobeAudit=runpy.run_path(str(root/'build_signal_original_corridor_anonymous_wardrobe_2004.py'))['build']() if wardrobe else {};print('wardrobe audit',wardrobeAudit,flush=True)
 variant=os.environ.get('BUND_VENDOR_DETAIL')=='1';vendor=runpy.run_path(str(root/'build_signal_original_corridor_vendor_display_2004.py'))['build']() if variant else {};print('vendor audit',vendor,flush=True)
 forward=os.environ.get('BUND_FORWARD_PROXY','none');assert forward in ('none','cleanup','canopy','complete','complete-canopy');forwardAudit={}
 if forward in ('cleanup','canopy'):forwardAudit['cleanup']=runpy.run_path(str(root/'build_signal_original_corridor_forward_proxy_cleanup_2004.py'))['build']()
@@ -30,7 +30,7 @@ if canopyLeaves:assert forward in ('canopy','complete-canopy');forwardAudit['can
 if hedgeBand:forwardAudit['hedgeBand']=runpy.run_path(str(root/'build_signal_original_corridor_sixth_hedge_band_2004.py'))['build']()
 print('forward proxy audit',forwardAudit,flush=True)
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;c.data.lens=24.;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=os.environ.get('BUND_NO_LIGHT_TREE')!='1';s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')+('-pudong-skyline' if pudongSkyline else '')+('-sky-cleanup' if skyCleanup else '')+('-canopy-leaves' if canopyLeaves else '')+('-hedge-band' if hedgeBand else '')+('-endpoint-crowd' if endpointCrowd else '')+('-tower-rectangular' if towerRect else '')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')+('-pudong-skyline' if pudongSkyline else '')+('-sky-cleanup' if skyCleanup else '')+('-canopy-leaves' if canopyLeaves else '')+('-hedge-band' if hedgeBand else '')+('-endpoint-crowd' if endpointCrowd else '')+('-tower-rectangular' if towerRect else '')+('-scan-crowd' if scanned else '')+('-extended-poses' if scanned and os.environ.get('BUND_SCAN_EXTENDED')=='1' else '')
 # The scene population band is part of the render identity. Preserve earlier
 # default-band artifacts while distinguishing alternate crowd centers/widths.
 width=float(os.environ.get('BUND_CROWD_WIDTH','65'))
