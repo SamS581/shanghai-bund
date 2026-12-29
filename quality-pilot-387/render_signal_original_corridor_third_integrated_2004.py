@@ -6,12 +6,15 @@ photo validation. No edits to selected blend files."""
 import bpy,numpy as np,json,sys,runpy
 from mathutils import Vector
 from pathlib import Path
-R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera;s.frame_set(85);arg=sys.argv[sys.argv.index('--')+1:];time=arg[0];assert time in ('day','dusk','night')
+R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera;s.frame_set(85);arg=sys.argv[sys.argv.index('--')+1:];time=arg[0];assert time in ('day','dusk','night');proxy='asset' in arg;withCrowd='crowd' in arg;headingMode='east' if 'east' in arg else 'west'
 def build(stem,*args):return runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build'](*args)
 audit={}
 for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup','third_refined_deck'):build(stem)
 if time=='dusk':audit['duskSkyRiver']=build('dusk_sky_water',True,2)
-for stem in ('third_landward','third_wall','third_canopy','third_shrub','third_canopy_hull','third_canopy_textured','third_trunks'):audit[stem]=build(stem)
+for stem in ('third_landward','third_wall','third_shrub'):audit[stem]=build(stem)
+if proxy:audit['treesLicensedProxy']=build('third_asset_trees')
+else:
+ for stem in ('third_canopy','third_canopy_hull','third_canopy_textured','third_trunks'):audit[stem]=build(stem)
 audit['kiosk']=build('third_kiosk',time!='day')
 # Source dusk reflectance is not a daylight or night image. Physically
 # change material illumination and remove baked ambient compensation outside
@@ -23,12 +26,13 @@ if time!='dusk':
    if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
    if n.type=='VECT_MATH' and n.operation=='SCALE':n.inputs['Scale'].default_value=2.4 if time=='day' else 1.6
 audit['staticClearance']=runpy.run_path(str(root/'audit_signal_original_corridor_third_integrated_2004.py'))['audit_static']()
+if withCrowd:audit['visitors']=build('third_visitors',True)
 D=json.load(open(R/'original-corridor-third-refined-deck-private.json'));V=np.array(D['vertices']).reshape(-1,31,3)
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False;c.data.lens=24.
 bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get()
-rows=[int(i)for i in arg[1:]] or [70,140];checks=[]
+rows=[int(i)for i in arg[1:] if i.isdigit()] or [70,140];checks=[]
 for i in rows:
  p=Vector(V[i,15]);ok,l,n,ix,obj,M=s.ray_cast(dep,p+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2);assert ok and 'third corridor corridor refined upper promenade paving'==obj.name.removeprefix('2004 ') and abs(l.z-p.z)<.06;c.location=l+Vector((0,0,1.65))
  d=Vector(V[min(i+4,len(V)-1),15]-V[max(i-4,0),15]);d.z=0;d.normalize();assert not s.ray_cast(dep,c.location,d,distance=1.5)[0]
- west=Vector(V[i,-1]-V[i,15]);west.z=0;west.normalize();heading=(d*.48+west).normalized();heading.z=-.055;c.rotation_euler=heading.to_track_quat('-Z','Y').to_euler();s.render.filepath=str(R/f'original-corridor-third-integrated-{time}-{i}-actual-private.png');bpy.ops.render.render(write_still=True);checks.append(dict(row=i,eyeHeightM=1.65,forwardClearM=1.5))
-audit['walkingViews']=checks;(R/f'original-corridor-third-integrated-{time}-audit-private.json').write_text(json.dumps(audit,indent=2))
+ west=Vector(V[i,-1]-V[i,15]);west.z=0;west.normalize();heading=(d*.48+west*(1 if headingMode=='west' else -1)).normalized();heading.z=-.055;c.rotation_euler=heading.to_track_quat('-Z','Y').to_euler();s.render.filepath=str(R/f'original-corridor-third-integrated-{time}-{headingMode}-{i}-actual-private.png');bpy.ops.render.render(write_still=True);checks.append(dict(row=i,eyeHeightM=1.65,forwardClearM=1.5))
+audit['walkingViews']=checks;(R/f'original-corridor-third-integrated-{time}-{headingMode}-audit-private.json').write_text(json.dumps(audit,indent=2))

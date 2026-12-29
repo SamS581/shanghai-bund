@@ -5,16 +5,24 @@ import bpy,numpy as np,json,sys,runpy
 from pathlib import Path
 from mathutils import Vector,Matrix
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);s=bpy.context.scene;c=s.camera;s.frame_set(85)
-mode=sys.argv[sys.argv.index('--')+1];assert mode in ('prior','canopy','landward','combined','hull','textured','kiosk','visitors')
+mode=sys.argv[sys.argv.index('--')+1];assert mode in ('prior','canopy','landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy')
 for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup','third_refined_deck'):runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build']()
 audit=runpy.run_path(str(root/'build_signal_original_corridor_dusk_sky_water_2004.py'))['build'](True,2)
-if mode in ('landward','combined','hull','textured','kiosk','visitors'):
+if mode in ('landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy'):
  audit['landward']=runpy.run_path(str(root/'build_signal_original_corridor_third_landward_2004.py'))['build']();audit['wall']=runpy.run_path(str(root/'build_signal_original_corridor_third_wall_2004.py'))['build']()
 if mode in ('canopy','combined','hull','textured','kiosk','visitors'):
  audit['canopy']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_2004.py'))['build']()
  audit['shrub']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_2004.py'))['build']()
 if mode in ('hull','textured','kiosk','visitors'): audit['hull']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_hull_2004.py'))['build']()
 if mode in ('textured','kiosk','visitors'): audit['textured']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_textured_2004.py'))['build']()
+if mode in ('asset','hybrid','denseproxy'):
+ audit['shrub']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_2004.py'))['build']()
+ audit['treeProxy']=runpy.run_path(str(root/'build_signal_original_corridor_third_asset_trees_2004.py'))['build'](mode=='denseproxy')
+ if mode=='hybrid':
+  audit['innerCanopy']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_hull_2004.py'))['build']();audit['innerTexture']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_textured_2004.py'))['build'](True,True)
+ audit['kiosk']=runpy.run_path(str(root/'build_signal_original_corridor_third_kiosk_2004.py'))['build'](True)
+ audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_third_integrated_2004.py'))['audit_static']()
+ audit['visitors']=runpy.run_path(str(root/'build_signal_original_corridor_third_visitors_2004.py'))['build'](True)
 if mode in ('kiosk','visitors'):
  audit['trunks']=runpy.run_path(str(root/'build_signal_original_corridor_third_trunks_2004.py'))['build']()
  audit['kiosk']=runpy.run_path(str(root/'build_signal_original_corridor_third_kiosk_2004.py'))['build']()

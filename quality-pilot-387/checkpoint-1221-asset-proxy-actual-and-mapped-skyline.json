@@ -1,0 +1,124 @@
+{
+  "checkpoint": 1221,
+  "licensedProxy": {
+    "licensedProxy": "https://polyhaven.com/a/jacaranda_tree",
+    "license": "CC0",
+    "assetAuthors": "Rico Cilliers and Rob Tuytel",
+    "uniqueProxyPolygons": 502298,
+    "physicallyGroundedInstances": 13,
+    "qualifiedSourceClusters": 13,
+    "rootInferred": 11,
+    "limits": "Detailed CC0 Jacaranda asset used as unverified broadleaf visual proxy. Source captures constrain approximate crown clusters/scale, not tree species/individual branches."
+  },
+  "actualBeforeAfter": [
+    {
+      "row": 61,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.12180473493100943,
+        "afterError": 0.19018715081094167,
+        "reduction": -0.5614101612606788
+      },
+      "static": {
+        "pixels": 357936,
+        "priorError": 0.10842839907408137,
+        "afterError": 0.18506401845526554,
+        "reduction": -0.7067854919523853
+      },
+      "building": {
+        "pixels": 4931,
+        "priorError": 0.14823280221302337,
+        "afterError": 0.14933321669098923,
+        "reduction": -0.0074235557955955045
+      },
+      "vegetation": {
+        "pixels": 201452,
+        "priorError": 0.12557785380101247,
+        "afterError": 0.2589358317438923,
+        "reduction": -1.0619545875835366
+      },
+      "lowerGround": {
+        "pixels": 144644,
+        "priorError": 0.08000702378053995,
+        "afterError": 0.08452231514362148,
+        "reduction": -0.05643618709611076
+      }
+    },
+    {
+      "row": 72,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.1330389316549665,
+        "afterError": 0.20897189703865088,
+        "reduction": -0.5707574800781987
+      },
+      "static": {
+        "pixels": 350250,
+        "priorError": 0.11517225137973343,
+        "afterError": 0.20200314061384725,
+        "reduction": -0.7539219577103209
+      },
+      "building": {
+        "pixels": 3710,
+        "priorError": 0.19565773479203,
+        "afterError": 0.17137748181033421,
+        "reduction": 0.12409554371823805
+      },
+      "vegetation": {
+        "pixels": 218494,
+        "priorError": 0.12407695076773619,
+        "afterError": 0.25635164089099294,
+        "reduction": -1.066069800271496
+      },
+      "lowerGround": {
+        "pixels": 107733,
+        "priorError": 0.07601611803666884,
+        "afterError": 0.09135972744043022,
+        "reduction": -0.2018467898658005
+      }
+    }
+  ],
+  "actualStaticClearance": {
+    "mode": "integrated",
+    "checked": 1385,
+    "exactGround": 1385,
+    "eyeClear": 1385,
+    "forwardClear": 1385,
+    "groundOrEyeBlocking": {},
+    "forwardBlocking": {},
+    "overheadObjects": {},
+    "seamM": [
+      0.0,
+      0.0
+    ],
+    "limits": "Actual static ray samples, not runtime walking/pathfinding. Overhead roofs are audited separately from floor and eye clearance."
+  },
+  "extendedOptionalVisitors": {
+    "anonymousVisitors": 129,
+    "prototypeCount": 16,
+    "rejectedWrongHeightOrMissingFeet": 0,
+    "maxFootToGroundM": 0.0,
+    "layoutMinimumSpacingM": 0.7662418582596598,
+    "sourceDerived": "coarse population count only",
+    "limits": "Reused existing project HSRD assets, synthetic poses/placements, static optional crowd, no actual person identities or exact locations."
+  },
+  "kioskIlluminated": true,
+  "actualMappedMagnoliaTexturePreparation": {
+    "faces": [
+      {
+        "face": 10,
+        "observedTexels": 80831,
+        "supportedFraction": 0.8770724826388889,
+        "trainingViews": 22
+      },
+      {
+        "face": 11,
+        "observedTexels": 78726,
+        "supportedFraction": 0.8542317708333333,
+        "trainingViews": 22
+      }
+    ],
+    "limits": "Resampled source texture grid on existing mapped tower faces; no new geometry survey or claims of native independent pixel resolution; actual reserve renders required."
+  },
+  "visualDecision": "Licensed proxy has more plausible branching and individual foliage but is much too thin, exposes incorrectly blocky street backdrop and doubles foliage error. Reject standalone asset selection. Try dense leaf-only layers or porous measured canopy plus detailed geometry, compare translated and all lighting modes. Region still experimental; no global selection."
+}

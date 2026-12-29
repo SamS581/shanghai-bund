@@ -4,10 +4,11 @@ leaves, not a survey of individual organic geometry."""
 import bpy,numpy as np,json
 from pathlib import Path
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967'
-def build():
+def build(surface_only=False, porous=False):
  D=np.load(R/'original-corridor-third-canopy-hull-private.npz');A=json.load(open(R/'original-corridor-third-canopy-hull-atlas-metrics-private.json'));V=D['world'];F=D['faces'];N=len(F);assert A['faces']==N
  obj=bpy.data.objects.get('2004 third physically contiguous source canopy envelope');assert obj and len(obj.data.polygons)==N
- old=bpy.data.objects.get('2004 third real source foliage cell leaf mesh');assert old;old.hide_render=True;old.hide_set(True)
+ old=bpy.data.objects.get('2004 third real source foliage cell leaf mesh')
+ if old:old.hide_render=True;old.hide_set(True)
  mesh=obj.data;mesh.materials.clear();tile=A['tileSize'];side=A['tilesPerSide'];sub=side//3;size=tile*sub;assert side==408 and tile==8
  indices=np.arange(N);r=indices//side;c=indices%side;ma=(r//sub)*3+c//sub
  for k in range(9):
@@ -15,9 +16,16 @@ def build():
   gain=Nd.new('ShaderNodeVectorMath');gain.operation='SCALE';gain.inputs['Scale'].default_value=1.6;L.new(T.outputs[0],gain.inputs[0]);L.new(gain.outputs[0],p.inputs['Base Color'])
   # weak baked ambient compensation for source dusk reflectance, not actual tree self-light
   L.new(T.outputs[0],p.inputs['Emission Color']);p.inputs['Emission Strength'].default_value=.07
-  tc=Nd.new('ShaderNodeTexCoord');n=Nd.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=50;n.inputs['Detail'].default_value=3;L.new(tc.outputs['Object'],n.inputs[0]);b=Nd.new('ShaderNodeBump');b.inputs['Strength'].default_value=.56;b.inputs['Distance'].default_value=.022;L.new(n.outputs['Fac'],b.inputs['Height']);L.new(b.outputs[0],p.inputs['Normal']);mesh.materials.append(m)
+  tc=Nd.new('ShaderNodeTexCoord');n=Nd.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=50;n.inputs['Detail'].default_value=3;L.new(tc.outputs['Object'],n.inputs[0]);b=Nd.new('ShaderNodeBump');b.inputs['Strength'].default_value=.56;b.inputs['Distance'].default_value=.022;L.new(n.outputs['Fac'],b.inputs['Height']);L.new(b.outputs[0],p.inputs['Normal'])
+  if porous:
+   # Perforated inner foliage volume behind real detailed tree geometry;
+   # no opaque dark blob at the edge. High frequency alpha is modeled.
+   holes=Nd.new('ShaderNodeTexNoise');holes.inputs['Scale'].default_value=13.;holes.inputs['Detail'].default_value=2.5;L.new(tc.outputs['Object'],holes.inputs[0]);cut=Nd.new('ShaderNodeMath');cut.operation='GREATER_THAN';cut.inputs[1].default_value=.49;L.new(holes.outputs['Fac'],cut.inputs[0]);L.new(cut.outputs[0],p.inputs['Alpha'])
+  mesh.materials.append(m)
  mesh.polygons.foreach_set('material_index',ma.astype(np.int32))
  x=(c%sub)*tile;y=(r%sub)*tile;x0=(x+1.5)/size;x1=(x+6.5)/size;y0=1-(y+1.5)/size;y1=1-(y+6.5)/size;uv=mesh.uv_layers.new(name='Source canopy tile');uv.data.foreach_set('uv',np.stack([np.c_[x0,y0],np.c_[x1,y0],np.c_[x0,y1]],1).astype(np.float32).ravel())
+ if surface_only:
+  bpy.context.view_layer.update();return dict(sourceAtlas=A,surfaceOnly=True,porous=porous,limits='Inferred porous interior canopy texture, detailed licensed proxy branches/leaves separate.')
  # Dense inferred leaves are located on actual hull boundary, not buried inside it.
  # Use area sampling and irregular botanical variation; replace rather than
  # add the prior sparse 134k leaf geometry to avoid memory blowup.
