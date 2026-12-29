@@ -1,0 +1,5 @@
+# CP1315 — disconnected skyline sliver, two-position test
+
+Use CP1314's command, adding -P "$q/east_bank_fragment.py" before the render step for the candidate. For the second pair add --python-expr 'import bpy; bpy.context.scene.camera.location.y += 6' before rendering both variants. Run python quality-pilot-387/east_bank_check.py before.png after.png for each pair.
+
+The isolated depth component left of the Pearl spans roughly z 33–110 m with no connection below. Excluded 202 vertices / 307 faces on a private mesh copy with bounds and topology guards. In 16-sample Cycles pairs the dark pixel count in the fixed sky patch fell from 146 to 0 at the original position and from 147 to 0 after 6 m translation. Both pairs had zero other pixels changing by over 30/255 in any channel in rows 0–284. This checks a specific visual artifact only. Blocky context, distorted depth edges, missing skyline and featureless water remain visible. No extrapolation to CP1312 native assets. No default scene edits.
