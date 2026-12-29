@@ -18,12 +18,12 @@ if mode=='vendor':
  audit['innerTexture']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_textured_2004.py'))['build'](True,'source')
  audit['vendor']=runpy.run_path(str(root/'build_signal_original_corridor_third_vendor_2004.py'))['build'](True)
  audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_third_integrated_2004.py'))['audit_static']()
- audit['visitors']=runpy.run_path(str(root/'build_signal_original_corridor_third_visitors_2004.py'))['build'](True)
+ audit['visitors']=runpy.run_path(str(root/'build_signal_original_corridor_third_visitors_2004.py'))['build'](True,True)
 (R/f'original-corridor-third-{mode}-candidate-audit-private.json').write_text(json.dumps(audit,indent=2))
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
 cs={q['row']:q for q in json.load(open(R/'original-corridor-third-reserve-cameras-private.json'))};s.render.resolution_x=900;s.render.resolution_y=450
 preview=os.environ.get('BUND_PREVIEW')=='1';denoise=os.environ.get('BUND_DENOISE')=='1';suffix='preview' if preview else ('denoised-actual' if denoise else 'actual')
-if preview:s.render.resolution_percentage=50;s.cycles.samples=8;s.cycles.use_denoising=True
-elif denoise:s.cycles.use_denoising=True
+if preview:s.render.resolution_percentage=50;s.cycles.samples=12;s.cycles.use_denoising=False
+elif denoise:raise RuntimeError('This Blender CPU build lacks verified denoiser support; use standard actual render.')
 for i in map(int,sys.argv[sys.argv.index('--')+2:]):
  q=cs[i];assert q['part']=='holdout';M=np.asarray(q['cameraFrame']);c.location=Vector(B@np.asarray(q['cameraLocalM']));c.rotation_euler=Matrix(B@M.T@np.diag([1,-1,-1])).to_euler();c.data.lens=36*q['focalPx']/900;s.render.filepath=str(R/f'original-corridor-third-{mode}-{i}-{suffix}-private.png');bpy.ops.render.render(write_still=True)

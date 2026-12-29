@@ -32,14 +32,16 @@ if time!='dusk':
    if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
    if n.type=='VECT_MATH' and n.operation=='SCALE':n.inputs['Scale'].default_value=2.4 if time=='day' else 1.6
 audit['staticClearance']=runpy.run_path(str(root/'audit_signal_original_corridor_third_integrated_2004.py'))['audit_static']()
-if withCrowd:audit['visitors']=build('third_visitors',True)
+if 'vendor' in arg:
+ audit['vendor']=build('third_vendor',time!='day');audit['vendorClearance']=runpy.run_path(str(root/'audit_signal_original_corridor_third_integrated_2004.py'))['audit_static']()
+if withCrowd:audit['visitors']=build('third_visitors',True,'natural' in arg)
 D=json.load(open(R/'original-corridor-third-refined-deck-private.json'));V=np.array(D['vertices']).reshape(-1,31,3)
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False;c.data.lens=24.
 bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get()
 rows=[int(i)for i in arg[1:] if i.isdigit()] or [70,140];checks=[]
 preview=os.environ.get('BUND_PREVIEW')=='1';denoise=os.environ.get('BUND_DENOISE')=='1';suffix='preview' if preview else ('denoised-actual' if denoise else 'actual')
-if preview:s.render.resolution_percentage=50;s.cycles.samples=8;s.cycles.use_denoising=True
-elif denoise:s.cycles.use_denoising=True
+if preview:s.render.resolution_percentage=50;s.cycles.samples=12;s.cycles.use_denoising=False
+elif denoise:raise RuntimeError('This Blender CPU build lacks verified denoiser support; use standard actual render.')
 for i in rows:
  p=Vector(V[i,15]);ok,l,n,ix,obj,M=s.ray_cast(dep,p+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2);assert ok and 'third corridor corridor refined upper promenade paving'==obj.name.removeprefix('2004 ') and abs(l.z-p.z)<.06;c.location=l+Vector((0,0,1.65))
  d=Vector(V[min(i+4,len(V)-1),15]-V[max(i-4,0),15]);d.z=0;d.normalize();assert not s.ray_cast(dep,c.location,d,distance=1.5)[0]

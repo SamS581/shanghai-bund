@@ -1,0 +1,28 @@
+{
+  "checkpoint": 1225,
+  "previewOnly": true,
+  "previewRenderer": {
+    "resolution": [
+      450,
+      225
+    ],
+    "samples": 12,
+    "denoiser": "none (running Blender build lacks OpenImageDenoise)"
+  },
+  "canopyDensePreviewDecision": "All 1385 static probes pass, but comparative image suggests unconvincing opaque interior crown silhouette. Keep previous porous hybrid; do not select dense variant on preview alone.",
+  "westFacadePreviewDecision": "At independent row 79, mean difference versus previous hybrid is only 0.0001894 RGB; 0.0612% of pixels change by more than 10/255. Additional facade meshes have negligible visibility, so not selected.",
+  "optionalNaturalVisitors": {
+    "candidatePlacements": 150,
+    "minimumSpacingM": 0.7733053109292299,
+    "approximateAlongPath": 104,
+    "railward": 46,
+    "limits": "Fictional density and approximate orientation only; exact model facing and motion unverified."
+  },
+  "shrubPreparation": {
+    "supportedVolumes": 12,
+    "supportCells": 312,
+    "modeledLeaves": 72000,
+    "limits": "Rounded bounded volume inference only where source vegetation supported, modeled leaves and unknown exact interiors."
+  },
+  "next": "Preview shrub and actual water v3 underway; no selection without render or source comparison."
+}

@@ -6,8 +6,8 @@ import bpy,json,numpy as np
 from pathlib import Path
 from mathutils import Vector
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967'
-def build(extended=False):
- D=json.load(open(R/('original-corridor-third-synthetic-visitor-extended-layout-private.json' if extended else 'original-corridor-third-synthetic-visitor-layout-private.json')));s=bpy.context.scene;proto={}
+def build(extended=False,natural=False):
+ D=json.load(open(R/('original-corridor-third-synthetic-visitor-natural-layout-private.json' if natural else ('original-corridor-third-synthetic-visitor-extended-layout-private.json' if extended else 'original-corridor-third-synthetic-visitor-layout-private.json'))));s=bpy.context.scene;proto={}
  for o in s.objects:
   if o.instance_type!='COLLECTION' or not o.instance_collection or 'visitor' not in o.name.lower():continue
   c=o.instance_collection
@@ -20,7 +20,11 @@ def build(extended=False):
  prototypes=list(proto.values());group=bpy.data.collections.new('2004 third regional optional anonymous visitors');s.collection.children.link(group);created={}
  bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get()
  for j,p in enumerate(D['placements']):
-  pt=Vector(p['world']);hit,l,n,idx,obj,M=s.ray_cast(deps,pt+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2)
+  pt=Vector(p['world'])
+  if natural and (R/'original-corridor-third-vendor-fit-private.json').exists():
+   vb=np.array(json.load(open(R/'original-corridor-third-vendor-fit-private.json'))['apexWorld'])
+   if np.linalg.norm(np.array(pt)[:2]-vb[:2])<1.65:continue
+  hit,l,n,idx,obj,M=s.ray_cast(deps,pt+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2)
   if not hit or obj.name not in ('2004 third corridor corridor refined upper promenade paving','2004 third corridor regional landward extension paving') or abs(l.z-pt.z)>.07:continue
   ob=prototypes[p['prototypeIndex']%len(prototypes)].copy();ob.animation_data_clear();ob.parent=None;ob.name='2004 third anonymous visitor %03d'%j;ob.hide_render=False;ob.hide_viewport=False;ob.location=l;ob.rotation_euler.z+=p['yaw'];ob.scale*=p['scale'];group.objects.link(ob);ob.hide_set(False);created[ob.name]=float(l.z)
  bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get()
@@ -39,4 +43,4 @@ def build(extended=False):
   o.location.z+=ground-low[name]
  bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get();low,high=feet();assert len(low)==len(created) and len(low)>35
  residual=[abs(low[name]-z)for name,z in created.items()];assert max(residual)<.04
- return dict(anonymousVisitors=len(created),prototypeCount=len(prototypes),rejectedWrongHeightOrMissingFeet=len(removed),maxFootToGroundM=max(residual),layoutMinimumSpacingM=D['minimumSpacingM'],sourceDerived='coarse population count only',limits='Reused existing project HSRD assets, synthetic poses/placements, static optional crowd, no actual person identities or exact locations.')
+ return dict(anonymousVisitors=len(created),prototypeCount=len(prototypes),rejectedWrongHeightOrMissingFeet=len(removed),maxFootToGroundM=max(residual),layoutMinimumSpacingM=D['minimumSpacingM'],sourceDerived='coarse population count only',naturalTrial=natural,limits='Reused existing project HSRD assets, synthetic poses/placements, static optional crowd, no actual person identities or exact locations.')
