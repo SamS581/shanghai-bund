@@ -1,0 +1,17 @@
+{
+  "mode": "third",
+  "checked": 1385,
+  "exactGround": 1385,
+  "eyeClear": 1385,
+  "forwardClear": 1385,
+  "groundOrEyeBlocking": {},
+  "forwardBlocking": {},
+  "overheadObjects": {},
+  "seamM": [
+    0.0,
+    0.0
+  ],
+  "limits": "Actual static ray samples across all three source-backed deck regions. Both seams exactly joined; all ground, eye and forward checks pass. No runtime pathfinding, source holdout or translated third render claimed until actual tests complete. Separate canopy variant not included.",
+  "checkpoint": 1212,
+  "joinedRouteM": 234.25086
+}
