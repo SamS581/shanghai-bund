@@ -29,6 +29,10 @@ if hedgeBand:forwardAudit['hedgeBand']=runpy.run_path(str(root/'build_signal_ori
 print('forward proxy audit',forwardAudit,flush=True)
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;c.data.lens=24.;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=os.environ.get('BUND_NO_LIGHT_TREE')!='1';s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
 preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')+('-pudong-skyline' if pudongSkyline else '')+('-sky-cleanup' if skyCleanup else '')+('-canopy-leaves' if canopyLeaves else '')+('-hedge-band' if hedgeBand else '')+('-endpoint-crowd' if endpointCrowd else '')
+# The scene population band is part of the render identity. Preserve earlier
+# default-band artifacts while distinguishing alternate crowd centers/widths.
+width=float(os.environ.get('BUND_CROWD_WIDTH','65'))
+if center!=472 or width!=55:suffix+=f'-center{center:g}-width{width:g}'
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 dep=bpy.context.evaluated_depsgraph_get();checks=[]
 for reg,row,heading in frames:

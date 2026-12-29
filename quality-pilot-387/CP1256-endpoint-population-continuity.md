@@ -1,0 +1,5 @@
+# CP1256 — continuity of the optional near-end crowd
+
+Shift the local crowd band from center 472 m / 55 m width to center 495 m / 75 m width, retaining 56 scenic fictional people beyond the navigable end. 128 in-route optional static CC0 visitors place on derived deck, all feet exact, 26/26 center-forward probes clear; 81 fictional upper-garment variants from 26 reused color materials. Actual matching northward walking-height renders at section rows 140 and 175 pass with the wider crowd band, closing the visible gap between the two cohorts. The 184 total figures are a preview population, not necessarily visible together or actual site occupancy. Synthetic repeated faces/poses are visibly prominent closer to the end; keep optional, not default as a photorealistic claim.
+
+Cache output identifiers now include nondefault crowd center and width, preserving actual comparisons instead of silently overwriting different configurations. Prior frames restored from the verified CP1254 archive and renamed new frames retained separately. No navigation extent changes or operational streaming performance claim.
