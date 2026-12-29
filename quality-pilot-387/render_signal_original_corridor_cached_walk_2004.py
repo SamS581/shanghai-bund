@@ -16,9 +16,11 @@ if forward in ('complete','complete-canopy'):forwardAudit['completeCleanup']=run
 if forward in ('canopy','complete-canopy'):forwardAudit['canopy']=runpy.run_path(str(root/'build_signal_original_corridor_future_canopy_hull_2004.py'))['build']()
 endpoint=os.environ.get('BUND_ENDPOINT_CONTEXT')=='1'
 if endpoint:forwardAudit['endpointContext']=runpy.run_path(str(root/'build_signal_original_corridor_endpoint_context_2004.py'))['build']()
+forwardSkyline=os.environ.get('BUND_FORWARD_SKYLINE')=='1'
+if forwardSkyline:forwardAudit['forwardSkyline']=runpy.run_path(str(root/'build_signal_original_corridor_sixth_forward_skyline_anchor_2004.py'))['build'](0.)
 print('forward proxy audit',forwardAudit,flush=True)
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;c.data.lens=24.;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=os.environ.get('BUND_NO_LIGHT_TREE')!='1';s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')+('-forward-skyline' if forwardSkyline else '')
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 dep=bpy.context.evaluated_depsgraph_get();checks=[]
 for reg,row,heading in frames:
