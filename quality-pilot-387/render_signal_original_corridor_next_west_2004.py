@@ -19,7 +19,7 @@ bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get();check
 for row in V[::2]:
     for k in (8,12,16,20,24):
         p=Vector(row[k]);h,l,n,ix,obj,m=s.ray_cast(deps,p+Vector((0,0,4)),Vector((0,0,-1)),distance=8);checked+=1
-        if h and obj.name=='2004 next corridor corridor refined upper promenade paving' and abs(l.z-p.z)<.06:
+        if h and obj.name in ('2004 next corridor corridor refined upper promenade paving','2004 original corridor refined upper promenade paving') and abs(l.z-p.z)<.06:
             good+=1;pos=l+Vector((0,0,1.65));eye+=int(all(not s.ray_cast(deps,pos,d,distance=.30)[0]for d in (Vector((1,0,0)),Vector((-1,0,0)),Vector((0,1,0)),Vector((0,-1,0)))))
         else:bad[obj.name if h else 'no hit']+=1
 audit['clearance']=dict(checked=checked,exactGround=good,eyeClear=eye,other=dict(bad))

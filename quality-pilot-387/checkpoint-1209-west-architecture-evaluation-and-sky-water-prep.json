@@ -1,0 +1,35 @@
+{
+  "checkpoint": 1209,
+  "combinedActualHoldoutViews": 3,
+  "fixedFacadeErrorReductionPct": [
+    33.94,
+    24.86,
+    23.7
+  ],
+  "fullFrameReductionPct": [
+    1.84,
+    10.32,
+    8.89
+  ],
+  "sourceSkyTrainFrames": 14,
+  "sourceSkyTrainSamples": 124898,
+  "sourceSkyIndependentReductionsPct": [
+    77.29,
+    79.88,
+    78.07,
+    69.39,
+    78.44
+  ],
+  "waterTrainViews": 6,
+  "waterSourceSampleCount": 169075,
+  "lowerStreetSourcePoints": 442,
+  "lowerStreetReservedPoints": 228,
+  "lowerStreetConstantMedianM": 0.24102123741389425,
+  "lowerStreetTiltedFitMedianM": 0.290958085600336,
+  "lowerStreetTiltedFitSelected": false,
+  "limits": [
+    "Actual three west holdout views improve against facade-only; over-tall modeled canopy occlusion removed. Candidate still too bare and missing nearby buildings/people; not accepted as lifelike, no global scene save.",
+    "Directional sky fit is source-space evaluation, not actual scene render yet. Water is source color/texture diagnostic; new optical model not validated.",
+    "Lower street cluster exists but tilted plane regresses distinct-camera validation; reject."
+  ]
+}
