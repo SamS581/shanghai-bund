@@ -1,0 +1,28 @@
+{
+  "checkpoint": 1208,
+  "actualEyeHeightM": 1.65,
+  "actualWalkingViews": 2,
+  "minimumForwardClearanceM": 1.5,
+  "joinedRouteM": 152.98,
+  "adjacentTrainingTrackCount": 1185,
+  "adjacentTrackMedianReprojectionPx": 0.5570279771898767,
+  "adjacentQualifiedPlanes": 8,
+  "adjacentQualifiedPlaneRecords": 874,
+  "joinedReliefTracks": 1353,
+  "heldTrainingSpatialBinRecords": 275,
+  "supportedHeldTrainingRecords": 266,
+  "normalDepthMedianFromM": 0.5905627073598362,
+  "normalDepthMedianToM": 0.48350587903726905,
+  "normalDepthMeanFromM": 0.7510345445741923,
+  "normalDepthMeanToM": 0.621598067626521,
+  "reliefSupportedCells": 12971,
+  "reliefGridCells": 24026,
+  "cleanedSupportedTexels": 554448,
+  "cleanedSupportedFraction": 0.4912614597814501,
+  "facadeWidthM": 131.20994470637518,
+  "limits": [
+    "Two actual corrected walking views pass strict intended-ground and 1.5m forward-ray tests. Not full runtime navigation.",
+    "Adjacent camera track and joined depth fit measured from train views only; distinct spatial bins withheld from fit. New facade not yet independently rendered or selected.",
+    "Promenade scene remains visibly synthetic. Original selected global day/dusk/night unchanged."
+  ]
+}
