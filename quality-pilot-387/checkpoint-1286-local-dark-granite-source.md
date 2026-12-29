@@ -1,0 +1,5 @@
+# Checkpoint 1286 — real localized transverse dark granite band
+
+Four independently calibrated training sources show the conspicuous missing dark paving band across the bowed bay. Eight manually marked unobstructed dark-band edges (160 samples) fit a common planar line pair, width 0.742 m. Training residual is heterogeneous (one source edge reaches 0.36 m); the wholly withheld fifth source's 48 independently marked edge samples have median physical edge offsets 0.136 and 0.122 m. The measured median relative linear RGB contrast is about 0.33–0.36 of neighboring stone; this is an appearance proxy, not absolute calibrated albedo. Source marks and coordinates remain private.
+
+Prepared a material-only, physically positioned mask with 1 cm feathered stone edges, preserving the existing native texture and PBR relief, prior optional physical bowed rail geometry, all UVs, roughness, normal, lighting, lamps and walking centerline. Only the precise affected deck material is copied. Actual fixed and translated walking qualification is still pending; no selection yet.
