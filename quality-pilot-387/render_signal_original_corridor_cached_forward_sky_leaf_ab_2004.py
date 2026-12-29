@@ -1,7 +1,7 @@
 """Actual fixed whole-photo holdout test using prior cached physical dusk scene.
 Complete validated context plus independent source-forward calibrated skyline overlay candidate; previous packed scene is unchanged.
 Per-camera scope used identically in all variants; no crowd for static test."""
-import bpy,numpy as np,json,sys,runpy
+import bpy,numpy as np,json,sys,runpy,os
 from pathlib import Path
 from mathutils import Vector,Matrix
 root=Path.cwd()/'quality-pilot-387';R=root/'journey-expansion-1493/signal-near-rail-1967';s=bpy.context.scene;c=s.camera
@@ -21,6 +21,9 @@ for variant in ('forward-sky-cleanup','forward-sky-leaves','forward-sky-hedge'):
   v=runpy.run_path(str(root/'build_signal_original_corridor_sixth_canopy_leaf_surface_2004.py'))['build']();print('explicit inferred foliage surfaces',v,flush=True)
  if variant=='forward-sky-hedge':
   v=runpy.run_path(str(root/'build_signal_original_corridor_sixth_hedge_band_2004.py'))['build']();print('source-constrained hedge band',v,flush=True)
+ if variant=='forward-sky-cleanup' and os.environ.get('BUND_REUSE_FORWARD_CLEANUP')=='1':
+  for i in rows:assert (R/f'original-corridor-sixth-forward-{i}-forward-sky-cleanup-actual-private.png').exists()
+  audit.append(dict(variant=variant,rows=rows,reusedPreviouslyRendered=True));continue
  for i in (rows if variant=='forward-sky-cleanup' else [rows[0]]):
   q=C[i];assert q['part']=='holdout';M=np.asarray(q['cameraFrame']);c.location=Vector(B@np.asarray(q['cameraLocalM']));c.rotation_euler=Matrix(B@M.T@np.diag([1,-1,-1])).to_euler();c.data.lens=36*q['focalPx']/1100
   hidden,scope=funcs['cull'](c);s.render.filepath=str(R/f'original-corridor-sixth-forward-{i}-{variant}-actual-private.png');print('render static holdout',variant,i,scope,flush=True);bpy.ops.render.render(write_still=True);funcs['restore'](hidden);audit.append(dict(variant=variant,row=i,scope=scope))

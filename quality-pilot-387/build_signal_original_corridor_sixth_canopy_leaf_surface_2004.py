@@ -17,4 +17,4 @@ def build():
  mat=bpy.data.materials.new('2004 physically shaded inferred broadleaf');mat.use_nodes=True;nt=mat.node_tree;N,L=nt.nodes,nt.links;p=N.get('Principled BSDF');p.inputs['Roughness'].default_value=.72;p.inputs['Metallic'].default_value=0.;p.inputs['IOR'].default_value=1.42;p.inputs['Subsurface Weight'].default_value=.045;p.inputs['Emission Strength'].default_value=0.;a=N.new('ShaderNodeVertexColor');a.layer_name=vc.name;L.new(a.outputs['Color'],p.inputs['Base Color']);m.materials.append(mat)
  for p in m.polygons:p.use_smooth=True
  bpy.context.view_layer.update()
- return dict(**M,coreMaterialChanged=True,limits='Source-anchored canopy envelope with synthetic individual leaves and inferred diffuse material. Current base and earlier tree instances retained. Not measured species or independently recovered leaf reflectance.')
+ return dict(M,coreMaterialChanged=True,limits='Source-anchored canopy envelope with synthetic individual leaves and inferred diffuse material. Current base and earlier tree instances retained. Not measured species or independently recovered leaf reflectance.')

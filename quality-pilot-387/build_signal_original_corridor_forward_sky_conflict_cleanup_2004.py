@@ -2,7 +2,7 @@
 plus a separately bounded mapped historic wall top, using only training
 camera contradictions. Preserve current physical buildings and earlier
 selected files. Independently validate the isolated candidate."""
-import bpy,bmesh,numpy as np,json,collections
+import bpy,bmesh,numpy as np,json,collections,os
 from pathlib import Path
 from mathutils import Vector
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967'
@@ -19,6 +19,9 @@ def build():
   if sv>=3 and not b:
    assert 0<=i<len(m.polygons);chosen.append(i);totalSky+=len(sky)
  assert 10<=len(chosen)<len(m.polygons)*.02
+ if os.environ.get('BUND_EXPORT_SKY_GEOMETRY')=='1':
+  worldFaces=[[list(o.matrix_world@m.vertices[k].co)for k in m.polygons[i].vertices]for i in chosen]
+  (R/'original-corridor-forward-sky-conflict-geometry-private.json').write_text(json.dumps(dict(sourceObject=o.name,faces=worldFaces,selection='training-only multi-camera sky contradiction, no positive building rays'),separators=(',',':')))
  o.data=m.copy();bm=bmesh.new();bm.from_mesh(o.data);bm.faces.ensure_lookup_table();bmesh.ops.delete(bm,geom=[bm.faces[i]for i in sorted(chosen)],context='FACES_ONLY');bm.to_mesh(o.data);bm.free();o.data.update()
  out['legacyPhotographicFaces']=dict(removed=len(chosen),original=q['faces'],skyTrainingRays=totalSky,minimumTrainingViews=3,buildingRaysOnRemovedFaces=0)
  # The small historic wall top has clearly disjoint positive building and
