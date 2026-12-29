@@ -5,7 +5,7 @@ neither wave heights nor illumination are claimed as measured."""
 import bpy,numpy as np,json
 from pathlib import Path
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967'
-def build(water=True):
+def build(water=True,variant=1):
     s=bpy.context.scene
     world=s.world.copy();world.name='2004 original corridor source directional dusk candidate';s.world=world;world.use_nodes=True;nt=world.node_tree;N,L=nt.nodes,nt.links
     O=next(q for q in N if q.type=='OUTPUT_WORLD' and q.is_active_output);prior=O.inputs['Surface'].links[0].from_socket
@@ -30,15 +30,15 @@ def build(water=True):
         D=json.load(open(R/'original-corridor-water-appearance-fit-private.json'));rgb=np.asarray(D['medianRGB']);linear=np.where(rgb<=.04045,rgb/12.92,((rgb+.055)/1.055)**2.4)
         # Source target is image-space, not albedo. Start with a conservative
         # dark gray-blue body tone and allow scene illumination/reflection.
-        m=bpy.data.materials.new('2004 original corridor nonperiodic dusk river trial');m.use_nodes=True;nt=m.node_tree;N,L=nt.nodes,nt.links;P=N.get('Principled BSDF');P.inputs['Base Color'].default_value=tuple(np.clip(linear*.54,0,1))+ (1.,);P.inputs['Roughness'].default_value=.31;P.inputs['IOR'].default_value=1.333
-        if P.inputs.get('Specular IOR Level'):P.inputs['Specular IOR Level'].default_value=.48
+        m=bpy.data.materials.new('2004 original corridor nonperiodic dusk river trial');m.use_nodes=True;nt=m.node_tree;N,L=nt.nodes,nt.links;P=N.get('Principled BSDF');P.inputs['Base Color'].default_value=tuple(np.clip(linear*(.54 if variant==1 else .73),0,1))+ (1.,);P.inputs['Roughness'].default_value=.31 if variant==1 else .17;P.inputs['IOR'].default_value=1.333
+        if P.inputs.get('Specular IOR Level'):P.inputs['Specular IOR Level'].default_value=.48 if variant==1 else .60
         if P.inputs.get('Metallic'):P.inputs['Metallic'].default_value=0.
         G=N.new('ShaderNodeNewGeometry')
         def noise(scale,stretch,detail):
             V=N.new('ShaderNodeVectorMath');V.operation='MULTIPLY';V.inputs[1].default_value=stretch;L.new(G.outputs['Position'],V.inputs[0]);Q=N.new('ShaderNodeTexNoise');Q.inputs['Scale'].default_value=scale;Q.inputs['Detail'].default_value=detail;Q.inputs['Roughness'].default_value=.63;Q.inputs['Distortion'].default_value=.35;L.new(V.outputs[0],Q.inputs[0]);return Q.outputs['Fac']
         broad=noise(.9,(1.6,.65,1.),3);fine=noise(5.5,(1.1,2.1,1.),3)
-        B=N.new('ShaderNodeBump');B.inputs['Strength'].default_value=.20;B.inputs['Distance'].default_value=.035;L.new(broad,B.inputs['Height']);F=N.new('ShaderNodeBump');F.inputs['Strength'].default_value=.28;F.inputs['Distance'].default_value=.012;L.new(B.outputs['Normal'],F.inputs['Normal']);L.new(fine,F.inputs['Height']);L.new(F.outputs['Normal'],P.inputs['Normal'])
-        ramp=N.new('ShaderNodeMapRange');ramp.inputs['From Min'].default_value=0;ramp.inputs['From Max'].default_value=1;ramp.inputs['To Min'].default_value=.23;ramp.inputs['To Max'].default_value=.39;L.new(fine,ramp.inputs[0]);L.new(ramp.outputs[0],P.inputs['Roughness'])
+        B=N.new('ShaderNodeBump');B.inputs['Strength'].default_value=.20 if variant==1 else .43;B.inputs['Distance'].default_value=.035;L.new(broad,B.inputs['Height']);F=N.new('ShaderNodeBump');F.inputs['Strength'].default_value=.28 if variant==1 else .41;F.inputs['Distance'].default_value=.012;L.new(B.outputs['Normal'],F.inputs['Normal']);L.new(fine,F.inputs['Height']);L.new(F.outputs['Normal'],P.inputs['Normal'])
+        ramp=N.new('ShaderNodeMapRange');ramp.inputs['From Min'].default_value=0;ramp.inputs['From Max'].default_value=1;ramp.inputs['To Min'].default_value=.23 if variant==1 else .10;ramp.inputs['To Max'].default_value=.39 if variant==1 else .25;L.new(fine,ramp.inputs[0]);L.new(ramp.outputs[0],P.inputs['Roughness'])
         for name in ('2004 public-map north scenic water','1691 separate physical trial water datum'):
             q=bpy.data.objects.get(name)
             if q is None or q.type!='MESH':continue
@@ -47,6 +47,17 @@ def build(water=True):
         assert records, 'no verified candidate water surface'
         ripple=bpy.data.objects.get('2004 supported near-river geometric ripple pilot')
         if ripple is not None:
-            ripple.hide_render=True
-            records.append(dict(name=ripple.name,visibleBefore=True,hiddenTrial=True,vertexCount=len(ripple.data.vertices)))
-    return dict(viewTransform=s.view_settings.view_transform,look=s.view_settings.look,exposure=s.view_settings.exposure,water=records,limits='Source directional sky camera/glossy candidate; old diffuse illumination preserved. Nonperiodic water optical approximation in regional temporary scene only.')
+            if variant==1:
+                ripple.hide_render=True
+                records.append(dict(name=ripple.name,visibleBefore=True,hiddenTrial=True,vertexCount=len(ripple.data.vertices)))
+            else:
+                # The ripple mesh also covers near-bank water. Preserve its
+                # footprint, flatten only its regular height perturbation and
+                # use the same material as the continuous river surface.
+                ripple.data=ripple.data.copy();verts=ripple.data.vertices;raw=np.empty(len(verts)*3,np.float32);verts.foreach_get('co',raw);raw=raw.reshape(-1,3)
+                M=np.asarray(ripple.matrix_world);V=raw@M[:3,:3].T+M[:3,3];z=V[:,2];median=float(np.median(z));rng=float(np.ptp(z))
+                assert rng<1.0, 'not a bounded ripple-only horizontal surface'
+                V[:,2]=median;raw=(V-M[:3,3])@np.linalg.inv(M[:3,:3]).T;verts.foreach_set('co',raw.astype(np.float32).ravel());ripple.data.update()
+                ripple.data.materials.clear();ripple.data.materials.append(m)
+                records.append(dict(name=ripple.name,footprintPreserved=True,flattenedHeightRangeM=rng,vertexCount=len(verts)))
+    return dict(variant=variant,viewTransform=s.view_settings.view_transform,look=s.view_settings.look,exposure=s.view_settings.exposure,water=records,limits='Source directional sky camera/glossy candidate; old diffuse illumination preserved. Nonperiodic water optical approximation in regional temporary scene only.')

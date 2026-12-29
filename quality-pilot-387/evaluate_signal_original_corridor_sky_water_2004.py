@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image,ImageDraw
 from scipy.ndimage import binary_erosion,gaussian_filter
 R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967');Z=zipfile.ZipFile('restore/Bund-490m-Prepared-Capture-Checkpoint.zip');P=json.loads(Z.read('poses.json'))['poses'];C={q['row']:q for q in json.load(open(R/'original-corridor-next-reserve-cameras-private.json'))};Q=json.load(open(R/'original-corridor-next-water-reserve-rois-private.json'))
-mode=sys.argv[1] if len(sys.argv)>1 else 'sky-water';assert mode in ('sky','sky-water');rows=[int(x)for x in sys.argv[2:]] or [45,53]
+mode=sys.argv[1] if len(sys.argv)>1 else 'sky-water';assert mode in ('sky','sky-water','sky-water-v2');rows=[int(x)for x in sys.argv[2:]] or [45,53]
 out=[];sheet=Image.new('RGB',(1350,250*len(rows)),'#222');draw=ImageDraw.Draw(sheet)
 for j,i in enumerate(rows):
  q=P[i];c=C[i];assert q['role']=='holdout';W,H=c['resolution'];x,y=np.meshgrid(np.arange(W)+.5,np.arange(H)+.5);l=np.stack([(x-c['principal'][0])/c['focalPx'],(y-c['principal'][1])/c['focalPx'],np.ones_like(x)],-1)@np.asarray(c['cameraFrame']);l/=np.linalg.norm(l,axis=-1,keepdims=True)

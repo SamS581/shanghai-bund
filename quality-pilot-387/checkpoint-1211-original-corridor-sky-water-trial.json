@@ -1,0 +1,33 @@
+{
+  "checkpoint": 1211,
+  "actualReservedViews": 2,
+  "skyErrorReductionPct": [
+    63.57,
+    67.33
+  ],
+  "waterErrorReductionPct": [
+    64.35,
+    4.42
+  ],
+  "fullFrameReductionPct": [
+    16.6,
+    3.4
+  ],
+  "waterHighpassStd": [
+    {
+      "reference": 0.010674315538242293,
+      "prior": 0.015530667742681449,
+      "candidate": 0.015024102291764202
+    },
+    {
+      "reference": 0.012692535456987081,
+      "prior": 0.01360527406177055,
+      "candidate": 0.017058550886211568
+    }
+  ],
+  "limits": [
+    "Actual same-camera sky/water trial improves directional sky color in both views.",
+    "Water error improves but surface is too flat, reflection detail absent, and a light shoreline edge is exposed after hiding periodic ripple geometry. Do not select river variant 1.",
+    "Variant 2 preserves original water footprint and replaces only periodic height perturbation with nonperiodic optical normal; not tested. No selected global scene change."
+  ]
+}
