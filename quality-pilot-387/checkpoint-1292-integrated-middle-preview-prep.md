@@ -1,0 +1,7 @@
+# Checkpoint 1292 — integrated middle-shore diagnostic preparation
+
+Following a shared cloud workspace reset, exact native static dusk cache restored from 20 checksum-verified small shards. All five original authorized capture archives and targeted previous private geometry/appearance inputs verified, avoiding full prior archive replay. This confirms the restart kit's actual recoverability; no new final rendering claim.
+
+Prepared a bounded integrated physical dusk preview using only previously qualified optional source geometry/material layers: four source-supported facade faces and grounded pair, exact duplicated fixture cleanup, safe bowed bank geometry, continuous 54m granite bands, safe cross-region bow. The previously verified HSRD-100 source-released CC BY 4.0 Digital Reality Lab 22 clothed static scan library is reused, with its attribution retained. The fictional population layout derives from existing aggregate source-photo density (not identified source persons, actual historical presence, or animation). Bounded local placement checks physical ground and centerline clearance; actual integrated results pending.
+
+No rejected silhouette, sky, water, or unsafe second bow introduced. Three representative physically shaded walking-eye-height previews planned, longitudinal, river and historic-side; not global day/night, route or browser delivery acceptance. Exact asset pack, private placement coordinates and source imagery not published to GitHub. See existing attribution in HSRD100-VISITOR-ATTRIBUTION.md.
