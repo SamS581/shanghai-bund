@@ -1,0 +1,7 @@
+# Checkpoint 1291 — actual safe cross-region bowed bank
+
+Three 880 × 560, 24-sample physical walking renders completed cleanly. Fixed camera position and quaternion differences exactly zero; translated camera moved 11.095 m. All three 1.65 m eye-height ground rays and forward/backward clearance checks pass with zero ground deviation. The actual rebuilt deck seam is exactly coincident (0 m).
+
+Only the source-qualified safe first bow is applied, 9,260 changed vertices in 26 exact deck/curb/rail/skirt objects across two regions. Minimum signed area ratios 0.899 and 0.916. The measured pier/lantern objects, centerline, deck height, inward deck half, selected rail bay and continuous stone band materials, and lighting remain unchanged. The other source-qualified bow remains excluded because its existing mesh inverts faces. The matched and translated real renders show the formerly straight rail and shore bending coherently through the physical regional seam. Image pixel changes are localized to foreground; this is not a photo accuracy or realism claim.
+
+Select only this safe first cross-seam optional geometry correction, atop prior qualified dusk material and geometry layers. No complete route, day/night, browser or near-lifelike acceptance. Actual raw images, private source geometry and exact camera/clearance audit retained privately; code and aggregate measurements only on GitHub.
