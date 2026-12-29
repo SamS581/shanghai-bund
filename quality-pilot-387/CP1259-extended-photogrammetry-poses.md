@@ -1,0 +1,5 @@
+# CP1259 — expanded licensed scan poses and neighborhood repetition reduction
+
+Added twelve reviewed clothed adult poses from the same rights-cleared HSRD-100 CC BY4.0 dataset. See source attribution in HSRD100-VISITOR-ATTRIBUTION.md. Twenty-two distinct LOD2 meshes (220,048 unique triangles) now provide coats, varied clothes, walking stance, phone and photo-taking poses. Packed library 36,575,424 bytes. Nearby same-source-person reuse discouraged within three meters by choosing among alternative prototype subjects; no identification or face recognition. Existing fictional layout unchanged.
+
+Three actual same-camera 768×512 walking-height dusk comparisons against ten-pose scan library pass. All 128 in-route plus 56 scenic instances grounded with zero residual, 26/26 center-forward probes clear, three eye checks clear. The varied natural poses further reduce an artificial repetitive crowd appearance. Static only; no actual recorded Shanghai presence or animation. Select as optional higher-quality population preview, still not scene-wide photorealism. Underlying selected tower and scene stay unchanged.
