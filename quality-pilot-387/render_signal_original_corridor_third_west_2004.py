@@ -5,24 +5,25 @@ import bpy,numpy as np,json,sys,runpy,os
 from pathlib import Path
 from mathutils import Vector,Matrix
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);s=bpy.context.scene;c=s.camera;s.frame_set(85)
-mode=sys.argv[sys.argv.index('--')+1];assert mode in ('prior','canopy','landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating')
+mode=sys.argv[sys.argv.index('--')+1];assert mode in ('prior','canopy','landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating','hybrid-street')
 for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup','third_refined_deck'):runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build']()
 audit=runpy.run_path(str(root/'build_signal_original_corridor_dusk_sky_water_2004.py'))['build'](True,2)
-if mode in ('landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating'):
+if mode in ('landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating','hybrid-street'):
  audit['landward']=runpy.run_path(str(root/'build_signal_original_corridor_third_landward_2004.py'))['build']();audit['wall']=runpy.run_path(str(root/'build_signal_original_corridor_third_wall_2004.py'))['build']()
 if mode in ('canopy','combined','hull','textured','kiosk','visitors'):
  audit['canopy']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_2004.py'))['build']()
  audit['shrub']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_2004.py'))['build']()
 if mode in ('hull','textured','kiosk','visitors'): audit['hull']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_hull_2004.py'))['build']()
 if mode in ('textured','kiosk','visitors'): audit['textured']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_textured_2004.py'))['build']()
-if mode in ('asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating'):
+if mode in ('asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating','hybrid-street'):
  audit['shrub']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_2004.py'))['build']()
- audit['treeProxy']=runpy.run_path(str(root/'build_signal_original_corridor_third_asset_trees_2004.py'))['build'](mode in ('denseproxy','hybrid','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating'),1.15 if mode in ('hybrid','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating') else 1.0)
- if mode in ('hybrid','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating'):
+ audit['treeProxy']=runpy.run_path(str(root/'build_signal_original_corridor_third_asset_trees_2004.py'))['build'](mode in ('denseproxy','hybrid','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating','hybrid-street'),1.15 if mode in ('hybrid','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating','hybrid-street') else 1.0)
+ if mode in ('hybrid','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating','hybrid-street'):
   audit['innerCanopy']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_hull_2004.py'))['build']();audit['innerTexture']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_textured_2004.py'))['build'](True,'source' if mode=='hybrid-dense' else True)
- if mode in ('hybrid-shrubs','hybrid-seating'):audit['shrubVolumes']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_volumes_2004.py'))['build']()
+ if mode in ('hybrid-shrubs','hybrid-seating','hybrid-street'):audit['shrubVolumes']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_volumes_2004.py'))['build']()
  if mode=='hybrid-seating':audit['plantingSeat']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_seating_2004.py'))['build']()
  if mode=='hybrid-mapped':audit['mappedFaceTexture']=runpy.run_path(str(root/'build_signal_original_corridor_third_west_visible_face_atlas_2004.py'))['build']()
+ if mode=='hybrid-street':audit['streetLight']=runpy.run_path(str(root/'build_signal_original_corridor_third_street_lights_2004.py'))['build']()
  if mode=='hybrid-facade':audit['westFacades']=runpy.run_path(str(root/'build_signal_original_corridor_third_west_facades_2004.py'))['build']()
  audit['kiosk']=runpy.run_path(str(root/'build_signal_original_corridor_third_kiosk_2004.py'))['build'](True)
  audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_third_integrated_2004.py'))['audit_static']()

@@ -1,0 +1,28 @@
+{
+  "checkpoint": 1227,
+  "duskLightPreparation": {
+    "candidateWarmCores": 75,
+    "minTrainingViews": 4,
+    "medianTrainingResidualPx": 1.1087599905650003,
+    "manuallyReviewSelectedLightGroups": 4,
+    "selectedCandidateCores": 5,
+    "limits": "Warm stationary-like points include lamps, facade windows and signs; not all classified. Candidate 5 cores checked for lamp-like appearance; actual physical ground support/test pending. No inferred exact brightness or radiometry."
+  },
+  "existingVisibleFacadePreparation": {
+    "qualifiedVisibleQuads": 8,
+    "supportedFaceAtlases": 3,
+    "supportedTexels": 6358,
+    "approxSupportedM2": 20.564696907200464,
+    "limits": "Only small recessed glazing faces qualified; no broad new reconstruction claim."
+  },
+  "verifiedStandaloneDenoising": {
+    "version": "2.5.1",
+    "license": "Apache-2.0",
+    "cpuExecutionPassed": true,
+    "actual61RGBMeanChange": 0.016329625621438026,
+    "preview79RGBMeanChange": 0.025751836597919464,
+    "limits": "LDR display-referred visual review copies. Color-only denoising smooths detail, especially low resolution; maintain raw images and metrics. No new 3D improvements claimed."
+  },
+  "rejectedVehicleDownload": "Two CC0 model page requests returned access notice placeholder GLBs rather than listed models; excluded, no bypass.",
+  "next": "Actual no-crowd paired western baseline/seat-shrub render underway; test light placement and east integrated vendor/visitor view after."
+}

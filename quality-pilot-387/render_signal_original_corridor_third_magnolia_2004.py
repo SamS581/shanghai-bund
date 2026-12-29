@@ -5,18 +5,18 @@ import bpy,numpy as np,json,sys,runpy,os
 from pathlib import Path
 from mathutils import Vector,Matrix
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);s=bpy.context.scene;c=s.camera;s.frame_set(85)
-mode=sys.argv[sys.argv.index('--')+1];assert mode in ('magnolia','paving','north-quality','water-v3','vendor')
+mode=sys.argv[sys.argv.index('--')+1];assert mode in ('magnolia','paving','north-quality','water-v3','vendor','east-integrated')
 for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup','third_refined_deck'):runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build']()
 if mode!='prior':
- audit=runpy.run_path(str(root/'build_signal_original_corridor_dusk_sky_water_2004.py'))['build'](True,3 if mode=='water-v3' else 2);(R/f'original-corridor-third-{mode}-appearance-private.json').write_text(json.dumps(audit,indent=2))
-if mode in ('magnolia','north-quality','vendor'):audit['magnolia']=runpy.run_path(str(root/'build_signal_original_corridor_third_magnolia_surface_2004.py'))['build']()
+ audit=runpy.run_path(str(root/'build_signal_original_corridor_dusk_sky_water_2004.py'))['build'](True,3 if mode in ('water-v3','vendor','east-integrated') else 2);(R/f'original-corridor-third-{mode}-appearance-private.json').write_text(json.dumps(audit,indent=2))
+if mode in ('magnolia','north-quality','vendor','east-integrated'):audit['magnolia']=runpy.run_path(str(root/'build_signal_original_corridor_third_magnolia_surface_2004.py'))['build']()
 if mode in ('paving','north-quality'):audit['paving']=runpy.run_path(str(root/'build_signal_original_corridor_third_paving_bands_2004.py'))['build']()
-if mode=='vendor':
+if mode in ('vendor','east-integrated'):
  for stem in ('third_landward','third_wall','third_shrub'):audit[stem]=runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build']()
  audit['treeProxy']=runpy.run_path(str(root/'build_signal_original_corridor_third_asset_trees_2004.py'))['build'](True,1.15)
  audit['innerCanopy']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_hull_2004.py'))['build']()
- audit['innerTexture']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_textured_2004.py'))['build'](True,'source')
- audit['vendor']=runpy.run_path(str(root/'build_signal_original_corridor_third_vendor_2004.py'))['build'](True)
+ audit['innerTexture']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_textured_2004.py'))['build'](True,True)
+ if mode=='vendor':audit['vendor']=runpy.run_path(str(root/'build_signal_original_corridor_third_vendor_2004.py'))['build'](True)
  audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_third_integrated_2004.py'))['audit_static']()
  audit['visitors']=runpy.run_path(str(root/'build_signal_original_corridor_third_visitors_2004.py'))['build'](True,True)
 (R/f'original-corridor-third-{mode}-candidate-audit-private.json').write_text(json.dumps(audit,indent=2))

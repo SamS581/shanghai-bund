@@ -5,8 +5,8 @@ import json,zipfile,io,numpy as np,sys,os
 from pathlib import Path
 from PIL import Image,ImageDraw
 R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967');Z=zipfile.ZipFile('restore/Bund-490m-Prepared-Capture-Checkpoint.zip');P=json.loads(Z.read('poses.json'))['poses'];C={q['row']:q for q in json.load(open(R/'original-corridor-third-west-reserve-reference-cameras-private.json'))}
-mode=sys.argv[1] if len(sys.argv)>1 else 'combined';assert mode in ('canopy','landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating')
-prior={'hull':'combined','textured':'hull','kiosk':'textured','visitors':'kiosk','asset':'visitors','hybrid':'denseproxy','denseproxy':'asset','hybrid-facade':'hybrid','hybrid-dense':'hybrid','hybrid-shrubs':'hybrid','hybrid-mapped':'hybrid','hybrid-seating':'hybrid-shrubs'}.get(mode,'prior')
+mode=sys.argv[1] if len(sys.argv)>1 else 'combined';assert mode in ('canopy','landward','combined','hull','textured','kiosk','visitors','asset','hybrid','denseproxy','hybrid-facade','hybrid-dense','hybrid-shrubs','hybrid-mapped','hybrid-seating','hybrid-street')
+prior={'hull':'combined','textured':'hull','kiosk':'textured','visitors':'kiosk','asset':'visitors','hybrid':'denseproxy','denseproxy':'asset','hybrid-facade':'hybrid','hybrid-dense':'hybrid','hybrid-shrubs':'hybrid','hybrid-mapped':'hybrid','hybrid-seating':'hybrid-shrubs','hybrid-street':'hybrid'}.get(mode,'prior')
 prior=os.environ.get('BUND_PRIOR',prior)
 suffix='no-crowd-actual' if os.environ.get('BUND_CROWD','1')=='0' else 'actual'
 rows=[int(x) for x in sys.argv[2:]] or [61,72,79];sheet=Image.new('RGB',(1350,250*len(rows)),'#222');draw=ImageDraw.Draw(sheet);out=[]
@@ -23,6 +23,12 @@ for j,i in enumerate(rows):
    rr=Image.new('L',(W,H));ImageDraw.Draw(rr).polygon([tuple(p)for p in marked[str(i)]],fill=255);roi=np.asarray(rr)>0
    masks['fixedLowShrub']=roi&(label==8);masks['fixedLowSeat']=roi&np.isin(label,(3,4));masks['fixedLowAllStatic']=roi&np.isin(label,range(11))
 
+ streetPath=R/'original-corridor-third-west-street-reserve-rois-private.json'
+ if streetPath.exists():
+  st=json.load(open(streetPath))
+  if str(i) in st:
+   rr=Image.new('L',(W,H));ImageDraw.Draw(rr).polygon([tuple(p)for p in st[str(i)]],fill=255);roi=np.asarray(rr)>0
+   masks['fixedStreetRoad']=roi&np.isin(label,(0,1));masks['fixedStreetAllStatic']=roi&np.isin(label,range(11))
  rec=dict(row=i)
  for k,m in masks.items():
   if m.sum()<100:continue
