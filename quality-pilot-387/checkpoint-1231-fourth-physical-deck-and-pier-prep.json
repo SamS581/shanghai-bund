@@ -1,0 +1,34 @@
+{
+  "checkpoint": 1231,
+  "fourthPhysicalPreparation": {
+    "stationStart": 254.28291088176988,
+    "stationEnd": 331.4968817084167,
+    "physicalContextLengthM": 77.21397082664683,
+    "geometrySections": 9,
+    "railLateralMeasurements": 5,
+    "seamResidualM": 0.0,
+    "minimumDeckWidthM": 12.725050059343177,
+    "maximumRailShiftM": 2.8079057769953657,
+    "supportedAreaM2": 1007.1183464817227,
+    "supportedFraction": 0.8752297759056091,
+    "supportedTexels": 405669,
+    "sourceTrainingViewCount": 37,
+    "limits": "Raised deck measured ground planes; river edge uses eight source-triangulated shade centers with inferred vertical mast bases and interpolated rail line. No exact fence bow survey. Adjacent fourth-region atlas masks unobserved locations. All whole-photo reserves excluded."
+  },
+  "shadeAnchors": {
+    "measuredShadeCount": 8,
+    "inferredPierBaseCount": 8,
+    "medianShadeTrainingResidualPx": 1.2041549932080977,
+    "maxShadeLeaveOneMedianPx": 3.4308343191112627,
+    "limits": "Independent source training-view shade triangulation and visual verification, no measured cap/base or exact fence curvature."
+  },
+  "streetPreviewAudit": {
+    "groundedLampGroups": 4,
+    "lightCores": 5,
+    "approximateVehicleCount": 5,
+    "sourceStreetColorDirectM2": 64.6875,
+    "limits": "Actual low-resolution previews only, not qualifying independent actual render. These preview modes included shrub candidate but not seating; next actual combined variant matches earlier selected seat/shrub baseline."
+  },
+  "futureHullRender": "Initial full-size future-hull render interrupted before image output while parallel CPU preparation was active. No selection, retry alone.",
+  "next": "Complete four-region physical build and actual clearance; render fourth source holds92/107 baseline and candidate. North mapped face export/atlas and combined street actual running."
+}
