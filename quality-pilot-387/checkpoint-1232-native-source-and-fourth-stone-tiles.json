@@ -1,0 +1,38 @@
+{
+  "checkpoint": 1232,
+  "nativeSourceVerification": {
+    "trainingCount": 144,
+    "heldoutCount": 28,
+    "width": 7680,
+    "height": 3840,
+    "roleDisjoint": true,
+    "manifestsMatch": true
+  },
+  "orientationDownsampleChecksMeanAbsoluteRGB": [
+    0.00198,
+    0.00206,
+    0.00206
+  ],
+  "previousPreparedSourceResolution": [
+    3840,
+    1920
+  ],
+  "fourthNativeTilePreparation": {
+    "region": "fourth",
+    "tileCount": 5,
+    "sourceResolution": [
+      7680,
+      3840
+    ],
+    "nominalLongitudinalTexelM": 0.02,
+    "sourceSupportedAreaM2": 1023.4214193919197,
+    "supportedTexels": 2473674,
+    "limits": "Native training source photo colors on preexisting measured deck, unknowns preserved by mask. Cross-view agreement and depth gate from frozen prepared source. No whole-photo reserve enters training."
+  },
+  "previousSupportedTexels": 405669,
+  "supportedTexelMultiplier": 6.097764433565295,
+  "maxTileDimensionPixels": 956,
+  "decision": "Original sources recovered from authorized existing files, exact training/heldout split and hash verified. Native 2cm tile preparation substantially improves source grain detail and avoids global renderer 1024px texture downsampling. Actual geometry/clearance and independently matched rendered comparisons pending; not final realism.",
+  "interruptedStreetAndHullActuals": "Both raw 900x450 candidates exited due memory pressure during parallel data preparation. No image outputs selected. Serialize heavy render and high resolution data processing. Existing grounded preview assets preserved.",
+  "northBatchAtlasReview": "Seven mapped face atlases qualified numerical agreement but visual review revealed large sky-like/misaligned color areas rather than coherent sharp facades. Do not select as a broad texture improvement without better registration."
+}

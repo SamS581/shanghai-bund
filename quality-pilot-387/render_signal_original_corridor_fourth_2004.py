@@ -15,6 +15,7 @@ audit['futureTrees']=runpy.run_path(str(root/'build_signal_original_corridor_fut
 if 'hull' in args:audit['futureHull']=runpy.run_path(str(root/'build_signal_original_corridor_future_canopy_hull_2004.py'))['build']()
 if mode!='baseline':
  audit['fourth']=build('fourth_refined_deck')
+ if 'native' in args:audit['nativeTiles']=runpy.run_path(str(root/'build_signal_original_corridor_native_deck_tiles_2004.py'))['build']('fourth')
  if 'cleanup' in args:audit['fourthCleanup']=build('fourth_proxy_cleanup')
  audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_fourth_integrated_2004.py'))['audit_static']()
 if mode=='walk-crowd':
@@ -27,7 +28,7 @@ if time!='dusk':
    for n in m.node_tree.nodes:
     if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
 s.render.resolution_x=900;s.render.resolution_y=450;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix='preview' if preview else 'actual'
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('native-' if 'native' in args else '')+('preview' if preview else 'actual')
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 if mode in ('baseline','fourth'):
  B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);C={q['row']:q for q in json.load(open(R/'original-corridor-fourth-reserve-cameras-private.json'))}
