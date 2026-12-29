@@ -37,7 +37,7 @@ def build(apply=False):
  report=dict(footings=aud,passedSpans=[q['index']for q in aud if q['depthGate']],limits='Native depth qualification source rays, no scene render yet. Existing near occluders preserved, no removals. Inferred hidden thickness, camera-only photographic radiance front, no new light.')
  (R/'original-corridor-farbank-stone-footing-native-depth-audit-private.json').write_text(json.dumps(report,indent=2))
  if not apply:return report
- assert report['passedSpans']
+ assert report['passedSpans']==[1],'Only the independently qualified 102m span may be built; preserve rejected 66m span'
  for q in D:
   if q['index']not in report['passedSpans']:continue
   V=np.asarray(q['vertices']);V=np.concatenate([V,V+np.asarray(q['backVector'])]);name=f"2004 source-grounded lower bank footing span {q['index']}";mesh=bpy.data.meshes.new(name);mesh.from_pydata(V.tolist(),[],[[0,1,2,3],[4,7,6,5],[0,4,5,1],[1,5,6,2],[2,6,7,3],[3,7,4,0]]);mesh.update();ob=bpy.data.objects.new(name,mesh);bpy.context.collection.objects.link(ob)
