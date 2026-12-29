@@ -1,0 +1,24 @@
+{
+  "checkpoint": 1207,
+  "regionalRouteM": 152.98,
+  "clearanceBefore": 870,
+  "exactGroundBefore": 860,
+  "eyeClearBefore": 856,
+  "exactGroundAfter": 870,
+  "eyeClearAfter": 870,
+  "seamM": 0.0,
+  "removedGenericProxyVertices": 12,
+  "brickLandmarkCandidates": 10,
+  "brickLandmarksQualified": 7,
+  "leaveOneCameraOutMedianPx": 1.4534327967824645,
+  "redFacadeSupportedTexels": 111787,
+  "frontSupportedFraction": 0.5818383838383838,
+  "sideSupportedFraction": 0.23091478058365475,
+  "supportedAreaM2": 225.50796712081353,
+  "limits": [
+    "Clearance uses actual ground and 30cm eye-space probes, not a fully playable runtime.",
+    "Five training camera views per marked landmark; only qualifying landmarks used for bounded planar front and side surfaces. Side base height inferred; material holes remain masked.",
+    "No independent actual brick surface renders yet; not selected in any global scene.",
+    "Third combined architecture view interrupted by memory limit; do not infer acceptance from the two completed views."
+  ]
+}
