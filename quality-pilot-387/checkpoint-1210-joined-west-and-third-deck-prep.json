@@ -1,0 +1,39 @@
+{
+  "checkpoint": 1210,
+  "actualWestHoldoutViews": 2,
+  "staticErrorReductionPct": [
+    15.91,
+    17.82
+  ],
+  "buildingErrorReductionPct": [
+    12.04,
+    7.47
+  ],
+  "vegetationErrorReductionPct": [
+    21.18,
+    10.86
+  ],
+  "fullFrameReductionPct": [
+    15.32,
+    17.95
+  ],
+  "sourceCanopies": 3,
+  "sourceInferredBenches": 9,
+  "newSectionLengthM": 81.26657689183054,
+  "joinedGeometricLengthM": 234.25086379327385,
+  "exactSeamM": 0.0,
+  "qualifiedGroundSections": 9,
+  "sparseRailLateralClusters": 3,
+  "measuredTwoLandmarkPierAxes": 5,
+  "inferredPierBases": 2,
+  "selectedSourceBows": 4,
+  "observedGroundAreaM2": 1138.2264768366265,
+  "observedGroundFraction": 0.9165682792663574,
+  "benchMaterialSourceSamples": 3751,
+  "limits": [
+    "Two actual joined west-facing shore views improve on same-camera prior in all fixed source regions; buildings more recognizable, seats and canopies visibly synthetic. No global scene replacement.",
+    "Four +4m floor probes hit intentional new canopy roof; strict lower-height/eye clearance audit is pending.",
+    "Third region 81m geometry and texture prepared exactly joined, not yet rendered or clearance-verified. 5 measured pier axes, 2 inferred bases and 4 inferred bay profiles; no complete rail scan.",
+    "Source-based bench tone and canopy shape candidate prepared, not independently rendered."
+  ]
+}

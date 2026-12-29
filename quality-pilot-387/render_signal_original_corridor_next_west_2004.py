@@ -5,14 +5,15 @@ import bpy,numpy as np,json,sys,runpy,collections
 from pathlib import Path
 from mathutils import Vector,Matrix
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);s=bpy.context.scene;c=s.camera;s.frame_set(85)
-mode=sys.argv[sys.argv.index('--')+1];assert mode in ('prior','landward','canopies','joined')
+mode=sys.argv[sys.argv.index('--')+1];assert mode in ('prior','landward','canopies','joined','joined-tone','joined-shape')
 def build(stem,*args):return runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build'](*args)
 for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup'):build(stem)
 if mode!='prior':
     audit=dict(landward=build('next_landward'))
-    if mode in ('canopies','joined'):audit['canopies']=build('next_canopies')
-    if mode=='joined':
+    if mode in ('canopies','joined','joined-tone','joined-shape'):audit['canopies']=build('next_canopies_shape' if mode=='joined-shape' else 'next_canopies')
+    if mode in ('joined','joined-tone','joined-shape'):
         audit['joined']=build('west_joined_relief');audit['left']=build('west_facade_left');audit['red']=build('west_red_facade');audit['trees']=build('landward_trees')
+        if mode in ('joined-tone','joined-shape'):audit['benchTone']=build('bench_tone')
 else:audit={}
 D=json.load(open(R/'original-corridor-next-refined-deck-private.json'));V=np.asarray(D['vertices']).reshape(-1,31,3)
 bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get();checked=good=eye=0;bad=collections.Counter()
