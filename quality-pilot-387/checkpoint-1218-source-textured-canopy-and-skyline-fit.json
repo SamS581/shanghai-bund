@@ -1,0 +1,99 @@
+{
+  "checkpoint": 1218,
+  "actualTexturedComparisons": [
+    {
+      "row": 61,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.12515392560316307,
+        "afterError": 0.12063346727991607,
+        "reduction": 0.03611918924205726
+      },
+      "static": {
+        "pixels": 357936,
+        "priorError": 0.11049580046880254,
+        "afterError": 0.10546261529062924,
+        "reduction": 0.04555091828665814
+      },
+      "building": {
+        "pixels": 4931,
+        "priorError": 0.14652982398935374,
+        "afterError": 0.14655315245817113,
+        "reduction": -0.00015920628430632355
+      },
+      "vegetation": {
+        "pixels": 201452,
+        "priorError": 0.13489476855545085,
+        "afterError": 0.12585139079822968,
+        "reduction": 0.06704024073034176
+      },
+      "lowerGround": {
+        "pixels": 144644,
+        "priorError": 0.07237713038258638,
+        "afterError": 0.07238125138609411,
+        "reduction": -5.6937923428979076e-05
+      }
+    },
+    {
+      "row": 72,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.13558550472040667,
+        "afterError": 0.132598237714839,
+        "reduction": 0.02203234786585606
+      },
+      "static": {
+        "pixels": 350250,
+        "priorError": 0.1176256287525717,
+        "afterError": 0.11433562767957528,
+        "reduction": 0.027970104031639353
+      },
+      "building": {
+        "pixels": 3710,
+        "priorError": 0.18972534925920054,
+        "afterError": 0.19600584888043268,
+        "reduction": -0.033103112714009564
+      },
+      "vegetation": {
+        "pixels": 218494,
+        "priorError": 0.12970372767448904,
+        "afterError": 0.1242072246072356,
+        "reduction": 0.042377371613002035
+      },
+      "lowerGround": {
+        "pixels": 107733,
+        "priorError": 0.072932811564101,
+        "afterError": 0.07312451037116754,
+        "reduction": -0.002628430235382506
+      }
+    }
+  ],
+  "sourceAtlas": {
+    "faces": 166402,
+    "selectedMultipleViewFaces": 160216,
+    "photoTexels": 9376628,
+    "atlasResolution": [
+      3264,
+      3264
+    ],
+    "tileSize": 8,
+    "tilesPerSide": 408,
+    "limits": "Photo details on inferred physical foliage hull; source semantic and occlusion gate; face centers require 2 supporting training cameras. Unobserved portions use corroborated vertex colors; exact leaf shapes not measured."
+  },
+  "outerLeaves": 155000,
+  "visualAssessment": "Texture makes coarse envelope much less smooth, real leaf appearance is sharper but canopy still looks like detached dark masses, no claim of lifelike quality. Ground and sky unchanged.",
+  "trunkPreparation": {
+    "candidateCount": 5,
+    "supportingRecords": 963,
+    "limits": "Anchor near measured low vegetation clusters behind visible wall; exact roots/trunk radii/branches are modeled and ground raycast not source survey."
+  },
+  "farTowerVerticalFit": {
+    "roofWidthM": 64.29464612881695,
+    "roofToBandM": 194.41154774613724,
+    "trainingMedianPx": 1.1944792578253105,
+    "reservedMedianPx": 0.9219659586148192,
+    "reservedMaxPx": 2.1788993090274835,
+    "limits": "Approximate vertical fit; no separate overall base/roof elevation survey. Far-roof angular validation only."
+  },
+  "selection": "Textured hull variant retained for continued testing, not global selected. Grounded trunk, service booth, and anonymous crowd candidates still need actual independent visual/navigational comparisons."
+}
