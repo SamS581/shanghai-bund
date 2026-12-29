@@ -23,14 +23,17 @@ def solve(m):
  w=least_squares(fun,a,loss='soft_l1',f_scale=3).x;return w,np.linalg.norm(np.asarray(fun(w)).reshape(-1,2),axis=1),project
 out=[]
 for ix,group in enumerate(select):
- m=[]
+ m=[];widths=[]
  for row,j in group:
-  im=np.array(Image.open(R/f'original-corridor-remaining-rail-{row}-train-source-private.jpg').convert('RGB'),float)/255;y,x=np.indices(im.shape[:2]);mask=(im[:,:,0]>.25)&(im[:,:,0]-im[:,:,1]>.22)&(im[:,:,0]-im[:,:,2]>.15)&(y>75)&(y<330);L,n=label(mask);a,b=np.where(L==j);h=a.max()-a.min();k=a<=a.min()+max(2,h*.2);m.append([row,float(np.mean(b[k])),float(a.min())])
+  im=np.array(Image.open(R/f'original-corridor-remaining-rail-{row}-train-source-private.jpg').convert('RGB'),float)/255;y,x=np.indices(im.shape[:2]);mask=(im[:,:,0]>.25)&(im[:,:,0]-im[:,:,1]>.22)&(im[:,:,0]-im[:,:,2]>.15)&(y>75)&(y<330);L,n=label(mask);a,b=np.where(L==j);h=a.max()-a.min();k=a<=a.min()+max(2,h*.2);m.append([row,float(np.mean(b[k])),float(a.min())]);widths.append(float(b.max()-b.min()+1))
  w,e,proj=solve(m);loo=[]
  for k,(row,x,y) in enumerate(m):
   p,_,pr=solve(m[:k]+m[k+1:]);loo.append(float(np.linalg.norm(pr(p,row)-[x,y])))
  wb=B@w;off,k=kd.query(wb[:2]);ground=verts[k,2];height=wb[2]-ground
  print(ix,'median/min/max',float(np.median(e)),float(min(e)),float(max(e)), 'loo',float(np.median(loo)),float(max(loo)),'ground delta',float(off),'height',float(height))
  if np.median(e)<7 and np.median(loo)<10 and off<.8 and 1.8<height<3.6:
-  out.append(dict(apex=wb.tolist(),base=[float(wb[0]),float(wb[1]),float(ground)],heightM=float(height),trainingRows=[a[0]for a in m],medianPx=float(np.median(e)),leaveOneMedianPx=float(np.median(loo)),crossTrackToDeckGridM=float(off),inferredDimensions=True))
+  widthM=[]
+  for (row,x,y),width in zip(m,widths):
+   q=C[row];v=np.asarray(q['cameraFrame'])@(w-np.asarray(q['cameraLocalM']));widthM.append(float(width*v[2]/q['focalPx']))
+  out.append(dict(apparentWidthM=float(np.median(widthM)),apex=wb.tolist(),base=[float(wb[0]),float(wb[1]),float(ground)],heightM=float(height),trainingRows=[a[0]for a in m],medianPx=float(np.median(e)),leaveOneMedianPx=float(np.median(loo)),crossTrackToDeckGridM=float(off),inferredDimensions=True))
 (R/'original-corridor-remaining-vendor-fits-private.json').write_text(json.dumps(out,indent=2));print('accepted vendor shade locations',len(out))

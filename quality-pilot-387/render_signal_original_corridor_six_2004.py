@@ -20,7 +20,10 @@ if mode!='baseline':
  for reg in ('fifth','sixth'):
   audit[reg]=build('remaining_refined_deck',reg)
   if 'native' in args:audit['native'+reg.title()]=build('native_deck_tiles',reg)
- audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_six_integrated_2004.py'))['audit_static']()
+ if 'vendor' in args:audit['remainingVendors']=build('remaining_vendors',time!='day')
+ if 'skip-global-audit' not in args:
+  bounds=(3,6) if 'new-audit' in args else ((0,3) if 'old-audit' in args else (0,6));audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_six_integrated_2004.py'))['audit_static'](*bounds)
+ else:audit['clearance']={'limits':'Full static audit skipped in this render-only invocation; each eye-height view tests exact deck hit and unobstructed forward ray.'}
  if mode=='audit':
   (R/'original-corridor-six-integrated-audit-private.json').write_text(json.dumps(audit,indent=2));sys.exit(0)
 if mode=='walk-crowd':
@@ -33,7 +36,7 @@ if time!='dusk':
    for n in m.node_tree.nodes:
     if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
 s.render.resolution_x=900;s.render.resolution_y=450;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('native-' if 'native' in args else '')+('preview' if preview else 'actual')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 if mode=='tour':
  # Reuse the same assembled scene for multiple true walking-height views.
