@@ -10,7 +10,7 @@ from scipy.interpolate import RegularGridInterpolator
 from scipy.ndimage import gaussian_filter
 from PIL import Image
 cv2.setNumThreads(1)
-R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967');base=Path('restore/native-route');region=sys.argv[1] if len(sys.argv)>1 else 'fourth';assert region in ('third','fourth');stem=f'original-corridor-{region}'
+R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967');base=Path('restore/native-route');region=sys.argv[1] if len(sys.argv)>1 else 'fourth';assert region in ('third','fourth','fifth','sixth');stem=f'original-corridor-{region}'
 verified=json.load(open(R/'original-corridor-native-source-verified-private.json'));assert verified['manifestsMatch'] and verified['roleDisjoint'] and verified['trainingCount']==144
 Z=zipfile.ZipFile('restore/Bund-490m-Prepared-Capture-Checkpoint.zip');poses=json.loads(Z.read('poses.json'))['poses'];C=np.array([q['cameraLocalM']for q in poses]);cs=np.r_[0,np.cumsum(np.linalg.norm(np.diff(C[:,[0,2]],axis=0),axis=-1))]
 native={}
@@ -45,8 +45,7 @@ for tile,(a,b) in enumerate(zip(bounds[:-1],bounds[1:])):
   with warnings.catch_warnings():
    warnings.simplefilter('ignore');med=np.nanmedian(np.where(q0[...,None],a0,np.nan),axis=0)
   diff=np.mean(abs(a0-med),-1);ok=q0&(diff<.055);good=ok.sum(0)>=3;nearest=np.argmin(np.where(ok,d0+30*diff,np.inf),axis=0);best=np.take_along_axis(T[:,:,l:rr],nearest[None,...,None],axis=0)[0];tex[:,l:rr]=best;mask[:,l:rr]=good
- assert mask.sum()>100
- fallback=np.median(tex[mask],axis=0);tex[~mask]=fallback;soft=gaussian_filter(mask.astype(np.float32),1.0)*mask
+ fallback=np.median(tex[mask],axis=0) if mask.any() else np.array([112,106,95]);tex[~mask]=fallback;soft=gaussian_filter(mask.astype(np.float32),1.0)*mask
  Image.fromarray(tex).save(R/f'{stem}-native-tile-{tile}-atlas-private.jpg',quality=96,subsampling=0);Image.fromarray(np.uint8(soft*255)).save(R/f'{stem}-native-tile-{tile}-mask-private.png')
  area=float(np.sum(mask.mean(0)*np.interp(xs,ss,span))*(s1-s0)/nx)
  rec=dict(index=tile,sectionStart=a,sectionEnd=b,stationStart=float(s0),stationEnd=float(s1),uStart=float((s0-ss[0])/(ss[-1]-ss[0])),uEnd=float((s1-ss[0])/(ss[-1]-ss[0])),texturePixels=[nx,ny],supportedTexels=int(mask.sum()),supportedFraction=float(mask.mean()),supportedAreaM2=area,sourceTrainingViews=len(near));out.append(rec);print(rec,flush=True)

@@ -1,0 +1,60 @@
+"""Actual complete six-region physical scene candidate and baseline in the same
+source-camera frame or true walking eye height. Previous global scenes are
+not edited; dusk original source only, alternate lighting is approximation."""
+import bpy,numpy as np,json,sys,runpy,os
+from pathlib import Path
+from mathutils import Vector,Matrix
+R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera;s.frame_set(85);args=sys.argv[sys.argv.index('--')+1:];time=args[0];mode=args[1];region=next((x for x in ('fourth','fifth','sixth') if x in args[2:]),'fifth');assert time in ('day','dusk','night') and mode in ('baseline','full','walk','walk-crowd','audit','tour')
+def build(stem,*arg):
+ print('building',stem,arg,flush=True);result=runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build'](*arg);print('built',stem,flush=True);return result
+audit={}
+for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup','third_refined_deck'):build(stem)
+if time=='dusk':audit['duskAppearance']=build('dusk_sky_water',True,3);audit['magnolia']=build('third_magnolia_surface')
+for stem in ('third_landward','third_wall','third_shrub','third_shrub_volumes','third_shrub_seating'):audit[stem]=build(stem)
+audit['thirdTree']=build('third_asset_trees',True,1.15);audit['thirdHull']=build('third_canopy_hull');audit['thirdSourceCanopy']=build('third_canopy_textured',True,True)
+audit['futureTrees']=runpy.run_path(str(root/'build_signal_original_corridor_future_canopy_2004.py'))['build']()
+if 'hull' in args:audit['futureHull']=runpy.run_path(str(root/'build_signal_original_corridor_future_canopy_hull_2004.py'))['build']()
+audit['fourth']=build('fourth_refined_deck')
+if 'native' in args:audit['nativeFourth']=build('native_deck_tiles','fourth')
+if mode!='baseline':
+ for reg in ('fifth','sixth'):
+  audit[reg]=build('remaining_refined_deck',reg)
+  if 'native' in args:audit['native'+reg.title()]=build('native_deck_tiles',reg)
+ audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_six_integrated_2004.py'))['audit_static']()
+ if mode=='audit':
+  (R/'original-corridor-six-integrated-audit-private.json').write_text(json.dumps(audit,indent=2));sys.exit(0)
+if mode=='walk-crowd':
+ audit['thirdCrowd']=build('third_visitors',True,True)
+ audit['futureCrowd']=runpy.run_path(str(root/'build_signal_original_corridor_future_anonymous_visitors_2004.py'))['build']()
+ if 'vendor' in args:audit['vendor']=build('third_vendor',time!='day')
+if time!='dusk':
+ for m in bpy.data.materials:
+  if m.use_nodes and any(k in m.name for k in ('third canopy projected tile','inferred matte dense shrub','future porous physically shaded foliage')):
+   for n in m.node_tree.nodes:
+    if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
+s.render.resolution_x=900;s.render.resolution_y=450;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('native-' if 'native' in args else '')+('preview' if preview else 'actual')
+if preview:s.render.resolution_percentage=50;s.cycles.samples=12
+if mode=='tour':
+ # Reuse the same assembled scene for multiple true walking-height views.
+ s.render.resolution_x=768;s.render.resolution_y=512;c.data.lens=24.;checks=[];bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get()
+ frames=[v.split(':') for v in args[2:] if ':' in v] or [['fourth','95','north'],['fifth','135','north'],['sixth','80','east']]
+ for reg,row,heading in frames:
+  assert reg in ('fourth','fifth','sixth') and heading in ('north','south','east','west');i=int(row)
+  D=json.load(open(R/f'original-corridor-{reg}-refined-deck-private.json'));V=np.asarray(D['vertices']).reshape(-1,31,3);assert 0<=i<len(V)
+  p=Vector(V[i,15]);hit,l,n,ix,o,M=s.ray_cast(dep,p+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2);assert hit and o.name==f'2004 {reg} corridor corridor refined upper promenade paving' and abs(l.z-p.z)<.06
+  c.location=l+Vector((0,0,1.65));d=Vector(V[min(i+4,len(V)-1),15]-V[max(i-4,0),15]);d.z=0;d.normalize();w=Vector(V[i,-1]-V[i,15]);w.z=0;w.normalize();d0=(d if heading=='north' else -d if heading=='south' else .48*d+w*(1 if heading=='west' else -1));d0.z=-.055;c.rotation_euler=d0.to_track_quat('-Z','Y').to_euler()
+  clear=s.ray_cast(dep,c.location,d0.normalized(),distance=1.5);assert not clear[0],(reg,i,clear[4].name if clear[0]else '')
+  s.render.filepath=str(R/f'original-corridor-{reg}-{time}-tour-{heading}-{i}-{suffix}-private.png');print('render true walking view',reg,i,heading,flush=True);bpy.ops.render.render(write_still=True);checks.append(dict(region=reg,row=i,eyeHeightM=1.65,heading=heading,forwardClear=True))
+ audit['walkingViews']=checks
+elif mode in ('baseline','full'):
+ B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);C={q['row']:q for q in json.load(open(R/f'original-corridor-{region}-reserve-cameras-private.json'))}
+ rows=[int(q)for q in args[2:]if q.isdigit()] or list(C)[:2]
+ for i in rows:
+  q=C[i];assert q['part']=='holdout';M=np.asarray(q['cameraFrame']);c.location=Vector(B@np.asarray(q['cameraLocalM']));c.rotation_euler=Matrix(B@M.T@np.diag([1,-1,-1])).to_euler();c.data.lens=36*q['focalPx']/900;s.render.filepath=str(R/f'original-corridor-{region}-{time}-{mode}-{i}-{suffix}-private.png');bpy.ops.render.render(write_still=True)
+else:
+ D=json.load(open(R/f'original-corridor-{region}-refined-deck-private.json'));V=np.asarray(D['vertices']).reshape(-1,31,3);s.render.resolution_x=768;s.render.resolution_y=512;c.data.lens=24.;rows=[int(q)for q in args[2:]if q.isdigit()] or [70,140];heading=next((x for x in ('east','west','north','south')if x in args),'north');bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get();checks=[]
+ for i in rows:
+  p=Vector(V[i,15]);hit,l,n,ix,o,M=s.ray_cast(dep,p+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2);assert hit and o.name==f'2004 {region} corridor corridor refined upper promenade paving' and abs(l.z-p.z)<.06;c.location=l+Vector((0,0,1.65));d=Vector(V[min(i+4,len(V)-1),15]-V[max(i-4,0),15]);d.z=0;d.normalize();w=Vector(V[i,-1]-V[i,15]);w.z=0;w.normalize();d0=(d if heading=='north' else -d if heading=='south' else .48*d+w*(1 if heading=='west' else -1));d0.z=-.055;c.rotation_euler=d0.to_track_quat('-Z','Y').to_euler();s.render.filepath=str(R/f'original-corridor-{region}-{time}-{mode}-{heading}-{i}-{suffix}-private.png');bpy.ops.render.render(write_still=True);checks.append(dict(row=i,eyeHeightM=1.65,heading=heading))
+ audit['walkingViews']=checks
+(R/f'original-corridor-{region}-{time}-{mode}-audit-private.json').write_text(json.dumps(audit,indent=2))

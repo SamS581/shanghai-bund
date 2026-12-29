@@ -6,7 +6,7 @@ import bpy,numpy as np,json
 from pathlib import Path
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967'
 def build(region='fourth'):
- assert region in ('third','fourth');stem=f'original-corridor-{region}';D=json.load(open(R/f'{stem}-native-deck-tile-metrics-private.json'));G=json.load(open(R/f'{stem}-refined-deck-private.json'));o=bpy.data.objects.get(f'2004 {region} corridor corridor refined upper promenade paving');assert o and o.type=='MESH';mesh=o.data;assert len(mesh.polygons)==len(G['faces'])
+ assert region in ('third','fourth','fifth','sixth');stem=f'original-corridor-{region}';D=json.load(open(R/f'{stem}-native-deck-tile-metrics-private.json'));G=json.load(open(R/f'{stem}-refined-deck-private.json'));o=bpy.data.objects.get(f'2004 {region} corridor corridor refined upper promenade paving');assert o and o.type=='MESH';mesh=o.data;assert len(mesh.polygons)==len(G['faces'])
  old=mesh.materials[0];sourceUV=np.asarray(G['uv'],float);assert len(sourceUV)==len(mesh.vertices);activeName=mesh.uv_layers.active.name if mesh.uv_layers.active else None;uv=mesh.uv_layers.new(name=f'2004 {region} native source tile UV');assigned=0
  for t in D['tiles']:
   i=t['index'];a=t['sectionStart']*30;b=t['sectionEnd']*30;lo=t['uStart'];hi=t['uEnd'];assert max(t['texturePixels'])<=1024 and hi>lo
