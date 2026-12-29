@@ -24,6 +24,8 @@ if mode!='baseline':
   if 'native' in args:audit['native'+reg.title()]=build('native_deck_tiles',reg)
  if 'intrinsic' in args:audit['intrinsicStone']=build('native_stone_intrinsic')
  if 'vendor' in args:audit['remainingVendors']=build('remaining_vendors',time!='day')
+ crowd=next((float(q.split('=')[1])for q in args if q.startswith('crowd-center=')),None)
+ if crowd is not None:audit['remainingCrowd']=build('remaining_cc0_crowd',crowd)
  if 'skip-global-audit' not in args:
   bounds=(3,6) if 'new-audit' in args else ((0,3) if 'old-audit' in args else (0,6));audit['clearance']=runpy.run_path(str(root/'audit_signal_original_corridor_six_integrated_2004.py'))['audit_static'](*bounds)
  else:audit['clearance']={'limits':'Full static audit skipped in this render-only invocation; each eye-height view tests exact deck hit and unobstructed forward ray.'}
@@ -33,13 +35,26 @@ if mode=='walk-crowd':
  audit['thirdCrowd']=build('third_visitors',True,True)
  audit['futureCrowd']=runpy.run_path(str(root/'build_signal_original_corridor_future_anonymous_visitors_2004.py'))['build']()
  if 'vendor' in args:audit['vendor']=build('third_vendor',time!='day')
+if time in ('day','night'):
+ # Temporary physical fixtures are constructed with dusk parameters. Do not
+ # display illuminated lamps in daylight; night uses bounded warmer estimates,
+ # not independent radiometry.
+ alt={'physicalLamplightMode':time,'lightCount':0,'glassMaterials':0}
+ for ld in bpy.data.lights:
+  if ld.name.startswith('2004 ') and any(k in ld.name.lower() for k in ('tracked dusk lantern','warm lantern')):
+   ld.energy=0. if time=='day' else min(48.,max(32.,ld.energy*1.35));alt['lightCount']+=1
+ for m in bpy.data.materials:
+  if m.use_nodes and m.name.startswith('2004 ') and ('warm lantern' in m.name.lower() or 'frosted diffuser' in m.name.lower()):
+   for n in m.node_tree.nodes:
+    if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0. if time=='day' else 3.2;alt['glassMaterials']+=1
+ audit['alternateFixtureLighting']=alt
 if time!='dusk':
  for m in bpy.data.materials:
   if m.use_nodes and any(k in m.name for k in ('third canopy projected tile','inferred matte dense shrub','future porous physically shaded foliage')):
    for n in m.node_tree.nodes:
     if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=0.
 s.render.resolution_x=900;s.render.resolution_y=450;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('intrinsic-' if 'intrinsic' in args else '')+('far-skyline-' if 'far-skyline' in args else '')+('reflection-' if 'reflection' in args else '')+('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('crowd-' if any(q.startswith('crowd-center=')for q in args)else '')+('intrinsic-' if 'intrinsic' in args else '')+('far-skyline-' if 'far-skyline' in args else '')+('reflection-' if 'reflection' in args else '')+('vendor-' if 'vendor' in args else '')+('native-' if 'native' in args else '')+('preview' if preview else 'actual')
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 if mode=='diagnose':
  # Source-grounded ray inspection of visible geometry in the actual walking

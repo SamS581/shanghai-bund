@@ -73,7 +73,7 @@ def build(region):
   if bevel:
    m=o.modifiers.new('subtle stone edge chamfer','BEVEL');m.width=bevel;m.segments=2
   return o
- shafts=[];shades=[];caps=[];mappings=[];pierRanges=[]
+ shafts=[];shades=[];caps=[];mappings=[];pierRanges=[];attachments=[]
  for p in P:
   a=np.asarray(p['base']['world']);b=np.asarray(p['shade']['world']);st=p['base']['station'];i=int(np.argmin(abs(ss-st)))
   # Axis comes from a measured shade and an inferred vertical base. Use measured ground at axis.
@@ -95,12 +95,17 @@ def build(region):
   shades.extend([(bottom,b-v*.20,.075,.126),(b-v*.20,b+v*.10,.126,.17),(b+v*.10,top,.17,.185)])
   caps.extend([(top,top+v*.06,.199,.158),(top+v*.06,top+v*.13,.158,.08),(top+v*.13,top+v*.155,.08,.008)])
   lamp=bpy.data.lights.new(f'2004 {region} corridor tracked dusk lantern '+p['name'],'POINT');lamp.energy=32;lamp.color=(1.,.80,.48);lamp.shadow_soft_size=.19;lo=bpy.data.objects.new(lamp.name,lamp);bpy.context.collection.objects.link(lo);lo.location=Vector(b)
-  pierRanges.append((st-.70,st+.70));mappings.append({'name':p['name'],'station':st,'midHeight':float(height),'baseViews':len(p['base']['rows']),'baseMethod':p['baseMethod'],'shadeViews':len(p['shade']['rows'])})
+  pierRanges.append((st-.70,st+.70));attachments.extend([(st-.70,a0-forward*.74),(st+.70,a0+forward*.74)]);mappings.append({'name':p['name'],'station':st,'midHeight':float(height),'baseViews':len(p['base']['rows']),'baseMethod':p['baseMethod'],'shadeViews':len(p['shade']['rows'])})
  tubes(f'2004 {region} corridor tracked lantern masts',shafts,dark,16);tubes(f'2004 {region} corridor tracked tapered frosted shades',shades,glass,24);tubes(f'2004 {region} corridor tracked curved caps',caps,dark,24)
  # Curve follows source projected traces and pier axes; omit rail within piers.
  # Low stone curb and seams, flat thick cap rail and fine tension bars.
  def at(st):
-  a=np.array([np.interp(st,ss,rail[:,k])for k in range(3)]);d=np.array([np.interp(st,ss,u[:,k])for k in range(3)]);d[2]=0;d/=np.linalg.norm(d);return a,d
+  a=np.array([np.interp(st,ss,rail[:,k])for k in range(3)]);d=np.array([np.interp(st,ss,u[:,k])for k in range(3)]);d[2]=0;d/=np.linalg.norm(d)
+  # Ensure each modeled rail end meets its inferred stone pier body instead
+  # of floating across the slight offset from the measured shade axis.
+  if attachments:
+   s0,target=min(attachments,key=lambda q:abs(q[0]-st));t=max(0.,1.-abs(st-s0)/1.2);a[:2]=(1-t)*a[:2]+t*np.asarray(target)[:2]
+  return a,d
  def blocked(st):return any(lo<st<hi for lo,hi in pierRanges)
  sample=np.unique(np.r_[np.arange(ss[0],ss[-1],.20),ss[-1],[q for rr in pierRanges for q in rr if ss[0]<q<ss[-1]]]);thick=[];wires=[];posts=[]
  for x,y in zip(sample[:-1],sample[1:]):
@@ -129,4 +134,4 @@ def build(region):
  # No previous generic props removed until source-specific visibility audit.
  hidden=[];moved=[]
  bpy.context.view_layer.update()
- return dict(lengthM=D['physicalContextLengthM'],observedAtlasLengthM=D['observedAtlasLengthM'],sourceSupportedAreaM2=D['supportedAreaM2'],triangulatedShadeCenters=len(P),triangulatedPiers=sum(not q["base"].get("inferred",False) for q in P),inferredPierBases=sum(q["base"].get("inferred",False) for q in P),bowedBays=0,railPosts=len(posts),hiddenOldFixtures=hidden,movedOldVisitors=moved,pierTracks=mappings,limits=D['limits'])
+ return dict(lengthM=D['physicalContextLengthM'],observedAtlasLengthM=D['observedAtlasLengthM'],sourceSupportedAreaM2=D['supportedAreaM2'],triangulatedShadeCenters=len(P),triangulatedPiers=sum(not q["base"].get("inferred",False) for q in P),inferredPierBases=sum(q["base"].get("inferred",False) for q in P),bowedBays=0,explicitPierRailAttachments=len(attachments),railPosts=len(posts),hiddenOldFixtures=hidden,movedOldVisitors=moved,pierTracks=mappings,limits=D['limits'])
