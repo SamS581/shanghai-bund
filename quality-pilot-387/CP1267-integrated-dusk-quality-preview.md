@@ -1,0 +1,7 @@
+# CP1267 — integrated physical dusk walking-height preview
+
+One actual 768×512 Cycles render at normal 1.65 m eye height in first region combines CP1264 independently validated local skyline and CP1265 actual analytically evaluated source sky and water scope, scoped distant context, physical terrain/fixtures and optional photogrammetry visitors. With the local population band, 133/133 candidate visitors grounded and 31/31 centerline crowd checks clear. The actual eye-height ground and forward ray check passed. The source-region overlay is active and the sixth-region skyline overlay inactive.
+
+The renderer completed 64 adaptive samples with a 2048 texture limit in approximately 121 seconds on two CPU threads, reported scene peak 3481.89 MiB. Blender's configured built-in denoising enum was unsupported on this CPU build, so the saved actual output is raw. A separate optional Intel OIDN LDR color-only copy has mean absolute RGB change 0.00592, not a reconstruction or accuracy improvement. Raw output is kept for any source comparison.
+
+The render clearly shows more natural source sky colors, paving, the licensed static human scans and recognizable city silhouettes. Major holes and distorted meshes remain across the city background, river still too smooth, and lighting/foreground materials are visually imperfect. Not a complete lifelike experience. Do not select a whole-route quality improvement based on one view or call this a playable interactive scene. The revised workflow recipe documents selected regional options and next quality gates.
