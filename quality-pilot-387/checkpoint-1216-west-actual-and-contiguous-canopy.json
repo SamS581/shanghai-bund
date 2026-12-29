@@ -1,0 +1,125 @@
+{
+  "checkpoint": 1216,
+  "actualIndependentWestComparisons": [
+    {
+      "row": 61,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.2305361671911563,
+        "afterError": 0.1813668554829339,
+        "reduction": 0.213282420313044
+      },
+      "static": {
+        "pixels": 357936,
+        "priorError": 0.22922741802456087,
+        "afterError": 0.17306437445420553,
+        "reduction": 0.24501014780150632
+      },
+      "building": {
+        "pixels": 4931,
+        "priorError": 0.14457182318611214,
+        "afterError": 0.14581406415063827,
+        "reduction": -0.00859255238779788
+      },
+      "vegetation": {
+        "pixels": 201452,
+        "priorError": 0.32196149419268394,
+        "afterError": 0.2450101478949104,
+        "reduction": 0.23900791767266594
+      },
+      "lowerGround": {
+        "pixels": 144644,
+        "priorError": 0.1066648104076305,
+        "afterError": 0.07477296975960633,
+        "reduction": 0.29899120924835687
+      }
+    },
+    {
+      "row": 72,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.26107037843944164,
+        "afterError": 0.20144098442669248,
+        "reduction": 0.22840352233442263
+      },
+      "static": {
+        "pixels": 350250,
+        "priorError": 0.2568433378585791,
+        "afterError": 0.19110583756700397,
+        "reduction": 0.25594395727628705
+      },
+      "building": {
+        "pixels": 3710,
+        "priorError": 0.22356394129979035,
+        "afterError": 0.18360904110071702,
+        "reduction": 0.17871799882743789
+      },
+      "vegetation": {
+        "pixels": 218494,
+        "priorError": 0.3315571041241257,
+        "afterError": 0.24668225884487577,
+        "reduction": 0.2559886192258307
+      },
+      "lowerGround": {
+        "pixels": 107733,
+        "priorError": 0.10938259430889086,
+        "afterError": 0.07494509695932494,
+        "reduction": 0.31483525845360905
+      }
+    }
+  ],
+  "actualGeometry": {
+    "landward": {
+      "extensionObservedAreaM2": 315.9294978816661,
+      "extensionCoverage": 0.6961186528205872,
+      "limits": "3-view corroborated native ground appearance on a locally fitted slope; holes masked. No claim of complete surveyed plaza."
+    },
+    "wall": {
+      "wallLengthM": 39.5,
+      "independentDepthFitBins": 7,
+      "texture": {
+        "observedTexels": 24222,
+        "totalTexels": 72256,
+        "coverage": 0.3352247476577759,
+        "fallbackRGB": [
+          0.4300291836261749,
+          0.4058007001876831,
+          0.4262898564338684
+        ],
+        "sources": 28,
+        "limits": "Wall front texture gated by at least two training views; unobserved material inferred."
+      },
+      "limits": "Inferred complete profile, photo-supported front appearance only; source holdout actual visual comparison required."
+    },
+    "canopy": {
+      "corroboratedCells": 13487,
+      "corroboratedColorCells": 13435,
+      "modeledLeaves": 134870,
+      "leafFaces": 539480,
+      "limits": "Source-located vegetation cells and observed dusk colors; individual leaves modeled, interior and branches not claimed measured. No global scene replacement."
+    },
+    "shrubs": {
+      "corroboratedCells": 718,
+      "corroboratedColorCells": 691,
+      "modeledLeaves": 10052,
+      "leafFaces": 40208,
+      "limits": "Source-located vegetation cells and observed dusk colors; individual leaves modeled, interior and branches not claimed measured. No global scene replacement."
+    }
+  },
+  "newHullCandidate": {
+    "sourceCells": 13487,
+    "vertexCount": 83207,
+    "faceCount": 166402,
+    "maximumInferredNearestSourceDistanceM": 0.7430817583335416,
+    "medianNearestSourceDistanceM": 0.3763207174298295,
+    "resolutionM": 0.18,
+    "limits": "Continuous approximate foliage hull of short-range source-supported cells. Surface color nearest corroborated observations; branches, interior, and individual leaves inferred. Actual holdout render required."
+  },
+  "optionalCrowdPrep": {
+    "syntheticPositions": 92,
+    "minimumSpacingM": 0.8026189203455333,
+    "sourceTrainingViews": 35,
+    "limits": "Fictional anonymous crowd, randomized positions and appearance, central path kept open; no source identities or individual tracks."
+  },
+  "selection": "Combined candidate substantially reduces image error but leaf spray remains visibly sparse and unnatural, wall/paving edges incomplete. Preserve as comparison; dense envelope and strict walking tests pending; global selected scenes unchanged."
+}

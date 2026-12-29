@@ -5,14 +5,16 @@ import bpy,numpy as np,json,sys,runpy
 from pathlib import Path
 from mathutils import Vector,Matrix
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);s=bpy.context.scene;c=s.camera;s.frame_set(85)
-mode=sys.argv[sys.argv.index('--')+1];assert mode in ('prior','canopy','landward','combined')
+mode=sys.argv[sys.argv.index('--')+1];assert mode in ('prior','canopy','landward','combined','hull','visitors')
 for stem in ('refined_deck','landward','proxy_cleanup','next_refined_deck','next_proxy_cleanup','third_refined_deck'):runpy.run_path(str(root/f'build_signal_original_corridor_{stem}_2004.py'))['build']()
 audit=runpy.run_path(str(root/'build_signal_original_corridor_dusk_sky_water_2004.py'))['build'](True,2)
-if mode in ('landward','combined'):
+if mode in ('landward','combined','hull','visitors'):
  audit['landward']=runpy.run_path(str(root/'build_signal_original_corridor_third_landward_2004.py'))['build']();audit['wall']=runpy.run_path(str(root/'build_signal_original_corridor_third_wall_2004.py'))['build']()
-if mode in ('canopy','combined'):
+if mode in ('canopy','combined','hull','visitors'):
  audit['canopy']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_2004.py'))['build']()
  audit['shrub']=runpy.run_path(str(root/'build_signal_original_corridor_third_shrub_2004.py'))['build']()
+if mode in ('hull','visitors'): audit['hull']=runpy.run_path(str(root/'build_signal_original_corridor_third_canopy_hull_2004.py'))['build']()
+if mode=='visitors': audit['visitors']=runpy.run_path(str(root/'build_signal_original_corridor_third_visitors_2004.py'))['build']()
 (R/f'original-corridor-third-west-{mode}-audit-private.json').write_text(json.dumps(audit,indent=2))
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
 cs={q['row']:q for q in json.load(open(R/'original-corridor-third-west-reserve-reference-cameras-private.json'))};s.render.resolution_x=900;s.render.resolution_y=450

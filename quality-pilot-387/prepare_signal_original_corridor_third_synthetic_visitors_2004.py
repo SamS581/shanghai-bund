@@ -1,0 +1,24 @@
+"""Create a fictional anonymous crowd inspired by aggregate training-image
+counts. Independent of actual individual positions. Keep a 1.5 m central
+path, bounded spacing and clearance from modeled railing."""
+import numpy as np,json
+from pathlib import Path
+from scipy.interpolate import RegularGridInterpolator
+from scipy.spatial import cKDTree
+R=Path('quality-pilot-387/journey-expansion-1493/signal-near-rail-1967');D=json.load(open(R/'original-corridor-third-refined-deck-private.json'));V=np.array(D['vertices']).reshape(-1,31,3);ss=np.linspace(D['stationStart'],D['stationEnd'],len(V));C=json.load(open(R/'original-corridor-third-anonymous-visitor-density-private.json'));f=RegularGridInterpolator((ss,np.linspace(0,1,31)),V,bounds_error=True);rng=np.random.default_rng(1216);placements=[];last=[]
+for q in C['segments']:
+ i=q['relativeSegment'];start=ss[0]+10*i+.45;end=min(ss[0]+10*(i+1)-.45,ss[-1]-.45)
+ if end<=start:continue
+ med=np.array(q['medianVisibleConnectedComponentsByBand']);N=int(np.clip(round(med.sum()*1.12),4,26));attempt=0;accepted=0
+ while accepted<N and attempt<400:
+  attempt+=1;st=rng.uniform(start,end);w=np.linalg.norm(f([st,1])[0,:2]-f([st,0])[0,:2]);marg=min(.15,.55/w);center=f([st,.5])[0];band=int(rng.choice([0,1,2],p=(med+1)/(med.sum()+3)))
+  if band==0:t=rng.uniform(marg,min(.18,1.8/w))
+  elif band==2:t=rng.uniform(max(.82,1-1.8/w),1-marg)
+  else:
+   lo=.2;hi=.8;t=rng.uniform(lo,hi)
+  p=f([st,t])[0]
+  if np.linalg.norm(p[:2]-center[:2])<.9:continue
+  if any(np.linalg.norm(w0[:2]-p[:2])<.76 for w0 in last):continue
+  last.append(p);accepted+=1;placements.append(dict(world=p.tolist(),station=float(st),fraction=float(t),yaw=float(rng.uniform(-np.pi,np.pi)),scale=float(rng.uniform(.91,1.08)),prototypeIndex=int(rng.integers(0,127))))
+pts=np.array(last);dist=cKDTree(pts[:,:2]).query(pts[:,:2],k=2)[0][:,1];assert dist.min()>=.76-1e-5
+(R/'original-corridor-third-synthetic-visitor-layout-private.json').write_text(json.dumps(dict(placements=placements,minimumSpacingM=float(dist.min()),count=len(placements),limits='Fictional anonymous crowd, randomized positions and appearance, central path kept open; no source identities or individual tracks.'),indent=2));print('synthetic visitor positions',len(placements),'nearest spacing',float(dist.min()))
