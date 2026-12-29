@@ -1,0 +1,26 @@
+{
+  "checkpoint": 1213,
+  "actualViews": 2,
+  "skyErrorReductionPct": [
+    63.59,
+    67.35
+  ],
+  "waterErrorReductionPct": [
+    39.72,
+    33.79
+  ],
+  "fullFrameReductionPct": [
+    10.41,
+    3.77
+  ],
+  "vegetationRawRecords": 302043,
+  "qualifiedPointRecords": 249988,
+  "corroboratedCells": 13487,
+  "voxelSizeM": 0.35,
+  "coloredCells": 13435,
+  "medianDistinctViews": 6.0,
+  "limits": [
+    "Actual v2 preserves reflections and removes visible periodic lines, water color improves both views but still too smooth; shoreline strip remains. Use as reversible regional candidate, not final scene.",
+    "Third-region mature tree surfaces 13,487 actual corroborated physical cells; colors on 13,435 supported by training photographs. Individual leaf geometry prepared but not rendered; no complete tree-volume scan."
+  ]
+}
