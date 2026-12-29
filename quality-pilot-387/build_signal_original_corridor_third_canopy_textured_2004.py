@@ -20,7 +20,10 @@ def build(surface_only=False, porous=False):
   if porous:
    # Perforated inner foliage volume behind real detailed tree geometry;
    # no opaque dark blob at the edge. High frequency alpha is modeled.
-   holes=Nd.new('ShaderNodeTexNoise');holes.inputs['Scale'].default_value=13.;holes.inputs['Detail'].default_value=2.5;L.new(tc.outputs['Object'],holes.inputs[0]);cut=Nd.new('ShaderNodeMath');cut.operation='GREATER_THAN';cut.inputs[1].default_value=.49;L.new(holes.outputs['Fac'],cut.inputs[0]);L.new(cut.outputs[0],p.inputs['Alpha'])
+   holes=Nd.new('ShaderNodeTexNoise');holes.inputs['Scale'].default_value=25. if porous=='source' else 13.;holes.inputs['Detail'].default_value=2.5;L.new(tc.outputs['Object'],holes.inputs[0]);cut=Nd.new('ShaderNodeMath');cut.operation='GREATER_THAN';cut.inputs[1].default_value=.49
+   if porous=='source':
+    Q=Nd.new('ShaderNodeTexImage');Q.image=bpy.data.images.load(str(R/f'original-corridor-third-canopy-hull-tile-{k}-mask-private.png'),check_existing=True);Q.image.colorspace_settings.name='Non-Color';Q.image.pack();L.new(uv.outputs[0],Q.inputs[0]);s=Nd.new('ShaderNodeMath');s.operation='MULTIPLY';s.inputs[1].default_value=.17;L.new(Q.outputs[0],s.inputs[0]);th=Nd.new('ShaderNodeMath');th.operation='SUBTRACT';th.inputs[0].default_value=.52;L.new(s.outputs[0],th.inputs[1]);L.new(th.outputs[0],cut.inputs[1])
+   L.new(holes.outputs['Fac'],cut.inputs[0]);L.new(cut.outputs[0],p.inputs['Alpha'])
   mesh.materials.append(m)
  mesh.polygons.foreach_set('material_index',ma.astype(np.int32))
  x=(c%sub)*tile;y=(r%sub)*tile;x0=(x+1.5)/size;x1=(x+6.5)/size;y0=1-(y+1.5)/size;y1=1-(y+6.5)/size;uv=mesh.uv_layers.new(name='Source canopy tile');uv.data.foreach_set('uv',np.stack([np.c_[x0,y0],np.c_[x1,y0],np.c_[x0,y1]],1).astype(np.float32).ravel())

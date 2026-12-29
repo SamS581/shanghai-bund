@@ -1,0 +1,83 @@
+{
+  "checkpoint": 1223,
+  "hybridActual": [
+    {
+      "row": 61,
+      "fullFrame": {
+        "pixels": 405000,
+        "priorError": 0.1595918502380376,
+        "afterError": 0.12916468328895342,
+        "reduction": 0.19065614505816464
+      },
+      "static": {
+        "pixels": 357936,
+        "priorError": 0.15091483474023762,
+        "afterError": 0.11682275401481201,
+        "reduction": 0.2259027800951885
+      },
+      "building": {
+        "pixels": 4931,
+        "priorError": 0.16305963472389565,
+        "afterError": 0.16860491780028444,
+        "reduction": -0.0340076996111176
+      },
+      "vegetation": {
+        "pixels": 201452,
+        "priorError": 0.19619179138539175,
+        "afterError": 0.13359875279328287,
+        "reduction": 0.3190400482615171
+      },
+      "lowerGround": {
+        "pixels": 144644,
+        "priorError": 0.08603557293606857,
+        "afterError": 0.08776122508035505,
+        "reduction": -0.020057426078498697
+      }
+    }
+  ],
+  "hybridStaticClearance": {
+    "mode": "integrated",
+    "checked": 1385,
+    "exactGround": 1385,
+    "eyeClear": 1385,
+    "forwardClear": 1385,
+    "groundOrEyeBlocking": {},
+    "forwardBlocking": {},
+    "overheadObjects": {},
+    "seamM": [
+      0.0,
+      0.0
+    ],
+    "limits": "Actual static ray samples, not runtime walking/pathfinding. Overhead roofs are audited separately from floor and eye clearance."
+  },
+  "visualDecision": "Dense detailed proxy with porous source-supported hull fills much more of the actual dark canopy than dense proxy alone. Apparent texture stipple and mismatched crown shape still visible. Test source-confidence cutout and broader actual views; no claim lifelike.",
+  "westArchitecturePreparation": {
+    "triangulatedTracks": 226,
+    "medianTrainingTrackResidualPx": 0.5469329553755702,
+    "sourceSupportedPlanes": 2,
+    "planeTrackCounts": [
+      38,
+      24
+    ],
+    "medianPlaneResidualsM": [
+      0.17247674368855617,
+      0.20689252970363337
+    ],
+    "maskedPhotographicAreaBeforeSkyRejectionM2": 709.443573722368,
+    "skyFilteredTexture": [
+      {
+        "plane": 0,
+        "removedSkyLikeTexels": 0,
+        "retainedSupportedTexels": 64893,
+        "limits": "Large bright connected upper facade regions rejected; low-confidence holes remain transparent. No exact sky segmentation claimed."
+      },
+      {
+        "plane": 1,
+        "removedSkyLikeTexels": 11571,
+        "retainedSupportedTexels": 92174,
+        "limits": "Large bright connected upper facade regions rejected; low-confidence holes remain transparent. No exact sky segmentation claimed."
+      }
+    ]
+  },
+  "limits": "Partial source-supported western facades; exact existing architecture not replaced or selected yet. North-quality and paving actual render ongoing."
+}

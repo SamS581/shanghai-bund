@@ -3,7 +3,7 @@ the latest selected/experimental contextual surfaces. Test day/dusk/night
 against the existing separate global lighting bases; source third region
 is dusk, so alternate lighting is an approximation and not a day/night
 photo validation. No edits to selected blend files."""
-import bpy,numpy as np,json,sys,runpy
+import bpy,numpy as np,json,sys,runpy,os
 from mathutils import Vector
 from pathlib import Path
 R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';root=Path.cwd()/'quality-pilot-387';s=bpy.context.scene;c=s.camera;s.frame_set(85);arg=sys.argv[sys.argv.index('--')+1:];time=arg[0];assert time in ('day','dusk','night');proxy='asset' in arg;withCrowd='crowd' in arg;headingMode='east' if 'east' in arg else 'west'
@@ -31,8 +31,11 @@ D=json.load(open(R/'original-corridor-third-refined-deck-private.json'));V=np.ar
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=True;s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False;c.data.lens=24.
 bpy.context.view_layer.update();dep=bpy.context.evaluated_depsgraph_get()
 rows=[int(i)for i in arg[1:] if i.isdigit()] or [70,140];checks=[]
+preview=os.environ.get('BUND_PREVIEW')=='1';denoise=os.environ.get('BUND_DENOISE')=='1';suffix='preview' if preview else ('denoised-actual' if denoise else 'actual')
+if preview:s.render.resolution_percentage=50;s.cycles.samples=8;s.cycles.use_denoising=True
+elif denoise:s.cycles.use_denoising=True
 for i in rows:
  p=Vector(V[i,15]);ok,l,n,ix,obj,M=s.ray_cast(dep,p+Vector((0,0,2.1)),Vector((0,0,-1)),distance=4.2);assert ok and 'third corridor corridor refined upper promenade paving'==obj.name.removeprefix('2004 ') and abs(l.z-p.z)<.06;c.location=l+Vector((0,0,1.65))
  d=Vector(V[min(i+4,len(V)-1),15]-V[max(i-4,0),15]);d.z=0;d.normalize();assert not s.ray_cast(dep,c.location,d,distance=1.5)[0]
- west=Vector(V[i,-1]-V[i,15]);west.z=0;west.normalize();heading=(d*.48+west*(1 if headingMode=='west' else -1)).normalized();heading.z=-.055;c.rotation_euler=heading.to_track_quat('-Z','Y').to_euler();s.render.filepath=str(R/f'original-corridor-third-integrated-{time}-{headingMode}-{i}-actual-private.png');bpy.ops.render.render(write_still=True);checks.append(dict(row=i,eyeHeightM=1.65,forwardClearM=1.5))
+ west=Vector(V[i,-1]-V[i,15]);west.z=0;west.normalize();heading=(d*.48+west*(1 if headingMode=='west' else -1)).normalized();heading.z=-.055;c.rotation_euler=heading.to_track_quat('-Z','Y').to_euler();s.render.filepath=str(R/f'original-corridor-third-integrated-{time}-{headingMode}-{i}-{suffix}-private.png');bpy.ops.render.render(write_still=True);checks.append(dict(row=i,eyeHeightM=1.65,forwardClearM=1.5))
 audit['walkingViews']=checks;(R/f'original-corridor-third-integrated-{time}-{headingMode}-audit-private.json').write_text(json.dumps(audit,indent=2))
