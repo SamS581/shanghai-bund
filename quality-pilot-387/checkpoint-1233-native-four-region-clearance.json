@@ -1,0 +1,111 @@
+{
+  "checkpoint": 1233,
+  "nativeTileRuntime": {
+    "region": "fourth",
+    "tileCount": 5,
+    "assignedFaces": 5820,
+    "geometryChanged": false,
+    "maxImageDimension": 956,
+    "sourceSupportedAreaM2": 1023.4214193919197,
+    "sourceSupportedTexels": 2473674,
+    "limits": "Native source training photo pixels selected on already-fitted physical grid. Source masks preserved and underlying physical material unchanged; independent render test needed."
+  },
+  "fourthRegion": {
+    "lengthM": 77.21397082664683,
+    "observedAtlasLengthM": 77.21397082664683,
+    "sourceSupportedAreaM2": 1007.1183464817227,
+    "triangulatedShadeCenters": 8,
+    "triangulatedPiers": 0,
+    "inferredPierBases": 8,
+    "bowedBays": 0,
+    "railPosts": 46,
+    "hiddenOldFixtures": [],
+    "movedOldVisitors": [],
+    "pierTracks": [
+      {
+        "name": "A",
+        "station": 257.0689819940716,
+        "midHeight": 1.1394011812753835,
+        "baseViews": 0,
+        "baseMethod": "inferred vertical axis and median adjacent measured mast height",
+        "shadeViews": 5
+      },
+      {
+        "name": "B",
+        "station": 266.2232156487771,
+        "midHeight": 1.2638401393497898,
+        "baseViews": 0,
+        "baseMethod": "inferred vertical axis and median adjacent measured mast height",
+        "shadeViews": 5
+      },
+      {
+        "name": "C",
+        "station": 276.96948993908364,
+        "midHeight": 1.274273768734442,
+        "baseViews": 0,
+        "baseMethod": "inferred vertical axis and median adjacent measured mast height",
+        "shadeViews": 7
+      },
+      {
+        "name": "D",
+        "station": 286.52173375268944,
+        "midHeight": 1.3062449364437954,
+        "baseViews": 0,
+        "baseMethod": "inferred vertical axis and median adjacent measured mast height",
+        "shadeViews": 4
+      },
+      {
+        "name": "E",
+        "station": 300.05407915529764,
+        "midHeight": 1.205601385707396,
+        "baseViews": 0,
+        "baseMethod": "inferred vertical axis and median adjacent measured mast height",
+        "shadeViews": 5
+      },
+      {
+        "name": "F",
+        "station": 310.4023432867039,
+        "midHeight": 1.3321946767312254,
+        "baseViews": 0,
+        "baseMethod": "inferred vertical axis and median adjacent measured mast height",
+        "shadeViews": 8
+      },
+      {
+        "name": "G",
+        "station": 319.55657694140945,
+        "midHeight": 1.3062804041133942,
+        "baseViews": 0,
+        "baseMethod": "inferred vertical axis and median adjacent measured mast height",
+        "shadeViews": 10
+      },
+      {
+        "name": "H",
+        "station": 330.70086139061624,
+        "midHeight": 1.2699764366640942,
+        "baseViews": 0,
+        "baseMethod": "inferred vertical axis and median adjacent measured mast height",
+        "shadeViews": 8
+      }
+    ],
+    "limits": "Raised deck measured ground planes; river edge uses eight source-triangulated shade centers with inferred vertical mast bases and interpolated rail line. No exact fence bow survey. Adjacent fourth-region atlas masks unobserved locations. All whole-photo reserves excluded."
+  },
+  "clearance": {
+    "mode": "integrated",
+    "checked": 1875,
+    "exactGround": 1875,
+    "eyeClear": 1875,
+    "forwardClear": 1875,
+    "groundOrEyeBlocking": {},
+    "forwardBlocking": {},
+    "overheadObjects": {},
+    "seamM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "limits": "Actual static ray samples, not runtime walking/pathfinding. Overhead roofs are audited separately from floor and eye clearance."
+  },
+  "physicalContextLengthM": 311.4648346199207,
+  "actualPreview": "Two wholly withheld native-source camera previews (92,107) completed. These are actual raw low-resolution Cycles renders, no crowd; full-res comparisons and walking-view detail test pending. The second view exposes still-unrefined continuation beyond the fourth region, notably the blank pavement and distant vegetation.",
+  "next": "Complete measured source ground and inferred rail/missing regions beyond station331.5, continue source native detail. Full actual 1.65m native vs coarse pavement, day/night and source withheld images. Not claiming finished photorealism."
+}
