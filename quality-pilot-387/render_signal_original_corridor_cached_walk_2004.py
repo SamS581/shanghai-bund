@@ -8,6 +8,7 @@ R=Path.cwd()/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';ro
 args=sys.argv[sys.argv.index('--')+1:];assert args;center=float(args[0]);frames=[q.split(':')for q in args[1:]]
 assert 'integrated-static-cache' in bpy.data.filepath;state=runpy.run_path(str(root/'build_signal_original_corridor_remaining_cc0_crowd_2004.py'))['build'](center,float(os.environ.get('BUND_CROWD_WIDTH','65')))
 print('cached crowd audit',state,flush=True)
+wardrobe=os.environ.get('BUND_WARDROBE')=='1';wardrobeAudit=runpy.run_path(str(root/'build_signal_original_corridor_anonymous_wardrobe_2004.py'))['build']() if wardrobe else {};print('wardrobe audit',wardrobeAudit,flush=True)
 variant=os.environ.get('BUND_VENDOR_DETAIL')=='1';vendor=runpy.run_path(str(root/'build_signal_original_corridor_vendor_display_2004.py'))['build']() if variant else {};print('vendor audit',vendor,flush=True)
 forward=os.environ.get('BUND_FORWARD_PROXY','none');assert forward in ('none','cleanup','canopy','complete','complete-canopy');forwardAudit={}
 if forward in ('cleanup','canopy'):forwardAudit['cleanup']=runpy.run_path(str(root/'build_signal_original_corridor_forward_proxy_cleanup_2004.py'))['build']()
@@ -17,7 +18,7 @@ endpoint=os.environ.get('BUND_ENDPOINT_CONTEXT')=='1'
 if endpoint:forwardAudit['endpointContext']=runpy.run_path(str(root/'build_signal_original_corridor_endpoint_context_2004.py'))['build']()
 print('forward proxy audit',forwardAudit,flush=True)
 s.render.resolution_x=768;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.use_border=s.render.use_crop_to_border=False;c.data.sensor_width=36;c.data.sensor_fit='HORIZONTAL';c.data.shift_x=c.data.shift_y=0;c.data.lens=24.;s.cycles.samples=24;s.cycles.adaptive_threshold=.09;s.cycles.use_denoising=False;s.world.cycles.sampling_method='MANUAL';s.world.cycles.sample_map_resolution=512;s.cycles.use_light_tree=os.environ.get('BUND_NO_LIGHT_TREE')!='1';s.render.use_simplify=True;s.cycles.texture_limit_render='1024';s.cycles.use_persistent_data=False
-preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')
+preview=os.environ.get('BUND_PREVIEW')=='1';suffix=('preview' if preview else 'actual')+('-display' if variant else '')+('-forward-'+forward if forward!='none' else '')+('-endpoint' if endpoint else '')+('-wardrobe' if wardrobe else '')
 if preview:s.render.resolution_percentage=50;s.cycles.samples=12
 dep=bpy.context.evaluated_depsgraph_get();checks=[]
 for reg,row,heading in frames:
@@ -33,4 +34,4 @@ for reg,row,heading in frames:
  (R/f'original-corridor-dusk-cached-crowd-{center:.0f}-{suffix}-pre-render-audit-private.json').write_text(json.dumps(dict(crowd=state,regionScope=scope),indent=2))
  bpy.ops.render.render(write_still=True);checks.append(dict(region=reg,row=i,heading=heading,eyeHeightM=1.65,centerForwardClear=True,regionScope=scope))
  if scope:funcs['restore'](hidden)
-(R/f'original-corridor-dusk-cached-crowd-{center:.0f}-{suffix}-audit-private.json').write_text(json.dumps(dict(crowd=state,walkingViews=checks,vendorDisplay=vendor,forwardProxy=forwardAudit),indent=2))
+(R/f'original-corridor-dusk-cached-crowd-{center:.0f}-{suffix}-audit-private.json').write_text(json.dumps(dict(crowd=state,walkingViews=checks,vendorDisplay=vendor,forwardProxy=forwardAudit,wardrobe=wardrobeAudit),indent=2))

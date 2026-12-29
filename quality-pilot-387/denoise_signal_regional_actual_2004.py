@@ -8,6 +8,7 @@ import numpy as np
 from PIL import Image
 P=argparse.ArgumentParser();P.add_argument('images',nargs='+',type=Path);P.add_argument('--threads',type=int,default=2);a=P.parse_args()
 root=Path('restore/oidn/oidn-2.5.1.x86_64.linux');exe=root/'bin/oidnDenoise'
+if not exe.is_file():exe=Path('restore/oidn/bin/oidnDenoise')
 assert exe.is_file(),'verified Open Image Denoise release required'
 def write(p,x):
  with open(p,'wb') as f:f.write(f'PF\n{x.shape[1]} {x.shape[0]}\n-1.0\n'.encode());np.flipud(x).astype('<f4').tofile(f)
