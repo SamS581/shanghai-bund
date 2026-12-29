@@ -1,0 +1,5 @@
+# Checkpoint 1283 — physical rail bay source correction
+
+Training-only trace projection over the existing physical deck gives nine cross-supported station bins (four training views, 200 accepted trace points). A local shape-preserving interpolation is fixed before evaluating a wholly reserved source photo. It preserves adjacent lamp/piers, all deck elevations, the existing walking centerline and inland deck half. Maximum outward correction 1.34 m, inward 0.195 m. No triangle orientation change; minimum area ratio 0.948; center-to-shore width at least 6.36 m.
+
+The independently marked reserved rail-top trace (198 samples, one photo) improves median pixel distance from 20.45 to 7.82 and mean from 28.68 to 7.86. This is source reprojection only; not yet actual physical rendered acceptance. The source-derived calibration, traces, and evidence remain private. No original photo, identifying coordinate or storage link is published. The current global scene is unchanged until actual matched and translated walking-height renders establish a visual benefit.
