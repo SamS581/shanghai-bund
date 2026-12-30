@@ -64,9 +64,9 @@ def glazing(name, tint, rib=.075):
     return m
 
 
-def apply():
+def apply(blocks=BLOCKS):
     scene = bpy.context.scene
-    for uid,width,pitch,tint in BLOCKS:
+    for uid,width,pitch,tint in blocks:
         obj = scene.objects['solid east context '+uid]
         mesh = obj.data = obj.data.copy()
         assert not mesh.uv_layers.get('Bays')
