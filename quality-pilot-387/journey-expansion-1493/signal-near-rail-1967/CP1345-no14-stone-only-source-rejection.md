@@ -1,0 +1,5 @@
+# CP1345 — reject patchy stone-only source appearance on new held view
+
+Separate stone-only variant, not a retuned glazing candidate. Exact native front-most stone clearance >0.65 m from all non-stone/opening/trim surfaces, source dark feature clearance 0.25 m, 0.18 m internal alpha feather; source-trained photos only. 13,329 fully supported texels, 25,689 any alpha. No source glazing, mullion, trim, physical geometry, light, day or night edits.
+
+Held q92 and q95 errors improve 40.6% and 32.3%. Fresh original held q99 improves 22.2%, but fresh q107 worsens 5.14%, exceeding the unchanged predeclared +3% per-view cap. Pooled 50,372 comparisons error 0.03008→0.02440 (18.9% lower), insufficient because one independent view fails. The previous q85 actual was excluded. The highly patchy coverage also does not itself establish a scene-wide perceptual gain. Preserve old native prior, reject no actual rendering. Private source and frozen mask proof saved. Next source-supported physical street lighting target, not repeated façade tuning.
