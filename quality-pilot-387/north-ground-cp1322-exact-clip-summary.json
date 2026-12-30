@@ -1,0 +1,46 @@
+{
+  "geometry": {
+    "nativeInvalidConservativeHull": 2,
+    "sourceOriginalAreaM2": 4391989.180143049,
+    "nativeOverlapRemovedM2": 277235.98091895715,
+    "clippedAreaM2": 4112814.2099647103,
+    "projectedFaceAreaSumM2": 4112814.2098059068,
+    "postClipNativeOverlapM2": 0.0011807681793832294,
+    "postClipOutsideSourceLandM2": 0.0014110090902893948,
+    "vertices": 5242,
+    "faces": 9379,
+    "skipped": {
+      "unqualifiedSeamSkipped": 8
+    },
+    "seamHeightAdjustments": 454,
+    "seamMaxAdjustmentM": 2.155122673157593,
+    "exactRiverSkirtEdges": 7,
+    "exactRiverSkirtLengthM": 64.5069470730041,
+    "nonmanifoldEdges": 0,
+    "limits": "Exact existing render-enabled native terrain footprint exclusion. Source ground proxy retained except shared seam within 3.5m inferred uncertainty; unqualified polygons omitted. Skirt only actual relation boundary, not crop edges. No building, texture, lighting or actual scene change."
+  },
+  "testMasks": [
+    {
+      "row": 72,
+      "projectedSilhouettePixels": 1018,
+      "affectedPixels": 3036,
+      "bbox": [
+        0,
+        310,
+        505,
+        317
+      ]
+    },
+    {
+      "row": 85,
+      "projectedSilhouettePixels": 830,
+      "affectedPixels": 2624,
+      "bbox": [
+        0,
+        310,
+        449,
+        317
+      ]
+    }
+  ]
+}
