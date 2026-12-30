@@ -1,0 +1,28 @@
+{
+  "legacyMapCoordinates": "south-positive y; native=(x,-legacy_y,z)",
+  "newSourceCoordinates": "north-positive y; native=(x,y,z), no second reflection",
+  "sourceGeometryIdentical": true,
+  "oldCrossings": 2584,
+  "oldCrossingMaxM": 4.547473508864641e-13,
+  "views": [
+    {
+      "row": 72,
+      "projectedFaces": 7203,
+      "projectedAreaUpperBoundPixels": 1190.224614721592
+    },
+    {
+      "row": 85,
+      "projectedFaces": 6565,
+      "projectedAreaUpperBoundPixels": 1111.0520677262366
+    },
+    {
+      "row": 95,
+      "projectedFaces": 7657,
+      "projectedAreaUpperBoundPixels": 1203.0877306350883
+    }
+  ],
+  "anchorAboveGroundTrackCount": 104,
+  "trainingAnchorTracksInCorrectLand": 86,
+  "trainingAnchorTracksWithin30MGround": 87,
+  "limits": "CP1318 wrongly reflected new north-positive ground, so its rejection pertains to that wrong placement. These calibrated analytic projection/track-map support checks do not measure true terrain or reveal native occlusion. No actual render or selection."
+}
