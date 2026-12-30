@@ -1,0 +1,5 @@
+# CP1324 — reject standalone wide terrain after actual matched pair
+
+The second unchanged CP1308 source-camera q85 candidate actual completed 24 samples in 68.21 s at 880×560 with ground-only source proposal and exact inherited datum/footing. Fixed potential affected band source MAE changes .248071 to .254215 (+2.48%); q72 previously regressed 1.93%. Both remain within predeclared per-view tolerance, but the required 5% mean source improvement fails. In q85, 293 pixels change >.08 inside the frozen mask and zero outside; upper scene remains effectively unchanged. Actual geography adds only a thin distant strip while the actual missing city architecture is unresolved. **Reject the broad standalone terrain for the preferred scene.** Preserve earlier CP1308/CP1309 selected geometry; no default change. Exact actuals and comparison archive retained privately.
+
+Maintain the source-ground data only as scoped physical support for independently qualified mapped building construction. The subsequent localized building foundation must not add this broad terrain or unassociated building B.

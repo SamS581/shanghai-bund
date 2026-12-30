@@ -1,0 +1,30 @@
+{
+  "views": [
+    {
+      "row": 72,
+      "pixels": 3036,
+      "priorMAE": 0.2163187716896157,
+      "candidateMAE": 0.2204965253558604,
+      "pairChange": 0.011327684345587159,
+      "upperScenePairChange": 1.8763486255746293e-06,
+      "wholeFramePairChange": 7.594856124267893e-05,
+      "changedPixelsWithinMask": 237,
+      "changedPixelsOutsideMask": 0,
+      "perViewGate": true
+    },
+    {
+      "row": 85,
+      "pixels": 2624,
+      "priorMAE": 0.24807109835804242,
+      "candidateMAE": 0.25421498884106486,
+      "pairChange": 0.017268950263032042,
+      "upperScenePairChange": 1.4072614691809745e-06,
+      "wholeFramePairChange": 9.76917282064341e-05,
+      "changedPixelsWithinMask": 293,
+      "changedPixelsOutsideMask": 0,
+      "perViewGate": true
+    }
+  ],
+  "passActualSourceGate": false,
+  "limits": "Fixed projected potential affected mask, includes occluded pixels; scene-wide/integrated visual inspection required. Source ground proxy not survey, no building/texture or other scene edits."
+}
