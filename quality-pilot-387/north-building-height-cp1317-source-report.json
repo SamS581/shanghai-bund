@@ -1,0 +1,47 @@
+{
+  "overlap_comparable_footprints": 64,
+  "cross_product_bias_m": 25.85381579399109,
+  "cross_product_absolute_median_m": 25.85381579399109,
+  "cross_product_absolute_p90_m": 35.59810001254082,
+  "cross_product_agreement_count": 3,
+  "conservative_selected_count": 4,
+  "conservative_selected_area_m2": 6562.637151827988,
+  "total_source_features": 7455,
+  "gate_counts": {
+    "outside_or_tiny": 3875,
+    "complex_or_invalid": 19,
+    "region_edge": 96,
+    "eligible_region_footprint": 3465,
+    "insufficient_height_support": 2931,
+    "cnbh_dsm_conflict": 55,
+    "floors_cnbh_conflict": 11,
+    "unsupported_ground": 20,
+    "tag_dsm_conflict": 1,
+    "tag_cnbh_conflict": 1,
+    "too_small_apparent_height": 1
+  },
+  "qualified": 445,
+  "methods": {
+    "explicit_map_height": 1,
+    "cnbh_interior_median": 441,
+    "cnbh_interior_median+DSM": 3
+  },
+  "footprint_area_m2": 388833.56558875745,
+  "height_quantiles_m": [
+    10.55522346496582,
+    15.093676948547364,
+    21.59969997406006,
+    31.535366821289063,
+    37.73399353027344
+  ],
+  "angle_quantiles_deg": [
+    0.1642936499837113,
+    0.24473760382465176,
+    0.40326671097921146,
+    0.6531527941508062,
+    1.059078626370566
+  ],
+  "explicit_height_count": 1,
+  "regional_height_estimate_only": true,
+  "notes": "CNBH10m modeled 2020 building heights (Wu CC BY 4), min 3 cells with at least 80% footprint coverage, IQR bound; DSM independent coarse relative surface check where interior pixels exist. Floors only cross-check, not arbitrarily extruded. Native occlusion/overlap and actuals not yet evaluated."
+}

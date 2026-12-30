@@ -1,0 +1,7 @@
+# CP1317 — reject broad massing from incompatible height products
+
+Additive source-only check after CP1316. CNBH10m, Wu 2020 modeled height raster, CC BY 4.0, https://doi.org/10.5281/zenodo.7923866 (actual bounded tile crop, EPSG:32651, 434×316 at 10 m). Public Overture source footprints and provenance as CP1316; Copernicus GLO30 DSM is a coarser, older surface model, not bare-earth or surveyed roof heights.
+
+3,465 geographically valid new-region footprints; 445 initially pass conservative individual height gates, including 441 based only on CNBH. On 64 comparable footprints, the CNBH and DSM-derived relative surface heights disagree markedly: median signed difference +25.85 m, median absolute difference 25.85 m, P90 35.60 m; only three meet the preregistered tolerance. Acquisition dates, coarse resolution, conflation and product biases can all contribute; no forced calibration or asserted true heights. **Withhold all 441 single-product estimates.** Leave only the 3 agreeing footprints and one explicit map height for possible later native comparison. 6,563 m² qualified footprint area, not actual scene geometry. No generic floor-based mass extrusion. No change to preferred native scene.
+
+Run `/usr/bin/python3 qualify_public_north_building_heights.py` in the verified CP1316 source folder with the bounded CNBH10m crop. Next priority is ground-first native overlap/visibility and actual held source views; dedicated source-based facade/roof geometry may follow if defensible.
