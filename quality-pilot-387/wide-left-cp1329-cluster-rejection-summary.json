@@ -1,0 +1,24 @@
+{
+  "uniqueTrainingViews": 20,
+  "uniqueWholePhotoHoldoutViews": 10,
+  "gates": {
+    "track_neighborhood_candidates": 32,
+    "train_rejected": 22,
+    "train_qualified": 2,
+    "no_anchor_silhouette": 3,
+    "height_interval_rejected": 5,
+    "ambiguous_projection_rejected": 1
+  },
+  "trainingUnambiguous": 1,
+  "heldQualified": 0,
+  "qualifiedFootprintAreaM2": 0,
+  "limits": "Fixed actual map footprints, nearby triangulated training track neighborhood, wider source baseline and angular-normalized silhouette fit; no repeated frame count or held fit. Occluded roof views give no positive support. Source-qualified only; independent native physical/overlap and appearance tests mandatory.",
+  "rejectedCandidate": {
+    "heightM": 125.26567465436977,
+    "trainSupportedViews": 11,
+    "heldSupportedViews": 7,
+    "heldAgreementFraction": 0.859375,
+    "heldSkyIntrusionFraction": 0.125,
+    "held143SkyIntrusionSamples": 8
+  }
+}
