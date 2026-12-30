@@ -1,0 +1,5 @@
+# CP1397 — Bank of China upper tower, provisional CP959 integration
+
+The project architect gives GL+226.10 m and shows the upper drum, projecting crown and lower folded shoulders (https://www.nikken.co.jp/en/projects/office/bank_of_china_tower_shanghai.html). Preserve the 22.2 m mapped base and align to its actual axes. The trial disables only inferred-gap-4 for rendering. Restore by reloading the private scene. Modeled roof height 226.10 m above local base, first shaft ring on podium top at native z 18.8 m. Profiles, fin counts and upper UV mapping are approximations. No antenna in this test. Each added component passes manifold-edge and positive-volume checks.
+
+Run CP1396 pair script again in a fresh directory for all three stages. Both 768×480 renders retain the crown, with upper edge at rows 106 and 105 near centerline. Decoded captures 4236 and 4245 corroborate a rounded top, vertical light trim and upper lettering. These are not independently calibrated poses. Projected lower shoulders remain heavily occluded by existing blocks, whose heights and identities need checking. Test only, no current-cache or whole-route claim.
