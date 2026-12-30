@@ -1,0 +1,9 @@
+# CP1374 — visible street fixture source diagnostic, rejected
+
+Adjacent western near-field scenes show distinct fixed visual fixtures, including a red rectangular roadside enclosure and a multi-panel upright metallic post. Source-only training color detection failed sufficient distinct landmark count or reprojection. A separate manual training-only annotation of visible physical panel centers was performed without changing the original frozen thresholds; the automatic rejection remains preserved.
+
+The red enclosure's top and bottom fits (five/six training perspectives) achieve median 1.22–1.39 px reprojection but estimated range 46–53 m fails the frozen maximum-30m nearby-source gate. No red geometry. The distinct white multi-panel post's upper/middle panel centers pass five training views: median 0.92/0.60 px, P90 1.51/1.12 px, estimated 15–16 m source distance, observed vertical separation approximately 0.487 m and horizontal-axis offset 0.14 m. This is approximate visible landmark fit, not measured full post, mounting, base, illumination, operational function or exact geometry.
+
+Independent entire held-photo visibility audit: two reserved views outside reliable distance, two within distance have the upper panel occluded by foliage/branches, one within distance shows ambiguous saturated/glare upper panel and possible middle. Cannot reliably annotate three distinct visible held panel pairs; frozen held gate fails. No held refitting or invented physical base. No native cache audit, render, scene change or selection. This is visual scenery only, with no functional surveillance/traffic content or fabricated signage. Future work should prioritize broader, safely identifiable physical structures with independent source coverage and explicitly bounded inferred details rather than overconfident tiny fixture reconstructions.
+
+Private source imagery, source positions/marks, and exact archive references omitted from public repo.
