@@ -1,4 +1,4 @@
-"""Run in the private CP1389 sector with -- frame.jpg output-dir green glass."""
+"""Run in the private CP1389 sector with -- frame.jpg output-dir green glass or -- frame.jpg output-dir roof."""
 import runpy
 import sys
 from pathlib import Path
@@ -20,10 +20,12 @@ scene.camera.rotation_euler = Vector((1,.045,.134)).to_track_quat('-Z','Y').to_e
 scene.camera.data.lens = 126
 scene.render.resolution_x = 720
 start = scene.camera.location.copy()
-assert labels in (['green'], ['glass'], ['green','glass'])
+assert labels in (['green'], ['glass'], ['green','glass'], ['roof'])
 for label in labels:
-    if label == 'glass':
+    if label in ('glass','roof'):
         script('east_glass_1392.py')['apply'](source)
+    if label == 'roof':
+        script('glass_roof_1393.py')['apply']()
     for offset in (0,12):
         scene.camera.location = start.copy()
         scene.camera.location.y += offset
