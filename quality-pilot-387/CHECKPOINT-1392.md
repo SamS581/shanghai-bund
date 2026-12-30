@@ -1,0 +1,5 @@
+# CP1392 — glass wing immediately beside HSBC
+
+CP959 private sector after CP1390–1391 only. The previous bright green smeared image crosses the facade of 281583582. Remove 468 legacy triangles on a mesh copy, then apply vertical glazing sampled from the original daylight frame to five faces on the existing shell. Geometry heights are unchanged at this stage. OSM © OpenStreetMap contributors, ODbL. No media published.
+
+Run Blender with the CP1389 sector and -P quality-pilot-387/east_pair_1392.py -- /private/4236.jpg /private/empty-folder green glass. Run wing_metrics_1392.py with the output folder and labels green glass. At 720×480 with 6 Cycles samples the ratio of variation across vertical lines to variation across horizontal lines goes from 0.359 to 8.047 in the original view and 0.361 to 8.419 translated 12 m. A separate daylight image (4245, region x3575 y2290 w60 h180) measures 10.013. This describes the direction of detail only. These are different poses, lighting and scales, with no absolute color validation. The lower part is extrapolated, the roof is too flat and adjacent projected faces remain conspicuous. No production defaults changed.
