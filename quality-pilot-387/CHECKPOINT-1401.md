@@ -1,0 +1,5 @@
+# CP1401 — from skyline crops back to the promenade
+
+Restore a 1,392-object sector from private CP959. Keep visible near paving, rail, granite piers, water, retaining wall and east bank. Use this crop for the short eastern view only. It excludes much of the western city, off-axis lights and other contributors to indirect lighting. Reapply the CP1400 changes in memory. Run Blender from repo root with --disable-autoexec --python-exit-code 1, first on CP959 with -P quality-pilot-387/walk_sector_1401.py -- /absolute/new.blend, then on that file with -P quality-pilot-387/walk_eye_1401.py -- /absolute/4236.jpg /absolute/new-directory.
+
+49 vertical pavement hits along a 12.714 m path on tile 10 define eyes at 1.65 m above the surface. Both endpoint renders completed at 864×512, 6 samples, original dusk lighting. The skyline survives the wider 24 mm composition. The rail has visible bends near the granite piers, the metal is very even, the river is noisy and the far bank is patchy. This checks elevation, not navigability. No claim of source camera identity, full-route coverage or integration into a later cache.
