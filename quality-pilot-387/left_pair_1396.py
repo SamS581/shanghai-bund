@@ -19,11 +19,13 @@ s.render.resolution_x = 768
 s.render.resolution_y = 480
 s.render.use_persistent_data = True
 start = s.camera.location.copy()
-for label in ['old','bays','tower']:
+for label in ['old','bays','tower','pair']:
     if label == 'bays':
         stage('context_glass_1396')['apply']()
     if label == 'tower':
         stage('boc_tower_1397')['apply'](str(frame))
+    if label == 'pair':
+        stage('bocom_pair_1398')['apply']()
     for delta in (0,12):
         s.camera.location = start.copy()
         s.camera.location.y += delta

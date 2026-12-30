@@ -1,0 +1,5 @@
+# CP1398 — BOCOM paired roof trial
+
+The former context prism used the entire podium as a 230.4 m upper block. Restore a 20 m podium and two opposing pitched towers on its plan. The model adopts 230.4 m and 197.4 m high points above base, 31 m tapered bodies, 15.8 to 9.75 m wide, and a 163 m linking volume. The first height follows https://www.skyscrapercenter.com/building/bocom-financial-towers/718 and the remaining dimensions are approximate from https://zh.wikipedia.org/wiki/交银金融大厦 and source silhouette observations. Site orientation, pitch, facade and setbacks are inferred, without a surveyed registration.
+
+The private left_pair_1396.py runner now renders the pair stage. Two actual renders confirm a sloped north edge and opening of the sky gap toward Bank of China. The south roof is largely behind foreground buildings. An unrelated context prism remains visible behind the north edge, and the far-left context is still badly smeared. Trial only. Podium containment checked at eight conservative plan points. Faces of the added solids checked for manifold edges and positive volumes.
