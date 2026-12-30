@@ -1,0 +1,5 @@
+# CP1323 — first actual corrected ground-only diagnostic, not selected
+
+Actual 880×560, 24-sample Cycles q72 render completed in 63.48 s (excluding load/reference prep), all CP1322 physical assertions and exact CP1308 water/footing/source camera recipe passed. Only source-qualified anti-duplicate ground and bounded exact-river skirt added. The predeclared q72 potential affected band has 3,036 pixels; source mean absolute RGB error changes 0.216319 to 0.220497 (+1.93%, within the preregistered 3% per-view limit but not improvement). 237 pixels change more than 0.08 in any channel within the mask, zero outside; upper scene pair change about 1.88e-6. Actual visual shows a small continuous distant ground sliver while missing left skyline remains prominent. No selection or photoreal claim. Exact raw actual and source comparison archived privately.
+
+Complete separately bounded q85 comparison to evaluate the fixed pair, preserve prior default regardless unless source and visual gates pass. The mapped footprint candidate CP1320 remains a separate source-supported construction trial; no generic extrusions or unassociated B.
