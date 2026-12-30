@@ -1,0 +1,133 @@
+{
+  "native": {
+    "sampledGroundFaces": 320,
+    "overlap": 18,
+    "views": [
+      {
+        "region": "fourth",
+        "row": 10,
+        "heading": "along",
+        "eyeHeightM": 1.65,
+        "groundRayDeviationM": 2.3841857821338408e-08,
+        "projectedCandidateFaces": 4702,
+        "projectedUnoccludedUpperBoundPixels": 988.4565135799348,
+        "sampledFaces": 180,
+        "sampledNoNearerVisibleSurface": 17,
+        "sampledVisibleProjectedAreaPixels": 3.153386826161295,
+        "sampledUnresolvedHidden": 0
+      },
+      {
+        "region": "fourth",
+        "row": 45,
+        "heading": "river",
+        "eyeHeightM": 1.65,
+        "groundRayDeviationM": 2.145767212802241e-07,
+        "projectedCandidateFaces": 4772,
+        "projectedUnoccludedUpperBoundPixels": 646.4963357006106,
+        "sampledFaces": 180,
+        "sampledNoNearerVisibleSurface": 71,
+        "sampledVisibleProjectedAreaPixels": 10.01944220533187,
+        "sampledUnresolvedHidden": 0
+      },
+      {
+        "region": "third",
+        "row": 160,
+        "heading": "heritage",
+        "eyeHeightM": 1.65,
+        "groundRayDeviationM": 2.3841857821338408e-08,
+        "projectedCandidateFaces": 0,
+        "projectedUnoccludedUpperBoundPixels": 0.0,
+        "sampledFaces": 0,
+        "sampledNoNearerVisibleSurface": 0,
+        "sampledVisibleProjectedAreaPixels": 0,
+        "sampledUnresolvedHidden": 0
+      },
+      {
+        "region": "reserved-photo",
+        "row": 72,
+        "heading": "pudong",
+        "eyeHeightM": null,
+        "groundRayDeviationM": null,
+        "projectedCandidateFaces": 7205,
+        "projectedUnoccludedUpperBoundPixels": 1190.2623928226822,
+        "sampledFaces": 180,
+        "sampledNoNearerVisibleSurface": 52,
+        "sampledVisibleProjectedAreaPixels": 6.344640167120019,
+        "sampledUnresolvedHidden": 0
+      },
+      {
+        "region": "reserved-photo",
+        "row": 85,
+        "heading": "pudong",
+        "eyeHeightM": null,
+        "groundRayDeviationM": null,
+        "projectedCandidateFaces": 6565,
+        "projectedUnoccludedUpperBoundPixels": 1111.0501256570694,
+        "sampledFaces": 180,
+        "sampledNoNearerVisibleSurface": 71,
+        "sampledVisibleProjectedAreaPixels": 6.6735297835705865,
+        "sampledUnresolvedHidden": 0
+      },
+      {
+        "region": "reserved-photo",
+        "row": 95,
+        "heading": "pudong",
+        "eyeHeightM": null,
+        "groundRayDeviationM": null,
+        "projectedCandidateFaces": 7657,
+        "projectedUnoccludedUpperBoundPixels": 1203.086296097445,
+        "sampledFaces": 180,
+        "sampledNoNearerVisibleSurface": 58,
+        "sampledVisibleProjectedAreaPixels": 5.486067555372642,
+        "sampledUnresolvedHidden": 0
+      }
+    ],
+    "actualRender": false
+  },
+  "facadeSource": {
+    "candidateFootprintAreaM2": 2349.7895303840287,
+    "candidateHeightM": 106.33216147439097,
+    "trainingQualifiedFaces": 4,
+    "heldQualifiedFaces": 1,
+    "strictSupportedTexels": 1317,
+    "limits": "Only separately supported upper 75% wall colors sampled from >=3 source training cameras, qualified independent held color against flat source median, actual hidden lower/backing unknown; no native scene edit or actual.",
+    "qualified": [
+      {
+        "faceIndex": 12,
+        "strictCoverage": 0.6638104838709677,
+        "heldout": [
+          {
+            "row": 72,
+            "pixels": 1309,
+            "flatMAE": 0.026939188752970546,
+            "textureMAE": 0.08010390595627954
+          },
+          {
+            "row": 79,
+            "pixels": 1317,
+            "flatMAE": 0.08171649523179182,
+            "textureMAE": 0.05054986032406991
+          },
+          {
+            "row": 85,
+            "pixels": 1025,
+            "flatMAE": 0.09714863683342535,
+            "textureMAE": 0.07131762600979663
+          },
+          {
+            "row": 92,
+            "pixels": 167,
+            "flatMAE": 0.18987486497050635,
+            "textureMAE": 0.05751926906707315
+          },
+          {
+            "row": 95,
+            "pixels": 775,
+            "flatMAE": 0.14655895892877324,
+            "textureMAE": 0.06099066337903891
+          }
+        ]
+      }
+    ]
+  }
+}
