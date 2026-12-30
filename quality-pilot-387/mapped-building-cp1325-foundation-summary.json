@@ -1,0 +1,45 @@
+{
+  "foundation": {
+    "footprintAreaM2": 2349.7895303840287,
+    "exactTerrainUnionCoverage": 0.9999999966548848,
+    "existingInheritedGroundM2": 438.96189291740757,
+    "localNewGroundM2": 4694.767662785428,
+    "localNewGroundUnderFootprintM2": 1910.827690959397,
+    "nativeOverlapM2": 0.00010039783942872305,
+    "nativeConnectionDistanceM": 0.0,
+    "vertices": 145,
+    "faces": 22,
+    "groundSampleCount": 121,
+    "groundProxyZRangeM": [
+      -4.069015055125723,
+      -3.400000095367431
+    ],
+    "roofZ": 102.4747113864622,
+    "nonmanifoldEdges": 0,
+    "limits": "Isolated 15m source land patch connected to inherited ground; fixed footprint and source-fitted upper roof unchanged. Actual native vertical and occlusion gates mandatory. No full north ground proposal added."
+  },
+  "testMasks": [
+    {
+      "row": 72,
+      "corePixels": 450,
+      "maskPixels": 537,
+      "bbox": [
+        265,
+        285,
+        284,
+        315
+      ]
+    },
+    {
+      "row": 85,
+      "corePixels": 512,
+      "maskPixels": 605,
+      "bbox": [
+        203,
+        284,
+        224,
+        315
+      ]
+    }
+  ]
+}
