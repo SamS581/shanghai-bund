@@ -28,5 +28,10 @@ for reg,index,heading in views:
  h={'along':t+out*.27,'river':out,'heritage':-out}[heading];h.z=-.10;h.normalize();c.rotation_euler=h.to_track_quat('-Z','Y').to_euler()
  assert not s.ray_cast(dep,c.location,t,distance=1.5)[0] and not s.ray_cast(dep,c.location,-t,distance=1.5)[0];positions.append(np.array(c.location));hidden,scope=funcs['cull'](c);
  assert scope==expected['views'][0]['renderScope']
+ exact=json.load(open(Path.cwd()/'CP1309-river-replacement-prior-audit-private.json'))['views'][0]['camera']
+ actual=dict(location=list(c.location),rotation=list(c.rotation_euler),lens=c.data.lens,resolution=[768,512],samples=s.cycles.samples,seed=s.cycles.seed)
+ assert actual==exact,('exact archived river camera mismatch',actual,exact)
+ print('exact archived river camera match before render',flush=True)
+
  s.render.filepath=str(Path.cwd()/f'CP1367-river-sky-{variant}-{reg}-{i}-{heading}-actual-private.png');print('integrated actual',reg,i,heading,flush=True);bpy.ops.render.render(write_still=True);funcs['restore'](hidden);checks.append(dict(region=reg,row=i,heading=heading,eyeHeightM=1.65,groundRayDeviationM=float(abs(ground.z-p.z)),forwardBackwardCenterClear=True,renderScope=scope,camera=dict(location=list(c.location),rotation=list(c.rotation_euler),lens=c.data.lens,resolution=[768,512],samples=24,seed=s.cycles.seed)))
 (Path.cwd()/f'CP1367-river-sky-{variant}-audit-private.json').write_text(json.dumps(dict(layers=audit,views=checks,translatedDistanceM=[float(np.linalg.norm(a-b))for a,b in zip(positions[:-1],positions[1:])],limits='Current exact CP1309 selected physical layers at original river station, optional strictly source-gated camera-only sky; no Magnolia face11 or named twin replacement, no day/night/browser validation.'),indent=2))
