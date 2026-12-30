@@ -1,0 +1,29 @@
+{
+  "source_counts": {
+    "water": 24,
+    "land": 135,
+    "building": 7455,
+    "segment": 2174
+  },
+  "old_same_way_symmetric_difference_m2": 0.0,
+  "north_river_additional_m2": 3594565.7077560676,
+  "old_north_river_overlap_m2": 0.0,
+  "land_region_m2": 4494546.052697276,
+  "mesh_area_m2": 4391989.180143049,
+  "water_core_cells": 2335,
+  "dsm_water_reference_m": 0.0,
+  "training_stable_cells": 566,
+  "holdout_stable_cells": 148,
+  "supported_held_cells": 148,
+  "held_median_m": 1.1394282579421997,
+  "held_p90_m": 3.3177712380886115,
+  "vertices": 5318,
+  "faces": 9962,
+  "skipped_fragments": 235,
+  "native_z_quantiles_m": [
+    -5.587008138561249,
+    -3.7987396320343016,
+    -1.9450358947753905
+  ],
+  "notes": "DSM surface, not surveyed bare earth; local road/vacant non-roof ground proxy; conditional CP1303 water datum; proposed only, no native scene validation."
+}
