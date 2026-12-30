@@ -7,11 +7,10 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
 
-def prepare(frame):
+def apply_skyline(frame):
     root = Path(__file__).parent
     def stage(name):
         return runpy.run_path(str(root/(name+'.py')))
-    scene = stage('ifc_view_1389')['view']()
     stage('ifc_shell_1390')['apply'](str(frame))
     stage('pudong_entry_1391')['correct']()
     stage('east_glass_1392')['apply'](str(frame))
@@ -23,6 +22,12 @@ def prepare(frame):
     stage('bocom_pair_1398')['apply']()
     stage('pingan_1399')['apply'](str(frame))
     stage('context_extend_1400')['apply']()
+
+
+def prepare(frame):
+    view=runpy.run_path(str(Path(__file__).with_name('ifc_view_1389.py')))
+    scene=view['view']()
+    apply_skyline(frame)
     scene.camera.data.lens = 24
     scene.camera.rotation_euler = Vector((1,.215,.055)).to_track_quat('-Z','Y').to_euler()
     scene.render.resolution_x = 864
