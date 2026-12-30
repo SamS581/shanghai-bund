@@ -1,0 +1,48 @@
+{
+  "physicalGroundPass": true,
+  "verticalSamples": 121,
+  "verticalConflicts": 0,
+  "groundObjects": {
+    "2004 mapped roof local source foundation CP1324": 92,
+    "2004 public-map north scenic terrain": 29
+  },
+  "maxProxyDepthResidualM": 0.4246060907493945,
+  "actualBottomZRangeM": [
+    -4.219015502929688,
+    -3.549993896484375
+  ],
+  "faceDepthViews": [
+    {
+      "row": 72,
+      "counts": {
+        "missing": 72
+      },
+      "priorObjects": {},
+      "newFraction": 1.0,
+      "duplicateFraction": 0.0,
+      "passDepth": true
+    },
+    {
+      "row": 85,
+      "counts": {
+        "missing": 72
+      },
+      "priorObjects": {},
+      "newFraction": 1.0,
+      "duplicateFraction": 0.0,
+      "passDepth": true
+    },
+    {
+      "row": 95,
+      "counts": {
+        "missing": 72
+      },
+      "priorObjects": {},
+      "newFraction": 1.0,
+      "duplicateFraction": 0.0,
+      "passDepth": true
+    }
+  ],
+  "physicalAndDepthPass": true,
+  "actualRendered": false
+}
