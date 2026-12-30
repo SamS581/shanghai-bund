@@ -1,0 +1,30 @@
+{
+  "views": [
+    {
+      "row": 72,
+      "pixels": 537,
+      "priorMAE": 0.24303258236876377,
+      "candidateMAE": 0.18049196090602598,
+      "pairChange": 0.30260585922761407,
+      "upperScenePairChange": 2.2907089470556953e-06,
+      "wholeFramePairChange": 0.0005757973644003057,
+      "changedPixelsInsideMask": 429,
+      "changedPixelsOutsideMask": 33,
+      "perViewGate": true
+    },
+    {
+      "row": 85,
+      "pixels": 605,
+      "priorMAE": 0.258510236050343,
+      "candidateMAE": 0.1551558364392589,
+      "pairChange": 0.30647653000594177,
+      "upperScenePairChange": 1.798167432842355e-06,
+      "wholeFramePairChange": 0.0006239257066462948,
+      "changedPixelsInsideMask": 488,
+      "changedPixelsOutsideMask": 41,
+      "perViewGate": true
+    }
+  ],
+  "passActualSourceGate": true,
+  "limits": "Frozen projected candidate potential region vs actual independent source; actual visual/source coherence and integrated translated views remain separately required."
+}
