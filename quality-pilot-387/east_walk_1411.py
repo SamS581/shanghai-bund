@@ -21,7 +21,7 @@ if __name__=='__main__':
     stage('river_slope_1404')['apply'](s)
     if mode!='before':
         for name in ('aurora_1406','east_corner_1407','south_bank_1408',
-                     'podium_1409','bank_grove_1410'):
+                     'podium_1409','bank_grove_1410','bank_edge_1412'):
             stage(name)['apply'](frame)
     if mode!='walk':
         s.camera.data.lens=57
