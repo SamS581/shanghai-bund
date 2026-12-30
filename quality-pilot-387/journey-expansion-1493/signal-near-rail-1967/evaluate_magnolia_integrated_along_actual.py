@@ -1,0 +1,13 @@
+"""Exact pixel-restored CP1293 walking control vs isolated face11 optional
+source-observed dusk material. No source photo at translated eye height;
+validate bounded appearance change/isolation and visual seam continuity."""
+import json,hashlib,numpy as np
+from pathlib import Path
+from PIL import Image,ImageDraw
+P=Path.cwd();f=P/'magnolia-face11-integrated-along-frozen-private.json';assert hashlib.sha256(f.read_bytes()).hexdigest()=='74935082f701ae2e921a61994419fb8d6934cf8f97315ae825d78a5c8ec61d6b';D=json.load(f.open());G=D['gate'];M=np.load(P/'magnolia-face11-integrated-along-control-private.npz');a=json.load((P/'CP1293-replay-prior-audit-private.json').open());b=json.load((P/'CP1293-replay-magnolia-face11-audit-private.json').open());assert a['views']==b['views'] and all(b['layers'][k]==v for k,v in a['layers'].items())and len(b['layers'])==len(a['layers'])+1 and b['layers']['magnoliaFace11']['originalNoncameraSurfacePreserved'];p=Image.open(P/'CP1293-replay-prior-fourth-10-along-actual-private.png').convert('RGB');q=Image.open(P/'CP1293-replay-magnolia-face11-fourth-10-along-actual-private.png').convert('RGB');I=[np.asarray(x)/255. for x in (p,q)];delta=abs(I[0]-I[1]);out={}
+for name in ('support','core','adjacent','seam','outside'):
+ mask=M[name];out[name]=dict(pixels=int(mask.sum()),meanDelta=float(delta[mask].mean()),strongFraction=float(np.mean(delta[mask].max(1)>G['strongDelta'])))
+passed=out['core']['pixels']>=G['minCorePixels']and out['core']['meanDelta']>=G['minCoreMeanDelta']and out['adjacent']['meanDelta']<=G['maxAdjacentMeanDelta']and out['outside']['meanDelta']<=G['maxOutsideMeanDelta']and out['outside']['strongFraction']<=G['maxOutsideStrongFraction'];report=dict(metrics=out,passedNumeric=bool(passed),exactPriorLayersAndView=True,limits='One actual integrated walking-height appearance/isolation check, no exact source photograph at this eye location. Q79 held source accuracy test separate. Visual seam/scene gate mandatory. Not global realism or translation range validation.');print(report);(P/'magnolia-face11-integrated-along-actual-metrics-private.json').write_text(json.dumps(report,indent=2));yy,xx=np.where(M['support']);R=(int(xx.min())-30,int(yy.min())-30,int(xx.max())+35,int(yy.max())+40);w=(R[2]-R[0])*3;h=(R[3]-R[1])*3;im=Image.new('RGB',(w*2,h+25));d=ImageDraw.Draw(im)
+for i,(z,label)in enumerate(zip((p,q),('Exact actual prior','Actual face11 only'))):
+ im.paste(z.crop(R).resize((w,h),Image.Resampling.NEAREST),(i*w,25));d.text((i*w+5,5),label,fill='white')
+im.save(P/'magnolia-face11-integrated-along-comparison-private.jpg',quality=96)
