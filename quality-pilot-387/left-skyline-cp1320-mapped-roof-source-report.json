@@ -1,0 +1,19 @@
+{
+  "sourceFootprints": 7455,
+  "actualAnchorTrackCount": 60,
+  "gates": {
+    "track_near_footprints": 5,
+    "train_rejected": 4,
+    "train_qualified": 1
+  },
+  "heldQualified": 1,
+  "sourceQualifiedFootprintAreaM2": 2349.7895303840287,
+  "limits": "Mapped footprint with roof height fit to training source sky silhouettes, depth tracks and public approximate ground; true full roof shape, hidden sides and materials not measured. Frozen held silhouette only evaluated after train height fit. No native/actual selection.",
+  "qualifiedHeightM": 106.33216147439097,
+  "trainSupportedViews": 9,
+  "trainAgreementFraction": 0.7558139534883721,
+  "trainSkyIntrusionFraction": 0.011627906976744186,
+  "heldSupportedViews": 5,
+  "heldAgreementFraction": 0.9,
+  "heldSkyIntrusionFraction": 0.05
+}
