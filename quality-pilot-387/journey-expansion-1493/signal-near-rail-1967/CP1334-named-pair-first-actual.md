@@ -1,0 +1,5 @@
+# CP1334 — first actual named Raffles City twin comparison
+
+The native fixed named map towers and exact local foundation passed the complete repeated ground and depth gates. Two closed manifold positive-volume solids (27/30 vertices, 20/22 faces) use the separately qualified upper-source textures, and the original CP1308 camera and rendering settings are preserved. No mall, new light, or other scene geometry changed. 880×560 actual Cycles 24 sample render completed and exited cleanly (69.8 s render).
+
+Frozen q72 upper 858 pixel region MAE −37.7%; nearby 5,775 pixel context −3.26%; frozen sky absolute increase +0.00598 within 0.010 limit; unrelated upper scene mean change 0.00000322. 1,388 pixels changed >0.08 outside local context; this needs separate analysis, not assumed reflection without checking. The actual skyline now contains two fixed coherent towers instead of a blank section, but both lower facades are visibly flat/dark and adjoining city remains missing. This qualifies the first fixed actual source gate only. Prior physical scene stays selected and q85 is mandatory before even a provisional paired result. No lifelike claim.
