@@ -1,0 +1,5 @@
+# CP1327 — first actual one mapped physical building
+
+Actual q72 880×560/24-sample Cycles completed in 69.40 s (excluding load/gate). The exact CP1326 native physical gate repeated successfully. The only scene addition was one source-mapped solid and its small joined local foundation: 39 vertices/28 faces, manifold positive volume 249,738 m³, fixed source-fitted roof, source-qualified one upper-wall appearance only. Exact inherited water/footing/camera/light unchanged; no broad rejected terrain, no unassociated B.
+
+Frozen 537 pixel region source RGB MAE .243033→.180492 (25.7% lower). 429 pixels change >.08 inside mask and 33 outside (near silhouette/physical reflection); upper unchanged ~2.29e−6; whole frame pair change .000576. Actual source view shows new small grounded building in correct missing skyline area. It still looks isolated and blocky because surrounding architecture is absent; **do not claim lifelike or global scene selection**. Proceed q85 same recipe, no additions. Preserve private raw actual and proof. Next broader coherent adjacent mapped footprint cluster with strict actual source support.
