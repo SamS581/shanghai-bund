@@ -1,0 +1,5 @@
+# CP1339 — native ground-relative seat height, insufficient held evidence
+
+Six new training camera sectors aimed at the exact retained native 13.66 m seat span. Eighteen manually exposed cap/base separation measurements fit only a bounded ground-relative cap height increment of 0.1035 m with smooth one-meter endpoint transitions. Native median height 0.409 m to proposed 0.512 m; training MAE 2.75 to 1.40 pixels (49.2% reduction). Absolute source datum not fit and all native base/XY vertices unchanged in preparation.
+
+However, three untouched independently aimed held source panoramas are farther and the exact native seat span is blocked by pedestrians. None has the minimum three credible simultaneously exposed cap/base observations required; predeclared minimum two qualifying whole held views not met. Therefore no physical geometry selection or render. Preserve existing native geometry and ground, and evaluate clean fixed-geometry stone material separately if supported. No global scene changes.
