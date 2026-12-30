@@ -1,0 +1,16 @@
+"""Conservative requalification of exact old CP1274 solid atlas colors.
+Original visible mask includes anchor fallback, so never call it strict.
+Use the same 15 training source cameras at available original prepared
+3840 pano resolution, actual semantic+color corroboration >=3, eroded
+existing support. Not exact replay of missing 7680 strict-mask bits."""
+import json,io,zipfile,numpy as np,hashlib
+from pathlib import Path
+from PIL import Image
+from scipy.ndimage import map_coordinates,binary_erosion
+P=Path.cwd();R=P/'quality-pilot-387/journey-expansion-1493/signal-near-rail-1967';Z=zipfile.ZipFile(P/'restore/Bund-490m-Prepared-Capture-Checkpoint.zip');poses=json.loads(Z.read('poses.json'))['poses'];B=np.array([[1,0,0],[0,0,-1],[0,1,0]]);C=json.load((R/'original-corridor-middle-left-wide-native-train-cameras-private.json').open());C=[q for i,q in enumerate(C)if i%2==0 or q['row']==83];D=json.load((R/'original-corridor-middle-left-pair-solid-anchor-prep-private.json').open());out=[]
+for a in D:
+ im=np.asarray(Image.open(R/a['atlas']).convert('RGB'))/255.;support=np.asarray(Image.open(R/a['support']).convert('L'))==255;H,W=support.shape;U,T=np.meshgrid((np.arange(W)+.5)/W,1-(np.arange(H)+.5)/H);v=np.asarray(a['vertices']);world=(v[0]*(1-U)[...,None]+v[1]*U[...,None])*(1-T)[...,None]+(v[3]*(1-U)[...,None]+v[2]*U[...,None])*T[...,None];count=np.zeros((H,W),np.uint8)
+ for c in C:
+  p=poses[c['row']];assert p['role']=='train'and c['part']=='train';O=B@np.asarray(p['cameraLocalM']);ray=world-O;ray/=np.linalg.norm(ray,axis=-1)[...,None];l=ray@B@np.asarray(p['rotationCameraToWorld']);theta=np.arctan2(-l[...,0],l[...,2]);e=np.arcsin(np.clip(l[...,1],-1,1));src=np.asarray(Image.open(io.BytesIO(Z.read(f'train/{p["id"]}-rgb.webp'))).convert('RGB'))/255.;h,w=src.shape[:2];sy=(.5-e/np.pi)*h-.5;sx=((theta/(2*np.pi)+.5)%1)*w-.5;rgb=np.stack([map_coordinates(src[...,k],[sy,sx],order=1,mode='wrap')for k in range(3)],-1);sem=np.asarray(Image.open(io.BytesIO(Z.read(f'train/{p["id"]}-labels.png'))));lh,lw=sem.shape;lab=sem[np.clip((.5-e/np.pi)*lh,0,lh-1).astype(int),(((theta/(2*np.pi)+.5)%1)*lw).astype(int)];g=np.isin(lab,(2,6))&(np.mean(abs(rgb-im),axis=-1)<.085);count+=g.astype(np.uint8)
+ strict=binary_erosion(support&(count>=3),iterations=2);name=f'raffles-old-{a["name"]}-requalified-strict-private.png';Image.fromarray(strict.astype(np.uint8)*255).save(P/name);rec=dict(oldName=a['name'],originalSupport=int(support.sum()),oldReportedStrict=a['strictCorroboratedPixels'],newRequalifiedStrict=int(strict.sum()),strictFractionOfOriginalSupport=float(strict.sum()/support.sum()),medianAgreeingCameras=float(np.median(count[strict]))if strict.any()else 0,sha256=hashlib.sha256((P/name).read_bytes()).hexdigest(),atlasSHA256=hashlib.sha256((R/a['atlas']).read_bytes()).hexdigest());out.append(rec);print(rec,flush=True)
+(P/'raffles-old-requalified-strict-private.json').write_text(json.dumps(dict(trainingRows=[c['row']for c in C],faces=out,limits='New lower-resolution actual source requalification intersecting prior exact old atlas support and 3-camera RGB/static semantic corroboration. Not reconstruction of original exact strict bits. Anchor-only/inferred color unsupported by this new independent gate excluded.'),indent=2))
