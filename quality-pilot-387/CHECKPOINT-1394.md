@@ -1,0 +1,5 @@
+# CP1394 — restore foreground hotel roof ordering in the CP959 test sector
+
+Run east_pair_1392.py as in CP1392 with label hotel on a fresh sector. First-surface queries identified both mapped hotel 281580982 and its overlapping facade triangles. The previous levels-based 166.5 m hotel obscured the glass wing and rose above its ridge. Separate photos 4236 and 4245 show the reverse. The River Wing is described as 28 levels (https://www.tccu.edu.cn/lyx/2017/0819/c419a7306/page.htm). The assumed effective pitch of 3.7 m gives a provisional total 103.6 m including 8 m crown. No surveyed height claim. © OpenStreetMap contributors ODbL.
+
+On copies remove the 424 overlapping legacy triangles, preserve the mapped plan and base, and attach the two source wall faces plus a closed inset roof. Both 720×480 Cycles tests show the wing crest above the hotel by about 150 pixels and more of the receding wing visible. The crest gap is roughly one wing width, consistent with the second photograph. The occluded lower western wall is extrapolated. The revealed rear towers have distorted textures. This is a local candidate only.
