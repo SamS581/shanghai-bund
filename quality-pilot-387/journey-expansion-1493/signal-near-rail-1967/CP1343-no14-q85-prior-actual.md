@@ -1,0 +1,5 @@
+# CP1343 — exact current No.14 actual source-matched prior baseline
+
+Actual 840×600, 24 sample Cycles prior at the exact original q85 held source camera (native high source capture, not walking-eye). Render completed 72.5 seconds and exited successfully. Original inferred-dusk material, existing architecture, foliage, road, lights and camera scene untouched. Prior error on 29,135 frozen direct-source projected static facade pixels 0.048786; nearby context 0.098251. The original actual shows the recognizable detailed facade but inaccurate flat background/road and visible unconvincing texture. The direct actual-dusk candidate has not been rendered. 
+
+Reversible candidate only adds a camera-ray gate times strict direct source alpha times existing dusk weight. Original physical material remains on all noncamera rays and when dusk control is zero. No new physical emission, geometry or lighting changes. q85/q92 masks fixed from exact source/native depth before either actual result. Paired source actual tests are required before any provisional selection; actual translated walking view is separate. Source/actual assets are privately archived, not published here.
