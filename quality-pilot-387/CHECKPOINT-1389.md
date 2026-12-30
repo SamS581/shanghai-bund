@@ -1,0 +1,5 @@
+# CP1389 — recover the CP959 composed scene and isolate the two IFC towers
+
+Restored all eight private compressed parts (580,035,658 bytes total, successful gzip CRC, Blender 4.3.2). This is the Dec 25 CP959 cache, earlier than the current native scene. The Dec 24 pilot has a different enabled skyline layer. The old fixed skyline depth mesh is disabled here. Both CP1388 priority IDs are already render-enabled with the same generic 407 glass material and 249.9/259.9 m modeled heights. Do not add a second pair. OSM © OpenStreetMap contributors, ODbL.
+
+The 680×480 upper-body Cycles diagnostic shows overlapping pale and dark vertical blocks across both buildings. The included script isolates 57 far meshes and prints a 30-ray first-surface diagnostic. At (305,175) the older measured facade is about 8 m before Two IFC, and at (435,175) about 7 m before HSBC. Other rays hit the context shells directly. No claim about the official CP1387 probe set or completeness, transparency, or ground. Private output is a lighting approximation for this crop only. Do not use it as the full scene. The original file remains intact.
