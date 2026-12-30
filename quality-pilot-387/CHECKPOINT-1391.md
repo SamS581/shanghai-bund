@@ -1,0 +1,9 @@
+# CP1391 — remove a false skyscraper from the recovered CP959 skyline
+
+The overlapping cylindrical object at screen left has ID 255624910, Apple Pudong in data/bund-osm.json (© OpenStreetMap contributors, ODbL). All 27 ring corners match after the local −0.45 m X shift, maximum corner error under 0.00006 m. Its CP959 extrusion is 232.1 m. The glass engineers describe the actual cylindrical entrance as 13 m tall (https://www.eocengineers.com/projects/apple-pudong-109/). The repository's 12 m value was estimated. This corrects the vertical extent only. Neither sunken plaza grade nor glass diameter is surveyed here.
+
+The opt-in patch copies the mesh and verifies both directions of the plan match before resizing. Base z −3.4 and every XY coordinate are retained. The corrected extrusion measured 13.0000005 m. In paired 680×480 sector views, the extra vertical silhouette disappears at both 0 and +12 m. On row 120 the left boundary of pixels below 180 red moves from 209 to 274 and 239 to 302 respectively. This agrees qualitatively with the clear sky to the left of Two IFC in a separate daylight frame. No calibrated source error is inferred.
+
+Use ifc_verify_1391.py from the repository root with the private CP959 scene and -- absolute-output.png [absolute-native-4236.jpg]. Omit the photo to render the baseline. This broader diagnostic retains 9,842 render-enabled scene objects before the edits. These tests are upper-body only. The updated facade finish remains experimental, and current-cache integration and near-ground visibility remain unverified.
+
+The broader CP959 Cycles re-render completed at 680×480, six samples, from the unchanged diagnostic camera. Both corrected towers remain visible with no duplicate cylinder. A stretched green neighboring wall and flat-topped sliver on the left remain unresolved.
