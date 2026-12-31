@@ -1,0 +1,18 @@
+# CP1818–1828: integrated physical heritage block — visual review
+
+Optional realism roadmap branch. Existing main shipping scene is unchanged. This is native, freely translated 3D geometry, not an image composite.
+
+- Rebuilt selected fronts of historic No. 7 and No. 9 with individually recessed windows, modeled stone trim, columns, cornices and roof structures (6,249 and 12,049 new native faces respectively). Retained the original non-front surfaces.
+- After actual native front-face tests, CP1827 applied masked architectural detail to 679 No. 7 and 3,897 No. 9 physical stone/brick/trim faces. Windows, people, cars, foreground signage and unrelated background were excluded from the material masks. Source photograph lighting is not equivalent to measured intrinsic albedo.
+- The hedge now has 68,121 curved physical leaves (408,726 triangles) over a continuous near-field strip, instead of a low-detail edge.
+- CP1823 added two precisely eligible native illuminated subpanes; source lighting remains incomplete.
+- CP1821 used a smooth bounded dusk sky sampled from the training capture, rather than a saturated arbitrary horizon. Static route clearance is unchanged: all 3,669 native controls passed.
+- CP1828 rendered five actual 1000x600 Cycles native views, raw 24 samples (no denoising/image retouch): source-aligned q9 and q4, translated walking-eye-height q9 and q5 facing west, and q9 facing east toward Pudong. The q9 photographic comparison and true walking views are separate cameras. Peak reported scene memory ~5.83 GB.
+
+The new scene is much more coherent than the earlier simplified body geometry, but it does not yet look lifelike. In particular No. 6 remains a placeholder, the visible HSBC side is blank and its old front texture distorted, nearby lower street remains sparse, pavement is too uniformly colored, dusk window lighting incomplete, distant buildings still too schematic/flat. Do not select as a final realism baseline. The new native render comparisons and Blender data are retained privately; no private capture pixels/assets or access links are added to Github.
+
+## Next major visual block
+
+Replace the simplified No. 6 with accurate source-informed restored Gothic facade geometry; for HSBC, use modern 2025 photographic material reference and original Palmer & Turner 1920 elevation and 1925 floor plan to reconstruct stone rhythm and wall form. Preserve route clearance and test matched views plus independent translated eye heights, not isolated crops. Use physically lit east skyline, paving materials, street occupancy and the river edge as the next coherent scene-level objectives.
+
+Photographic architecture material sources: Xiquinho Silva, 2016, CC BY 2.0: [No. 7](https://commons.wikimedia.org/wiki/File:20216-Shanghai,_Great_Northern_Telegraph_Building.jpg) and [No. 9](https://commons.wikimedia.org/wiki/File:20210-Shanghai,_China_Merchants_Steam_Navigation_Company.jpg). Modified via metric rectification/masking; license https://creativecommons.org/licenses/by/2.0/. New research references: Suicasmo, CC0 2025 [HSBC front](https://commons.wikimedia.org/wiki/File:HSBC_Building,_Shanghai_20250501-1.jpg), [oblique](https://commons.wikimedia.org/wiki/File:HSBC_Building,_Shanghai_20250501-3.jpg), [No. 6 restored](https://commons.wikimedia.org/wiki/File:China_Merchants_Bank_Building,_Shanghai_20250501.jpg); Palmer & Turner [1920 elevation](https://commons.wikimedia.org/wiki/File:HSBC_Building,_Shanghai,_elevation.png) and [1925 plan](https://commons.wikimedia.org/wiki/File:HSBC_Building,_Shanghai,_ground_floor_plan.png), labeled US public domain on Commons, research reference for original geometry (not embedded photographs).
