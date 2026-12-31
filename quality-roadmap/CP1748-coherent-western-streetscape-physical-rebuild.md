@@ -1,0 +1,19 @@
+# CP1725–1748: coherent western streetscape candidate
+
+Visual authenticity, not individual error improvements, is the acceptance standard. Existing main is unchanged. This is an optional physical scene with shared world geometry and a separately preserved daylight baseline, **not** the completed lifelike experience.
+
+## New physical content
+- CP1725–26: restored previous exact deck object and all 1,341 added navigation controls. Added 125 representative distant Huangpu Park crowns, based on mapped grass boundaries and independently observed canopy masks. Poly Haven Jacaranda (Rico Cilliers, CC0) LOD1: 1,845,603 native triangles reduced to one linked 258,207-triangle distant mesh. Actual first-ground checks complete; distant appearance improves only modestly.
+- CP1729–1733: 803,994 depth-supported near vegetation measurements filtered to 10,565 1 m voxels corroborated across multiple cameras; 6 previously missing near crowns built with one shared full-detail native mesh. Four of those canopy envelopes later widened after independent-view acceptance; all 3,258 walking samples remained exactly unchanged. Actual images reveal sparse trees and incomplete urban context, so continued improvement is required.
+- CP1734–1738: Bangkok Bank building: four source views triangulate two dark dome crowns, two full-camera holdouts checked separately (approximate landmark reprojection errors 0.65–5.9 pixels). A common front/floor layout and inferred rear closure produced 5,971 modeled faces (94 rectangular and 2 arched openings), with metric native stone materials, physical recesses, cornices and twin domes. Actual held-out camera images were rendered. Geometry is cleaner than a warped photographic façade, but material/lighting and surrounding scene remain synthetic.
+- CP1740–1747: 103.75 m of previously bare planted cap across nine measured supported runs, with 2,968 original small CC0 shrub branch instances and 1,272 actual native cap checks. The existing stone cap has inward top normals; verified nearly horizontal geometry using absolute normal.z > .95 and exact object hit, not arbitrary width relaxation.
+- CP1744–1748: former China Merchants Steam Navigation Company building: source-triangulated paired pediments and common upper balcony/window elevations, with independently checked camera rows. New 4,284-face red-brick, stone arcade, recessed verandah and roof mesh; detailed rear inferred. Both new buildings have 35 actual native ground checks each. All 3,258 route floor/head controls exactly unchanged after the integrated build.
+- Exact optional native daylight scene archived owner-only: 396,561,359 bytes, SHA256 `60b356741af3ce42173a4cb18823b7637be74023f21d5aa3d8d33f27af6e2df6`. Public commit intentionally does not include private photo derivatives or access links.
+
+## Sources
+- OpenStreetMap contributors, ODbL, official map API (west shoreline footprint/road network). Mapped footprints and number of stories support context; inferred heights and geometry are not a survey.
+- Prepared Mapillary capture, andreymaznyak, CC BY-SA 4.0. Private source images are not published here; original full-camera holdouts were excluded from the relevant feature fits.
+- [Poly Haven Jacaranda Tree](https://polyhaven.com/a/jacaranda_tree), [Shrub 04](https://polyhaven.com/a/shrub_04), CC0; representative plant models rather than a claim of exact species. Existing CC0 granite/brick analogues remain physically mapped.
+ 
+## Next acceptance
+Evaluate actual combined dusk and true walking-eye views; keep the optional scene separate until visual quality is convincing. Large missing road/plaza detail, street furnishings, coherent far urban blocks, crowd appearance, and natural lighting remain. Source-backed road centerlines and asphalt material are prepared for the next streetscape pass. Do not call this photorealistic, do not merge into existing main, and do not publish the owner-only data.
