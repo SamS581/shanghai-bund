@@ -1,0 +1,7 @@
+# CP1719: source-derived Palace front wall reconstruction (isolated)
+
+The exact old native front face range was reproduced from the original procedural builder: 969 faces, exact face order and maximum 7.63 micrometre vertex difference. Nine of ten window-group boundary fits from six rectified training photos passed in the excluded-fit q135 chart; the tenth failed, so its old geometry was retained as an approximation.
+
+An isolated physical replacement uses nine measured groups plus the retained tenth group, actual opaque glass, frames, sills and inset reveals. 15,563 unrelated Palace mesh faces have unchanged vertex coordinates, ordering and materials; roof, other street sides and 1,917 existing walking probes were preserved. All 40 native glass-subpane probes hit actual glass. Existing five supported pale infill fields were clipped to avoid covering the revised apertures.
+
+Actual matched source-camera q136 and q135 rendered. The corrected openings still look uneven because independent image fits did not enforce the building's shared horizontal storey structure, and the blank upper wall and understated stone ornament are visually worse than the prior coherent front. I am keeping CP1710 as the stronger optional baseline, not selecting this version. The next source fit should constrain common storey heights and model the cornice and brick pilaster layout together, rather than applying a photo or polishing individual rectangles.
