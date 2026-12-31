@@ -1,0 +1,5 @@
+# CP1724: northern deck visual and exact delta recovery verification
+
+All three actual eye-height native views in CP1720 finished: rows 110 north, 260 west and 400 north. No screenshot was fabricated. The new extensive physical promenade interior brings the route foundation substantially farther north, but the images remain empty and visibly synthetic, especially the stepped deck edges, close planting, distant skyline, and rail alignment. No image-quality finish claim.
+
+A compact separately exported object library preserves the exact new mesh (19,126 vertices, 19,124 polygons) with packed material dependencies. It was loaded into the previous exact CP1710 baseline, the geometry hash matched, and all 1,341 new actual floor/head samples passed again. The earlier native scene is retained. Next work: recover the compact object into that exact baseline, replace stepped boundaries with ground/rail-supported continuous curves, fit actual source ground stripes, add park vegetation from mapped ground + independently supported canopy projections, and expand physically modeled architecture. The separate CP1719 facade candidate is not selected. Main unchanged.
