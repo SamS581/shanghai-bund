@@ -1,0 +1,9 @@
+# CP1877–1880: joined promenade and representative dusk glazing
+
+Optional hero-block candidate; main remains untouched. Not a photorealism claim.
+
+CP1877 closes the formerly unbuilt 5.85 m gap between the exact 21-vertex southern deck edge and the existing tile10 edge. The new surface follows 13 contiguous rows of the source-derived ground plane, with 405 supported ground cells. All 231 native lower-support checks and 21 terminal contact tests pass. All 3,669 previous native walking controls are unchanged, and 39 new route checks pass including crossing the seam. The new geometry is only the actual missing bridge; the earlier arbitrary longer continuation was rejected correctly.
+
+CP1880 adds eleven dusk-only representative luminous subpanes on physically modeled Bangkok Bank glazing, based on previously validated aggregate source lighting density. All 134 candidate subpanes were audited; the accepted patches use actual five-ray aperture qualification. All 450 local native route checks pass, and the added panes are more than 78 m from every one of the 3,708 route test positions. The exact independently corroborated earlier glazing is preserved. These are representative lighting densities, not exact individual light identities, display content or measured HDR.
+
+The 1400×840 actual Cycles three-view quality comparison is underway; no visual selection yet. Major next target: the missing public-facing Golden Bull financial plaza sculptural installation, using source-calibrated actual multi-view outline fits and a physically modeled architectural shell. Source historical reference: ECADI project published at https://www.archina.com/index.php?a=show&g=works&id=159227&m=index ; only approximate exterior appearance, no exact dynamic screen content. The actual photo sets and native derivatives remain private.
