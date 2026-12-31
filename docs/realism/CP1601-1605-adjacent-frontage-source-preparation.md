@@ -1,0 +1,18 @@
+# CP1601–1605: Adjacent frontage source work
+
+The next historic-cell reconstruction should use modeled stone, actual window recesses and physically lit architectural ornament rather than projecting one photograph across the entire building.
+
+## Source identities and reference acquisition
+- No. 15, former Russo-Chinese Bank, currently Shanghai Foreign Exchange: [OpenStreetMap way 178405875](https://www.openstreetmap.org/way/178405875). [No. 15 photograph, Suicasmo, 2025-05-01, CC0](https://commons.wikimedia.org/wiki/File:Former_Russo-Chinese_Bank_Building,_Shanghai_20250501.jpg), original 5184×3456, SHA-1 `91767ba788ff7d2dcebd9f19b506b6c90e5422d4`; downloaded bytes matched publisher checksum.
+- No. 16, former Bank of Taiwan, currently China Merchants Bank: [OpenStreetMap way 1196704496](https://www.openstreetmap.org/way/1196704496). [No. 16 photograph, Suicasmo, 2025-05-01, CC0](https://commons.wikimedia.org/wiki/File:Bank_of_Taiwan_Building,_Shanghai_20250501.jpg), original oriented 3456×5184, SHA-1 `cfe6e478f9213b3765ad395f3f31b26666e64355`; downloaded bytes matched publisher checksum.
+- No. 15A (OSM way 178405874) is the separate Bund Public Service Center, not the former Russo-Chinese Bank. Do not substitute its geometry.
+- Map footprints © OpenStreetMap contributors, ODbL. Source identities and front edge geometry are planning evidence, not a survey of hidden building dimensions.
+
+CP1601 prepared two front-plane visual reference charts and component-relative landmark schedules. No. 15 has three central upper rectangular bays and three arched openings below, two side bays, rusticated base, paired central cylindrical columns, outer pilasters, an entrance pediment and a pronounced cornice. No. 16 has a four-column portico, three upper bays, a central doorway and flanking windows. The reference chart homographies are manually inferred; recessed windows, cap moulding, columns and other relief are not coplanar. No source photo is used as a facade texture.
+
+## Original source cross-view qualification
+CP1602–1604 prepared twelve non-held original camera views covering the adjacent region. For the No. 15 front six training views were used with eight manually nominated visual features, seeded by the broad prior wall location, then appearance-matched from actual images and triangulated. Six triangulated training landmarks qualified (left cornice, two left lintel ends, two central upper-window starts, right lintel end); the right cornice was insufficiently supported and one central-window feature failed a source-depth test. Qualified cross-view ray angles range roughly 7.75–12.82 degrees.
+
+CP1605 evaluated two whole-photo reserved-role panoramas excluded from this fit. The first passed five of six visible nominated points; the right lintel association failed. The second passed all five visible points; the right lintel was foliage-occluded. For the ten qualified reserved-view matches, reprojection error was below 1.72 px at 1500×900. The all-visible-point gate failed and remains failed; do not describe the complete facade as independently validated. The five consistent left/central landmarks are a strong source-backed bounded plane and opening-layout direction for a separately reviewed physical reconstruction. No geometry or material was modified. Source derivatives and complete evidence remain private.
+
+Next: recover exact No. 15 native footprint/frame, fit only the supported wall-plane region; preserve unresolved right-side evidence and model remaining relief as explicit inference from the CC0 reference. Compare a complete physical storefront in actual source-aligned views. Do not commit private photographs or claim current scene selection.
