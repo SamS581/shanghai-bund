@@ -1,0 +1,10 @@
+# CP1618–1630 — native-obstruction diagnosis and reversible repair
+Status: independent optional physical-scene checkpoint, **not** merged to main. No private imagery included.
+
+Two read-only source tests of a modeled No15 facade (CP1618/1620) discovered an unrelated hull obstructing the road-facing camera. The first attempts were stopped after q93; the partial CP1620 source-depth screening retained 510/604 old-supported samples (84.4%, below the frozen 95% gate) and 153/892 contradictions (17.2%, above 8%). Do not promote the new entire modeled facade on these numbers.
+
+The exact original main CP1424 blend was separately recovered and verified SHA256 7761472846de79211f5567f2bb1cdf42db340cb851db57e90c2b5c77c6b46dc8. Its 196 cruise mesh parts and two wakes have lost the old mapped river parent, leaving them in local coordinates at the origin. Earlier CP448 actor builder (f07e484f9ce8e3393e6616f71acfdb81145e8fe6) explicitly parents the historical illustrative cruise group. This is a genuine scene obstruction, not merely a raycast artifact.
+
+CP1630 quarantines exactly 196 original orphaned objects in a reversible hidden collection, without deleting their geometry, changing transforms, guessing a new boat location, or altering other scene objects. Native checks: all 8,300 matched first-hit scope probes passed, all 60 existing route probes passed, all unrelated object/camera/world/settings snapshots match. Eight original measured source building rays had been blocked at about 7.6–8.1 m by the hull; all eight no longer hit it. Two actual matched 1000×600 Cycles raw24 views confirm the change. The missing historic street context remains very obvious behind the cleared hull. This is a prerequisite for restoring coherent facades, not a realism completion claim.
+
+Next: finish independent source-depth screening of old and modeled shapes in isolation, retain the correct established geometry where possible, and render source-informed physical stone/window/roof geometry and clean grain rather than projecting distorted image patches. Keep the original selected scene unchanged until translated independent comparisons pass.
